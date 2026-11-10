@@ -1,0 +1,83 @@
+# Derive
+
+An explorable map of creative works (films, series, books, albums, games) and the concepts they share, where every edge carries a short, specific explanation of why it exists. Personal side project: evenings and weekends, self-hosted, about €15 total API budget.
+
+The full vision is imported below and is always in context. Read it before proposing anything.
+
+@../Plan/PROJECT_VISION.md
+
+## The plan is the source of truth
+
+All plan documents live in `Plan/`. They are **living documents**: they must describe what we are actually building, at all times.
+
+| File | Read it when |
+|---|---|
+| `Plan/PROJECT_VISION.md` | Always (imported above). Principles, audience, out of scope |
+| `Plan/MVP_SPEC.md` | Touching the data model, edge dimensions, UI, dataset, success criteria |
+| `Plan/ARCHITECTURE.md` | Choosing or changing any tech, folder layout, hosting, or adding infrastructure |
+| `Plan/AI_ARCHITECTURE.md` | Working on the pipeline: prompts, facets, concepts, candidates, judge, filters, review, cost |
+| `Plan/IMPLEMENTATION_ROADMAP.md` | Starting any work. Says which milestone we are in and what is next |
+| `Plan/TECH_RESEARCH.md` | Questioning a library, data source or licence decision |
+| `Plan/COMPETITOR_ANALYSIS.md` | Questioning positioning or borrowing an idea |
+
+Rules:
+
+- This file is enough for most tasks. Open a plan file only when the task depends on detail that is not here (exact schema fields, prompt rubric, thresholds, UI behaviour), and only the relevant file. Once read in a session, do not re-read it unless it changed.
+- If implementation shows the plan is wrong, incomplete, or we decide something different, **stop and raise it**. Once agreed, update the plan in the same change as the code. Use the `update-plan` skill.
+- Never let code and plan disagree silently. Code that deviates from the plan without a plan update is a bug.
+- If a plan change alters the vision, scope, stack or milestones summarised in this file, update this file too.
+- Record progress in `Plan/IMPLEMENTATION_ROADMAP.md` (which milestone is active, what was decided at each decision point).
+
+## What we are building, in short
+
+Detail lives in the plan files; this is the orientation.
+
+- **MVP:** a read-only static site with one pre-built graph of about 120 works and 40 concepts. Node and edge panels, dimension filter, random start, title filter, shareable trail in the URL. No backend, no database, no accounts, no images, no LLM calls at request time.
+- **Two parts:** an offline pipeline (TypeScript scripts run with Node, JSON files per step) that produces `graph.json`, and a static frontend (Vite + React + TypeScript, Sigma.js v3 + Graphology) that reads it. Node and edge types are shared between the two.
+- **Pipeline:** ingest (Wikidata + Wikipedia only) → facet profile per work (LLM) → concepts (embeddings + LLM + human merge) → per-facet embeddings (local, CPU) → candidate pairs → pair judge (LLM, prefers rejecting) → automatic filters → human review → publish.
+- **Non-negotiables from the vision:** the edge explanation is the product; concepts are nodes, not tags; provenance (factual / ai_inferred / curated / community) is always stored and shown; small and dense beats large and thin; only reviewed edges ship.
+- **Day-one data rules:** stable IDs on every node and edge, Wikidata QID on works, `graph.json` shaped as `nodes` + `edges` lists, prompts versioned with the version stored on each edge.
+- **Order of work:** Milestone 0 (edge quality spike, 30 works, no UI) → 1 (graph interaction spike) → 2 (full dataset) → 3 (polish and publish) → 4 (show people). Every milestone is a valid stopping point. Milestone 0 has a go/no-go decision; do not build UI before it passes.
+
+## Current state
+
+Nothing is implemented yet. The repo holds only the plan. Next step: Milestone 0.
+
+Keep this section current: one or two lines on where we are. When build, test or run commands exist, list them here.
+
+## Working rules
+
+### 1. Never commit without approval
+
+- Do not run `git commit`, `git push`, or open a PR on your own initiative.
+- When work is ready, show a summary of what changed and wait for explicit approval.
+- Approval covers that change only. The next change needs its own.
+
+### 2. Everything reaches `main` through a pull request
+
+- Never commit to `main` and never push to `main`. (The default branch is `main`; "master" means `main`.)
+- Work on a branch: `feat/…`, `fix/…`, `chore/…`, `plan/…`.
+- After approval: commit on the branch, push the branch, open a PR against `main`. The user reviews and merges. Do not merge PRs yourself.
+- Use the `ship-change` skill for this flow.
+
+### 3. Pragmatic, always
+
+This is a complex idea built by one person in spare time. The simplest thing that works wins.
+
+- Build only what the current milestone needs. No speculative abstractions, config options, plugin points or "for later" hooks.
+- Plain scripts and plain files over frameworks. A function before a class, a file before a database, a spreadsheet before an admin UI.
+- No new dependency without a clear need. Check `Plan/ARCHITECTURE.md` → "Deliberately absent" before adding infrastructure: no backend, vector database, graph database, agent framework, auth, queue.
+- Small changes: one PR does one thing. Prefer a short diff the user can review in a few minutes.
+- Tests where they pay for themselves (pipeline logic, filters, URL trail encoding). No test scaffolding for its own sake.
+- If something seems to need a complex solution, say so and propose the simpler alternative first.
+
+### 4. Money and data safety
+
+- LLM calls cost real money on a €15 total budget. Never run a pipeline step that calls a paid API without saying roughly how many calls it will make and getting a go-ahead. Log every call.
+- Never put API keys in the repo. Use a git-ignored `.env`.
+- Only Wikidata and Wikipedia feed the AI path. No TMDB text in prompts or embeddings (see `Plan/TECH_RESEARCH.md`).
+
+## Skills
+
+- `update-plan`: how to change the living plan documents and keep them consistent.
+- `ship-change`: branch → approval → commit → PR.
