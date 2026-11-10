@@ -1,0 +1,76 @@
+# Implementation Roadmap
+
+_Updated 2026-11-10 for a personal side project: evenings and weekends, no budget beyond a domain, self-hosted on your own server._
+
+## Ground rules
+
+- **Budget cap: about €15 total** for LLM API calls. Set a hard spending limit on the API account before running anything. A buggy loop in the judge step is the one way this costs real money.
+- **Every milestone is a valid stopping point.** Stopping after any of them, with something you're happy with, counts as finishing.
+- No backend, no database, no accounts until something forces it (see ARCHITECTURE.md).
+
+## Risks, ranked
+
+| # | Risk | How to test early |
+|---|---|---|
+| 1 | **Edge quality.** Connections come out generic, wrong or obvious. The edges are the product. | Milestone 0, before any UI |
+| 2 | **Graph usability.** Fun for three clicks, then a tangle. | Milestone 1, with real data |
+| 3 | **Custom glow and shapes in Sigma take too long.** | Timebox one day in milestone 1; fall back to D3 on Canvas |
+| 4 | **Music is weaker than other media.** Albums are described in metaphor. | Measure album pass rate separately in milestone 0 |
+| 5 | **Review time.** You are the only reviewer. | Log minutes per edge from the start |
+| 6 | **Licensing.** TMDB's AI clause, image rights. | Mitigated: Wikidata and Wikipedia only, no images |
+
+## Milestone 0: Edge quality spike (one weekend, no UI)
+
+- Pick **30 works** in one neighbourhood (existential science fiction and its neighbours), all four media, including 6 albums.
+- Write the profile and judge prompts (see AI_ARCHITECTURE.md). Run them. Plain scripts, JSON files.
+- Dump accepted edges to a spreadsheet. Rate each one: *is it true? is it specific and interesting?* Ask a friend who knows the works to rate a sample blind.
+
+**Decision.** 60% or more pass both: continue. 40 to 60%: one more round of prompt fixes, using rejections as counter-examples. Under 40% after two rounds: the AI can only assist a human-written core, and the graph will be smaller. Still buildable, but a different project.
+
+Keep the rated spreadsheet. It's your regression set for every later prompt change.
+
+## Milestone 1: Graph interaction spike (a few evenings)
+
+- Vite + React + TypeScript + Sigma.js. Load the 30-work JSON.
+- Build only: focus neighbourhood, click node to expand, click edge to open the panel, pinned layout on expansion.
+- Timebox one day on the glowing node program. If it doesn't work, switch renderer.
+- Show it to one person without explaining it. Do they click an edge on their own? Do they get past five nodes?
+
+## Milestone 2: Full dataset (2 to 3 weeks of evenings, mostly curation)
+
+- Choose the 120 works and neighbourhoods (see MVP_SPEC.md). This is editorial work, give it real time.
+- Run the pipeline, merge concepts by hand, review all edges.
+- Add factual edges from Wikidata.
+- Check: connected graph, no orphans, no concept touching more than about 15% of works.
+
+## Milestone 3: Polish and publish (about two weeks)
+
+- Dimension filter, random start, title filter, trail in the URL.
+- Dim background field of the full graph, visual identity per medium, transitions.
+- Provenance styling, source links, attribution page.
+- A chosen landing neighbourhood. Never open on an empty canvas.
+- Deploy the static files to your home server behind your existing reverse proxy.
+
+## Milestone 4: Show it to a few people (optional)
+
+Send the link to 3 to 5 friends. Ask what they found interesting and whether they'd open it again. This replaces the formal ten-stranger test.
+
+## Where you can stop
+
+- **After 0:** the edges were weak. You learned that for a few euros and a weekend.
+- **After 3:** a finished personal project you can link to and write about.
+- **After 4:** you also know whether anyone else cares.
+
+## If you ever want more
+
+Only if you're still enjoying it:
+
+1. Saved and shared trails with titles. Cheapest way to give people a reason to come back.
+2. A daily starting node.
+3. A small Postgres + pgvector backend and incremental pipeline, if the dataset passes about 1,000 works or users should be able to write.
+4. Community-suggested edges with public moderation.
+5. Cover art, once you've checked the image terms.
+
+## What to build first
+
+Milestone 0. Thirty works, two prompts, one spreadsheet.
