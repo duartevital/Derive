@@ -37,13 +37,13 @@ flowchart LR
 | Data | One `graph.json` (well under 1 MB) | No database to run |
 | Pipeline | TypeScript scripts run with Node, one folder of JSON files per step | Same language as the frontend, so types for nodes and edges are shared. Each step is re-runnable and diffable in git |
 | Pipeline storage | Files, or SQLite if joins get awkward | A vector database is unnecessary at 500 vectors; brute-force cosine in memory takes milliseconds |
-| LLM | Any current general-purpose model via API, with structured output. A different model or fresh context for the judge step | Prompt and rubric matter more than vendor |
+| LLM | Claude via the Claude Code CLI (`claude -p`, structured output with `--json-schema`), one fresh context per call | Uses your existing Claude plan, so no API key or API bill. Prompt and rubric matter more than vendor |
 | Embeddings | A small open model run locally on CPU (for example via transformers.js in Node) | About 500 vectors; no GPU or API cost needed |
 | Review tool | A spreadsheet or CSV round-trip | Do not build an admin UI yet |
 | Hosting | Your home server: the built files served by your existing reverse proxy (Caddy or nginx) | Already running; no extra cost or operations |
 | External data | Wikidata and Wikipedia only | Clean licensing; no TMDB content in the AI path |
 
-Running cost: a domain, about €10 to €15 a year. Build cost: roughly €5 to €15 of API calls in total (see AI_ARCHITECTURE.md).
+Running cost: a domain, about €10 to €15 a year. Build cost: none in euros. Model calls run through the Claude Code CLI on your Claude plan (see AI_ARCHITECTURE.md).
 
 ## Day-one rules
 

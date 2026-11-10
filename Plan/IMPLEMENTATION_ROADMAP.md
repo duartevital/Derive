@@ -8,7 +8,7 @@ Each milestone gets its own step-by-step file in `milestones/` when it becomes a
 
 ## Ground rules
 
-- **Budget cap: about €15 total** for LLM API calls. Set a hard spending limit on the API account before running anything. A buggy loop in the judge step is the one way this costs real money.
+- **Protect your Claude usage.** Model calls run through the Claude Code CLI on your company-paid plan, the same plan you need for your day job. Calls are small, sequential, capped per run and cached; big runs happen outside working hours. A buggy loop in the judge step is the one way this eats your usage.
 - **Every milestone is a valid stopping point.** Stopping after any of them, with something you're happy with, counts as finishing.
 - No backend, no database, no accounts until something forces it (see ARCHITECTURE.md).
 

@@ -21,7 +21,7 @@ The files in `Plan/` must always describe what we are actually building. This sk
    - Data model and edge dimensions: `MVP_SPEC.md`, `AI_ARCHITECTURE.md` (judge output, provenance model), `ARCHITECTURE.md` (day-one rules).
    - Stack and infrastructure: `ARCHITECTURE.md`, `TECH_RESEARCH.md`, `IMPLEMENTATION_ROADMAP.md`.
    - Scope: `PROJECT_VISION.md` (out of scope), `MVP_SPEC.md` (in/out), `IMPLEMENTATION_ROADMAP.md`.
-   - Cost and budget: `AI_ARCHITECTURE.md`, `IMPLEMENTATION_ROADMAP.md`, `ARCHITECTURE.md`, and the cost log in the active `milestones/milestone-N.md`.
+   - Model usage and limits: `AI_ARCHITECTURE.md`, `IMPLEMENTATION_ROADMAP.md`, `ARCHITECTURE.md`, and the usage log in the active `milestones/milestone-N.md`.
    - Progress: the active `milestones/milestone-N.md` holds steps, checkboxes and open decisions; `IMPLEMENTATION_ROADMAP.md` holds the active milestone and decisions taken. Do not copy a fact into both.
 3. **Edit in place.** Rewrite the affected text so it states the current truth. Do not append "UPDATE:" notes or leave the old statement standing next to the new one. If the reason for a reversal is worth keeping, give it one sentence where the decision is stated.
 4. **Update the date line** at the top of each file you changed.

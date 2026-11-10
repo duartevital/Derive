@@ -1,6 +1,6 @@
 # Derive
 
-An explorable map of creative works (films, series, books, albums, games) and the concepts they share, where every edge carries a short, specific explanation of why it exists. Personal side project: evenings and weekends, self-hosted, about €15 total API budget.
+An explorable map of creative works (films, series, books, albums, games) and the concepts they share, where every edge carries a short, specific explanation of why it exists. Personal side project: evenings and weekends, self-hosted. LLM calls run through the Claude Code CLI on the user's company-paid plan, which they also need for their day job, so usage is kept small.
 
 The full vision is imported below and is always in context. Read it before proposing anything.
 
@@ -17,7 +17,7 @@ All plan documents live in `Plan/`. They are **living documents**: they must des
 | `Plan/ARCHITECTURE.md` | Choosing or changing any tech, folder layout, hosting, or adding infrastructure |
 | `Plan/AI_ARCHITECTURE.md` | Working on the pipeline: prompts, facets, concepts, candidates, judge, filters, review, cost |
 | `Plan/IMPLEMENTATION_ROADMAP.md` | Starting any work. Says which milestone we are in, its go/no-go criteria, and what was decided |
-| `Plan/milestones/milestone-N.md` | Working on the active milestone. Step-by-step checklist, open decisions, cost log, outcome |
+| `Plan/milestones/milestone-N.md` | Working on the active milestone. Step-by-step checklist, open decisions, usage log, outcome |
 | `Plan/TECH_RESEARCH.md` | Questioning a library, data source or licence decision |
 | `Plan/COMPETITOR_ANALYSIS.md` | Questioning positioning or borrowing an idea |
 
@@ -43,7 +43,9 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Nothing is implemented yet. Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Next step: settle its open decisions, then step 1 (scaffold).
+Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done; next is step 2 (choose the 30 works). D3 (models) still open.
+
+Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`.
 
 Keep this section current: one or two lines on where we are. When build, test or run commands exist, list them here.
 
@@ -73,10 +75,10 @@ This is a complex idea built by one person in spare time. The simplest thing tha
 - Tests where they pay for themselves (pipeline logic, filters, URL trail encoding). No test scaffolding for its own sake.
 - If something seems to need a complex solution, say so and propose the simpler alternative first.
 
-### 4. Money and data safety
+### 4. Usage and data safety
 
-- LLM calls cost real money on a €15 total budget. Never run a pipeline step that calls a paid API without saying roughly how many calls it will make and getting a go-ahead. Log every call.
-- Never put API keys in the repo. Use a git-ignored `.env`.
+- LLM calls go through `pipeline/lib/llm.ts`, which runs `claude -p` on the user's Claude plan. The same plan covers their day job, so hitting its usage limits blocks their real work. Never run a pipeline step that calls the model without saying roughly how many calls it will make and getting a go-ahead. Keep calls small (no tools, short inputs, the cheapest model that holds quality), sequential and capped per run (`MAX_RUN_CALLS`). Every call is logged.
+- Never put secrets in the repo. Local settings go in a git-ignored `.env`.
 - Only Wikidata and Wikipedia feed the AI path. No TMDB text in prompts or embeddings (see `Plan/TECH_RESEARCH.md`).
 
 ## Skills
