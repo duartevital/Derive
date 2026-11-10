@@ -2,6 +2,10 @@
 
 _Updated 2026-11-10 for a personal side project: evenings and weekends, no budget beyond a domain, self-hosted on your own server._
 
+**Active milestone: 0.** Steps and checkboxes: [`milestones/milestone-0.md`](milestones/milestone-0.md).
+
+Each milestone gets its own step-by-step file in `milestones/` when it becomes active. This file keeps the goals, go/no-go criteria and decisions taken; the milestone file keeps the steps.
+
 ## Ground rules
 
 - **Budget cap: about €15 total** for LLM API calls. Set a hard spending limit on the API account before running anything. A buggy loop in the judge step is the one way this costs real money.
@@ -20,6 +24,8 @@ _Updated 2026-11-10 for a personal side project: evenings and weekends, no budge
 | 6 | **Licensing.** TMDB's AI clause, image rights. | Mitigated: Wikidata and Wikipedia only, no images |
 
 ## Milestone 0: Edge quality spike (one weekend, no UI)
+
+_Active. Steps: [`milestones/milestone-0.md`](milestones/milestone-0.md)._
 
 - Pick **30 works** in one neighbourhood (existential science fiction and its neighbours), all four media, including 6 albums.
 - Write the profile and judge prompts (see AI_ARCHITECTURE.md). Run them. Plain scripts, JSON files.

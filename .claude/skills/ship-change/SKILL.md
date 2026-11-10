@@ -10,7 +10,7 @@ Two hard rules: nothing is committed without the user's approval, and nothing re
 ## Steps
 
 1. **Branch before editing.** If on `main`, create a branch first: `feat/…`, `fix/…`, `chore/…` or `plan/…`. One branch, one purpose.
-2. **Do the work.** Keep the diff small. If the plan changed, update `Plan/` in the same branch (see `update-plan`).
+2. **Do the work.** Keep the diff small. If the plan changed, update `Plan/` in the same branch (see `update-plan`). Tick the boxes this change completes in the active `Plan/milestones/milestone-N.md`, mark any decisions it settles, and log the cost of any paid run.
 3. **Verify.** Run whatever checks exist (build, type check, tests). Report the real result, including failures.
 4. **Present and stop.** Show the user:
    - what changed and why, in a few lines

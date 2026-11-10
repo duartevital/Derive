@@ -16,7 +16,8 @@ All plan documents live in `Plan/`. They are **living documents**: they must des
 | `Plan/MVP_SPEC.md` | Touching the data model, edge dimensions, UI, dataset, success criteria |
 | `Plan/ARCHITECTURE.md` | Choosing or changing any tech, folder layout, hosting, or adding infrastructure |
 | `Plan/AI_ARCHITECTURE.md` | Working on the pipeline: prompts, facets, concepts, candidates, judge, filters, review, cost |
-| `Plan/IMPLEMENTATION_ROADMAP.md` | Starting any work. Says which milestone we are in and what is next |
+| `Plan/IMPLEMENTATION_ROADMAP.md` | Starting any work. Says which milestone we are in, its go/no-go criteria, and what was decided |
+| `Plan/milestones/milestone-N.md` | Working on the active milestone. Step-by-step checklist, open decisions, cost log, outcome |
 | `Plan/TECH_RESEARCH.md` | Questioning a library, data source or licence decision |
 | `Plan/COMPETITOR_ANALYSIS.md` | Questioning positioning or borrowing an idea |
 
@@ -26,7 +27,8 @@ Rules:
 - If implementation shows the plan is wrong, incomplete, or we decide something different, **stop and raise it**. Once agreed, update the plan in the same change as the code. Use the `update-plan` skill.
 - Never let code and plan disagree silently. Code that deviates from the plan without a plan update is a bug.
 - If a plan change alters the vision, scope, stack or milestones summarised in this file, update this file too.
-- Record progress in `Plan/IMPLEMENTATION_ROADMAP.md` (which milestone is active, what was decided at each decision point).
+- Record progress in two places, without repeating facts between them. `Plan/IMPLEMENTATION_ROADMAP.md` holds which milestone is active and what was decided at each decision point. `Plan/milestones/milestone-N.md` holds the steps as checkboxes. Tick boxes in the same PR as the work they describe.
+- Only the active milestone gets a milestone file. Write the next one when the current one finishes, because its steps depend on what the current one produced.
 
 ## What we are building, in short
 
@@ -41,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Nothing is implemented yet. The repo holds only the plan. Next step: Milestone 0.
+Nothing is implemented yet. Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Next step: settle its open decisions, then step 1 (scaffold).
 
 Keep this section current: one or two lines on where we are. When build, test or run commands exist, list them here.
 
