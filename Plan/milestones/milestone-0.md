@@ -1,0 +1,95 @@
+# Milestone 0: Edge quality spike
+
+_Last updated: 2026-11-10. Status: **not started**_
+
+Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
+
+## Open decisions
+
+Decide before the step that needs it. Mark each one decided, with the date and the choice.
+
+| # | Question | Proposal | Needed by | Status |
+|---|---|---|---|---|
+| D1 | Judge all 435 pairs, or only embedding candidates? | All pairs. Cheap at 30 works, no embedding model in M0, and the result is a fully judged set for tuning candidate selection in M2. Trade-off: no "distant picks" tested; the judge picks the dimension itself instead of receiving the triggering facet | Step 5 | open |
+| D2 | Concepts and `embodies` edges in M0, or in M2? | Defer to M2. M0 tests edge quality only | Step 9 | open |
+| D3 | Models | Profiles: Sonnet 5.5. Judge: Haiku 5.5 on all pairs, plus Sonnet 5.5 on the same 100 random pairs for comparison | Step 4 | open |
+| D4 | Who drafts the 30-work list? | Claude drafts, you edit | Step 2 | open |
+| D5 | Contact in the Wikimedia User-Agent | Repo URL, no personal email | Step 3 | open |
+
+## Steps
+
+### 1. Scaffold (no API calls) — PR 1
+- [ ] Root `package.json`: `typescript`, `tsx`, `@anthropic-ai/sdk`, `zod`, `yaml`
+- [ ] `.gitignore`, `.env.example` (API key only in git-ignored `.env`)
+- [ ] `shared/types.ts`: `Node` and `Edge` from `MVP_SPEC.md`, shared with the frontend later
+- [ ] `pipeline/lib/llm.ts`, the only path to the model:
+  - [ ] log every call (model, tokens, estimated cost) to `pipeline/data/calls.jsonl`
+  - [ ] per-run spend cap (`MAX_RUN_USD`, default $3), stops the run when reached
+  - [ ] on-disk response cache keyed by prompt version and input: reruns are free and repeatable
+  - [ ] `effort` always set explicitly; structured outputs validated with zod
+- [ ] **You:** set a hard spending limit (about €15) on the Anthropic Console account
+
+### 2. Choose the 30 works — PR 2
+- [ ] Draft list: one neighbourhood (existential science fiction and neighbours), all four media, 6 albums, only works with a substantial Wikipedia article
+- [ ] **You:** edit and approve the list
+- [ ] `resolve.ts`: search Wikidata by title, write candidate QIDs
+- [ ] **You:** confirm each QID in `pipeline/works.yaml` (no QIDs from memory)
+
+### 3. Ingest (free) — PR 2
+- [ ] `ingest.ts`: Wikidata label, type, year, creators, `based on` / `influenced by` / `movement`
+- [ ] Wikipedia plain-text extract: lead plus plot/synopsis, themes, style, composition, gameplay, reception sections, with URL and retrieval date
+- [ ] Write `pipeline/data/00-raw/<id>.json`; print word count per work and flag thin articles
+
+### 4. Facet profiles (paid, 30 calls) — PR 3
+- [ ] `pipeline/prompts/profile.v1.md` from `AI_ARCHITECTURE.md` Step 1
+- [ ] `profile.ts` writes `01-profiles/<id>.json`
+- [ ] Dry run on 2 works, measure tokens, re-quote the full run
+- [ ] **You:** review the 2 profiles; adjust the prompt
+- [ ] Run the remaining 28; flag `low` confidence works for review
+
+### 5. Pairs and judge (paid, the main cost) — PR 4
+- [ ] `pairs.ts` writes `02-pairs.json` (per D1)
+- [ ] `pipeline/prompts/judge.v1.md`: rubric from `AI_ARCHITECTURE.md` Step 5, prefers rejecting
+- [ ] `judge.ts` writes `03-judgements/<model>/`; each result stores model, prompt version, evidence
+- [ ] Dry run on 10 pairs, re-quote
+- [ ] Full run (per D3)
+
+### 6. Filters, sheets, scoring (free) — PR 5
+- [ ] `filter.ts`: drop specificity < 3, flag proper nouns not found in profiles or source, flag near-duplicate explanations (text overlap)
+- [ ] `sheet.ts` writes `pipeline/review/m0-rating.csv`: all accepted edges plus about 20 sampled rejections; columns for true, specific and interesting, note, minutes
+- [ ] `sheet.ts` writes `pipeline/review/m0-blind.csv`: 25 random accepted edges, no model scores
+- [ ] `score.ts`: pass rate before and after filters, by medium (albums separately), by dimension, by model; median minutes per edge
+
+### 7. Rate (your time) — PR 6
+- [ ] **You:** rate every row, logging minutes
+- [ ] **You:** send the blind sheet to a friend; record their ratings
+- [ ] Commit the rated sheet: it is the regression set for later prompt changes
+
+### 8. Go/no-go — PR 6
+- [ ] Record pass rates in **Outcome** below and the decision in `IMPLEMENTATION_ROADMAP.md`
+- [ ] If 40 to 60%: round 2 with `judge.v2` (and `profile.v2` if needed), rejected edges as counter-examples, re-rate only new or changed edges
+- [ ] If under 40% after two rounds: stop and rethink with the roadmap's fallback
+
+### 9. Export for Milestone 1 (free) — PR 5
+- [ ] `export.ts` writes `m0-graph.json`: `nodes` and `edges`, stable IDs, QIDs, provenance and prompt version on each edge, only edges rated as passing
+
+## Cost log
+
+Estimates before a run, actuals from `calls.jsonl` after it. Rough first estimate: $2 to $3 per round with the D3 proposal.
+
+| Date | Run | Calls | Estimate | Actual |
+|---|---|---|---|---|
+
+## Outcome
+
+_Filled in at step 8._
+
+| Measure | Value |
+|---|---|
+| Accepted / judged | |
+| Pass rate before filters | |
+| Pass rate after filters | |
+| Album pass rate | |
+| Friend's pass rate (blind sample) | |
+| Median minutes per edge | |
+| Decision | |
