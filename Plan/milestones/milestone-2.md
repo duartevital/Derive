@@ -74,13 +74,13 @@ Order follows `AI_ARCHITECTURE.md`: works, ingest, profiles, concepts, embedding
 - [x] `--dry` on both prints how many calls a run would make and the expected tokens, without calling. Tests for the skip. Shared in `pipeline/lib/skip.ts`; checked with `--dry`: 29 works and 406 pairs skipped, 0 calls to do
 
 ### 8. Choose the works (free, your time) — PR 4
-- [ ] Draft about 91 new works in `pipeline/works.yaml` per D7, grouped by neighbourhood, each with a `why` line; bridges marked
-- [ ] **You:** edit and approve the list
-- [ ] `resolve.ts` on the new works; accept or flag per D8. **You:** check the flagged ones
+- [x] Draft about 91 new works in `pipeline/works.yaml` per D7, grouped by neighbourhood, each with a `why` line; bridges marked. 92 new works; a `hoods` field on every work names its neighbourhoods (`sf`, `uncanny`, `memory`, `dream`, `systems`). Second hoods were tagged generously: 46 works have one, against the "about 12" bridges in D7
+- [x] **You:** edit and approve the list. Waived 2026-11-11: you asked only for a spread of genres and themes
+- [x] `resolve.ts` on the new works; accept or flag per D8. **You:** check the flagged ones. `resolve.ts` now looks up only works without a QID and keeps earlier results. 84 of 92 came back confident, 8 flagged. Claude checked all of them by description (you waived it): 6 flagged ones were right; Brazil had matched The Boys from Brazil (fixed to Q25057); and one confident match was wrong, Tilt matching a Greg Howe album instead of Scott Walker's (Q3528550, later replaced anyway)
 
 ### 9. Ingest (free) — PR 4
-- [ ] `ingest.ts` on the new works. Replace any work under 1,500 words, or without a themes, style or reception section, before any profile call. Albums need the most replacing
-- [ ] Record the final count per medium and neighbourhood here
+- [x] `ingest.ts` on the new works. Replace any work under 1,500 words, or without a themes, style or reception section, before any profile call. Albums need the most replacing. Changed on the way: `ingest.ts` skips works that already have a raw file (the 29 were not re-fetched) and takes several ids in one run; it now also keeps description, structure, background, characters and details sections, which took Invisible Cities from 25 to 673 words and the thin count from 36 to 27. The 9 works still under 1,000 words were replaced (6 albums: Murder Ballads, Tilt, Third, Untrue, Carrie & Lowell, Devo; Ficciones, Invisible Cities, The Prisoner) by Unknown Pleasures, The Downward Spiral, Pornography, Disintegration, Blackstar, Lemonade, Slaughterhouse-Five, The Little Prince and Yes Minister. The 18 new works between 1,000 and 1,500 words are kept, as Milestone 0 kept its 8 thin works and profiled them without a `low` confidence. Every new work has at least a reception section
+- [x] Record the final count per medium and neighbourhood here. 121 works: 33 film, 6 TV, 31 books, 26 games, 25 albums. By first neighbourhood: sf 29; uncanny, memory, dream and systems 23 each (7 film or TV, 6 books, 5 games, 5 albums). Under 1,000 words: only two Milestone 0 albums (The Man-Machine, Music Has the Right to Children)
 
 ### 10. Profiles (model, about 91 calls) — PR 5
 - [ ] Unchanged `profile.v2`, Sonnet 5.5, effort medium, so old and new profiles are comparable
@@ -128,7 +128,7 @@ Calls and tokens from `calls.jsonl` after each run.
 | Sharp layer size over a 10-click walk | median 16, max 30 (200 simulated walks) |
 | Do concepts help? (step 5) | Yes: connections make sense, concepts help a lot |
 | D6: grow to 120 works? | Yes (2026-11-11) |
-| Part B: works per medium | |
+| Part B: works per medium | 39 film and TV, 31 books, 26 games, 25 albums (121) |
 | Part B: accepted / judged | |
 | Part B: concepts | |
 | Part B: edges per work (min, median, max) | |

@@ -1,47 +1,154 @@
-# Milestone 0 works: one neighbourhood (existential science fiction and its neighbours).
-# Drafted by Claude, reviewed by you.
+# Works in the graph. Milestone 0: one neighbourhood (existential science fiction), drafted by Claude,
+# reviewed by you. Milestone 2 part B: four more neighbourhoods, drafted by Claude.
 #
 # id:     stable, never changes once used (kebab-case title + year)
 # title:  search term for Wikidata
 # medium: film | tv | book | album | game
 # year:   disambiguation hint only; ingest takes the real year from Wikidata
 # qid:    confirmed from `npx tsx pipeline/resolve.ts` output (pipeline/data/00-resolve.json). Never from memory.
+# hoods:  neighbourhoods: sf (existential science fiction), uncanny (the uncanny and folk horror),
+#         memory (memory, nostalgia and melancholy), dream (dream logic and surrealism),
+#         systems (systems, bureaucracy and absurdity). Two hoods mark a bridge work.
 # why:    one line on why it is in the set
 
 works:
   # Film and TV (11)
-  - { id: blade-runner-1982, title: Blade Runner, medium: film, year: 1982, qid: Q184843, why: "Core: what makes a person; adapted from Dick" }
-  - { id: blade-runner-2049-2017, title: Blade Runner 2049, medium: film, year: 2017, qid: Q21500755, why: "Sequel; manufactured memory, being born vs made" }
-  - { id: 2001-a-space-odyssey-1968, title: "2001: A Space Odyssey", medium: film, year: 1968, qid: Q103474, why: "Core: evolution, machine mind, the unknowable" }
-  - { id: solaris-1972, title: Solaris, medium: film, year: 1972, qid: Q125772, why: "Tarkovsky; grief and the alien as mirror; adapted from Lem" }
-  - { id: stalker-1979, title: Stalker, medium: film, year: 1979, qid: Q200437, why: "Tarkovsky; desire and faith in the Zone; adapted from Roadside Picnic" }
-  - { id: ghost-in-the-shell-1995, title: Ghost in the Shell, medium: film, year: 1995, qid: Q1066948, why: "Cyberpunk; self in a synthetic body" }
-  - { id: arrival-2016, title: Arrival, medium: film, year: 2016, qid: Q20382729, why: "Language, time and choosing grief; adapted from Chiang" }
-  - { id: ex-machina-2014, title: Ex Machina, medium: film, year: 2014, qid: Q16635326, why: "Testing for a mind; creator and created" }
-  - { id: eternal-sunshine-of-the-spotless-mind-2004, title: Eternal Sunshine of the Spotless Mind, medium: film, year: 2004, qid: Q208269, why: "Bridge to memory and melancholy" }
-  - { id: neon-genesis-evangelion-1995, title: Neon Genesis Evangelion, medium: tv, year: 1995, qid: Q662, why: "Existential dread and self-worth inside mecha sci-fi" }
-  - { id: severance-2022, title: Severance, medium: tv, year: 2022, qid: Q101096725, why: "Split selves; bridge to bureaucracy and absurdity" }
+  - { id: blade-runner-1982, title: Blade Runner, medium: film, year: 1982, hoods: [sf], qid: Q184843, why: "Core: what makes a person; adapted from Dick" }
+  - { id: blade-runner-2049-2017, title: Blade Runner 2049, medium: film, year: 2017, hoods: [sf], qid: Q21500755, why: "Sequel; manufactured memory, being born vs made" }
+  - { id: 2001-a-space-odyssey-1968, title: "2001: A Space Odyssey", medium: film, year: 1968, hoods: [sf], qid: Q103474, why: "Core: evolution, machine mind, the unknowable" }
+  - { id: solaris-1972, title: Solaris, medium: film, year: 1972, hoods: [sf], qid: Q125772, why: "Tarkovsky; grief and the alien as mirror; adapted from Lem" }
+  - { id: stalker-1979, title: Stalker, medium: film, year: 1979, hoods: [sf], qid: Q200437, why: "Tarkovsky; desire and faith in the Zone; adapted from Roadside Picnic" }
+  - { id: ghost-in-the-shell-1995, title: Ghost in the Shell, medium: film, year: 1995, hoods: [sf], qid: Q1066948, why: "Cyberpunk; self in a synthetic body" }
+  - { id: arrival-2016, title: Arrival, medium: film, year: 2016, hoods: [sf], qid: Q20382729, why: "Language, time and choosing grief; adapted from Chiang" }
+  - { id: ex-machina-2014, title: Ex Machina, medium: film, year: 2014, hoods: [sf], qid: Q16635326, why: "Testing for a mind; creator and created" }
+  - { id: eternal-sunshine-of-the-spotless-mind-2004, title: Eternal Sunshine of the Spotless Mind, medium: film, year: 2004, hoods: [sf, memory], qid: Q208269, why: "Bridge to memory and melancholy" }
+  - { id: neon-genesis-evangelion-1995, title: Neon Genesis Evangelion, medium: tv, year: 1995, hoods: [sf], qid: Q662, why: "Existential dread and self-worth inside mecha sci-fi" }
+  - { id: severance-2022, title: Severance, medium: tv, year: 2022, hoods: [sf, systems], qid: Q101096725, why: "Split selves; bridge to bureaucracy and absurdity" }
 
   # Books (7)
-  - { id: do-androids-dream-of-electric-sheep-1968, title: Do Androids Dream of Electric Sheep?, medium: book, year: 1968, qid: Q605249, why: "Source of Blade Runner; empathy as the human test" }
-  - { id: solaris-1961, title: Solaris, medium: book, year: 1961, qid: Q261281, why: "Lem; limits of understanding; source of the film" }
-  - { id: roadside-picnic-1972, title: Roadside Picnic, medium: book, year: 1972, qid: Q848517, why: "Strugatskys; source of Stalker" }
-  - { id: neuromancer-1984, title: Neuromancer, medium: book, year: 1984, qid: Q662029, why: "Cyberpunk origin; disembodied minds" }
-  - { id: never-let-me-go-2005, title: Never Let Me Go, medium: book, year: 2005, qid: Q951587, why: "Quiet acceptance of a made, short life" }
-  - { id: story-of-your-life-1998, title: Story of Your Life, medium: book, year: 1998, qid: Q7620415, why: "Chiang novella; source of Arrival" }
-  - { id: frankenstein-1818, title: Frankenstein, medium: book, year: 1818, qid: Q150827, why: "Distant-era anchor: creator abandons creation" }
+  - { id: do-androids-dream-of-electric-sheep-1968, title: Do Androids Dream of Electric Sheep?, medium: book, year: 1968, hoods: [sf], qid: Q605249, why: "Source of Blade Runner; empathy as the human test" }
+  - { id: solaris-1961, title: Solaris, medium: book, year: 1961, hoods: [sf], qid: Q261281, why: "Lem; limits of understanding; source of the film" }
+  - { id: roadside-picnic-1972, title: Roadside Picnic, medium: book, year: 1972, hoods: [sf], qid: Q848517, why: "Strugatskys; source of Stalker" }
+  - { id: neuromancer-1984, title: Neuromancer, medium: book, year: 1984, hoods: [sf], qid: Q662029, why: "Cyberpunk origin; disembodied minds" }
+  - { id: never-let-me-go-2005, title: Never Let Me Go, medium: book, year: 2005, hoods: [sf], qid: Q951587, why: "Quiet acceptance of a made, short life" }
+  - { id: story-of-your-life-1998, title: Story of Your Life, medium: book, year: 1998, hoods: [sf], qid: Q7620415, why: "Chiang novella; source of Arrival" }
+  - { id: frankenstein-1818, title: Frankenstein, medium: book, year: 1818, hoods: [sf], qid: Q150827, why: "Distant-era anchor: creator abandons creation" }
 
   # Games (6)
-  - { id: soma-2015, title: SOMA, medium: game, year: 2015, qid: Q15121353, why: "Consciousness copying and continuity of self" }
-  - { id: nier-automata-2017, title: "NieR: Automata", medium: game, year: 2017, qid: Q21078985, why: "Androids searching for meaning; nihilism" }
-  - { id: the-talos-principle-2014, title: The Talos Principle, medium: game, year: 2014, qid: Q18620506, why: "Puzzle game as an argument about personhood" }
-  - { id: outer-wilds-2019, title: Outer Wilds, medium: game, year: 2019, qid: Q19631660, why: "Curiosity, cosmic time loop, accepting an ending" }
-  - { id: deus-ex-2000, title: Deus Ex, medium: game, year: 2000, qid: Q644793, why: "Cyberpunk; augmentation and control" }
-  - { id: the-stanley-parable-2013, title: The Stanley Parable, medium: game, year: 2013, qid: Q7766240, why: "Free will as illusion; bridge to absurdity" }
+  - { id: soma-2015, title: SOMA, medium: game, year: 2015, hoods: [sf], qid: Q15121353, why: "Consciousness copying and continuity of self" }
+  - { id: nier-automata-2017, title: "NieR: Automata", medium: game, year: 2017, hoods: [sf], qid: Q21078985, why: "Androids searching for meaning; nihilism" }
+  - { id: the-talos-principle-2014, title: The Talos Principle, medium: game, year: 2014, hoods: [sf], qid: Q18620506, why: "Puzzle game as an argument about personhood" }
+  - { id: outer-wilds-2019, title: Outer Wilds, medium: game, year: 2019, hoods: [sf], qid: Q19631660, why: "Curiosity, cosmic time loop, accepting an ending" }
+  - { id: deus-ex-2000, title: Deus Ex, medium: game, year: 2000, hoods: [sf], qid: Q644793, why: "Cyberpunk; augmentation and control" }
+  - { id: the-stanley-parable-2013, title: The Stanley Parable, medium: game, year: 2013, hoods: [sf, systems], qid: Q7766240, why: "Free will as illusion; bridge to absurdity" }
 
   # Albums (5)
-  - { id: ok-computer-1997, title: OK Computer, medium: album, year: 1997, qid: Q202996, why: "Alienation in a technological world" }
-  - { id: the-man-machine-1978, title: The Man-Machine, medium: album, year: 1978, qid: Q535525, why: "Kraftwerk; human as machine, rendered cold" }
-  - { id: low-1977, title: Low, medium: album, year: 1977, qid: Q837214, why: "Bowie; withdrawal and estrangement in ambient form" }
-  - { id: the-archandroid-2010, title: The ArchAndroid, medium: album, year: 2010, qid: Q1933237, why: "Android messiah concept album; Metropolis lineage" }
-  - { id: music-has-the-right-to-children-1998, title: Music Has the Right to Children, medium: album, year: 1998, qid: Q224539, why: "Boards of Canada; bridge to nostalgia and memory" }
+  - { id: ok-computer-1997, title: OK Computer, medium: album, year: 1997, hoods: [sf], qid: Q202996, why: "Alienation in a technological world" }
+  - { id: the-man-machine-1978, title: The Man-Machine, medium: album, year: 1978, hoods: [sf], qid: Q535525, why: "Kraftwerk; human as machine, rendered cold" }
+  - { id: low-1977, title: Low, medium: album, year: 1977, hoods: [sf], qid: Q837214, why: "Bowie; withdrawal and estrangement in ambient form" }
+  - { id: the-archandroid-2010, title: The ArchAndroid, medium: album, year: 2010, hoods: [sf], qid: Q1933237, why: "Android messiah concept album; Metropolis lineage" }
+  - { id: music-has-the-right-to-children-1998, title: Music Has the Right to Children, medium: album, year: 1998, hoods: [sf, memory], qid: Q224539, why: "Boards of Canada; bridge to nostalgia and memory" }
+
+  # ── Milestone 2 part B: four new neighbourhoods (drafted by Claude; you waived approval, 2026-11-11) ──
+
+  # The uncanny and folk horror (23)
+  - { id: the-wicker-man-1973, title: The Wicker Man, medium: film, year: 1973, hoods: [uncanny], qid: Q1140649, why: "Folk horror origin; a community's ritual logic closing around an outsider" }
+  - { id: midsommar-2019, title: Midsommar, medium: film, year: 2019, hoods: [uncanny], qid: Q55907451, why: "Daylight folk horror; grief absorbed by a commune" }
+  - { id: the-witch-2015, title: The Witch, medium: film, year: 2015, hoods: [uncanny], qid: Q19057481, why: "Puritan family undone by faith, isolation and the forest" }
+  - { id: hereditary-2018, title: Hereditary, medium: film, year: 2018, hoods: [uncanny, memory], qid: Q47524071, why: "Inherited grief and a family's fate decided before birth" }
+  - { id: the-shining-1980, title: The Shining, medium: film, year: 1980, hoods: [uncanny], qid: Q186341, why: "A hotel's past repeating through a man's unravelling" }
+  - { id: picnic-at-hanging-rock-1975, title: Picnic at Hanging Rock, medium: film, year: 1975, hoods: [uncanny, dream], qid: Q1421747, why: "Unexplained vanishing; landscape as a dreamlike, indifferent power" }
+  - { id: the-babadook-2014, title: The Babadook, medium: film, year: 2014, hoods: [uncanny], qid: Q16011764, why: "Grief given a monstrous shape that must be lived with" }
+  - { id: the-haunting-of-hill-house-1959, title: The Haunting of Hill House, medium: book, year: 1959, hoods: [uncanny], qid: Q3819311, why: "A house that wants a lonely woman to belong to it" }
+  - { id: the-turn-of-the-screw-1898, title: The Turn of the Screw, medium: book, year: 1898, hoods: [uncanny], qid: Q625923, why: "Ghosts or a narrator's mind; ambiguity as the horror" }
+  - { id: we-have-always-lived-in-the-castle-1962, title: We Have Always Lived in the Castle, medium: book, year: 1962, hoods: [uncanny], qid: Q3603302, why: "Two sisters, a village's hatred and a shut-in fairy tale" }
+  - { id: dracula-1897, title: Dracula, medium: book, year: 1897, hoods: [uncanny], qid: Q41542, why: "Distant-era anchor: the foreign, the erotic and contagion" }
+  - { id: house-of-leaves-2000, title: House of Leaves, medium: book, year: 2000, hoods: [uncanny, dream], qid: Q521688, why: "A house bigger inside than out; a text that folds in on itself" }
+  - { id: annihilation-2014, title: Annihilation, medium: book, year: 2014, hoods: [uncanny, sf], qid: Q16961640, why: "Bridge to science fiction: a zone that rewrites the self" }
+  - { id: silent-hill-2-2001, title: Silent Hill 2, medium: game, year: 2001, hoods: [uncanny, memory], qid: Q752835, why: "A town shaped by one man's guilt and denial" }
+  - { id: bloodborne-2015, title: Bloodborne, medium: game, year: 2015, hoods: [uncanny], qid: Q17154554, why: "Gothic city, forbidden insight and cosmic horror" }
+  - { id: amnesia-the-dark-descent-2010, title: "Amnesia: The Dark Descent", medium: game, year: 2010, hoods: [uncanny, memory], qid: Q22986, why: "A man who erased his memory to escape what he did" }
+  - { id: inscryption-2021, title: Inscryption, medium: game, year: 2021, hoods: [uncanny, systems], qid: Q109051201, why: "A card game haunted by its own code and makers" }
+  - { id: alan-wake-2010, title: Alan Wake, medium: game, year: 2010, hoods: [uncanny, dream], qid: Q575505, why: "A writer trapped inside a story he cannot remember writing" }
+  - { id: hounds-of-love-1985, title: Hounds of Love, medium: album, year: 1985, hoods: [uncanny, dream], qid: Q1055992, why: "Kate Bush; The Ninth Wave as a drowning dream and folk rite" }
+  - { id: black-sabbath-1970, title: Black Sabbath, medium: album, year: 1970, hoods: [uncanny], qid: Q328482, why: "The occult rendered as sound; doom's origin" }
+
+  # Memory, nostalgia and melancholy (23)
+  - { id: in-the-mood-for-love-2000, title: In the Mood for Love, medium: film, year: 2000, hoods: [memory], qid: Q1056853, why: "Restraint and a love that exists only as memory" }
+  - { id: vertigo-1958, title: Vertigo, medium: film, year: 1958, hoods: [memory, uncanny], qid: Q202548, why: "Obsession with remaking a lost woman" }
+  - { id: hiroshima-mon-amour-1959, title: Hiroshima mon amour, medium: film, year: 1959, hoods: [memory], qid: Q283036, why: "Personal and collective memory, forgetting as betrayal" }
+  - { id: aftersun-2022, title: Aftersun, medium: film, year: 2022, hoods: [memory], qid: Q111668106, why: "A daughter rebuilding her father from holiday footage" }
+  - { id: memento-2000, title: Memento, medium: film, year: 2000, hoods: [memory, sf], qid: Q190525, why: "A self built from notes; told backwards" }
+  - { id: mirror-1975, title: Mirror, medium: film, year: 1975, hoods: [memory, dream], qid: Q838149, why: "Tarkovsky; childhood, history and dream braided together" }
+  - { id: the-leftovers-2014, title: The Leftovers, medium: tv, year: 2014, hoods: [memory, uncanny], qid: Q16468818, why: "Grief after an unexplained vanishing of 2% of the world" }
+  - { id: the-remains-of-the-day-1989, title: The Remains of the Day, medium: book, year: 1989, hoods: [memory], qid: Q829934, why: "A servant discovering too late what his duty cost" }
+  - { id: in-search-of-lost-time-1913, title: In Search of Lost Time, medium: book, year: 1913, hoods: [memory], qid: Q464928, why: "Involuntary memory as the way back to a self" }
+  - { id: austerlitz-2001, title: Austerlitz, medium: book, year: 2001, hoods: [memory], qid: Q473389, why: "Sebald; a buried childhood recovered through places and photographs" }
+  - { id: rebecca-1938, title: Rebecca, medium: book, year: 1938, hoods: [memory, uncanny], qid: Q1334940, why: "A dead wife's memory haunting a house and a marriage" }
+  - { id: mrs-dalloway-1925, title: Mrs Dalloway, medium: book, year: 1925, hoods: [memory], qid: Q752584, why: "One day carrying a whole past; war trauma beside a party" }
+  - { id: the-great-gatsby-1925, title: The Great Gatsby, medium: book, year: 1925, hoods: [memory], qid: Q214371, why: "Trying to repeat the past; a self invented for one person" }
+  - { id: what-remains-of-edith-finch-2017, title: What Remains of Edith Finch, medium: game, year: 2017, hoods: [memory, uncanny], qid: Q28451186, why: "A family's deaths told as remembered vignettes" }
+  - { id: gone-home-2013, title: Gone Home, medium: game, year: 2013, hoods: [memory], qid: Q5581572, why: "A family's story read from an empty house" }
+  - { id: to-the-moon-2011, title: To the Moon, medium: game, year: 2011, hoods: [memory, sf], qid: Q1711379, why: "Rewriting a dying man's memories to grant a wish" }
+  - { id: firewatch-2016, title: Firewatch, medium: game, year: 2016, hoods: [memory], qid: Q19627426, why: "Running from grief into solitude and a voice on the radio" }
+  - { id: life-is-strange-2015, title: Life Is Strange, medium: game, year: 2015, hoods: [memory], qid: Q18536861, why: "Rewinding time and the cost of undoing choices" }
+  - { id: spirit-of-eden-1988, title: Spirit of Eden, medium: album, year: 1988, hoods: [memory], qid: Q1696613, why: "Talk Talk; silence and restraint as feeling" }
+  - { id: everywhere-at-the-end-of-time-2016, title: Everywhere at the End of Time, medium: album, year: 2016, hoods: [memory, uncanny], qid: Q104771220, why: "The Caretaker; dementia rendered as decaying recordings" }
+  - { id: the-disintegration-loops-2002, title: The Disintegration Loops, medium: album, year: 2002, hoods: [memory], qid: Q1758873, why: "Basinski; tape loops decaying as they play" }
+
+  # Dream logic and surrealism (23)
+  - { id: mulholland-drive-2001, title: Mulholland Drive, medium: film, year: 2001, hoods: [dream], qid: Q272608, why: "A dream of success turning on its dreamer" }
+  - { id: twin-peaks-1990, title: Twin Peaks, medium: tv, year: 1990, hoods: [dream, uncanny], qid: Q2085, why: "A small town's surface and the dream world under it" }
+  - { id: spirited-away-2001, title: Spirited Away, medium: film, year: 2001, hoods: [dream], qid: Q155653, why: "A child working to keep her name in a spirit world" }
+  - { id: 8-and-a-half-1963, title: "8½", medium: film, year: 1963, hoods: [dream], qid: Q12018, why: "A blocked director's memories and fantasies taking over" }
+  - { id: paprika-2006, title: Paprika, medium: film, year: 2006, hoods: [dream, sf], qid: Q578595, why: "Bridge to science fiction: a device that lets dreams leak into waking" }
+  - { id: being-john-malkovich-1999, title: Being John Malkovich, medium: film, year: 1999, hoods: [dream, systems], qid: Q649165, why: "A portal into another's head, run as an office business" }
+  - { id: eraserhead-1977, title: Eraserhead, medium: film, year: 1977, hoods: [dream, uncanny], qid: Q11618, why: "Industrial nightmare of fatherhood" }
+  - { id: alices-adventures-in-wonderland-1865, title: "Alice's Adventures in Wonderland", medium: book, year: 1865, hoods: [dream, systems], qid: Q92640, why: "Nonsense logic and rules that change as you follow them" }
+  - { id: kafka-on-the-shore-2002, title: Kafka on the Shore, medium: book, year: 2002, hoods: [dream], qid: Q579744, why: "Murakami; two journeys bound by dream and prophecy" }
+  - { id: one-hundred-years-of-solitude-1967, title: One Hundred Years of Solitude, medium: book, year: 1967, hoods: [dream, memory], qid: Q178869, why: "A family's history repeating in a town where the miraculous is ordinary" }
+  - { id: the-master-and-margarita-1967, title: The Master and Margarita, medium: book, year: 1967, hoods: [dream, systems], qid: Q188538, why: "The devil visits Soviet Moscow's bureaucracy" }
+  - { id: kentucky-route-zero-2013, title: Kentucky Route Zero, medium: game, year: 2013, hoods: [dream, systems], qid: Q6392377, why: "Magical realist road trip through debt and decline" }
+  - { id: psychonauts-2005, title: Psychonauts, medium: game, year: 2005, hoods: [dream], qid: Q1277009, why: "Levels built from other people's minds and fears" }
+  - { id: the-legend-of-zelda-links-awakening-1993, title: "The Legend of Zelda: Link's Awakening", medium: game, year: 1993, hoods: [dream], qid: Q1060323, why: "An island that is someone's dream, and waking ends it" }
+  - { id: myst-1993, title: Myst, medium: game, year: 1993, hoods: [dream], qid: Q6497116, why: "Worlds written into books; an empty, silent island" }
+  - { id: yume-nikki-2004, title: Yume Nikki, medium: game, year: 2004, hoods: [dream, uncanny], qid: Q2529856, why: "A shut-in exploring her own dreams with no explanation" }
+  - { id: the-piper-at-the-gates-of-dawn-1967, title: The Piper at the Gates of Dawn, medium: album, year: 1967, hoods: [dream], qid: Q202714, why: "Pink Floyd; childlike whimsy and cosmic drift" }
+  - { id: trout-mask-replica-1969, title: Trout Mask Replica, medium: album, year: 1969, hoods: [dream], qid: Q194790, why: "Captain Beefheart; deliberate disorder as composition" }
+  - { id: loveless-1991, title: Loveless, medium: album, year: 1991, hoods: [dream, memory], qid: Q174163, why: "My Bloody Valentine; blurred, dissolving sound" }
+  - { id: in-the-aeroplane-over-the-sea-1998, title: In the Aeroplane Over the Sea, medium: album, year: 1998, hoods: [dream, memory], qid: Q1660782, why: "Neutral Milk Hotel; surreal grief around Anne Frank" }
+  - { id: kid-a-2000, title: Kid A, medium: album, year: 2000, hoods: [dream, sf], qid: Q220726, why: "Radiohead; alienation as cold, beautiful texture" }
+
+  # Systems, bureaucracy and absurdity (23)
+  - { id: brazil-1985, title: Brazil, medium: film, year: 1985, hoods: [systems, dream], qid: Q25057, why: "A clerk escaping a paperwork dystopia into dreams" }
+  - { id: playtime-1967, title: Playtime, medium: film, year: 1967, hoods: [systems], qid: Q1454574, why: "Tati; people lost in a glass-and-steel city" }
+  - { id: dr-strangelove-1964, title: Dr. Strangelove, medium: film, year: 1964, hoods: [systems], qid: Q105702, why: "Procedure leading calmly to the end of the world" }
+  - { id: the-truman-show-1998, title: The Truman Show, medium: film, year: 1998, hoods: [systems, sf], qid: Q214801, why: "A life that is a broadcast; escaping a made world" }
+  - { id: parasite-2019, title: Parasite, medium: film, year: 2019, hoods: [systems], qid: Q61448040, why: "Class as architecture: a house with a basement no one knew about" }
+  - { id: the-wire-2002, title: The Wire, medium: tv, year: 2002, hoods: [systems], qid: Q478360, why: "Institutions that grind everyone inside them" }
+  - { id: the-trial-1925, title: The Trial, medium: book, year: 1925, hoods: [systems, dream], qid: Q36097, why: "Kafka; accused by a court that never names the charge" }
+  - { id: catch-22-1961, title: Catch-22, medium: book, year: 1961, hoods: [systems], qid: Q278208, why: "Military logic that traps you whichever way you turn" }
+  - { id: nineteen-eighty-four-1949, title: Nineteen Eighty-Four, medium: book, year: 1949, hoods: [systems, memory], qid: Q208460, why: "A state that rewrites the past and owns memory" }
+  - { id: the-metamorphosis-1915, title: The Metamorphosis, medium: book, year: 1915, hoods: [systems, dream], qid: Q184222, why: "A salesman turned insect, still worried about work" }
+  - { id: bartleby-the-scrivener-1853, title: "Bartleby, the Scrivener", medium: book, year: 1853, hoods: [systems], qid: Q780407, why: "Distant-era anchor: an office clerk who would prefer not to" }
+  - { id: white-noise-1985, title: White Noise, medium: book, year: 1985, hoods: [systems], qid: Q2623505, why: "Consumer life, media and fear of death" }
+  - { id: papers-please-2013, title: "Papers, Please", medium: game, year: 2013, hoods: [systems], qid: Q14565978, why: "A border clerk choosing between rules and people" }
+  - { id: disco-elysium-2019, title: Disco Elysium, medium: game, year: 2019, hoods: [systems, memory], qid: Q71693825, why: "An amnesiac detective in a city wrecked by failed politics" }
+  - { id: portal-2007, title: Portal, medium: game, year: 2007, hoods: [systems, sf], qid: Q274897, why: "A test subject and a cheerfully lying corporate AI" }
+  - { id: control-2019, title: Control, medium: game, year: 2019, hoods: [systems, uncanny], qid: Q54935655, why: "A government bureau for the paranormal; the New Weird as office" }
+  - { id: frostpunk-2018, title: Frostpunk, medium: game, year: 2018, hoods: [systems], qid: Q50356175, why: "Running a city where survival needs ever harsher laws" }
+  - { id: remain-in-light-1980, title: Remain in Light, medium: album, year: 1980, hoods: [systems], qid: Q843416, why: "Talking Heads; a man losing himself in modern life" }
+  - { id: animals-1977, title: Animals, medium: album, year: 1977, hoods: [systems], qid: Q206216, why: "Pink Floyd; society as dogs, pigs and sheep" }
+  - { id: year-zero-2007, title: Year Zero, medium: album, year: 2007, hoods: [systems, sf], qid: Q681439, why: "Nine Inch Nails; a surveillance state concept album" }
+  - { id: to-pimp-a-butterfly-2015, title: To Pimp a Butterfly, medium: album, year: 2015, hoods: [systems], qid: Q19602856, why: "Kendrick Lamar; fame, race and the systems around them" }
+
+  # Replacements for works whose article gave under 1,000 words (step 9)
+  - { id: unknown-pleasures-1979, title: Unknown Pleasures, medium: album, year: 1979, hoods: [uncanny], qid: Q735573, why: "Joy Division; alienation and dread in cold, spacious sound" }
+  - { id: the-downward-spiral-1994, title: The Downward Spiral, medium: album, year: 1994, hoods: [uncanny, systems], qid: Q784933, why: "Nine Inch Nails; a self destroyed step by step" }
+  - { id: pornography-1982, title: Pornography, medium: album, year: 1982, hoods: [uncanny], qid: Q904080, why: "The Cure; claustrophobic despair" }
+  - { id: disintegration-1989, title: Disintegration, medium: album, year: 1989, hoods: [memory], qid: Q939505, why: "The Cure; ageing, loss and lush melancholy" }
+  - { id: blackstar-2016, title: Blackstar, medium: album, year: 2016, hoods: [memory, uncanny], qid: Q21450442, why: "Bowie; a farewell written facing death" }
+  - { id: lemonade-2016, title: Lemonade, medium: album, year: 2016, hoods: [systems, memory], qid: Q23905116, why: "Beyoncé; betrayal, inheritance and Black womanhood" }
+  - { id: slaughterhouse-five-1969, title: Slaughterhouse-Five, medium: book, year: 1969, hoods: [dream, memory], qid: Q265954, why: "Unstuck in time; war memory told as absurd fate" }
+  - { id: the-little-prince-1943, title: The Little Prince, medium: book, year: 1943, hoods: [dream], qid: Q25338, why: "A fable of tiny planets and what adults forget" }
+  - { id: yes-minister-1980, title: Yes Minister, medium: tv, year: 1980, hoods: [systems], qid: Q732383, why: "A minister managed by his own civil service" }

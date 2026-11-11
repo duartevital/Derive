@@ -1,10 +1,12 @@
 // Step 2: find candidate Wikidata QIDs for each work in works.yaml. Free: Wikidata only, no model calls.
-// Writes pipeline/data/00-resolve.json and prints a table. It never edits works.yaml:
-// you confirm each QID by hand. Rerunning overwrites 00-resolve.json, including manual edits.
+// Writes pipeline/data/00-resolve.json and prints a table. It never edits works.yaml.
+// Only works without a QID are looked up; results for other works already in 00-resolve.json are kept.
+// A QID is accepted when the top candidate is confident (OK): right medium, year and an English Wikipedia
+// article, and no other candidate matches as well (milestone-2.md D8). CHECK rows need a closer look.
 //
 //   npx tsx pipeline/resolve.ts
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadWorks, type Work } from "./lib/works.ts";
@@ -104,8 +106,9 @@ async function candidatesFor(work: Work, fallback = false): Promise<Candidate[]>
 }
 
 async function main() {
-  const works = loadWorks();
-  const results = [];
+  const works = loadWorks().filter((w) => !w.qid);
+  const kept = existsSync(OUT_FILE) ? JSON.parse(readFileSync(OUT_FILE, "utf8")).results.filter((r: any) => !works.some((w) => w.id === r.id)) : [];
+  const results: any[] = [];
   for (const work of works) {
     // Confident only when the top candidate matches medium, year and has an article, and is the only one that does.
     const isConfident = (cs: Candidate[]) => cs[0]?.score === 5 && cs[1]?.score !== 5;
@@ -125,9 +128,9 @@ async function main() {
   }
 
   mkdirSync(dirname(OUT_FILE), { recursive: true });
-  writeFileSync(OUT_FILE, JSON.stringify({ retrieved: new Date().toISOString(), results }, null, 2));
-  const check = results.filter((r) => !r.current_qid && !r.confident).length;
-  console.log(`\nWrote ${OUT_FILE}. ${check} work(s) need a closer look (CHECK).`);
+  writeFileSync(OUT_FILE, JSON.stringify({ retrieved: new Date().toISOString(), results: [...kept, ...results] }, null, 2));
+  const check = results.filter((r) => !r.confident).length;
+  console.log(`\nLooked up ${works.length} work(s) without a QID; wrote ${OUT_FILE}. ${check} need a closer look (CHECK).`);
 }
 
 if (import.meta.main) await main();
