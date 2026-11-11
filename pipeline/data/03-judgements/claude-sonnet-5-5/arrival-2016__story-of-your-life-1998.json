@@ -1,0 +1,22 @@
+{
+  "pair": "arrival-2016__story-of-your-life-1998",
+  "a": "arrival-2016",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas (language rewiring time, choosing a foreseen loss) all come straight from the film being an adaptation of the story, so no idea beyond the documented link remains.",
+    "evidence_a": "Protagonist embraces her daughter's foreseen death after learning the alien script",
+    "evidence_b": "Narrator addresses a daughter before conception, accepting the grief to come",
+    "specificity": 4,
+    "surprise": 1,
+    "critic_objection": "The overlap is real and specific, but it is the adaptation relationship itself, so drawing the line tells the reader nothing new."
+  }
+}

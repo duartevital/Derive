@@ -1,0 +1,22 @@
+{
+  "pair": "story-of-your-life-1998__the-stanley-parable-2013",
+  "a": "story-of-your-life-1998",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both ask whether choosing means anything when the outcome is already written. One narrator answers by knowingly living out the daughter's foreseen life; the other's defiance only reaches another pre-written branch.",
+    "evidence_a": "Narrator foresees her daughter's death yet chooses to have her anyway",
+    "evidence_b": "Pair of doors where every defiant branch was scripted in advance",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Fate versus free will is a common question, and the tones differ so much (elegiac acceptance versus comic subversion) that the link may be only thematic."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-1982__story-of-your-life-1998",
+  "a": "blade-runner-1982",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are elegiac about a foreshortened life, but Blade Runner's neon-noir paranoia and its questions about empathy and implanted memory differ from the book's calm, lucid acceptance of foreknown loss, so the overlap stays at general melancholy about mortality.",
+    "evidence_a": "Roy Batty's dying speech and mercy toward Deckard",
+    "evidence_b": "Narrator choosing to have a daughter she knows will die young",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many science fiction works pair mortality with elegy, and here one life is imposed by design while the other is chosen with foresight, so the parallel is loose."
+  }
+}

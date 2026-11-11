@@ -1,0 +1,22 @@
+{
+  "pair": "ghost-in-the-shell-1995__story-of-your-life-1998",
+  "a": "ghost-in-the-shell-1995",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both end with a protagonist changed by a non-human intelligence and calmly accepting it, but that is a generic first-contact or posthuman arc, and the specifics (merging minds versus a language that rewires time perception) don't meet on one idea.",
+    "evidence_a": "Protagonist merges with the Puppet Master and looks over the city",
+    "evidence_b": "Learning Heptapod writing makes the narrator perceive past and future at once",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story where contact with an alien or artificial mind transforms the protagonist would fit this line equally well."
+  }
+}

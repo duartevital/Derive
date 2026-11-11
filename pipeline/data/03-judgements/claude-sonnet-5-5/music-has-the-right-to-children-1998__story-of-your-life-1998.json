@@ -1,0 +1,22 @@
+{
+  "pair": "music-has-the-right-to-children-1998__story-of-your-life-1998",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a gentle melancholy about childhood and time, but one is degraded, unreliable memory of the past and the other is lucid foreknowledge of a child's future, so the shared feeling is generic rather than a specific shared idea.",
+    "evidence_a": "looped, warped child's voice fragments as decaying memory",
+    "evidence_b": "narrator addressing a daughter before conception, knowing her early death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wistful melancholy about a child and time's passage fits many works, and the album's unreliable past and the novella's certain future work in opposite ways."
+  }
+}

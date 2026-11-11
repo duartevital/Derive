@@ -1,0 +1,22 @@
+{
+  "pair": "neuromancer-1984__outer-wilds-2019",
+  "a": "neuromancer-1984",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Preserved minds are shown as stalled rather than alive: a simulated lover on a gray beach that the hero must refuse to stay with, and an uploaded people's frozen, hostile virtual homeland that leaves a prisoner shut out.",
+    "evidence_a": "Gray beach simulation of the murdered lover that tempts him to stay, and the ROM construct",
+    "evidence_b": "Uploaded people's frozen, hostile virtual homeland and the shut-out prisoner",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "In Outer Wilds the uploading strand is a side addition, and in Neuromancer the simulation is more a personal temptation than a verdict on whether preserved minds count as life, so the match is looser than it reads."
+  }
+}

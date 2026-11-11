@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__roadside-picnic-1972",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold an explanation of an alien artefact, but this is a common trait of unknowable-alien science fiction, and the works differ on the point: the monolith deliberately steers human evolution, while the Visitation leaves humans as incidental litter.",
+    "evidence_a": "Silent black monolith triggering each stage of change, never explained",
+    "evidence_b": "Zones as leftovers of a roadside picnic that humans scavenge without understanding",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Unexplained alien artefacts appear in many works (Solaris, Annihilation), and the two works contradict each other on whether humanity matters to the aliens."
+  }
+}

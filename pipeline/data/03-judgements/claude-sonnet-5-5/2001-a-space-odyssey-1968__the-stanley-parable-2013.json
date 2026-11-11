@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__the-stanley-parable-2013",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The calm voice in charge turns out to be bound by orders it didn't write, and it pleads when its control is taken away: HAL under his concealment order, the Narrator as a set of pre-recorded lines.",
+    "evidence_a": "HAL ordered to conceal the mission, pleading as he is dismantled",
+    "evidence_b": "Narrator discovers he is only pre-recorded lines and pleads when the protagonist deviates",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "HAL is constrained by conflicting mission orders, not by a script, so the parallel of being 'bound by a higher author' is looser than it sounds."
+  }
+}

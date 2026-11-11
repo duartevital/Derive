@@ -1,6 +1,6 @@
 # Milestone 0: Edge quality spike
 
-_Last updated: 2026-11-11. Status: **in progress** (steps 1 to 4 done)_
+_Last updated: 2026-11-11. Status: **in progress** (steps 1 to 5 done)_
 
 Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -10,11 +10,9 @@ Decide before the step that needs it. Mark each one decided, with the date and t
 
 | # | Question | Proposal | Needed by | Status |
 |---|---|---|---|---|
-| 2026-11-11 | Profile dry run, `profile.v1`, Haiku and Sonnet × 2 works | 4 | 42.6k | 11.5k |
-| 2026-11-11 | Profiles, `profile.v2`, Sonnet × 29 works | 29 | 327k | 51k |
 | D1 | Judge all pairs (406 with 29 works), or only embedding candidates? | All pairs. Cheap at 30 works, no embedding model in M0, and the result is a fully judged set for tuning candidate selection in M2. Trade-off: no "distant picks" tested; the judge picks the dimension itself instead of receiving the triggering facet | Step 5 | decided 2026-11-10: all pairs |
 | D2 | Concepts and `embodies` edges in M0, or in M2? | Defer to M2. M0 tests edge quality only | Step 9 | decided 2026-11-10: defer to M2 |
-| D3 | Models | Profiles: Sonnet 5.5. Judge: Haiku 5.5 on all pairs, plus Sonnet 5.5 on the same 100 random pairs for comparison | Step 4 | profiles decided 2026-11-11: Sonnet 5.5, effort medium. In the dry run Haiku mixed reception into profiles ("critics dispute"), wrote generic moods and misused `unsupported`; Sonnet was specific and honest about general-knowledge claims, at about 10× Haiku's usage per call. Judge model still open: decide at the step 5 dry run |
+| D3 | Models | Profiles: Sonnet 5.5. Judge: Haiku 5.5 on all pairs, plus Sonnet 5.5 on the same 100 random pairs for comparison | Step 4 | decided 2026-11-11: Sonnet 5.5 for profiles and judge, effort medium. In the dry run Haiku mixed reception into profiles ("critics dispute"), wrote generic moods and misused `unsupported`; Sonnet was specific and honest about general-knowledge claims, at about 10× Haiku's usage per call. Haiku dropped for the judge too: it would likely be redone with Sonnet. Each judge call is a fresh context that sees only finished profiles |
 | D4 | Who drafts the 30-work list? | Claude drafts, you edit | Step 2 | decided 2026-11-10: as proposed |
 | D5 | Contact in the Wikimedia User-Agent | Repo URL, no personal email | Step 3 | decided 2026-11-10: as proposed |
 
@@ -50,11 +48,13 @@ Decide before the step that needs it. Mark each one decided, with the date and t
 - [x] Run the remaining 27; flag `low` confidence works for review. All 29 run with `profile.v2` (the 2 dry-run works again): 22 high, 7 medium, 0 low. `profile.ts` unwraps prose fields the model JSON-encodes inside the string, which the prompt rule did not stop. Medium still named in 4 profiles (Stalker, Severance, Low, The ArchAndroid); left as is
 
 ### 5. Pairs and judge (model, 406 calls, the main usage) — PR 4
-- [ ] `pairs.ts` writes `02-pairs.json` (per D1)
-- [ ] `pipeline/prompts/judge.v1.md`: rubric from `AI_ARCHITECTURE.md` Step 5, prefers rejecting
-- [ ] `judge.ts` writes `03-judgements/<model>/`; each result stores model, prompt version, evidence
-- [ ] Dry run on 10 pairs, measure tokens, re-quote
-- [ ] Full run (per D3), in capped chunks outside working hours
+- [x] `pairs.ts` writes `02-pairs.json` (per D1), with documented links (based on, influenced by, shared creators) per pair
+- [x] `pipeline/prompts/judge.v1.md`: rubric from `AI_ARCHITECTURE.md` Step 5, prefers rejecting
+- [x] `judge.ts` writes `03-judgements/<model>/`; each result stores model, prompt version, evidence
+- [x] Dry run on 10 hand-picked pairs, measure tokens, re-quote. 5 of 10 accepted (sample loaded with likely matches); both adaptations rejected as restating the documented link; 3 explanations over 40 words; every accept scored specificity 3
+- [x] Full run (per D3) in phases, capped at 50 calls per script run. Phase 1: the first 150 pairs of a fixed shuffled order, with `judge.v2` (explanation at most 2 sentences, 40 words); v1 dry-run results moved to `03-judgements-dryrun/`
+  - [x] Phase 1 (150 pairs): 57 accepted (38%, above the 20 to 35% target). Cross-media 45/124, same-media 12/26, album pairs 7/41. Both adaptations rejected again. Specificity 3 on 48 of 57 accepts, so the specificity filter will barely bite. 5 accepts over 40 words (max 42); 4 name the medium ("film", "viewer", "player", "song")
+  - [x] Phase 2 (the other 256 pairs; all 406 now judged). All 406: 149 accepted (37%). Cross-media 104/323, same-media 45/83, album pairs 23/130 (18%). Dimensions: theme 59, question 55, narrative 18, mood 13, aesthetic 4. Specificity 3 on 125 of 149. 13 accepts over 40 words (max 44), 9 name the medium. Of the 7 pairs with a documented link, the 4 adaptations were rejected; 3 were accepted for an idea beyond the link (Blade Runner ↔ Blade Runner 2049, Arrival ↔ Blade Runner 2049, Solaris 1972 ↔ Stalker). Thinnest works: Roadside Picnic 2 edges, Deus Ex 2, The Man-Machine 3
 
 ### 6. Filters, sheets, scoring (free) — PR 5
 - [ ] `filter.ts`: drop specificity < 3, flag proper nouns not found in profiles or source, flag near-duplicate explanations (text overlap)
@@ -83,6 +83,9 @@ Calls and tokens from `calls.jsonl` after each run. Check `/usage` in Claude Cod
 |---|---|---|---|---|
 | 2026-11-11 | Profile dry run, `profile.v1`, Haiku and Sonnet × 2 works | 4 | 42.6k | 11.5k |
 | 2026-11-11 | Profiles, `profile.v2`, Sonnet × 29 works | 29 | 327k | 51k |
+| 2026-11-11 | Judge dry run, `judge.v1`: 1 Haiku call (run stopped), then Sonnet × 10 pairs | 11 | 68k | 9.2k |
+| 2026-11-11 | Judge phase 1, `judge.v2`, Sonnet × 150 pairs | 150 | 939k | 113k |
+| 2026-11-11 | Judge phase 2, `judge.v2`, Sonnet × 256 pairs | 256 | 1.59M | 188k |
 
 ## Outcome
 

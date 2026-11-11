@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-1982__stalker-1979",
+  "a": "blade-runner-1982",
+  "b": "stalker-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end on a small ambiguous gesture (folded unicorn, sliding glass) after a quest, but that is a generic open ending, and their moods, pacing and questions differ too much for a specific shared idea.",
+    "evidence_a": "Folded paper unicorn implying someone knows Deckard's dreams",
+    "evidence_b": "Glass sliding across the table after the Room is never entered",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many art-house science fiction films end on an ambiguous small gesture, so the link fails the swap test."
+  }
+}

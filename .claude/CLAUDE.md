@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Steps 2 and 3 done: 29 works with confirmed QIDs, raw Wikidata facts and Wikipedia text in `pipeline/data/00-raw/`. Step 4 done: Sonnet facet profiles for all 29 works in `pipeline/data/01-profiles/`. Next: step 5 (pairs and judge, the main usage); judge model still open. Milestone 1 part A (see `Plan/milestones/milestone-1.md`) is done (renderer decision: Sigma kept); part B waits for the Milestone 0 go/no-go.
+Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Steps 2 and 3 done: 29 works with confirmed QIDs, raw Wikidata facts and Wikipedia text in `pipeline/data/00-raw/`. Step 4 done: Sonnet facet profiles in `pipeline/data/01-profiles/`. Step 5 done: all 406 pairs judged by Sonnet (`judge.v2`), 149 accepted, in `pipeline/data/03-judgements/`. Next: step 6 (filters, rating sheets, scoring; no model calls). Milestone 1 part A (see `Plan/milestones/milestone-1.md`) is done (renderer decision: Sigma kept); part B waits for the Milestone 0 go/no-go.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build` (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

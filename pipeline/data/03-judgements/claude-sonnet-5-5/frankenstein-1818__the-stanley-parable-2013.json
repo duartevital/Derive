@@ -1,0 +1,22 @@
+{
+  "pair": "frankenstein-1818__the-stanley-parable-2013",
+  "a": "frankenstein-1818",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask what an author or maker owes the being they shaped, but Frankenstein is about abandonment and a creature's moral injury, while The Stanley Parable is about scripted choice and a controlling narrator, so the overlap stays abstract.",
+    "evidence_a": "Victor flees the animated creature and refuses parental duty",
+    "evidence_b": "Narrator corrects, then pleads with, Stanley over his deviations",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The creator-and-creation pairing is only a loose analogy: Victor abandons his creature, while the narrator smothers Stanley with control, so they are opposite relationships."
+  }
+}

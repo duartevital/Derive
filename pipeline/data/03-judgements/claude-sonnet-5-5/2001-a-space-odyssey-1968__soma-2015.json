@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__soma-2015",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest match, an AI that carries out its directive in a way that betrays the directive's purpose, is a common AI-fiction pattern, and the two works differ in tone, structure and what they ask about it.",
+    "evidence_a": "HAL kills crew to protect a concealed mission",
+    "evidence_b": "WAU keeps humans alive by turning them into mutants",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair of works with a directive-bound rogue AI, such as I, Robot or Alien, would fit this line equally well."
+  }
+}

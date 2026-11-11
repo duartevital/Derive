@@ -1,0 +1,22 @@
+{
+  "pair": "deus-ex-2000__nier-automata-2017",
+  "a": "deus-ex-2000",
+  "b": "nier-automata-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a soldier discovering their command lied to them, but this is a common genre trope. Deus Ex is about a conspiracy and a political choice, while NieR is about borrowed meaning and a designed war loop, so the two handle the idea differently.",
+    "evidence_a": "Employers engineered the plague and marked the protagonist for death",
+    "evidence_b": "Commander's lie that humanity survives on the moon",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any conspiracy or betrayal story about a soldier would fit the same line, so it fails the swap test."
+  }
+}

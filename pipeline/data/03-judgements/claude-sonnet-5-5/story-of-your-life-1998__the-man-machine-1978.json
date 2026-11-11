@@ -1,0 +1,22 @@
+{
+  "pair": "story-of-your-life-1998__the-man-machine-1978",
+  "a": "story-of-your-life-1998",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a cool, composed surface with a quiet elegiac undertone, which fits many restrained works, and the concerns differ: foreknowledge and language against body-machine fusion and Cold War satire.",
+    "evidence_a": "Composed, accepting elegy addressed to a doomed daughter",
+    "evidence_b": "Chilled restraint with an elegiac glow under the mechanical surface",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Calling both 'cool but quietly elegiac' is a vague tonal match that would also fit many unrelated works."
+  }
+}

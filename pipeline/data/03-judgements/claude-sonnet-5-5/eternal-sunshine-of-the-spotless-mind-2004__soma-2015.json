@@ -1,0 +1,22 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__soma-2015",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether you remain yourself after your mind is altered, but one is about deleting a painful memory and the other about copying a mind, and that overlap is the generic sci-fi identity question.",
+    "evidence_a": "Memory erasure that removes the lover and part of who Joel is",
+    "evidence_b": "Brain scan copy reaches safety while the original is left in the seat",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works about memory or consciousness share this identity question, so the line says nothing specific to these two."
+  }
+}

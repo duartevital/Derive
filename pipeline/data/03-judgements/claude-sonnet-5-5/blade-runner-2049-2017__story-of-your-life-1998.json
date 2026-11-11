@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-2049-2017__story-of-your-life-1998",
+  "a": "blade-runner-2049-2017",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve choosing meaning despite a fixed outcome, but K's sacrifice after losing his false origin and the narrator's embrace of a foreseen daughter's death are different situations, and the shared idea is too general to hold up.",
+    "evidence_a": "K's sacrifice after the memory proves to be someone else's",
+    "evidence_b": "Narrator chooses to have a daughter she knows will die",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Acting with purpose in the face of loss is a common arc, and the works differ in cause (a false origin versus foreknowledge), mood (numb dread versus calm elegy), and form."
+  }
+}

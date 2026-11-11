@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-2049-2017__outer-wilds-2019",
+  "a": "blade-runner-2049-2017",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps (lonely small protagonist, vast indifferent spaces, near-silence, clue-by-clue discovery) are common to many slow science fiction works, and the core ideas differ: a false origin memory versus a looping quest for knowledge.",
+    "evidence_a": "Protagonist dwarfed by vast, indifferent environments",
+    "evidence_b": "Lonely vertigo among collapsing planets and black holes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both end on an accepted, meaningful death or ending after a quest for origins, but this is too loose to be specific."
+  }
+}

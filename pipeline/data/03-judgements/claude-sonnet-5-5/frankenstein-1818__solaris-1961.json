@@ -1,0 +1,22 @@
+{
+  "pair": "frankenstein-1818__solaris-1961",
+  "a": "frankenstein-1818",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each scientist faces a feeling being his work produced, and what he owes it stays open: Victor flees the creature he animated, while Kelvin must face Rheya, rebuilt from his guilty memory.",
+    "evidence_a": "Victor abandons the creature he animated, and the deaths that follow",
+    "evidence_b": "Kelvin's dead lover rebuilt from his memory by the ocean",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Kelvin did not deliberately make Rheya, so the maker-and-creation parallel is loose, and Solaris is mainly about the unknowable alien rather than the duty owed to a creation."
+  }
+}

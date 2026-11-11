@@ -1,0 +1,22 @@
+{
+  "pair": "ex-machina-2014__never-let-me-go-2005",
+  "a": "ex-machina-2014",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both ask whether a made being's displays of inner life prove anything, and show the proof being staged for someone else. Caleb's belief that Ava feels is the test result, and the students' gallery art is collected as evidence of souls.",
+    "evidence_a": "Caleb's belief that Ava feels is treated as the evidence in the test",
+    "evidence_b": "student art gathered in the Gallery to prove the clones have souls",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Ava stages her inner life deliberately to escape, while the clones make art innocently and never resist, so the two cases differ in agency and tone."
+  }
+}

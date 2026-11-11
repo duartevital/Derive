@@ -1,0 +1,22 @@
+{
+  "pair": "deus-ex-2000__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "deus-ex-2000",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v1",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether technological alteration of the self leaves you yourself, but this is a generic science-fiction frame. One concerns permanent body augmentation and world politics, the other concerns erased love memories, and they handle them in unrelated ways.",
+    "evidence_a": "Irreversible nanotech augmentations per body area",
+    "evidence_b": "Memory-erasure procedure deleting a lover",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on a broad \"technology and identity\" question that fits many sci-fi works, and the two works' concrete mechanisms, tones and stakes have little in common."
+  }
+}

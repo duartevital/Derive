@@ -1,0 +1,22 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__ok-computer-1997",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each asks whether a feeling stays real when its object or voice is manufactured: a fake toad is tended with care anyway, while a synthesised voice recites blank slogans and calls that liberating.",
+    "evidence_a": "The ending where a mechanical toad is accepted and tended with care",
+    "evidence_b": "The synthesised computer voice reciting slogans",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two answer the question in opposite ways, with care affirmed as real in one and feeling treated as commodity in the other, so it is a shared question more than a shared handling."
+  }
+}

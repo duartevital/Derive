@@ -1,0 +1,22 @@
+{
+  "pair": "ok-computer-1997__story-of-your-life-1998",
+  "a": "ok-computer-1997",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a cool, detached surface over hidden feeling, and both involve aliens, but the album's paranoid dread and consumerist critique oppose the novella's accepting calm and love of a doomed child, so the overlap is only generic tone and subject.",
+    "evidence_a": "neutral observer voice over gentle despair",
+    "evidence_b": "composed second-person address to a doomed daughter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cool restraint hiding emotion is common to many works, and the two works differ in what that restraint means: dread versus acceptance."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-2049-2017__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "blade-runner-2049-2017",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both tie memory to selfhood, but one asks whether implanted memories can be one's own and the other whether erasing a lover leaves you yourself, so the link is a generic memory-and-identity category.",
+    "evidence_a": "Planted memory of the toy horse revealed to belong to someone else",
+    "evidence_b": "Clinic deleting a lover from memory, Joel hiding Clementine in other memories",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any memory-manipulation story, such as Total Recall or Dark City, would fit the same sentence, and the two works differ in tone, structure and what is at stake."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pair": "frankenstein-1818__story-of-your-life-1998",
+  "a": "frankenstein-1818",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only link is parenthood and responsibility for a child, but Frankenstein is about abandoning a creation, while Story of Your Life is about accepting a foreseen loss, so the two questions don't match.",
+    "evidence_a": "Victor flees the creature he animated",
+    "evidence_b": "Narrator chooses to have a daughter she knows will die",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The pairing contrasts a parent who refuses duty with one who embraces it, which is an inversion and not a shared question held open in both."
+  }
+}

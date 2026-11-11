@@ -1,6 +1,6 @@
 # AI Architecture
 
-_2026-11-10_
+_2026-11-11_
 
 ## The idea in brief
 
@@ -82,7 +82,7 @@ Input: both facet profiles and the facet that triggered the candidate. Output:
 ```json
 {
   "verdict": "accept | reject",
-  "dimension": "theme | mood | aesthetic | narrative | question | world",
+  "dimension": "theme | mood | aesthetic | narrative | question",
   "explanation": "max 40 words, names something concrete in each work",
   "specificity": 1-5,
   "surprise": 1-5,
@@ -96,7 +96,7 @@ Rubric given to the model:
 - The explanation must mention one concrete element from each work.
 - Prefer rejecting. An expected acceptance rate of 20 to 35% is healthy.
 
-Use a different model, or at least a fresh context, from Step 1 so the judge is not grading its own writing.
+Use a different model, or at least a fresh context, from Step 1 so the judge is not grading its own writing. There is no `world` dimension: a shared setting alone is a reject, and a specific world link is written as a theme or aesthetic edge.
 
 ### Step 6: Automatic filters
 
@@ -166,7 +166,7 @@ Model calls run through the Claude Code CLI (`claude -p`) on your company-paid C
 
 - **Embeddings:** free. A small open model on your server's CPU handles about 500 vectors easily.
 - **Profile calls:** about 120 for the full dataset. Structured extraction from supplied text.
-- **Judge calls:** about 20 per work, so around 2,400. This step dominates usage and quality. Inputs are two short profiles, not source text. Run a cheap model first, then send only borderline pairs (specificity 2 to 3) to a stronger one.
+- **Judge calls:** about 20 per work, so around 2,400. This step dominates usage and quality. Inputs are two short profiles, not source text. Milestone 0 uses Sonnet for both profiles and judge (fresh context per call): Haiku broke the profile rules in a dry run, and judging is where taste matters.
 - **Local model option:** free, but small local models tend to accept generic connections, and the judge step is where taste matters. Try it on the milestone 0 spreadsheet and compare pass rates before trusting it.
 - **Keep calls minimal and capped:** no tools, MCP servers, skills or hooks; one call at a time with a pause; a per-run call cap (`MAX_RUN_CALLS`); stop on the first error or usage limit; cache every result so a stopped run resumes for free. Log tokens per call. Run big batches outside working hours.
 

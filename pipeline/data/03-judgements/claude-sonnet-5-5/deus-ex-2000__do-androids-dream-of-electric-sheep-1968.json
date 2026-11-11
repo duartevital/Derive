@@ -1,0 +1,22 @@
+{
+  "pair": "deus-ex-2000__do-androids-dream-of-electric-sheep-1968",
+  "a": "deus-ex-2000",
+  "b": "do-androids-dream-of-electric-sheep-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an agent doubting his institution and his own nature, but this is generic cyberpunk and noir paranoia. Deus Ex's betrayal by employers and Dick's empathy test and fake toad do not share a specific mechanism.",
+    "evidence_a": "Agent marked for death by his own agency, with a kill switch inside him",
+    "evidence_b": "Hunter tests himself with the empathy test; the police station is a sham",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any dystopian conspiracy story with a compromised institution and an uncertain protagonist would fit this line equally well."
+  }
+}

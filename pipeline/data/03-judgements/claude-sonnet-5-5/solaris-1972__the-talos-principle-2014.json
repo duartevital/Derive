@@ -1,0 +1,22 @@
+{
+  "pair": "solaris-1972__the-talos-principle-2014",
+  "a": "solaris-1972",
+  "b": "the-talos-principle-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether a made mind is real, but Solaris frames it through a grieving man's replica-wife and Talos through a machine protagonist proving its own freedom, so the overlap is the generic artificial-person question.",
+    "evidence_a": "Replica of the dead wife told she is not real",
+    "evidence_b": "Artificial protagonist proving personhood by defying the voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pair of works about artificial or synthetic persons would pass the same line, and the two handle the question in different ways (grief versus obedience)."
+  }
+}

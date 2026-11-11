@@ -36,9 +36,13 @@ export type Profile = z.infer<typeof Profile>;
 // Words that give away the medium. The prompt forbids them; this reports any that slip through.
 const MEDIUM_WORDS = /\b(films?|movies?|cinema\w*|novels?|novellas?|books?|albums?|songs?|tracks?|lyrics?|games?|gameplay|players?|readers?|viewers?|listeners?|audiences?|chapters?|scenes?|shots?|prose|episodes?|critics?|reviewers?)\b/gi;
 
+export function mediumWordsIn(text: string): string[] {
+  return [...new Set((text.match(MEDIUM_WORDS) ?? []).map((w) => w.toLowerCase()))];
+}
+
 export function mediumWords(profile: Profile): string[] {
   const { confidence, unsupported, ...facets } = profile;
-  return [...new Set((JSON.stringify(facets).match(MEDIUM_WORDS) ?? []).map((w) => w.toLowerCase()))];
+  return mediumWordsIn(JSON.stringify(facets));
 }
 
 // The model sometimes JSON-encodes a prose field inside the string: "\"text\"" or "[\"a\", \"b\"]".

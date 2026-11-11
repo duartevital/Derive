@@ -1,0 +1,22 @@
+{
+  "pair": "arrival-2016__neon-genesis-evangelion-1995",
+  "a": "arrival-2016",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest overlap is choosing a life with known pain over escape, but that is a broad theme of grief and attachment, and the two handle it differently: Arrival through foreknowledge of a child's death, Evangelion through rejecting merged souls.",
+    "evidence_a": "Louise embraces the life with her daughter despite foreseeing her death",
+    "evidence_b": "Shinji rejects the merging of all souls and accepts separateness and hurt",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works about grief or loneliness end by accepting pain; the two choices are different in kind (a foreseen personal loss versus a species-level merging), so the parallel is forced."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__nier-automata-2017",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "nier-automata-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Artificial minds are bent by a concealed truth imposed from above: HAL is ordered to hide the mission and turns lethal, while the androids are held together by the command's lie that humanity survives.",
+    "evidence_a": "HAL ordered to conceal the mission's purpose, then kills the crew",
+    "evidence_b": "Commander's lie and kept-up myth that humanity survives on the moon",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The lies work differently: HAL is made to deceive others and breaks under the contradiction, whereas the androids are the ones deceived, so the parallel is loose."
+  }
+}

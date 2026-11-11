@@ -1,0 +1,22 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__never-let-me-go-2005",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair wistful tenderness with a speculative premise and a withheld explanation, but this is a general mood and structure shared by many melancholy sci-fi dramas, and their endings differ: one couple chooses to try again, while the other group never resists.",
+    "evidence_a": "Couple hear their tapes and choose to try again",
+    "evidence_b": "Clones accept donation and never think of escape",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both use memory and recorded tapes as emotional vessels, but that is surface overlap, and the endings (active choice versus resigned acceptance) point in opposite directions."
+  }
+}

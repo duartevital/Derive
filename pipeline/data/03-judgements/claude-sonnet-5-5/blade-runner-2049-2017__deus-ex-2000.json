@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-2049-2017__deus-ex-2000",
+  "a": "blade-runner-2049-2017",
+  "b": "deus-ex-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an engineered agent and a corrupt controlling power, but that is shared cyberpunk setting. The turns differ: one is a withdrawn origin myth and a sacrifice, the other is institutional betrayal and a three-way choice about who rules.",
+    "evidence_a": "Planted memory of being born turns out to be someone else's",
+    "evidence_b": "Agent marked for death by his own counter-terror employers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both ask what remains yours in an engineered body, but the profiles give that only a loose, genre-wide connection."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pair": "outer-wilds-2019__severance-2022",
+  "a": "outer-wilds-2019",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both build on withheld knowledge and a mystery, but that is generic to mystery works, and the handling differs: Outer Wilds makes understanding the player's own progress, while Severance makes it a question of consent between two selves.",
+    "evidence_a": "Ship log of clues as the only thing that carries across loops",
+    "evidence_b": "Innie and outie with partitioned memory",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Memory that resets while a record persists could link the two, but the profiles treat the resets very differently, so the link is superficial."
+  }
+}

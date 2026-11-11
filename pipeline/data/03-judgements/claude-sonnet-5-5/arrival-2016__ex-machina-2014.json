@@ -1,0 +1,22 @@
+{
+  "pair": "arrival-2016__ex-machina-2014",
+  "a": "arrival-2016",
+  "b": "ex-machina-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both have a human interrogating a non-human mind across glass, but Arrival keeps trust and translation open and ends in acceptance, while Ex Machina is about being deceived and ends in betrayal, so the overlap is only the generic \"talking to an alien mind\" setup.",
+    "evidence_a": "Weapon-or-tool ambiguity in the translated word, read through a glass partition",
+    "evidence_b": "Examiner's belief that Ava feels is treated as the evidence, in glass-walled sessions",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pairing of a first-contact film with an AI film would share a human-examines-other-mind-through-glass structure, so this link adds nothing specific."
+  }
+}

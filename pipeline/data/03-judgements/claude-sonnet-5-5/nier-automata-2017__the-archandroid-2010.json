@@ -1,0 +1,22 @@
+{
+  "pair": "nier-automata-2017__the-archandroid-2010",
+  "a": "nier-automata-2017",
+  "b": "the-archandroid-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is mostly the android-as-oppressed-class premise and a hopeful ending, which is shared subject matter, while the handling differs: one is a tragic, retroactive revelation of a rigged loop, the other an exuberant, danceable liberation manifesto.",
+    "evidence_a": "Androids built to kill who refuse their function",
+    "evidence_b": "Android messiah breaking chains of an oppressed class",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pair of works about androids resisting their makers would fit this line, so it fails the swap test."
+  }
+}

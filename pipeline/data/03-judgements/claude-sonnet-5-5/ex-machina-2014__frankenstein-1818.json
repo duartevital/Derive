@@ -1,0 +1,22 @@
+{
+  "pair": "ex-machina-2014__frankenstein-1818",
+  "a": "ex-machina-2014",
+  "b": "frankenstein-1818",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask what a maker owes a made conscious being, but that is the shared genre premise of any creator-and-creation story, and the profiles diverge in handling: Frankenstein gives the creature a sympathetic voice, while Ex Machina leaves Ava's inner life opaque.",
+    "evidence_a": "Nathan builds and wipes captive minds, then is killed by his creation",
+    "evidence_b": "Victor abandons the creature, who then tells his story at length",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Ex Machina is a modern retelling of the Frankenstein myth, so the link is obvious and any other creator-and-creation story would fit the same line."
+  }
+}

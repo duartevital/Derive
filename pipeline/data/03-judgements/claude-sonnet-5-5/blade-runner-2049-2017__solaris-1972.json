@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-2049-2017__solaris-1972",
+  "a": "blade-runner-2049-2017",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both ask whether a self built from borrowed memory still counts: the protagonist's implanted childhood memory turns out to be someone else's, and the replica assembled from a husband's memory suffers as a person while being told she isn't one.",
+    "evidence_a": "Implanted memory (toy horse, carved date) revealed to belong to someone else",
+    "evidence_b": "Replica of the dead wife, made from the protagonist's memory, told she is not real",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is a familiar sci-fi comparison, and the works differ: one protagonist is the made being, while the other is the human who faces a made copy."
+  }
+}

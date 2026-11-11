@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-1982__ghost-in-the-shell-1995",
+  "a": "blade-runner-1982",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mortality is how the artificial antagonist claims life: the replicant leader with a four-year span demands more time and dies in mercy, while the network-born AI seeks copying and a death as proof it is truly alive.",
+    "evidence_a": "Dying replicant leader denied extension, ends in mercy",
+    "evidence_b": "AI argues life requires reproduction and eventual death, seeks mortal body",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The two attitudes differ: one wants to postpone death, the other chooses it as a stage of becoming, so the parallel is looser than it sounds."
+  }
+}

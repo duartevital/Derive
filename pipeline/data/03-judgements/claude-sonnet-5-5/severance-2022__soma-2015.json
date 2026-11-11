@@ -1,0 +1,22 @@
+{
+  "pair": "severance-2022__soma-2015",
+  "a": "severance-2022",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both split one person into two who can't share a life, and ask which one is the self. The outie's consent binds an innie who never agreed; Simon's copy wakes in paradise while the original stays in the dark.",
+    "evidence_a": "Outie consents to the severance procedure; the innie must live inside it",
+    "evidence_b": "Brain scan: copy reaches the simulated landscape while the original is left behind in the dark",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Severance splits one mind by memory in a single body, while SOMA duplicates a mind into a second body, and Simon never consents the way the outie does, so the parallel is loose."
+  }
+}
