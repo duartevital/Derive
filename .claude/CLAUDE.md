@@ -28,7 +28,7 @@ Rules:
 - Never let code and plan disagree silently. Code that deviates from the plan without a plan update is a bug.
 - If a plan change alters the vision, scope, stack or milestones summarised in this file, update this file too.
 - Record progress in two places, without repeating facts between them. `Plan/IMPLEMENTATION_ROADMAP.md` holds which milestone is active and what was decided at each decision point. `Plan/milestones/milestone-N.md` holds the steps as checkboxes. Tick boxes in the same PR as the work they describe.
-- Only the active milestone gets a milestone file. Write the next one when the current one finishes, because its steps depend on what the current one produced.
+- Only the active milestone gets a milestone file. Write the next one when the current one finishes, because its steps depend on what the current one produced. Exception: a part that does not depend on that result can be written early (Milestone 1 part A).
 
 ## What we are building, in short
 
@@ -39,11 +39,11 @@ Detail lives in the plan files; this is the orientation.
 - **Pipeline:** ingest (Wikidata + Wikipedia only) → facet profile per work (LLM) → concepts (embeddings + LLM + human merge) → per-facet embeddings (local, CPU) → candidate pairs → pair judge (LLM, prefers rejecting) → automatic filters → human review → publish.
 - **Non-negotiables from the vision:** the edge explanation is the product; concepts are nodes, not tags; provenance (factual / ai_inferred / curated / community) is always stored and shown; small and dense beats large and thin; only reviewed edges ship.
 - **Day-one data rules:** stable IDs on every node and edge, Wikidata QID on works, `graph.json` shaped as `nodes` + `edges` lists, prompts versioned with the version stored on each edge.
-- **Order of work:** Milestone 0 (edge quality spike, 30 works, no UI) → 1 (graph interaction spike) → 2 (full dataset) → 3 (polish and publish) → 4 (show people). Every milestone is a valid stopping point. Milestone 0 has a go/no-go decision; do not build UI before it passes.
+- **Order of work:** Milestone 0 (edge quality spike, 30 works, no UI) → 1 (graph interaction spike) → 2 (full dataset) → 3 (polish and publish) → 4 (show people). Every milestone is a valid stopping point. Milestone 0 has a go/no-go decision. Before it passes, the only UI work allowed is Milestone 1 part A (scaffold and renderer timebox on placeholder data, no model calls).
 
 ## Current state
 
-Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Steps 2 and 3 done: 29 works with confirmed QIDs, raw Wikidata facts and Wikipedia text in `pipeline/data/00-raw/`. Next: step 4 (facet profiles, the first model calls). D3 (models) still open.
+Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Steps 2 and 3 done: 29 works with confirmed QIDs, raw Wikidata facts and Wikipedia text in `pipeline/data/00-raw/`. Next: step 4 (facet profiles, the first model calls). D3 (models) still open. In parallel, Milestone 1 part A (see `Plan/milestones/milestone-1.md`) may run in its own worktree.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`.
 
