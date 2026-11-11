@@ -15,22 +15,22 @@ Rules for part A:
 
 | # | Question | Proposal | Needed by | Status |
 |---|---|---|---|---|
-| D1 | Frontend folder and packaging | `web/` in the same repo and the same root `package.json`; its own `web/tsconfig.json` (DOM, bundler resolution) that includes `shared/` | Step 1 | open |
-| D2 | React bindings for Sigma (`@react-sigma/core`) or plain Sigma in one component | Plain Sigma in one component (`useEffect` creates and kills the renderer). One less dependency; revisit if part B needs more | Step 1 | open |
+| D1 | Frontend folder and packaging | `web/` in the same repo and the same root `package.json`; its own `web/tsconfig.json` (DOM, bundler resolution) that includes `shared/` | Step 1 | decided as proposed |
+| D2 | React bindings for Sigma (`@react-sigma/core`) or plain Sigma in one component | Plain Sigma in one component (`useEffect` creates and kills the renderer). One less dependency; revisit if part B needs more | Step 1 | decided as proposed |
 
 ## Part A: before the Milestone 0 go/no-go
 
 ### 1. Frontend scaffold (no model calls) — PR 1
-- [ ] Vite + React + TypeScript in `web/` (per D1); `sigma` v3 and `graphology` as the only graph dependencies
-- [ ] Root scripts: `npm run dev`, `npm run build`; `npm run typecheck` also covers `web/`
-- [ ] One full-window dark canvas that loads a graph file from `web/public/` into Graphology and draws it with Sigma's default programs
-- [ ] Imports `Graph`, `Node`, `Edge` from `shared/types.ts`; no frontend copy of the types
+- [x] Vite + React + TypeScript in `web/` (per D1); `sigma` v3 and `graphology` as the only graph dependencies
+- [x] Root scripts: `npm run dev`, `npm run build`; `npm run typecheck` also covers `web/`
+- [x] One full-window dark canvas that loads a graph file from `web/public/` into Graphology and draws it with Sigma's default programs
+- [x] Imports `Graph`, `Node`, `Edge` from `shared/types.ts`; no frontend copy of the types
 
 ### 2. Placeholder graph (free) — PR 1
-- [ ] `pipeline/fixture.ts` writes `web/public/fixture-graph.json` in the `Graph` shape from the 29 files in `pipeline/data/00-raw/`
-- [ ] Nodes: the 29 real works (title, year, medium, creators, QID), plus about 8 made-up concept nodes, one per concept type
-- [ ] Edges: the real `based_on` links as `factual` `adapted_from` edges; about 80 seeded random `ai_inferred` edges spread over all dimensions and strengths, each with explanation "Placeholder edge"
-- [ ] Seeded so the file is the same on every run; committed so the frontend runs without the pipeline
+- [x] `pipeline/fixture.ts` writes `web/public/fixture-graph.json` in the `Graph` shape from the 29 files in `pipeline/data/00-raw/`
+- [x] Nodes: the 29 real works (title, year, medium, creators, QID), plus about 8 made-up concept nodes, one per concept type
+- [x] Edges: the real `based_on` links as `factual` `adapted_from` edges; about 80 seeded random `ai_inferred` edges spread over all dimensions and strengths, each with explanation "Placeholder edge"
+- [x] Seeded so the file is the same on every run; committed so the frontend runs without the pipeline
 
 ### 3. Renderer timebox (one day, log the hours) — PR 2
 The look from `MVP_SPEC.md` → "Graph canvas", on the placeholder graph. Stop when the day is used up, whatever state it is in.
