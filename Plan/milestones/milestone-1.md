@@ -64,9 +64,11 @@ Scope is the roadmap's: focus neighbourhood, click a node to expand, click an ed
 Notes from steps 5 and 6: the focus rules live in `web/src/focus.ts` with tests. Two additions keep the real graph readable: only the selected work's edges are bright, other edges inside the focus are faint but clickable (trail edges were tried and dropped: once you click a work that is not a neighbour of the current one, the trail breaks into loose segments); and the camera pans and zooms to fit the sharp layer after each click (positions themselves never change). The Milestone 0 graph is dense: after two or three clicks 24 to 27 of the 29 works are sharp, so the 40 cap never applies and the dim layer nearly disappears. Worth watching in the one-person test.
 
 ### 7. Edge panel — PR 4
-- [ ] Clicking an edge opens a side panel: both works, dimension, explanation in large type, strength, provenance with `source_ref`, the "not reviewed" mark
-- [ ] Other edges between the same pair listed as "also connected by"; Wikipedia links for both works
-- [ ] Hovering an edge highlights it
+- [x] Clicking an edge opens a side panel: both works, dimension, explanation in large type, strength, provenance with `source_ref`, the "not reviewed" mark
+- [x] Other edges between the same pair listed as "also connected by"; Wikipedia links for both works
+- [x] Hovering an edge highlights it
+
+Notes from step 7: the panel is `web/src/EdgePanel.tsx`. Only the bright edges (those of the selected work) respond to hover and click, and only the selected work and its neighbours are fully lit; earlier focus nodes stay clickable but quieter, so nothing glows without a visible reason. Clicking empty space closes the panel, and the camera keeps the right side clear so opening it never moves the graph. The Milestone 0 graph has at most one edge per pair, so "also connected by" is built but never shows on this data.
 
 ### 8. One-person test (your time) — PR 5
 - [ ] **You:** show it to one person without explaining it. Note whether they click an edge on their own, whether they get past five nodes, minutes spent, and what they said
