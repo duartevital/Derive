@@ -42,6 +42,7 @@ _Part A, the renderer timebox on placeholder data, may start before the Mileston
 - Vite + React + TypeScript + Sigma.js. Load the 30-work JSON.
 - Build only: focus neighbourhood, click node to expand, click edge to open the panel, pinned layout on expansion.
 - Timebox one day on the glowing node program. If it doesn't work, switch renderer.
+  - **Decided 2026-11-11: Sigma v3 kept.** Part A done in about 0.25 h of agent time. Every look item from `MVP_SPEC.md` → "Graph canvas" worked on placeholder data: glow, glyph per medium, dashed AI-inferred edges, 10 px edge hit area, dim background. The stress graph (148 nodes, 600 edges) never dropped below 117 fps on the laptop. What fought back was minor: custom shaders must premultiply alpha, and edge `size` is the full width.
 - Show it to one person without explaining it. Do they click an edge on their own? Do they get past five nodes?
 
 ## Milestone 2: Full dataset (2 to 3 weeks of evenings, mostly curation)
