@@ -1,0 +1,22 @@
+{
+  "pair": "deus-ex-2000__story-of-your-life-1998",
+  "a": "deus-ex-2000",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a choice made under fated or constrained circumstances, but a conspiracy thriller about who rules the world and a quiet elegy about foreknowledge and a doomed child share no specific idea beyond a broad \"choice under inevitability\".",
+    "evidence_a": "Three-way ending choice about who rules the world",
+    "evidence_b": "Narrator choosing to have a daughter despite knowing her early death",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The ending choice in the game is a political trade-off that is open, whereas the narrator's acceptance is predetermined, so the \"choice\" parallel is superficial."
+  }
+}

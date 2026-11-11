@@ -52,7 +52,9 @@ Decide before the step that needs it. Mark each one decided, with the date and t
 - [x] `pipeline/prompts/judge.v1.md`: rubric from `AI_ARCHITECTURE.md` Step 5, prefers rejecting
 - [x] `judge.ts` writes `03-judgements/<model>/`; each result stores model, prompt version, evidence
 - [x] Dry run on 10 hand-picked pairs, measure tokens, re-quote. 5 of 10 accepted (sample loaded with likely matches); both adaptations rejected as restating the documented link; 3 explanations over 40 words; every accept scored specificity 3
-- [ ] Full run (per D3) in phases, capped at 50 calls per script run. Phase 1: the first 150 pairs of a fixed shuffled order, with `judge.v2` (explanation at most 2 sentences, 40 words)
+- [ ] Full run (per D3) in phases, capped at 50 calls per script run. Phase 1: the first 150 pairs of a fixed shuffled order, with `judge.v2` (explanation at most 2 sentences, 40 words); v1 dry-run results moved to `03-judgements-dryrun/`
+  - [x] Phase 1 (150 pairs): 57 accepted (38%, above the 20 to 35% target). Cross-media 45/124, same-media 12/26, album pairs 7/41. Both adaptations rejected again. Specificity 3 on 48 of 57 accepts, so the specificity filter will barely bite. 5 accepts over 40 words (max 42); 4 name the medium ("film", "viewer", "player", "song")
+  - [ ] Remaining 256 pairs
 
 ### 6. Filters, sheets, scoring (free) — PR 5
 - [ ] `filter.ts`: drop specificity < 3, flag proper nouns not found in profiles or source, flag near-duplicate explanations (text overlap)
@@ -82,6 +84,7 @@ Calls and tokens from `calls.jsonl` after each run. Check `/usage` in Claude Cod
 | 2026-11-11 | Profile dry run, `profile.v1`, Haiku and Sonnet × 2 works | 4 | 42.6k | 11.5k |
 | 2026-11-11 | Profiles, `profile.v2`, Sonnet × 29 works | 29 | 327k | 51k |
 | 2026-11-11 | Judge dry run, `judge.v1`: 1 Haiku call (run stopped), then Sonnet × 10 pairs | 11 | 68k | 9.2k |
+| 2026-11-11 | Judge phase 1, `judge.v2`, Sonnet × 150 pairs | 150 | 939k | 113k |
 
 ## Outcome
 

@@ -1,0 +1,22 @@
+{
+  "pair": "arrival-2016__music-has-the-right-to-children-1998",
+  "a": "arrival-2016",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry gentle melancholy and use fragments of childhood, but one reframes grief as foreseen future in a plot while the other is plotless nostalgia about degraded memory, so the overlap is only a general wistful tone.",
+    "evidence_a": "Fragmentary glimpses of the daughter revealed as future memories",
+    "evidence_b": "Looped, warped child's voice and public-television fragments",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Childhood fragments and melancholy are shared, but time runs opposite ways (foreknown future vs. unreliable past), so the link would mislead."
+  }
+}

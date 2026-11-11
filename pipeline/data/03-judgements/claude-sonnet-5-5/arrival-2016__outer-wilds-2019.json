@@ -3,7 +3,7 @@
   "a": "arrival-2016",
   "b": "outer-wilds-2019",
   "model": "claude-sonnet-5-5",
-  "prompt_version": "judge.v1",
+  "prompt_version": "judge.v2",
   "effort": "medium",
   "profile_versions": [
     "profile.v2",
@@ -11,12 +11,12 @@
   ],
   "judgement": {
     "verdict": "accept",
-    "dimension": "question",
-    "explanation": "Each protagonist learns to read an alien script, and that knowledge reveals a loss that can't be avoided. Neither tries to prevent it. One chooses the life that ends in a daughter's death; the other enters the universe's end. The ending is accepted as worth living toward.",
-    "evidence_a": "Decoding circular logograms, then choosing the foreseen life with the daughter's death",
-    "evidence_b": "Reading the dead species' spiral wall-writing, then flying into the universe's end",
+    "dimension": "theme",
+    "explanation": "Each ends with a willing step into a known loss: Louise chooses a life that includes her daughter's foreseen death, and the traveler enters the eye as the universe ends. Knowing changes only how it's met.",
+    "evidence_a": "Protagonist agrees to the foreseen life despite knowing her child will die",
+    "evidence_b": "Entering the source of creation as the universe dies",
     "specificity": 3,
     "surprise": 3,
-    "critic_objection": "Acceptance of inevitable loss is a common ending, and the two differ in scale: a personal grief against a cosmic death, with a loop that accumulates knowledge against a block-universe view of time."
+    "critic_objection": "Outer Wilds' ending is about cosmic and collective extinction while Arrival's is a personal, intimate loss, so the parallel of acceptance is looser than it sounds."
   }
 }

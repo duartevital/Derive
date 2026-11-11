@@ -1,0 +1,22 @@
+{
+  "pair": "ghost-in-the-shell-1995__neon-genesis-evangelion-1995",
+  "a": "ghost-in-the-shell-1995",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each ends on a merging of separate minds: the AI fusing with the protagonist, all souls dissolved into one. Both leave open whether giving up the bounded self is death or becoming.",
+    "evidence_a": "Union of the AI and the protagonist into a third entity, framed as evolution",
+    "evidence_b": "Forced merging of all souls as a proposed cure for loneliness",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Ghost in the Shell presents the merger as clearly affirmative evolution, while Evangelion treats it as a contested remedy, so the question is not really kept equally open in both."
+  }
+}

@@ -3,7 +3,7 @@
   "a": "frankenstein-1818",
   "b": "nier-automata-2017",
   "model": "claude-sonnet-5-5",
-  "prompt_version": "judge.v1",
+  "prompt_version": "judge.v2",
   "effort": "medium",
   "profile_versions": [
     "profile.v2",
@@ -12,11 +12,11 @@
   "judgement": {
     "verdict": "accept",
     "dimension": "narrative",
-    "explanation": "Each holds back the hunted enemy's inner life, then gives it a long voice mid-story. The creature's account of learning and rejection, and the machines' grieving, fearful perspective, recast earlier killings as pain rather than menace.",
-    "evidence_a": "Creature's long persuasive account at the story's centre after being withheld",
-    "evidence_b": "Later passes revealing enemy machines' grief and children's fear, recasting earlier events",
+    "explanation": "The being first met as a threat is later given a voice that recasts its violence as grief: the creature's own account of his education, the machines' children who kill themselves from fear. Sympathy arrives after the killing.",
+    "evidence_a": "The creature's withheld, then persuasive, nested account of his education and rejection",
+    "evidence_b": "Later passes reveal the enemy machines' grief and children who take their own lives from fear",
     "specificity": 3,
-    "surprise": 3,
-    "critic_objection": "The structures differ (nested frames versus repeated playthroughs), and sympathetic-antagonist reveals are common across many works."
+    "surprise": 4,
+    "critic_objection": "Many works delay sympathy for a monstrous enemy, and NieR's machine reveal comes through repeated playthroughs rather than a single speech, so the structural match is loose."
   }
 }

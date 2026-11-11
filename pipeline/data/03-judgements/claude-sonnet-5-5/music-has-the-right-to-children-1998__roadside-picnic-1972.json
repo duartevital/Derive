@@ -1,0 +1,22 @@
+{
+  "pair": "music-has-the-right-to-children-1998__roadside-picnic-1972",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Warm wistfulness with creeping unease in the album and tender dread around a changing child in the novel are only loosely similar, and the two differ in texture, subject and arc, so no specific shared idea holds.",
+    "evidence_a": "looped, warbling child's voice that feels slightly wrong",
+    "evidence_b": "daughter slowly turning into a monkey",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Comfort shadowed by unease is a generic mood pairing, and the child imagery serves opposite purposes in each work."
+  }
+}

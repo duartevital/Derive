@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-2049-2017__ghost-in-the-shell-1995",
+  "a": "blade-runner-2049-2017",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Each investigation ends by exposing a held memory as not one's own: K's toy-horse childhood belongs to someone else, and the puppeted suspects were running on implanted memories and false autonomy.",
+    "evidence_a": "K's wooden-horse memory revealed to be another person's",
+    "evidence_b": "dead-end suspects revealed as puppets with implanted memories",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Implanted memory is a staple of cyberpunk, and in Ghost in the Shell it falls on side characters while the protagonist's own doubt is a different matter, so the parallel is looser than it sounds."
+  }
+}

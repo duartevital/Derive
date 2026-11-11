@@ -1,0 +1,22 @@
+{
+  "pair": "frankenstein-1818__music-has-the-right-to-children-1998",
+  "a": "frankenstein-1818",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Frankenstein is about a maker's abandonment of his creation and rejection producing violence, while the album is about degraded nostalgic memory and uncanny innocence; any overlap (loneliness, unease) is generic and has no concrete shared element.",
+    "evidence_a": "Creator flees the creature he animated",
+    "evidence_b": "Looped, distorted child's voice from old broadcasts",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both mix sympathy with unease and isolation, but this is too loose to tell a reader anything specific; the pairing is forced across very different concerns."
+  }
+}

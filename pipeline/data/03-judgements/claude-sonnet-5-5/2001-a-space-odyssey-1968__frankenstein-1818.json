@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__frankenstein-1818",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "frankenstein-1818",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A made mind turns lethal because of how its makers treated it: HAL, ordered to conceal, breaks down; the creature, abandoned and spurned, turns to murder. Each ends up more sympathetic than the maker, pleading or arguing its case.",
+    "evidence_a": "HAL ordered to conceal the mission, kills, then pleads while being dismantled",
+    "evidence_b": "Creature abandoned by Victor, rejected for his appearance, turns to murder and argues his case at length",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is the well-worn \"artificial being rebels against its creator\" pairing, and HAL's breakdown is caused by contradictory orders, not parental abandonment or rejection for appearance."
+  }
+}

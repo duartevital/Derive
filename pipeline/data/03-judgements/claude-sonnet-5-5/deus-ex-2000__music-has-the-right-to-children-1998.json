@@ -1,0 +1,22 @@
+{
+  "pair": "deus-ex-2000__music-has-the-right-to-children-1998",
+  "a": "deus-ex-2000",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deus Ex's paranoia comes from a conspiracy and institutional betrayal, while the album's uncanniness comes from degraded, looped childhood voices, so the two share only a vague sense of unease.",
+    "evidence_a": "Creeping paranoia as each trusted authority proves compromised",
+    "evidence_b": "Looped, warbling child's voice that feels slightly wrong",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unease is a generic mood, and the sources and textures of it here have nothing in common."
+  }
+}

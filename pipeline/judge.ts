@@ -2,8 +2,9 @@
 // documented links. Reads 02-pairs.json and 01-profiles/, writes 03-judgements/<model>/<pair id>.json.
 // Prints each verdict, then the acceptance rate by dimension.
 //
-//   npx tsx pipeline/judge.ts --model claude-haiku-5-5                       all 406 pairs (capped per run)
-//   npx tsx pipeline/judge.ts --model claude-haiku-5-5 soma-2015__stalker-1979  selected pairs
+//   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 --limit 150             first 150 pairs (a phase)
+//   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 soma-2015__stalker-1979  selected pairs
+// Each run stops at MAX_RUN_CALLS; finished pairs are cached, so run again to continue.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -16,7 +17,8 @@ import { mediumWordsIn } from "./profile.ts";
 
 const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(PIPELINE_DIR, "data");
-export const PROMPT_VERSION = "judge.v1";
+// v1: 10-pair dry run. v2: explanation at most 2 sentences and 40 words.
+export const PROMPT_VERSION = "judge.v2";
 const EFFORT: Effort = "medium";
 
 export const Judgement = z.object({
@@ -53,7 +55,7 @@ export function wordCount(text: string): number {
 }
 
 async function main() {
-  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" } } });
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" } } });
   const model = values.model as Model | undefined;
   if (!model) throw new Error("Pass --model (claude-haiku-5-5 or claude-sonnet-5-5)");
   const all: Pair[] = JSON.parse(readFileSync(join(DATA_DIR, "02-pairs.json"), "utf8"));
@@ -63,7 +65,7 @@ async function main() {
         if (!p) throw new Error(`No pair ${id} in 02-pairs.json`);
         return p;
       })
-    : all;
+    : all.slice(0, values.limit ? Number(values.limit) : all.length);
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
   const outDir = join(DATA_DIR, "03-judgements", model);
   mkdirSync(outDir, { recursive: true });

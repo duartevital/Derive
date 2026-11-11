@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__ghost-in-the-shell-1995",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each protagonist is remade into something beyond the human, and the ending leaves open whether that is rebirth or loss: a foetus in a sphere of light, a merger into a third entity.",
+    "evidence_a": "Bowman remade as a foetus in a sphere of light above Earth, closing without resolution",
+    "evidence_b": "Protagonist merges with the AI into a third entity, ending on an open-ended departure over the city",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Ghost in the Shell frames the merger as clear evolution, while 2001 withholds any explanation, so the question may be open in one and half-answered in the other."
+  }
+}

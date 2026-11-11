@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The nearest overlap is a mind being dismantled while it pleads (the computer disconnected, the protagonist's memories erased), but this is a single scene in one work and the central structure of the other, so it does not support a shared idea beyond a loose resemblance.",
+    "evidence_a": "The computer pleading as it is dismantled",
+    "evidence_b": "Memories collapsing during erasure while the protagonist hides his lover in them",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The works differ in mood, subject and structure: one is cold, withholding cosmic awe, the other warm, intimate romantic regret, so the dismantling parallel is superficial."
+  }
+}

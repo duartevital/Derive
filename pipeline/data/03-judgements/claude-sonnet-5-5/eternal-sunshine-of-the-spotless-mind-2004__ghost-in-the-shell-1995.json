@@ -1,0 +1,22 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__ghost-in-the-shell-1995",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve edited memory and doubt about selfhood, but that is shared subject matter; one is about losing a lover and choosing love again, the other about a mind's autonomy and merging, so the questions diverge.",
+    "evidence_a": "Clinic erases a lover from memory; Joel hides her in other memories",
+    "evidence_b": "Puppeted people with implanted memories; Major doubts her ghost",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any memory-manipulation science fiction (Total Recall, Blade Runner) would fit the same sentence, so the link is just genre premise."
+  }
+}

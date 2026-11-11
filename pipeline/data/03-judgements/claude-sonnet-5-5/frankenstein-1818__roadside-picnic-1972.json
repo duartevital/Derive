@@ -1,0 +1,22 @@
+{
+  "pair": "frankenstein-1818__roadside-picnic-1972",
+  "a": "frankenstein-1818",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a man's transgression harming his family, but the mechanisms differ: Victor abandons a being he made, while Redrick's exposure to the Zone marks his daughter, so the link is generic consequence-of-trespass.",
+    "evidence_a": "Victor flees his creation and his loved ones die one by one",
+    "evidence_b": "Stalker's daughter turning into a monkey after Zone exposure",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any cautionary tale about forbidden knowledge or dangerous work harming kin would fit this description equally well."
+  }
+}

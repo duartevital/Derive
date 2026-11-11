@@ -7,7 +7,8 @@ const raw = (id: string, qid: string, extra: object = {}) => ({ id, qid, title: 
 
 test("allPairs makes every unordered pair once, with sorted ids", () => {
   const pairs = allPairs([raw("c", "Q3"), raw("a", "Q1"), raw("b", "Q2")]);
-  assert.deepEqual(pairs.map((p) => p.id), ["a__b", "a__c", "b__c"]);
+  assert.deepEqual(pairs.map((p) => p.id).sort(), ["a__b", "a__c", "b__c"]);
+  assert.deepEqual(allPairs([raw("b", "Q2"), raw("c", "Q3"), raw("a", "Q1")]), pairs, "order is fixed whatever the input order");
 });
 
 test("facts lists based-on links in either direction and shared creators once", () => {

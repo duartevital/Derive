@@ -1,9 +1,11 @@
 // Step 5a: every unordered pair of works (D1: judge all pairs, no embedding candidates in M0).
 // Free: no model calls. Writes pipeline/data/02-pairs.json with the documented links between the
 // two works (based on, influenced by, shared creators), so the judge does not mistake a fact for an idea.
+// Pairs are in a fixed shuffled order (by hash of the pair id), so judging the first N gives a mixed sample.
 //
 //   npx tsx pipeline/pairs.ts
 
+import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -51,7 +53,8 @@ export function allPairs(raws: Raw[]): Pair[] {
   for (let i = 0; i < sorted.length; i++)
     for (let j = i + 1; j < sorted.length; j++)
       pairs.push({ id: pairId(sorted[i].id, sorted[j].id), a: sorted[i].id, b: sorted[j].id, facts: facts(sorted[i], sorted[j]) });
-  return pairs;
+  const rank = (p: Pair) => createHash("sha256").update(p.id).digest("hex");
+  return pairs.sort((p, q) => (rank(p) < rank(q) ? -1 : 1));
 }
 
 function main() {
