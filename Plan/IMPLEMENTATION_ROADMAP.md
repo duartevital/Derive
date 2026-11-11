@@ -2,7 +2,7 @@
 
 _Updated 2026-11-11 for a personal side project: evenings and weekends, no budget beyond a domain, self-hosted on your own server._
 
-**Active milestone: 0.** Steps and checkboxes: [`milestones/milestone-0.md`](milestones/milestone-0.md). Milestone 1 part A (renderer spike on placeholder data) may run alongside it: [`milestones/milestone-1.md`](milestones/milestone-1.md).
+**Active milestone: 1.** Steps and checkboxes: [`milestones/milestone-1.md`](milestones/milestone-1.md). Milestone 0 is done: [`milestones/milestone-0.md`](milestones/milestone-0.md).
 
 Each milestone gets its own step-by-step file in `milestones/` when it becomes active, or earlier for a part that does not depend on the previous milestone's result. This file keeps the goals, go/no-go criteria and decisions taken; the milestone file keeps the steps.
 
@@ -25,7 +25,7 @@ Each milestone gets its own step-by-step file in `milestones/` when it becomes a
 
 ## Milestone 0: Edge quality spike (one weekend, no UI)
 
-_Active. Steps: [`milestones/milestone-0.md`](milestones/milestone-0.md)._
+_Done 2026-11-11. Steps: [`milestones/milestone-0.md`](milestones/milestone-0.md)._
 
 - Pick **about 30 works** in one neighbourhood (existential science fiction and its neighbours), all four media, including 5 or 6 albums. (Chosen: 29 works, 5 albums.)
 - Write the profile and judge prompts (see AI_ARCHITECTURE.md). Run them. Plain scripts, JSON files.
@@ -39,7 +39,7 @@ Keep the rated spreadsheet. It's your regression set for every later prompt chan
 
 ## Milestone 1: Graph interaction spike (a few evenings)
 
-_Part A, the renderer timebox on placeholder data, may start before the Milestone 0 go/no-go: risk 3 does not depend on edge quality (decided 2026-11-11). Everything else here waits for Milestone 0 to pass. Steps: [`milestones/milestone-1.md`](milestones/milestone-1.md)._
+_Active. Part A (renderer timebox on placeholder data) ran before the Milestone 0 go/no-go, because risk 3 does not depend on edge quality. Part B runs on `m0-graph.json`. Steps: [`milestones/milestone-1.md`](milestones/milestone-1.md)._
 
 - Vite + React + TypeScript + Sigma.js. Load the 30-work JSON.
 - Build only: focus neighbourhood, click node to expand, click edge to open the panel, pinned layout on expansion.

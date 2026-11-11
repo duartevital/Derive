@@ -1,6 +1,6 @@
 # Milestone 0: Edge quality spike
 
-_Last updated: 2026-11-11. Status: **in progress** (steps 1 to 6 and 9 done; rating skipped)_
+_Last updated: 2026-11-11. Status: **done** (steps 1 to 6 and 9 done; rating, steps 7 and 8, deferred until before Milestone 3)_
 
 Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
