@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 1, see `Plan/milestones/milestone-1.md`. Part A done (Sigma kept). Part B steps 5 and 6 done: the app loads `web/public/m0-graph.json` (29 works, 153 edges, AI-inferred edges unreviewed) with focus and expansion. Next: step 7, the edge panel. Milestone 0 is done; its human rating is deferred and must happen before the public site (Milestone 3).
+Active: Milestone 1, see `Plan/milestones/milestone-1.md`. Part A done (Sigma kept). Part B steps 5 to 7 done: the app loads `web/public/m0-graph.json` (29 works, 153 edges, AI-inferred edges unreviewed) with focus, expansion and the edge panel. Next: step 8, the one-person test (your time). Milestone 0 is done; its human rating is deferred and must happen before the public site (Milestone 3).
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build` (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

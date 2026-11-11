@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import Sigma from "sigma";
-import type { Graph } from "../../shared/types.ts";
+import type { Edge, Graph, Node } from "../../shared/types.ts";
 import { stress, toGraphology } from "./buildGraph.ts";
+import { EdgePanel, PANEL_WIDTH } from "./EdgePanel.tsx";
 import { expand, type Focus } from "./focus.ts";
 import { EdgeStyledProgram } from "./programs/edgeStyled.ts";
 import { NodeGlyphProgram } from "./programs/nodeGlyph.ts";
@@ -15,10 +16,11 @@ import { BACKGROUND, withAlpha } from "./style.ts";
 //   ?fixture     placeholder graph instead of m0-graph.json
 //   ?stress      4 copies of the graph, 600 edges (renderer test)
 
-interface Picked {
-  kind: "node" | "edge";
-  text: string;
-  note?: string;
+interface Opened {
+  edge: Edge;
+  source: Node;
+  target: Node;
+  others: Edge[];
 }
 
 const DIM_NODE = withAlpha("#5a6070", 0.35);
@@ -29,8 +31,11 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   const container = useRef<HTMLDivElement>(null);
   const [data, setData] = useState<Graph | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [picked, setPicked] = useState<Picked | null>(null);
+  const [selectedTitle, setSelectedTitle] = useState<string | null>(null);
+  const [opened, setOpened] = useState<Opened | null>(null);
   const [fps, setFps] = useState<number | null>(null);
+  // Lets the panel (React) reach the renderer (effect).
+  const api = useRef<{ openEdge: (id: string) => void; closeEdge: () => void } | null>(null);
 
   useEffect(() => {
     fetch(src)
@@ -42,7 +47,10 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   useEffect(() => {
     if (!data || !container.current) return;
     const params = new URLSearchParams(location.search);
-    const g = toGraphology(params.has("stress") ? stress(data, 4, 600) : data);
+    const source = params.has("stress") ? stress(data, 4, 600) : data;
+    const g = toGraphology(source);
+    const nodesById = new Map(source.nodes.map((n) => [n.id, n]));
+    const edgesById = new Map(source.edges.map((e) => [e.id, e]));
     const neighbors = (id: string) => g.neighbors(id);
 
     const works = g.filterNodes((_, a) => a.kind === "work");
@@ -51,9 +59,22 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
 
     let focus: Focus = expand(null, start, neighbors);
     let sharp = new Set(focus.shown);
+    let hoveredEdge: string | null = null;
+    let openedEdge: string | null = null;
     // Nodes joining the focus animate out from the clicked node (D3); the rest never move.
     let anim: { from: { x: number; y: number }; nodes: Set<string>; t0: number } | null = null;
     let raf = 0;
+
+    const inFocus = (edge: string) => {
+      const [s, t] = g.extremities(edge);
+      return sharp.has(s) && sharp.has(t);
+    };
+    // Only edges of the selected work are bright, and only they respond to
+    // hover and click; faint focus edges are background.
+    const isBright = (edge: string) => g.hasExtremity(edge, focus.selected);
+    // The selected work and its neighbours are fully lit; older focus nodes
+    // (earlier neighbours, visited works) stay clickable but quieter.
+    const isNear = (node: string) => node === focus.selected || g.areNeighbors(node, focus.selected);
 
     const renderer = new Sigma(g, container.current, {
       nodeProgramClasses: { glyph: NodeGlyphProgram },
@@ -78,9 +99,13 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         if (!sharp.has(node)) {
           return { ...attrs, color: DIM_NODE, glow: 0, size: attrs.size * 0.6, label: null, forceLabel: false, zIndex: 0 };
         }
-        const out: Record<string, unknown> = { ...attrs, glow: 1, zIndex: 1 };
+        const out: Record<string, unknown> = isNear(node)
+          ? { ...attrs, glow: 1, zIndex: 1 }
+          : { ...attrs, color: withAlpha(attrs.color, 0.55), glow: 0, size: attrs.size * 0.85, zIndex: 1 };
         if (node === focus.selected) Object.assign(out, { size: attrs.size * 1.5, forceLabel: true, zIndex: 2 });
         else if (focus.visited.includes(node)) out.forceLabel = true;
+        // Endpoints of the hovered or opened edge always show their labels.
+        for (const e of [hoveredEdge, openedEdge]) if (e && g.hasExtremity(e, node)) out.forceLabel = true;
         if (anim?.nodes.has(node)) {
           const t = Math.min(1, (performance.now() - anim.t0) / ANIMATION_MS);
           const k = 1 - (1 - t) ** 3; // ease out
@@ -89,16 +114,14 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         }
         return out;
       },
-      // Three tiers so the focus is not a hairball: edges of the selected work
-      // are bright; other edges inside the focus are faint but clickable;
-      // everything else is the dim field. (The trail belongs in the trail bar,
-      // Milestone 3, not on the canvas.)
+      // Tiers so the focus is not a hairball: the hovered or opened edge is
+      // brightest; edges of the selected work are bright; other edges inside
+      // the focus are faint but clickable; everything else is the dim field.
+      // (The trail belongs in the trail bar, Milestone 3, not on the canvas.)
       edgeReducer: (edge, attrs) => {
-        const [s, t] = g.extremities(edge);
-        if (!sharp.has(s) || !sharp.has(t)) return { ...attrs, color: DIM_EDGE, size: 0.5, dashed: false, zIndex: 0 };
-        if (s === focus.selected || t === focus.selected) {
-          return { ...attrs, zIndex: 2 };
-        }
+        if (!inFocus(edge)) return { ...attrs, color: DIM_EDGE, size: 0.5, dashed: false, zIndex: 0 };
+        if (edge === hoveredEdge || edge === openedEdge) return { ...attrs, size: attrs.size * 1.8 + 1, zIndex: 3 };
+        if (isBright(edge)) return { ...attrs, zIndex: 2 };
         return { ...attrs, color: withAlpha(attrs.color, 0.16), size: 0.6, zIndex: 1 };
       },
     });
@@ -109,8 +132,9 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       else anim = null;
     };
 
-    // Move the camera to fit the sharp layer (Sigma v3 has no helper for this).
-    // Measured in screen pixels at the current camera, then scaled.
+    // Move the camera to fit the sharp layer (Sigma v3 has no helper for this),
+    // measured in screen pixels at the current camera, then scaled. The right
+    // side is kept clear for the edge panel, so opening it never moves the graph.
     const PAD = 70; // room for labels
     const fitFocus = (duration: number) => {
       const camera = renderer.getCamera();
@@ -119,18 +143,47 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       const xs = pts.map((p) => p.x);
       const ys = pts.map((p) => p.y);
       const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-      const scale = Math.max((x1 - x0) / (width - 2 * PAD), (y1 - y0) / (height - 2 * PAD));
-      const center = renderer.viewportToFramedGraph({ x: (x0 + x1) / 2, y: (y0 + y1) / 2 });
+      const usableWidth = Math.max(200, width - 2 * PAD - PANEL_WIDTH);
+      const scale = Math.max((x1 - x0) / usableWidth, (y1 - y0) / (height - 2 * PAD));
       const ratio = Math.min(1, Math.max(0.15, camera.ratio * scale));
+      // Put the bounding box centre half a panel left of the screen centre.
+      const shift = (PANEL_WIDTH / 2) * (ratio / camera.ratio);
+      const center = renderer.viewportToFramedGraph({ x: (x0 + x1) / 2 + shift, y: (y0 + y1) / 2 });
       const state = { x: center.x, y: center.y, ratio };
       if (duration) camera.animate(state, { duration });
       else camera.setState(state);
     };
 
+    const openEdge = (edge: string) => {
+      const e = edgesById.get(edge);
+      if (!e) return;
+      const [s, t] = g.extremities(edge);
+      openedEdge = edge;
+      renderer.refresh();
+      setOpened({
+        edge: e,
+        source: nodesById.get(e.source)!,
+        target: nodesById.get(e.target)!,
+        others: g
+          .edges(s, t)
+          .concat(g.edges(t, s))
+          .filter((id) => id !== edge)
+          .map((id) => edgesById.get(id)!)
+          .filter(Boolean),
+      });
+    };
+    const closeEdge = () => {
+      openedEdge = null;
+      renderer.refresh();
+      setOpened(null);
+    };
+    api.current = { openEdge, closeEdge };
+
     const select = (node: string) => {
       const before = sharp;
       focus = expand(focus, node, neighbors);
       sharp = new Set(focus.shown);
+      if (openedEdge && !isBright(openedEdge)) closeEdge();
       const joining = new Set(focus.shown.filter((n) => !before.has(n)));
       if (joining.size) {
         const { x, y } = g.getNodeAttributes(node);
@@ -141,38 +194,38 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         renderer.refresh();
       }
       fitFocus(ANIMATION_MS);
-      setPicked({ kind: "node", text: g.getNodeAttribute(node, "label") });
+      setSelectedTitle(g.getNodeAttribute(node, "label"));
     };
     fitFocus(0);
-    setPicked({ kind: "node", text: g.getNodeAttribute(start, "label") });
+    setSelectedTitle(g.getNodeAttribute(start, "label"));
 
     // The dim layer is not interactive: ignore anything outside the focus.
     renderer.on("clickNode", ({ node }) => {
       if (sharp.has(node) && node !== focus.selected) select(node);
     });
     renderer.on("clickEdge", ({ edge }) => {
-      const [s, t] = g.extremities(edge);
-      if (!sharp.has(s) || !sharp.has(t)) return;
-      const a = g.getEdgeAttributes(edge);
-      setPicked({
-        kind: "edge",
-        text: `${g.getNodeAttribute(s, "label")} → ${g.getNodeAttribute(t, "label")} · ${a.dimension}`,
-        note:
-          a.provenance === "ai_inferred"
-            ? `AI-inferred${a.reviewed ? "" : ", not yet reviewed"}`
-            : a.provenance === "factual"
-              ? "Documented fact"
-              : a.provenance,
-      });
+      if (isBright(edge)) openEdge(edge);
     });
-    const setCursor = (c: string) => () => (container.current!.style.cursor = c);
-    renderer.on("enterEdge", setCursor("pointer"));
-    renderer.on("leaveEdge", setCursor(""));
-    renderer.on("enterNode", ({ node }) => sharp.has(node) && setCursor("pointer")());
-    renderer.on("leaveNode", setCursor(""));
+    renderer.on("clickStage", () => openedEdge && closeEdge());
+    renderer.on("enterEdge", ({ edge }) => {
+      if (!isBright(edge)) return;
+      hoveredEdge = edge;
+      container.current!.style.cursor = "pointer";
+      renderer.refresh();
+    });
+    renderer.on("leaveEdge", () => {
+      if (!hoveredEdge) return;
+      hoveredEdge = null;
+      container.current!.style.cursor = "";
+      renderer.refresh();
+    });
+    renderer.on("enterNode", ({ node }) => {
+      if (sharp.has(node)) container.current!.style.cursor = "pointer";
+    });
+    renderer.on("leaveNode", () => (container.current!.style.cursor = ""));
 
-    // Probe hooks for headless checks (hit area, frame time, expansion).
-    (window as unknown as { __derive: unknown }).__derive = { renderer, graph: g, select, focus: () => focus };
+    // Probe hooks for headless checks (hit area, frame time, expansion, panel).
+    (window as unknown as { __derive: unknown }).__derive = { renderer, graph: g, select, openEdge, focus: () => focus };
 
     // Rough frame-rate readout.
     let frames = 0;
@@ -193,6 +246,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     return () => {
       cancelAnimationFrame(raf);
       cancelAnimationFrame(fpsRaf);
+      api.current = null;
       renderer.kill();
     };
   }, [data]);
@@ -202,8 +256,8 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     <>
       <div ref={container} style={{ position: "absolute", inset: 0, background: BACKGROUND }} />
       <div style={{ position: "absolute", left: 16, top: 12, fontSize: 13, maxWidth: 560 }}>
-        <div>{picked ? `${picked.kind}: ${picked.text}` : "Loading…"}</div>
-        {picked?.note && <div style={{ opacity: 0.7, marginTop: 2 }}>{picked.note}</div>}
+        {selectedTitle ?? "Loading…"}
+        <div style={{ opacity: 0.55, marginTop: 2 }}>Click a bright work to move there, or a line to see why it exists.</div>
       </div>
       <p style={{ position: "absolute", left: 16, bottom: 8, margin: 0, fontSize: 12, opacity: 0.6 }}>
         {placeholder
@@ -211,6 +265,13 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
           : "Solid line: documented fact. Dashed line: AI-inferred, not yet reviewed."}
         {fps !== null && ` · ${fps} fps`}
       </p>
+      {opened && (
+        <EdgePanel
+          {...opened}
+          onOpen={(id) => api.current?.openEdge(id)}
+          onClose={() => api.current?.closeEdge()}
+        />
+      )}
     </>
   );
 }

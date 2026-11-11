@@ -1,31 +1,34 @@
 // Focus neighbourhood (MVP_SPEC.md → "Graph canvas", milestone 1 step 6).
-// The sharp layer is the selected work, its neighbours and the works already
-// visited. Expanding adds the new neighbours; past the cap, the oldest
-// unvisited neighbours that are not next to the selection fade back.
+// The sharp layer is the selected work and its neighbours, plus the previous
+// selection and its neighbours. Anything older fades back into the dim field
+// (the trail bar, Milestone 3, keeps the history). The cap is a safety limit.
 
 export interface Focus {
   selected: string;
-  visited: string[]; // trail, oldest first
+  visited: string[]; // every work selected so far, oldest first
+  recent: string[]; // the last FOCUS_WINDOW selections, oldest first
   shown: string[]; // sharp nodes, oldest first
 }
 
 export const FOCUS_CAP = 40;
+export const FOCUS_WINDOW = 2;
 
 type Neighbors = (id: string) => string[];
 
 export function expand(f: Focus | null, id: string, neighbors: Neighbors, cap = FOCUS_CAP): Focus {
-  const prev = f ?? { selected: "", visited: [], shown: [] };
+  const prev = f ?? { selected: "", visited: [], recent: [], shown: [] };
   const visited = prev.visited.includes(id) ? prev.visited : [...prev.visited, id];
-  const around = [id, ...neighbors(id)];
-  const shown = [...prev.shown, ...around.filter((n) => !prev.shown.includes(n))];
+  const recent = [...prev.recent.filter((r) => r !== id), id].slice(-FOCUS_WINDOW);
 
-  // Visited works and the current neighbourhood always stay, so the cap is
-  // soft once the trail alone is longer than it.
-  const keep = new Set([...visited, ...around]);
+  const shown: string[] = [];
+  for (const r of recent) for (const n of [r, ...neighbors(r)]) if (!shown.includes(n)) shown.push(n);
+
+  // Past the cap, drop the oldest nodes that are not around the current selection.
+  const keep = new Set([id, ...neighbors(id)]);
   while (shown.length > cap) {
     const i = shown.findIndex((n) => !keep.has(n));
     if (i < 0) break;
     shown.splice(i, 1);
   }
-  return { selected: id, visited, shown };
+  return { selected: id, visited, recent, shown };
 }

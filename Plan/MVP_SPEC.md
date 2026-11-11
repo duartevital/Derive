@@ -1,6 +1,6 @@
 # MVP Specification
 
-_2026-11-10_
+_2026-11-11_
 
 ## Goal
 
@@ -99,7 +99,7 @@ Creators are metadata on the work in the MVP, not nodes. Adding them as nodes pu
 
 ### Graph canvas
 - Dark background. The full graph sits behind as a dim, non-interactive field so the user senses scale.
-- The **focus neighbourhood** is sharp and interactive: the selected node, its neighbours, and nodes already visited on the trail. Cap at about 40 visible interactive nodes; oldest unvisited neighbours fade back.
+- The **focus neighbourhood** is sharp and interactive: the selected node and its neighbours, plus the previous selection and its neighbours, drawn quieter. Anything older fades back into the dim field; the trail bar keeps the history. Cap at about 40 visible interactive nodes.
 - Works: one glyph shape per medium, one hue per medium. Concepts: smaller, ring-shaped, neutral colour, label always shown.
 - Edges: hue by dimension; solid for factual, fine dashed for AI-inferred; width by strength. Hit area at least 10 px wide regardless of drawn width.
 - Layout: force-directed, existing nodes pinned when new ones arrive, new ones animate out from the clicked node.
