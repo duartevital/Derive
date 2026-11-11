@@ -61,30 +61,10 @@ export function toGraphology(data: Graph): Graphology {
       color: DIMENSION_COLOR[e.dimension],
       size: 0.5 + e.strength * 4,
       dashed: e.provenance === "ai_inferred",
+      reviewed: e.reviewed,
     });
   }
-  // Spike only: the plan precomputes ForceAtlas2 offline (ARCHITECTURE.md → Layout).
+  // One layout on load; the focus reuses these positions (milestone 1 D3).
   forceAtlas2.assign(g, { iterations: 400, settings: { ...forceAtlas2.inferSettings(g), scalingRatio: 8 } });
   return g;
-}
-
-// Focus neighbourhood for the two-layer look: the node, its neighbours, then
-// neighbours of neighbours, capped at `cap` nodes.
-export function focusSet(g: Graphology, start: string, cap = 40): Set<string> {
-  const out = new Set([start]);
-  let frontier = [start];
-  while (frontier.length && out.size < cap) {
-    const next: string[] = [];
-    for (const n of frontier) {
-      for (const m of g.neighbors(n)) {
-        if (out.size >= cap) break;
-        if (!out.has(m)) {
-          out.add(m);
-          next.push(m);
-        }
-      }
-    }
-    frontier = next;
-  }
-  return out;
 }
