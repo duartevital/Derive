@@ -1,6 +1,6 @@
 # Architecture
 
-_2026-11-10_
+_2026-11-11_
 
 ## Recommended for the MVP: no backend
 
@@ -32,7 +32,7 @@ flowchart LR
 |---|---|---|
 | Frontend | React + TypeScript, built with Vite | A single-page canvas app has no need for server rendering. Plain and fast |
 | Graph rendering | Sigma.js v3 + Graphology | WebGL 2D, edge events, layout and path algorithms included, scales later |
-| Layout | ForceAtlas2 precomputed offline for the background field; small live force simulation for the focus neighbourhood | Stable positions, no jitter on load |
+| Layout | ForceAtlas2 for the background field; the focus neighbourhood reuses those positions, with new nodes animating out from the clicked one. Milestone 1 runs ForceAtlas2 in the browser on load; precompute it offline if load time ever suffers | Stable positions, no jitter, no live simulation |
 | State | URL for the trail; in-memory for everything else | Shareable trails for free |
 | Data | One `graph.json` (well under 1 MB) | No database to run |
 | Pipeline | TypeScript scripts run with Node, one folder of JSON files per step | Same language as the frontend, so types for nodes and edges are shared. Each step is re-runnable and diffable in git |
