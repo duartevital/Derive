@@ -1,6 +1,6 @@
 # Milestone 0: Edge quality spike
 
-_Last updated: 2026-11-10. Status: **in progress** (step 1 done)_
+_Last updated: 2026-11-10. Status: **in progress** (steps 1 and 2 done)_
 
 Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -30,10 +30,10 @@ Decide before the step that needs it. Mark each one decided, with the date and t
   - [x] `effort` always set explicitly; structured outputs validated with zod
 
 ### 2. Choose the 30 works — PR 2
-- [ ] Draft list: one neighbourhood (existential science fiction and neighbours), all four media, 6 albums, only works with a substantial Wikipedia article
-- [ ] **You:** edit and approve the list
-- [ ] `resolve.ts`: search Wikidata by title, write candidate QIDs
-- [ ] **You:** confirm each QID in `pipeline/works.yaml` (no QIDs from memory)
+- [x] Draft list in `pipeline/works.yaml`: one neighbourhood (existential science fiction and neighbours), all four media, 6 albums, only works with a substantial Wikipedia article
+- [x] **You:** edit and approve the list
+- [x] `resolve.ts`: search Wikidata by title, write candidate QIDs to `pipeline/data/00-resolve.json` (falls back to a class-filtered search for generic titles)
+- [x] **You:** confirm each QID in `pipeline/works.yaml` (no QIDs from memory). Reviewed in `00-resolve.json`; candidates without an English Wikipedia article removed
 
 ### 3. Ingest (free) — PR 2
 - [ ] `ingest.ts`: Wikidata label, type, year, creators, `based on` / `influenced by` / `movement`
