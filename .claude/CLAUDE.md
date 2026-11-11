@@ -39,11 +39,11 @@ Detail lives in the plan files; this is the orientation.
 - **Pipeline:** ingest (Wikidata + Wikipedia only) → facet profile per work (LLM) → concepts (embeddings + LLM + human merge) → per-facet embeddings (local, CPU) → candidate pairs → pair judge (LLM, prefers rejecting) → automatic filters → human review → publish.
 - **Non-negotiables from the vision:** the edge explanation is the product; concepts are nodes, not tags; provenance (factual / ai_inferred / curated / community) is always stored and shown; small and dense beats large and thin; only reviewed edges ship.
 - **Day-one data rules:** stable IDs on every node and edge, Wikidata QID on works, `graph.json` shaped as `nodes` + `edges` lists, prompts versioned with the version stored on each edge.
-- **Order of work:** Milestone 0 (edge quality spike, 30 works, no UI) → 1 (graph interaction spike) → 2 (full dataset) → 3 (polish and publish) → 4 (show people). Every milestone is a valid stopping point. Milestone 0 had a go/no-go decision; it was passed on the model's verdicts alone, with human rating deferred until before Milestone 3.
+- **Order of work:** Milestone 0 (edge quality spike, 30 works, no UI) → 1 (graph interaction spike) → 2 (concepts, then more data) → 3 (polish, private) → 4 (publish and show people, much later). Every milestone is a valid stopping point. Milestone 0 had a go/no-go decision; it was passed on the model's verdicts alone. AI verdicts are accepted as they are; human rating and "only reviewed edges ship" apply only to publishing (Milestone 4).
 
 ## Current state
 
-Active: Milestone 1, see `Plan/milestones/milestone-1.md`. Part A done (Sigma kept). Part B steps 5 to 7 done: the app loads `web/public/m0-graph.json` (29 works, 153 edges, AI-inferred edges unreviewed) with focus, expansion and the edge panel. Next: step 8, the one-person test (your time). Milestone 0 is done; its human rating is deferred and must happen before the public site (Milestone 3).
+Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A: concept nodes and `embodies` edges on the 29 works, then concepts in the app. Next: step 1, one model call to propose concepts. Milestones 0 and 1 are done; the app loads `web/public/m0-graph.json` (29 works, 153 unreviewed AI-inferred edges) with focus, expansion and the edge panel.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build` (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

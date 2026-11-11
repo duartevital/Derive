@@ -2,7 +2,7 @@
 
 _Updated 2026-11-11 for a personal side project: evenings and weekends, no budget beyond a domain, self-hosted on your own server._
 
-**Active milestone: 1.** Steps and checkboxes: [`milestones/milestone-1.md`](milestones/milestone-1.md). Milestone 0 is done: [`milestones/milestone-0.md`](milestones/milestone-0.md).
+**Active milestone: 2.** Steps and checkboxes: [`milestones/milestone-2.md`](milestones/milestone-2.md). Milestones 0 and 1 are done: [`milestones/milestone-0.md`](milestones/milestone-0.md), [`milestones/milestone-1.md`](milestones/milestone-1.md).
 
 Each milestone gets its own step-by-step file in `milestones/` when it becomes active, or earlier for a part that does not depend on the previous milestone's result. This file keeps the goals, go/no-go criteria and decisions taken; the milestone file keeps the steps.
 
@@ -35,11 +35,13 @@ _Done 2026-11-11. Steps: [`milestones/milestone-0.md`](milestones/milestone-0.md
 
 Keep the rated spreadsheet. It's your regression set for every later prompt change.
 
-**Decided 2026-11-11: proceed without human rating.** 149 of 406 pairs accepted by the Sonnet judge (37%). You chose to use the model's verdicts as they are for now, to get something working, so risk 1 (edge quality) and risk 5 (review time) are not yet tested. Edges ship to Milestone 1 as `reviewed: false`. Before the public site (Milestone 3) the 40-edge sample must be rated and this decision revisited, because only reviewed edges ship.
+**Decided 2026-11-11: proceed without human rating.** 149 of 406 pairs accepted by the Sonnet judge (37%). You chose to use the model's verdicts as they are for now, to get something working, so risk 1 (edge quality) and risk 5 (review time) are not yet tested. Edges ship as `reviewed: false`.
+
+**Decided 2026-11-11: AI verdicts accepted as they are.** No review step in Milestones 2 and 3. The 40-edge rating and the "only reviewed edges ship" rule apply only to publishing (Milestone 4).
 
 ## Milestone 1: Graph interaction spike (a few evenings)
 
-_Active. Part A (renderer timebox on placeholder data) ran before the Milestone 0 go/no-go, because risk 3 does not depend on edge quality. Part B runs on `m0-graph.json`. Steps: [`milestones/milestone-1.md`](milestones/milestone-1.md)._
+_Done 2026-11-11. Part A (renderer timebox on placeholder data) ran before the Milestone 0 go/no-go, because risk 3 does not depend on edge quality. Part B ran on `m0-graph.json`. Steps: [`milestones/milestone-1.md`](milestones/milestone-1.md)._
 
 - Vite + React + TypeScript + Sigma.js. Load the 30-work JSON.
 - Build only: focus neighbourhood, click node to expand, click edge to open the panel, pinned layout on expansion.
@@ -47,30 +49,36 @@ _Active. Part A (renderer timebox on placeholder data) ran before the Milestone 
   - **Decided 2026-11-11: Sigma v3 kept.** Part A done in about 0.25 h of agent time. Every look item from `MVP_SPEC.md` → "Graph canvas" worked on placeholder data: glow, glyph per medium, dashed AI-inferred edges, 10 px edge hit area, dim background. The stress graph (148 nodes, 600 edges) never dropped below 117 fps on the laptop. What fought back was minor: custom shaders must premultiply alpha, and edge `size` is the full width.
 - Show it to one person without explaining it. Do they click an edge on their own? Do they get past five nodes?
 
-## Milestone 2: Full dataset (2 to 3 weeks of evenings, mostly curation)
+## Milestone 2: Concepts, then more data
 
-- Choose the 120 works and neighbourhoods (see MVP_SPEC.md). This is editorial work, give it real time.
-- Run the pipeline, merge concepts by hand, review all edges.
+_Active. Steps: [`milestones/milestone-2.md`](milestones/milestone-2.md)._
+
+- **Part A: concepts on the 29 works.** Concept nodes and `embodies` edges, shown in the app. Comes before polish because concepts change the shape of the graph.
+- **Part B: towards 120 works and neighbourhoods** (see MVP_SPEC.md), decided after part A. Editorial work plus the biggest model usage of the project.
 - Add factual edges from Wikidata.
 - Check: connected graph, no orphans, no concept touching more than about 15% of works.
 
-## Milestone 3: Polish and publish (about two weeks)
+## Milestone 3: Polish (about two weeks)
+
+_Decided 2026-11-11: polish only, not publish. Going public is a long way off, so it moved to Milestone 4._
 
 - Dimension filter, random start, title filter, trail in the URL.
 - Dim background field of the full graph, visual identity per medium, transitions.
 - Provenance styling, source links, attribution page.
 - A chosen landing neighbourhood. Never open on an empty canvas.
+- Runs locally, or privately on your home server. No review gate: AI verdicts as they are.
+
+## Milestone 4: Publish and show people (optional, much later)
+
+- Rate the 40-edge sample (Milestone 0 steps 7 and 8) and review the edges: only reviewed edges go public.
 - Deploy the static files to your home server behind your existing reverse proxy.
-
-## Milestone 4: Show it to a few people (optional)
-
-Send the link to 3 to 5 friends. Ask what they found interesting and whether they'd open it again. This replaces the formal ten-stranger test.
+- Send the link to 3 to 5 friends. Ask what they found interesting and whether they'd open it again. This replaces the formal ten-stranger test.
 
 ## Where you can stop
 
 - **After 0:** the edges were weak. You learned that for a few euros and a weekend.
-- **After 3:** a finished personal project you can link to and write about.
-- **After 4:** you also know whether anyone else cares.
+- **After 3:** a finished, polished personal project you enjoy using.
+- **After 4:** it is public, and you know whether anyone else cares.
 
 ## If you ever want more
 

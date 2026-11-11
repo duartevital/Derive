@@ -124,7 +124,7 @@ Every edge carries:
 | `reviewed_by`, `reviewed_at` | null if unreviewed |
 | `evidence` | the two facet excerpts the judge relied on |
 
-The UI draws these differently: solid line for factual, fine dashed for AI-inferred, a small mark for curated. In the MVP, publish only reviewed edges; the `ai_inferred` label still tells the user a model proposed it.
+The UI draws these differently: solid line for factual, fine dashed for AI-inferred, a small mark for curated. Only reviewed edges go public (Milestone 4); until then the app shows unreviewed AI verdicts, marked as such; the `ai_inferred` label still tells the user a model proposed it.
 
 ## Worked example: Blade Runner 2049
 
