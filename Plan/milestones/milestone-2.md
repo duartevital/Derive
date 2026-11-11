@@ -1,14 +1,15 @@
 # Milestone 2: Concepts, then more data
 
-_Last updated: 2026-11-11. Status: **active**. Part A planned (D1 to D5 decided); part B not yet decided (D6)_
+_Last updated: 2026-11-11. Status: **active**. Part A done; part B planned (D7 to D11 decided, D12 open)_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
-Part A adds concept nodes and `embodies` edges to the 29 works we already have. Concepts are the main missing piece of the product, and they change the shape of the graph (hub nodes, cross-media jumps), so polish waits until they exist. Part B grows the dataset towards 120 works. Whether and how is decided after part A (D6).
+Part A adds concept nodes and `embodies` edges to the 29 works we already have. Concepts are the main missing piece of the product, and they change the shape of the graph (hub nodes, cross-media jumps), so polish waits until they exist. Part B grows the dataset towards 120 works (D6, decided after part A).
 
 Rules:
 - AI verdicts are accepted as they are (decided 2026-11-11). Concepts and `embodies` edges ship as `ai_inferred`, `reviewed: false`, like the Milestone 0 edges. No review step.
-- Profiles are not re-run. Part A uses the 29 `profile.v2` files in `pipeline/data/01-profiles/` as they are.
+- Profiles and judgements are never re-run. The 29 `profile.v2` files and the 406 judged pairs are kept as they are; part B only adds to them.
+- Every model run gets its own go-ahead, with the call count and expected tokens quoted from the measured averages. Long runs happen outside working hours.
 
 ## Open decisions
 
@@ -19,7 +20,14 @@ Rules:
 | D3 | Concept size and count | Each concept touches 2 to 5 works; aim for 10 to 14 concepts. 15% of 29 works is about 4, which is too tight to be useful at this size, so the cap is 5 (17%) until the dataset grows. A concept on 1 work is an orphan and is dropped | Step 1 | decided 2026-11-11: as proposed |
 | D4 | Human pass on the concept list | None. The list is accepted as the model writes it, in line with the decision above. It lives in a committed file, so renaming or deleting a concept later is a hand edit | Step 2 | decided 2026-11-11: as proposed |
 | D5 | `related_concept` edges (concept to concept) | Skip in part A. They are `curated` by definition, so they need you | — | decided 2026-11-11: as proposed |
-| D6 | Part B: grow to about 120 works? | Decide after part A, once concepts are visible in the app. If yes: new works in batches by neighbourhood (`MVP_SPEC.md` → "Dataset"), a local CPU embedding model for candidate pairs (new dependency), and a judge budget agreed before the run. Rough size: 91 profile calls (about 1M input tokens) and 10 to 15 judge calls per new work (about 900 to 1,400 calls, 6 to 9M input tokens). That is far more than Milestone 0 and has to be spread over several weekends | After step 6 | open |
+| D6 | Part B: grow to about 120 works? | Decide after part A, once concepts are visible in the app. If yes: new works in batches by neighbourhood (`MVP_SPEC.md` → "Dataset"), a local CPU embedding model for candidate pairs (new dependency), and a judge budget agreed before the run. Rough size: 91 profile calls (about 1M input tokens) and 10 to 15 judge calls per new work (about 900 to 1,400 calls, 6 to 9M input tokens). That is far more than Milestone 0 and has to be spread over several weekends | After step 6 | decided 2026-11-11: yes. Concepts help a lot and the connections make sense (step 5); steps in part B below |
+
+| D7 | Which works, and who picks them | Four new neighbourhoods from `MVP_SPEC.md` → "Dataset", about 22 works each: the uncanny and folk horror; memory, nostalgia and melancholy; dream logic and surrealism; systems, bureaucracy and absurdity. The existing set stays as the existential science fiction neighbourhood. About 12 bridge works that belong to two neighbourhoods. Media totals aim for 40 film and TV, 30 books, 25 games, 25 albums; albums may fall short if there are not enough with substantial articles, and that is fine. Claude drafts, you edit | Step 8 | decided 2026-11-11: as proposed |
+| D8 | QID confirmation for about 91 works | The resolver's top candidate is accepted when it has an English Wikipedia article and the year and medium match; you check only the ones it flags. Recorded as such, not as "all confirmed by you" | Step 8 | decided 2026-11-11: as proposed |
+| D9 | Embedding model | `@huggingface/transformers` (transformers.js) in Node with a small English model (`bge-small-en-v1.5`, 384 dimensions) on CPU. New dependency; the model downloads once (about 35 MB) into a git-ignored folder. Four vectors per work: themes and questions, mood, aesthetic, narrative | Step 12 | decided 2026-11-11: as proposed |
+| D10 | Candidate pairs per work | Per facet, the top k nearest works, plus works sharing a concept, plus one distant pick (close on one facet, far on the rest, other medium); pairs already judged are skipped; at most 12 new candidates per work. k is chosen in step 12 from how many of Milestone 0's 149 accepts fall inside the top k on the 29 works. That recall is an upper bound: top 3 of 28 works is a far bigger share than top 3 of 119, and bridges across neighbourhoods cannot be measured on the 29 | Step 12 | decided 2026-11-11: as proposed |
+| D11 | Concepts at 120 works | `concepts.v3` receives the 16 existing concepts (id, name, definition) and must keep them, so their ids stay stable for `?focus` and later trails; it may add works to them and adds new ones, to about 40 in total. 3 to 12 works per concept, hard cap 18 (15% of 120). Runs before candidates, because shared concepts are a candidate source | Step 11 | decided 2026-11-11: as proposed |
+| D12 | Cap on judged edges per work | Open until the degree distribution at 120 works is visible (step 14). `AI_ARCHITECTURE.md` suggests about 8; the Milestone 0 graph has up to 19 and reads fine | Step 14 | open |
 
 ## Part A: concepts on the 29 works
 
@@ -52,18 +60,57 @@ Notes from step 2: 16 concept nodes and 57 `embodies` edges (explanations 4 to 3
 Notes from step 4: most of it already worked from Milestone 1 (rings, labels, any sharp node is clickable, `?focus` takes any id, random start picks works). Added: the header shows a selected concept's definition; the edge panel shows a concept endpoint as name, "Concept · type" and definition instead of a Wikipedia link; the legend says rings are concepts; the camera keeps nodes clear of the taller header. Sharp layer over 200 simulated 10-click walks alternating works and concepts: median 16 nodes, 90th percentile 23, max 30, under the cap of 40. One headless walk in the browser (Low → machine voices → OK Computer → paranoid dread → Blade Runner → … → Eternal Sunshine) went 9 to 25 nodes. Concepts make the graph denser: the median work now has 13 neighbours (2 to 22).
 
 ### 5. Check the result (your time) — PR 2
-- [ ] **You:** click around for ten minutes. Do concepts make jumps across media feel natural, or are they noise? Note it in **Outcome**
+- [x] **You:** click around for ten minutes. Do concepts make jumps across media feel natural, or are they noise? Note it in **Outcome**. Done 2026-11-11: the connections make sense, and concepts are very important and help a lot
 
 ### 6. Close part A — PR 2
-- [ ] Fill in **Outcome**, record D6 in `IMPLEMENTATION_ROADMAP.md`, and if part B goes ahead, write its steps here
+- [x] Fill in **Outcome**, record D6 in `IMPLEMENTATION_ROADMAP.md`, and if part B goes ahead, write its steps here
 
 ## Part B: towards 120 works
 
-Not planned yet; depends on D6.
+Order follows `AI_ARCHITECTURE.md`: works, ingest, profiles, concepts, embeddings and candidates, judge, filters, export. Each model step runs over all new works at once, in capped runs; stopping between runs is always safe because finished outputs are kept. Expected usage, from the measured averages (profile 11.3k input and 1.8k output tokens per call, judge 6.2k and 0.7k): about 6 to 8M input tokens in total, two to three times Milestone 0.
+
+### 7. Never redo finished work (free) — PR 3
+- [ ] `profile.ts` and `judge.ts` skip any work or pair whose output file already exists, unless `--force` is given. Today they skip only through the response cache, which is per worktree and was empty here, so a plain run would re-profile the 29 works (about 330k tokens) and re-judge the 406 pairs
+- [ ] `--dry` on both prints how many calls a run would make and the expected tokens, without calling. Tests for the skip
+
+### 8. Choose the works (free, your time) — PR 4
+- [ ] Draft about 91 new works in `pipeline/works.yaml` per D7, grouped by neighbourhood, each with a `why` line; bridges marked
+- [ ] **You:** edit and approve the list
+- [ ] `resolve.ts` on the new works; accept or flag per D8. **You:** check the flagged ones
+
+### 9. Ingest (free) — PR 4
+- [ ] `ingest.ts` on the new works. Replace any work under 1,500 words, or without a themes, style or reception section, before any profile call. Albums need the most replacing
+- [ ] Record the final count per medium and neighbourhood here
+
+### 10. Profiles (model, about 91 calls) — PR 5
+- [ ] Unchanged `profile.v2`, Sonnet 5.5, effort medium, so old and new profiles are comparable
+- [ ] Runs of up to 50 calls (about 565k input and 90k output tokens each); 2 runs. Flag `low` confidence works; replace or drop them
+
+### 11. Concepts at 120 works (model, 1 or 2 calls) — PR 5
+- [ ] `pipeline/prompts/concepts.v3.md` and `concepts.ts` per D11: existing concepts as fixed seeds, new ones added. About 2,300 labels: expect about 60k input and 10 to 15k output tokens; if the output is cut off, split the call by label kind
+- [ ] Free checks as in step 1, plus: all 16 existing concept ids still present, no concept above 18 works
+
+### 12. Embeddings and candidates (free, new dependency) — PR 6
+- [ ] `pipeline/embed.ts` per D9 writes `pipeline/data/06-embeddings.json` (four vectors per work)
+- [ ] Measure on the 29 works: share of Milestone 0's 149 accepts inside the top k per facet for k = 2, 3, 4, 5. Pick k per D10 and record it here
+- [ ] `pipeline/candidates.ts` writes `02-candidates.json` per D10, ordered round-robin by work (each work's best candidate first), so a run stopped early still gives every work its strongest pairs
+- [ ] Quote the judge run: number of candidate pairs and expected tokens
+
+### 13. Judge (model, about 700 to 1,100 calls) — PR 7
+- [ ] `judge.ts` reads `02-candidates.json`; unchanged `judge.v2`, Sonnet 5.5, effort medium, so old and new edges are comparable. Each judgement also stores the facet that triggered the candidate
+- [ ] Runs of a size you choose each time (150 calls is about 0.9M input tokens), outside working hours. Log every run below
+
+### 14. Filters, export and checks (free) — PR 8
+- [ ] `filter.ts` on all accepted edges; decide D12 from the degree distribution
+- [ ] `export.ts` builds the full graph; checks: connected, no orphans, no concept above 18 works. Report works per medium, edges per work, acceptance rate overall, across media and for albums
+
+### 15. The app at full size (no model calls) — PR 8
+- [ ] Load time, frame rate, layout legibility and sharp-layer size over 10-click walks (cap 40) at about 160 nodes
+- [ ] **You:** click around again. Record in **Outcome**, and record the end of Milestone 2 in `IMPLEMENTATION_ROADMAP.md`
 
 ## Usage log
 
-Calls and tokens from `calls.jsonl` after each run. Expect part A to be about 1 call of 8 to 10k input tokens and 2 to 4k output tokens, less than two Milestone 0 judge calls.
+Calls and tokens from `calls.jsonl` after each run.
 
 | Date | Run | Calls | Input tokens | Output tokens |
 |---|---|---|---|---|
@@ -79,5 +126,9 @@ Calls and tokens from `calls.jsonl` after each run. Expect part A to be about 1 
 | Works with no concept | 0 |
 | `embodies` edges | 57 |
 | Sharp layer size over a 10-click walk | median 16, max 30 (200 simulated walks) |
-| Do concepts help? (step 5) | |
-| D6: grow to 120 works? | |
+| Do concepts help? (step 5) | Yes: connections make sense, concepts help a lot |
+| D6: grow to 120 works? | Yes (2026-11-11) |
+| Part B: works per medium | |
+| Part B: accepted / judged | |
+| Part B: concepts | |
+| Part B: edges per work (min, median, max) | |

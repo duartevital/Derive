@@ -54,7 +54,8 @@ _Done 2026-11-11. Part A (renderer timebox on placeholder data) ran before the M
 _Active. Steps: [`milestones/milestone-2.md`](milestones/milestone-2.md)._
 
 - **Part A: concepts on the 29 works.** Concept nodes and `embodies` edges, shown in the app. Comes before polish because concepts change the shape of the graph.
-- **Part B: towards 120 works and neighbourhoods** (see MVP_SPEC.md), decided after part A. Editorial work plus the biggest model usage of the project.
+- **Part B: towards 120 works and neighbourhoods** (see MVP_SPEC.md). Editorial work plus the biggest model usage of the project.
+  - **Decided 2026-11-11: go ahead with part B.** Part A gave 16 concepts covering all 29 works; in the app the connections make sense and concepts help a lot.
 - Add factual edges from Wikidata.
 - Check: connected graph, no orphans, no concept touching more than about 15% of works.
 
