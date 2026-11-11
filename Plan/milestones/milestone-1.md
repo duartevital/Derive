@@ -1,6 +1,6 @@
 # Milestone 1: Graph interaction spike
 
-_Last updated: 2026-11-11. Status: **active**. Part A done; part B in progress_
+_Last updated: 2026-11-11. Status: **done** (step 8, the one-person test, skipped)_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -70,7 +70,7 @@ Notes from steps 5 and 6: the focus rules live in `web/src/focus.ts` with tests.
 
 Notes from step 7: the panel is `web/src/EdgePanel.tsx`. Only the bright edges (those of the selected work) respond to hover and click, and only the selected work and its neighbours are fully lit; earlier focus nodes stay clickable but quieter, so nothing glows without a visible reason. Clicking empty space closes the panel, and the camera keeps the right side clear so opening it never moves the graph. The Milestone 0 graph has at most one edge per pair, so "also connected by" is built but never shows on this data.
 
-### 8. One-person test (your time) — PR 5
+### 8. One-person test (your time) — skipped 2026-11-11 by your choice
 - [ ] **You:** show it to one person without explaining it. Note whether they click an edge on their own, whether they get past five nodes, minutes spent, and what they said
 - [ ] Record the result in **Outcome** below and the decision in `IMPLEMENTATION_ROADMAP.md`
 
@@ -85,4 +85,4 @@ _Part A filled in at step 4 (2026-11-11)._
 | Clicked an edge without being told (step 8) | |
 | Got past five nodes (step 8) | |
 | Minutes spent (step 8) | |
-| Decision | |
+| Decision | 2026-11-11: test skipped, Milestone 1 closed; concepts next (Milestone 2) |
