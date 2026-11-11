@@ -1,0 +1,48 @@
+# Milestone 0 works: one neighbourhood (existential science fiction and its neighbours).
+# Drafted by Claude, reviewed by you.
+#
+# id:     stable, never changes once used (kebab-case title + year)
+# title:  search term for Wikidata
+# medium: film | tv | book | album | game
+# year:   disambiguation hint only; ingest takes the real year from Wikidata
+# qid:    confirmed from `npx tsx pipeline/resolve.ts` output (pipeline/data/00-resolve.json). Never from memory.
+# why:    one line on why it is in the set
+
+works:
+  # Film and TV (11)
+  - { id: blade-runner-1982, title: Blade Runner, medium: film, year: 1982, qid: Q184843, why: "Core: what makes a person; adapted from Dick" }
+  - { id: blade-runner-2049-2017, title: Blade Runner 2049, medium: film, year: 2017, qid: Q21500755, why: "Sequel; manufactured memory, being born vs made" }
+  - { id: 2001-a-space-odyssey-1968, title: "2001: A Space Odyssey", medium: film, year: 1968, qid: Q103474, why: "Core: evolution, machine mind, the unknowable" }
+  - { id: solaris-1972, title: Solaris, medium: film, year: 1972, qid: Q125772, why: "Tarkovsky; grief and the alien as mirror; adapted from Lem" }
+  - { id: stalker-1979, title: Stalker, medium: film, year: 1979, qid: Q200437, why: "Tarkovsky; desire and faith in the Zone; adapted from Roadside Picnic" }
+  - { id: ghost-in-the-shell-1995, title: Ghost in the Shell, medium: film, year: 1995, qid: Q1066948, why: "Cyberpunk; self in a synthetic body" }
+  - { id: arrival-2016, title: Arrival, medium: film, year: 2016, qid: Q20382729, why: "Language, time and choosing grief; adapted from Chiang" }
+  - { id: ex-machina-2014, title: Ex Machina, medium: film, year: 2014, qid: Q16635326, why: "Testing for a mind; creator and created" }
+  - { id: eternal-sunshine-of-the-spotless-mind-2004, title: Eternal Sunshine of the Spotless Mind, medium: film, year: 2004, qid: Q208269, why: "Bridge to memory and melancholy" }
+  - { id: neon-genesis-evangelion-1995, title: Neon Genesis Evangelion, medium: tv, year: 1995, qid: Q662, why: "Existential dread and self-worth inside mecha sci-fi" }
+  - { id: severance-2022, title: Severance, medium: tv, year: 2022, qid: Q101096725, why: "Split selves; bridge to bureaucracy and absurdity" }
+
+  # Books (7)
+  - { id: do-androids-dream-of-electric-sheep-1968, title: Do Androids Dream of Electric Sheep?, medium: book, year: 1968, qid: Q605249, why: "Source of Blade Runner; empathy as the human test" }
+  - { id: solaris-1961, title: Solaris, medium: book, year: 1961, qid: Q261281, why: "Lem; limits of understanding; source of the film" }
+  - { id: roadside-picnic-1972, title: Roadside Picnic, medium: book, year: 1972, qid: Q848517, why: "Strugatskys; source of Stalker" }
+  - { id: neuromancer-1984, title: Neuromancer, medium: book, year: 1984, qid: Q662029, why: "Cyberpunk origin; disembodied minds" }
+  - { id: never-let-me-go-2005, title: Never Let Me Go, medium: book, year: 2005, qid: Q951587, why: "Quiet acceptance of a made, short life" }
+  - { id: story-of-your-life-1998, title: Story of Your Life, medium: book, year: 1998, qid: Q7620415, why: "Chiang novella; source of Arrival" }
+  - { id: frankenstein-1818, title: Frankenstein, medium: book, year: 1818, qid: Q150827, why: "Distant-era anchor: creator abandons creation" }
+
+  # Games (6)
+  - { id: soma-2015, title: SOMA, medium: game, year: 2015, qid: Q15121353, why: "Consciousness copying and continuity of self" }
+  - { id: nier-automata-2017, title: "NieR: Automata", medium: game, year: 2017, qid: Q21078985, why: "Androids searching for meaning; nihilism" }
+  - { id: the-talos-principle-2014, title: The Talos Principle, medium: game, year: 2014, qid: Q18620506, why: "Puzzle game as an argument about personhood" }
+  - { id: outer-wilds-2019, title: Outer Wilds, medium: game, year: 2019, qid: Q19631660, why: "Curiosity, cosmic time loop, accepting an ending" }
+  - { id: deus-ex-2000, title: Deus Ex, medium: game, year: 2000, qid: Q644793, why: "Cyberpunk; augmentation and control" }
+  - { id: the-stanley-parable-2013, title: The Stanley Parable, medium: game, year: 2013, qid: Q7766240, why: "Free will as illusion; bridge to absurdity" }
+
+  # Albums (6)
+  - { id: ok-computer-1997, title: OK Computer, medium: album, year: 1997, qid: Q202996, why: "Alienation in a technological world" }
+  - { id: the-man-machine-1978, title: The Man-Machine, medium: album, year: 1978, qid: Q535525, why: "Kraftwerk; human as machine, rendered cold" }
+  - { id: low-1977, title: Low, medium: album, year: 1977, qid: Q837214, why: "Bowie; withdrawal and estrangement in ambient form" }
+  - { id: the-archandroid-2010, title: The ArchAndroid, medium: album, year: 2010, qid: Q1933237, why: "Android messiah concept album; Metropolis lineage" }
+  - { id: blade-runner-soundtrack-1994, title: Blade Runner, medium: album, year: 1994, qid: Q1187341, why: "Vangelis; mood of the film as sound" }
+  - { id: music-has-the-right-to-children-1998, title: Music Has the Right to Children, medium: album, year: 1998, qid: Q224539, why: "Boards of Canada; bridge to nostalgia and memory" }
