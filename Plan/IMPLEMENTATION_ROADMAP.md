@@ -29,11 +29,13 @@ _Active. Steps: [`milestones/milestone-0.md`](milestones/milestone-0.md)._
 
 - Pick **about 30 works** in one neighbourhood (existential science fiction and its neighbours), all four media, including 5 or 6 albums. (Chosen: 29 works, 5 albums.)
 - Write the profile and judge prompts (see AI_ARCHITECTURE.md). Run them. Plain scripts, JSON files.
-- Dump accepted edges to a spreadsheet. Rate each one: *is it true? is it specific and interesting?* Ask a friend who knows the works to rate a sample blind.
+- Dump a random sample of accepted edges (40, plus 10 rejections) to a spreadsheet. Rate each one keep or drop: *is it true? is it specific and interesting?* Ask a friend who knows the works to rate a smaller sample blind.
 
-**Decision.** 60% or more pass both: continue. 40 to 60%: one more round of prompt fixes, using rejections as counter-examples. Under 40% after two rounds: the AI can only assist a human-written core, and the graph will be smaller. Still buildable, but a different project.
+**Decision.** 60% or more of the sampled edges kept: continue. 40 to 60%: one more round of prompt fixes, using rejections as counter-examples. Under 40% after two rounds: the AI can only assist a human-written core, and the graph will be smaller. Still buildable, but a different project.
 
 Keep the rated spreadsheet. It's your regression set for every later prompt change.
+
+**Decided 2026-11-11: proceed without human rating.** 149 of 406 pairs accepted by the Sonnet judge (37%). You chose to use the model's verdicts as they are for now, to get something working, so risk 1 (edge quality) and risk 5 (review time) are not yet tested. Edges ship to Milestone 1 as `reviewed: false`. Before the public site (Milestone 3) the 40-edge sample must be rated and this decision revisited, because only reviewed edges ship.
 
 ## Milestone 1: Graph interaction spike (a few evenings)
 

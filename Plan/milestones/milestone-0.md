@@ -1,6 +1,6 @@
 # Milestone 0: Edge quality spike
 
-_Last updated: 2026-11-11. Status: **in progress** (steps 1 to 5 done)_
+_Last updated: 2026-11-11. Status: **in progress** (steps 1 to 6 done; rating skipped, step 9 next)_
 
 Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -57,23 +57,20 @@ Decide before the step that needs it. Mark each one decided, with the date and t
   - [x] Phase 2 (the other 256 pairs; all 406 now judged). All 406: 149 accepted (37%). Cross-media 104/323, same-media 45/83, album pairs 23/130 (18%). Dimensions: theme 59, question 55, narrative 18, mood 13, aesthetic 4. Specificity 3 on 125 of 149. 13 accepts over 40 words (max 44), 9 name the medium. Of the 7 pairs with a documented link, the 4 adaptations were rejected; 3 were accepted for an idea beyond the link (Blade Runner ↔ Blade Runner 2049, Arrival ↔ Blade Runner 2049, Solaris 1972 ↔ Stalker). Thinnest works: Roadside Picnic 2 edges, Deus Ex 2, The Man-Machine 3
 
 ### 6. Filters, sheets, scoring (free) — PR 5
-- [ ] `filter.ts`: drop specificity < 3, flag proper nouns not found in profiles or source, flag near-duplicate explanations (text overlap)
-- [ ] `sheet.ts` writes `pipeline/review/m0-rating.csv`: all accepted edges plus about 20 sampled rejections; columns for true, specific and interesting, note, minutes
-- [ ] `sheet.ts` writes `pipeline/review/m0-blind.csv`: 25 random accepted edges, no model scores
-- [ ] `score.ts`: pass rate before and after filters, by medium (albums separately), by dimension, by model; median minutes per edge
+- [x] `filter.ts` writes `04-filtered.json`: drop specificity < 3, flag names not found in profiles or source, near-duplicate explanations (word overlap, names left out), over 40 words, naming the medium. Result: 0 of 149 dropped, 37 flagged (13 long, 9 name the medium, 5 unknown names, 14 near-duplicates). The near-duplicates are recurring ideas ("borrowed memory", "choosing a known ending"): concept-node candidates for M2
+- [x] `sheet.ts` writes `pipeline/review/m0-rating.csv`: a fixed random sample of 40 accepted edges (at least 8 with an album) plus 10 rejections, mixed; one `rating` column (keep / drop / ?), note, minutes per sitting. 40 gives the pass rate to about ±15 points, enough for the go/no-go bands. Rating rule: keep only if the line is true (check the evidence against the work), specific (fails if either work is swapped for another of its genre) and worth following. The sheets are not committed; rerun `sheet.ts` when rating
+- [x] `sheet.ts` writes `pipeline/review/m0-blind.csv`: 15 of the 40 sampled accepted edges, without the judge's notes, so the two raters can be compared
+- [x] `score.ts`: pass rate with a 95% range, before and after filters, with and without albums, by dimension; rejections you would keep; seconds per row; second rater's pass rate and agreement
 
-### 7. Rate (your time) — PR 6
-- [ ] **You:** rate every row, logging minutes
-- [ ] **You:** send the blind sheet to a friend; record their ratings
-- [ ] Commit the rated sheet: it is the regression set for later prompt changes
+### 7. Rate (your time) — skipped 2026-11-11
+You chose to skip human rating for now and use the model's verdicts as they are, to get something working. Not done: your 50-row sample, the friend's blind sample, the rated regression set. `sheet.ts` and `score.ts` are ready for when rating happens (about 20 to 30 minutes).
 
-### 8. Go/no-go — PR 6
-- [ ] Record pass rates in **Outcome** below and the decision in `IMPLEMENTATION_ROADMAP.md`
-- [ ] If 40 to 60%: round 2 with `judge.v2` (and `profile.v2` if needed), rejected edges as counter-examples, re-rate only new or changed edges
-- [ ] If under 40% after two rounds: stop and rethink with the roadmap's fallback
+### 8. Go/no-go — proceed without rating
+- [x] Decision recorded in `IMPLEMENTATION_ROADMAP.md`: proceed on model verdicts; edge quality is not validated by people
+- [ ] Rate the sample and record pass rates in **Outcome** below: required before the public site (Milestone 3), since only reviewed edges ship
 
 ### 9. Export for Milestone 1 (free) — PR 5
-- [ ] `export.ts` writes `m0-graph.json`: `nodes` and `edges`, stable IDs, QIDs, provenance and prompt version on each edge, only edges rated as passing
+- [ ] `export.ts` writes `m0-graph.json`: `nodes` and `edges`, stable IDs, QIDs, provenance and prompt version on each edge. All accepted edges not dropped by `filter.ts`, as `ai_inferred` with `reviewed: false`, plus the Wikidata links between works as `factual` edges. Fix or drop the edges naming "Rheya" (not in the sources)
 
 ## Usage log
 
@@ -89,14 +86,14 @@ Calls and tokens from `calls.jsonl` after each run. Check `/usage` in Claude Cod
 
 ## Outcome
 
-_Filled in at step 8._
+_Not filled: rating skipped (step 7). Filled in when the sample is rated._
 
 | Measure | Value |
 |---|---|
-| Accepted / judged | |
+| Accepted / judged | 149 / 406 (37%) |
 | Pass rate before filters | |
 | Pass rate after filters | |
 | Album pass rate | |
 | Friend's pass rate (blind sample) | |
 | Median minutes per edge | |
-| Decision | |
+| Decision | 2026-11-11: proceed without human rating (see `IMPLEMENTATION_ROADMAP.md`) |
