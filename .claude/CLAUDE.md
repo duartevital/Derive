@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Step 2 done: 30 works with confirmed QIDs in `pipeline/works.yaml`. Next: step 3 (ingest). D3 (models) still open.
+Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Steps 2 and 3 done: 29 works with confirmed QIDs, raw Wikidata facts and Wikipedia text in `pipeline/data/00-raw/`. Next: step 4 (facet profiles, the first model calls). D3 (models) still open.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`.
 

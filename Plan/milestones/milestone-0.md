@@ -1,6 +1,6 @@
 # Milestone 0: Edge quality spike
 
-_Last updated: 2026-11-10. Status: **in progress** (steps 1 and 2 done)_
+_Last updated: 2026-11-10. Status: **in progress** (steps 1 to 3 done)_
 
 Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -10,7 +10,7 @@ Decide before the step that needs it. Mark each one decided, with the date and t
 
 | # | Question | Proposal | Needed by | Status |
 |---|---|---|---|---|
-| D1 | Judge all 435 pairs, or only embedding candidates? | All pairs. Cheap at 30 works, no embedding model in M0, and the result is a fully judged set for tuning candidate selection in M2. Trade-off: no "distant picks" tested; the judge picks the dimension itself instead of receiving the triggering facet | Step 5 | decided 2026-11-10: all 435 pairs |
+| D1 | Judge all pairs (406 with 29 works), or only embedding candidates? | All pairs. Cheap at 30 works, no embedding model in M0, and the result is a fully judged set for tuning candidate selection in M2. Trade-off: no "distant picks" tested; the judge picks the dimension itself instead of receiving the triggering facet | Step 5 | decided 2026-11-10: all pairs |
 | D2 | Concepts and `embodies` edges in M0, or in M2? | Defer to M2. M0 tests edge quality only | Step 9 | decided 2026-11-10: defer to M2 |
 | D3 | Models | Profiles: Sonnet 5.5. Judge: Haiku 5.5 on all pairs, plus Sonnet 5.5 on the same 100 random pairs for comparison | Step 4 | open: no euro cost now (Claude plan), so the question is quality versus usage. At step 4, dry-run both Haiku and Sonnet profiles on the same 2 works, compare, then decide before anything is rated |
 | D4 | Who drafts the 30-work list? | Claude drafts, you edit | Step 2 | decided 2026-11-10: as proposed |
@@ -30,24 +30,24 @@ Decide before the step that needs it. Mark each one decided, with the date and t
   - [x] `effort` always set explicitly; structured outputs validated with zod
 
 ### 2. Choose the 30 works — PR 2
-- [x] Draft list in `pipeline/works.yaml`: one neighbourhood (existential science fiction and neighbours), all four media, 6 albums, only works with a substantial Wikipedia article
+- [x] Draft list in `pipeline/works.yaml`: one neighbourhood (existential science fiction and neighbours), all four media, 6 albums, only works with a substantial Wikipedia article. After ingest: 29 works, 5 albums (Blade Runner soundtrack removed 2026-11-11: thin article about bootlegs, redundant with the film)
 - [x] **You:** edit and approve the list
 - [x] `resolve.ts`: search Wikidata by title, write candidate QIDs to `pipeline/data/00-resolve.json` (falls back to a class-filtered search for generic titles)
 - [x] **You:** confirm each QID in `pipeline/works.yaml` (no QIDs from memory). Reviewed in `00-resolve.json`; candidates without an English Wikipedia article removed
 
 ### 3. Ingest (free) — PR 2
-- [ ] `ingest.ts`: Wikidata label, type, year, creators, `based on` / `influenced by` / `movement`
-- [ ] Wikipedia plain-text extract: lead plus plot/synopsis, themes, style, composition, gameplay, reception sections, with URL and retrieval date
-- [ ] Write `pipeline/data/00-raw/<id>.json`; print word count per work and flag thin articles
+- [x] `ingest.ts`: Wikidata label, type, year, creators, `based on` / `influenced by` / `movement`
+- [x] Wikipedia plain-text extract: lead plus plot/synopsis, themes, style, composition, gameplay, reception sections, with URL and retrieval date (also revision id; box office, awards, sales and similar subsections dropped)
+- [x] Write `pipeline/data/00-raw/<id>.json`; print word count per work and flag thin articles. Result: about 70,000 words in total; 8 works under 1,500 words (Severance, Solaris novel, Never Let Me Go, Story of Your Life, and 4 of the 6 albums). Blade Runner soundtrack removed; the other thin works are kept because none repeats another work and the album pass rate is measured separately anyway
 
-### 4. Facet profiles (model, 30 calls) — PR 3
+### 4. Facet profiles (model, 29 calls) — PR 3
 - [ ] `pipeline/prompts/profile.v1.md` from `AI_ARCHITECTURE.md` Step 1
 - [ ] `profile.ts` writes `01-profiles/<id>.json`
 - [ ] Dry run on the same 2 works with Haiku and with Sonnet (4 calls), measure tokens, re-quote the full run
 - [ ] **You:** review the 2 profiles; adjust the prompt
-- [ ] Run the remaining 28; flag `low` confidence works for review
+- [ ] Run the remaining 27; flag `low` confidence works for review
 
-### 5. Pairs and judge (model, 435 calls, the main usage) — PR 4
+### 5. Pairs and judge (model, 406 calls, the main usage) — PR 4
 - [ ] `pairs.ts` writes `02-pairs.json` (per D1)
 - [ ] `pipeline/prompts/judge.v1.md`: rubric from `AI_ARCHITECTURE.md` Step 5, prefers rejecting
 - [ ] `judge.ts` writes `03-judgements/<model>/`; each result stores model, prompt version, evidence

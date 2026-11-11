@@ -27,7 +27,7 @@ Each milestone gets its own step-by-step file in `milestones/` when it becomes a
 
 _Active. Steps: [`milestones/milestone-0.md`](milestones/milestone-0.md)._
 
-- Pick **30 works** in one neighbourhood (existential science fiction and its neighbours), all four media, including 6 albums.
+- Pick **about 30 works** in one neighbourhood (existential science fiction and its neighbours), all four media, including 5 or 6 albums. (Chosen: 29 works, 5 albums.)
 - Write the profile and judge prompts (see AI_ARCHITECTURE.md). Run them. Plain scripts, JSON files.
 - Dump accepted edges to a spreadsheet. Rate each one: *is it true? is it specific and interesting?* Ask a friend who knows the works to rate a sample blind.
 
