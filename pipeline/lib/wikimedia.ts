@@ -17,3 +17,4 @@ export async function wikimediaGet(url: string, params: Record<string, string>):
 }
 
 export const WIKIDATA_API = "https://www.wikidata.org/w/api.php";
+export const WIKIPEDIA_API = "https://en.wikipedia.org/w/api.php";
