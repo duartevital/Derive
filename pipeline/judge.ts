@@ -1,0 +1,95 @@
+// Step 5b (plan: "Step 5: Pair judge"): one model call per pair, given the two facet profiles and the
+// documented links. Reads 02-pairs.json and 01-profiles/, writes 03-judgements/<model>/<pair id>.json.
+// Prints each verdict, then the acceptance rate by dimension.
+//
+//   npx tsx pipeline/judge.ts --model claude-haiku-5-5                       all 406 pairs (capped per run)
+//   npx tsx pipeline/judge.ts --model claude-haiku-5-5 soma-2015__stalker-1979  selected pairs
+
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { parseArgs } from "node:util";
+import { fileURLToPath } from "node:url";
+import { z } from "zod";
+import { callLLM, type Effort, type Model } from "./lib/llm.ts";
+import type { Pair } from "./pairs.ts";
+import { mediumWordsIn } from "./profile.ts";
+
+const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
+const DATA_DIR = join(PIPELINE_DIR, "data");
+export const PROMPT_VERSION = "judge.v1";
+const EFFORT: Effort = "medium";
+
+export const Judgement = z.object({
+  verdict: z.enum(["accept", "reject"]),
+  dimension: z.enum(["theme", "question", "mood", "aesthetic", "narrative"]),
+  explanation: z.string(),
+  evidence_a: z.string(),
+  evidence_b: z.string(),
+  specificity: z.number().int().min(1).max(5),
+  surprise: z.number().int().min(1).max(5),
+  critic_objection: z.string().nullable(),
+});
+export type Judgement = z.infer<typeof Judgement>;
+
+// The judge sees the facets only: not the confidence or the list of unsupported claims.
+export function workBlock(label: "A" | "B", file: any): string {
+  const { confidence, unsupported, ...facets } = file.profile;
+  return `# Work ${label}: ${file.title} (${file.year}, ${file.medium})\n\n${JSON.stringify(facets, null, 1)}`;
+}
+
+export function userMessage(pair: Pair, a: any, b: any): string {
+  const facts = pair.facts.length ? pair.facts.map((f) => `- ${f}`).join("\n") : "none";
+  return `${workBlock("A", a)}\n\n${workBlock("B", b)}\n\n# Documented links\n\n${facts}`;
+}
+
+function loadProfile(id: string): any {
+  const file = JSON.parse(readFileSync(join(DATA_DIR, "01-profiles", `${id}.json`), "utf8"));
+  const raw = JSON.parse(readFileSync(join(DATA_DIR, "00-raw", `${id}.json`), "utf8"));
+  return { ...file, year: raw.year };
+}
+
+export function wordCount(text: string): number {
+  return text.split(/\s+/).filter(Boolean).length;
+}
+
+async function main() {
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" } } });
+  const model = values.model as Model | undefined;
+  if (!model) throw new Error("Pass --model (claude-haiku-5-5 or claude-sonnet-5-5)");
+  const all: Pair[] = JSON.parse(readFileSync(join(DATA_DIR, "02-pairs.json"), "utf8"));
+  const pairs = positionals.length
+    ? positionals.map((id) => {
+        const p = all.find((p) => p.id === id);
+        if (!p) throw new Error(`No pair ${id} in 02-pairs.json`);
+        return p;
+      })
+    : all;
+  const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
+  const outDir = join(DATA_DIR, "03-judgements", model);
+  mkdirSync(outDir, { recursive: true });
+
+  const done: Judgement[] = [];
+  for (const pair of pairs) {
+    const a = loadProfile(pair.a);
+    const b = loadProfile(pair.b);
+    const res = await callLLM({ model, promptVersion: PROMPT_VERSION, system, user: userMessage(pair, a, b), schema: Judgement, effort: EFFORT, label: `judge:${pair.id}` });
+    const j = res.output;
+    writeFileSync(
+      join(outDir, `${pair.id}.json`),
+      JSON.stringify({ pair: pair.id, a: pair.a, b: pair.b, model: res.model, prompt_version: res.promptVersion, effort: EFFORT, profile_versions: [a.prompt_version, b.prompt_version], judgement: j }, null, 2) + "\n",
+    );
+    done.push(j);
+    const flags = [wordCount(j.explanation) > 40 && "OVER-40-WORDS", mediumWordsIn(j.explanation).length && `medium words: ${mediumWordsIn(j.explanation).join(",")}`].filter(Boolean);
+    console.log(`${j.verdict.padEnd(6)} ${j.dimension.padEnd(9)} s${j.specificity} u${j.surprise}  ${pair.id}  ${res.cached ? "(cached) " : ""}${flags.join("  ")}`);
+    if (j.verdict === "accept") console.log(`       ${j.explanation}`);
+  }
+
+  const accepted = done.filter((j) => j.verdict === "accept");
+  console.log(`\nAccepted ${accepted.length} of ${done.length} (${Math.round((100 * accepted.length) / Math.max(done.length, 1))}%).`);
+  for (const d of Judgement.shape.dimension.options) {
+    const n = accepted.filter((j) => j.dimension === d).length;
+    if (n) console.log(`  ${d}: ${n}`);
+  }
+}
+
+if (import.meta.main) await main();
