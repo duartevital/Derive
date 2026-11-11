@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Steps 2 and 3 done: 29 works with confirmed QIDs, raw Wikidata facts and Wikipedia text in `pipeline/data/00-raw/`. Next: step 4 (facet profiles, the first model calls). D3 (models) still open. In parallel, Milestone 1 part A (see `Plan/milestones/milestone-1.md`) may run in its own worktree; its steps 1 and 2 (scaffold, placeholder graph) are done.
+Active: Milestone 0, see `Plan/milestones/milestone-0.md`. Step 1 (scaffold) done. Steps 2 and 3 done: 29 works with confirmed QIDs, raw Wikidata facts and Wikipedia text in `pipeline/data/00-raw/`. Step 4 done: Sonnet facet profiles for all 29 works in `pipeline/data/01-profiles/`. Next: step 5 (pairs and judge, the main usage); judge model still open. In parallel, Milestone 1 part A (see `Plan/milestones/milestone-1.md`) may run in its own worktree; its steps 1 and 2 (scaffold, placeholder graph) are done.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build` (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

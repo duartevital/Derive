@@ -1,0 +1,82 @@
+{
+  "id": "the-stanley-parable-2013",
+  "qid": "Q7766240",
+  "title": "The Stanley Parable",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/The_Stanley_Parable",
+    "revision_id": 1383150896
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Illusion of choice within authored paths",
+        "note": "Every branch, including defiance of the guiding voice, was written in advance, so the protagonist's disobedience is absorbed into the plan it seems to escape."
+      },
+      {
+        "label": "Obedience versus defiance of an author",
+        "note": "A dry, controlling voice narrates the protagonist's actions and reacts to deviation with correction, then frustration, then pleading."
+      },
+      {
+        "label": "Meaningless office labour",
+        "note": "The protagonist is employee 427, pressing buttons on instruction without question, until the screen goes blank and the building is found empty."
+      },
+      {
+        "label": "The narrator's own lack of freedom",
+        "note": "The voice discovers it is only a set of pre-recorded lines, and its attempts to regain control reveal it is as scripted as the protagonist."
+      },
+      {
+        "label": "Self-mocking reflexivity about the work itself",
+        "note": "Later content mocks the work's own praise, hostile reviews, and sequel hype, turning anxiety about its own worth into a joke that turns sincere."
+      },
+      {
+        "label": "Freedom that requires surrendering control",
+        "note": "Reaching the 'free' ending means the person steering must stop choosing, so liberation of the character costs the person's own agency."
+      }
+    ],
+    "questions": [
+      "If every option has been written in advance, does choosing between them mean anything?",
+      "Is disobeying a controlling authority an act of freedom, or just another way of following its script?",
+      "Who is responsible for a character's fate: the one who steers, the one who narrates, or the one who designed the paths?"
+    ],
+    "mood": [
+      {
+        "label": "Deadpan comic irony",
+        "note": "Dry, formal, exasperated British-sounding commentary makes the person experiencing it want to provoke it further."
+      },
+      {
+        "label": "Playful defiance",
+        "note": "Contradicting the voice is tempting and rewarded with fresh reactions, giving mischief-driven curiosity."
+      },
+      {
+        "label": "Creeping unease",
+        "note": "Jokes give way to a sense of being tested or manipulated, as with the bomb room and the baby-and-incinerator button loop."
+      },
+      {
+        "label": "Absurd, lonely emptiness",
+        "note": "An abandoned workplace and a silent protagonist produce a flat, uncanny solitude beneath the comedy."
+      }
+    ],
+    "aesthetic": "By default, sterile office interiors: muted corporate beige and grey, fluorescent flatness, identical corridors and doors, with sudden shifts into absurd or surreal spaces. The sound is dominated by one warm, articulate, dry spoken voice over a largely quiet, empty environment, with silence used as a comic beat. Texture is clean and deadpan, with occasional pastiche such as an old instructional-video style segment.",
+    "narrative": "A simple setup (the screen goes blank, the colleagues are gone) forks at the first pair of doors into many branches, each following or defying the voice's account. Most routes end quickly, in ending states such as freedom, death, confusion or futility, and then reset to the beginning, so the whole is learned by repetition and accumulation rather than progression. Withholding is built in: the full shape appears only after many replays, and later additions fold the work's own history and reception back into the loop.",
+    "world": "An empty office building run by monotonous instruction, whose rooms open onto impossible, self-aware spaces and a narrator's constructed fiction. It resets after every ending.",
+    "symbols": [
+      "Pair of open doors",
+      "Blank monitor and buttons",
+      "Employee number 427",
+      "Reset to the beginning",
+      "Wall of the narrator's every line",
+      "Baby heading to an incinerator",
+      "Bucket carried across endings"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Description of default look as beige/grey fluorescent office is inferred from general knowledge of the work's visuals.",
+      "Silence used as a comic beat and the pastiche instructional segment's style rest partly on general knowledge (text mentions only a 1950s-style instructional video).",
+      "'Death' and 'futility' as ending states and the quiet soundscape are inferred; the text names only freedom, confusion and the broom closet."
+    ]
+  }
+}

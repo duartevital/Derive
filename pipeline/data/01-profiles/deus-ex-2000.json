@@ -1,0 +1,81 @@
+{
+  "id": "deus-ex-2000",
+  "qid": "Q644793",
+  "title": "Deus Ex",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Deus_Ex_(video_game)",
+    "revision_id": 1384072893
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Conspiracy theories proven literally true",
+        "note": "Secret societies and a man-made plague are real, so the protagonist's job is to discover that his own employers engineered the crisis he is paid to contain."
+      },
+      {
+        "label": "Institutional loyalty versus conscience",
+        "note": "An agent of an anti-terror body learns his brother defected, is then marked for death by his own side, and must decide whom he serves."
+      },
+      {
+        "label": "Engineered scarcity as control",
+        "note": "A disease and a limited vaccine are used for population control and power, making health a lever of rule."
+      },
+      {
+        "label": "Body as upgradeable, permanent choice",
+        "note": "Enhancements are limited per body area and cannot be undone, so each augmentation commits the protagonist to a kind of person."
+      },
+      {
+        "label": "Choosing who rules the world",
+        "note": "The ending offers three options, each of which concentrates or dissolves power differently: collapse into free city states, a hidden elite, or a benevolent machine dictator."
+      },
+      {
+        "label": "Many valid methods, no single solution",
+        "note": "Every objective can be reached by stealth, hacking, force or a mix, so the protagonist's character is expressed through method."
+      }
+    ],
+    "questions": [
+      "Is it better to tear down a global system that is corrupt but connected, or to keep it under benevolent control?",
+      "What do you owe an institution that has just turned out to be lying to you and trying to kill your family?",
+      "If you can rebuild your own body piece by piece, which parts of you remain yours?"
+    ],
+    "mood": [
+      {
+        "label": "Creeping paranoia",
+        "note": "Each revelation shows that the trusted authority is compromised, and allies are hard to tell from enemies."
+      },
+      {
+        "label": "Self-directed agency",
+        "note": "Objectives can be met in many ways and conversations branch, so outcomes feel like the result of the protagonist's own decisions."
+      },
+      {
+        "label": "Weighty, bleak resignation",
+        "note": "A world on the brink of collapse, with disease and inequality, leaves every ending a trade-off."
+      },
+      {
+        "label": "Investigative tension",
+        "note": "Progress comes from probing locked rooms, terminals and conversations, with rising threat as the conspiracy closes in."
+      }
+    ],
+    "aesthetic": "A near-future cyberpunk palette of dim interiors, low light, urban grime and institutional steel, set across dense city districts with a global spread of locations. Texture is gritty and functional, with stiff, utilitarian machinery, terminals, keypads and clutter. The sound is electronic and understated, with an engaging but unobtrusive score and uneven human voices.",
+    "narrative": "A conspiracy thriller unfolds across a chain of city hubs, each opening with a clear assignment and many optional side threads. The main line escalates from a terrorist hunt to betrayal by the protagonist's own employers, then to a clash of secret powers and merging artificial minds. It withholds the true cause of the plague and the identity of a helpful voice until late, and ends by handing the protagonist a three-way choice about the future of the world.",
+    "world": "The year 2052, a dystopian cyberpunk world close to economic and social collapse, ravaged by a plague, with terrorism and inequality. The conspiracy theories are real, and an ancient secret society and its splinter faction run the world from the shadows.",
+    "symbols": [
+      "Nanotech augmentations installed in the body",
+      "A kill switch inside the protagonist",
+      "Merging artificial minds with mythic names",
+      "Locked doors, keypads and terminals",
+      "A vaccine shipment as contested prize",
+      "Statue-island base of a counter-terror agency"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Mythic resonance of the AI names (Daedalus, Icarus, Helios) is inferred from general knowledge.",
+      "Dim, gritty palette and steel texture are partly inferred from the genre and the reviews' mention of low lighting.",
+      "The statue on the island base is from general knowledge; the text names only the location."
+    ]
+  }
+}
