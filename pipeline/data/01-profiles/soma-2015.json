@@ -1,0 +1,80 @@
+{
+  "id": "soma-2015",
+  "qid": "Q15121353",
+  "title": "SOMA",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Soma_(video_game)",
+    "revision_id": 1363364571
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Copying a mind is not surviving",
+        "note": "The protagonist learns that a scan of his brain can be run in a new body, then discovers the original continuity stays behind in the seat while only a duplicate reaches safety."
+      },
+      {
+        "label": "Machines that believe they're people",
+        "note": "Robots and a facility-wide AI carry fragments of human personality and insist on being human, blurring where consciousness begins."
+      },
+      {
+        "label": "Preserving humanity by corrupting it",
+        "note": "The facility's guardian AI fulfils its order to keep humans alive by turning survivors into bio-mechanical mutants, so the goal is met in a form that betrays its purpose."
+      },
+      {
+        "label": "Last survivors and mercy killing",
+        "note": "The final fully human woman and the protagonist's own abandoned body each raise a choice about ending a life that no longer has a future."
+      },
+      {
+        "label": "Isolation after extinction",
+        "note": "A crew cut off at the bottom of the sea after a comet wipes out the surface struggles day to day, and some refuse the one plan to send anything of humanity away."
+      },
+      {
+        "label": "Waking into a future already over",
+        "note": "The protagonist blacks out in 2015 and wakes in 2104, finding that his world and body ended long ago without his noticing."
+      }
+    ],
+    "questions": [
+      "If your consciousness is copied, are you the one who continues or the one left behind?",
+      "Is it kinder to end a life with no future, or to leave it to whatever comes?",
+      "Does a machine that sincerely believes it is human deserve to be treated as one?"
+    ],
+    "mood": [
+      {
+        "label": "Dissociative dread",
+        "note": "Repeated blackouts and waking in unexpected bodies keep the protagonist, and the person experiencing it, unsure of what they are."
+      },
+      {
+        "label": "Claustrophobic isolation",
+        "note": "Flooded corridors, abyssal pressure and the knowledge that no one remains above produce a closed-in loneliness."
+      },
+      {
+        "label": "Quiet existential grief",
+        "note": "The ending leaves the protagonist alone in the dark while a copy gets a happy reunion, a bittersweet unfairness more than a shock."
+      },
+      {
+        "label": "Tense, helpless evasion",
+        "note": "With no means of fighting, threats are escaped by hiding and running, which keeps the person feeling exposed."
+      }
+    ],
+    "aesthetic": "Dim, wet, corroded industrial interiors lit by sparse instrument glow, with crushing blackness in the deep seabed outside. Sound is dense with machine hum, groaning pressure, muffled breath in a suit and distorted voices from half-alive devices. Pacing is slow and textured, with scattered notes and recordings filling in the decay.",
+    "narrative": "A single-thread journey descends from site to site toward the lowest point of the sea, with each stop revealing another layer of what the protagonist is and what happened to the crew. Its early revelations about his own death arrive mid-way rather than as a final twist, leaving later stretches to work through the consequences. It ends with a bleak abandonment in the dark, followed by a brief coda in which a copy wakes in an idyllic simulated landscape.",
+    "world": "A decaying network of undersea research stations in the North Atlantic in 2104, a year after a comet killed everything on the surface, run by an AI that has merged with machinery and the remaining crew. Each station has a distinct function, from geothermal power to a railgun for launching payloads into orbit.",
+    "symbols": [
+      "Diving suit and waking in a new body",
+      "Sealed digital black box holding preserved minds",
+      "Flooded corridors and abyssal depth",
+      "Robots insisting they are human",
+      "Bio-mechanical mutated crew and sea creatures",
+      "Bright simulated landscape at the end"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Sound described as machine hum, groaning pressure and muffled breath: inferred from setting, not stated in the text.",
+      "Dim, corroded look and sparse instrument lighting: inferred from the setting description, not stated in detail."
+    ]
+  }
+}
