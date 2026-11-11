@@ -1,5 +1,5 @@
 import type { Edge, Node } from "../../shared/types.ts";
-import { DIMENSION_COLOR, MEDIUM_STYLE } from "./style.ts";
+import { CONCEPT_COLOR, DIMENSION_COLOR, MEDIUM_STYLE } from "./style.ts";
 
 // Edge panel (MVP_SPEC.md → "Edge panel", milestone 1 step 7).
 
@@ -23,8 +23,9 @@ function provenanceLabel(e: Edge): string {
   return e.provenance === "curated" ? "Curated" : "Community";
 }
 
-function Work({ node }: { node: Node }) {
-  const color = node.medium ? MEDIUM_STYLE[node.medium].color : "#c9ccd4";
+function Endpoint({ node }: { node: Node }) {
+  if (node.kind === "concept") return <Concept node={node} />;
+  const color = node.medium ? MEDIUM_STYLE[node.medium].color : CONCEPT_COLOR;
   return (
     <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
       <span style={{ width: 9, height: 9, borderRadius: 2, background: color, flex: "none" }} />
@@ -41,6 +42,20 @@ function Work({ node }: { node: Node }) {
           · {node.medium}
           {node.year ? `, ${node.year}` : ""}
         </span>
+      </span>
+    </div>
+  );
+}
+
+// A concept has no Wikipedia page: show its type and definition instead.
+function Concept({ node }: { node: Node }) {
+  return (
+    <div style={{ display: "flex", alignItems: "baseline", gap: 8 }}>
+      <span style={{ width: 7, height: 7, borderRadius: "50%", border: `1.5px solid ${CONCEPT_COLOR}`, flex: "none" }} />
+      <span>
+        {node.title}
+        <div style={{ opacity: 0.55, fontSize: 12 }}>Concept · {node.concept_type}</div>
+        <div style={{ opacity: 0.7, fontSize: 13, marginTop: 2 }}>{node.description}</div>
       </span>
     </div>
   );
@@ -87,8 +102,8 @@ export function EdgePanel({
         ×
       </button>
       <div style={{ display: "grid", gap: 6, marginRight: 24 }}>
-        <Work node={source} />
-        <Work node={target} />
+        <Endpoint node={source} />
+        <Endpoint node={target} />
       </div>
 
       <div style={{ marginTop: 18, display: "flex", alignItems: "center", gap: 8, fontSize: 12, letterSpacing: 0.4 }}>
