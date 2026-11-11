@@ -13,7 +13,7 @@ import { BACKGROUND, withAlpha } from "./style.ts";
 //
 // URL options:
 //   ?focus=<id>  start work (otherwise a random one)
-//   ?fixture     placeholder graph instead of m0-graph.json
+//   ?fixture     placeholder graph instead of graph.json
 //   ?stress      4 copies of the graph, 600 edges (renderer test)
 
 interface Opened {

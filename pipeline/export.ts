@@ -1,7 +1,9 @@
-// Step 9: writes web/public/m0-graph.json for Milestone 1, in the shared `Graph` shape. Free, no model calls.
-// Nodes: the works (no concepts in M0, per D2). Edges: every accepted edge not dropped by filter.ts,
-// as `ai_inferred` and `reviewed: false` (human rating skipped, see the roadmap), plus the Wikidata
-// `based on` links between works as `factual` `adapted_from` edges.
+// Writes web/public/graph.json in the shared `Graph` shape. Free, no model calls.
+// Nodes: the works, plus the concepts from 05-concepts.json (Milestone 2 step 2).
+// Edges: every accepted judge edge not dropped by filter.ts, one `embodies` edge per work and concept,
+// all `ai_inferred` and `reviewed: false` (AI verdicts accepted as they are, see the roadmap), plus the
+// Wikidata `based on` links between works as `factual` `adapted_from` edges.
+// Prints graph checks: connected, no orphan nodes, no concept above the size cap.
 //
 //   npx tsx pipeline/export.ts
 
@@ -9,11 +11,12 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Dimension, Edge, Graph, Node } from "../shared/types.ts";
+import { MAX_WORKS, type Concept } from "./concepts.ts";
 import type { FilteredEdge } from "./filter.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = join(ROOT, "pipeline", "data");
-const OUT = join(ROOT, "web", "public", "m0-graph.json");
+const OUT = join(ROOT, "web", "public", "graph.json");
 
 export const edgeId = (source: string, dimension: Dimension, target: string) => `edge-${source}--${dimension}--${target}`;
 
@@ -77,13 +80,66 @@ export function adaptationEdges(raws: any[]): Edge[] {
   );
 }
 
+export function conceptNode(c: Concept): Node {
+  return { id: c.id, kind: "concept", concept_type: c.concept_type, title: c.name, creators: [], description: c.definition, links: {} };
+}
+
+// One edge per work in the concept. The explanation is the profile's own words for that work:
+// a theme or mood note if the work has one in this concept, else its question, else its symbol.
+export function embodiesEdges(c: Concept, sourceRef: string): Edge[] {
+  const rank = { theme: 0, mood: 1, question: 2, symbol: 3 } as const;
+  return c.works.map((work) => {
+    const mine = c.labels.filter((l) => l.work === work).sort((x, y) => rank[x.kind] - rank[y.kind]);
+    const best = mine[0];
+    const explanation = best.note ?? (best.kind === "symbol" ? `Recurring motif: ${best.text}.` : best.text);
+    return {
+      id: edgeId(work, "embodies", c.id),
+      source: work,
+      target: c.id,
+      dimension: "embodies",
+      explanation,
+      strength: mine.length >= 2 ? 0.8 : 0.6,
+      surprise: 1,
+      provenance: "ai_inferred",
+      source_ref: sourceRef,
+      reviewed: false,
+    };
+  });
+}
+
+export function graphChecks(graph: Graph): string[] {
+  const neighbours = new Map(graph.nodes.map((n) => [n.id, new Set<string>()]));
+  for (const e of graph.edges) {
+    neighbours.get(e.source)!.add(e.target);
+    neighbours.get(e.target)!.add(e.source);
+  }
+  const problems: string[] = [];
+  const orphans = graph.nodes.filter((n) => neighbours.get(n.id)!.size === 0).map((n) => n.id);
+  if (orphans.length) problems.push(`orphan nodes: ${orphans.join(", ")}`);
+  const seen = new Set<string>();
+  const queue = graph.nodes.length ? [graph.nodes[0].id] : [];
+  for (const id of queue) {
+    if (seen.has(id)) continue;
+    seen.add(id);
+    queue.push(...neighbours.get(id)!);
+  }
+  if (seen.size < graph.nodes.length) problems.push(`not connected: ${graph.nodes.length - seen.size} node(s) unreachable from ${graph.nodes[0].id}`);
+  const big = graph.nodes.filter((n) => n.kind === "concept" && neighbours.get(n.id)!.size > MAX_WORKS).map((n) => n.id);
+  if (big.length) problems.push(`concepts above ${MAX_WORKS} works: ${big.join(", ")}`);
+  return problems;
+}
+
 function main() {
   const raws = readdirSync(join(DATA_DIR, "00-raw")).map((f) => JSON.parse(readFileSync(join(DATA_DIR, "00-raw", f), "utf8")));
   const nodes = raws.map((r) => workNode(r, JSON.parse(readFileSync(join(DATA_DIR, "01-profiles", `${r.id}.json`), "utf8"))));
   const filtered: FilteredEdge[] = JSON.parse(readFileSync(join(DATA_DIR, "04-filtered.json"), "utf8"));
   const judged = filtered.filter((e) => !e.dropped).map(judgedEdge);
   const factual = adaptationEdges(raws);
-  const graph: Graph = { nodes, edges: [...factual, ...judged] };
+  const conceptsFile = JSON.parse(readFileSync(join(DATA_DIR, "05-concepts.json"), "utf8"));
+  const concepts: Concept[] = conceptsFile.kept;
+  const embodies = concepts.flatMap((c) => embodiesEdges(c, `${conceptsFile.model} ${conceptsFile.prompt_version}`));
+  nodes.push(...concepts.map(conceptNode));
+  const graph: Graph = { nodes, edges: [...factual, ...judged, ...embodies] };
 
   const ids = new Set(nodes.map((n) => n.id));
   const bad = graph.edges.filter((e) => !ids.has(e.source) || !ids.has(e.target));
@@ -91,7 +147,12 @@ function main() {
   if (new Set(graph.edges.map((e) => e.id)).size !== graph.edges.length) throw new Error("Duplicate edge ids");
 
   writeFileSync(OUT, JSON.stringify(graph, null, 2) + "\n");
-  console.log(`Wrote ${OUT}: ${nodes.length} nodes, ${judged.length} ai_inferred edges (unreviewed), ${factual.length} factual edges.`);
+  console.log(
+    `Wrote ${OUT}: ${raws.length} works, ${concepts.length} concepts; ${judged.length} judged and ${embodies.length} embodies edges ` +
+      `(ai_inferred, unreviewed), ${factual.length} factual edges.`,
+  );
+  const problems = graphChecks(graph);
+  console.log(problems.length ? `Graph checks failed:\n  ${problems.join("\n  ")}` : "Graph checks: connected, no orphans, no concept above the cap.");
 }
 
 if (import.meta.main) main();
