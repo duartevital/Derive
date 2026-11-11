@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__blade-runner-2049-2017",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "blade-runner-2049-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share cold, silent, monumental sci-fi grandeur and a mourned artificial being, but this is genre-level and would hold for Solaris or Ex Machina, so it fails the swap test.",
+    "evidence_a": "Vast silent spaces; HAL pleading as he is dismantled",
+    "evidence_b": "Empty monumental environments; holographic Joi flickering out",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing is the obvious Kubrick-to-Villeneuve lineage, and the shared elements (slow pacing, cold visuals, sympathetic machine) are common across serious science fiction."
+  }
+}

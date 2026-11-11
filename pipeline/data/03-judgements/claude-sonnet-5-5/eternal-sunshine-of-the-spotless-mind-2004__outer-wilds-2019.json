@@ -1,0 +1,22 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__outer-wilds-2019",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both ask whether a pursuit is worth it when the ending is already known. The couple hear their recorded bitterness and still agree to try again; the explorer keeps investigating a loop that always ends in a supernova.",
+    "evidence_a": "Couple hear their recorded tapes and choose to try again",
+    "evidence_b": "22-minute loop ending in supernova, exploring anyway",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The doomed love and the doomed universe are very different scales, so the shared \"worth it despite the ending\" question may be too general to be distinctive."
+  }
+}

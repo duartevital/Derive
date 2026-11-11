@@ -1,0 +1,22 @@
+{
+  "pair": "never-let-me-go-2005__story-of-your-life-1998",
+  "a": "never-let-me-go-2005",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a composed narrator recalling a settled loss, but Kathy's passivity is helpless resignation while Louise's acceptance is a deliberate choice, so the shared idea reduces to generic calm retrospective fatalism.",
+    "evidence_a": "Kathy's chatty, euphemistic recollection of donations and early death",
+    "evidence_b": "Louise's second-person memories of a daughter she knows she will lose",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Accepting a known doom calmly is shared by many elegiac retrospective narratives, and these two differ on whether the acceptance is chosen or imposed."
+  }
+}

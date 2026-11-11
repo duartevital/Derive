@@ -1,0 +1,22 @@
+{
+  "pair": "arrival-2016__deus-ex-2000",
+  "a": "arrival-2016",
+  "b": "deus-ex-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end on a protagonist's final choice, but one is a private choice to live a foreseen loss and the other is a three-way choice over who rules the world, so the overlap is only generic structure.",
+    "evidence_a": "Ending on the choice to live the foreseen life with her daughter",
+    "evidence_b": "Three-way ending choice about the world's future",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A final choice is a common ending device, and the two choices differ in scale, stakes and emotional register."
+  }
+}

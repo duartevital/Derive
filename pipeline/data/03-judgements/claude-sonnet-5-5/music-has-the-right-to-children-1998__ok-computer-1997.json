@@ -1,0 +1,22 @@
+{
+  "pair": "music-has-the-right-to-children-1998__ok-computer-1997",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Feeling arrives through a borrowed media voice: looped 1970s public-television fragments stand in for childhood memory, a synthesised voice reciting slogans stands in for emotion. Each leaves open whether the feeling is the speaker's own.",
+    "evidence_a": "public-television voice fragments and looped child's voice as shared, borrowed memory",
+    "evidence_b": "synthesised computer voice reciting slogans as flattened emotion",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The tone is opposite: one is warm nostalgia and the other is cold satire, and the slogan voice is a single track while the other album is built from broadcast fragments."
+  }
+}

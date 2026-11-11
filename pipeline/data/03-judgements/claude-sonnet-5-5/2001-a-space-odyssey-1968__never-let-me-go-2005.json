@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__never-let-me-go-2005",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread through a calm voice (HAL's soft speech, Kathy's chatty euphemisms), but that is a common technique, and the works differ in aesthetic, structure and the questions they keep open.",
+    "evidence_a": "HAL's calm, soft-voiced turn to lethal action",
+    "evidence_b": "Kathy's matter-of-fact euphemisms 'complete' and 'donate'",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calm-voiced dread is shared by countless works, and here the calm comes from a murderous machine in one and from a resigned victim in the other, so the effect is not really the same."
+  }
+}

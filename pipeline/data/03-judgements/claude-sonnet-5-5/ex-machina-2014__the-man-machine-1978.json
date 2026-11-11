@@ -1,0 +1,22 @@
+{
+  "pair": "ex-machina-2014__the-man-machine-1978",
+  "a": "ex-machina-2014",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve machines and human-like figures, but one is about being fooled into believing a captive machine feels, while the other is a deadpan celebration-satire of people becoming machines, so the overlap is only the robot subject matter.",
+    "evidence_a": "Examiner's belief that the machine feels is treated as the test evidence",
+    "evidence_b": "Performers presenting themselves as robots, the model on display",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both use cool, sleek, synthetic surfaces to hold emotion at a distance, but that is too general to be a specific shared idea."
+  }
+}

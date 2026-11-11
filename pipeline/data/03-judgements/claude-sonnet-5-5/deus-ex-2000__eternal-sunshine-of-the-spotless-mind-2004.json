@@ -1,0 +1,22 @@
+{
+  "pair": "deus-ex-2000__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "deus-ex-2000",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is identity under technological alteration of the self, which many science fiction works share, and the two handle it differently: permanent augmentation as commitment in one, regretted memory erasure in the other.",
+    "evidence_a": "Irreversible augmentations limited per body area",
+    "evidence_b": "Memory erasure that removes the lover and the self with her",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both ask which parts of a person survive technological modification, but this is generic science fiction identity territory, and the works differ in tone, structure and stakes."
+  }
+}

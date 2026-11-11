@@ -1,0 +1,22 @@
+{
+  "pair": "2001-a-space-odyssey-1968__music-has-the-right-to-children-1998",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both withhold explanation and carry quiet unease inside calm, but that is a broad shared trait, and the sources differ: cold clinical awe and a lethal machine versus warm nostalgic memory and looped child voices.",
+    "evidence_a": "calm soft-voiced computer turning quietly lethal",
+    "evidence_b": "looped, warbling child's voice over warm faded textures",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping unease within calm and unresolved meaning fit many films and albums, so the link would not distinguish these two."
+  }
+}

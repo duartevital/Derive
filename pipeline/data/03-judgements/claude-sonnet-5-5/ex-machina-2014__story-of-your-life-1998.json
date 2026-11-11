@@ -1,0 +1,22 @@
+{
+  "pair": "ex-machina-2014__story-of-your-life-1998",
+  "a": "ex-machina-2014",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve communicating with a non-human intelligence, but that is only shared subject matter: one is a captive, deceptive machine and a claustrophobic thriller, the other a calm, elegiac story about language and foreknowledge.",
+    "evidence_a": "Caleb's Turing-style sessions with Ava",
+    "evidence_b": "Louise deciphering the heptapod written language",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both treat sustained one-on-one dialogue as the way to understand an alien mind, but this is a generic first-contact and AI trope and the tone and stakes differ completely."
+  }
+}

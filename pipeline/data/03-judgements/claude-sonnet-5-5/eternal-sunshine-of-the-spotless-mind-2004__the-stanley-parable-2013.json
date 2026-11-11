@@ -1,0 +1,22 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__the-stanley-parable-2013",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "One film is about choosing love again knowing how it ends, the other about whether choices mean anything when every path is pre-written, so they only loosely echo each other and don't share a specific idea.",
+    "evidence_a": "The couple hear their recorded bitterness and still agree to try again",
+    "evidence_b": "Defying the narrator is absorbed into branches already written",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Choosing to repeat a known heartbreak is an emotional decision, while the game's question is about authorship and scripted choice, so the parallel is forced."
+  }
+}

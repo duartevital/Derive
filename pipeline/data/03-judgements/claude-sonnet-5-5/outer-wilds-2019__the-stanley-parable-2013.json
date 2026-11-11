@@ -1,0 +1,22 @@
+{
+  "pair": "outer-wilds-2019__the-stanley-parable-2013",
+  "a": "outer-wilds-2019",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both reset to the start and are understood through repetition, but that is the generic time-loop structure, and their themes and tones diverge: discovery and acceptance versus authored illusion of choice and self-mocking irony.",
+    "evidence_a": "22-minute loop where only learned knowledge carries over",
+    "evidence_b": "endings reset to the beginning, whole learned by replay",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any looping game would fit the same sentence, so it fails the swap test."
+  }
+}

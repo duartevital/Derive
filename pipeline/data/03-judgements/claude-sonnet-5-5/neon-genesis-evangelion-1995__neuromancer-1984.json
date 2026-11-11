@@ -1,0 +1,22 @@
+{
+  "pair": "neon-genesis-evangelion-1995__neuromancer-1984",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Each protagonist's value to the powerful is his wired nervous system. Shinji keeps piloting because only that earns his father's approval; Case, with his nerves damaged and no longer useful, sinks into murder-for-pay until he is recruited again.",
+    "evidence_a": "Shinji pilots to win his father's approval, with the Eva synchronized to his nerves",
+    "evidence_b": "Case's damaged nervous system ends his work, and he is later recruited as a tool",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The resemblance is loose: Shinji is a conscripted child seeking parental love, while Case is a cynical adult freelancer whose worth is economic, so the shared \"worth as function\" framing flattens different stakes."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pair": "frankenstein-1818__ok-computer-1997",
+  "a": "frankenstein-1818",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps (dread, alienation, cold imagery, outsider longing) are broad moods, and the works handle them differently: Frankenstein's grief comes from a creator's abandonment of what he made, while OK Computer's alienation comes from commodified emotion and technological overload.",
+    "evidence_a": "the creature watching a family through a gap, rejected for his appearance",
+    "evidence_b": "synthesised voice reciting slogans; heart like a landfill",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both pair sympathy for an isolated outsider with creeping dread and cold, vast settings, but this is true of many Romantic and alt-rock works, so it fails the swap test."
+  }
+}

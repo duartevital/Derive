@@ -1,0 +1,22 @@
+{
+  "pair": "blade-runner-2049-2017__soma-2015",
+  "a": "blade-runner-2049-2017",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Each protagonist learns the self he took as his own is borrowed: K's cherished childhood memory belongs to someone else, and Simon is a copy of a dead man. Both end shut out of a reunion that belongs to another.",
+    "evidence_a": "K's planted memory belongs to another; he dies in the snow watching Deckard's reunion",
+    "evidence_b": "Simon is a copy; the original is left in the dark while a copy wakes in a bright simulation",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The reunions differ in kind: Deckard's is a real father-daughter meeting, while SOMA's is the copy's own happy ending, and K chooses sacrifice whereas Simon is simply abandoned."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__nier-automata-2017",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "nier-automata-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both ask whether devotion to something counterfeit is still real. A wife prepares to tend a mechanical toad; the androids keep living for a humanity whose survival is a deliberately maintained myth.",
+    "evidence_a": "Fake toad accepted and tended with care at the end",
+    "evidence_b": "Androids' purpose resting on the deliberately kept myth of humanity's survival",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The toad concerns care for a fake creature while the game concerns purpose built on a lie, so the two questions are only adjacent, not identical."
+  }
+}

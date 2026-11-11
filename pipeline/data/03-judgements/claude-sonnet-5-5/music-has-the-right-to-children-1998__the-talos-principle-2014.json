@@ -1,0 +1,22 @@
+{
+  "pair": "music-has-the-right-to-children-1998__the-talos-principle-2014",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "the-talos-principle-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a sunlit, pastoral calm with creeping unease and elegy, but this is a broad mood overlap, and the album's looped childhood voices and the game's puzzle-and-simulation structure do not share a specific idea.",
+    "evidence_a": "Warbling looped child's voice inside soft, sun-faded tones",
+    "evidence_b": "Quiet sunlit ruins that hide extinction and a controlling voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calm-hiding-unease and fragmentary voices from the past describe many works, so the swap test fails."
+  }
+}
