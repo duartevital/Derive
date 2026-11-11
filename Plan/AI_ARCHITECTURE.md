@@ -160,15 +160,15 @@ The UI draws these differently: solid line for factual, fine dashed for AI-infer
 
 Note what happened to two of the brief's own examples: Dune and Neuromancer did not survive as interpretive edges. That is the rubric working. If everything plausible is accepted the graph becomes a recommender with lines.
 
-## Cost (your setup)
+## Cost and usage (your setup)
 
-Target: **€5 to €15 total** for the whole project, including experiments.
+Model calls run through the Claude Code CLI (`claude -p`) on your company-paid Claude plan, not a paid API key. There is no euro budget. The real constraint is the plan's usage limits, because the same plan covers your day job. Keep every call small and the runs capped.
 
 - **Embeddings:** free. A small open model on your server's CPU handles about 500 vectors easily.
-- **Profile calls:** about 120 for the full dataset. Use a cheap model; these are structured extraction from supplied text.
-- **Judge calls:** about 20 per work, so around 2,400. This step dominates cost and quality. Run a cheap model first, then send only borderline pairs (specificity 2 to 3) to a stronger one.
+- **Profile calls:** about 120 for the full dataset. Structured extraction from supplied text.
+- **Judge calls:** about 20 per work, so around 2,400. This step dominates usage and quality. Inputs are two short profiles, not source text. Run a cheap model first, then send only borderline pairs (specificity 2 to 3) to a stronger one.
 - **Local model option:** free, but small local models tend to accept generic connections, and the judge step is where taste matters. Try it on the milestone 0 spreadsheet and compare pass rates before trusting it.
-- **Set a hard spending cap** on the API account and log every call, so a loop bug can't run up a bill.
+- **Keep calls minimal and capped:** no tools, MCP servers, skills or hooks; one call at a time with a pause; a per-run call cap (`MAX_RUN_CALLS`); stop on the first error or usage limit; cache every result so a stopped run resumes for free. Log tokens per call. Run big batches outside working hours.
 
 Adding one work later costs one profile call plus about 20 judge calls. Old works are not reprocessed, unless you change the facet schema or prompts, which means re-running everything. That's another reason to keep the first dataset small.
 

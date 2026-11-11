@@ -1,6 +1,6 @@
 # Milestone 0: Edge quality spike
 
-_Last updated: 2026-11-10. Status: **not started**_
+_Last updated: 2026-11-10. Status: **in progress** (step 1 done)_
 
 Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -10,24 +10,24 @@ Decide before the step that needs it. Mark each one decided, with the date and t
 
 | # | Question | Proposal | Needed by | Status |
 |---|---|---|---|---|
-| D1 | Judge all 435 pairs, or only embedding candidates? | All pairs. Cheap at 30 works, no embedding model in M0, and the result is a fully judged set for tuning candidate selection in M2. Trade-off: no "distant picks" tested; the judge picks the dimension itself instead of receiving the triggering facet | Step 5 | open |
-| D2 | Concepts and `embodies` edges in M0, or in M2? | Defer to M2. M0 tests edge quality only | Step 9 | open |
-| D3 | Models | Profiles: Sonnet 5.5. Judge: Haiku 5.5 on all pairs, plus Sonnet 5.5 on the same 100 random pairs for comparison | Step 4 | open |
-| D4 | Who drafts the 30-work list? | Claude drafts, you edit | Step 2 | open |
-| D5 | Contact in the Wikimedia User-Agent | Repo URL, no personal email | Step 3 | open |
+| D1 | Judge all 435 pairs, or only embedding candidates? | All pairs. Cheap at 30 works, no embedding model in M0, and the result is a fully judged set for tuning candidate selection in M2. Trade-off: no "distant picks" tested; the judge picks the dimension itself instead of receiving the triggering facet | Step 5 | decided 2026-11-10: all 435 pairs |
+| D2 | Concepts and `embodies` edges in M0, or in M2? | Defer to M2. M0 tests edge quality only | Step 9 | decided 2026-11-10: defer to M2 |
+| D3 | Models | Profiles: Sonnet 5.5. Judge: Haiku 5.5 on all pairs, plus Sonnet 5.5 on the same 100 random pairs for comparison | Step 4 | open: no euro cost now (Claude plan), so the question is quality versus usage. At step 4, dry-run both Haiku and Sonnet profiles on the same 2 works, compare, then decide before anything is rated |
+| D4 | Who drafts the 30-work list? | Claude drafts, you edit | Step 2 | decided 2026-11-10: as proposed |
+| D5 | Contact in the Wikimedia User-Agent | Repo URL, no personal email | Step 3 | decided 2026-11-10: as proposed |
 
 ## Steps
 
 ### 1. Scaffold (no API calls) — PR 1
-- [ ] Root `package.json`: `typescript`, `tsx`, `@anthropic-ai/sdk`, `zod`, `yaml`
-- [ ] `.gitignore`, `.env.example` (API key only in git-ignored `.env`)
-- [ ] `shared/types.ts`: `Node` and `Edge` from `MVP_SPEC.md`, shared with the frontend later
-- [ ] `pipeline/lib/llm.ts`, the only path to the model:
-  - [ ] log every call (model, tokens, estimated cost) to `pipeline/data/calls.jsonl`
-  - [ ] per-run spend cap (`MAX_RUN_USD`, default $3), stops the run when reached
-  - [ ] on-disk response cache keyed by prompt version and input: reruns are free and repeatable
-  - [ ] `effort` always set explicitly; structured outputs validated with zod
-- [ ] **You:** set a hard spending limit (about €15) on the Anthropic Console account
+- [x] Root `package.json`: `typescript`, `tsx`, `zod`, `yaml`
+- [x] `.gitignore`, `.env.example` (local settings in git-ignored `.env`; no API key needed)
+- [x] `shared/types.ts`: `Node` and `Edge` from `MVP_SPEC.md`, shared with the frontend later
+- [x] `pipeline/lib/llm.ts`, the only path to the model, via `claude -p` on your Claude plan:
+  - [x] log every call (model, tokens, API-price equivalent) to `pipeline/data/calls.jsonl`
+  - [x] minimal calls: no tools, MCP, skills or hooks; runs from an empty folder so no CLAUDE.md is loaded
+  - [x] one call at a time with a pause (`CALL_DELAY_MS`), per-run cap (`MAX_RUN_CALLS`, default 50), stops on the first error or usage limit
+  - [x] on-disk response cache keyed by prompt version and input: reruns are free and repeatable (cache is git-ignored; a schema change needs a new prompt version)
+  - [x] `effort` always set explicitly; structured outputs validated with zod
 
 ### 2. Choose the 30 works — PR 2
 - [ ] Draft list: one neighbourhood (existential science fiction and neighbours), all four media, 6 albums, only works with a substantial Wikipedia article
@@ -40,19 +40,19 @@ Decide before the step that needs it. Mark each one decided, with the date and t
 - [ ] Wikipedia plain-text extract: lead plus plot/synopsis, themes, style, composition, gameplay, reception sections, with URL and retrieval date
 - [ ] Write `pipeline/data/00-raw/<id>.json`; print word count per work and flag thin articles
 
-### 4. Facet profiles (paid, 30 calls) — PR 3
+### 4. Facet profiles (model, 30 calls) — PR 3
 - [ ] `pipeline/prompts/profile.v1.md` from `AI_ARCHITECTURE.md` Step 1
 - [ ] `profile.ts` writes `01-profiles/<id>.json`
-- [ ] Dry run on 2 works, measure tokens, re-quote the full run
+- [ ] Dry run on the same 2 works with Haiku and with Sonnet (4 calls), measure tokens, re-quote the full run
 - [ ] **You:** review the 2 profiles; adjust the prompt
 - [ ] Run the remaining 28; flag `low` confidence works for review
 
-### 5. Pairs and judge (paid, the main cost) — PR 4
+### 5. Pairs and judge (model, 435 calls, the main usage) — PR 4
 - [ ] `pairs.ts` writes `02-pairs.json` (per D1)
 - [ ] `pipeline/prompts/judge.v1.md`: rubric from `AI_ARCHITECTURE.md` Step 5, prefers rejecting
 - [ ] `judge.ts` writes `03-judgements/<model>/`; each result stores model, prompt version, evidence
-- [ ] Dry run on 10 pairs, re-quote
-- [ ] Full run (per D3)
+- [ ] Dry run on 10 pairs, measure tokens, re-quote
+- [ ] Full run (per D3), in capped chunks outside working hours
 
 ### 6. Filters, sheets, scoring (free) — PR 5
 - [ ] `filter.ts`: drop specificity < 3, flag proper nouns not found in profiles or source, flag near-duplicate explanations (text overlap)
@@ -73,11 +73,11 @@ Decide before the step that needs it. Mark each one decided, with the date and t
 ### 9. Export for Milestone 1 (free) — PR 5
 - [ ] `export.ts` writes `m0-graph.json`: `nodes` and `edges`, stable IDs, QIDs, provenance and prompt version on each edge, only edges rated as passing
 
-## Cost log
+## Usage log
 
-Estimates before a run, actuals from `calls.jsonl` after it. Rough first estimate: $2 to $3 per round with the D3 proposal.
+Calls and tokens from `calls.jsonl` after each run. Check `/usage` in Claude Code before and after the first dry run to see the real dent in your plan. Rough first estimate: a full judge round is about 1M tokens.
 
-| Date | Run | Calls | Estimate | Actual |
+| Date | Run | Calls | Input tokens | Output tokens |
 |---|---|---|---|---|
 
 ## Outcome
