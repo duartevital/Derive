@@ -1,6 +1,6 @@
 # Milestone 0: Edge quality spike
 
-_Last updated: 2026-11-11. Status: **in progress** (steps 1 to 6 done; rating skipped, step 9 next)_
+_Last updated: 2026-11-11. Status: **in progress** (steps 1 to 6 and 9 done; rating skipped)_
 
 Goal and go/no-go criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -70,7 +70,7 @@ You chose to skip human rating for now and use the model's verdicts as they are,
 - [ ] Rate the sample and record pass rates in **Outcome** below: required before the public site (Milestone 3), since only reviewed edges ship
 
 ### 9. Export for Milestone 1 (free) — PR 5
-- [ ] `export.ts` writes `m0-graph.json`: `nodes` and `edges`, stable IDs, QIDs, provenance and prompt version on each edge. All accepted edges not dropped by `filter.ts`, as `ai_inferred` with `reviewed: false`, plus the Wikidata links between works as `factual` edges. Fix or drop the edges naming "Rheya" (not in the sources)
+- [x] `export.ts` writes `web/public/m0-graph.json`: `nodes` and `edges`, stable IDs, QIDs, provenance and prompt version on each edge. All accepted edges not dropped by `filter.ts`, as `ai_inferred` with `reviewed: false`, plus the Wikidata `based on` links between works as `factual` `adapted_from` edges (shared creators stay metadata). Strength is specificity / 5 until facet embeddings and reviewer marks exist. Result: 29 work nodes, 149 `ai_inferred` edges, 4 `factual` edges. The two "Rheya" edges are kept: it is the English translation's name for the heroine, just absent from the Wikipedia text
 
 ## Usage log
 
