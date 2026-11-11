@@ -17,7 +17,8 @@ import { mediumWordsIn } from "./profile.ts";
 
 const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(PIPELINE_DIR, "data");
-export const PROMPT_VERSION = "concepts.v1";
+// v1: concepts hugged adaptation pairs and skipped most albums. v2: adaptations and media given, every work covered.
+export const PROMPT_VERSION = "concepts.v2";
 const MODEL: Model = "claude-sonnet-5-5";
 const EFFORT: Effort = "medium";
 export const MIN_WORKS = 2;
@@ -36,6 +37,7 @@ export interface Label {
 export interface ProfileFile {
   id: string;
   title: string;
+  medium: string;
   profile: {
     themes: { label: string; note: string }[];
     mood: { label: string; note: string }[];
@@ -56,14 +58,20 @@ export function buildLabels(profiles: ProfileFile[]): Label[] {
   return out.map((l, i) => ({ id: `L${String(i + 1).padStart(3, "0")}`, ...l }));
 }
 
-export function userMessage(profiles: ProfileFile[], labels: Label[]): string {
-  const titles = new Map(profiles.map((p) => [p.id, p.title]));
-  const lines: string[] = [`${labels.length} labels from ${profiles.length} works.`];
+// Adaptation links among the works, as [adaptation, source] id pairs.
+export type Adaptation = [string, string];
+
+export function userMessage(profiles: ProfileFile[], labels: Label[], adaptations: Adaptation[]): string {
+  const byId = new Map(profiles.map((p) => [p.id, p]));
+  const lines: string[] = [`${labels.length} labels from ${profiles.length} works.`, "", "Documented adaptations:"];
+  for (const [a, src] of adaptations) lines.push(`- ${a} is based on ${src}`);
+  if (!adaptations.length) lines.push("- none");
   let work = "";
   for (const l of labels) {
     if (l.work !== work) {
       work = l.work;
-      lines.push("", `## ${titles.get(work)} (${work})`);
+      const p = byId.get(work)!;
+      lines.push("", `## ${p.title} (${work}, ${p.medium})`);
     }
     lines.push(`${l.id} [${l.kind}] ${l.text}`);
   }
@@ -105,7 +113,16 @@ export interface Checked {
 export const slug = (s: string) =>
   s.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
-export function checkConcepts(out: ConceptsOutput, labels: Label[], workIds: string[]): Checked {
+// Works joined by adaptation links, as one family id per work.
+export function families(workIds: string[], adaptations: Adaptation[]): Map<string, string> {
+  const parent = new Map(workIds.map((w) => [w, w]));
+  const find = (w: string): string => (parent.get(w) === w ? w : find(parent.get(w)!));
+  for (const [a, b] of adaptations) parent.set(find(a), find(b));
+  return new Map(workIds.map((w) => [w, find(w)]));
+}
+
+export function checkConcepts(out: ConceptsOutput, labels: Label[], workIds: string[], adaptations: Adaptation[] = []): Checked {
+  const family = families(workIds, adaptations);
   const byId = new Map(labels.map((l) => [l.id, l]));
   const claimed = new Set<string>();
   const res: Checked = { kept: [], dropped: [], over_cap: [], unknown_ids: [], reused_ids: [], medium_words: [], unused_labels: 0, works_without_concept: [] };
@@ -122,6 +139,10 @@ export function checkConcepts(out: ConceptsOutput, labels: Label[], workIds: str
     const works = [...new Set(members.map((l) => l.work))].sort();
     if (works.length < MIN_WORKS) {
       res.dropped.push({ name: c.name, reason: `${works.length} work(s)` });
+      continue;
+    }
+    if (new Set(works.map((w) => family.get(w) ?? w)).size < 2) {
+      res.dropped.push({ name: c.name, reason: "only a work and its adaptation" });
       continue;
     }
     let id = `concept-${slug(c.name)}`;
@@ -146,10 +167,10 @@ export function recurringIdeas(filtered: any[], kept: Concept[]): { works: strin
   const seen = new Set<string>();
   const out: { works: string[]; concept?: string }[] = [];
   for (const e of filtered) {
-    for (const f of e.flags as string[]) {
-      const m = f.match(/^similar to: (.+)__(.+)$/);
-      if (!m) continue;
-      const works = [...new Set([e.a, e.b, m[1], m[2]])].sort();
+    const flag = (e.flags as string[]).find((f) => f.startsWith("similar to: "));
+    if (!flag) continue;
+    for (const other of flag.slice("similar to: ".length).split(", ")) {
+      const works = [...new Set([e.a, e.b, ...other.split("__")])].sort();
       const key = works.join(",");
       if (seen.has(key)) continue;
       seen.add(key);
@@ -158,6 +179,13 @@ export function recurringIdeas(filtered: any[], kept: Concept[]): { works: strin
     }
   }
   return out;
+}
+
+export function loadAdaptations(): Adaptation[] {
+  const dir = join(DATA_DIR, "00-raw");
+  const raws = readdirSync(dir).map((f) => JSON.parse(readFileSync(join(dir, f), "utf8")));
+  const byQid = new Map(raws.map((r) => [r.qid, r.id]));
+  return raws.flatMap((r) => r.based_on.filter((b: any) => byQid.has(b.qid)).map((b: any): Adaptation => [r.id, byQid.get(b.qid)]));
 }
 
 function loadProfiles(): ProfileFile[] {
@@ -172,7 +200,8 @@ async function main() {
   const profiles = loadProfiles();
   const labels = buildLabels(profiles);
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
-  const user = userMessage(profiles, labels);
+  const adaptations = loadAdaptations();
+  const user = userMessage(profiles, labels, adaptations);
 
   if (values.dry) {
     const kinds = (["theme", "mood", "question", "symbol"] as const).map((k) => `${labels.filter((l) => l.kind === k).length} ${k}`);
@@ -182,7 +211,7 @@ async function main() {
   }
 
   const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user, schema: ConceptsOutput, effort: EFFORT, label: "concepts" });
-  const checked = checkConcepts(res.output, labels, profiles.map((p) => p.id));
+  const checked = checkConcepts(res.output, labels, profiles.map((p) => p.id), adaptations);
   const filtered = JSON.parse(readFileSync(join(DATA_DIR, "04-filtered.json"), "utf8"));
   const recurring = recurringIdeas(filtered, checked.kept);
 
@@ -192,9 +221,10 @@ async function main() {
   );
 
   console.log(`${res.output.concepts.length} proposed, ${checked.kept.length} kept${res.cached ? " (cached)" : ""}\n`);
+  const medium = new Map(profiles.map((p) => [p.id, p.medium]));
   for (const c of checked.kept) {
     const flag = checked.over_cap.includes(c.id) ? `  OVER CAP (${MAX_WORKS})` : "";
-    console.log(`${c.concept_type.padEnd(9)} ${c.name}  [${c.works.length} works, ${c.labels.length} labels]${flag}\n          ${c.definition}\n          ${c.works.join(", ")}`);
+    console.log(`${c.concept_type.padEnd(9)} ${c.name}  [${c.works.length} works, ${c.labels.length} labels, ${[...new Set(c.works.map((w) => medium.get(w)))].join("+")}]${flag}\n          ${c.definition}\n          ${c.works.join(", ")}`);
   }
   if (checked.dropped.length) console.log(`\nDropped: ${checked.dropped.map((d) => `${d.name} (${d.reason})`).join("; ")}`);
   if (checked.unknown_ids.length) console.log(`Unknown label ids: ${checked.unknown_ids.join(", ")}`);
