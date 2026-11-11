@@ -4,6 +4,8 @@
 //
 //   npx tsx pipeline/profile.ts --model claude-sonnet-5-5                  all works
 //   npx tsx pipeline/profile.ts --model claude-haiku-5-5 --out 01-profiles-dryrun/haiku blade-runner-2049-2017
+//   add --dry to print the calls and expected tokens without calling
+// Works that already have a profile file are skipped; --force profiles them again.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -11,6 +13,7 @@ import { parseArgs } from "node:util";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { callLLM, type Effort, type Model } from "./lib/llm.ts";
+import { notDone, PER_CALL, quote } from "./lib/skip.ts";
 import { loadWorks } from "./lib/works.ts";
 
 const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
@@ -78,12 +81,14 @@ export function userMessage(raw: any): string {
 async function main() {
   const { values, positionals } = parseArgs({
     allowPositionals: true,
-    options: { model: { type: "string" }, out: { type: "string", default: "01-profiles" } },
+    options: { model: { type: "string" }, out: { type: "string", default: "01-profiles" }, force: { type: "boolean", default: false }, dry: { type: "boolean", default: false } },
   });
   const model = values.model as Model | undefined;
   if (!model) throw new Error("Pass --model (claude-haiku-5-5 or claude-sonnet-5-5)");
-  const ids = positionals.length ? positionals : loadWorks().map((w) => w.id);
   const outDir = join(DATA_DIR, values.out!);
+  const { todo: ids, skipped } = notDone(positionals.length ? positionals : loadWorks().map((w) => w.id), (id) => join(outDir, `${id}.json`), values.force);
+  console.log(`${skipped} work(s) already profiled, skipped. To do: ${quote(ids.length, PER_CALL.profile)}.`);
+  if (values.dry) return;
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
 
   for (const id of ids) {

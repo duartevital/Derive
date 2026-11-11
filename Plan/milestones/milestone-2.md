@@ -70,8 +70,8 @@ Notes from step 4: most of it already worked from Milestone 1 (rings, labels, an
 Order follows `AI_ARCHITECTURE.md`: works, ingest, profiles, concepts, embeddings and candidates, judge, filters, export. Each model step runs over all new works at once, in capped runs; stopping between runs is always safe because finished outputs are kept. Expected usage, from the measured averages (profile 11.3k input and 1.8k output tokens per call, judge 6.2k and 0.7k): about 6 to 8M input tokens in total, two to three times Milestone 0.
 
 ### 7. Never redo finished work (free) — PR 3
-- [ ] `profile.ts` and `judge.ts` skip any work or pair whose output file already exists, unless `--force` is given. Today they skip only through the response cache, which is per worktree and was empty here, so a plain run would re-profile the 29 works (about 330k tokens) and re-judge the 406 pairs
-- [ ] `--dry` on both prints how many calls a run would make and the expected tokens, without calling. Tests for the skip
+- [x] `profile.ts` and `judge.ts` skip any work or pair whose output file already exists, unless `--force` is given. Today they skip only through the response cache, which is per worktree and was empty here, so a plain run would re-profile the 29 works (about 330k tokens) and re-judge the 406 pairs
+- [x] `--dry` on both prints how many calls a run would make and the expected tokens, without calling. Tests for the skip. Shared in `pipeline/lib/skip.ts`; checked with `--dry`: 29 works and 406 pairs skipped, 0 calls to do
 
 ### 8. Choose the works (free, your time) — PR 4
 - [ ] Draft about 91 new works in `pipeline/works.yaml` per D7, grouped by neighbourhood, each with a `why` line; bridges marked

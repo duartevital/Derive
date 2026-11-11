@@ -4,7 +4,8 @@
 //
 //   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 --limit 150             first 150 pairs (a phase)
 //   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 soma-2015__stalker-1979  selected pairs
-// Each run stops at MAX_RUN_CALLS; finished pairs are cached, so run again to continue.
+// Each run stops at MAX_RUN_CALLS; run again to continue. Pairs that already have a judgement file are
+// skipped (--force judges them again); --dry prints the calls and expected tokens without calling.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -12,6 +13,7 @@ import { parseArgs } from "node:util";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { callLLM, type Effort, type Model } from "./lib/llm.ts";
+import { notDone, PER_CALL, quote } from "./lib/skip.ts";
 import type { Pair } from "./pairs.ts";
 import { mediumWordsIn } from "./profile.ts";
 
@@ -55,11 +57,11 @@ export function wordCount(text: string): number {
 }
 
 async function main() {
-  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" } } });
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" }, force: { type: "boolean", default: false }, dry: { type: "boolean", default: false } } });
   const model = values.model as Model | undefined;
   if (!model) throw new Error("Pass --model (claude-haiku-5-5 or claude-sonnet-5-5)");
   const all: Pair[] = JSON.parse(readFileSync(join(DATA_DIR, "02-pairs.json"), "utf8"));
-  const pairs = positionals.length
+  const selected = positionals.length
     ? positionals.map((id) => {
         const p = all.find((p) => p.id === id);
         if (!p) throw new Error(`No pair ${id} in 02-pairs.json`);
@@ -68,6 +70,9 @@ async function main() {
     : all.slice(0, values.limit ? Number(values.limit) : all.length);
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
   const outDir = join(DATA_DIR, "03-judgements", model);
+  const { todo: pairs, skipped } = notDone(selected, (p) => join(outDir, `${p.id}.json`), values.force);
+  console.log(`${skipped} pair(s) already judged, skipped. To do: ${quote(pairs.length, PER_CALL.judge)}.`);
+  if (values.dry) return;
   mkdirSync(outDir, { recursive: true });
 
   const done: Judgement[] = [];
