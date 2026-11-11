@@ -33,13 +33,15 @@ Rules:
 Notes from step 1: `concepts.v1` gave 14 specific concepts, but 4 only restated an adaptation (Arrival and Story of Your Life, both Solaris, Roadside Picnic and Stalker), 5 works had none (3 of the 5 albums) and there was 1 mood concept and no aesthetic one. `concepts.v2` gives the model the adaptations and each work's medium and asks it to cover every work, cross media and include at least 2 mood and 2 aesthetic concepts. Result: 16 concepts, all kept, every work in at least one, 3 to 5 works each, 12 of 16 across two or more media, 86 of 550 labels used. Single-medium: one album-only aesthetic concept ("machine voices and factory sound") and one film-only mood. The result is in `pipeline/data/05-concepts.json`.
 
 ### 2. Concept nodes and `embodies` edges (free) — PR 1
-- [ ] `export.ts` adds one `concept` node per surviving concept: id `concept-<slug>`, `concept_type`, title, the definition as `description`, no creators or links
-- [ ] One `embodies` edge per work and concept, work to concept. Explanation: the Step 1 note of that work's best-matching label (themes and moods have notes; a question uses its own text; a symbol uses "Recurring motif: …"). Strength 0.6 for one matching label, 0.8 for two or more. `source_ref` is the model and `concepts.v1`
-- [ ] Export also adds `influenced_by` edges between works from Wikidata, if any exist among the 29 (`adapted_from` is already there)
-- [ ] Graph checks printed by `export.ts`: connected, no orphan nodes, no concept above the D3 cap
+- [x] `export.ts` adds one `concept` node per surviving concept: id `concept-<slug>`, `concept_type`, title, the definition as `description`, no creators or links
+- [x] One `embodies` edge per work and concept, work to concept. Explanation: the Step 1 note of that work's best-matching label (themes and moods have notes; a question uses its own text; a symbol uses "Recurring motif: …"). Strength 0.6 for one matching label, 0.8 for two or more. `source_ref` is the model and `concepts.v1`
+- [x] Export also adds `influenced_by` edges between works from Wikidata, if any exist among the 29 (`adapted_from` is already there). None exist among the 29, so nothing added
+- [x] Graph checks printed by `export.ts`: connected, no orphan nodes, no concept above the D3 cap
+
+Notes from step 2: 16 concept nodes and 57 `embodies` edges (explanations 4 to 34 words, median 18; 9 fall back to "Recurring motif: …" because the work's only label in that concept is a symbol). The graph is connected, with no orphans and no concept above 5 works.
 
 ### 3. One graph file (free) — PR 1
-- [ ] `export.ts` writes `web/public/graph.json` (the name the architecture uses); `m0-graph.json` is removed and the app loads `graph.json`. `?fixture` stays
+- [x] `export.ts` writes `web/public/graph.json` (the name the architecture uses); `m0-graph.json` is removed and the app loads `graph.json`. `?fixture` stays
 
 ### 4. Concepts in the app (no model calls) — PR 2
 - [ ] Concepts render as the small neutral rings from Milestone 1 part A, label always shown
@@ -73,7 +75,7 @@ Calls and tokens from `calls.jsonl` after each run. Expect part A to be about 1 
 | Concepts proposed / kept | 16 / 16 (`concepts.v2`) |
 | Works per concept (min, median, max) | 3, 3.5, 5 |
 | Works with no concept | 0 |
-| `embodies` edges | |
+| `embodies` edges | 57 |
 | Sharp layer size over a 10-click walk | |
 | Do concepts help? (step 5) | |
 | D6: grow to 120 works? | |
