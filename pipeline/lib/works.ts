@@ -13,6 +13,7 @@ const Work = z.object({
   title: z.string().min(1),
   medium: z.enum(["film", "tv", "book", "album", "game"]),
   year: z.number().int(),
+  hoods: z.array(z.enum(["sf", "uncanny", "memory", "dream", "systems"])).min(1),
   qid: z.union([z.literal(""), z.string().regex(/^Q\d+$/)]),
   why: z.string(),
 });

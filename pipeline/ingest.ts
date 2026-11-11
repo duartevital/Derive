@@ -2,10 +2,10 @@
 // for every work in works.yaml. Free: no model calls.
 // Writes pipeline/data/00-raw/<id>.json and prints a word count per work, flagging thin articles.
 //
-//   npx tsx pipeline/ingest.ts            all works
-//   npx tsx pipeline/ingest.ts soma-2015  one work
+//   npx tsx pipeline/ingest.ts            all works without a raw file yet (--force: all works)
+//   npx tsx pipeline/ingest.ts soma-2015 stalker-1979  named works (fetched again)
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { WIKIDATA_API, WIKIPEDIA_API, wikimediaGet } from "./lib/wikimedia.ts";
@@ -28,7 +28,9 @@ const FACT_PROPS = { based_on: "P144", influenced_by: "P737", movement: "P135" }
 
 // Wikipedia sections worth reading, matched against the heading (and its parent heading).
 // Lead is always kept. Cast, track listings, release, sales, accolades and references are not.
-const KEEP_SECTION = /plot|synopsis|summary|premise|story|storyline|theme|style|composition|music|lyric|concept|gameplay|reception|critical|analysis|interpretation|legacy|influence/i;
+// Milestone 2 added description, structure, background, characters and details: several new works keep
+// their substance there (Invisible Cities had 25 words without them). The 29 Milestone 0 works were not re-fetched.
+const KEEP_SECTION = /plot|synopsis|summary|premise|story|storyline|theme|style|composition|music|lyric|concept|gameplay|reception|critical|analysis|interpretation|legacy|influence|description|structure|background|characters|details/i;
 
 export interface Section {
   heading: string; // "" for the lead; "Parent / Child" for subsections
@@ -157,9 +159,15 @@ async function ingest(work: Work) {
 }
 
 async function main() {
-  const only = process.argv[2];
-  const works = loadWorks().filter((w) => !only || w.id === only);
-  if (works.length === 0) throw new Error(`No work with id ${only}`);
+  // Works that already have a raw file are skipped, so their source text never changes under an
+  // existing profile. Name works, or pass --force, to fetch them again.
+  const args = process.argv.slice(2);
+  const force = args.includes("--force");
+  const only = args.filter((a) => !a.startsWith("--"));
+  const all = loadWorks();
+  const unknown = only.filter((id) => !all.some((w) => w.id === id));
+  if (unknown.length) throw new Error(`No work with id ${unknown.join(", ")}`);
+  const works = all.filter((w) => (only.length ? only.includes(w.id) : force || !existsSync(join(OUT_DIR, `${w.id}.json`))));
   const missingQid = works.filter((w) => !w.qid);
   if (missingQid.length) throw new Error(`Confirm QIDs first: ${missingQid.map((w) => w.id).join(", ")}`);
 

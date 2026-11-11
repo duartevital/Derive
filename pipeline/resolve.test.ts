@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { scoreCandidate } from "./resolve.ts";
 import type { Work } from "./lib/works.ts";
 
-const solarisBook: Work = { id: "solaris-1961", title: "Solaris", medium: "book", year: 1961, qid: "", why: "" };
+const solarisBook: Work = { id: "solaris-1961", title: "Solaris", medium: "book", year: 1961, hoods: ["sf"], qid: "", why: "" };
 
 test("scoreCandidate prefers the right medium and year", () => {
   const novel = { qid: "Q1", label: "Solaris", description: "1961 novel by Stanisław Lem", years: [1961], enwiki: "Solaris (novel)" };
