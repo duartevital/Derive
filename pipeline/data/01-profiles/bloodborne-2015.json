@@ -1,0 +1,81 @@
+{
+  "id": "bloodborne-2015",
+  "qid": "Q17154554",
+  "title": "Bloodborne",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Bloodborne",
+    "revision_id": 1384317063
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Healing that breeds monstrosity",
+        "note": "A medical practice built on transfused blood from godlike beings cures illness while turning people into beasts, so the cure and the plague are the same substance."
+      },
+      {
+        "label": "Hunter becoming the hunted",
+        "note": "Those sent to kill the infected are themselves consumed by bloodlust and imprisoned in a nightmare, so the line between slayer and quarry keeps dissolving."
+      },
+      {
+        "label": "Forbidden knowledge as contamination",
+        "note": "Scholars who study cosmic beings and seek 'insight' spread ruin, and accumulating insight literally alters what the protagonist perceives in the world."
+      },
+      {
+        "label": "Institutions rotting from within",
+        "note": "A church and a college founded on discovery decay into infighting, secrecy and experimentation on the vulnerable, leaving a city that persists only in ruins."
+      },
+      {
+        "label": "Cyclical captivity and succession",
+        "note": "The protagonist can be released, bound as the next keeper of a dream-realm, or transformed into something beyond human, so escape means either death, servitude or transcendence."
+      },
+      {
+        "label": "Loss as the cost of ambition",
+        "note": "Gathered currency is dropped at the place of death and is permanently forfeited on a second failure, tying progress to repeated risk."
+      }
+    ],
+    "questions": [
+      "If the cure for suffering is the source of the disease, is it better to refuse it or to master it?",
+      "When you kill monsters made from your own community, what separates you from them?",
+      "Is seeking understanding of what lies beyond the human worth becoming something no longer human?"
+    ],
+    "mood": [
+      {
+        "label": "Oppressive dread",
+        "note": "A night-bound, diseased city presses in with threat from every corner, and the protagonist is always close to being overwhelmed."
+      },
+      {
+        "label": "Aggressive urgency",
+        "note": "Combat rewards rushing toward danger and striking back quickly, so fear is converted into forward momentum."
+      },
+      {
+        "label": "Hard-won triumph",
+        "note": "Repeated deaths and forfeited gains make each overcome obstacle feel earned and exhausting."
+      },
+      {
+        "label": "Creeping cosmic unease",
+        "note": "Fragments of story hint at vast beings behind events, leaving the explanation partly withheld and disturbing."
+      }
+    ],
+    "aesthetic": "Soot-dark Gothic stone, spires, cobbled streets and cathedral interiors, lit by lamps, torches and a swollen red moon, with thick shadows and sickly flesh tones. Dense ornamented architecture contrasts with grotesque, fur-and-bone creature forms. Sound shifts between near-silence, wet visceral impacts, frantic strikes and heavy orchestral dread.",
+    "narrative": "The protagonist arrives as a blank outsider and moves through interlocking areas, learning the history only through scattered fragments, item descriptions and cryptic encounters rather than explanation. Revelations arrive by descending into nightmares and defeating the beings at their centre. It ends in one of three ways chosen by the protagonist: release at dawn, servitude as a replacement keeper, or rebirth as an infant godlike being.",
+    "world": "A decaying Gothic, Victorian-style city where blood-based medicine has spread a beast-making plague, and where a dream-realm workshop with an old mentor lies beside nightmare dimensions. Scholars' secrets about godlike beings underlie every institution and ruin.",
+    "symbols": [
+      "Blood transfusion",
+      "The blood moon",
+      "Lamps as refuges",
+      "A dream-realm workshop",
+      "Umbilical cords",
+      "Beasts under human skin"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Specific visual and audio details (soot-dark palette, red moon lighting, fur-and-bone creature forms, orchestral score, near-silence) come from general knowledge and the brief 'Gothic' and 'sound design' mentions.",
+      "The framing of fragmentary storytelling via item descriptions comes from general knowledge, beyond the text's mentions of 'cryptic mysteries' and 'sparse storytelling'.",
+      "The idea that the protagonist is an outsider is lightly implied by arriving seeking 'Paleblood'; 'blank' is an interpretation."
+    ]
+  }
+}

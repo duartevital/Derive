@@ -1,0 +1,83 @@
+{
+  "id": "papers-please-2013",
+  "qid": "Q14565978",
+  "title": "Papers, Please",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Papers,_Please",
+    "revision_id": 1383242546
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Complicity through routine clerical work",
+        "note": "The protagonist enforces a hostile state's rules one stamp at a time, so cruelty arrives as procedure and the person applying it is both a cog and a decision-maker."
+      },
+      {
+        "label": "Family survival versus strangers' welfare",
+        "note": "Each day's pay must cover rent, food and heat for relatives, so showing mercy to an applicant can mean a cold or sick household at home."
+      },
+      {
+        "label": "Rules that tighten as tensions rise",
+        "note": "New requirements and banned nationalities pile up as diplomatic relations sour, making fair judgment steadily harder."
+      },
+      {
+        "label": "Corruption as quiet necessity",
+        "note": "Bribes offer money the household needs, but taking them risks discovery and imprisonment."
+      },
+      {
+        "label": "Resistance or escape versus staying put",
+        "note": "Dealing with a revolutionary group or fleeing to a neighbouring country are open options, and each choice changes the ending."
+      },
+      {
+        "label": "Moral choice under time pressure",
+        "note": "A limited shift length forces fast decisions about whether to bend protocol for a stranger, such as a spouse with incomplete papers who may also be a threat."
+      }
+    ],
+    "questions": [
+      "How far can someone who is only following the rules be blamed for what the rules do to others?",
+      "Is it right to protect your own family by turning away strangers in need?",
+      "When an institution is unjust, is it better to work within it, subvert it, or leave?"
+    ],
+    "mood": [
+      {
+        "label": "Bureaucratic dread",
+        "note": "A relentless queue, a ticking shift and the threat of penalties keep the experience tense even though the task is only checking documents."
+      },
+      {
+        "label": "Guilt over small choices",
+        "note": "Quick, low-key decisions carry human consequences that surface only after the person has gone."
+      },
+      {
+        "label": "Grinding tedium",
+        "note": "Repetitive comparison of details against a growing rulebook is monotonous, and that monotony is part of the oppression."
+      },
+      {
+        "label": "Precarious scarcity",
+        "note": "A daily budget that barely covers necessities keeps every wage and fine feeling consequential."
+      }
+    ],
+    "aesthetic": "Drab, muted and cramped, in the grey and olive tones of a cold-war-era office. The work is built from stamps, forms, counters and a small booth, with a utilitarian interface and little ornament. The sound is sparse and mechanical, with a sombre, martial feel.",
+    "narrative": "The work is built from repeating daily cycles of inspection followed by a budget reckoning. Scripted encounters are scattered among randomly generated arrivals, and the rules grow more demanding each day. A secret conspiracy plot gradually emerges, and the many possible endings (twenty) depend on who was admitted, who was refused and whether the protagonist stays or flees.",
+    "world": "A fictional, impoverished authoritarian state in 1982 that has just ended a six-year war with its neighbour and remains hostile to nearby countries. Nearly everything takes place in a single border checkpoint booth.",
+    "symbols": [
+      "Approve and deny stamps",
+      "Passports and forged documents",
+      "The end-of-day budget ledger",
+      "The checkpoint booth and queue",
+      "Citation slips arriving by fax",
+      "Border barrier between countries"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Grey and olive colour palette and cold-war office look come from general knowledge, not the text (the text says only 'drab presentation').",
+      "Sparse, mechanical, sombre martial sound is from general knowledge.",
+      "Cramped booth, stamps and utilitarian interface details are inferred or general knowledge.",
+      "Illness of family members and the cold household are partly general knowledge; the text mentions only budgeting for rent, food and heat.",
+      "Border barrier as motif is inferred."
+    ]
+  }
+}

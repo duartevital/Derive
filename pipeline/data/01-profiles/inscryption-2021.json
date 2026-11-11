@@ -1,0 +1,80 @@
+{
+  "id": "inscryption-2021",
+  "qid": "Q109051201",
+  "title": "Inscryption",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Inscryption",
+    "revision_id": 1382340240
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Captivity by a controlling host",
+        "note": "Each stage traps the protagonist in a room (cabin, factory) under a gamemaster who rewrites the rules, and losing means being captured and turned into a collectible."
+      },
+      {
+        "label": "Sacrifice as the price of power",
+        "note": "The core economy forces the destruction of one's own creatures to summon stronger ones, and the framing extends this to souls, deleted characters and a human life."
+      },
+      {
+        "label": "Obsession consuming the investigator",
+        "note": "A man digging into a buried artifact's origins grows increasingly fixated, ignores warnings not to open a file, and is killed for it."
+      },
+      {
+        "label": "Rivalry between would-be creators",
+        "note": "Four godlike authors of competing domains (beasts, machines, the dead, magic) each seize or erase the world to impose their own version of it."
+      },
+      {
+        "label": "Fiction leaking into reality",
+        "note": "The cursed artifact reaches into the recorder's computer, files and mail, and ends by implying the audience's own copy is the contaminated one."
+      },
+      {
+        "label": "Rules that change beneath you",
+        "note": "The same underlying card rules are repeatedly reskinned into new genres, so mastery is undercut and the structure itself becomes the mystery."
+      }
+    ],
+    "questions": [
+      "If surviving a game requires destroying what you've built, who is really being sacrificed?",
+      "Is deleting a dangerous creation for the greater good any different from the takeover it prevents?",
+      "How much of a cursed thing can you examine before your curiosity becomes the thing that feeds it?"
+    ],
+    "mood": [
+      {
+        "label": "Claustrophobic dread",
+        "note": "A dim room, a shadowy host and the threat of being captured on film keep the early hours tense and intimate."
+      },
+      {
+        "label": "Obsessive curiosity",
+        "note": "Cryptic clues, hidden puzzles and withheld context pull the person experiencing it to keep decoding."
+      },
+      {
+        "label": "Uncanny disorientation",
+        "note": "Genre, perspective and medium shift abruptly, so footing is never secure."
+      },
+      {
+        "label": "Dark playfulness",
+        "note": "Grim stakes are delivered through talking cards, a thankful defeated host and winking final gestures."
+      }
+    ],
+    "aesthetic": "Murky, candle-lit wood and handled paper in the first stage give way to low-resolution pixel art, then cold mechanical greys and antenna-lit grids, with live-action footage framing it all. The texture is deliberately degraded, like a corrupted old disk or worn cards, and the density is tight and tactile: scales, teeth, bones, gems and cells as physical tokens.",
+    "narrative": "Nothing is explained at the start; the work opens mid-save with no backstory, and the story must be assembled from clues. It moves through three stages, each a takeover by a different host, with a frame of found footage that tightens around the recorder. It ends with a deletion, a murder and a short epilogue revealing the villain survived.",
+    "world": "A cabin, a pixel-art overworld ruled by four rival Scrybes, and a robot factory, all nested inside a buried floppy disk found by a card-game content creator. The frame is a near-present real world of publishers, mail orders and hidden corporate wrongdoing.",
+    "symbols": [
+      "weighing scale with teeth as damage",
+      "camera that turns souls into cards",
+      "buried floppy disk",
+      "blood and bone as currency",
+      "missing New Game button",
+      "antenna towers as checkpoints"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Cabin lighting described as dim and candle-lit is inferred from general knowledge of the visuals.",
+      "Cold mechanical grey palette in the factory stage is from general knowledge."
+    ]
+  }
+}

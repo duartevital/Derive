@@ -83,8 +83,8 @@ Order follows `AI_ARCHITECTURE.md`: works, ingest, profiles, concepts, embedding
 - [x] Record the final count per medium and neighbourhood here. 121 works: 33 film, 6 TV, 31 books, 26 games, 25 albums. By first neighbourhood: sf 29; uncanny, memory, dream and systems 23 each (7 film or TV, 6 books, 5 games, 5 albums). Under 1,000 words: only two Milestone 0 albums (The Man-Machine, Music Has the Right to Children)
 
 ### 10. Profiles (model, about 91 calls) — PR 5
-- [ ] Unchanged `profile.v2`, Sonnet 5.5, effort medium, so old and new profiles are comparable
-- [ ] Runs of up to 50 calls (about 565k input and 90k output tokens each); 2 runs. Flag `low` confidence works; replace or drop them
+- [x] Unchanged `profile.v2`, Sonnet 5.5, effort medium, so old and new profiles are comparable
+- [x] Runs of up to 50 calls (about 565k input and 90k output tokens each); 2 runs. Flag `low` confidence works; replace or drop them. Done 2026-11-11: 92 calls, all successful; 73 high, 19 medium, 0 low, so nothing replaced. 52 of the 92 profiles name the medium somewhere (mostly "episodes", "audience", "song", "scenes"), against 4 of 29 in Milestone 0; left as is, the judge's filter already flags medium words in explanations. One stray `">` at the start of Trout Mask Replica's `aesthetic` was removed by hand
 
 ### 11. Concepts at 120 works (model, 1 or 2 calls) — PR 5
 - [ ] `pipeline/prompts/concepts.v3.md` and `concepts.ts` per D11: existing concepts as fixed seeds, new ones added. About 2,300 labels: expect about 60k input and 10 to 15k output tokens; if the output is cut off, split the call by label kind
@@ -116,6 +116,7 @@ Calls and tokens from `calls.jsonl` after each run.
 |---|---|---|---|---|
 | 2026-11-11 | Concepts, `concepts.v1`, Sonnet | 1 | 15.3k | 2.8k |
 | 2026-11-11 | Concepts, `concepts.v2`, Sonnet | 1 | 15.7k | 5.3k |
+| 2026-11-11 | Profiles, `profile.v2`, Sonnet × 92 new works (2 runs) | 92 | 1.11M | 159k |
 
 ## Outcome
 

@@ -1,0 +1,80 @@
+{
+  "id": "silent-hill-2-2001",
+  "qid": "Q752835",
+  "title": "Silent Hill 2",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Silent_Hill_2",
+    "revision_id": 1384019944
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Repressed guilt over a mercy killing",
+        "note": "The protagonist's belief that he is following a summons from his dead wife is revealed as a fabrication his mind built to bury the memory of smothering her."
+      },
+      {
+        "label": "Self-punishment made flesh",
+        "note": "A faceless, blade-dragging executioner figure exists because the protagonist needs to be punished, and vanishes once he accepts the truth."
+      },
+      {
+        "label": "Landscape as projected psyche",
+        "note": "The town reshapes itself into a different version for each visitor, so monsters and decay are internal states rather than an external threat."
+      },
+      {
+        "label": "Caregiving, resentment and sexual frustration",
+        "note": "The long terminal illness of a spouse is tied to desire and bitterness that the protagonist cannot admit, and a colourful, erotic double of the wife embodies it."
+      },
+      {
+        "label": "Abuse and the wish to die",
+        "note": "Secondary figures arrive carrying their own crimes and traumas (childhood sexual abuse, violence), and one walks into fire, convinced she deserved what happened."
+      },
+      {
+        "label": "Cycles of denial and repetition",
+        "note": "The double dies again and again before the protagonist's eyes, and one ending suggests the whole sequence of illness and loss will repeat."
+      }
+    ],
+    "questions": [
+      "Can a person who has hidden a crime from himself ever be said to have truly lived with it, or only to have postponed punishment?",
+      "Is an act of mercy still a murder if it was also driven by exhaustion and resentment?",
+      "When grief is rebuilt as a quest, is the one seeking an absolution or a sentence?"
+    ],
+    "mood": [
+      {
+        "label": "Creeping dread",
+        "note": "Static, fog and darkness hide threats until they are close, so tension comes from not seeing rather than from spectacle."
+      },
+      {
+        "label": "Numb melancholy",
+        "note": "Empty, unfurnished rooms and a widower's flat movement through them produce a hollow, grieving stillness."
+      },
+      {
+        "label": "Complicity",
+        "note": "The truth is gradually assembled so that the person experiencing it comes to share the protagonist's guilt and his reluctance to look."
+      },
+      {
+        "label": "Claustrophobic unease",
+        "note": "Fog, narrow corridors and nightmarish decay close in, and the sense of being trapped is both physical and mental."
+      }
+    ],
+    "aesthetic": "Thick pale fog and near-darkness, with a small beam of light that casts growing shadows of approaching things on walls. Rusted iron, soured flesh, peeling and stained interiors that shift into grimy, nightmarish versions of themselves; bare, sparsely furnished rooms. Sound is dominated by static, scraping metal and muffled quiet, with an unsettling, restrained tempo.",
+    "narrative": "A slow, mostly solitary journey through a deserted town in which a handful of strangers appear, each carrying a private wound, and the apparent goal (a letter from a dead wife) is steadily undermined. The truth is withheld until a recording shows what the protagonist did, after which the pursuing monsters collapse and the final confrontation follows. It closes in one of several possible endings, from forgiveness to suicide to renewed delusion, with their canonical status left open.",
+    "world": "A fog-bound, apparently abandoned American lakeside resort town that draws on the minds of those who enter and reshapes itself into private hells. Its history includes a prison and hooded executioners, and many of its buildings are left bare and unfurnished.",
+    "symbols": [
+      "Pyramid-helmeted executioner dragging a blade",
+      "A letter that disappears",
+      "Static from a radio",
+      "Fog and darkness",
+      "A videotape of a hidden act",
+      "A double of the dead wife"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The town being lakeside and a resort town (the lake is named in the text, but resort character is inferred).",
+      "Static and scraping-metal sound, and 'muffled quiet' as sound texture, are partly inferred from the radio description and general knowledge."
+    ]
+  }
+}
