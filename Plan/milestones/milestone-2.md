@@ -44,10 +44,12 @@ Notes from step 2: 16 concept nodes and 57 `embodies` edges (explanations 4 to 3
 - [x] `export.ts` writes `web/public/graph.json` (the name the architecture uses); `m0-graph.json` is removed and the app loads `graph.json`. `?fixture` stays
 
 ### 4. Concepts in the app (no model calls) — PR 2
-- [ ] Concepts render as the small neutral rings from Milestone 1 part A, label always shown
-- [ ] Clicking a concept selects it: its works come into the sharp layer, as with a work. Random start and `?focus` accept concept ids; random start picks works only
-- [ ] The edge panel shows an `embodies` edge as work and concept, with the concept's definition in place of a second Wikipedia link
-- [ ] Re-measure the sharp layer over a 10-click walk that passes through concepts (it was 10 to 23 nodes without them) and confirm the cap of 40 holds
+- [x] Concepts render as the small neutral rings from Milestone 1 part A, label always shown
+- [x] Clicking a concept selects it: its works come into the sharp layer, as with a work. Random start and `?focus` accept concept ids; random start picks works only
+- [x] The edge panel shows an `embodies` edge as work and concept, with the concept's definition in place of a second Wikipedia link
+- [x] Re-measure the sharp layer over a 10-click walk that passes through concepts (it was 10 to 23 nodes without them) and confirm the cap of 40 holds
+
+Notes from step 4: most of it already worked from Milestone 1 (rings, labels, any sharp node is clickable, `?focus` takes any id, random start picks works). Added: the header shows a selected concept's definition; the edge panel shows a concept endpoint as name, "Concept · type" and definition instead of a Wikipedia link; the legend says rings are concepts; the camera keeps nodes clear of the taller header. Sharp layer over 200 simulated 10-click walks alternating works and concepts: median 16 nodes, 90th percentile 23, max 30, under the cap of 40. One headless walk in the browser (Low → machine voices → OK Computer → paranoid dread → Blade Runner → … → Eternal Sunshine) went 9 to 25 nodes. Concepts make the graph denser: the median work now has 13 neighbours (2 to 22).
 
 ### 5. Check the result (your time) — PR 2
 - [ ] **You:** click around for ten minutes. Do concepts make jumps across media feel natural, or are they noise? Note it in **Outcome**
@@ -76,6 +78,6 @@ Calls and tokens from `calls.jsonl` after each run. Expect part A to be about 1 
 | Works per concept (min, median, max) | 3, 3.5, 5 |
 | Works with no concept | 0 |
 | `embodies` edges | 57 |
-| Sharp layer size over a 10-click walk | |
+| Sharp layer size over a 10-click walk | median 16, max 30 (200 simulated walks) |
 | Do concepts help? (step 5) | |
 | D6: grow to 120 works? | |

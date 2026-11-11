@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A: concept nodes and `embodies` edges on the 29 works, then concepts in the app. Steps 1 to 3 done: the app loads `web/public/graph.json` (29 works, 16 concepts, 149 judged and 57 `embodies` edges, all AI-inferred and unreviewed, plus 4 factual). Next: step 4, concepts in the app. Milestones 0 and 1 are done.
+Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A: concept nodes and `embodies` edges on the 29 works, then concepts in the app. Steps 1 to 3 done: the app loads `web/public/graph.json` (29 works, 16 concepts, 149 judged and 57 `embodies` edges, all AI-inferred and unreviewed, plus 4 factual). Step 4 done: concepts are selectable and shown in the edge panel. Next: step 5, ten minutes of clicking around (your time). Milestones 0 and 1 are done.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build` (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 
