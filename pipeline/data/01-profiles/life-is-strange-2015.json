@@ -1,0 +1,83 @@
+{
+  "id": "life-is-strange-2015",
+  "qid": "Q18536861",
+  "title": "Life Is Strange",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Life_Is_Strange_(video_game)",
+    "revision_id": 1384602577
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Undoing harm creates larger harm",
+        "note": "Each use of the rewind power fixes a local disaster (a death, a suicide attempt) yet a chain of small corrections eventually summons a storm that threatens an entire town."
+      },
+      {
+        "label": "One life against a community",
+        "note": "The ending forces a binary trade between the person the protagonist loves and a whole town of strangers, with the beloved herself urging the sacrifice."
+      },
+      {
+        "label": "Predation behind an art practice",
+        "note": "A respected teacher of image-making turns out to be a serial abductor who photographs young women to 'capture the moment innocence turns into corruption.'"
+      },
+      {
+        "label": "Late-adolescent self-discovery",
+        "note": "The protagonist's powers run alongside a coming-of-age arc of returning home, rekindling a childhood bond and finding what she wants to make and be."
+      },
+      {
+        "label": "Cruelty among young people",
+        "note": "Viral humiliation, bullying and suicide attempts show how social exposure injures, and the protagonist's attempts to intervene sometimes fail even with the power to retry."
+      },
+      {
+        "label": "Friendship deepening into love",
+        "note": "A reunion between childhood friends, strained by grief over a missing third friend, becomes a romance that raises the cost of the final choice."
+      }
+    ],
+    "questions": [
+      "Is it right to let someone you love die to spare many others you barely know?",
+      "If you can rewind every mistake, are you still responsible for what follows from your fixes?",
+      "Does fixing the past make a person wiser, or does it keep them from accepting loss?"
+    ],
+    "mood": [
+      {
+        "label": "Wistful dread",
+        "note": "A gentle, small-town, teenage tone is undercut from the opening by a premonition of catastrophe that hangs over every ordinary moment."
+      },
+      {
+        "label": "Anguish over irreversible choice",
+        "note": "Repeated chances to redo events build toward a final decision that cannot be undone, and the earlier relief gives way to heavy sorrow."
+      },
+      {
+        "label": "Intimate tenderness",
+        "note": "Quiet moments between two friends carry warmth and ease that make the later losses hurt more."
+      },
+      {
+        "label": "Creeping unease",
+        "note": "A mystery of a missing girl and strange anomalies tightens into the discovery of a hidden bunker and a calm, predatory villain."
+      }
+    ],
+    "aesthetic": "Soft, hand-painted, slightly muted naturalism, with overcast coastal light, damp greens and warm indoor amber, broken by saturated nightmare sequences where timelines collapse. The sound is intimate and indie-folk in temperament, with quiet stretches, ambient weather noise and sparse melody that swells at emotional peaks. Textures are cluttered and personal: photographs, scribbled walls, dorm-room bric-a-brac, and a diary-like casualness of dress and speech.",
+    "narrative": "The story unfolds over one week in five instalments. It starts as a small-scale school mystery and grows into a serial-killer reveal. Many moments can be redone, and some choices carry consequences that appear only later. Withholding is strong: the cause of the storm and the fate of the missing girl stay unclear until late, and the work ends on a two-way sacrifice that settles the whole week, each path closing in a different kind of mourning.",
+    "world": "A fictional Pacific Northwest coastal town in Oregon, with a lighthouse, a scrapyard and a private academy, in October 2013. Strange weather and anomalies slowly show that the place is under threat.",
+    "symbols": [
+      "A photograph used as a doorway to the past",
+      "A butterfly",
+      "An approaching storm over a lighthouse",
+      "A rewinding moment",
+      "A hidden bunker of photographs",
+      "A final two-way choice"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Hand-painted, muted visual style and overcast coastal light come from general knowledge.",
+      "Indie-folk character of the sound and sparse melody come from general knowledge.",
+      "Saturated nightmare sequences are inferred from the 'dream-like nightmare' mention only.",
+      "Cluttered dorm-room textures and diary-like casualness are general knowledge.",
+      "Five-instalment structure over a single week is partly inferred; the week framing is implied by the text."
+    ]
+  }
+}

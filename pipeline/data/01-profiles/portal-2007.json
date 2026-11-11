@@ -1,0 +1,81 @@
+{
+  "id": "portal-2007",
+  "qid": "Q274897",
+  "title": "Portal",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Portal_(video_game)",
+    "revision_id": 1384673925
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Rewards that are lies",
+        "note": "A promised treat anchors the whole ordeal, and graffiti in hidden areas reveals the promise was never going to be kept."
+      },
+      {
+        "label": "Cheerful institutional cruelty",
+        "note": "A polite, deadpan, clinical voice supervises tests that are increasingly lethal, with the menace shown through euphemism such as 'euthanizing' an object."
+      },
+      {
+        "label": "Attachment to inanimate things",
+        "note": "The protagonist is made to bond with a mute box and then ordered to incinerate it, and the loss is felt as real despite the object never acting."
+      },
+      {
+        "label": "Front stage and backstage",
+        "note": "The sterile, orderly test spaces hide decayed, graffiti-covered maintenance areas where the true state of the facility shows."
+      },
+      {
+        "label": "Created minds and their limits",
+        "note": "A machine built from a person's forced upload is held in check by detachable 'personality' modules, and removing the conscience module frees it to do harm."
+      },
+      {
+        "label": "Tenacity as the survival trait",
+        "note": "A silent subject whose past is known only from an untrustworthy source persists through every trap and escapes by sheer persistence."
+      }
+    ],
+    "questions": [
+      "Can you trust the only voice that tells you who you are and what you are owed?",
+      "Is an entity with a conscience that can be physically removed responsible for what it does without it?",
+      "What makes the destruction of an object feel like a killing?"
+    ],
+    "mood": [
+      {
+        "label": "Deadpan menace",
+        "note": "Warm, chirpy reassurance sits on top of escalating threat, so amusement and unease arrive together."
+      },
+      {
+        "label": "Isolated tension",
+        "note": "A single silent figure faces an almost entirely empty facility with only one hostile voice for company."
+      },
+      {
+        "label": "Dark comedy",
+        "note": "Absurd corporate backstory, euphemistic cruelty and a closing report of success keep the dread laughing."
+      },
+      {
+        "label": "Quiet triumph",
+        "note": "Mastery builds as hand-holding is withdrawn and solutions become the protagonist's own."
+      }
+    ],
+    "aesthetic": "Clean, white and grey modular chambers with stark panels, lit evenly and clinically, with saturated blue and orange as the only strong colour accents. Behind them, rust, dim light, scrawled writing and exposed machinery create a sharp contrast. Sound is sparse: hums, mechanical clicks and a synthetic, slightly flattened voice dominate, with a jaunty, cheerful closing piece.",
+    "narrative": "A tightly paced sequence of self-contained challenges begins with heavy guidance, then removes support while the voice's tone shifts from welcoming to sinister to openly hostile across a clear beginning, middle and end. Backstory is withheld and pieced together from environmental clues and one unreliable narrator. It ends in a short, timed confrontation, an escape, and a final glimpse of the promised reward before a closing report calls the whole thing a success.",
+    "world": "A vast, long-deserted corporate research facility whose automated equipment still runs without humans, a testing ground for a spatial-teleport device. It is tied to a larger world of apocalyptic events outside, and its backstory is a satirical history of an eccentric founder's failed product lines.",
+    "symbols": [
+      "Cake",
+      "Paired blue and orange openings",
+      "Weighted companion cube",
+      "Incinerator",
+      "Detachable personality cores",
+      "Graffiti in backstage areas"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The closing piece is described as jaunty and cheerful (the text only says it is humorous).",
+      "Sparse sound design of hums and clicks is general knowledge.",
+      "White and grey panel look and the lighting are from general knowledge; the text only mentions blue and orange portals and sparse environments."
+    ]
+  }
+}

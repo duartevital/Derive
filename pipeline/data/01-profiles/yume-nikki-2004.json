@@ -1,0 +1,82 @@
+{
+  "id": "yume-nikki-2004",
+  "qid": "Q2529856",
+  "title": "Yume Nikki",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Yume_Nikki",
+    "revision_id": 1384989328
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Retreat into private dream-space",
+        "note": "A young woman who lives alone and cannot leave her apartment descends nightly into a self-contained dream world that is the only place she can actually go."
+      },
+      {
+        "label": "Meaning withheld by design",
+        "note": "With no dialogue, plot or explanation, the work leaves every image open to speculation, and attempts to explain it were later resented as betraying that openness."
+      },
+      {
+        "label": "Collecting as the only goal",
+        "note": "The sole objective is gathering 24 transformations that alter appearance or equipment, so progress means changing the self rather than defeating anything."
+      },
+      {
+        "label": "Isolation and oppressive solitude",
+        "note": "The protagonist is alone in both waking and dreaming spaces, and the dream areas feel uneasy rather than comforting."
+      },
+      {
+        "label": "Exploration without threat or failure",
+        "note": "There is no combat and no way to lose, so tension comes from disorientation and unexplained encounters rather than danger mechanics."
+      },
+      {
+        "label": "Ambiguous final act",
+        "note": "Completing the collection unlocks a single image of the protagonist jumping from her balcony, which recasts the whole journey without explaining it."
+      }
+    ],
+    "questions": [
+      "Is a dream world a refuge from a confined life or an extension of its confinement?",
+      "Does an image need an explanation, or does explaining it destroy what it was?",
+      "What does it mean to complete yourself by collecting transformations?"
+    ],
+    "mood": [
+      {
+        "label": "Uneasy disorientation",
+        "note": "Surreal world-logic and unexplained places produce a low, persistent unease rather than sharp fear."
+      },
+      {
+        "label": "Lonely stillness",
+        "note": "A silent protagonist wandering empty, strangely designed spaces creates a hushed, solitary quiet."
+      },
+      {
+        "label": "Curious drift",
+        "note": "Aimless wandering invites speculation, with each new door promising something odd and unexplained."
+      },
+      {
+        "label": "Oppressive dread",
+        "note": "The tone presses in quietly, and the ending lands as a cold, unexplained shock."
+      }
+    ],
+    "aesthetic": "Low-resolution, 16-bit-style pixel imagery built from layered effects and eye-catching looping animations, with saturated and sickly colours against dark voids. Spaces range from plain domestic rooms to grotesque, dreamlike set pieces, and sound is sparse, strange and carries much of the atmosphere.",
+    "narrative": "There is no plot: a domestic loop of waking, writing and sleeping frames open-ended wandering through a hub of doors leading to distinct realms. Rare random events interrupt the exploration and are easy to miss, and nothing is explained or guided. Collecting every transformation triggers a brief, abrupt ending that offers no context.",
+    "world": "A small apartment, which the protagonist cannot leave, opens through sleep into a dream hub with many styled doors. Each door leads to a separate surreal realm with its own look and logic.",
+    "symbols": [
+      "Hub of styled doors",
+      "Apartment balcony",
+      "Desk and diary used to record progress",
+      "Bed as threshold to dreams",
+      "Wearable transformations",
+      "Room that mirrors the apartment"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Sparse, strange sound carrying atmosphere is only lightly supported (music and sound design were praised but not described).",
+      "Saturated, sickly colours against dark voids come from general knowledge of the visuals.",
+      "The protagonist's silence is inferred from 'no dialogue'.",
+      "The ending as a cold, unexplained shock is an interpretive inference."
+    ]
+  }
+}

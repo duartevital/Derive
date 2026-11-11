@@ -1,0 +1,82 @@
+{
+  "id": "firewatch-2016",
+  "qid": "Q19627426",
+  "title": "Firewatch",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Firewatch",
+    "revision_id": 1384143279
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Isolation chosen as escape",
+        "note": "The protagonist retreats to a remote watchtower to avoid a spouse's early-onset dementia, and the only human contact is a voice on a radio."
+      },
+      {
+        "label": "Paranoia fed by nothing",
+        "note": "Clues of surveillance and conspiracy build a thriller, yet the explanation is a grieving recluse and an ordinary wildlife study."
+      },
+      {
+        "label": "Intimacy without presence",
+        "note": "A close relationship forms entirely through disembodied conversation, with the tone shaped by what the protagonist chooses to say or leave unsaid."
+      },
+      {
+        "label": "Grief that makes people vanish",
+        "note": "A father who cannot face life after his son's accidental death disappears into the wilderness, mirroring the protagonist's own flight from an unbearable domestic situation."
+      },
+      {
+        "label": "Illusion of control",
+        "note": "Many small choices colour the relationship, but none can alter the outcome, and the anticlimax denies the protagonist any rescue or heroic role."
+      },
+      {
+        "label": "Failed protector",
+        "note": "The protagonist could not shield or properly care for his sick wife, and the story withholds any chance to redeem that through action."
+      }
+    ],
+    "questions": [
+      "Is running away from a loved one's suffering ever different from abandoning them?",
+      "How much of what we fear is built by our own expectations rather than by what is actually there?",
+      "When choices change only the texture of events and not the outcome, do they still carry moral weight?"
+    ],
+    "mood": [
+      {
+        "label": "Creeping unease",
+        "note": "Ransacked spaces, a distant watcher and cut lines build dread that the ordinary resolution only partly discharges."
+      },
+      {
+        "label": "Warm, bantering companionship",
+        "note": "Easy, witty exchanges over the radio give a comfort that makes the solitude bearable."
+      },
+      {
+        "label": "Bittersweet deflation",
+        "note": "The mystery resolves into something small and human, leaving a quiet sadness rather than catharsis."
+      },
+      {
+        "label": "Wistful solitude",
+        "note": "Long stretches of quiet walking through beautiful wilderness invite reflection on what the protagonist left behind."
+      }
+    ],
+    "aesthetic": "Saturated, stylized scenery like silkscreened park-service poster art: warm orange and amber skies, deep greens, hard-edged shapes and long golden light that shifts through the days. Sound is sparse: wind, insects, crackling radio static and occasional sparse guitar, with silence carrying much of the tension. Hand-held paper, compass and a disposable camera give a tactile, late-1980s analogue texture.",
+    "narrative": "A summer unfolds in separate days, with abrupt time jumps, beginning with a brief text-based prologue about a marriage's decline and then moving to open exploration punctuated by small tasks. Menace and clues accumulate across an apparent conspiracy, and the work withholds the truth until a late reveal. It ends with a hurried evacuation and a radio goodbye, and the mundane explanation leaves a deliberately anticlimactic finish.",
+    "world": "A Wyoming national forest in the summer of 1989, dotted with lookout towers, lakes, caves and meadows, and increasingly threatened by a wildfire that grows out of control. The world is nearly empty of people apart from a few campers, other lookouts heard on the radio, and a hidden recluse.",
+    "symbols": [
+      "Walkie-talkie voice in the wilderness",
+      "Wildfire spreading toward the horizon",
+      "Ransacked watchtower",
+      "Physical paper map and compass",
+      "Disposable camera and found backpack",
+      "Locked cave"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Warm orange and amber skies and long golden light (inferred from general knowledge of the art style, beyond 'stylized' and 'silkscreened poster art')",
+      "Sparse guitar in the sound design",
+      "Brief text-based prologue format (text mentions a prologue but not its text-based form)",
+      "Day-to-day sectioning of the structure is partly inferred from 'plot points take place on particular days'"
+    ]
+  }
+}

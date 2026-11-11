@@ -1,0 +1,81 @@
+{
+  "id": "myst-1993",
+  "qid": "Q6497116",
+  "title": "Myst",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Myst",
+    "revision_id": 1384445082
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Trusting untrustworthy captives",
+        "note": "Two imprisoned brothers, each blaming the other for a family's destruction, plead for rescue through static-ridden messages, and the person must decide whom to believe with incomplete evidence."
+      },
+      {
+        "label": "Writing worlds into existence",
+        "note": "Descriptive books literally create and link places, so authorship is power, and the same power can imprison people inside a page."
+      },
+      {
+        "label": "Ethical choice without guidance",
+        "note": "No goals are announced and no one explains the stakes, so the moral decision about whom to free, or whether to free anyone, rests on the protagonist's own judgment."
+      },
+      {
+        "label": "Backstory recovered from objects",
+        "note": "A vanished family's history is pieced together from journal pages, libraries, machines and abandoned rooms rather than from living people."
+      },
+      {
+        "label": "Solitude in a deserted place",
+        "note": "The protagonist is an unnamed stranger alone in an abandoned island world where nobody is present to talk to or fight."
+      },
+      {
+        "label": "Puzzles as plausible machinery",
+        "note": "Obstacles are built to resemble real mechanisms, like a household circuit breaker, solved by observation and common sense rather than arbitrary logic."
+      }
+    ],
+    "questions": [
+      "Whom should you believe when every source of information is a prisoner with a motive?",
+      "Is the power to create worlds compatible with responsibility for the people who live in them?",
+      "What do you owe strangers who ask for rescue when you cannot verify their story?"
+    ],
+    "mood": [
+      {
+        "label": "Unhurried contemplative solitude",
+        "note": "There is no time limit, no danger of death and no enemy, so the experience is quiet, patient and self-paced."
+      },
+      {
+        "label": "Uneasy curiosity",
+        "note": "The emptiness of the place and the fragmentary pleas from trapped figures create a low, persistent suspicion that something is wrong."
+      },
+      {
+        "label": "Quiet dread of consequence",
+        "note": "The wrong choice can swap the protagonist into a prison, so calm exploration carries a hidden risk."
+      },
+      {
+        "label": "Satisfaction of self-earned insight",
+        "note": "Solutions are meant to feel like the person's own deductions, so failure is blamed on oneself rather than on the work."
+      }
+    ],
+    "aesthetic": "Still, richly detailed pre-rendered images of an island and its separate miniature worlds, each with its own material identity such as stone, wood, machinery or treetops. Movement is a soft crossfade from one fixed frame to the next, like a slideshow with ambient sound and sparse music. Space is empty and hushed, with an overall feeling of cool, preserved abandonment and long stretches of silence broken by mechanical clicks and hums.",
+    "narrative": "The work begins with almost no context: a stranger opens a book and is dropped onto an island with no stated goal. Story is nonverbal and nonlinear, delivered through scattered pages, static-filled messages and the machinery of each separate world, with the central mystery held back until the final pages are gathered. It ends in one of several outcomes depending on whom the protagonist helps, from permanent imprisonment, to being stuck with a captive, to a restorative return that hints at a larger threat to come.",
+    "world": "A mysterious deserted island holding a library of linking books, each leading to a self-contained miniature world, or Age, with its own landscape and mechanisms. A vanished family of world-writers has left behind journals, machines and two trapped sons.",
+    "symbols": [
+      "linking books as portals",
+      "red and blue prison books",
+      "torn journal pages",
+      "the island library with burn marks",
+      "crossfading fixed frames of empty places",
+      "a green book that hides the truth"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Ambient sound and sparse music characterization is partly inferred from the 'slideshow with accompanying music and effects' remark and general knowledge.",
+      "The specific materials of each world (stone, wood, machinery, treetops) are inferred from the Age names Selenitic, Stoneship, Mechanical, Channelwood.",
+      "The hum and click sound details and the cool temperature of the look are general-knowledge impressions."
+    ]
+  }
+}

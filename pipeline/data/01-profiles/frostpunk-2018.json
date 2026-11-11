@@ -1,0 +1,73 @@
+{
+  "id": "frostpunk-2018",
+  "qid": "Q50356175",
+  "title": "Frostpunk",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Frostpunk",
+    "revision_id": 1384325823
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Survival licenses cruelty",
+        "note": "Laws permitting child labour, forced 24-hour shifts and executions are offered as ordinary options for keeping a freezing city alive, so each step toward harshness arrives with a practical justification."
+      },
+      {
+        "label": "Order versus faith as control",
+        "note": "The leader can secure loyalty through security laws or through imposed religion, and either path can be pushed until it becomes total rule that replaces the hope and discontent measures altogether."
+      },
+      {
+        "label": "Leadership as moral burden",
+        "note": "Every decision about resources, laws or one injured child's punishment lands on a single leader who must weigh being benevolent against being effective."
+      },
+      {
+        "label": "Society's collapse under pressure",
+        "note": "The city splits into factions, and its hope and discontent meters can tip into revolt, so social cohesion is as fragile as its heat supply."
+      },
+      {
+        "label": "Industrial heat against a dead climate",
+        "note": "A single coal-burning generator at the centre of concentric rings defines who is warm and who is not, and overloading it to meet demand can destroy everything."
+      }
+    ],
+    "questions": [
+      "How much cruelty is justified to keep a community alive, and when does survival become a pretext?",
+      "Is it better to be a kind leader or an effective one when the two cannot coexist?",
+      "Will people give up their principles under hardship if the harsh options are made to look reasonable?"
+    ],
+    "mood": [
+      {
+        "label": "Oppressive dread",
+        "note": "Temperatures keep falling, supplies run out quickly, and a great storm approaches, so the person experiencing it feels constant pressure."
+      },
+      {
+        "label": "Guilt and moral unease",
+        "note": "Choices come with tangible consequences and reactions from citizens, which leaves a lingering sense of complicity."
+      },
+      {
+        "label": "Fragile, hard-won warmth",
+        "note": "Small gains such as a new heated district or a pub raising hope feel precious against the surrounding cold."
+      },
+      {
+        "label": "Stressful urgency",
+        "note": "Discontent and hope shift fast, so the person must keep reacting and juggling priorities."
+      }
+    ],
+    "aesthetic": "A barren, minimalist palette of snow, grey and ash, where each patch of colour or glowing furnace reads as a touch of warmth. The city is laid out in tight concentric rings around a massive industrial heat source, with Victorian-era steam machinery, soot and frost. The mood is grim and heavy, and close inspection reveals small details of busy life.",
+    "narrative": "The main story has three acts: building a settlement, then internal conflict and societal turmoil in a divided city, then a great storm that threatens to overwhelm it. The major beats stay the same even when choices differ, so the path through the story is fixed and only the manner of getting there varies. Expeditions into the frozen waste reveal fragments of what happened to the rest of the world.",
+    "world": "An alternate 1886 in which Krakatoa's eruption and other events cause a global volcanic winter, and British and American coal-fired generators serve as refuges in the north. The setting is a ring-shaped settlement of refugees clustered around a giant generator amid a frozen wasteland.",
+    "symbols": [
+      "Giant coal-fired generator at the centre",
+      "Concentric rings of heated buildings",
+      "Hope and discontent gauges",
+      "Frozen wasteland beyond the city",
+      "Steam used to execute dissenters",
+      "Approaching great storm"
+    ],
+    "confidence": "high",
+    "unsupported": []
+  }
+}
