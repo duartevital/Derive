@@ -21,7 +21,7 @@ Rules for part A:
 ## Part A: before the Milestone 0 go/no-go
 
 ### 1. Frontend scaffold (no model calls) — PR 1
-- [x] Vite + React + TypeScript in `web/` (per D1); `sigma` v3 and `graphology` as the only graph dependencies
+- [x] Vite + React + TypeScript in `web/` (per D1); `sigma` v3 and `graphology` as the only graph dependencies (step 3 added `graphology-layout-forceatlas2`, approved 2026-11-11)
 - [x] Root scripts: `npm run dev`, `npm run build`; `npm run typecheck` also covers `web/`
 - [x] One full-window dark canvas that loads a graph file from `web/public/` into Graphology and draws it with Sigma's default programs
 - [x] Imports `Graph`, `Node`, `Edge` from `shared/types.ts`; no frontend copy of the types
@@ -34,16 +34,18 @@ Rules for part A:
 
 ### 3. Renderer timebox (one day, log the hours) — PR 2
 The look from `MVP_SPEC.md` → "Graph canvas", on the placeholder graph. Stop when the day is used up, whatever state it is in.
-- [ ] Custom node program: soft glow around each node
-- [ ] Works: one glyph shape and one hue per medium (5 media). Concepts: smaller rings, neutral colour, label always shown
-- [ ] Edges: hue by dimension; solid for `factual`, fine dashed for `ai_inferred`; width by strength
-- [ ] Edge clicks work with a hit area of at least 10 px whatever the drawn width
-- [ ] Dim background: the whole graph drawn faint behind a sharp highlighted subset (any 15 to 40 nodes), to check the two-layer look is possible
-- [ ] Usable smoothness on your laptop with about 150 nodes and 600 edges (duplicate the placeholder graph to test)
+- [x] Custom node program: soft glow around each node
+- [x] Works: one glyph shape and one hue per medium (5 media). Concepts: smaller rings, neutral colour, label always shown
+- [x] Edges: hue by dimension; solid for `factual`, fine dashed for `ai_inferred`; width by strength
+- [x] Edge clicks work with a hit area of at least 10 px whatever the drawn width
+- [x] Dim background: the whole graph drawn faint behind a sharp highlighted subset (any 15 to 40 nodes), to check the two-layer look is possible
+- [x] Usable smoothness on your laptop with about 150 nodes and 600 edges (duplicate the placeholder graph to test)
+
+Notes from the timebox: run `npm run dev` and open `/?stress` for the 148-node, 600-edge test. A headless software-rendered (SwiftShader) check gave about 2.5 ms per full refresh and 24 fps during camera animation; on your laptop it never dropped below 117 fps while dragging and zooming. Hit area measured at about 11 to 12 px by hit-testing offsets from edge midpoints, at device pixel ratios 1, 1.5 and 2. Time: about 15 minutes of agent time (12:32 to 12:45 on 2026-11-11), plus your laptop check. Positions come from ForceAtlas2 (`graphology-layout-forceatlas2`) run in the browser on load, as a spike shortcut; the offline precompute in `ARCHITECTURE.md` still stands. What fought back: Sigma blends with premultiplied alpha, so custom shaders must premultiply; edge `size` is the full width, not the half-width.
 
 ### 4. Renderer decision — PR 2
-- [ ] Record in `IMPLEMENTATION_ROADMAP.md`: Sigma kept, or switch to D3-force on Canvas (the fallback in `TECH_RESEARCH.md`), with the hours spent and what fought back
-- [ ] If switching: update `ARCHITECTURE.md` and `CLAUDE.md` in the same PR
+- [x] Record in `IMPLEMENTATION_ROADMAP.md`: Sigma kept, or switch to D3-force on Canvas (the fallback in `TECH_RESEARCH.md`), with the hours spent and what fought back
+- [x] If switching: update `ARCHITECTURE.md` and `CLAUDE.md` in the same PR (not needed: Sigma kept)
 
 ## Part B: after the Milestone 0 go/no-go
 
@@ -51,9 +53,9 @@ Written when Milestone 0 passes, from what it produced. It covers the roadmap's 
 
 ## Outcome
 
-_Part A filled in at step 4._
+_Part A filled in at step 4 (2026-11-11)._
 
 | Measure | Value |
 |---|---|
-| Hours on the renderer timebox | |
-| Renderer decision | |
+| Hours on the renderer timebox | About 0.25 h of agent time, well inside the one-day box |
+| Renderer decision | Sigma v3 kept |
