@@ -6,7 +6,7 @@
     "dev": "vite web",
     "build": "vite build web",
     "typecheck": "tsc --noEmit && tsc --noEmit -p web",
-    "test": "tsx --test pipeline/**/*.test.ts"
+    "test": "tsx --test pipeline/**/*.test.ts web/src/**/*.test.ts"
   },
   "dependencies": {
     "graphology": "^0.26.0",

@@ -53,13 +53,15 @@ Notes from the timebox: run `npm run dev` and open `/?stress` for the 148-node, 
 Scope is the roadmap's: focus neighbourhood, click a node to expand, click an edge to open the panel, pinned layout, the one-person test. The node panel, dimension chips, title filter and trail bar stay in Milestone 3.
 
 ### 5. Load the real graph (no model calls) — PR 3
-- [ ] The app opens `m0-graph.json` by default; the placeholder graph stays available at `?fixture`
-- [ ] AI-inferred edges say on screen that they are AI-inferred and not yet reviewed
+- [x] The app opens `m0-graph.json` by default; the placeholder graph stays available at `?fixture`
+- [x] AI-inferred edges say on screen that they are AI-inferred and not yet reviewed
 
 ### 6. Focus and expansion — PR 3
-- [ ] Start on a random work, or on the one in `?focus=<id>`
-- [ ] Sharp layer: the selected work, its neighbours and the works already visited, capped at 40; past the cap, the oldest unvisited neighbours fade back into the dim layer
-- [ ] Clicking a sharp node selects it and brings its neighbours in (per D3); the dim layer stays non-interactive
+- [x] Start on a random work, or on the one in `?focus=<id>`
+- [x] Sharp layer: the selected work, its neighbours and the works already visited, capped at 40; past the cap, the oldest unvisited neighbours fade back into the dim layer
+- [x] Clicking a sharp node selects it and brings its neighbours in (per D3); the dim layer stays non-interactive
+
+Notes from steps 5 and 6: the focus rules live in `web/src/focus.ts` with tests. Two additions keep the real graph readable: only the selected work's edges are bright, other edges inside the focus are faint but clickable (trail edges were tried and dropped: once you click a work that is not a neighbour of the current one, the trail breaks into loose segments); and the camera pans and zooms to fit the sharp layer after each click (positions themselves never change). The Milestone 0 graph is dense: after two or three clicks 24 to 27 of the 29 works are sharp, so the 40 cap never applies and the dim layer nearly disappears. Worth watching in the one-person test.
 
 ### 7. Edge panel — PR 4
 - [ ] Clicking an edge opens a side panel: both works, dimension, explanation in large type, strength, provenance with `source_ref`, the "not reviewed" mark
