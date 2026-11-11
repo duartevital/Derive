@@ -16,35 +16,39 @@ const neighbors = (id: string) => adj[id] ?? [];
 
 test("start shows the work and its neighbours", () => {
   const f = expand(null, "a", neighbors);
-  assert.deepEqual(f, { selected: "a", visited: ["a"], shown: ["a", "b"] });
+  assert.deepEqual(f.shown, ["a", "b"]);
+  assert.deepEqual(f.visited, ["a"]);
 });
 
-test("expanding adds new neighbours after the old ones and records the trail", () => {
+test("one move keeps the previous neighbourhood", () => {
   const f = expand(expand(null, "a", neighbors), "b", neighbors);
   assert.equal(f.selected, "b");
-  assert.deepEqual(f.visited, ["a", "b"]);
   assert.deepEqual(f.shown, ["a", "b", "c", "x1", "x2", "x3"]);
 });
 
-test("past the cap the oldest unvisited neighbours fade back", () => {
-  let f = expand(null, "b", neighbors, 4); // b a c x1 x2 x3 → capped by b's own neighbourhood
+test("after two moves the oldest neighbourhood fades back", () => {
+  let f = expand(null, "x1", neighbors); // x1, b
+  f = expand(f, "b", neighbors); // + a, c, x2, x3
+  f = expand(f, "d", neighbors); // window is b and d: x1's own neighbourhood is gone unless b or d brings it
+  assert.deepEqual(f.recent, ["b", "d"]);
+  assert.deepEqual(f.shown, ["b", "a", "c", "x1", "x2", "x3", "d"]);
+  f = expand(f, "c", neighbors); // window d and c: the star around b fades back
+  assert.deepEqual(f.shown, ["d", "c", "b"]);
+  assert.deepEqual(f.visited, ["x1", "b", "d", "c"]);
+});
+
+test("the cap drops the oldest nodes that are not around the selection", () => {
+  let f = expand(null, "b", neighbors, 4);
   assert.equal(f.shown.length, 6, "the current neighbourhood is never dropped");
   f = expand(f, "c", neighbors, 4);
-  // 7 shown, cap 4: drop the oldest unvisited ones not next to c (a, x1, x2).
+  // window b and c: b a c x1 x2 x3 d; keep c, b, d; drop a, x1, x2
   assert.deepEqual(f.shown, ["b", "c", "x3", "d"]);
 });
 
-test("visited works are kept even past the cap", () => {
-  let f = expand(null, "a", neighbors, 2);
-  f = expand(f, "b", neighbors, 2);
-  f = expand(f, "c", neighbors, 2);
-  for (const v of ["a", "b", "c"]) assert.ok(f.shown.includes(v), v);
-});
-
-test("re-selecting a visited work does not duplicate the trail", () => {
+test("re-selecting a recent work does not duplicate it", () => {
   let f = expand(null, "a", neighbors);
   f = expand(f, "b", neighbors);
   f = expand(f, "a", neighbors);
+  assert.deepEqual(f.recent, ["b", "a"]);
   assert.deepEqual(f.visited, ["a", "b"]);
-  assert.equal(f.selected, "a");
 });
