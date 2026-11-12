@@ -1,5 +1,6 @@
 import type { Edge, Node } from "../../shared/types.ts";
 import { CONCEPT_COLOR, DIMENSION_COLOR, MEDIUM_STYLE } from "./style.ts";
+import { TRAIL_BAR_HEIGHT } from "./TrailBar.tsx";
 
 // Edge panel (MVP_SPEC.md → "Edge panel", milestone 1 step 7).
 
@@ -83,7 +84,7 @@ export function EdgePanel({
         position: "absolute",
         top: 0,
         right: 0,
-        bottom: 0,
+        bottom: TRAIL_BAR_HEIGHT,
         width: PANEL_WIDTH,
         boxSizing: "border-box",
         padding: "20px 22px",
