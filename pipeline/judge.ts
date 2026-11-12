@@ -72,7 +72,8 @@ const STYLE_ISSUES: [string, RegExp][] = [
   ["dash", /[\u2014\u2013]|\s-\s/],
   [", and", /, and\b/],
   ["opens with Both/Each", /^(Both|Each)\b/],
-  ["one … the other", /\bthe other\b|\bthe former\b|\bthe latter\b/i],
+  // "One follows a note, the other a letter", but not "the other innies" or "each blaming the other".
+  ["one … the other", /\bone\b[^.?!]*\bthe other\b|\bthe former\b|\bthe latter\b/i],
 ];
 
 export function styleIssuesIn(text: string): string[] {
@@ -80,7 +81,8 @@ export function styleIssuesIn(text: string): string[] {
 }
 
 export function sentenceCount(text: string): number {
-  return (text.match(/[.?!](?=\s|$)/g) ?? []).length;
+  // A stop after a title or an initial ("Mr. Chow", "Josef K. is") does not end a sentence.
+  return (text.replace(/\b(Mr|Mrs|Ms|Dr|St|Sgt|Jr|Sr|vs|[A-Z])\./g, "$1").match(/[.?!](?=\s|$)/g) ?? []).length;
 }
 
 export function explanationFlags(text: string): string[] {

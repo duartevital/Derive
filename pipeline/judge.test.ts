@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { allPairs, facts } from "./pairs.ts";
-import { explanationFlags, styleIssuesIn, userMessage } from "./judge.ts";
+import { explanationFlags, sentenceCount, styleIssuesIn, userMessage } from "./judge.ts";
 
 const raw = (id: string, qid: string, extra: object = {}) => ({ id, qid, title: id.toUpperCase(), year: 2000, creators: [], based_on: [], influenced_by: [], ...extra });
 
@@ -42,4 +42,6 @@ test("explanationFlags adds length and medium words", () => {
   assert.deepEqual(explanationFlags("The film shows a town."), ["medium words: film"]);
   assert.deepEqual(explanationFlags("One. Two? Three! Four."), ["OVER-3-SENTENCES"]);
   assert.deepEqual(explanationFlags("Arthur C. Clarke wrote it in 1968."), []);
+  assert.equal(sentenceCount("Is it true? Mrs. Chan and Mr. Chow act it out. Josef K. is arrested."), 3);
+  assert.deepEqual(styleIssuesIn("Mark and the other innies sort numbers. Each brother blames the other."), []);
 });

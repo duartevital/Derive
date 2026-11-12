@@ -7,6 +7,7 @@
 //   npx tsx pipeline/despoil.ts --dry               calls and expected tokens
 //   npx tsx pipeline/despoil.ts --limit 5           the next 5
 //   npx tsx pipeline/despoil.ts <pair id> ...       selected pairs
+//   npx tsx pipeline/despoil.ts --fix               once more for rewrites the code check flags
 //   npx tsx pipeline/despoil.ts                     all that are left
 
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -44,7 +45,7 @@ export function userMessage(titleA: string, titleB: string, j: { dimension: stri
 }
 
 async function main() {
-  const { values, positionals } = parseArgs({ allowPositionals: true, options: { limit: { type: "string" }, dry: { type: "boolean", default: false } } });
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { limit: { type: "string" }, dry: { type: "boolean", default: false }, fix: { type: "boolean", default: false } } });
   const accepted = readdirSync(JUDGE_DIR)
     .map((f) => JSON.parse(readFileSync(join(JUDGE_DIR, f), "utf8")))
     .filter((j) => j.prompt_version === "judge.v2" && j.judgement.verdict === "accept")
@@ -58,7 +59,11 @@ async function main() {
       return false;
     }
   };
-  const todo = accepted.filter((j) => !current(j));
+  // --fix: one more call for each current rewrite the code check flags, told what to fix. "the other" is
+  // left out here: in the first run it only flagged correct uses ("the other innies").
+  const saved = (j: any) => JSON.parse(readFileSync(join(OUT_DIR, `${j.pair}.json`), "utf8"));
+  const issues = (j: any): string[] => explanationFlags(saved(j).explanation).filter((f) => !f.includes("the other"));
+  const todo = values.fix ? accepted.filter((j) => current(j) && issues(j).length) : accepted.filter((j) => !current(j));
   const skipped = accepted.length - todo.length;
   const run = todo.slice(0, values.limit ? Number(values.limit) : todo.length);
   console.log(`${accepted.length} judge.v2 accepts; ${skipped} already rewritten, ${todo.length} left. This run: ${quote(run.length, PER_CALL)}.`);
@@ -68,9 +73,12 @@ async function main() {
   const title = (id: string) => JSON.parse(readFileSync(join(DATA_DIR, "00-raw", `${id}.json`), "utf8")).title;
   mkdirSync(OUT_DIR, { recursive: true });
   for (const j of run) {
-    const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user: userMessage(title(j.a), title(j.b), j.judgement), schema: Rewrite, effort: EFFORT, label: `despoil:${j.pair}` });
+    const fixing = values.fix ? issues(j) : [];
+    const input = values.fix ? { ...j.judgement, explanation: saved(j).explanation } : j.judgement;
+    const note = fixing.length ? `\n\nThis line breaks the rules: ${fixing.join(", ")}. Fix that and keep the rest.` : "";
+    const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user: userMessage(title(j.a), title(j.b), input) + note, schema: Rewrite, effort: EFFORT, label: `despoil:${j.pair}` });
     const r = res.output;
-    writeFileSync(join(OUT_DIR, `${j.pair}.json`), JSON.stringify({ pair: j.pair, model: res.model, prompt_version: res.promptVersion, before: j.judgement.explanation, ...r }, null, 2) + "\n");
+    writeFileSync(join(OUT_DIR, `${j.pair}.json`), JSON.stringify({ pair: j.pair, model: res.model, prompt_version: res.promptVersion, before: j.judgement.explanation, ...(fixing.length ? { fixed: fixing } : {}), ...r }, null, 2) + "\n");
     const flags = [...explanationFlags(r.explanation), r.spoiler ? "SPOILER" : ""].filter(Boolean).join("  ");
     console.log(`${j.pair}  ${r.changed ? "changed" : "same"}  ${flags}\n   ${r.explanation}`);
   }
