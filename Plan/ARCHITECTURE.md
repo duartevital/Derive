@@ -1,10 +1,10 @@
 # Architecture
 
-_2026-11-11_
+_2026-11-12_
 
 ## Recommended for the MVP: no backend
 
-_Updated for a personal, self-hosted side project._
+_Updated for a personal side project on free static hosting._
 
 The graph is small, read-only and built ahead of time. So the system is an offline pipeline that writes a file, and a static site that reads it.
 
@@ -40,7 +40,7 @@ flowchart LR
 | LLM | Claude via the Claude Code CLI (`claude -p`, structured output with `--json-schema`), one fresh context per call | Uses your existing Claude plan, so no API key or API bill. Prompt and rubric matter more than vendor |
 | Embeddings | A small open model run locally on CPU (for example via transformers.js in Node) | About 500 vectors; no GPU or API cost needed |
 | Review tool | A spreadsheet or CSV round-trip | Do not build an admin UI yet |
-| Hosting | Your home server: the built files served by your existing reverse proxy (Caddy or nginx) | Already running; no extra cost or operations |
+| Hosting | For now: Cloudflare Pages, free tier. `npm run deploy` uploads `web/dist` with Wrangler (no repo connection, no login in front). Later: your home server behind your existing reverse proxy (Caddy or nginx) | Cloudflare is free, HTTPS, works on phones and keeps the repo private (GitHub Pages needs a public repo or a paid plan). The site is plain static files, so moving to the home server is a copy of `web/dist` |
 | External data | Wikidata and Wikipedia only | Clean licensing; no TMDB content in the AI path |
 
 Running cost: a domain, about €10 to €15 a year. Build cost: none in euros. Model calls run through the Claude Code CLI on your Claude plan (see AI_ARCHITECTURE.md).

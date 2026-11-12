@@ -1,6 +1,6 @@
 # Implementation Roadmap
 
-_Updated 2026-11-11 for a personal side project: evenings and weekends, no budget beyond a domain, self-hosted on your own server._
+_Updated 2026-11-12 for a personal side project: evenings and weekends, no budget beyond a domain, hosted on Cloudflare Pages for now, self-hosted later._
 
 **Active milestone: 2.** Steps and checkboxes: [`milestones/milestone-2.md`](milestones/milestone-2.md). Milestones 0 and 1 are done: [`milestones/milestone-0.md`](milestones/milestone-0.md), [`milestones/milestone-1.md`](milestones/milestone-1.md).
 
@@ -67,12 +67,12 @@ _Decided 2026-11-11: polish only, not publish. Going public is a long way off, s
 - Dim background field of the full graph, visual identity per medium, transitions.
 - Provenance styling, source links, attribution page.
 - A chosen landing neighbourhood. Never open on an empty canvas.
-- Runs locally, or privately on your home server. No review gate: AI verdicts as they are.
+- Runs locally and on an unlisted Cloudflare Pages link for showing people in person. No review gate: AI verdicts as they are, labelled AI-inferred.
 
 ## Milestone 4: Publish and show people (optional, much later)
 
 - Rate the 40-edge sample (Milestone 0 steps 7 and 8) and review the edges: only reviewed edges go public.
-- Deploy the static files to your home server behind your existing reverse proxy.
+- Move hosting from Cloudflare Pages to your home server behind your existing reverse proxy, on your domain, and share the link openly.
 - Send the link to 3 to 5 friends. Ask what they found interesting and whether they'd open it again. This replaces the formal ten-stranger test.
 
 ## Where you can stop
