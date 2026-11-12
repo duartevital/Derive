@@ -9,6 +9,7 @@
     "test": "tsx --test pipeline/**/*.test.ts web/src/**/*.test.ts"
   },
   "dependencies": {
+    "@huggingface/transformers": "4.3.1",
     "graphology": "^0.26.0",
     "graphology-layout-forceatlas2": "^0.10.1",
     "react": "^19.3.1",

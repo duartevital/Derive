@@ -3,3 +3,5 @@ node_modules/
 # LLM response cache: reproducible from prompts, kept local
 pipeline/data/cache/
 web/dist/
+# Local embedding model (128 MB), downloaded on the first `npx tsx pipeline/embed.ts`
+pipeline/data/models/
