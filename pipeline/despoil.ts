@@ -14,12 +14,13 @@ import { parseArgs } from "node:util";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { callLLM, type Effort, type Model } from "./lib/llm.ts";
-import { notDone, quote } from "./lib/skip.ts";
-import { mediumWordsIn } from "./profile.ts";
+import { quote } from "./lib/skip.ts";
+import { explanationFlags } from "./judge.ts";
 
 const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(PIPELINE_DIR, "data");
-export const PROMPT_VERSION = "despoil.v1";
+// v2 (D14): also names the anchor in each work and follows the plain style; up to 3 sentences.
+export const PROMPT_VERSION = "despoil.v2";
 const MODEL: Model = "claude-sonnet-5-5";
 const EFFORT: Effort = "medium";
 const JUDGE_DIR = join(DATA_DIR, "03-judgements", MODEL);
@@ -46,7 +47,16 @@ async function main() {
     .map((f) => JSON.parse(readFileSync(join(JUDGE_DIR, f), "utf8")))
     .filter((j) => j.prompt_version === "judge.v2" && j.judgement.verdict === "accept")
     .sort((x, y) => (x.pair < y.pair ? -1 : 1));
-  const { todo, skipped } = notDone(accepted, (j) => join(OUT_DIR, `${j.pair}.json`));
+  // A rewrite from an older prompt version (the despoil.v1 trial) counts as not done.
+  const current = (j: any) => {
+    try {
+      return JSON.parse(readFileSync(join(OUT_DIR, `${j.pair}.json`), "utf8")).prompt_version === PROMPT_VERSION;
+    } catch {
+      return false;
+    }
+  };
+  const todo = accepted.filter((j) => !current(j));
+  const skipped = accepted.length - todo.length;
   const run = todo.slice(0, values.limit ? Number(values.limit) : todo.length);
   console.log(`${accepted.length} judge.v2 accepts; ${skipped} already rewritten, ${todo.length} left. This run: ${quote(run.length, PER_CALL)}.`);
   if (values.dry) return;
@@ -58,8 +68,7 @@ async function main() {
     const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user: userMessage(title(j.a), title(j.b), j.judgement), schema: Rewrite, effort: EFFORT, label: `despoil:${j.pair}` });
     const r = res.output;
     writeFileSync(join(OUT_DIR, `${j.pair}.json`), JSON.stringify({ pair: j.pair, model: res.model, prompt_version: res.promptVersion, before: j.judgement.explanation, ...r }, null, 2) + "\n");
-    const words = r.explanation.split(/\s+/).filter(Boolean).length;
-    const flags = [words > 40 && "OVER-40-WORDS", mediumWordsIn(r.explanation).length && "MEDIUM", r.spoiler && "SPOILER"].filter(Boolean).join(" ");
+    const flags = [...explanationFlags(r.explanation), r.spoiler ? "SPOILER" : ""].filter(Boolean).join("  ");
     console.log(`${j.pair}  ${r.changed ? "changed" : "same"}  ${flags}\n   ${r.explanation}`);
   }
 }

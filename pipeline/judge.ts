@@ -26,7 +26,9 @@ const DATA_DIR = join(PIPELINE_DIR, "data");
 // v1: 10-pair dry run. v2: explanation at most 2 sentences and 40 words.
 // v3 (Milestone 2, D13): no spoilers, character traits as concrete elements, question edges open with the
 // question, and a `spoiler` field for links that only work through a twist.
-export const PROMPT_VERSION = "judge.v3";
+// v4 (D14): name the anchor in each work (character and trait, place, object), plain style without the
+// habits of machine-written prose, up to 3 sentences.
+export const PROMPT_VERSION = "judge.v4";
 const EFFORT: Effort = "medium";
 
 export const Judgement = z.object({
@@ -63,6 +65,24 @@ export function wordCount(text: string): number {
   return text.split(/\s+/).filter(Boolean).length;
 }
 
+// D14: habits of machine-written prose the prompts forbid but cannot always prevent. Flagged, not fixed.
+const STYLE_ISSUES: [string, RegExp][] = [
+  ["semicolon", /;/],
+  ["dash", /[\u2014\u2013]|\s-\s/],
+  [", and", /, and\b/],
+  ["opens with Both/Each", /^(Both|Each)\b/],
+  ["one … the other", /\bthe other\b|\bthe former\b|\bthe latter\b/i],
+];
+
+export function styleIssuesIn(text: string): string[] {
+  return STYLE_ISSUES.filter(([, re]) => re.test(text)).map(([name]) => name);
+}
+
+export function explanationFlags(text: string): string[] {
+  const medium = mediumWordsIn(text);
+  return [wordCount(text) > 40 ? "OVER-40-WORDS" : "", medium.length ? `medium words: ${medium.join(",")}` : "", ...styleIssuesIn(text).map((s) => `style: ${s}`)].filter(Boolean);
+}
+
 async function main() {
   const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" }, candidates: { type: "boolean", default: false }, out: { type: "string" }, force: { type: "boolean", default: false }, dry: { type: "boolean", default: false } } });
   const model = values.model as Model | undefined;
@@ -96,7 +116,7 @@ async function main() {
       JSON.stringify({ pair: pair.id, a: pair.a, b: pair.b, model: res.model, prompt_version: res.promptVersion, effort: EFFORT, profile_versions: [a.prompt_version, b.prompt_version], ...(pair.trigger && { trigger: pair.trigger, trigger_score: pair.score }), judgement: j }, null, 2) + "\n",
     );
     done.push(j);
-    const flags = [wordCount(j.explanation) > 40 && "OVER-40-WORDS", mediumWordsIn(j.explanation).length && `medium words: ${mediumWordsIn(j.explanation).join(",")}`].filter(Boolean);
+    const flags = j.verdict === "accept" ? explanationFlags(j.explanation) : [];
     console.log(`${j.verdict.padEnd(6)} ${j.dimension.padEnd(9)} s${j.specificity} u${j.surprise}  ${pair.id}  ${res.cached ? "(cached) " : ""}${flags.join("  ")}`);
     if (j.verdict === "accept") console.log(`       ${j.explanation}`);
   }

@@ -83,7 +83,7 @@ Input: both facet profiles and any documented links. The facet that triggered th
 {
   "verdict": "accept | reject",
   "dimension": "theme | mood | aesthetic | narrative | question",
-  "explanation": "max 40 words, names something concrete in each work",
+  "explanation": "max 3 sentences and 40 words, names the concrete element in each work",
   "specificity": 1-5,
   "surprise": 1-5,
   "would_a_critic_object": "short note or null",
@@ -96,6 +96,8 @@ Rubric given to the model:
 - Reject if the link is only shared genre, setting or era.
 - The explanation must mention one concrete element from each work: a premise, setup, situation, character trait, image, sound or structural choice.
 - No spoilers: no endings, twists, deaths of major characters or late reveals. If the link only exists through one, accept it if it earns it, keep the wording vague and set `spoiler`.
+- Name the anchor in each work: a character by name and trait, a place by its name, an object or sound by the thing itself. Never "one … the other" or a role where a name exists. Names may come from the model's knowledge of the work's setup; the idea comes from the profiles.
+- State the link and stop; no qualifying it. Plain style: no semicolons, dashes, ", and" between clauses, lists of three, or "Both"/"Each" openings. Checked in code as well.
 - A `question` edge opens with the shared question itself, asked as a question.
 - Prefer rejecting. An expected acceptance rate of 20 to 35% is healthy.
 
