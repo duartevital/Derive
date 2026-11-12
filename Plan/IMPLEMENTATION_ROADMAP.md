@@ -51,11 +51,12 @@ _Done 2026-11-11. Part A (renderer timebox on placeholder data) ran before the M
 
 ## Milestone 2: Concepts, then more data
 
-_Active. Steps: [`milestones/milestone-2.md`](milestones/milestone-2.md)._
+_Done 2026-11-12. Steps and outcome: [`milestones/milestone-2.md`](milestones/milestone-2.md)._
 
 - **Part A: concepts on the 29 works.** Concept nodes and `embodies` edges, shown in the app. Comes before polish because concepts change the shape of the graph.
 - **Part B: towards 120 works and neighbourhoods** (see MVP_SPEC.md). Editorial work plus the biggest model usage of the project.
   - **Decided 2026-11-11: go ahead with part B.** Part A gave 16 concepts covering all 29 works; in the app the connections make sense and concepts help a lot.
+  - **Done 2026-11-12.** 121 works, 44 concepts, 371 judged edges after a cap of 10 per work (D12), all spoiler-safe and in plain style (D13, D14). The full graph looks good in the app; the uncapped one lit up too many edges on busy works. Next: Milestone 3.
 - Add factual edges from Wikidata.
 - Check: connected graph, no orphans, no concept touching more than about 15% of works.
 

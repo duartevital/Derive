@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A done: the app loads `web/public/graph.json` (29 works, 16 concepts, all edges AI-inferred and unreviewed), and concepts help a lot. Part B (towards 120 works): steps 7 to 12 done, so 121 works are profiled, 44 concepts cover all of them and 909 candidate pairs are chosen; Step 13 under way: 150 of 909 candidates judged with `judge.v2`, then paused for spoilers (D13); `judge.v5` and `despoil.v3` (named anchors, plain style, D14) are tried; the 220 old accepts are rewritten with `despoil.v3`; all 909 candidates are judged. Step 14: the app now loads the full graph (121 works, 44 concepts, 517 judged edges); the edge cap per work (D12) waits for you to click around (step 15).
+Milestone 2 done (2026-11-12): the app loads the full graph (121 works, 44 concepts, 371 judged edges, capped at 10 per work by D12), live on derivemap.pages.dev. Next: Milestone 3 (polish); its milestone file is not written yet.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build`, `npm run deploy` (build + upload to Cloudflare Pages; needs `npx wrangler login` once) (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

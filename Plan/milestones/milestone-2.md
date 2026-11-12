@@ -1,6 +1,6 @@
 # Milestone 2: Concepts, then more data
 
-_Last updated: 2026-11-11. Status: **active**. Part A done; part B planned (D7 to D11 decided, D12 open)_
+_Last updated: 2026-11-12. Status: **done**. Part A and part B done; D7 to D14 decided_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -29,7 +29,7 @@ Rules:
 | D11 | Concepts at 120 works | `concepts.v3` receives the 16 existing concepts (id, name, definition) and must keep them, so their ids stay stable for `?focus` and later trails; it may add works to them and adds new ones, to about 40 in total. 3 to 12 works per concept, hard cap 18 (15% of 120). Runs before candidates, because shared concepts are a candidate source | Step 11 | decided 2026-11-11: as proposed |
 | D13 | Spoilers in explanations | Decided 2026-11-12, after the first 150 judgements: 82 of the 220 accepts so far gave away endings or twists (Silent Hill 2's twist, Laura Palmer's killer), because the rubric asks for a concrete element from each work. `judge.v3` draws concrete elements from premise, setup, character traits, imagery, sound and structure; links that only work through a twist may still be accepted, worded vaguely and marked with a new `spoiler` field (shown behind a click in Milestone 3). `question` edges open with the question itself. The 220 accepts judged with `judge.v2` (149 from Milestone 0, 71 from step 13's first run) get one cheap rewrite call each with the same rules instead of being judged again | Step 13 | decided 2026-11-12 |
 | D14 | Named anchors and plain style | Decided 2026-11-12, before the rewrite pass: explanations hid the element behind "one … the other" or a role, and 173 of the 220 accepts had a habit of machine-written prose (102 ", and", 85 opening with "Both"/"Each", 32 semicolons, 26 "the other"). `judge.v4`/`v5` and `despoil.v2`/`v3` name the anchor in each work (a character's name and trait, a place's name, the object or sound itself), state the link without qualifying it, and forbid semicolons, dashes, ", and" between clauses, lists of three and "Both"/"Each" openings; up to 3 sentences, still 40 words. Profiles avoid proper names, so names may come from the model's own knowledge of the work's setup when it is certain; the idea itself still comes from the profiles. `judge.ts` and `despoil.ts` flag these habits in code (`styleIssuesIn`). Replaces `judge.v3` and `despoil.v1` | Step 13 | decided 2026-11-12 |
-| D12 | Cap on judged edges per work | Open until the degree distribution at 120 works is visible (step 14). `AI_ARCHITECTURE.md` suggests about 8; the Milestone 0 graph has up to 19 and reads fine | Step 14 | open |
+| D12 | Cap on judged edges per work | Decided 2026-11-12, after clicking around the uncapped graph: up to 27 edges lighting up at once felt overwhelming. Cap of 10 judged edges per work in `export.ts` (`capEdges`): strongest first (strength, then surprise), with the first 2 slots per work kept for edges across medium; an edge stays only while both its works are under the cap. Concept edges are not capped; dropped edges stay in `04-filtered.json`. 371 of 517 judged edges kept | Step 15 | decided 2026-11-12 |
 
 ## Part A: concepts on the 29 works
 
@@ -121,13 +121,13 @@ Notes from step 11: the step 1 concepts moved to `pipeline/data/05-concepts-seed
 
 ### 14. Filters, export and checks (free) — PR 8
 - [x] `filter.ts` on all accepted edges. 519 accepted, 2 dropped (specificity below 3); 290 take a rewrite, 88 marked `spoiler`. Flags: 36 name not in sources (expected now that names come from the model's knowledge, D14), 36 similar to another edge, 1 names a medium
-- [ ] Decide D12 from the degree distribution: judged edges per work min 0, median 7, 90th percentile 16, max 27 (Eternal Sunshine 27, Ghost in the Shell 23, Solaris 23); 48 works above 8, 30 above 12, 3 with none (reached through concepts). Left uncapped until you have clicked around
+- [x] Decide D12 from the degree distribution: judged edges per work min 0, median 7, 90th percentile 16, max 27 (Eternal Sunshine 27, Ghost in the Shell 23, Solaris 23); 48 works above 8, 30 above 12, 3 with none (reached through concepts). Decided in step 15: cap of 10. After the cap: 371 judged edges, median 6, max 10, 4 works with none (all reached through concepts), 63 marked `spoiler`
 - [x] `export.ts` uses the rewritten explanation where one exists and carries `spoiler` onto each edge (`spoiler?` on `Edge` in `shared/types.ts`; the source names both prompt versions)
 - [x] `export.ts` builds the full graph; checks: connected, no orphans, no concept above 18 works. Report works per medium, edges per work, acceptance rate overall, across media and for albums. 121 works (film 33, TV 6, book 31, game 26, album 25), 44 concepts; 517 judged, 204 embodies and 4 factual edges; all checks pass. `graph.json` is 1 MB
 
 ### 15. The app at full size (no model calls) — PR 8
-- [ ] Load time, frame rate, layout legibility and sharp-layer size over 10-click walks (cap 40) at about 160 nodes
-- [ ] **You:** click around again. Record in **Outcome**, and record the end of Milestone 2 in `IMPLEMENTATION_ROADMAP.md`
+- [x] Load time, frame rate, layout legibility and sharp-layer size over 10-click walks (cap 40) at about 160 nodes. Checked by eye on derivemap.pages.dev, not measured: loads and moves fine; too many edges lit up on busy works, hence D12
+- [x] **You:** click around again. Record in **Outcome**, and record the end of Milestone 2 in `IMPLEMENTATION_ROADMAP.md`. Done 2026-11-12: looks good, but busy works lit up too many edges, so D12 caps them at 10
 
 ## Usage log
 
@@ -163,6 +163,7 @@ Calls and tokens from `calls.jsonl` after each run.
 | Do concepts help? (step 5) | Yes: connections make sense, concepts help a lot |
 | D6: grow to 120 works? | Yes (2026-11-11) |
 | Part B: works per medium | 39 film and TV, 31 books, 26 games, 25 albums (121) |
-| Part B: accepted / judged | |
+| Part B: accepted / judged | 370 / 909 (41%); with Milestone 0's 149, 519 accepted, 517 kept by the filters |
 | Part B: concepts | 44 (16 kept from part A), 3 to 11 works each, all 121 works covered |
-| Part B: edges per work (min, median, max) | |
+| Part B: edges per work (min, median, max) | 0, 7, 27 uncapped; 0, 6, 10 after the D12 cap (371 judged edges) |
+| Part B: app at full size (step 15) | Looks good; too many lit edges on busy works until the cap |
