@@ -4,6 +4,7 @@ import type { Edge, Graph, Node } from "../../shared/types.ts";
 import { stress, toGraphology } from "./buildGraph.ts";
 import { EdgePanel, PANEL_WIDTH } from "./EdgePanel.tsx";
 import { expand, type Focus } from "./focus.ts";
+import { parseTrail, push, replay, trailSearch } from "./trail.ts";
 import { EdgeStyledProgram } from "./programs/edgeStyled.ts";
 import { NodeGlyphProgram } from "./programs/nodeGlyph.ts";
 import { BACKGROUND, withAlpha } from "./style.ts";
@@ -12,7 +13,8 @@ import { BACKGROUND, withAlpha } from "./style.ts";
 // and kills it on cleanup.
 //
 // URL options:
-//   ?focus=<id>  start work or concept (otherwise a random work)
+//   ?trail=<id>,<id>,…  the trail so far, last one selected (Milestone 3 D1)
+//   ?focus=<id>  start work or concept, a trail of one (otherwise a random work)
 //   ?fixture     placeholder graph instead of graph.json
 //   ?stress      4 copies of the graph, 600 edges (renderer test)
 
@@ -53,11 +55,15 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     const edgesById = new Map(source.edges.map((e) => [e.id, e]));
     const neighbors = (id: string) => g.neighbors(id);
 
+    // Start from the trail in the URL (D1), or a random work, and write it back
+    // so the link can be copied straight away.
     const works = g.filterNodes((_, a) => a.kind === "work");
-    const requested = params.get("focus");
-    const start = requested && g.hasNode(requested) ? requested : works[Math.floor(Math.random() * works.length)];
+    let trail = parseTrail(location.search, (id) => g.hasNode(id));
+    if (!trail.length) trail = [works[Math.floor(Math.random() * works.length)]];
+    const start = trail[trail.length - 1];
+    history.replaceState(null, "", trailSearch(location.search, trail) + location.hash);
 
-    let focus: Focus = expand(null, start, neighbors);
+    let focus: Focus = replay(trail, neighbors)!;
     let sharp = new Set(focus.shown);
     let hoveredEdge: string | null = null;
     let openedEdge: string | null = null;
@@ -181,9 +187,11 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     };
     api.current = { openEdge, closeEdge };
 
-    const select = (node: string) => {
+    // Moves to a new focus; nodes joining it animate out from `node`.
+    const show = (next: Focus) => {
+      const node = next.selected;
       const before = sharp;
-      focus = expand(focus, node, neighbors);
+      focus = next;
       sharp = new Set(focus.shown);
       if (openedEdge && !isBright(openedEdge)) closeEdge();
       const joining = new Set(focus.shown.filter((n) => !before.has(n)));
@@ -198,6 +206,20 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       fitFocus(ANIMATION_MS);
       setSelected(nodesById.get(node) ?? null);
     };
+    // A click adds to the trail and to the browser history.
+    const select = (node: string) => {
+      trail = push(trail, node);
+      history.pushState(null, "", trailSearch(location.search, trail) + location.hash);
+      show(expand(focus, node, neighbors));
+    };
+    // Back and forward replay the trail in the URL.
+    const onPopState = () => {
+      const next = parseTrail(location.search, (id) => g.hasNode(id));
+      if (!next.length) return;
+      trail = next;
+      show(replay(trail, neighbors)!);
+    };
+    window.addEventListener("popstate", onPopState);
     fitFocus(0);
     setSelected(nodesById.get(start) ?? null);
 
@@ -246,6 +268,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     fpsRaf = requestAnimationFrame(tick);
 
     return () => {
+      window.removeEventListener("popstate", onPopState);
       cancelAnimationFrame(raf);
       cancelAnimationFrame(fpsRaf);
       api.current = null;
