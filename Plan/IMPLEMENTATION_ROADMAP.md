@@ -2,7 +2,7 @@
 
 _Updated 2026-11-12 for a personal side project: evenings and weekends, no budget beyond a domain, hosted on Cloudflare Pages for now, self-hosted later._
 
-**Active milestone: 2.** Steps and checkboxes: [`milestones/milestone-2.md`](milestones/milestone-2.md). Milestones 0 and 1 are done: [`milestones/milestone-0.md`](milestones/milestone-0.md), [`milestones/milestone-1.md`](milestones/milestone-1.md).
+**Active milestone: 3.** Steps and checkboxes: [`milestones/milestone-3.md`](milestones/milestone-3.md). Milestones 0 to 2 are done: [`milestones/milestone-0.md`](milestones/milestone-0.md), [`milestones/milestone-1.md`](milestones/milestone-1.md), [`milestones/milestone-2.md`](milestones/milestone-2.md).
 
 Each milestone gets its own step-by-step file in `milestones/` when it becomes active, or earlier for a part that does not depend on the previous milestone's result. This file keeps the goals, go/no-go criteria and decisions taken; the milestone file keeps the steps.
 
@@ -62,7 +62,7 @@ _Done 2026-11-12. Steps and outcome: [`milestones/milestone-2.md`](milestones/mi
 
 ## Milestone 3: Polish (about two weeks)
 
-_Decided 2026-11-11: polish only, not publish. Going public is a long way off, so it moved to Milestone 4._
+_Active. Steps: [`milestones/milestone-3.md`](milestones/milestone-3.md). Decided 2026-11-11: polish only, not publish. Going public is a long way off, so it moved to Milestone 4._
 
 - Dimension filter, random start, title filter, trail in the URL.
 - Dim background field of the full graph, visual identity per medium, transitions.
