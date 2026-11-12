@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Concept } from "./concepts.ts";
-import { adaptationEdges, degreeReport, embodiesEdges, firstSentence, graphChecks, judgedEdge } from "./export.ts";
+import { adaptationEdges, capEdges, degreeReport, embodiesEdges, firstSentence, graphChecks, judgedEdge } from "./export.ts";
 
 test("firstSentence keeps initials inside the sentence", () => {
   assert.equal(
@@ -68,4 +68,12 @@ test("graphChecks reports orphans and unconnected parts", () => {
     "orphan nodes: e",
     "not connected: 3 node(s) unreachable from a",
   ]);
+});
+
+test("capEdges keeps the strongest edges per work and saves slots for edges across medium", () => {
+  const e = (id: string, source: string, target: string, strength: number) =>
+    ({ id, source, target, dimension: "theme", explanation: "", strength, surprise: 3, provenance: "ai_inferred", source_ref: "", reviewed: false }) as const;
+  const medium = new Map([["h", "film"], ["f1", "film"], ["f2", "film"], ["f3", "film"], ["b1", "book"]]);
+  const kept = capEdges([e("1", "h", "f1", 1), e("2", "h", "f2", 0.9), e("3", "h", "f3", 0.8), e("4", "h", "b1", 0.2)], medium, 3, 1);
+  assert.deepEqual(kept.map((x) => x.id).sort(), ["1", "2", "4"]);
 });

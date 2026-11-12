@@ -1,6 +1,6 @@
 // Writes web/public/graph.json in the shared `Graph` shape. Free, no model calls.
 // Nodes: the works, plus the concepts from 05-concepts.json (Milestone 2 step 2).
-// Edges: every accepted judge edge not dropped by filter.ts, one `embodies` edge per work and concept,
+// Edges: the accepted judge edges not dropped by filter.ts, capped per work (D12, `capEdges`), one `embodies` edge per work and concept,
 // all `ai_inferred` and `reviewed: false` (AI verdicts accepted as they are, see the roadmap), plus the
 // Wikidata `based on` links between works as `factual` `adapted_from` edges.
 // Prints graph checks: connected, no orphan nodes, no concept above the size cap.
@@ -55,6 +55,32 @@ export function degreeReport(works: string[], edges: { source: string; target: s
   const top = [...deg.entries()].sort((x, y) => y[1] - x[1]).slice(0, 5).map(([w, n]) => `${w} ${n}`);
   return `Judged edges per work: min ${d[0]}, median ${at(0.5)}, 90th percentile ${at(0.9)}, max ${d.at(-1)}; ` +
     `${d.filter((n) => n === 0).length} with none, ${d.filter((n) => n > 8).length} above 8, ${d.filter((n) => n > 12).length} above 12. Most: ${top.join(", ")}.`;
+}
+
+// D12: at most `cap` judged edges per work. Strongest first (strength, then surprise). The first pass keeps up
+// to `crossSlots` edges per work that cross medium, so the cap does not leave only same-medium links (vision
+// principle 6); the second fills the rest. An edge stays only while both its works are under the cap.
+export const EDGE_CAP = 10;
+export const CROSS_SLOTS = 2;
+export function capEdges(edges: Edge[], medium: Map<string, string | undefined>, cap = EDGE_CAP, crossSlots = CROSS_SLOTS): Edge[] {
+  const ranked = [...edges].sort((x, y) => y.strength - x.strength || y.surprise - x.surprise || x.id.localeCompare(y.id));
+  const deg = new Map<string, number>();
+  const cross = new Map<string, number>();
+  const n = (m: Map<string, number>, id: string) => m.get(id) ?? 0;
+  const kept = new Set<Edge>();
+  const keep = (e: Edge) => {
+    kept.add(e);
+    for (const id of [e.source, e.target]) deg.set(id, n(deg, id) + 1);
+  };
+  for (const e of ranked) {
+    if (medium.get(e.source) === medium.get(e.target)) continue;
+    if ([e.source, e.target].every((id) => n(cross, id) < crossSlots && n(deg, id) < cap)) {
+      keep(e);
+      for (const id of [e.source, e.target]) cross.set(id, n(cross, id) + 1);
+    }
+  }
+  for (const e of ranked) if (!kept.has(e) && [e.source, e.target].every((id) => n(deg, id) < cap)) keep(e);
+  return ranked.filter((e) => kept.has(e));
 }
 
 export function workNode(raw: any, profile: any): Node {
@@ -147,7 +173,10 @@ function main() {
   const raws = readdirSync(join(DATA_DIR, "00-raw")).map((f) => JSON.parse(readFileSync(join(DATA_DIR, "00-raw", f), "utf8")));
   const nodes = raws.map((r) => workNode(r, JSON.parse(readFileSync(join(DATA_DIR, "01-profiles", `${r.id}.json`), "utf8"))));
   const filtered: FilteredEdge[] = JSON.parse(readFileSync(join(DATA_DIR, "04-filtered.json"), "utf8"));
-  const judged = filtered.filter((e) => !e.dropped).map(judgedEdge);
+  const all = filtered.filter((e) => !e.dropped).map(judgedEdge);
+  console.log(`Before the cap: ${degreeReport(raws.map((r) => r.id), all)}`);
+  const judged = capEdges(all, new Map(raws.map((r) => [r.id, r.medium])));
+  console.log(`Cap of ${EDGE_CAP} per work (${CROSS_SLOTS} slots kept for cross-medium edges): ${judged.length} of ${all.length} judged edges kept.`);
   const factual = adaptationEdges(raws);
   const conceptsFile = JSON.parse(readFileSync(join(DATA_DIR, "05-concepts.json"), "utf8"));
   const concepts: Concept[] = conceptsFile.kept;

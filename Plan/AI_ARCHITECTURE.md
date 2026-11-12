@@ -108,7 +108,7 @@ Use a different model, or at least a fresh context, from Step 1 so the judge is 
 - Drop accepted edges with specificity under 3.
 - Embed all explanations; if one is near-identical to many others, it is boilerplate. Drop or flag.
 - Check that proper nouns in the explanation appear in the facet profiles or source text. If not, flag as possible hallucination.
-- Cap edges per node (about 8 work-to-work edges) keeping the best per dimension, and always keep at least one cross-media edge when one exists.
+- Cap edges per node: at most 10 work-to-work edges, strongest first, with the first 2 slots kept for edges across medium (Milestone 2, D12).
 
 ### Step 7: Human review
 
