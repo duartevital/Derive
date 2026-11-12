@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__kentucky-route-zero-2013",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "kentucky-route-zero-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Sorrow arrives with a straight face and a carnival edge. Funeral-march brass sits beside cannibal images, and Conway's glowing bone leg appears the same way. The strange is told gently and never explained.",
+    "evidence_a": "funeral-march slowness with circus brass and unexplained cannibalism images",
+    "evidence_b": "Conway's glowing skeleton leg met with deadpan courtesy",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan, unexplained weirdness wrapped in melancholy is common in surreal art, and the two differ sharply in sound and look.",
+    "spoiler": false
+  }
+}

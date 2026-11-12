@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__the-downward-spiral-1994",
+  "a": "kid-a-2000",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Can a self survive being turned into machine texture? Kid A's vocoded voice chants \"I'm not here, this isn't happening.\" The Downward Spiral's narrator describes becoming a non-human organism inside industrial loops.",
+    "evidence_a": "Vocoded voice chanting \"I'm not here, this isn't happening\"",
+    "evidence_b": "The Downward Spiral's narrator becoming a non-human organism amid machine loops",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two handle the idea very differently, since Kid A withholds and fragments while The Downward Spiral is a confessional, escalating concept arc, so the shared theme may be too loose.",
+    "spoiler": false
+  }
+}

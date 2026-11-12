@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__slaughterhouse-five-1969",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is passive withdrawal freedom or surrender? Bartleby answers every demand with \"I would prefer not to.\" Billy Pilgrim meets mass death with \"So it goes.\" Each flat phrase stands in for action, and the story leaves its worth open.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Billy Pilgrim's refrain \"So it goes\"",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Bartleby actively refuses while Billy passively accepts, so the two phrases are opposites in function and the shared question may be forced.",
+    "spoiler": false
+  }
+}

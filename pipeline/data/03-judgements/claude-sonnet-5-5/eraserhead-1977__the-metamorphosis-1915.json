@@ -1,0 +1,25 @@
+{
+  "pair": "eraserhead-1977__the-metamorphosis-1915",
+  "a": "eraserhead-1977",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Henry makes awkward dinner small talk over a roast bird that bleeds, with a blank face. Gregor Samsa worries about missing his train while turned into a bug. Grotesque bodily horror is met with flat domestic logistics.",
+    "evidence_a": "Henry's dinner with the bleeding roast bird",
+    "evidence_b": "Gregor Samsa fretting about his train after his transformation",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Deadpan absurdity in cramped domestic settings is a common Kafkaesque pairing, and Eraserhead's dreamlike surrealism differs from Kafka's clear, exact prose.",
+    "spoiler": false
+  }
+}

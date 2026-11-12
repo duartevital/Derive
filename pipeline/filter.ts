@@ -1,13 +1,16 @@
 // Step 6a (plan: "Step 6: Automatic filters"): free, no model calls.
 // Reads the accepted judgements and writes pipeline/data/04-filtered.json: every accepted edge with
 // `dropped` (a reason, or null) and `flags` (shown to the rater, never a reason to drop on their own).
+// Milestone 2 step 14: each edge carries its final `explanation` and `spoiler`, from the rewrite in
+// 03-despoiled/ where one exists (D13, D14), else from the judgement. Flags look at the final text.
 //
 //   npx tsx pipeline/filter.ts
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { wordCount } from "./judge.ts";
+import { styleIssuesIn, wordCount } from "./judge.ts";
+import { PROMPT_VERSION as REWRITE_VERSION } from "./despoil.ts";
 import { mediumWordsIn } from "./profile.ts";
 
 const DATA_DIR = join(dirname(fileURLToPath(import.meta.url)), "data");
@@ -23,6 +26,9 @@ export interface FilteredEdge {
   model: string;
   prompt_version: string;
   judgement: any;
+  explanation: string;
+  spoiler: boolean;
+  rewrite: string | null; // prompt version of the rewrite the explanation comes from
   dropped: string | null;
   flags: string[];
 }
@@ -61,6 +67,20 @@ function sourceText(id: string): string {
   return [raw.title, ...raw.creators.map((c: any) => c.label), ...raw.wikipedia.sections.map((s: any) => s.text), profile].join("\n");
 }
 
+// The final text of an edge: the current rewrite if there is one. A judge.v5 spoiler mark is kept.
+export function finalText(judgement: any, rewrite: any | null): { explanation: string; spoiler: boolean; rewrite: string | null } {
+  if (rewrite?.prompt_version === REWRITE_VERSION) return { explanation: rewrite.explanation, spoiler: rewrite.spoiler || judgement.spoiler === true, rewrite: REWRITE_VERSION };
+  return { explanation: judgement.explanation, spoiler: judgement.spoiler === true, rewrite: null };
+}
+
+function loadRewrite(pair: string): any | null {
+  try {
+    return JSON.parse(readFileSync(join(DATA_DIR, "03-despoiled", `${pair}.json`), "utf8"));
+  } catch {
+    return null;
+  }
+}
+
 export function loadAccepted(): any[] {
   return readdirSync(JUDGE_DIR)
     .map((f) => JSON.parse(readFileSync(join(JUDGE_DIR, f), "utf8")))
@@ -69,14 +89,18 @@ export function loadAccepted(): any[] {
 
 function main() {
   const accepted = loadAccepted();
-  const words = accepted.map((r) => contentWords(r.judgement.explanation));
+  const texts = accepted.map((r) => finalText(r.judgement, loadRewrite(r.pair)));
+  const words = texts.map((t) => contentWords(t.explanation));
   const edges: FilteredEdge[] = accepted.map((r, i) => {
     const j = r.judgement;
+    const text = texts[i];
     const flags: string[] = [];
-    if (wordCount(j.explanation) > MAX_WORDS) flags.push(`over ${MAX_WORDS} words`);
-    const medium = mediumWordsIn(j.explanation);
+    if (wordCount(text.explanation) > MAX_WORDS) flags.push(`over ${MAX_WORDS} words`);
+    const medium = mediumWordsIn(text.explanation);
     if (medium.length) flags.push(`names medium: ${medium.join(", ")}`);
-    const unknown = unknownNames(j.explanation, sourceText(r.a) + "\n" + sourceText(r.b));
+    const style = styleIssuesIn(text.explanation);
+    if (style.length) flags.push(`style: ${style.join(", ")}`);
+    const unknown = unknownNames(text.explanation, sourceText(r.a) + "\n" + sourceText(r.b));
     if (unknown.length) flags.push(`name not in sources: ${unknown.join(", ")}`);
     const dupes = accepted.filter((_, k) => k !== i && overlap(words[i], words[k]) >= DUPLICATE_OVERLAP).map((o) => o.pair);
     if (dupes.length) flags.push(`similar to: ${dupes.join(", ")}`);
@@ -87,6 +111,7 @@ function main() {
       model: r.model,
       prompt_version: r.prompt_version,
       judgement: j,
+      ...text,
       dropped: j.specificity < MIN_SPECIFICITY ? `specificity ${j.specificity} < ${MIN_SPECIFICITY}` : null,
       flags,
     };
@@ -95,7 +120,8 @@ function main() {
 
   const count = (label: string) => edges.filter((e) => e.flags.some((f) => f.startsWith(label))).length;
   console.log(`${edges.length} accepted edges: ${edges.filter((e) => e.dropped).length} dropped, ${edges.filter((e) => e.flags.length).length} flagged.`);
-  for (const label of ["over", "names medium", "name not in sources", "similar to"]) console.log(`  ${label}: ${count(label)}`);
+  console.log(`  rewritten: ${edges.filter((e) => e.rewrite).length}, spoiler: ${edges.filter((e) => e.spoiler).length}`);
+  for (const label of ["over", "names medium", "style", "name not in sources", "similar to"]) console.log(`  ${label}: ${count(label)}`);
 }
 
 if (import.meta.main) main();

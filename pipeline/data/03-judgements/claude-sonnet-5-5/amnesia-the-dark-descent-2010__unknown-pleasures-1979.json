@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__unknown-pleasures-1979",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared claustrophobic dread and gothic guilt are generic mood labels, and Unknown Pleasures has no concrete counterpart to the amnesia potion or the dwindling lantern oil.",
+    "evidence_a": "Dwindling lantern light in the castle",
+    "evidence_b": "Sealed-in, restrained gloom of the pulsar-plot record",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and gothic self-accusation would fit many horror works and many post-punk records.",
+    "spoiler": false
+  }
+}

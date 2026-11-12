@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__nier-automata-2017",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "nier-automata-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a key truth and offer multiple endings, but Amnesia reveals it through found notes and flashbacks while NieR uses repeated replays from other viewpoints, so the shared structure is only generic.",
+    "evidence_a": "Daniel's self-written note and amnesia potion",
+    "evidence_b": "Repeated passes through the same events from alternating perspectives",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Withheld truths and multiple endings are common in story-driven games, so the link would pass for many pairs.",
+    "spoiler": false
+  }
+}

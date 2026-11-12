@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__what-remains-of-edith-finch-2017",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both deal with grief and the fragile retelling of the dead, but the film's argument about witnessing atrocity and the game's curse-versus-coincidence family anthology are different ideas, so the link rests on general memory and mourning.",
+    "evidence_a": "The man's refrain that she has seen nothing",
+    "evidence_b": "Sealed memorial bedrooms with unreliable accounts of each death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works about memory and loss would fit this link equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

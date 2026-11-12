@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__what-remains-of-edith-finch-2017",
+  "a": "kafka-on-the-shore-2002",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a person escape a fate others have spoken over them, or does running only feed it? Kafka Tamura flees his father's prophecy at fifteen. The Finch family's matriarch reads every early death as a curse.",
+    "evidence_a": "Kafka Tamura running from his father's curse",
+    "evidence_b": "The Finch matriarch reading the family's early deaths as a curse",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Kafka's prophecy is a literal, spoken curse that the story partly confirms, while Edith Finch keeps the curse as an open interpretation, so the shared question is framed a little differently in each.",
+    "spoiler": false
+  }
+}

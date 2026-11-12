@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__twin-peaks-1990",
+  "a": "the-shining-1980",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.743,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a father's violence his own, or pulled out of him? Jack Torrance seems worked on by the Overlook Hotel. Twin Peaks puts an outside evil behind the respectable face of Leland Palmer, a trusted family man.",
+    "evidence_a": "Jack Torrance, a recovering drinker drawn to rage by the Overlook Hotel",
+    "evidence_b": "Leland Palmer, the trusted family friend and father inhabited by an external evil",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The Twin Peaks side depends on a mid-run reveal, and many possession horror stories pose the same question about a father.",
+    "spoiler": true
+  }
+}

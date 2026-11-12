@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-babadook-2014",
+  "a": "blackstar-2016",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both deal with death and darkness, but Blackstar's staged, authored exit and shifting masks have no real counterpart in the Babadook's suppressed grief and maternal resentment, so the overlap is only broad mood and category.",
+    "evidence_a": "The large black star and the 'I can't give everything away' refrain",
+    "evidence_b": "The Babadook kept fed in the basement",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Ending on an unresolved acceptance of death or loss is shared by many dark works and does not tie these two together specifically.",
+    "spoiler": false
+  }
+}

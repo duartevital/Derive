@@ -1,0 +1,24 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__silent-hill-2-2001",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The protagonist is a victim who is secretly the perpetrator, and the game withholds this until late. One drank a potion to forget the torture he took part in; the other invented his dead wife's summons to bury smothering her.",
+    "evidence_a": "Amnesia potion and self-written notes hiding his role in the torture",
+    "evidence_b": "Letter from dead wife as a fabrication hiding the smothering, revealed by videotape",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are psychological horror games with a guilty-protagonist twist, so the pairing is an obvious one, and the mechanisms differ: a deliberate potion versus unconscious projection."
+  }
+}

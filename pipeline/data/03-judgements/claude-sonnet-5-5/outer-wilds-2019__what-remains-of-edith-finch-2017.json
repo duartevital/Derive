@@ -1,0 +1,24 @@
+{
+  "pair": "outer-wilds-2019__what-remains-of-edith-finch-2017",
+  "a": "outer-wilds-2019",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair warmth with foreseen death and read the dead through their writings, but the handling differs (Outer Wilds' clues are reliable and cumulative, Edith Finch's accounts are doubted), so the overlap stays at general elegiac-game territory.",
+    "evidence_a": "Campfire banjo warmth against a 22-minute supernova countdown",
+    "evidence_b": "Whimsical bedroom episodes leading to foreseen deaths",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many exploration or narrative games combine cozy tone, mortality and reading the dead's messages, so the line wouldn't tell a reader anything specific."
+  }
+}

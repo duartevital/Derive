@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { allPairs, facts } from "./pairs.ts";
-import { userMessage } from "./judge.ts";
+import { explanationFlags, sentenceCount, styleIssuesIn, userMessage } from "./judge.ts";
 
 const raw = (id: string, qid: string, extra: object = {}) => ({ id, qid, title: id.toUpperCase(), year: 2000, creators: [], based_on: [], influenced_by: [], ...extra });
 
@@ -26,4 +26,22 @@ test("judge input drops confidence and unsupported, and says when there are no d
   assert.match(msg, /# Work A: A \(2000, book\)/);
   assert.doesNotMatch(msg, /confidence|unsupported/);
   assert.match(msg, /# Documented links\n\nnone$/);
+});
+
+test("styleIssuesIn flags the habits the prompts forbid", () => {
+  assert.deepEqual(styleIssuesIn("Leonard follows notes tattooed on his body. James follows a letter from his dead wife."), []);
+  assert.deepEqual(styleIssuesIn("Both share a town; one is foggy."), ["semicolon", "opens with Both/Each"]);
+  assert.deepEqual(styleIssuesIn("A town — foggy, and quiet - waits."), ["dash", ", and"]);
+  assert.deepEqual(styleIssuesIn("One follows a note, the other a letter."), ["one … the other"]);
+  assert.deepEqual(styleIssuesIn("A well-made, half-remembered town."), []);
+});
+
+test("explanationFlags adds length and medium words", () => {
+  const long = Array(41).fill("word").join(" ");
+  assert.deepEqual(explanationFlags(long), ["OVER-40-WORDS"]);
+  assert.deepEqual(explanationFlags("The film shows a town."), ["medium words: film"]);
+  assert.deepEqual(explanationFlags("One. Two? Three! Four."), ["OVER-3-SENTENCES"]);
+  assert.deepEqual(explanationFlags("Arthur C. Clarke wrote it in 1968."), []);
+  assert.equal(sentenceCount("Is it true? Mrs. Chan and Mr. Chow act it out. Josef K. is arrested."), 3);
+  assert.deepEqual(styleIssuesIn("Mark and the other innies sort numbers. Each brother blames the other."), []);
 });

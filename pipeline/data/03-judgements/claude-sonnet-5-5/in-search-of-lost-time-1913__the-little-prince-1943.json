@@ -1,0 +1,25 @@
+{
+  "pair": "in-search-of-lost-time-1913__the-little-prince-1943",
+  "a": "in-search-of-lost-time-1913",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch love felt more sharply in absence, but Proust's jealous suspicion of a lover's hidden life differs from the Prince's late understanding of the rose's hidden affection, and the style and mood are opposite.",
+    "evidence_a": "The narrator's jealous interrogation of his lovers' hidden lives",
+    "evidence_b": "The Prince's rose, whose bluster hid love",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Absence heightening love is a common trope, and the two works treat it in different ways: obsessive possession versus tender regret.",
+    "spoiler": false
+  }
+}

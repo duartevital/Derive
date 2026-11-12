@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__the-remains-of-the-day-1989",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both hold feeling under a formal period surface, but that fits many repressed period dramas, and the works differ in how: an unexplained vanishing versus a narrator's self-justifying memory.",
+    "evidence_a": "The schoolgirls' stifled sensuality under corsets and etiquette",
+    "evidence_b": "Stevens' restraint under formal service",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any repressed period drama, such as The Age of Innocence, would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

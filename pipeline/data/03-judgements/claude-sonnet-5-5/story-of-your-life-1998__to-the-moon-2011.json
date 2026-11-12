@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__to-the-moon-2011",
+  "a": "story-of-your-life-1998",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell a life out of chronological order and withhold a key fact, but the questions differ (accepting a known fate versus rewriting a past), so the link stays at shared tender mood and nonlinear structure.",
+    "evidence_a": "Interleaved strands of alien-language decipherment and the daughter's life",
+    "evidence_b": "Story running backward through one man's memories via mementos",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nonlinear telling and quiet elegy are common in melancholic dramas, so the pairing would hold for many other works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__the-wire-2002",
+  "a": "mirror-1975",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The Mirror's private, dreamlike memory-confession and The Wire's documentary-flat institutional realism share only a demand for patient attention, which is true of many demanding works.",
+    "evidence_a": "The Mirror's fragmentary memory scenes with newsreel",
+    "evidence_b": "The Wire's off-stage events and dense slang",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both mix private lives with public history and ask for close attention, but the handling and purpose are opposite.",
+    "spoiler": false
+  }
+}

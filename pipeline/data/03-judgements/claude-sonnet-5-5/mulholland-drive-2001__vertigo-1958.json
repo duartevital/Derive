@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__vertigo-1958",
+  "a": "mulholland-drive-2001",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do we love a person or only the image we made of her? Mulholland Drive's Betty and amnesiac Rita blur together through wigs and mirrors. Vertigo's Scottie dyes and dresses a woman to match his lost ideal.",
+    "evidence_a": "Betty and the pliable, amnesiac Rita, with wigs and mirrors",
+    "evidence_b": "Scottie remodelling a woman with hair dye and clothes into Madeleine",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Mulholland Drive's fantasy double is the dreamer's self-soothing construction, not a lover physically remade by a man, so the parallel is looser than it sounds. It is also a well-trodden Lynch and Hitchcock comparison.",
+    "spoiler": true
+  }
+}

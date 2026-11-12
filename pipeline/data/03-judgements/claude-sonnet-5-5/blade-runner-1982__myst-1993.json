@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__myst-1993",
+  "a": "blade-runner-1982",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is makers and their creations, but Blade Runner's Tyrell and replicants are about mortality and empathy, while Myst's world-writing books are about whom to trust, so the link is only loose category.",
+    "evidence_a": "Tyrell and the four-year replicants",
+    "evidence_b": "Linking books and the two imprisoned brothers",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Creator-and-creation power appears in both, but the works handle it in unrelated ways, with no shared structure, mood or question.",
+    "spoiler": false
+  }
+}

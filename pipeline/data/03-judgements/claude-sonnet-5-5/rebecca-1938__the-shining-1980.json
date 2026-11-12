@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__the-shining-1980",
+  "a": "rebecca-1938",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The link is an isolated grand house whose past dominates newcomers, which is the Gothic haunted-house category and would hold for many other works.",
+    "evidence_a": "Manderley's preserved bedroom shrine to Rebecca",
+    "evidence_b": "The Overlook Hotel and its past caretaker Grady",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Rebecca's dominance is social and psychological through the staff, while the Overlook's is supernatural and violent, so the shared idea is only genre.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "dracula-1897__the-haunting-of-hill-house-1959",
+  "a": "dracula-1897",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve a group acting on a woman judged to be the danger, but Dracula's hunters confidently destroy Lucy as a cure while Hill House leaves expulsion versus protection unresolved, so the shared idea is shallow and mostly genre.",
+    "evidence_a": "Lucy staked and beheaded by the hunters",
+    "evidence_b": "Eleanor judged the cause and pushed to leave the house",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Dracula resolves its threat with certainty and a righteous ending, while Hill House withholds all explanation, so the two treat the question in opposite ways."
+  }
+}

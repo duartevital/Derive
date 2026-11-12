@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__eraserhead-1977",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "eraserhead-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a bleak, deadpan industrial wasteland with brief tenderness, but this is a broad tonal overlap, and the infant's dread of obligation differs from the question of whether care for a fake toad is real.",
+    "evidence_a": "The wife tending the mechanical toad",
+    "evidence_b": "The skinless wailing infant",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared grimness and decay are generic to bleak dystopian and surreal works, and the care for an uncertain creature serves opposite ideas in each.",
+    "spoiler": false
+  }
+}

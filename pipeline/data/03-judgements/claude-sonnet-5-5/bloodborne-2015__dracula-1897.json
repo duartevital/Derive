@@ -1,0 +1,24 @@
+{
+  "pair": "bloodborne-2015__dracula-1897",
+  "a": "bloodborne-2015",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use blood transfusion and Gothic contagion, but in Dracula transfusion is a heroic weapon against infection while in Bloodborne it is the infection's source, so the shared element is mostly genre and motif overlap.",
+    "evidence_a": "Transfused godlike blood as cure and beast plague",
+    "evidence_b": "Transfusions given to Lucy against vampiric drain",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Matching on Gothic horror, blood and Victorian settings is an obvious genre pairing, and the transfusion motif works in opposite directions in the two works."
+  }
+}

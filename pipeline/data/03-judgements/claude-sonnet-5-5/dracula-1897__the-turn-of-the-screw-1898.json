@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-turn-of-the-screw-1898",
+  "a": "dracula-1897",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The works share late-Victorian setting and creeping dread, but Dracula's pooled documents confirm its threat while the governess's lone account never can, so the telling choices contrast rather than match.",
+    "evidence_a": "Dracula's hunters pooling letters, diaries and logs",
+    "evidence_b": "The governess's account read from a fireside manuscript",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The protector-turned-persecutor question is the only real overlap, but Dracula treats its hunters as righteous, so it is not kept open the way it is in The Turn of the Screw.",
+    "spoiler": false
+  }
+}

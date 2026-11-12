@@ -1,0 +1,24 @@
+{
+  "pair": "myst-1993__yume-nikki-2004",
+  "a": "myst-1993",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are silent, threatless exploration games with uneasy solitude and a hub of separate worlds, but that is shared genre and structure, and Myst's solvable mystery contrasts with Yume Nikki's deliberately withheld meaning.",
+    "evidence_a": "Empty island with linking books to separate Ages",
+    "evidence_b": "Dream hub of styled doors to separate realms",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any quiet, no-combat exploration game with a hub structure would fit this description equally well."
+  }
+}

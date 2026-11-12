@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__dr-strangelove-1964",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "dr-strangelove-1964",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Menace under comedy and absurd institutional procedure fit many satires and nonsense tales, and Alice's whimsical dreamworld and Strangelove's plausible doom logic work in different ways.",
+    "evidence_a": "The Queen of Hearts' beheading orders and absurd trial",
+    "evidence_b": "The war room debate over the mineshaft gap",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any absurdist satire of authority, such as Catch-22 or Brazil, would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

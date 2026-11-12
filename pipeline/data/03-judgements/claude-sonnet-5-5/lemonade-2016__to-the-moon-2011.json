@@ -1,0 +1,25 @@
+{
+  "pair": "lemonade-2016__to-the-moon-2011",
+  "a": "lemonade-2016",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both trace a present marital hurt back to an earlier family wound, but that is a loose shared pattern, and the tone, form and the handling of it differ too much for a specific line.",
+    "evidence_a": "Lemonade's husband's betrayal tied to the father's",
+    "evidence_b": "To the Moon's backward trace through a life to a mother's erasure",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any family drama traces present pain to past wounds, and the second work's cause rests on a late reveal.",
+    "spoiler": false
+  }
+}

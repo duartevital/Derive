@@ -1,0 +1,24 @@
+{
+  "pair": "2001-a-space-odyssey-1968__hounds-of-love-1985",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "hounds-of-love-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end in a rebirth after an isolated passage, but 2001 leaves it unexplained and uncanny while Hounds of Love ends in a warm, cathartic return to life, so the shared \"cold awe\" and \"rebirth\" labels are too generic to hold.",
+    "evidence_a": "foetus in a sphere of light after the rococo room",
+    "evidence_b": "seven-part suite ending in a surge of return to life from the cold sea",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Death-and-rebirth arcs and icy, spacious atmospheres appear in many works, and the two endings have opposite tones (withheld meaning versus catharsis)."
+  }
+}

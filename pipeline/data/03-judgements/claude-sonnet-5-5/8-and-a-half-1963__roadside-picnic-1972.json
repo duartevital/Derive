@@ -1,0 +1,25 @@
+{
+  "pair": "8-and-a-half-1963__roadside-picnic-1972",
+  "a": "8-and-a-half-1963",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is a protagonist who cannot say what he truly wants, but it is a late reveal in Roadside Picnic and the contexts (creative block versus wish-granting sphere) are too different to hold.",
+    "evidence_a": "Guido, who cannot find anything honest to say",
+    "evidence_b": "Redrick, unable to voice his wish at the golden sphere",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Inarticulate desire is a common human theme, and the Roadside Picnic side rests on its ending.",
+    "spoiler": false
+  }
+}

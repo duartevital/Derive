@@ -1,0 +1,24 @@
+{
+  "pair": "myst-1993__psychonauts-2005",
+  "a": "myst-1993",
+  "b": "psychonauts-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both hub-and-self-contained-worlds games share structure and a loose \"worlds as portals\" premise, but Myst's silent, deliberate moral dilemma over untrustworthy captives and Psychonauts' empathetic, comic mind-healing differ in mood, question and aesthetic.",
+    "evidence_a": "linking books leading to separate Ages",
+    "evidence_b": "entering characters' minds as self-contained levels",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any game with themed hub-and-spoke levels would fit this description, so it fails the swap test."
+  }
+}

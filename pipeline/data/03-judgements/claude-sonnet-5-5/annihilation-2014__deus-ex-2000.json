@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__deus-ex-2000",
+  "a": "annihilation-2014",
+  "b": "deus-ex-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an agency that withholds the truth from its own agents, but this is generic conspiracy paranoia, and the cosmic-horror zone and the cyberpunk plague conspiracy do not share a specific handled idea.",
+    "evidence_a": "The team leader's hypnotic suggestion and lies about earlier expeditions",
+    "evidence_b": "The protagonist's employers engineering the plague and the kill switch inside him",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Institutional deception of agents is a common trope that would fit many spy, horror and thriller works, so the line would pass the swap test for countless pairs.",
+    "spoiler": false
+  }
+}

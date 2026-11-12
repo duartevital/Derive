@@ -1,0 +1,25 @@
+{
+  "pair": "the-trial-1925__the-turn-of-the-screw-1898",
+  "a": "the-trial-1925",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Josef K. is arrested for a crime nobody names. Miles is expelled for something nobody will say. Each story keeps the wrong itself blank, so suspicion and the urge to interrogate fill the gap.",
+    "evidence_a": "Josef K. prosecuted for an offence never named",
+    "evidence_b": "Miles's unspoken reason for expulsion",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The Trial's blank charge is central and systemic, while Miles's unnamed offence is one withheld detail in a ghost story, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

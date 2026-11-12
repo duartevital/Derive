@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__the-shining-1980",
+  "a": "in-the-mood-for-love-2000",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use confining corridors and patterned interiors, but one builds aching, withheld longing and the other builds supernatural dread, so the shared claustrophobia is only a surface similarity.",
+    "evidence_a": "Narrow corridors of the shared Hong Kong apartments",
+    "evidence_b": "The Overlook Hotel's vast corridors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic interiors and withheld explanation are common across many films, and the emotional registers here are opposite.",
+    "spoiler": false
+  }
+}

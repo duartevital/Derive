@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__the-haunting-of-hill-house-1959",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Rick's doubt about his own nature and Eleanor's doubt about her own perception are different kinds of instability, and the moods (deadpan noir versus creeping gothic dread) do not match, so only loose genre-level overlap remains.",
+    "evidence_a": "Rick Deckard testing himself for implanted memories",
+    "evidence_b": "Eleanor, whose perceptions of Hill House cannot be trusted",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn on a protagonist who cannot be sure what is real inside her or his own head, but this is too general to be specific to these two.",
+    "spoiler": false
+  }
+}

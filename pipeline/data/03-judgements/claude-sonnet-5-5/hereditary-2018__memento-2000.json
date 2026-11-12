@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__memento-2000",
+  "a": "hereditary-2018",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a grieving protagonist secretly steered by others, but that is a common thriller shape, and the mechanisms differ: an occult inherited plan versus a memory-loss revenge loop.",
+    "evidence_a": "Annie, whose family is arranged like her miniatures by a dead matriarch",
+    "evidence_b": "Leonard, manipulated through his own notes and tattoos",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many grief-driven thrillers with a late reveal of manipulation would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

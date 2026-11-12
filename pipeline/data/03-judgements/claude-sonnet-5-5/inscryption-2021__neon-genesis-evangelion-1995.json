@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__neon-genesis-evangelion-1995",
+  "a": "inscryption-2021",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread is the only real overlap, and it comes from different sources (a gamemaster's room versus a mind trapped in a machine), so it is too generic to carry a line.",
+    "evidence_a": "The dim cabin room with the shadowy host",
+    "evidence_b": "Shinji trapped inside the Eva and his family",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both being dreadful and claustrophobic is true of countless horror and psychological works, and the sources of that dread differ.",
+    "spoiler": false
+  }
+}

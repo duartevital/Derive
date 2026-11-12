@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__the-wire-2002",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is professionals handling hidden private material, but one is an intimate romance about memory and the other a sprawling study of institutions, so no specific shared idea holds.",
+    "evidence_a": "The Lacuna technicians handling a patient's memories",
+    "evidence_b": "Detectives with wiretap headphones",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Technicians prying into minds and detectives prying into phone calls is a superficial parallel with no shared treatment or tone.",
+    "spoiler": false
+  }
+}

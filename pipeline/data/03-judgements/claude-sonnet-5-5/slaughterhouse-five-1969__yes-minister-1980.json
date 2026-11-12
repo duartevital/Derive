@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__yes-minister-1980",
+  "a": "slaughterhouse-five-1969",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have dry, fatalistic humor, but one shrugs at war deaths and the other at bureaucratic defeats, so the shared tone is too generic to hold as a specific idea.",
+    "evidence_a": "The \"So it goes\" refrain",
+    "evidence_b": "Polite, amused fatalism at the minister's defeats",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan irony about powerlessness appears in countless satires, and the subjects (atrocity versus administrative stalling) are too different to share one idea.",
+    "spoiler": false
+  }
+}

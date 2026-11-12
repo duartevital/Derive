@@ -1,0 +1,25 @@
+{
+  "pair": "the-truman-show-1998__trout-mask-replica-1969",
+  "a": "the-truman-show-1998",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A creator holds people in one enclosed place and shapes everything they do for an outside public. Christof stages Truman Burbank's whole town. Captain Beefheart kept his band hungry in one house until the music was fixed.",
+    "evidence_a": "Christof's enclosed studio town controlling Truman Burbank",
+    "evidence_b": "Captain Beefheart's starving band in the rented house",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Beefheart's domination is background history of how the album was made, while Truman's control is the premise of the story, so the two are not experienced in a comparable way.",
+    "spoiler": false
+  }
+}

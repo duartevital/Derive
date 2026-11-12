@@ -1,0 +1,25 @@
+{
+  "pair": "midsommar-2019__the-babadook-2014",
+  "a": "midsommar-2019",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn a widowed or bereaved woman's grief into horror, but that is a shared subgenre, and the moods and looks are opposed (daylight commune versus dim claustrophobic house).",
+    "evidence_a": "Dani, who loses her whole family and is offered a replacement one",
+    "evidence_b": "Amelia, whose loss takes the form of the Babadook",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Grief-as-horror is a well-worn category (Hereditary, Lake Mungo), so this pairing fails the swap test.",
+    "spoiler": false
+  }
+}

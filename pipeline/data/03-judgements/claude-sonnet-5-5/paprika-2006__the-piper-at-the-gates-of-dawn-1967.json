@@ -1,0 +1,25 @@
+{
+  "pair": "paprika-2006__the-piper-at-the-gates-of-dawn-1967",
+  "a": "paprika-2006",
+  "b": "the-piper-at-the-gates-of-dawn-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Giddy play that slides into menace. Paprika's chirpy parade of dolls and appliances floods the city streets. The Piper at the Gates of Dawn drenches nursery rhymes in echo until the sweetness sounds slightly off.",
+    "evidence_a": "The cheerful parade of dolls and appliances",
+    "evidence_b": "Nursery rhyme songs drenched in echo and reverb",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Candy-bright unease is a common quality of psychedelic and surreal works, so the link rests on a general mood more than a unique shared idea.",
+    "spoiler": false
+  }
+}

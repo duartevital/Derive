@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__the-metamorphosis-1915",
+  "a": "dr-strangelove-1964",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A catastrophe is met with flat, practical worry. Gregor Samsa wakes as a vermin and frets about missing his train. In the war room of Dr. Strangelove, officials bicker over a mineshaft gap as annihilation nears.",
+    "evidence_a": "Officials in the circular war room bickering over the mineshaft gap",
+    "evidence_b": "Gregor Samsa worrying about missing his train after waking as a vermin",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan comedy over dread is a common trait of absurdist satire, and the two works differ in scale, one a global farce and the other a private family tragedy.",
+    "spoiler": false
+  }
+}

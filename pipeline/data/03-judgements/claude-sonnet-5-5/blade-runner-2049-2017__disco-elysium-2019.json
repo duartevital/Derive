@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__disco-elysium-2019",
+  "a": "blade-runner-2049-2017",
+  "b": "disco-elysium-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a self built on unreliable memory still be one's own? Officer K, a replicant, follows clues that test whether his implanted memory is real. Harry Du Bois, an amnesiac detective, solves a murder to find who he was.",
+    "evidence_a": "Officer K investigating a possibly implanted memory (carved date, toy horse)",
+    "evidence_b": "Harry Du Bois, amnesiac detective solving a murder to recover his identity",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Memory-and-identity investigations are a familiar trope, and the two works treat it differently, one about implanted memory and the other about lost memory and responsibility.",
+    "spoiler": false
+  }
+}

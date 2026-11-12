@@ -1,0 +1,25 @@
+{
+  "pair": "playtime-1967__the-wire-2002",
+  "a": "playtime-1967",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show individuals pressed by impersonal systems, but that is a broad category, and the handling is opposite: Playtime finds release in the system's collapse, while The Wire offers only fatalism.",
+    "evidence_a": "The tour group lined up and counted",
+    "evidence_b": "Institutions that scapegoat those within them",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of individuals versus institutions fits countless works and the two works treat it in opposite tones.",
+    "spoiler": false
+  }
+}

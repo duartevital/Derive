@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__in-search-of-lost-time-1913",
+  "a": "alan-wake-2010",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a blocked writer, but Alan Wake's cursed pages that cause events and Proust's memory-driven salvage of time through art are handled in unrelated ways, so the link is only the shared writer-protagonist category.",
+    "evidence_a": "Alan, whose manuscript pages foretell and cause events",
+    "evidence_b": "The narrator's long failure to begin writing",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A writer-protagonist who is blocked is a common premise, and the two treat writing's power in opposite ways, as a curse and as salvation.",
+    "spoiler": false
+  }
+}

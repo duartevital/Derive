@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__catch-22-1961",
+  "a": "brazil-1985",
+  "b": "catch-22-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A fly jams a teleprinter and an innocent man is arrested over one misprinted letter. Catch-22's rule, quoted but never produced, traps Yossarian. Deadpan paperwork logic keeps turning the laughter in both toward dread.",
+    "evidence_a": "The fly jammed in the teleprinter that misprints a name",
+    "evidence_b": "Catch-22, the rule quoted but never produced, trapping Yossarian",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Bureaucratic satire with comic dread is a well-worn pairing, and many absurdist works would fit the same description.",
+    "spoiler": false
+  }
+}

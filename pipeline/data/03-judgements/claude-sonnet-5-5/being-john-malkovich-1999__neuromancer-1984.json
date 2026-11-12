@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__neuromancer-1984",
+  "a": "being-john-malkovich-1999",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a mind be rented out like a tool? In Being John Malkovich, the portal sells fifteen minutes inside Malkovich's head. In Neuromancer, Dixie Flatline is a dead hacker's mind saved to memory so employers can use his skills.",
+    "evidence_a": "The ticketed portal selling time inside John Malkovich's mind",
+    "evidence_b": "Dixie Flatline, a dead hacker's mind saved to read-only memory",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Malkovich is a living, unwitting host while the Flatline is a consenting-by-default dead copy, so the commodified-mind parallel stretches two quite different situations.",
+    "spoiler": false
+  }
+}

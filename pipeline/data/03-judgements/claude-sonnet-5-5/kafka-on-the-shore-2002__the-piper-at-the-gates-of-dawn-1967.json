@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-piper-at-the-gates-of-dawn-1967",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-piper-at-the-gates-of-dawn-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Playful oddness that never lets the unease go. Nakata talks to cats and fish fall from the sky, while the nursery-rhyme songs with their cat imagery are sweetened with eerie, off-kilter harmonies.",
+    "evidence_a": "Nakata, the old man who talks to cats, and fish raining from the sky",
+    "evidence_b": "nursery-rhyme songs and cat imagery with eerie, dissonant keyboard lines",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Whimsy laced with dread is common to much surreal art, and the cat link is incidental rather than a shared structure.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "annihilation-2014__control-2019",
+  "a": "annihilation-2014",
+  "b": "control-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a secret agency and an unexplained anomalous zone with an open ending, but that is shared genre and setup. The specifics diverge: concealment and hypnotic conditioning versus bureaucratic containment that caused the breach, and a scientist's detachment versus an inherited command.",
+    "evidence_a": "Team leader's hypnotic suggestion and lies about earlier expeditions",
+    "evidence_b": "Agency experiments let the invader into the building",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any secret-agency-versus-anomaly story (SCP, Southern Reach, X-Files) fits the same line, so it fails the swap test."
+  }
+}

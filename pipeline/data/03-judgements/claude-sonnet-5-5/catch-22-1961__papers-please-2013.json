@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__papers-please-2013",
+  "a": "catch-22-1961",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Colonel Cathcart keeps raising the mission quota whenever Yossarian's squadron reaches it. The Arstotzka border inspector faces new rules each day. In both, the system moves its goalposts, so doing the job well never earns release.",
+    "evidence_a": "The mission quota that rises when reached",
+    "evidence_b": "Daily growing rulebook at the Arstotzka checkpoint booth",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Rising demands inside a bureaucracy appear in many satires, and the works differ sharply in tone, comic versus grim tedium.",
+    "spoiler": false
+  }
+}

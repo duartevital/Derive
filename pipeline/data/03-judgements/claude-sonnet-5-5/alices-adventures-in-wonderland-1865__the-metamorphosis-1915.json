@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__the-metamorphosis-1915",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a body that changes suddenly, but Alice's size shifts are reversible and comic and turn on her own self-doubt, while Gregor's is permanent and turns on his family's judgment, so the shared idea stays at the level of premise.",
+    "evidence_a": "Alice's size changes after Drink me and Eat me",
+    "evidence_b": "Gregor's transformation behind the locked bedroom door",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Bodily transformation as a shared premise is a category link, and the two works treat identity, tone and consequence in opposite ways.",
+    "spoiler": false
+  }
+}

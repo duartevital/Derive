@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__the-stanley-parable-2013",
+  "a": "slaughterhouse-five-1969",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does choosing mean anything if every outcome already exists? Billy Pilgrim's Tralfamadorian view of fixed time offers comfort and evasion. Stanley, employee 427, defies a narrator only to find each defiance was written in advance.",
+    "evidence_a": "Billy Pilgrim and the Tralfamadorian doctrine that all moments exist and free will does not",
+    "evidence_b": "Stanley, employee 427, whose defiance of the narrator was scripted in advance",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Determinism versus free will is a common theme, and the book treats it as a response to trauma while the game uses it as a play on interactivity.",
+    "spoiler": false
+  }
+}

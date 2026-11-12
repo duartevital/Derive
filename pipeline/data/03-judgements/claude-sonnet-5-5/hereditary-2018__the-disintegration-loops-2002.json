@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-disintegration-loops-2002",
+  "a": "hereditary-2018",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve grief and bleak endings, but Hereditary's shock-driven occult dread and enforced fate share no specific structure or idea with the slow, authorless tape decay of The Disintegration Loops.",
+    "evidence_a": "The family's mourning after the daughter's death",
+    "evidence_b": "Tape loops shedding oxide",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Grief and bleak finality are generic and would fit many works, and the two works handle them in opposite ways (sudden rupture versus gradual erosion).",
+    "spoiler": false
+  }
+}

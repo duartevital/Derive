@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__frankenstein-1818",
+  "a": "alan-wake-2010",
+  "b": "frankenstein-1818",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for what a maker sets loose? Alan Wake finds pages he cannot remember writing that foretell and then cause the horror around him. Victor Frankenstein flees the creature he animated. Later deaths follow from that.",
+    "evidence_a": "Alan Wake's manuscript pages that predict and cause events",
+    "evidence_b": "Victor Frankenstein abandoning the creature he animated",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Alan's responsibility is blurred by a dark force controlling his writing, while Victor's guilt is plainly his own, so the shared question is handled quite differently.",
+    "spoiler": false
+  }
+}

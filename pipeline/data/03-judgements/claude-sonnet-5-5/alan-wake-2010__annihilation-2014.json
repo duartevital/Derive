@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__annihilation-2014",
+  "a": "alan-wake-2010",
+  "b": "annihilation-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a lighthouse, creeping dread and doubted perception, which are genre and setting traits, while the mechanisms differ: Alan's self-authored pages versus the team leader's hypnotic suggestion.",
+    "evidence_a": "Alan's manuscript pages he cannot remember writing",
+    "evidence_b": "The team leader's hypnotic suggestion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both involve an outside force shaping what the protagonist perceives, but this is too loose to pass the swap test against other paranoid horror.",
+    "spoiler": false
+  }
+}

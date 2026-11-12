@@ -1,0 +1,25 @@
+{
+  "pair": "the-metamorphosis-1915__the-witch-2015",
+  "a": "the-metamorphosis-1915",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a family turning on one member, but Gregor is discarded for lost income while Thomasin is blamed for supernatural misfortune, so the mechanisms, tones and mood differ too much for a specific shared idea.",
+    "evidence_a": "Gregor's family reframing him as an 'it'",
+    "evidence_b": "Thomasin blamed after the infant vanishes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Family scapegoating and an unexplained opening event are common enough that the link is thematic category, and the works handle them in opposite registers (deadpan logistics versus solemn dread).",
+    "spoiler": false
+  }
+}

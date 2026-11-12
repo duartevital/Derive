@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__one-hundred-years-of-solitude-1967",
+  "a": "being-john-malkovich-1999",
+  "b": "one-hundred-years-of-solitude-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Impossible things are reported in a flat, practical voice. The half-height office floor and ticketed portal get the same calm as Macondo's ascension into the sky. Astonishment is withheld, so the strangeness lands harder.",
+    "evidence_a": "The half-height office floor and ticketed portal treated with bureaucratic calm",
+    "evidence_b": "Macondo's ascension and rain of petals reported like ordinary chores",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Deadpan treatment of the impossible is a common trait of magical realism and surreal comedy, and the two works differ sharply in scale and sensory texture.",
+    "spoiler": false
+  }
+}

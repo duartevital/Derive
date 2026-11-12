@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__gone-home-2013",
+  "a": "bloodborne-2015",
+  "b": "gone-home-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only shared idea is piecing the story together from scattered notes and item descriptions, which is common to many exploration games and is handled to opposite ends here (cosmic horror versus a family drama).",
+    "evidence_a": "Item descriptions and cryptic encounters in Yharnam",
+    "evidence_b": "Journal entries and notes in the Oregon house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fragmentary storytelling is a genre convention of exploration games, so the link would fit many other pairs.",
+    "spoiler": false
+  }
+}

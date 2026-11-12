@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__spirited-away-2001",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Alice loses her memorized verses as Drink me and Eat me change her size. Chihiro has her name cut to one character by Yubaba. Their selves erode through the other world's own rules.",
+    "evidence_a": "Alice's size changes after Drink me / Eat me, and she can no longer recite what she knew",
+    "evidence_b": "Yubaba taking a character of Chihiro's name at the contract",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many portal fantasies put a child's identity under pressure, and Alice's change is bodily and comic while Chihiro's is contractual and survival-driven.",
+    "spoiler": false
+  }
+}

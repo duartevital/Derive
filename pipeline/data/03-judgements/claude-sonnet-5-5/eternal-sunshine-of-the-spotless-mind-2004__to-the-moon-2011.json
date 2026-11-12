@@ -1,0 +1,24 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__to-the-moon-2011",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Feeling outlasts the memory that caused it: two lovers with erased pasts keep gravitating together without knowing why, and a dying man's longing for the moon persists after the childhood promise behind it has been wiped.",
+    "evidence_a": "Mismatched couple gravitating together with no memory of why",
+    "evidence_b": "Unexplained longing for the Moon after the childhood promise is erased",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are memory-manipulation stories, so the pairing is obvious, and the persistence of feeling after memory loss is a common trope in the subgenre."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__what-remains-of-edith-finch-2017",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can we trust a memory we walk through? Joel hides Clementine inside unrelated childhood memories as his mind collapses. Edith Finch's sealed bedrooms each open a differently imagined account of a relative's death, so the truth stays doubtful.",
+    "evidence_a": "Joel hiding Clementine in unrelated memories during the erasure",
+    "evidence_b": "Sealed memorial bedrooms, each a different imagined account of a death",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Eternal Sunshine is about a person's own distorted memory, while Edith Finch is about secondhand accounts of others, so the shared unreliability is only loosely the same question.",
+    "spoiler": false
+  }
+}

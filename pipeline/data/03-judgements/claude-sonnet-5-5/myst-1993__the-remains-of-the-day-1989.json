@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__the-remains-of-the-day-1989",
+  "a": "myst-1993",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Myst asks whom to believe among two accusing captives, while Stevens's self-serving memories in The Remains of the Day ask about dignity and misplaced loyalty, so the shared idea of weighing biased accounts is too generic and the moods and textures differ.",
+    "evidence_a": "The imprisoned brothers' static-filled pleas",
+    "evidence_b": "Stevens calling the maids' dismissal 'insignificant'",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any unreliable-narrator story and any mystery with conflicting witnesses fits the same line, and the two works handle the idea in very different ways.",
+    "spoiler": false
+  }
+}

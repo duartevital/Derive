@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-haunting-of-hill-house-1959",
+  "a": "firewatch-2016",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Henry takes a Wyoming watchtower job to flee his wife's dementia. Eleanor reaches Hill House after years of nursing her mother. Caregiving guilt follows both into isolation and colors how they read the menace around them.",
+    "evidence_a": "Henry in the watchtower, fleeing his wife's early-onset dementia",
+    "evidence_b": "Eleanor, freed from caring for her invalid mother, at Hill House",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Henry's flight is a chosen abandonment of a living spouse while Eleanor is released by her mother's death, so the caregiving parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

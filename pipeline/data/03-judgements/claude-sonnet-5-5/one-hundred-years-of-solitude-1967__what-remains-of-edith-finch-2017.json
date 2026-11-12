@@ -1,0 +1,24 @@
+{
+  "pair": "one-hundred-years-of-solitude-1967__what-remains-of-edith-finch-2017",
+  "a": "one-hundred-years-of-solitude-1967",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "The family's story reaches its last descendant as a written record only after everyone in it is gone: Aureliano deciphers the parchment as Macondo vanishes, and Edith's journal, written for her unborn child, passes to her son after her death.",
+    "evidence_a": "Melquíades' undecipherable manuscript decoded at the moment of annihilation",
+    "evidence_b": "Journal addressed to an unborn child, ending with her death in labor and her son at her grave",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The manuscript confirms a fixed fate while the journal keeps curse versus coincidence open, so the shared device serves opposite purposes, and both being magical-realist family sagas makes the pairing partly predictable."
+  }
+}

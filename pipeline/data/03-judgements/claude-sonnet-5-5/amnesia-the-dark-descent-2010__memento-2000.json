@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__memento-2000",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does forgetting a deed undo it? Daniel wakes in Brennenburg Castle holding a note from his past self. Leonard lives by tattoos and notes in his own hand. Guilt hides behind that self-made record in each.",
+    "evidence_a": "Daniel, who wiped his memory and follows a note he wrote himself",
+    "evidence_b": "Leonard, who steers by tattoos and notes in his own hand",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "It is an obvious amnesia pairing, and the guilt link rests on a late reveal in both works.",
+    "spoiler": true
+  }
+}

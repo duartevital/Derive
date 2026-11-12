@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__the-turn-of-the-screw-1898",
+  "a": "myst-1993",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Myst asks whom to trust among two pleading captives, while The Turn of the Screw asks whether the governess can trust her own perception, so the shared \"unverifiable testimony\" is only a loose overlap in a hushed, isolated setting.",
+    "evidence_a": "The red and blue prison books and the pleading brothers",
+    "evidence_b": "The governess who alone sees the apparitions",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Trusting outside sources and doubting one's own mind are different questions, and the quiet isolation is only shared atmosphere.",
+    "spoiler": false
+  }
+}

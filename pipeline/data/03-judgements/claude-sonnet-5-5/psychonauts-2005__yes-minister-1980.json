@@ -1,0 +1,25 @@
+{
+  "pair": "psychonauts-2005__yes-minister-1980",
+  "a": "psychonauts-2005",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.735,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Psychonauts is about healing minds with comic sympathy, while Yes Minister is about bureaucratic obstruction and cynicism, so they share only a loose comic-satire tone with no specific common idea.",
+    "evidence_a": "Raz entering minds to resolve buried fears",
+    "evidence_b": "Sir Humphrey's circular, obstructive speeches",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both pair dark subject matter with comedy, but that is true of countless comedies and names no concrete shared element.",
+    "spoiler": false
+  }
+}

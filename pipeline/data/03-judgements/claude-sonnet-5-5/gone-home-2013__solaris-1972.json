@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__solaris-1972",
+  "a": "gone-home-2013",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use quiet, dim houses with a haunted feel, but Gone Home's teenage romance and family denial share no specific idea with Solaris's grief replica, so the link rests on atmosphere and setting alone.",
+    "evidence_a": "Empty Oregon house with a warning note on the door",
+    "evidence_b": "Worn orbital station with the replica of the dead wife",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Slow, quiet, melancholy stories set in domestic spaces are common, so the swap test fails.",
+    "spoiler": false
+  }
+}

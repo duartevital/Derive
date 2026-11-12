@@ -1,0 +1,25 @@
+{
+  "pair": "low-1977__trout-mask-replica-1969",
+  "a": "low-1977",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use short pieces that stop abruptly without resolving, but that is a common album shape, and their moods and methods differ: Low is cold and withheld, Trout Mask Replica is manic and fully scripted.",
+    "evidence_a": "Low's truncated song-fragments in its first half",
+    "evidence_b": "Trout Mask Replica's spliced short pieces with abrupt starts and stops",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Abrupt, unresolved short tracks appear on many experimental and punk albums, so the link is generic.",
+    "spoiler": false
+  }
+}

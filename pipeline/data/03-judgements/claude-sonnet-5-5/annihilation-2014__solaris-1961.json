@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__solaris-1961",
+  "a": "annihilation-2014",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can naming and classifying ever grasp something that fits no category? The biologist in Annihilation samples each horror in the zone like a specimen. Solaristics in Solaris has decades of nomenclature for the ocean and no understanding.",
+    "evidence_a": "The biologist narrator who samples and classifies the zone's horrors",
+    "evidence_b": "Solaristics and its catalogue of unexplained phenomena about the black ocean",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Annihilation's calm classifying is mainly a coping armor and a trained suggestion, while Solaris criticizes science as empty cataloguing, so the two treat the idea with different emphasis.",
+    "spoiler": false
+  }
+}

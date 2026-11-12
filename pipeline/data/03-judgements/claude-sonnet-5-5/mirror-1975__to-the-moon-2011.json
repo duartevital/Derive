@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__to-the-moon-2011",
+  "a": "mirror-1975",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Memories of a dying man's life are strung on recurring objects while the cause of his torment stays hidden. The Mirror uses spilled milk and running water. To the Moon uses Johnny's paper rabbits.",
+    "evidence_a": "The Mirror's recurring motifs (spilled milk, water down walls) linking fragments of the dying protagonist's life",
+    "evidence_b": "Johnny's paper rabbits and mementos linking memories backward through his life",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Mirror is associative and nonlinear while To the Moon is a tidy backward chronology with a puzzle solution, so the structures differ more than they match.",
+    "spoiler": false
+  }
+}

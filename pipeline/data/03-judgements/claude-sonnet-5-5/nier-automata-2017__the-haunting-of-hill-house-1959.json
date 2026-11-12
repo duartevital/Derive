@@ -1,0 +1,25 @@
+{
+  "pair": "nier-automata-2017__the-haunting-of-hill-house-1959",
+  "a": "nier-automata-2017",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is loose (characters clinging to a doomed source of meaning or belonging), but NieR's engineered war and false purpose differ from Hill House's ambiguous haunting and domestic resentment, so no specific shared idea holds.",
+    "evidence_a": "The androids' reverence for long-dead humanity",
+    "evidence_b": "Eleanor's belonging in Hill House",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wanting to belong to something that harms you is too generic a theme to join these two works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "rebecca-1938__the-haunting-of-hill-house-1959",
+  "a": "rebecca-1938",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place a timid, lonely woman in a dread-filled mansion, but that is the Gothic genre template, and the works diverge: Rebecca's narrator is oppressed by a dead rival's performed image and ends up freed, while Eleanor embraces the house and dies by choice.",
+    "evidence_a": "Preserved bedroom shrine to the dead first wife",
+    "evidence_b": "Eleanor driving her car into a tree to avoid leaving the house",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "A critic would say both are the canonical mid-century Gothic about a self-effacing woman consumed by a house, but that shared shape is genre, not a specific idea."
+  }
+}

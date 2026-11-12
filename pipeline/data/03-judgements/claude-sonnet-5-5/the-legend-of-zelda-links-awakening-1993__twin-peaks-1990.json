@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-links-awakening-1993__twin-peaks-1990",
+  "a": "the-legend-of-zelda-links-awakening-1993",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Link's Awakening makes its island cozy and odd with quirky villagers and a shy old man who speaks only by telephone. Twin Peaks gives its warm town eccentric schemers and owls, so dry humor sits beside quiet dread.",
+    "evidence_a": "The shy old man who speaks only by telephone, and the island's quirky residents",
+    "evidence_b": "Twin Peaks' eccentric townsfolk, owls and campy melodrama over creeping dread",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The shared cozy-but-uncanny small-town tone is the documented influence itself, so the line adds little beyond it.",
+    "spoiler": false
+  }
+}

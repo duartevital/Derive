@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__yes-minister-1980",
+  "a": "roadside-picnic-1972",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is bureaucracies behaving badly, but Roadside Picnic's agencies fail to understand the zones while Yes Minister's civil servants understand the system perfectly and exploit it, so no specific shared idea holds.",
+    "evidence_a": "Governments and a secret agency studying the zones without understanding them",
+    "evidence_b": "Sir Humphrey's obstruction through committees and circular speeches",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show institutions that put their own survival ahead of real problems, but this is a generic category link and the mechanisms differ.",
+    "spoiler": false
+  }
+}

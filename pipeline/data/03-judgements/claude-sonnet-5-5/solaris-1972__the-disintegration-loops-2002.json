@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1972__the-disintegration-loops-2002",
+  "a": "solaris-1972",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow, melancholy works about loss, but Hari's repeated returns restore her while the tape loops wear the music away, so the shared idea stays at general grief.",
+    "evidence_a": "Hari, the replica of the dead wife, who keeps returning",
+    "evidence_b": "tape shedding its coating with each playback",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Repetition in Solaris restores the lost person while in the loops it destroys the recording, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

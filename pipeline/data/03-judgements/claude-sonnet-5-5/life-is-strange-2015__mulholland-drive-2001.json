@@ -1,0 +1,24 @@
+{
+  "pair": "life-is-strange-2015__mulholland-drive-2001",
+  "a": "life-is-strange-2015",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each protagonist reworks reality to keep a beloved woman from being lost, and the reworked version leaks the thing it was meant to escape: the rewinds summon a storm, the dream keeps surfacing clues of the killing.",
+    "evidence_a": "Repeated rewinds to save people eventually summon a storm over the town",
+    "evidence_b": "Amnesiac, pliable version of the murdered lover in a dream where crime clues keep leaking",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "One is a literal time-rewind power with consequences in the world, the other a guilt-driven dream, and the first has no equivalent of the protagonist's own culpability for the loss."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "kentucky-route-zero-2013__the-little-prince-1943",
+  "a": "kentucky-route-zero-2013",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan, gentle absurdity with melancholy in an episodic journey, but this describes many fables and picaresques, and the satire targets differ (debt and bureaucracy versus adult imagination).",
+    "evidence_a": "Absurd bureaucratic detours played straight",
+    "evidence_b": "Six isolated adults presented deadpan",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan melancholy and episodic encounters are shared by countless works, so the line adds nothing specific."
+  }
+}

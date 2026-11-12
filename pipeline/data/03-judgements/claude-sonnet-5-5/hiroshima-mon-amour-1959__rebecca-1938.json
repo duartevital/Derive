@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__rebecca-1938",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "rebecca-1938",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The dead lover in Hiroshima mon amour and the dead first wife in Rebecca both haunt the living, but one is private grief and memory-fading while the other is a rival's control, and the unnamed leads serve different ideas.",
+    "evidence_a": "Her fading memory of her dead German lover",
+    "evidence_b": "Rebecca's preserved bedroom shrine",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Being nameless or haunted by the dead is common, and here it means opposite things: grief and forgetting versus insecurity and rivalry.",
+    "spoiler": false
+  }
+}

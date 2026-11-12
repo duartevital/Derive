@@ -1,0 +1,24 @@
+{
+  "pair": "blackstar-2016__bloodborne-2015",
+  "a": "blackstar-2016",
+  "b": "bloodborne-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dark, nocturnal and withhold a definitive meaning, but that is generic atmosphere. Blackstar's staged, authored death and persona-as-mask have no counterpart in Bloodborne's cure-as-plague and hunter-becomes-prey.",
+    "evidence_a": "Final piece of acceptance that deliberately withholds a definitive meaning",
+    "evidence_b": "Story hinted through item descriptions and cryptic encounters, explanation withheld",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cryptic, withheld meaning and nocturnal gloom are shared by countless dark works, so the link would hold for many other pairs."
+  }
+}

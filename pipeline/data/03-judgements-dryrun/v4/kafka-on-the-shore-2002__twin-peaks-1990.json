@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__twin-peaks-1990",
+  "a": "kafka-on-the-shore-2002",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v4",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is to blame for harm done outside the waking, willing self? Kafka Tamura comes to with blood on his shirt and no memory of it. Twin Peaks has an evil that can wear a trusted person's body and leaves the guilt unsettled.",
+    "evidence_a": "Kafka Tamura waking with blood on his shirt and no memory",
+    "evidence_b": "the evil in Twin Peaks that inhabits a trusted family friend",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Kafka on the Shore leans toward dream and fate while Twin Peaks centers on literal possession, so the responsibility question is framed differently and Twin Peaks answers it more firmly.",
+    "spoiler": true
+  }
+}

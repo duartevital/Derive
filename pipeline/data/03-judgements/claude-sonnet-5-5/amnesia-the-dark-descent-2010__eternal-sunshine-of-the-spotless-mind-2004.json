@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can erasing a painful memory free you from it? Daniel wakes in the castle after drinking an amnesia potion and follows his own notes. Joel pays a clinic to erase Clementine and finds he wants to keep her.",
+    "evidence_a": "Daniel's amnesia potion and the handwritten notes to himself",
+    "evidence_b": "Joel's clinic erasure of Clementine",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Amnesia is guilt-driven horror and Eternal Sunshine is heartbreak romance, so the shared erasure premise may be more surface than shared treatment.",
+    "spoiler": false
+  }
+}

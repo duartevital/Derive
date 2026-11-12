@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-leftovers-2014",
+  "a": "firewatch-2016",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is fleeing a loved one's suffering different from abandoning them? Henry takes a remote watchtower job to escape his wife Julia's dementia. Laurie leaves her family to join the silent Guilty Remnant.",
+    "evidence_a": "Henry retreats to the watchtower to escape his wife Julia's early-onset dementia",
+    "evidence_b": "Laurie leaves her family for the silent, white-clothed Guilty Remnant",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Laurie's departure comes from grief over an unexplained mass vanishing, not from caring for a sick spouse, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

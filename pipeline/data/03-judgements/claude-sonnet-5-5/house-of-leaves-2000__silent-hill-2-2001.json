@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__silent-hill-2-2001",
+  "a": "house-of-leaves-2000",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use horror to mask a personal wound, but House of Leaves frames it through layered unreliable scholarship and an indifferent labyrinth, while Silent Hill 2 projects guilt onto a town, so the overlap is generic psychological horror.",
+    "evidence_a": "Johnny Truant's obsessive editing of the manuscript",
+    "evidence_b": "James's quest for the letter from his dead wife",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any psychological horror about a haunted man hiding from his past would fit this link equally well.",
+    "spoiler": false
+  }
+}

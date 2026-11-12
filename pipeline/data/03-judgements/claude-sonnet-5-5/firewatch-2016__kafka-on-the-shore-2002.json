@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__kafka-on-the-shore-2002",
+  "a": "firewatch-2016",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a flight into a remote refuge, but Henry flees a wife's illness and Kafka flees a prophecy, so the shared idea is only the generic running-away setup and not a specific common handling.",
+    "evidence_a": "Henry retreating to the Wyoming watchtower",
+    "evidence_b": "Kafka Tamura running from his father's curse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Running away to a remote place is a common premise, and the two works treat it with different moods, structures and questions.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "papers-please-2013__the-trial-1925",
+  "a": "papers-please-2013",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Bureaucracy recruits ordinary people into its own cruelty. The border inspector in Papers, Please applies the rules one stamp at a time. Josef K., a bank official, leans on the court's lawyers and sinks deeper.",
+    "evidence_a": "The border inspector's approve and deny stamps at the checkpoint booth",
+    "evidence_b": "Josef K., bank official dependent on the court's lawyers and intermediaries",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "One work puts the player in the enforcer's seat and the other puts the hero among the accused, so the shared complicity is only loosely parallel and the pairing is a familiar Kafka comparison.",
+    "spoiler": false
+  }
+}

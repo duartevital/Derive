@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__the-wicker-man-1973",
+  "a": "alan-wake-2010",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The closest idea is a hero steered by a hidden hand, but it rests on late reveals and fits many conspiracy thrillers, while the sunlit folk pastoral and the dark-forest dread share no mood or look.",
+    "evidence_a": "Alan Wake's manuscript pages that foretell and cause events",
+    "evidence_b": "Sergeant Howie's investigation that leads where the islanders want",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Being manipulated by an unseen force is a common thriller device, and the two works use it very differently.",
+    "spoiler": false
+  }
+}

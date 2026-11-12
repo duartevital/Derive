@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__everywhere-at-the-end-of-time-2016",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "everywhere-at-the-end-of-time-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A mind coming apart is shown from inside. Joel's memories collapse room by room as he hides Clementine in unrelated ones. The ballroom records of Everywhere at the End of Time loop, warp and fray as the familiar slips away.",
+    "evidence_a": "Joel hiding Clementine in unrelated memories as rooms and scenery collapse",
+    "evidence_b": "The haunted ballroom dance-band records that loop, warp and fray",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The tones diverge sharply, since Eternal Sunshine is tender and ends with fragile hope while the album is bleak and ends in emptiness, so the shared idea is fairly broad.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__unknown-pleasures-1979",
+  "a": "brazil-1985",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic, but Brazil's dread is jaunty slapstick over bureaucracy while Unknown Pleasures is cold, austere interior pressure, so the shared mood is only a generic label.",
+    "evidence_a": "Brazil's cramped ducts and its jaunty dread",
+    "evidence_b": "Unknown Pleasures' pick-driven bass pulse and sealed-in dread",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and industrial decay are shared by many dystopian films and post-punk records, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

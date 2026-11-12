@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__spirited-away-2001",
+  "a": "rebecca-1938",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What is left of a girl when her own name is taken or never used? Rebecca's narrator is known only by her marital title. Chihiro is renamed Sen by Yubaba. Each must build a self without it.",
+    "evidence_a": "The unnamed narrator, called only by her marital title",
+    "evidence_b": "Chihiro, whose name is seized by Yubaba and replaced with Sen",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "In Spirited Away the name loss is a magical contract with rules, while in Rebecca namelessness is a narrative device, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

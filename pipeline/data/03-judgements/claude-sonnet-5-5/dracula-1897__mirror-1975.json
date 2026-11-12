@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__mirror-1975",
+  "a": "dracula-1897",
+  "b": "mirror-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.759,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are built from fragments, but Dracula pools documents to expose an enemy while The Mirror interleaves memories and dreams, so the shared idea is only a loose fragmentary form.",
+    "evidence_a": "Letters, diaries and ship's log of Dracula",
+    "evidence_b": "Interleaved memory fragments and newsreel in The Mirror",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Assembled documents serving a linear hunt and associative memory fragments serve opposite purposes, so the structural link is superficial.",
+    "spoiler": false
+  }
+}

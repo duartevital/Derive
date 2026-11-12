@@ -1,0 +1,24 @@
+{
+  "pair": "catch-22-1961__yes-minister-1980",
+  "a": "catch-22-1961",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Circular logic dressed as procedure closes every exit: a rule quoted but never produced makes asking to leave proof you must stay, while looping, learned speeches block reform by sounding like agreement.",
+    "evidence_a": "Catch-22 rule quoted but never produced, so requesting escape proves you must stay",
+    "evidence_b": "Circular, jargon-laden speeches and stalling procedures that defeat reform while appearing to support it",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Circular bureaucratic logic is a common trope of institutional satire, and the two differ in tone and stakes: one is wartime death, the other office comedy with no mortal danger."
+  }
+}

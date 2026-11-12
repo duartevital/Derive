@@ -1,0 +1,25 @@
+{
+  "pair": "the-metamorphosis-1915__the-remains-of-the-day-1989",
+  "a": "the-metamorphosis-1915",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Gregor Samsa answers his monstrous change with worry about work and train times. Stevens, the butler, treats dignity as burying every feeling under duty. Each man lets his job define him and keeps his own needs quiet.",
+    "evidence_a": "Gregor Samsa worrying about missing his train and his job",
+    "evidence_b": "Stevens, the butler who equates dignity with suppressing feeling",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Duty-bound self-suppression and work-defined identity appear in many novels about servants and clerks, and the tone and narration differ greatly.",
+    "spoiler": false
+  }
+}

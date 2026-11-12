@@ -1,0 +1,24 @@
+{
+  "pair": "ex-machina-2014__the-haunting-of-hill-house-1959",
+  "a": "ex-machina-2014",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a lonely, vulnerable person whose longing is exploited inside a sealed, investigated setting, but this is a generic isolation-thriller and gothic pattern, and the mechanisms (a calculated machine's strategy versus an ambiguous house and psyche) differ.",
+    "evidence_a": "Caleb's empathy and loneliness used as the real test",
+    "evidence_b": "Eleanor's longing to belong feeding the house's hold on her",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are claustrophobic isolation stories where an investigation turns on the investigator, but that fits many gothic and thriller works, and the endings and questions diverge."
+  }
+}

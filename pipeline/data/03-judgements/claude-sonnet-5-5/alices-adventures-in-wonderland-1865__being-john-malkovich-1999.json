@@ -1,0 +1,24 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__being-john-malkovich-1999",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "being-john-malkovich-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both tie the self to a body that can be swapped or resized. Alice cannot recite what she knew once her size keeps changing; Craig, living inside Malkovich and then a child, finds that borrowing a body does not carry his identity over.",
+    "evidence_a": "Alice's size changes leave her unable to recite what she once knew",
+    "evidence_b": "Craig ends trapped in a child's body after inhabiting Malkovich",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Alice's self-doubt comes from involuntary bodily change, while Craig's comes from deliberate possession driven by envy, so the shared question is looser than it appears."
+  }
+}

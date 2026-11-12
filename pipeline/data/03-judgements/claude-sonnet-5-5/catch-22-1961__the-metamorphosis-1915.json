@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__the-metamorphosis-1915",
+  "a": "catch-22-1961",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Bureaucratic calm makes the absurd funny and then uneasy. Gregor Samsa wakes as an insect and worries about missing his train. Yossarian meets a rule where asking to escape the missions proves he must keep flying.",
+    "evidence_a": "Yossarian and the Catch-22 rule that is quoted but never produced",
+    "evidence_b": "Gregor Samsa worrying about his train and work while transformed into an insect",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Deadpan absurdity met with bureaucratic logic is the standard Kafkaesque label, so the pairing is familiar and fits many other absurdist works.",
+    "spoiler": false
+  }
+}

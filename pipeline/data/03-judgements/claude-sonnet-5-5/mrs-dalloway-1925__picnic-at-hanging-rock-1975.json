@@ -1,0 +1,25 @@
+{
+  "pair": "mrs-dalloway-1925__picnic-at-hanging-rock-1975",
+  "a": "mrs-dalloway-1925",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Big Ben chimes every half hour over Clarissa Dalloway's day, yet her buried love for a girl slips past the clock. At Hanging Rock the watches stop at noon as the schoolgirls' repressed longing surfaces.",
+    "evidence_a": "Big Ben striking the half-hours, Clarissa's unlived love",
+    "evidence_b": "Watches stopped at noon, the girls shedding corsets",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The clock-as-propriety motif and repressed desire in a formal society are common to many period works, and the two clock images work in opposite directions.",
+    "spoiler": false
+  }
+}

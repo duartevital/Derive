@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__in-search-of-lost-time-1913",
+  "a": "frankenstein-1818",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a feverish interior intensity, but Victor's remorse and the narrator's jealous suspicion are different experiences, and the nested confessions and the associative retrospective share no real structure.",
+    "evidence_a": "Victor's feverish remorse",
+    "evidence_b": "the narrator's feverish suspicion of Albertine",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap rests on the word \"feverish\" in both profiles, and the two moods have different causes and different effects.",
+    "spoiler": false
+  }
+}

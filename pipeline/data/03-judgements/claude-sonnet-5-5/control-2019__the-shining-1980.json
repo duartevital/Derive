@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__the-shining-1980",
+  "a": "control-2019",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "The Oldest House in Control is larger inside than outside and keeps rearranging. The Overlook Hotel in The Shining has rooms and windows that cannot fit together. Either way, you start to suspect the space itself is lying.",
+    "evidence_a": "The Oldest House, larger inside than outside and constantly rearranging",
+    "evidence_b": "The Overlook Hotel, with rooms and windows that cannot physically fit together",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Impossible architecture in a haunted building is a common trope, and the warm opulent Overlook and cold brutalist Oldest House feel very different.",
+    "spoiler": false
+  }
+}

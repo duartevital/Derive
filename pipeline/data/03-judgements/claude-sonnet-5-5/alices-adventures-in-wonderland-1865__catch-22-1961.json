@@ -1,0 +1,24 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__catch-22-1961",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "catch-22-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Absurd authority holds only because everyone defers to it. Alice breaks the Queen's court by calling it a pack of cards; the airman answers a rule nobody can produce by rowing away.",
+    "evidence_a": "Alice, grown large, calls the beheading court a pack of cards",
+    "evidence_b": "A rule quoted but never produced; rowing away to a neutral country",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many absurdist satires of authority share this, and the two escapes differ in kind: Alice's is defiance ending in waking, while the flight in Catch-22 is a desperate, thin hope."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__story-of-your-life-1998",
+  "a": "myst-1993",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Myst's linking books create worlds by description while Ted Chiang's written alien language reshapes time perception, but that link is loose and the shared calm, cerebral mood is generic to many works.",
+    "evidence_a": "Linking books that write worlds into existence",
+    "evidence_b": "Heptapod written language with no sequence",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Writing creating worlds and language changing perception are different ideas that only share the word language or writing.",
+    "spoiler": false
+  }
+}

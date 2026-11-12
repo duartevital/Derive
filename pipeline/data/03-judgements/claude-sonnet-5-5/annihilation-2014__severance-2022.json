@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__severance-2022",
+  "a": "annihilation-2014",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is it kinder to send people in ignorant? The Southern Reach sends the biologist's team into Area X while hiding earlier expeditions. Lumon's severed innies work knowing nothing of their purpose.",
+    "evidence_a": "The Southern Reach sending the biologist's team into Area X while concealing earlier expeditions",
+    "evidence_b": "Lumon's innies doing meaningless data-sorting with no knowledge of its purpose",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Institutional secrecy over workers is common in conspiracy thrillers, and in Severance the ignorance is built into the innies' existence rather than imposed on willing explorers.",
+    "spoiler": false
+  }
+}

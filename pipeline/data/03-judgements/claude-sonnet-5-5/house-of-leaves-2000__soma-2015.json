@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__soma-2015",
+  "a": "house-of-leaves-2000",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in dark descending spaces, but that is shared setting and genre, and the copy theme in each (forged accounts versus copied minds) is only a wordplay match.",
+    "evidence_a": "The lightless, endlessly descending labyrinth inside the house",
+    "evidence_b": "Flooded corridors at the bottom of the sea",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Copies of documents and copies of minds are different questions, so the link rests on a pun.",
+    "spoiler": false
+  }
+}

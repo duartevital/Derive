@@ -1,0 +1,25 @@
+{
+  "pair": "white-noise-1985__yes-minister-1980",
+  "a": "white-noise-1985",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is elaborate talk used as cover, but White Noise uses it to shelter from death-dread and Yes Minister uses it for bureaucratic obstruction, so the shared idea is too loose.",
+    "evidence_a": "Academics' pseudo-expertise on a dictator and a rock singer",
+    "evidence_b": "Sir Humphrey's circular, jargon-laden speeches",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Eloquent evasion appears in countless satires, and the purposes here (existential fear versus institutional self-preservation) are different.",
+    "spoiler": false
+  }
+}

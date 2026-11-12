@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__parasite-2019",
+  "a": "animals-1977",
+  "b": "parasite-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both critique class and use predatory imagery, but that is shared subject matter, and the handling differs: Animals is an allegorical farmyard of dogs, pigs and sheep, while Parasite is realist vertical architecture.",
+    "evidence_a": "Dogs, pigs and sheep as classes",
+    "evidence_b": "Semi-basement flat, hillside house and bunker",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any class-satire pair would fit this line, and the animal metaphor in Parasite lives mostly in its title.",
+    "spoiler": false
+  }
+}

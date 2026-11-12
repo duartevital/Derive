@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__to-the-moon-2011",
+  "a": "arrival-2016",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Louise decodes circular ink-like logograms. Neil and Eva unpick Johnny's life through mementos. Their patient, stepwise work runs over a quiet domestic sorrow, and the calm method keeps that grief close without ever naming it.",
+    "evidence_a": "Louise decoding the circular ink-like logograms",
+    "evidence_b": "Neil and Eva tracing Johnny's mementos",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Quiet sorrow under a procedural frame is a common pattern, and the two works differ in scale, one a global crisis and the other a small private deathbed case.",
+    "spoiler": false
+  }
+}

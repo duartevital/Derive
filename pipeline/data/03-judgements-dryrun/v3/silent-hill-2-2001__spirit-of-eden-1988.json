@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__spirit-of-eden-1988",
+  "a": "silent-hill-2-2001",
+  "b": "spirit-of-eden-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v3",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both lean on restraint, silence and claustrophobic dark, but one is dread built on guilt and the other devotional hush, so the overlap is generic atmosphere that many quiet, dark works share.",
+    "evidence_a": "Fog, static and muffled quiet hiding threats until close",
+    "evidence_b": "Silence used as an instrument, held-breath stillness in a blacked-out studio",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Hush and claustrophobia serve opposite emotional ends (horror versus reverence), so the shared mood is only superficial.",
+    "spoiler": false
+  }
+}

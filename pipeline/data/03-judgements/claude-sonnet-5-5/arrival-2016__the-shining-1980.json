@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__the-shining-1980",
+  "a": "arrival-2016",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both touch on choice under determinism, but Arrival embraces a foreseen life while The Shining asks whether a place imposes violence, so the shared question is too loose and would fit many fate-themed works.",
+    "evidence_a": "The protagonist choosing a foreseen life",
+    "evidence_b": "Jack bound to the hotel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Foreknowledge and embraced loss in one work has little in common with a haunted place pulling out a man's rage in the other.",
+    "spoiler": false
+  }
+}

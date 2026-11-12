@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__solaris-1961",
+  "a": "myst-1993",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open with a newcomer piecing together what happened from traces, but that is a common setup, and Myst's trust-the-prisoners dilemma has no real counterpart in Solaris's unknowable ocean.",
+    "evidence_a": "The stranger on the island piecing together journal pages",
+    "evidence_b": "Kelvin arriving at the disordered hovering station",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Arriving somewhere abandoned and reconstructing events from clues is true of many mystery and horror works, so it fails the swap test.",
+    "spoiler": false
+  }
+}

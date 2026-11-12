@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__we-have-always-lived-in-the-castle-1962",
+  "a": "blackstar-2016",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a voice that withholds a confession, but Blackstar's withholding is about staged mortality and persona, while the castle's is a murder mystery, so the overlap is loose and the link would lean on the book's late reveal.",
+    "evidence_a": "Refrain \"I can't give everything away\"",
+    "evidence_b": "Merricat's withheld account of the poisoning",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Withholding information is a common narrative device, and the two works use it for unrelated purposes.",
+    "spoiler": false
+  }
+}

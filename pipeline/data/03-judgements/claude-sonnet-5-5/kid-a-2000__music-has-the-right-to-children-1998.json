@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__music-has-the-right-to-children-1998",
+  "a": "kid-a-2000",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Voices become raw material that never resolves into a message. Kid A cuts phrases up at random and vocodes them, while Music Has the Right to Children loops a child's voice and public-television snippets into half conversations.",
+    "evidence_a": "Kid A's vocoded, cut-up phrases",
+    "evidence_b": "Looped child's voice and public-television fragments",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many electronic albums of the era treat voice samples as texture, and the two differ sharply in mood, cold and alienating against warm and nostalgic.",
+    "spoiler": false
+  }
+}

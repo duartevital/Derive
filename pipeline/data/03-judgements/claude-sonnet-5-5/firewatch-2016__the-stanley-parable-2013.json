@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-stanley-parable-2013",
+  "a": "firewatch-2016",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do choices still matter if they cannot change the outcome? Henry picks what to say to Delilah over the radio, which shapes only their tone. Stanley can defy the narrator at every door, yet each path was written.",
+    "evidence_a": "Henry's radio conversations with Delilah, where choices colour the relationship but not the outcome",
+    "evidence_b": "Stanley defying the narrator at the pair of open doors, with every branch pre-written",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Firewatch frames its fixed outcome as emotional and moral, while The Stanley Parable treats it as a comic, meta joke about game design, so the tones of the question differ.",
+    "spoiler": false
+  }
+}

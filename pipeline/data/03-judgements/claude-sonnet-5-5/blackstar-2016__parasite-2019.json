@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__parasite-2019",
+  "a": "blackstar-2016",
+  "b": "parasite-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a dark, uneasy tone and open-ended endings, which fits many works, and the concrete elements (Blackstar's staged death, Parasite's class architecture) share no specific idea.",
+    "evidence_a": "The large black star and the withheld final confession",
+    "evidence_b": "The hidden bunker under the Park house",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link would rest on generic darkness and ambiguity, which fails the swap test.",
+    "spoiler": false
+  }
+}

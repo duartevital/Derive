@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__portal-2007",
+  "a": "blade-runner-1982",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The nearest link is empathy toward the nonhuman, but Blade Runner's Voight-Kampff test measures personhood while Portal's companion cube is a design trick, and the rest is only shared corporate-made minds.",
+    "evidence_a": "Voight-Kampff empathy interview about animals",
+    "evidence_b": "Weighted companion cube and the incinerator",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The cube is a gameplay device and not a test of the player's humanity, so the parallel with the empathy test is forced.",
+    "spoiler": false
+  }
+}

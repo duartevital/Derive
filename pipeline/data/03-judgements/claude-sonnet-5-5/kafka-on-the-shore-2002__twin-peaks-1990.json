@@ -1,0 +1,24 @@
+{
+  "pair": "kafka-on-the-shore-2002__twin-peaks-1990",
+  "a": "kafka-on-the-shore-2002",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Violence done while not fully oneself leaves blame unsettled: a boy wakes covered in blood with no memory of the hours, while a father possessed by an outside evil kills his daughter and asks forgiveness only as he dies.",
+    "evidence_a": "boy wakes with blood on him and no memory; dream rape leaves responsibility blurred",
+    "evidence_b": "Leland, inhabited by Bob, kills Laura and begs forgiveness at death",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Possession and dream-guilt is a common trope, and Twin Peaks largely resolves Leland's guilt as possession rather than keeping it open as Kafka on the Shore does."
+  }
+}

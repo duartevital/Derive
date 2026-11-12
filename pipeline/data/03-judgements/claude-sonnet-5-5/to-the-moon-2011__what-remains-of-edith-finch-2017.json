@@ -1,0 +1,25 @@
+{
+  "pair": "to-the-moon-2011__what-remains-of-edith-finch-2017",
+  "a": "to-the-moon-2011",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a kinder, invented version of a life honor the person or falsify them? Eva and Neil rewrite dying Johnny's past to grant his wish. Edith's relatives' last moments reach her retold as a comic or a daydream.",
+    "evidence_a": "Eva and Neil implanting a happier false past in dying Johnny",
+    "evidence_b": "Edith Finch's relatives' deaths retold as a comic or imagined fantasy",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "In To the Moon the falsification is a deliberate medical service, while in Edith Finch the imagined versions are mostly the dead's or survivors' own storytelling, so the two questions are only near neighbors.",
+    "spoiler": false
+  }
+}

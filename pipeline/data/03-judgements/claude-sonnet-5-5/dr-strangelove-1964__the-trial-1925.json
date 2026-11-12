@@ -1,0 +1,24 @@
+{
+  "pair": "dr-strangelove-1964__the-trial-1925",
+  "a": "dr-strangelove-1964",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan comedy with dread inside an impersonal system, but that is generic satire of bureaucracy, and the mechanisms differ: an automated doomsday device that was announced too late, versus a court whose charge and rules are never stated.",
+    "evidence_a": "Deadpan briefing-room farce around a doomsday machine nobody was told about",
+    "evidence_b": "Flat, absurd comedy of officials flogging the arresting men in a storage room",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The \"Kafkaesque absurd system\" link would fit many satirical works, and here the systems are opposed: one is over-specified and automatic, the other opaque and unstated."
+  }
+}

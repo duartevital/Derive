@@ -1,0 +1,25 @@
+{
+  "pair": "the-metamorphosis-1915__the-wicker-man-1973",
+  "a": "the-metamorphosis-1915",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best link, a person's virtue making him disposable to a group that profits, rests on the Wicker Man's late reveal and fits Gregor's duty only loosely, so it is too strained.",
+    "evidence_a": "Gregor's dutiful self-sacrifice",
+    "evidence_b": "Sergeant Howie's devout chastity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gregor is discarded for lost usefulness, while Howie is chosen for his faith, so the two mechanisms differ and the link depends on the twist.",
+    "spoiler": false
+  }
+}

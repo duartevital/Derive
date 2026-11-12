@@ -1,0 +1,24 @@
+{
+  "pair": "inscryption-2021__the-haunting-of-hill-house-1959",
+  "a": "inscryption-2021",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in an enclosed haunted setting, but that is genre-level, and their mechanisms differ: Inscryption uses game-rule takeovers and meta-frame contamination, while Hill House uses withheld horror and a psyche-versus-spirit ambiguity.",
+    "evidence_a": "Dim cabin room with a shadowy host who captures losers as cards",
+    "evidence_b": "Four people sealed in a mansion, with unseen terrors such as a hand held in the dark",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pairing of two horror works with an isolated setting and creeping dread would produce the same line, so it fails the swap test."
+  }
+}

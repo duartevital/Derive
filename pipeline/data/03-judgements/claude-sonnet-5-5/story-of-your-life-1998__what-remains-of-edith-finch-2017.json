@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__what-remains-of-edith-finch-2017",
+  "a": "story-of-your-life-1998",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Louise, the linguist, addresses a daughter who does not yet exist and accepts the grief she already foresees. Edith's journal to her unborn child likewise turns a family's sorrow into a tender inheritance handed forward.",
+    "evidence_a": "Louise addressing her daughter before conception",
+    "evidence_b": "Edith's journal addressed to her unborn child",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The foresight in Chiang's story is literal and tied to alien language, while Edith's awareness of risk is only a fear of a possible curse, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

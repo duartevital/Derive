@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__nineteen-eighty-four-1949",
+  "a": "blackstar-2016",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dark and cryptic, but Blackstar's authored death and shifting personas have no real counterpart in the Party's surveillance and editable past, so the link rests on general bleakness.",
+    "evidence_a": "The large black star and the refrain \"I can't give everything away\"",
+    "evidence_b": "Winston's diary and the telescreen that watches back",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared dread and a withheld meaning are generic to dark works, and the themes (self-staged death versus state control of truth) point in opposite directions.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__silent-hill-2-2001",
+  "a": "memento-2000",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Leonard, who cannot form new memories, hunts his wife's killer by notes and tattoos. James follows a letter from his dead wife into Silent Hill. Their quests are shelters their minds built against a guilty truth.",
+    "evidence_a": "Leonard's notes, tattoos and photographs driving his hunt for his wife's killer",
+    "evidence_b": "James following the letter from his dead wife into Silent Hill",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The link rests on a late reveal in both works, and the quests differ in kind, since one is a deliberate self-made loop and the other a fog-bound psychological nightmare.",
+    "spoiler": true
+  }
+}

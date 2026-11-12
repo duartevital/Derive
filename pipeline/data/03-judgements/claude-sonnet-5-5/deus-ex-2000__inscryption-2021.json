@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__inscryption-2021",
+  "a": "deus-ex-2000",
+  "b": "inscryption-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is a late-game choice about who rules, which rests on endings, while the early experience differs: open-ended conspiracy investigation versus a captive card duel under a host.",
+    "evidence_a": "The three-way ending choice about who rules the world",
+    "evidence_b": "The Scrybes' rivalry and the deletion of a dangerous creation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both tie power and control to a final choice, but the framing is generic and depends on late reveals, so it would hold for many games.",
+    "spoiler": false
+  }
+}

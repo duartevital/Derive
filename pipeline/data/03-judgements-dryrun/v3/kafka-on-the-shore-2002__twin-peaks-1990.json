@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__twin-peaks-1990",
+  "a": "kafka-on-the-shore-2002",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v3",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for harm done when the person wasn't fully themselves? A runaway boy finds blood on his body with no memory of how; a small town's evil is something that can move into a trusted person.",
+    "evidence_a": "boy with blood on his body and missing hours, responsibility for acts in dream or trance",
+    "evidence_b": "malevolent entity inhabiting a trusted family friend and father",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The mechanisms differ: one is dream and trance ambiguity, the other literal possession by an external entity, so the shared question is looser than it sounds.",
+    "spoiler": true
+  }
+}

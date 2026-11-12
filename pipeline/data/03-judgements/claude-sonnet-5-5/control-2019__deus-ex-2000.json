@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__deus-ex-2000",
+  "a": "control-2019",
+  "b": "deus-ex-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Agents of a containment body find the body tangled in the crisis it polices. Jesse Faden runs the Federal Bureau of Control as its experiments surface. JC Denton works for UNATCO as it turns on him.",
+    "evidence_a": "Jesse Faden, head of the Federal Bureau of Control, whose experiments let the invader in",
+    "evidence_b": "JC Denton, UNATCO agent whose employers engineered the plague",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The shared idea of a corrupt institution causing the crisis is a common conspiracy trope, and the two works differ sharply in tone and in how that betrayal is delivered.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-stanley-parable-2013__the-wicker-man-1973",
+  "a": "the-stanley-parable-2013",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is resisting whoever steers you freedom, or part of their plan? Stanley defies the Narrator's instructions and still lands in his script. Sergeant Howie's sharp missing-girl investigation on Summerisle goes where the islanders intend.",
+    "evidence_a": "Stanley, employee 427, defying the Narrator at the pair of doors",
+    "evidence_b": "Sergeant Howie's missing-person investigation on Summerisle",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Wicker Man's hero never defies a voice, he is manipulated unknowingly, so the link flattens a comic game about disobedience into a general idea of being managed.",
+    "spoiler": true
+  }
+}

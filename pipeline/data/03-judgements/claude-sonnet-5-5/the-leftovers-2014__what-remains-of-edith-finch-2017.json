@@ -1,0 +1,25 @@
+{
+  "pair": "the-leftovers-2014__what-remains-of-edith-finch-2017",
+  "a": "the-leftovers-2014",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Must a loss have a reason, or do survivors invent one? The Leftovers' mourners and cults build meanings around the vanishing of 2% of humanity. The Finch matriarch reads her family's accidental deaths as a curse.",
+    "evidence_a": "Cults and mourners inventing meaning after the 2% vanishing",
+    "evidence_b": "The matriarch reading the Finch family's deaths as a curse",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many grief stories show survivors inventing explanations, and the Finch curse is a family superstition, not a mass unexplained event.",
+    "spoiler": false
+  }
+}

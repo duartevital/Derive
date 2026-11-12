@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__yume-nikki-2004",
+  "a": "firewatch-2016",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lone wanderer in a retreat space, but Henry's chosen flight from his wife's illness and Madotsuki's confinement to her apartment are different situations, and one explains its mystery while the other explains nothing.",
+    "evidence_a": "Henry in the watchtower, fleeing his wife's dementia",
+    "evidence_b": "Madotsuki's dream hub of doors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Solitary exploration games with a retreat premise are common, so the link is mostly shared category and mood.",
+    "spoiler": false
+  }
+}

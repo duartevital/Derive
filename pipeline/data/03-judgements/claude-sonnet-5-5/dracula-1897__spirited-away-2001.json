@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__spirited-away-2001",
+  "a": "dracula-1897",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Dracula's contagion of blood and Spirited Away's name theft or greed-transformation both involve losing the self, but this is a loose thematic echo with different handling and no shared structure or feel.",
+    "evidence_a": "Vampirism spreading through Lucy and Renfield",
+    "evidence_b": "Yubaba taking Chihiro's name",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Loss of selfhood under a predatory power is too generic, and Dracula frames it as invasion while Spirited Away frames it as consumerism and a coming-of-age task.",
+    "spoiler": false
+  }
+}

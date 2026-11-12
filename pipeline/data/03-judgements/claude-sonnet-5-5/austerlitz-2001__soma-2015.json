@@ -1,0 +1,25 @@
+{
+  "pair": "austerlitz-2001__soma-2015",
+  "a": "austerlitz-2001",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Austerlitz is about a refugee child's erased heritage and SOMA is about whether a brain copy is the same person, so the shared \"survival costs the self\" idea stays at a general level.",
+    "evidence_a": "Austerlitz, renamed and raised in a Welsh foster home",
+    "evidence_b": "The sealed black box holding preserved minds",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Lost heritage after rescue and lost continuity after copying are different problems, and the moods differ too (elegiac numbness against tense, helpless dread).",
+    "spoiler": false
+  }
+}

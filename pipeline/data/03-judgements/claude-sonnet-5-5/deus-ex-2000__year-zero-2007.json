@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__year-zero-2007",
+  "a": "deus-ex-2000",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.719,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared paranoid dread of a near-future state turning on its people fits most dystopian works, and the two handle it in unrelated ways (a playable conspiracy versus a noise-collage chorus).",
+    "evidence_a": "Creeping paranoia as the agent finds his employers engineered the plague",
+    "evidence_b": "Paranoid dread under the Bureau of Morality",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any dystopian conspiracy story would fit this link equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

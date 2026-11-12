@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-babadook-2014",
+  "a": "firewatch-2016",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve grief driving avoidance, but Henry's flight to the watchtower and Amelia's buried loss are handled in opposite ways, and a grief-as-menace link would also fit many other grief stories.",
+    "evidence_a": "Henry fleeing to the watchtower",
+    "evidence_b": "Amelia burying the pop-up book",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared grief-avoidance idea is generic, and the two works treat it with different tones, structures and kinds of menace.",
+    "spoiler": false
+  }
+}

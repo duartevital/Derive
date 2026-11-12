@@ -1,0 +1,24 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-legend-of-zelda-links-awakening-1993",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a dreamlike other world with deadpan whimsy, but the book's dream realm is about guilt, fate and forgiveness, while the game's is about erasing a dreamed community, so the overlap stays at generic surreal-dream tone.",
+    "evidence_a": "Talking cats and raining fish inside dreamlike dread",
+    "evidence_b": "Odd cameos and a telephone-only old man in a dreamed island",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any surreal dream-world work with a humorous tone would fit this line equally well, and the central ideas (inherited fate vs. waking the dreamer) don't match."
+  }
+}

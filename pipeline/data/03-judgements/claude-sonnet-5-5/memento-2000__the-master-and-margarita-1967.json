@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__the-master-and-margarita-1967",
+  "a": "memento-2000",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both interleave two strands and involve a burned record, but Memento's strands are one story told in reverse and forward, while the novel's are separate eras, and the burning means opposite things, so the link is only superficial.",
+    "evidence_a": "Interleaved monochrome forward strand and colour backward strand",
+    "evidence_b": "Ancient-city manuscript interleaved with the modern Moscow story",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Two alternating strands and a burned document are common devices and serve unrelated purposes here.",
+    "spoiler": false
+  }
+}

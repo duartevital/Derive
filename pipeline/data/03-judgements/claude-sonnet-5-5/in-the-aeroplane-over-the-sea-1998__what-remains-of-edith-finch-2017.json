@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__what-remains-of-edith-finch-2017",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Grief wears a playful costume. Circus brass sits beside funeral slowness in Aeroplane's dream of saving Anne Frank. Edith Finch turns each family death into an inventive, whimsical episode, such as a comic or a fantasy.",
+    "evidence_a": "Funeral-march slowness with circus brass, dream of saving Anne Frank",
+    "evidence_b": "Edith Finch's whimsical, inventive episodes about each family death",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Mourning mixed with whimsy is a common tonal move, and the two works handle it differently, one through noisy distortion and the other through quiet, hushed narration.",
+    "spoiler": false
+  }
+}

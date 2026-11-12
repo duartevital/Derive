@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__vertigo-1958",
+  "a": "neuromancer-1984",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a constructed substitute replace someone you lost? Case is tempted to stay with the simulated Linda on the gray beach. Scottie reshapes a woman's clothes and hair to match the lover he mourns.",
+    "evidence_a": "Case and the simulated Linda on the gray beach",
+    "evidence_b": "Scottie remaking a woman through clothes and hair dye",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Case is offered a simulation and refuses it, while Scottie actively builds one, so the two stances toward the substitute differ more than they match.",
+    "spoiler": true
+  }
+}

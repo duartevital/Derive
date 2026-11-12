@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2007__the-truman-show-1998",
+  "a": "portal-2007",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "GLaDOS's chirpy voice guides a silent subject through spotless test chambers, while rusted backstage areas scrawled with graffiti show the truth. Truman's tidy island town is a studio of hidden cameras, kept cheerful by actors.",
+    "evidence_a": "GLaDOS and the graffiti-covered backstage areas behind the clean test chambers",
+    "evidence_b": "Truman's picket-fence island town that is really a studio with hidden cameras",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many stories about staged or controlled environments share a polished front hiding a decayed backstage, so the link leans on a common trope.",
+    "spoiler": false
+  }
+}

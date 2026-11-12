@@ -1,0 +1,24 @@
+{
+  "pair": "annihilation-2014__the-haunting-of-hill-house-1959",
+  "a": "annihilation-2014",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A loner is drawn deeper into a place that is unmaking her and refuses to be sent back: the biologist stays in the zone, Eleanor won't leave Hill House.",
+    "evidence_a": "Changed biologist refuses to return and follows her husband deeper into the zone",
+    "evidence_b": "Eleanor would rather die than be sent away from the house, ending by driving into a tree",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Eleanor's pull is a need for belonging that ends in suicide, while the biologist's is detached curiosity and a pursuit of her husband, so the shared pattern is looser than it sounds."
+  }
+}

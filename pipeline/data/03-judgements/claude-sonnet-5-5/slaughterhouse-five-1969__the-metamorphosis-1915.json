@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__the-metamorphosis-1915",
+  "a": "slaughterhouse-five-1969",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Horror is reported in a flat, practical voice, so comedy and unease arrive together. The refrain \"So it goes\" shrugs at every death. Gregor Samsa, turned into an insect, worries about missing his train.",
+    "evidence_a": "The \"So it goes\" refrain that accompanies deaths",
+    "evidence_b": "Gregor Samsa fretting about his train while transformed into an insect",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Deadpan treatment of horror is a common modernist and absurdist trait, so the pairing is fairly obvious and the tones differ, since one is gallows humor and the other is claustrophobic dread.",
+    "spoiler": false
+  }
+}

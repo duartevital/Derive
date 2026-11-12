@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__year-zero-2007",
+  "a": "nineteen-eighty-four-1949",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is surveillance dread and grey coldness in a dystopian state, which fits most dystopias, and the Bureau of Morality has no specific counterpart to the telescreen or memory hole beyond genre.",
+    "evidence_a": "Telescreen that watches back",
+    "evidence_b": "Bureau of Morality",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "It is an obvious dystopia pairing, and the shared mood is generic dread rather than a specific idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__white-noise-1985",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a deadpan comic surface over unease, but Bartleby's refusal and isolation and Jack Gladney's death-fear and media saturation are different concerns, so the link is only a shared tone.",
+    "evidence_a": "The refrain 'I would prefer not to'",
+    "evidence_b": "Calm, witty exchanges about the airborne toxic event",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan dread is a common register in satire, and the two works use it for unrelated ends.",
+    "spoiler": false
+  }
+}

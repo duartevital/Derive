@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__twin-peaks-1990",
+  "a": "blackstar-2016",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a mystery owe anyone an answer? Blackstar's cut-up imagery and its refrain \"I can't give everything away\" invite decoding. Twin Peaks' Laura Palmer case runs on red-curtained room riddles that matter more than solving it.",
+    "evidence_a": "The refrain \"I can't give everything away\" and the fragmented cut-up piece",
+    "evidence_b": "The red-curtained room riddles around the Laura Palmer murder hunt",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many cryptic works withhold meaning, and Twin Peaks does eventually reveal its killer, so the shared stance on unsolved mystery is looser than the line suggests.",
+    "spoiler": false
+  }
+}

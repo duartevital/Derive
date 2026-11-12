@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__frankenstein-1818",
+  "a": "bloodborne-2015",
+  "b": "frankenstein-1818",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tie forbidden knowledge to monster-making, but that is a broad genre pattern, and the works diverge in focus: Bloodborne is about a contaminating cure and cosmic dread, Frankenstein about a maker's abandonment and a sympathetic outcast.",
+    "evidence_a": "Blood transfusion medicine that breeds beasts",
+    "evidence_b": "Victor's abandoned creature",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any gothic horror about hubristic science would fit this link equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

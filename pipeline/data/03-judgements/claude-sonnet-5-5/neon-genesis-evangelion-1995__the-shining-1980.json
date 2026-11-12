@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-shining-1980",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have claustrophobic dread and a damaged father, but Shinji is used by his father as a tool while Jack is pulled toward violence by a hotel, so the shared idea stays at the level of general mood and family trauma.",
+    "evidence_a": "Shinji trapped inside the Eva and his father's orders",
+    "evidence_b": "The Overlook Hotel's vast corridors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The claustrophobia comes from different sources (psyche and machine versus architecture), so the link is only a shared label.",
+    "spoiler": false
+  }
+}

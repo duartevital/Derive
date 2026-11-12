@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__rebecca-1938",
+  "a": "life-is-strange-2015",
+  "b": "rebecca-1938",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have coastal settings and a dread under a gentle surface, but this is shared genre and setting, and the concrete elements (rewind power and storm, dead first wife and Manderley) connect to no shared idea.",
+    "evidence_a": "The premonition of a storm over the lighthouse",
+    "evidence_b": "The opening dream of returning to Manderley",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread in a coastal setting is common to many Gothic and mystery works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

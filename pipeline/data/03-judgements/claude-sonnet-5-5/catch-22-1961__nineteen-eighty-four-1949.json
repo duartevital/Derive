@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__nineteen-eighty-four-1949",
+  "a": "catch-22-1961",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Yossarian is trapped by Catch-22, a rule officers quote but never produce, which turns his plea to escape into proof he must stay. Winston's Party does the same with slogans and Ministry names that mean their opposites.",
+    "evidence_a": "Catch-22, the rule quoted but never produced, where asking to escape proves you must stay",
+    "evidence_b": "Party slogans and ministries with inverted names (Ministry of Love)",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are canonical bureaucratic-absurdity pairings, and Catch-22 is farce driven by profit and incompetence while Nineteen Eighty-Four is deliberate, purposeful control.",
+    "spoiler": false
+  }
+}

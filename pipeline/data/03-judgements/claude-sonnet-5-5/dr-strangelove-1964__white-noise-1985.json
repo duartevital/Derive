@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__white-noise-1985",
+  "a": "dr-strangelove-1964",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Strangelove's war room reduces ten to twenty million deaths to a binder figure. White Noise has an agency treat a real toxic cloud as a rehearsal model. Procedure calmly replaces the catastrophe.",
+    "evidence_a": "The war room's casualty estimates of ten to twenty million kept as a figure in a binder",
+    "evidence_b": "The agency treating the airborne toxic cloud as a rehearsal model",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two operate at different scales and for different reasons, since Strangelove satirizes military strategy while White Noise targets media and consumer simulation, so the match is loose.",
+    "spoiler": false
+  }
+}

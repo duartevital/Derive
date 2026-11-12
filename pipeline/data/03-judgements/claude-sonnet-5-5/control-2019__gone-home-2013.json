@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__gone-home-2013",
+  "a": "control-2019",
+  "b": "gone-home-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece backstory together from found documents while exploring one building, but that is a common game structure and the tones, themes and stakes of the two differ completely.",
+    "evidence_a": "The Oldest House with its found documents and recordings",
+    "evidence_b": "The Oregon house with its journal entries and notes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Environmental storytelling in a single building is shared by many exploration games, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

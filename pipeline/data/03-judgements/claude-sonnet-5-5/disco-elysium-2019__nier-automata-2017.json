@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__nier-automata-2017",
+  "a": "disco-elysium-2019",
+  "b": "nier-automata-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a tentative, earned hope and guilt over a past self or lineage, but these are broad traits shared by many bleak games, and the concrete setups (amnesiac detective versus android soldiers) do not meet on one specific idea.",
+    "evidence_a": "The amnesiac detective held to account for his past",
+    "evidence_b": "Androids made to feel guilt for their model series",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Amnesiac guilt and inherited guilt are different ideas, and the link would fit many melancholy games with a qualified hopeful ending.",
+    "spoiler": false
+  }
+}

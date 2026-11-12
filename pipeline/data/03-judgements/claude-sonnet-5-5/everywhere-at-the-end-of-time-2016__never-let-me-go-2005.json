@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__never-let-me-go-2005",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Kathy's chatty recollections of school quarrels and a lost cassette tape cushion a terrible fact with tenderness. The Caretaker's cosy ballroom loops do the same, until the familiar warmth turns uneasy.",
+    "evidence_a": "The Caretaker's cosy ballroom dance-band loops that curdle",
+    "evidence_b": "Kathy's gentle recollections and the lost cassette tape",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "In the book the nostalgia stays gentle and evasive, while the album actively corrupts it into horror, so the moods only partly match.",
+    "spoiler": false
+  }
+}

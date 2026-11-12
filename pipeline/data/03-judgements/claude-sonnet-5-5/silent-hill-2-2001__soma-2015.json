@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__soma-2015",
+  "a": "silent-hill-2-2001",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The mercy-killing link only exists through Silent Hill 2's late reveal, and the other overlaps (lonely descent, protagonist's hidden truth, fog or deep-sea dread) are too generic to earn a line.",
+    "evidence_a": "The videotape of a hidden act",
+    "evidence_b": "The final human woman and the abandoned body",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Mercy killing appears in both, but one side is a twist and the other a late choice, so the link would spoil more than it reveals.",
+    "spoiler": false
+  }
+}

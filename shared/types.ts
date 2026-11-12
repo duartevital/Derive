@@ -43,6 +43,7 @@ export interface Edge {
   provenance: Provenance;
   source_ref: string; // Wikidata statement, URL, or model + prompt version
   reviewed: boolean;
+  spoiler?: boolean; // judged edges: the link rests on an ending, twist or late reveal (D13)
 }
 
 export interface Graph {

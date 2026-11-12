@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__yes-minister-1980",
+  "a": "nineteen-eighty-four-1949",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.692,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Sir Humphrey buries each issue in long, circular jargon until nobody can object. The Ministry of Truth and Newspeak do a similar job with inverted names and a shrinking vocabulary. Words are the tool that hides where power sits.",
+    "evidence_a": "Newspeak and the inverted ministry names such as the Ministry of Truth",
+    "evidence_b": "Sir Humphrey's circular, jargon-laden speeches",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Newspeak limits thought by shrinking language while Humphrey's verbosity expands it to confuse, so the two mechanisms differ and the link is loose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__neuromancer-1984",
+  "a": "disco-elysium-2019",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a self-destructive, grieving protagonist in a decayed setting, but that is a noir archetype, and the telling differs: Disco Elysium is slow inner argument while Neuromancer is a breathless heist.",
+    "evidence_a": "Harry's drink-ruined, lovelorn collapse",
+    "evidence_b": "Case's drug-dependent, grief-haunted burnout",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared ruined-loner-with-a-lost-love setup fits countless noir and cyberpunk works, so it fails the swap test.",
+    "spoiler": false
+  }
+}

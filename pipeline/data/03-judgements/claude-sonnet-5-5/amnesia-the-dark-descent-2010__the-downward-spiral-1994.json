@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__the-downward-spiral-1994",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is unmaking yourself a way of staying in control? Daniel drinks a potion to erase the memory of his crimes. The Downward Spiral's protagonist sheds his career and his faith one by one, steering his own ruin.",
+    "evidence_a": "Daniel's amnesia potion and the note he wrote to himself",
+    "evidence_b": "The Downward Spiral protagonist shedding career, religion and relationships",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Erasing a memory and stripping away beliefs are different acts, so the link leans on a loose reading of self-subtraction as control.",
+    "spoiler": false
+  }
+}

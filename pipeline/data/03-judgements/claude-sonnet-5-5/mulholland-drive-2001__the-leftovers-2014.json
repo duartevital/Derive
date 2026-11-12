@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-leftovers-2014",
+  "a": "mulholland-drive-2001",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold answers on purpose, but that is true of many open-ended mysteries, and the stronger link (comforting fantasy versus honest despair) depends on Mulholland Drive's late reveal that the fantasy is constructed.",
+    "evidence_a": "The blue box and the unsolved mystery",
+    "evidence_b": "The unexplained disappearance of 2% of humanity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any ambiguous mystery such as Twin Peaks or Lost would fit this line equally well.",
+    "spoiler": false
+  }
+}

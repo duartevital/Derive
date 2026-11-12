@@ -1,0 +1,24 @@
+{
+  "pair": "catch-22-1961__deus-ex-2000",
+  "a": "catch-22-1961",
+  "b": "deus-ex-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both have a protagonist whose own institution becomes the threat, but that betrayal-by-employer arc is common to war and conspiracy fiction, and the tone (deadpan farce vs. paranoid thriller) and mechanisms (circular rule vs. engineered plague) differ.",
+    "evidence_a": "Yossarian defines the enemy as anyone who will get him killed; raised mission quota",
+    "evidence_b": "Agent marked for death by his own counter-terror agency, with a kill switch inside him",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared \"own side is the enemy\" idea fits countless war, spy and conspiracy stories, so it would pass for many swapped-in works."
+  }
+}

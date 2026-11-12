@@ -1,0 +1,24 @@
+{
+  "pair": "memento-2000__the-haunting-of-hill-house-1959",
+  "a": "memento-2000",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "The menace may come from the protagonist's own unacknowledged guilt. Leonard moves his part in his wife's death onto Sammy and an endless manhunt, while Eleanor's buried resentment of her mother seems to feed the house's attention to her.",
+    "evidence_a": "Leonard's guilt over his wife's death displaced onto Sammy and the hunt for a culprit",
+    "evidence_b": "Eleanor's resentment of her invalid mother apparently feeding the disturbances aimed at her",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many psychological thrillers hide a repressed-guilt core, and Hill House never confirms the guilt-as-cause reading, while Memento does confirm it."
+  }
+}

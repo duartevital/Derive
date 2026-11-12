@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__hiroshima-mon-amour-1959",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "hiroshima-mon-amour-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is forgetting someone you loved a mercy or a loss? Joel pays a clinic to erase Clementine and the pain. The woman in Hiroshima is anguished that her first love is fading from memory.",
+    "evidence_a": "Joel paying the clinic to erase Clementine",
+    "evidence_b": "The French woman in Hiroshima anguished that her first love is fading",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Hiroshima mon amour frames forgetting against collective atrocity and witnessing, which the other work never touches, so the shared question is narrower than either film.",
+    "spoiler": false
+  }
+}

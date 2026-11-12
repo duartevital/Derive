@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__mulholland-drive-2001",
+  "a": "memento-2000",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Leonard, who cannot form new memories, trusts a story that shields him from his own part in a loss. Betty's idealized double and amnesiac companion do the same job. Clues of the truth keep leaking through.",
+    "evidence_a": "Leonard's trusted memory of another amnesiac, a disguised confession",
+    "evidence_b": "Betty's innocent double and the amnesiac Rita, built to soothe a conscience",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are famous puzzle films from 2000 and 2001, so the pairing is obvious, and the guilt link only shows through late reveals.",
+    "spoiler": true
+  }
+}

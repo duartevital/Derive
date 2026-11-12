@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__lemonade-2016",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "lemonade-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.728,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's passive refusal and unexplained inner life have no real counterpart in Lemonade's confessional, communal, ritual grief, so only loose overlaps like elegiac tone and withheld meaning remain.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Lemonade's eleven stages of grief",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The works share only a generic elegiac register and a withheld reveal, which many works have.",
+    "spoiler": false
+  }
+}

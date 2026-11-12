@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__silent-hill-2-2001",
+  "a": "myst-1993",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send a lone stranger through an empty place with static-laden messages, but Myst's calm, danger-free puzzle trust dilemma and Silent Hill 2's guilt-driven psychological horror share only setting and surface devices.",
+    "evidence_a": "Static-filled pleas from the imprisoned brothers",
+    "evidence_b": "The radio static and the letter from the dead wife",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The moods and central ideas diverge, so the shared deserted-place and static elements are only surface similarity.",
+    "spoiler": false
+  }
+}

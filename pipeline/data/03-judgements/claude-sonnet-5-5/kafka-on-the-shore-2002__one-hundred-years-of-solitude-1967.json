@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__one-hundred-years-of-solitude-1967",
+  "a": "kafka-on-the-shore-2002",
+  "b": "one-hundred-years-of-solitude-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a fate pronounced over you be outrun? Kafka Tamura flees his father's prophecy of patricide and incest. The Buendías of Macondo live under the omen of a child born with a pig's tail.",
+    "evidence_a": "Kafka Tamura fleeing his father's curse of patricide and incest",
+    "evidence_b": "The Buendía family's founding omen of a child with a pig's tail",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Both simply echo the Oedipus myth, so the link may reflect a shared archetype more than a real kinship between these two books.",
+    "spoiler": false
+  }
+}

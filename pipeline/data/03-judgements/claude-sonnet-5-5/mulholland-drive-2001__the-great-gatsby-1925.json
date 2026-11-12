@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-great-gatsby-1925",
+  "a": "mulholland-drive-2001",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Glamour that rots around a dreamer is a common shape, and the profiles tie Gatsby's inherited-class barrier and Mulholland's hidden casting hierarchy only loosely, while the stronger idea of a constructed ideal beloved depends on a late reveal.",
+    "evidence_a": "Betty's glamorous Hollywood dream",
+    "evidence_b": "Gatsby's lavish parties",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story of a dreamer ruined by a glamorous world, from Sunset Boulevard to The Great Gatsby, fits this line equally well.",
+    "spoiler": false
+  }
+}

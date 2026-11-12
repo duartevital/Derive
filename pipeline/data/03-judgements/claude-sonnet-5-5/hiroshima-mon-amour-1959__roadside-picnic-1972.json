@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__roadside-picnic-1972",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.719,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve catastrophe and the limits of understanding it, but the link stays abstract, since Hiroshima's \"you saw nothing\" is about witnessing grief while Roadside Picnic's zones are about incomprehensible alien leavings.",
+    "evidence_a": "The man's refrain that she has seen nothing",
+    "evidence_b": "Institutions studying the zones without understanding them",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of failing to comprehend a catastrophe fits many works and the two handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

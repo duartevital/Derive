@@ -1,11 +1,15 @@
 // Step 5b (plan: "Step 5: Pair judge"): one model call per pair, given the two facet profiles and the
-// documented links. Reads 02-pairs.json and 01-profiles/, writes 03-judgements/<model>/<pair id>.json.
+// documented links. Reads 02-pairs.json (Milestone 0) or, with --candidates, 02-candidates.json
+// (Milestone 2 step 13), plus 01-profiles/; writes 03-judgements/<model>/<pair id>.json.
 // Prints each verdict, then the acceptance rate by dimension.
 //
-//   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 --limit 150             first 150 pairs (a phase)
-//   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 soma-2015__stalker-1979  selected pairs
-// Each run stops at MAX_RUN_CALLS; run again to continue. Pairs that already have a judgement file are
-// skipped (--force judges them again); --dry prints the calls and expected tokens without calling.
+//   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 --candidates --limit 150  next 150 unjudged candidates
+//   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 soma-2015__stalker-1979    selected pairs
+//   add --out 03-judgements-dryrun/v3 to try a new prompt version without touching the real judgements
+//   add --shard 1/2 in one window and --shard 2/2 in another to run two batches in parallel
+// Pairs that already have a judgement file are skipped (--force judges them again); --limit counts only
+// pairs still to judge, so repeating a command continues where the last run stopped. Each run also stops
+// at MAX_RUN_CALLS. --dry prints the calls and expected tokens without calling.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -14,13 +18,19 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { callLLM, type Effort, type Model } from "./lib/llm.ts";
 import { notDone, PER_CALL, quote } from "./lib/skip.ts";
+import type { Candidate } from "./candidates.ts";
 import type { Pair } from "./pairs.ts";
 import { mediumWordsIn } from "./profile.ts";
 
 const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(PIPELINE_DIR, "data");
 // v1: 10-pair dry run. v2: explanation at most 2 sentences and 40 words.
-export const PROMPT_VERSION = "judge.v2";
+// v3 (Milestone 2, D13): no spoilers, character traits as concrete elements, question edges open with the
+// question, and a `spoiler` field for links that only work through a twist.
+// v4 (D14): name the anchor in each work (character and trait, place, object), plain style without the
+// habits of machine-written prose, up to 3 sentences. v5: aim for about 30 words; a character turning
+// against the others counts as a spoiler.
+export const PROMPT_VERSION = "judge.v5";
 const EFFORT: Effort = "medium";
 
 export const Judgement = z.object({
@@ -32,6 +42,7 @@ export const Judgement = z.object({
   specificity: z.number().int().min(1).max(5),
   surprise: z.number().int().min(1).max(5),
   critic_objection: z.string().nullable(),
+  spoiler: z.boolean(),
 });
 export type Judgement = z.infer<typeof Judgement>;
 
@@ -56,22 +67,54 @@ export function wordCount(text: string): number {
   return text.split(/\s+/).filter(Boolean).length;
 }
 
+// D14: habits of machine-written prose the prompts forbid but cannot always prevent. Flagged, not fixed.
+const STYLE_ISSUES: [string, RegExp][] = [
+  ["semicolon", /;/],
+  ["dash", /[\u2014\u2013]|\s-\s/],
+  [", and", /, and\b/],
+  ["opens with Both/Each", /^(Both|Each)\b/],
+  // "One follows a note, the other a letter", but not "the other innies" or "each blaming the other".
+  ["one … the other", /\bone\b[^.?!]*\bthe other\b|\bthe former\b|\bthe latter\b/i],
+];
+
+export function styleIssuesIn(text: string): string[] {
+  return STYLE_ISSUES.filter(([, re]) => re.test(text)).map(([name]) => name);
+}
+
+export function sentenceCount(text: string): number {
+  // A stop after a title or an initial ("Mr. Chow", "Josef K. is") does not end a sentence.
+  return (text.replace(/\b(Mr|Mrs|Ms|Dr|St|Sgt|Jr|Sr|vs|[A-Z])\./g, "$1").match(/[.?!](?=\s|$)/g) ?? []).length;
+}
+
+export function explanationFlags(text: string): string[] {
+  const medium = mediumWordsIn(text);
+  return [wordCount(text) > 40 ? "OVER-40-WORDS" : "", sentenceCount(text) > 3 ? "OVER-3-SENTENCES" : "", medium.length ? `medium words: ${medium.join(",")}` : "", ...styleIssuesIn(text).map((s) => `style: ${s}`)].filter(Boolean);
+}
+
 async function main() {
-  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" }, force: { type: "boolean", default: false }, dry: { type: "boolean", default: false } } });
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" }, candidates: { type: "boolean", default: false }, out: { type: "string" }, shard: { type: "string" }, force: { type: "boolean", default: false }, dry: { type: "boolean", default: false } } });
   const model = values.model as Model | undefined;
   if (!model) throw new Error("Pass --model (claude-haiku-5-5 or claude-sonnet-5-5)");
-  const all: Pair[] = JSON.parse(readFileSync(join(DATA_DIR, "02-pairs.json"), "utf8"));
+  const source = values.candidates ? "02-candidates.json" : "02-pairs.json";
+  const all: (Pair & Partial<Pick<Candidate, "trigger" | "score">>)[] = JSON.parse(readFileSync(join(DATA_DIR, source), "utf8"));
   const selected = positionals.length
     ? positionals.map((id) => {
         const p = all.find((p) => p.id === id);
-        if (!p) throw new Error(`No pair ${id} in 02-pairs.json`);
+        if (!p) throw new Error(`No pair ${id} in ${source}`);
         return p;
       })
-    : all.slice(0, values.limit ? Number(values.limit) : all.length);
+    : all;
+  // --shard 1/2 and --shard 2/2 split the pairs by position in the source file, so two runs in parallel
+  // never take the same pair, whenever each starts.
+  const [part, parts] = (values.shard ?? "1/1").split("/").map(Number);
+  if (!(parts >= 1 && part >= 1 && part <= parts)) throw new Error(`--shard must look like 1/2, got ${values.shard}`);
+  const sharded = selected.filter((p) => all.indexOf(p) % parts === part - 1);
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
-  const outDir = join(DATA_DIR, "03-judgements", model);
-  const { todo: pairs, skipped } = notDone(selected, (p) => join(outDir, `${p.id}.json`), values.force);
-  console.log(`${skipped} pair(s) already judged, skipped. To do: ${quote(pairs.length, PER_CALL.judge)}.`);
+  // --out writes elsewhere (a dry run of a new prompt); the default folder holds the judgements export uses.
+  const outDir = join(DATA_DIR, values.out ?? join("03-judgements", model));
+  const { todo, skipped } = notDone(sharded,(p) => join(outDir, `${p.id}.json`), values.force);
+  const pairs = todo.slice(0, values.limit ? Number(values.limit) : todo.length);
+  console.log(`${source}: ${skipped} pair(s) already judged, ${todo.length} left. This run: ${quote(pairs.length, PER_CALL.judge)}.`);
   if (values.dry) return;
   mkdirSync(outDir, { recursive: true });
 
@@ -83,10 +126,10 @@ async function main() {
     const j = res.output;
     writeFileSync(
       join(outDir, `${pair.id}.json`),
-      JSON.stringify({ pair: pair.id, a: pair.a, b: pair.b, model: res.model, prompt_version: res.promptVersion, effort: EFFORT, profile_versions: [a.prompt_version, b.prompt_version], judgement: j }, null, 2) + "\n",
+      JSON.stringify({ pair: pair.id, a: pair.a, b: pair.b, model: res.model, prompt_version: res.promptVersion, effort: EFFORT, profile_versions: [a.prompt_version, b.prompt_version], ...(pair.trigger && { trigger: pair.trigger, trigger_score: pair.score }), judgement: j }, null, 2) + "\n",
     );
     done.push(j);
-    const flags = [wordCount(j.explanation) > 40 && "OVER-40-WORDS", mediumWordsIn(j.explanation).length && `medium words: ${mediumWordsIn(j.explanation).join(",")}`].filter(Boolean);
+    const flags = j.verdict === "accept" ? explanationFlags(j.explanation) : [];
     console.log(`${j.verdict.padEnd(6)} ${j.dimension.padEnd(9)} s${j.specificity} u${j.surprise}  ${pair.id}  ${res.cached ? "(cached) " : ""}${flags.join("  ")}`);
     if (j.verdict === "accept") console.log(`       ${j.explanation}`);
   }

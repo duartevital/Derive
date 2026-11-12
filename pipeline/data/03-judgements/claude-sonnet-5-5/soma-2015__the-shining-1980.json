@@ -1,0 +1,25 @@
+{
+  "pair": "soma-2015__the-shining-1980",
+  "a": "soma-2015",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are isolated, claustrophobic settings with slow dread, but that is shared genre and setting, and SOMA's copied-mind questions have no counterpart in the Overlook's haunting and inherited violence.",
+    "evidence_a": "Flooded corridors of the undersea stations",
+    "evidence_b": "The Overlook Hotel cut off by snow",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Isolation and creeping dread describe most horror set in sealed locations, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

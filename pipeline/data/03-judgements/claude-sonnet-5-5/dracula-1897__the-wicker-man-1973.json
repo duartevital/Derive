@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-wicker-man-1973",
+  "a": "dracula-1897",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve communities defending themselves with ritual violence, but this is broad horror territory, and the tone, structure and sympathies differ too much for one specific shared idea.",
+    "evidence_a": "The hunters' staking of Lucy",
+    "evidence_b": "The islanders' wicker effigy sacrifice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The community in Dracula is the righteous side and the islanders are the menace, so the shared question is really opposite stances rather than one idea.",
+    "spoiler": false
+  }
+}

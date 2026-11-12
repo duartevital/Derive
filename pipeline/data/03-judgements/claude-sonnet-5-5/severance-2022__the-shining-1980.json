@@ -1,0 +1,25 @@
+{
+  "pair": "severance-2022__the-shining-1980",
+  "a": "severance-2022",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone who signed on to a job still choose what it makes of him? Mark accepts severance to escape grief. Jack Torrance gives his word to the hotel's owners and keeps it over his family.",
+    "evidence_a": "Mark, who consents to severance to escape grief",
+    "evidence_b": "Jack Torrance, bound by his given word to the hotel's owners",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two consent questions differ in kind, since severance splits the self while Jack's pledge is an ordinary promise, so the link leans on loose workplace-contract resemblance.",
+    "spoiler": false
+  }
+}

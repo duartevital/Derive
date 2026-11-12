@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__solaris-1961",
+  "a": "blackstar-2016",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both withhold a final meaning and share black imagery and X-rays, but one hides a persona's confession and the other an alien mind, so the open ending is a generic overlap.",
+    "evidence_a": "Blackstar's refrain \"I can't give everything away\"",
+    "evidence_b": "Solaris's black ocean whose nature is never explained",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Withheld meaning and dark palettes are common to many ambiguous works, and the mechanisms differ entirely.",
+    "spoiler": false
+  }
+}

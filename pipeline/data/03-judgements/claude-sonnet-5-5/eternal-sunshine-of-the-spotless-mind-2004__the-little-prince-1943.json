@@ -1,0 +1,24 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__the-little-prince-1943",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Love is understood only in loss: the erasure patient values his happiest memories while they are being deleted, and the prince grasps his vain rose's bluster as affection only after leaving her.",
+    "evidence_a": "Regret arriving mid-erasure: protagonist hides his lover in other memories as he finds he values them",
+    "evidence_b": "Prince leaves the vain rose, understands only in absence that her bluster hid love",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Realising a love's worth only when losing it is a common romantic trope, and the two works resolve it differently (trying again versus mourning)."
+  }
+}

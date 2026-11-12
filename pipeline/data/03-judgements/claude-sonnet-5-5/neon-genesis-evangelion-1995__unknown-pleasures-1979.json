@@ -1,0 +1,24 @@
+{
+  "pair": "neon-genesis-evangelion-1995__unknown-pleasures-1979",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and depressive, but in the series the dread comes from a boy trapped in a machine and a family, while in the album it comes from sustained monotone pressure with no plot, so the shared label is generic and the specifics don't line up.",
+    "evidence_a": "mind trapped in a body, a machine and a family",
+    "evidence_b": "rigid, monotone pressure with no resolution",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and withheld resolution are shared by many bleak works, so the line would hold for countless other pairs."
+  }
+}

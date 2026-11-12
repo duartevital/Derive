@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__silent-hill-2-2001",
+  "a": "ex-machina-2014",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both hide that the stated purpose is a cover (the test, the letter), but this rests on late twists and is too loose, since the tones, subjects and questions differ.",
+    "evidence_a": "Caleb's test of Ava turning out to be something else",
+    "evidence_b": "James's quest for the letter from his dead wife",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many mystery and psychological thrillers have a stated goal that proves to be a cover, so the link is generic and depends on spoilers.",
+    "spoiler": false
+  }
+}

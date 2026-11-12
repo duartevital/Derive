@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__in-the-mood-for-love-2000",
+  "a": "frostpunk-2018",
+  "b": "in-the-mood-for-love-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Frostpunk's survival dread and moral guilt share nothing specific with the withheld longing of In the Mood for Love, and only generic oppressive confinement loosely overlaps.",
+    "evidence_a": "The giant coal-fired generator and the hope and discontent gauges",
+    "evidence_b": "Narrow corridors and the shared rented room",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Claustrophobia and moral restraint are too generic to link a city-building survival story with a romance of withheld desire.",
+    "spoiler": false
+  }
+}

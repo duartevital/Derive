@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__severance-2022",
+  "a": "house-of-leaves-2000",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared featureless corridors are a common liminal-horror setting, and the works differ in what the space means (an indifferent ancient void versus corporate control), so no specific idea survives the swap test.",
+    "evidence_a": "The ash-gray endless hallway inside the Navidson house",
+    "evidence_b": "Endless sterile corridors of Lumon's office complex",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any liminal-space or backrooms-style work would match the corridor link equally well.",
+    "spoiler": false
+  }
+}

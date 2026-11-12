@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-disintegration-loops-2002",
+  "a": "blade-runner-2049-2017",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and mournful with droning, sparse sound, but that is a general mood overlap, and the concrete elements (a replicant's implanted memory, decaying tape loops) do not connect in a specific way.",
+    "evidence_a": "K's numb, aching loneliness amid vast empty spaces",
+    "evidence_b": "Tape loops shedding oxide into slow mourning",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The moods differ in texture, since one is cold and procedural and the other is warm and hypnotic, so the shared \"slow loss\" is generic.",
+    "spoiler": false
+  }
+}

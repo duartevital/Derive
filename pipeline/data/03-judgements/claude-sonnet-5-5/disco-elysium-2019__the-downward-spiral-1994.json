@@ -1,0 +1,24 @@
+{
+  "pair": "disco-elysium-2019__the-downward-spiral-1994",
+  "a": "disco-elysium-2019",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both strip a man down to ask what remains of a self once roles and beliefs are gone, with ruin partly his own doing. One starts from the amnesiac wreck and rebuilds; the other subtracts toward nothing.",
+    "evidence_a": "Amnesiac cop wakes in a wrecked hotel room, rebuilding identity from competing inner voices",
+    "evidence_b": "Protagonist sheds career, religion and relationships until only possible nothingness remains",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The works move in opposite directions (repair versus dissolution) and differ in tone (comic versus numb), so the shared question may be too general a frame for any story of addiction and self-loss."
+  }
+}

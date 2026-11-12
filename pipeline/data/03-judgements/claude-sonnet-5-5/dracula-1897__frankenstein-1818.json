@@ -1,0 +1,24 @@
+{
+  "pair": "dracula-1897__frankenstein-1818",
+  "a": "dracula-1897",
+  "b": "frankenstein-1818",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are Gothic books told through embedded documents, but Dracula withholds the monster's voice while Frankenstein gives him a long persuasive account, so the shared idea is mostly genre and form, not a common turn.",
+    "evidence_a": "Letters, diaries, ship's log and clippings; the Count never speaks for himself",
+    "evidence_b": "Nested frames, with the creature's own long account inside the creator's confession",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Epistolary framing and a pursuit across hostile terrain are standard Gothic conventions, and the two books use the monster's voice in opposite ways."
+  }
+}

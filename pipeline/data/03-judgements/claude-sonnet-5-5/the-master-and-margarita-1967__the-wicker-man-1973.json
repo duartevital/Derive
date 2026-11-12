@@ -1,0 +1,25 @@
+{
+  "pair": "the-master-and-margarita-1967__the-wicker-man-1973",
+  "a": "the-master-and-margarita-1967",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comedy with underlying menace, but the Moscow farce of Woland's pranks and the Summerisle folk-festival hospitality differ in kind, and the shared tone is too general to hold a specific line.",
+    "evidence_a": "Woland's retinue's slapstick pranks in Moscow",
+    "evidence_b": "Summerisle's cheerful folk festivity around Sergeant Howie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many satires and folk horrors pair humour with dread, so the link would fit countless other works.",
+    "spoiler": false
+  }
+}

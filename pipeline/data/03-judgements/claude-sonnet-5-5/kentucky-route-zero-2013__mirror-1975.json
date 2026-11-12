@@ -1,0 +1,25 @@
+{
+  "pair": "kentucky-route-zero-2013__mirror-1975",
+  "a": "kentucky-route-zero-2013",
+  "b": "mirror-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel dreamlike and elegiac with water and slipping reality, but Kentucky Route Zero's deadpan bureaucratic wryness and errand structure differ from The Mirror's private, remorseful memory, so the overlap is generic.",
+    "evidence_a": "The flooded town and underground river",
+    "evidence_b": "Rooms filling with water in memory sequences",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dreamlike melancholy and water imagery fit many art-house works, and the debts in each work are of different kinds.",
+    "spoiler": false
+  }
+}

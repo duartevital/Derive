@@ -1,0 +1,24 @@
+{
+  "pair": "catch-22-1961__severance-2022",
+  "a": "catch-22-1961",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan bureaucratic absurdity with creeping dread, but that is a general institutional-satire register, and the profiles give no shared concrete mechanism beyond it.",
+    "evidence_a": "Deadpan bureaucratic logic and a rule quoted but never produced",
+    "evidence_b": "Polite corporate rituals over unexplained menace, meaningless data-sorting",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The circular trap of Catch-22 (asking out proves you must stay) resembles the innie's lack of standing to quit, but the Severance profile does not say that, so the link would rest on invented detail."
+  }
+}

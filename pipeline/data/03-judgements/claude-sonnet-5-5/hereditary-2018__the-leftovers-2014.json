@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-leftovers-2014",
+  "a": "hereditary-2018",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a family fraying after loss with creeping dread, but that is genre-level overlap, and they diverge on cause: Hereditary hides a plan behind the grief, while The Leftovers refuses any explanation.",
+    "evidence_a": "The mother's grief after her daughter's death",
+    "evidence_b": "Families fraying after the Departure",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Grieving families in dread-filled stories is a broad category that many works share, and the coven-in-the-support-group link only appears through a late reveal.",
+    "spoiler": false
+  }
+}

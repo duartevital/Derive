@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__mulholland-drive-2001",
+  "a": "annihilation-2014",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both unsettle identity through doubles and leave their mysteries unexplained, but this is a general weird-fiction trait, and the underlying mechanisms (an invading zone versus a guilt-driven fantasy) differ too much to support a specific link.",
+    "evidence_a": "Doppelgängers walking toward the tower",
+    "evidence_b": "Wigs, mirrors and doubled faces",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Doubles and unresolved mystery appear across much surreal and weird fiction, so the link would fit many other pairs.",
+    "spoiler": false
+  }
+}

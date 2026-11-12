@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__the-turn-of-the-screw-1898",
+  "a": "nineteen-eighty-four-1949",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread is shared, but it comes from state surveillance in one and ambiguous haunting in the other, so the link is only a generic mood.",
+    "evidence_a": "Telescreen that watches back",
+    "evidence_b": "The governess's sightings at the tower and window",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Winston's reality is confirmed as real and hostile, while the governess's perception stays unverifiable, so the shared dread rests on opposite epistemic footing.",
+    "spoiler": false
+  }
+}

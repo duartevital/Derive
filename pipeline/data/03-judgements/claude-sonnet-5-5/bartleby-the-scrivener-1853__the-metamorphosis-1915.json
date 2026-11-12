@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-metamorphosis-1915",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What do we owe someone who stops working? Bartleby's employer weighs his pity against his business. Gregor Samsa's family weighs theirs against rent. Neither unexplained condition is ever solved, only managed.",
+    "evidence_a": "The narrator and his clerk Bartleby, who answers \"I would prefer not to\"",
+    "evidence_b": "Gregor Samsa and his debt-burdened family behind the locked bedroom door",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing of two canonical tales of alienated clerks, and Bartleby chooses idleness while Gregor is helpless, so the obligation question differs.",
+    "spoiler": false
+  }
+}

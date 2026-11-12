@@ -1,0 +1,24 @@
+{
+  "pair": "neon-genesis-evangelion-1995__silent-hill-2-2001",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.867,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both end with a traumatized protagonist reaching self-acceptance, but that is generic psychological-drama territory, and the mechanisms differ: Evangelion's monsters are real external threats, while Silent Hill 2's are literal projections of guilt.",
+    "evidence_a": "Shinji's final epiphany that he must accept himself",
+    "evidence_b": "Executioner figure vanishes once James accepts the truth",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Self-acceptance as an exit and claustrophobic psychological dread are shared by many psychological horror and drama works, so the link fails the swap test."
+  }
+}

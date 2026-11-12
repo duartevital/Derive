@@ -1,0 +1,24 @@
+{
+  "pair": "alan-wake-2010__ok-computer-1997",
+  "a": "alan-wake-2010",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general paranoid dread and unstable-mind anxiety, which fits many horror games and many albums, while the concrete elements (authorship and light-as-defence versus slogans, crashes and consumer numbness) do not connect.",
+    "evidence_a": "Darkness pursuing the protagonist, with lamplight as brief sanctuary",
+    "evidence_b": "Low persistent paranoid dread under calm passages",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both pair a calm surface with an undercurrent of dread, but that is generic and the sources of dread (supernatural authorship versus consumer-era alienation) are unrelated."
+  }
+}

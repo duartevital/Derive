@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__dr-strangelove-1964",
+  "a": "catch-22-1961",
+  "b": "dr-strangelove-1964",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Yossarian cannot be grounded because Catch-22, a rule nobody can produce, turns every plea to stop flying into proof he must keep flying. The bomber in Strangelove is just as unreachable, sealed behind failsafe codes and locked radios.",
+    "evidence_a": "Yossarian trapped by Catch-22, a rule quoted but never produced",
+    "evidence_b": "The bomber cut off by failsafe codes and locked radios",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are Cold War era military satires, so the pairing is obvious and the link of airtight procedure defeating common sense is close to a genre trait.",
+    "spoiler": false
+  }
+}

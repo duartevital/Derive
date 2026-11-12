@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__yes-minister-1980",
+  "a": "the-shining-1980",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose sense of individuals trapped by an institution, which fits many works, and the haunted-hotel dread of Jack in the Overlook has little in common with the dry bureaucratic comedy of Hacker and Sir Humphrey.",
+    "evidence_a": "Jack bound to the Overlook Hotel by his given word",
+    "evidence_b": "Jim Hacker outmanoeuvred by Sir Humphrey in closed offices",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show a man whose agency is hollowed out by an institution that outlasts him, but this is too generic and the tones and mechanisms differ completely.",
+    "spoiler": false
+  }
+}

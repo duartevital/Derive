@@ -1,0 +1,25 @@
+{
+  "pair": "papers-please-2013__yes-minister-1980",
+  "a": "papers-please-2013",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.684,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "They share bureaucracy as a setting, but one is a clerk's personal moral burden under scarcity and the other is a comic study of mandarins obstructing elected ministers, so the link is mostly category.",
+    "evidence_a": "The checkpoint booth and its stamps",
+    "evidence_b": "Circular, jargon-laden speeches in closed offices",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Bureaucracy as subject matter is the only real overlap, and the tone, stakes and viewpoint differ completely.",
+    "spoiler": false
+  }
+}

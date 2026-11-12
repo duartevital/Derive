@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__to-pimp-a-butterfly-2015",
+  "a": "frostpunk-2018",
+  "b": "to-pimp-a-butterfly-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.746,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Guilt and self-reproach appear in both, but a leader's complicity in harsh laws and a rapper's survivor's guilt are different kinds of guilt, so the link is too loose to hold.",
+    "evidence_a": "The leader's harsh laws and the guilt they bring",
+    "evidence_b": "The voice's self-indictment and survivor's guilt",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Guilt over power is common to many works, and the two sources of guilt (imposed policy versus personal survival and fame) share little beyond the word.",
+    "spoiler": false
+  }
+}

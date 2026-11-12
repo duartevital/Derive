@@ -1,0 +1,24 @@
+{
+  "pair": "bartleby-the-scrivener-1853__parasite-2019",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "parasite-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show polite employers whose kindness stops where their comfort begins, but Bartleby is about passive refusal and an unknowable inner life while Parasite is about active fraud and class warfare, so the overlap is only the generic idea of class-bound charity.",
+    "evidence_a": "Narrator moves his office rather than help Bartleby",
+    "evidence_b": "Mr Park's polite disgust at the smell",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any class-conscious work with a well-meaning wealthy figure would fit this line, and the two works' central dynamics, refusal versus scheming, are opposite."
+  }
+}

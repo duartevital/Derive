@@ -1,0 +1,24 @@
+{
+  "pair": "myst-1993__slaughterhouse-five-1969",
+  "a": "myst-1993",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Myst's unguided choice over which trapped brother to free and Slaughterhouse-Five's fatalistic shrug at atrocity share no specific idea; any overlap (captivity, fragmentary storytelling) is generic and differs in handling.",
+    "evidence_a": "Red and blue prison books, choosing whom to free",
+    "evidence_b": "\"So it goes\" refrain and the alien zoo dome",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve captivity and fragmentary, non-linear storytelling, but that is a loose category link, and the moods (hushed contemplation versus deadpan gallows humor) point in opposite directions."
+  }
+}

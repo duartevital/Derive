@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__catch-22-1961",
+  "a": "being-john-malkovich-1999",
+  "b": "catch-22-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Impossible arrangements are met with flat office calm that turns the laughs uneasy. The half-height floor and ticketed portal in Being John Malkovich echo Catch-22's rule that is quoted but never produced.",
+    "evidence_a": "The half-height office floor and ticketed portal",
+    "evidence_b": "Catch-22, the rule that is quoted but never produced",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan bureaucratic absurdism is a common register, so the link could fit many other satires such as Brazil or Kafka.",
+    "spoiler": false
+  }
+}

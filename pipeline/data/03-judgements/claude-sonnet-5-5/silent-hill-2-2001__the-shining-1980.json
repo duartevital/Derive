@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__the-shining-1980",
+  "a": "silent-hill-2-2001",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the haunting outside the man or inside him? James walks Silent Hill, a town that remakes itself around his buried guilt. Jack Torrance winters in the Overlook Hotel, which seems to draw out his rage at his family.",
+    "evidence_a": "James in Silent Hill, a town that reshapes itself into his private hell",
+    "evidence_b": "Jack Torrance in the isolated Overlook Hotel, which pulls violence out of him",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Silent Hill 2 largely settles that the town is James's psyche, while The Shining keeps madness versus haunting undecidable, so the question is not equally open in both.",
+    "spoiler": false
+  }
+}

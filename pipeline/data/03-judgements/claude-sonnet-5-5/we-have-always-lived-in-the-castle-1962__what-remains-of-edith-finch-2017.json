@@ -1,0 +1,25 @@
+{
+  "pair": "we-have-always-lived-in-the-castle-1962__what-remains-of-edith-finch-2017",
+  "a": "we-have-always-lived-in-the-castle-1962",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Protection that turns into confinement. Merricat buries charms and nails them to trees to fence her house. Edith's mother seals the dead relatives' bedrooms to shield her children. Both homes become shrines built as a defence.",
+    "evidence_a": "Merricat's buried and nailed-up charms around the house",
+    "evidence_b": "Edith's mother sealing the memorial bedrooms",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The protective rituals differ in kind, since Merricat guards against outsiders while Edith's mother guards against the family's own past, so the parallel is loose.",
+    "spoiler": false
+  }
+}

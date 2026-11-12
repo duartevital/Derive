@@ -1,0 +1,24 @@
+{
+  "pair": "2001-a-space-odyssey-1968__picnic-at-hanging-rock-1975",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Each rests on an ancient, silent presence that triggers the story's turning events and is never explained. One ends on a foetus above Earth, the other on a voiceover confirming the case stays unsolved.",
+    "evidence_a": "Black monolith triggers each stage of change, purpose never explained; ends on foetus above Earth",
+    "evidence_b": "Ancient rock swallows the girls' trance and vanishing; closing voiceover says case stays unsolved",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Withholding explanation is common in art cinema, and 2001 treats its mystery as transcendence while Picnic treats it as loss and social collapse."
+  }
+}

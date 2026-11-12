@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__yume-nikki-2004",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does an image need an explanation? The black monolith in 2001 drives every stage of change and is never accounted for. Yume Nikki's hub of doors opens onto strange realms with no dialogue or guidance.",
+    "evidence_a": "The black monolith, whose purpose is never explained",
+    "evidence_b": "Yume Nikki's hub of styled doors leading to unexplained dream realms",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Withholding explanation is common in art works, and 2001 does not pose it as a question the way Yume Nikki's reception does.",
+    "spoiler": false
+  }
+}

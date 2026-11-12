@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__life-is-strange-2015",
+  "a": "frostpunk-2018",
+  "b": "life-is-strange-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The overlap is an approaching storm and a one-versus-many trade, but Frostpunk's city-wide governance and Life Is Strange's personal rewind dilemma differ too much, and the sacrifice link rests on the ending.",
+    "evidence_a": "The great storm and the leader's harsh laws",
+    "evidence_b": "Max's rewind power and the storm over Arcadia Bay",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A storm and a sacrifice dilemma are common choice-game devices, and the two works handle them in different ways and at different scales.",
+    "spoiler": false
+  }
+}

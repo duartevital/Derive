@@ -1,0 +1,24 @@
+{
+  "pair": "gone-home-2013__myst-1993",
+  "a": "gone-home-2013",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece together absent people's stories from journals and objects in an empty place, but that is the shared genre convention of exploration games, and Gone Home's family drama and Myst's trapped-brothers moral choice have little else in common.",
+    "evidence_a": "Story assembled from journals, notes and belongings in an empty house",
+    "evidence_b": "Backstory pieced from torn journal pages and abandoned rooms on the island",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any environmental-storytelling game would fit this line equally well, and Myst's high-stakes choice between captives contrasts with Gone Home's choiceless, tender discovery."
+  }
+}

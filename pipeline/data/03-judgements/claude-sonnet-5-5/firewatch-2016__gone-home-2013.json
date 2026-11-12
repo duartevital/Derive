@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__gone-home-2013",
+  "a": "firewatch-2016",
+  "b": "gone-home-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A bond forms with someone who is never in the room. Henry grows close to Delilah through a walkie-talkie in an empty forest. Katie comes to know her sister Sam through journal entries read aloud in an empty house.",
+    "evidence_a": "Henry's radio talks with Delilah",
+    "evidence_b": "Sam's journal entries read aloud to Katie",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Delilah answers back and shapes the conversation, while Sam's journal is a one-way recording, so the two intimacies work quite differently.",
+    "spoiler": false
+  }
+}

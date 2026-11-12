@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-great-gatsby-1925",
+  "a": "dracula-1897",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell of a mysterious outsider known only through others' accounts, but that is a common structure, and the works treat the idea differently: Dracula is about contamination and Gatsby about class and a lost dream.",
+    "evidence_a": "The Count assembled from letters, diaries and logs",
+    "evidence_b": "Gatsby seen through Nick's retrospective account",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works, such as Citizen Kane, withhold a central figure's origins behind other witnesses, so the link would hold for them too.",
+    "spoiler": false
+  }
+}

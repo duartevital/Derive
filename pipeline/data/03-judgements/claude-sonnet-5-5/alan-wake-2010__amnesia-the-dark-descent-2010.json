@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__amnesia-the-dark-descent-2010",
+  "a": "alan-wake-2010",
+  "b": "amnesia-the-dark-descent-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Alan Wake finds manuscript pages in his own hand that he cannot remember writing. Daniel wakes in Amnesia's castle to a note from his earlier self. Each hero follows a forgotten author's instructions deeper into danger.",
+    "evidence_a": "Alan Wake's manuscript pages he cannot remember writing",
+    "evidence_b": "Daniel's self-written note after total amnesia",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The two games are same-year horror releases that are often paired, and the pages in Alan Wake foretell events while Daniel's note only guides him, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

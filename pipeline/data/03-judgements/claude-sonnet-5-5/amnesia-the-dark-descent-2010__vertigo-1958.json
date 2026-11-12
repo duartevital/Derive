@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__vertigo-1958",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a patron exploiting a protagonist's fear, which is a common thriller device, and the two works differ in tone, structure and what they ask.",
+    "evidence_a": "The baron who summoned Daniel and used his fear",
+    "evidence_b": "Gavin Elster exploiting Scottie's vertigo",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Patron manipulation of a vulnerable hero is generic, and the Amnesia manipulation is revealed late, so the link is thin and spoiler-adjacent.",
+    "spoiler": false
+  }
+}

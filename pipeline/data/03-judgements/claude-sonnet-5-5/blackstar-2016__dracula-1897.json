@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__dracula-1897",
+  "a": "blackstar-2016",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a dark, nocturnal dread with a fog-bound feel, which fits many gothic or noir works, and the profiles show no specific shared structure or idea behind it.",
+    "evidence_a": "The large black star and fog-like saxophone",
+    "evidence_b": "Fog-bound harbours and moonlit castle stone",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dark gothic atmosphere and a withheld meaning are common to many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

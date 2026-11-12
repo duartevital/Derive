@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__the-turn-of-the-screw-1898",
+  "a": "annihilation-2014",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both use a lone first-person witness whose perception may be unreliable, but in Annihilation the zone is plainly real while the governess's apparitions stay ambiguous, so the link is generic unreliable narration.",
+    "evidence_a": "The biologist's hypnotically conditioned field journal",
+    "evidence_b": "The governess's unverifiable sightings on the tower",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any unreliable first-person horror narrator fits, and Annihilation's anomalies are objectively real, unlike the governess's ambiguous ghosts.",
+    "spoiler": false
+  }
+}

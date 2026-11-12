@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__the-trial-1925",
+  "a": "catch-22-1961",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Yossarian is bound by a Catch-22 that officers quote but never produce. Josef K. is prosecuted under court rules nobody shows him. Each system stays unanswerable because its authority cannot be located.",
+    "evidence_a": "Catch-22, the rule quoted but never produced, which traps Yossarian",
+    "evidence_b": "The court in the tenement attic, whose rules are rumour and which never names Josef K.'s charge",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pairing a famous absurdist satire with Kafka is an obvious move, and the idea of an unseen, unaccountable rule fits many Kafka-influenced works.",
+    "spoiler": false
+  }
+}

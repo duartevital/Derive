@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__remain-in-light-1980",
+  "a": "ghost-in-the-shell-1995",
+  "b": "remain-in-light-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a life you woke up inside really yours? Motoko Kusanagi cannot tell whether her mind is manufactured. The voice that wakes in a house, family and job asks how it got there, with the same calm distance.",
+    "evidence_a": "Motoko Kusanagi doubting whether her mind is manufactured",
+    "evidence_b": "the voice waking in a house, family and job",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Motoko's doubt is about a manufactured mind and body, while the voice's is about sleepwalking through ordinary routine, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

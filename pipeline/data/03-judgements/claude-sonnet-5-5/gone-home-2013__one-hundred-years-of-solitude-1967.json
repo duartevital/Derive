@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__one-hundred-years-of-solitude-1967",
+  "a": "gone-home-2013",
+  "b": "one-hundred-years-of-solitude-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gone Home pieces a family's secrets together from notes and journals, while Solitude is a sprawling multigenerational saga of repeating fate, so the only overlap is family secrets, which is too generic.",
+    "evidence_a": "Journals and notes in the half-packed house",
+    "evidence_b": "The cryptic parchment manuscript in Macondo",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The manuscript and the journals are both written records, but one is a late-revealed prophecy and the other is an intimate confession, so they do different work.",
+    "spoiler": false
+  }
+}

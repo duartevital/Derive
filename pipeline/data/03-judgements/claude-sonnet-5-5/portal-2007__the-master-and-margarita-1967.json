@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2007__the-master-and-margarita-1967",
+  "a": "portal-2007",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comedy with menace, but GLaDOS's clinical test chamber and Woland's farcical Moscow share only a generic dark-comic tone, not a specific idea.",
+    "evidence_a": "GLaDOS's cheerful voice over lethal tests",
+    "evidence_b": "Woland's retinue humiliating Moscow officials",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Funny-but-threatening tone is common to many dark comedies, and the two works differ in how it is delivered and why.",
+    "spoiler": false
+  }
+}

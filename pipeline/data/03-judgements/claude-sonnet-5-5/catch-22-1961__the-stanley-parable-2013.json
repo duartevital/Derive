@@ -1,0 +1,24 @@
+{
+  "pair": "catch-22-1961__the-stanley-parable-2013",
+  "a": "catch-22-1961",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Resistance is absorbed by the system it targets. Asking to escape the unseen rule proves you must stay, and defying the narrator's voice turns out to be a branch the script already wrote.",
+    "evidence_a": "A rule quoted but never produced, where asking to escape proves you must stay",
+    "evidence_b": "Defying the narrator leads to a pre-written branch and a reset",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Catch-22's trap is a bureaucratic logical loop, while the Parable's is authorship and scripting, so the mechanisms differ even if the outcome is similar."
+  }
+}

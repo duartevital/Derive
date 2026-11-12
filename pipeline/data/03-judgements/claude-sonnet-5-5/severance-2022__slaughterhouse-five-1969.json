@@ -1,0 +1,25 @@
+{
+  "pair": "severance-2022__slaughterhouse-five-1969",
+  "a": "severance-2022",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Is escaping pain a refuge or a surrender? Mark, who splits his memory in two to avoid mourning, and Billy Pilgrim, who comes unstuck in time after the war, cope by breaking the self apart.",
+    "evidence_a": "Mark, who undergoes the severance procedure to escape grief",
+    "evidence_b": "Billy Pilgrim, unstuck in time after the war",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Mark's split is a chosen medical procedure, while Billy's fragmentation is an involuntary response to trauma, so the coping parallel is loose.",
+    "spoiler": false
+  }
+}

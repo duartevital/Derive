@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__yume-nikki-2004",
+  "a": "house-of-leaves-2000",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both open a vast uncanny space off a home and withhold meaning, but that is a broad horror and surreal habit, and the handling differs: House of Leaves buries meaning under scholarship while Yume Nikki simply offers none.",
+    "evidence_a": "The ash-gray hallway inside the Virginia house",
+    "evidence_b": "The apartment bed leading to the dream hub of doors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works pair a domestic space with a hidden vast interior and an unexplained atmosphere, so the link is category-level rather than specific to these two.",
+    "spoiler": false
+  }
+}

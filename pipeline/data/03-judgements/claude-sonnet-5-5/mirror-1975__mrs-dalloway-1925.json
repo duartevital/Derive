@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__mrs-dalloway-1925",
+  "a": "mirror-1975",
+  "b": "mrs-dalloway-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The past refuses to stay behind. In The Mirror, the dacha childhood and wartime scenes sit on one plane with present quarrels. In Mrs Dalloway, Clarissa's country youth and Septimus's dead comrade keep breaking into a single day.",
+    "evidence_a": "Childhood dacha and wartime scenes coexisting with the protagonist's present-day quarrels",
+    "evidence_b": "Clarissa's country youth and Septimus's dead comrade breaching a single June day",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Memory intruding on the present is a common modernist device, so the link may be closer to a shared school than to a specific shared idea.",
+    "spoiler": false
+  }
+}

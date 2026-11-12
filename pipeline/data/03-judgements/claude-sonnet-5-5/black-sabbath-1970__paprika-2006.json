@@ -1,0 +1,25 @@
+{
+  "pair": "black-sabbath-1970__paprika-2006",
+  "a": "black-sabbath-1970",
+  "b": "paprika-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general sense of dread, which fits countless horror and fantasy works, and the sound, structure and themes of the two works share no specific idea.",
+    "evidence_a": "The tritone toll with bells, thunder and rain",
+    "evidence_b": "The parade of animated objects and dolls",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Ominous dread is shared only at the level of genre, and one is murky and raw while the other is candy-bright and playful.",
+    "spoiler": false
+  }
+}

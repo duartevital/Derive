@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__spirited-away-2001",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v4",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a self survive when the world takes its markers? Alice, shrinking and growing after Drink me and Eat me, loses the verses she knew. Chihiro, whose name Yubaba cuts to one character, must keep hold of it.",
+    "evidence_a": "Alice shrinking and growing after Drink me and Eat me, unable to recite what she knew",
+    "evidence_b": "Chihiro's name cut to one character by Yubaba",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are child-in-another-world stories, so the identity link is the obvious portal-fantasy pairing, and Alice's comic size changes differ in tone from Chihiro's contractual name theft.",
+    "spoiler": false
+  }
+}

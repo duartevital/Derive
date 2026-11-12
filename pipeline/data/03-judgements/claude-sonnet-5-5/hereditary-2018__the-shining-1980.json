@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-shining-1980",
+  "a": "hereditary-2018",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a family's ruin chosen, inherited, or set by something older than them? Annie's dollhouse miniatures in Hereditary and the Overlook's hedge maze model both picture people as small figures inside a design.",
+    "evidence_a": "Annie's dollhouse miniatures of her own life",
+    "evidence_b": "The Overlook's hedge maze and its indoor model",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The hedge maze model is a minor prop in The Shining, so tying it to a theme of arranged lives leans on interpretation more than on the profile.",
+    "spoiler": false
+  }
+}

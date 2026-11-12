@@ -1,0 +1,25 @@
+{
+  "pair": "pornography-1982__to-pimp-a-butterfly-2015",
+  "a": "pornography-1982",
+  "b": "to-pimp-a-butterfly-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.738,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both turn suicidal despair and self-loathing into dense, suffocating music, but the overlap is a general mood while one is cold, private and nihilistic and the other is warm, political and hopeful.",
+    "evidence_a": "Dense wall of echo-laden sound and self-hatred",
+    "evidence_b": "Cluttered arrangements and survivor's guilt",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Depression and crowded production are common to many albums, and the two works differ sharply in texture, purpose and outlook.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__twin-peaks-1990",
+  "a": "mulholland-drive-2001",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared dreamlike dread with aching tenderness and doubled identities is Lynch's signature, so it rests on the documented creator link and not on a separate idea.",
+    "evidence_a": "Betty and Rita's tender romance amid dreamlike dread",
+    "evidence_b": "Twin Peaks' slow romantic theme over uncanny unease",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any other Lynch work, such as Blue Velvet, would fit the same line, so it only restates shared authorship.",
+    "spoiler": false
+  }
+}

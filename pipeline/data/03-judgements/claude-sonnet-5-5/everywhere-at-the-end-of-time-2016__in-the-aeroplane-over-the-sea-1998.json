@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__in-the-aeroplane-over-the-sea-1998",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "in-the-aeroplane-over-the-sea-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend warm nostalgia with distortion and unease, but the ballroom loops that progressively decay into void do not match the sweetness and grotesque dread that sit side by side in the fuzzed dream mythology.",
+    "evidence_a": "Looping dance-band records decaying into drone",
+    "evidence_b": "Fuzzed folk songs about the two-headed body and Anne Frank's diary",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Warm sound corrupted by distortion is a common lo-fi nostalgia trait, and the two albums handle it in opposite ways, one as a linear decline and the other as simultaneous sweetness and horror.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__loveless-1991",
+  "a": "kid-a-2000",
+  "b": "loveless-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can feeling survive when words stop being legible? Kid A vocodes and cuts up its phrases until the voice is one more instrument. Loveless sinks its breathy voices under a mono wall of distortion.",
+    "evidence_a": "Vocoded, cut-up phrases like 'Cut the kids in half' next to 'Where'd you park the car?'",
+    "evidence_b": "Breathy voices submerged under the mono wall of distortion, lyrics that cannot be deciphered",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Burying or processing vocals is common in shoegaze, ambient and electronic music, and the two methods differ (scrambled meaning versus drowned sound).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__the-haunting-of-hill-house-1959",
+  "a": "house-of-leaves-2000",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the terror in the house or in the person who carries it? Johnny Truant, shadowed by his institutionalized mother, believes the manuscript's creature stalks him. Eleanor, resentful after nursing her invalid mother, seems to feed Hill House's disturbances.",
+    "evidence_a": "Johnny Truant, institutionalized mother, believes the creature is stalking him",
+    "evidence_b": "Eleanor, resentful caretaker of her invalid mother, singled out by Hill House",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "House of Leaves leaves the creature's reality far less open than Hill House, and the maternal parallel is a loose one that the book itself does not press.",
+    "spoiler": false
+  }
+}

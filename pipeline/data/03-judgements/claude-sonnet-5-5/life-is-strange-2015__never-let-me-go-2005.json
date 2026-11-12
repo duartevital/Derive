@@ -1,0 +1,24 @@
+{
+  "pair": "life-is-strange-2015__never-let-me-go-2005",
+  "a": "life-is-strange-2015",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair gentle, wistful adolescent texture with underlying dread, but this is a broad coming-of-age-tragedy register, and the central mechanics differ (a rewind power and a final sacrifice versus passive acceptance of a bred fate).",
+    "evidence_a": "Small-town teenage tone undercut by premonition of the storm",
+    "evidence_b": "Calm, chatty narration delivering terrible facts about donation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many melancholic coming-of-age stories with a hidden catastrophe would fit the same line, and the works' core questions (agency to rewind versus passivity) point in opposite directions."
+  }
+}

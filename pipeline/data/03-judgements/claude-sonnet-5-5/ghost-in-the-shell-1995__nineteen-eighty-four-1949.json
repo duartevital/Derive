@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__nineteen-eighty-four-1949",
+  "a": "ghost-in-the-shell-1995",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "If someone else can rewrite your memories, what is left that you can trust? Motoko Kusanagi cannot prove her own mind is not manufactured. Winston Smith feeds old records into the memory hole so the past changes.",
+    "evidence_a": "Motoko Kusanagi, who cannot tell if her mind is manufactured",
+    "evidence_b": "Winston Smith's memory hole and furnace",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Memory manipulation is a stock dystopian and cyberpunk device, and the two works treat it differently, as a metaphysical puzzle in one and a political weapon in the other.",
+    "spoiler": false
+  }
+}

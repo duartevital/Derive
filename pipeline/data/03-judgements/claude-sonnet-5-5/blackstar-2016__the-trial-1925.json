@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-trial-1925",
+  "a": "blackstar-2016",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold a final meaning, but Blackstar's artist withholds by choice as authored mystery while Kafka's court withholds as impersonal bureaucracy, so the shared idea is only generic ambiguity.",
+    "evidence_a": "The refrain \"I can't give everything away\"",
+    "evidence_b": "The parable of the doorkeeper with contradictory readings",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Open-ended interpretation and dread are common to many cryptic works, and the two works use opposite causes: self-authored mask versus imposed system.",
+    "spoiler": false
+  }
+}

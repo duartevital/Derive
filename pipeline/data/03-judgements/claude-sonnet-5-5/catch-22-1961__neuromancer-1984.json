@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__neuromancer-1984",
+  "a": "catch-22-1961",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is people used as instruments by hidden powers, but Catch-22's satire of military logic and Neuromancer's cyberpunk heist share no specific idea beyond that general distrust of institutions.",
+    "evidence_a": "The syndicate whose planes bomb its own base",
+    "evidence_b": "Case's crew, used by a patron who is a puppet of a hidden AI",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Powerless people exploited by hidden powers is true of most war satire and most cyberpunk, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

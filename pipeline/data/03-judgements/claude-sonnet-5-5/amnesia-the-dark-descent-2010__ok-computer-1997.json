@@ -1,0 +1,24 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__ok-computer-1997",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and powerlessness, but this is generic mood. The game's self-erased guilt and hiding in the dark have no real counterpart in the album's critique of consumer culture and the illusion of safety.",
+    "evidence_a": "Constant low-grade panic from unfightable pursuers in dim light",
+    "evidence_b": "Paranoid dread running under calm passages",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and helplessness is true of countless horror games and alternative albums, so it does not identify a specific connection."
+  }
+}

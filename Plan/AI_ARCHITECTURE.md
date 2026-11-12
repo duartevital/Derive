@@ -1,6 +1,6 @@
 # AI Architecture
 
-_2026-11-11_
+_2026-11-12_
 
 ## The idea in brief
 
@@ -77,23 +77,28 @@ Deduplicate. Expect 15 to 25 candidates per work.
 
 ### Step 5: Pair judge (LLM, one call per candidate)
 
-Input: both facet profiles and the facet that triggered the candidate. Output:
+Input: both facet profiles and any documented links. The facet that triggered the candidate is stored with the judgement but not shown, so the judge picks the dimension itself. Output:
 
 ```json
 {
   "verdict": "accept | reject",
   "dimension": "theme | mood | aesthetic | narrative | question",
-  "explanation": "max 40 words, names something concrete in each work",
+  "explanation": "max 3 sentences and 40 words, names the concrete element in each work",
   "specificity": 1-5,
   "surprise": 1-5,
-  "would_a_critic_object": "short note or null"
+  "would_a_critic_object": "short note or null",
+  "spoiler": "true only if the link cannot be stated without an ending, twist or late reveal"
 }
 ```
 
 Rubric given to the model:
 - Reject if the explanation would still be true with either work swapped for another from the same genre.
 - Reject if the link is only shared genre, setting or era.
-- The explanation must mention one concrete element from each work.
+- The explanation must mention one concrete element from each work: a premise, setup, situation, character trait, image, sound or structural choice.
+- No spoilers: no endings, twists, deaths of major characters or late reveals. If the link only exists through one, accept it if it earns it, keep the wording vague and set `spoiler`.
+- Name the anchor in each work: a character by name and trait, a place by its name, an object or sound by the thing itself. Never "one … the other" or a role where a name exists. Names may come from the model's knowledge of the work's setup; the idea comes from the profiles.
+- State the link and stop; no qualifying it. Plain style: no semicolons, dashes, ", and" between clauses, lists of three, or "Both"/"Each" openings. Checked in code as well.
+- A `question` edge opens with the shared question itself, asked as a question.
 - Prefer rejecting. An expected acceptance rate of 20 to 35% is healthy.
 
 Use a different model, or at least a fresh context, from Step 1 so the judge is not grading its own writing. There is no `world` dimension: a shared setting alone is a reject, and a specific world link is written as a theme or aesthetic edge.

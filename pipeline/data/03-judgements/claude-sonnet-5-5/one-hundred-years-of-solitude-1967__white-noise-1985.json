@@ -1,0 +1,24 @@
+{
+  "pair": "one-hundred-years-of-solitude-1967__white-noise-1985",
+  "a": "one-hundred-years-of-solitude-1967",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a flat deadpan register and institutions rewriting a real catastrophe (denied massacre vs. toxic cloud treated as a drill), but one erases the event and the other recasts it as simulation, and the tone differs (wonder vs. dread), so the link is too loose.",
+    "evidence_a": "Officials and courts declare the massacre of striking workers never happened",
+    "evidence_b": "Agency treats the real airborne toxic event as a rehearsal model",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Denying an atrocity and mistaking a disaster for a drill are different mechanisms, and deadpan tone is common to much postmodern fiction."
+  }
+}

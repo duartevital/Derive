@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__spirited-away-2001",
+  "a": "mulholland-drive-2001",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a newcomer in a glamorous, exploitative world, but Mulholland Drive dissolves identity into roles and guilt while Spirited Away holds it in a name, so the shared idea is only a broad category.",
+    "evidence_a": "Betty's merging identity with Rita among doubles and wigs",
+    "evidence_b": "Chihiro losing her name to Yubaba at the bathhouse",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Identity under threat in a hidden-hierarchy world fits many fantasy and surreal works, and the two handle it in opposite ways.",
+    "spoiler": false
+  }
+}

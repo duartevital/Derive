@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__silent-hill-2-2001",
+  "a": "ok-computer-1997",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry low dread and numbed detachment, but that is common to much bleak art, and one is a social critique of consumer modernity while the other is a personal story of repressed guilt.",
+    "evidence_a": "The heart like a landfill",
+    "evidence_b": "The hidden videotape and the fog",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Burying feelings and dread under calm is a generic overlap, and the albums's political, consumerist target has nothing to do with the game's private guilt.",
+    "spoiler": false
+  }
+}

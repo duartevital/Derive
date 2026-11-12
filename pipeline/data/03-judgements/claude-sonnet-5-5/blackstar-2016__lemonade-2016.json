@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__lemonade-2016",
+  "a": "blackstar-2016",
+  "b": "lemonade-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn a private ordeal into a staged public artwork, but Blackstar withholds its confession while Lemonade voices it raw, so the shared idea is only 2016 genre-hopping and self-staging.",
+    "evidence_a": "Blackstar's refrain \"I can't give everything away\"",
+    "evidence_b": "Lemonade's eleven named stages of grief",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Staging a private ordeal as public art is true of many ambitious concept albums, and these two treat honesty in opposite ways.",
+    "spoiler": false
+  }
+}

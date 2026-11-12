@@ -1,0 +1,24 @@
+{
+  "pair": "rebecca-1938__we-have-always-lived-in-the-castle-1962",
+  "a": "rebecca-1938",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A murder confession brings relief and devotion instead of judgment. The narrator is glad her husband killed his first wife because it proves he never loved her; one sister hears the other's poisoning confession and carries on as before.",
+    "evidence_a": "Narrator relieved to learn her husband killed his wife, since it means he never loved her",
+    "evidence_b": "One sister's murder confession meets no judgment from the other",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The mechanisms differ: Rebecca's narrator is relieved for selfish reasons about a husband's crime, while the Castle's forgiveness is a sister's unconditional love for the murderer she confesses to."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "midsommar-2019__the-haunting-of-hill-house-1959",
+  "a": "midsommar-2019",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is belonging worth having if the place that offers it is dangerous? Dani, grieving her family, is welcomed by the Hårga commune. Eleanor, freed from nursing her mother, comes to regard Hill House as home.",
+    "evidence_a": "Dani, bereaved, offered a replacement family by the Hårga commune",
+    "evidence_b": "Eleanor, freed from caring for her mother, treating Hill House as home",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The Hårga is a human cult while Hill House is a possibly haunted building, so the belonging offered works differently, and the open question is more settled in Midsommar than in the book.",
+    "spoiler": false
+  }
+}

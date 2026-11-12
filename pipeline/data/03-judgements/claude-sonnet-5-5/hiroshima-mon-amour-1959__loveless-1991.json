@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__loveless-1991",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "loveless-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel hypnotic and dreamlike, but the film's trance comes from incantatory spoken voice and grief over atrocity, while the album's comes from distortion that buries its voices, so the overlap is only a general mood.",
+    "evidence_a": "Incantatory voices over unrelated images",
+    "evidence_b": "Submerged, layered vocals in a mono wall of distortion",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Hypnotic and dreamlike is true of many works, and the film's voice is clear and insistent while the album's is deliberately illegible.",
+    "spoiler": false
+  }
+}

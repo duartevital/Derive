@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__the-turn-of-the-screw-1898",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Polite surfaces hide what no one will name. At Hanging Rock, the schoolgirls' vanishing gets no cause. At Bly, Miles's expulsion and the dead servants' deeds go unspoken. The dread lives in the gap.",
+    "evidence_a": "The unexplained vanishing of the schoolgirls at Hanging Rock",
+    "evidence_b": "Miles's unspoken reason for expulsion at Bly",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many ambiguous, withholding works share this unease, and one withholds an event while the other withholds the truth of a perception.",
+    "spoiler": false
+  }
+}

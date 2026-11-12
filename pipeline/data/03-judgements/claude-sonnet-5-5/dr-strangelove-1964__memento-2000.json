@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__memento-2000",
+  "a": "dr-strangelove-1964",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Strangelove's doomsday device is a Cold War satire of deterrence logic, while Memento is about Leonard's self-deception and guilt, so the only overlap is a loose \"past instructions can't be recalled\" echo that doesn't hold up.",
+    "evidence_a": "The doomsday machine nobody was told about",
+    "evidence_b": "Leonard's notes and tattoos in his own hand",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a past decision that can't be undone, but that describes countless thrillers and the two works use it for different ends.",
+    "spoiler": false
+  }
+}

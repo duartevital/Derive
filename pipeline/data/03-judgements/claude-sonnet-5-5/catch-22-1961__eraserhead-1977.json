@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__eraserhead-1977",
+  "a": "catch-22-1961",
+  "b": "eraserhead-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan comedy sliding into dread and claustrophobia is shared, but it fits many dark comedies, and the works differ in subject, texture and kind of trap (bureaucratic logic versus bodily, domestic horror).",
+    "evidence_a": "Deadpan bureaucratic paradoxes around the rising mission quota",
+    "evidence_b": "Awkward dinner small talk and the bleeding roast bird",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any absurdist dark comedy pairs with these on the same mood, so the link would not be specific to these two.",
+    "spoiler": false
+  }
+}

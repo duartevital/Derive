@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__the-little-prince-1943",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Mourning a lost young friend comes through a child's wide-eyed logic. Anne Frank's diary meets carrot flowers and a two-headed body. The Little Prince's stranded narrator remembers his friend through a sheep in a crate and laughing stars.",
+    "evidence_a": "Anne Frank's diary beside carrot flowers and the two-headed body",
+    "evidence_b": "The narrator mourning the little prince, with the sheep in a crate and stars that laugh",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The grief in the first work is a dream of rescuing a historical figure among many phantasms, while the second is a single memorial fable, so the shared mood may be looser than it sounds.",
+    "spoiler": false
+  }
+}

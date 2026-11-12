@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__ghost-in-the-shell-1995",
+  "a": "being-john-malkovich-1999",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a person the body or whoever is steering it? Craig works John Malkovich like a marionette. The hacked suspects in Ghost in the Shell act on implanted memories they believe are their own.",
+    "evidence_a": "Craig, the puppeteer who controls John Malkovich's body through the portal",
+    "evidence_b": "the dead-end suspects puppeted by implanted memories and commands",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The puppet link is partly metaphor in one work and literal in the other, and the two works treat it in very different tones, comic versus clinical.",
+    "spoiler": false
+  }
+}

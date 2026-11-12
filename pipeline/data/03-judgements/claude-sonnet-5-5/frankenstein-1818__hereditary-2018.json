@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__hereditary-2018",
+  "a": "frankenstein-1818",
+  "b": "hereditary-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real link, a being made without consent and used by its maker, rests on Hereditary's late reveal and points in opposite directions, while the shared creeping dread and family loss are generic to tragic horror.",
+    "evidence_a": "The creature abandoned by Victor Frankenstein",
+    "evidence_b": "Peter, arranged as a vessel by the dead matriarch",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The maker-and-made relationship is inverted, since Victor refuses duty while the matriarch over-claims her grandson, so the parallel is forced.",
+    "spoiler": false
+  }
+}

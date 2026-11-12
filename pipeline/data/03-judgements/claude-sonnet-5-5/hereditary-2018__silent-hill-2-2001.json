@@ -1,0 +1,24 @@
+{
+  "pair": "hereditary-2018__silent-hill-2-2001",
+  "a": "hereditary-2018",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature grief-driven hidden truths and love tainted by resentment, but one is an external, inherited ritual plan and the other an internal, self-built delusion, so the shared idea stays generic grief horror.",
+    "evidence_a": "Annie confesses she tried to miscarry her son; coven plan revealed",
+    "evidence_b": "James's letter quest is a fabrication hiding the smothering of his wife",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Hereditary says guilt is imposed from outside by fate, while Silent Hill 2 says it is wholly self-made, so they are opposed rather than shared."
+  }
+}

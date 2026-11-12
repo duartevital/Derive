@@ -1,0 +1,24 @@
+{
+  "pair": "the-babadook-2014__the-turn-of-the-screw-1898",
+  "a": "the-babadook-2014",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A lone caregiver's fight to protect a child from a presence that may be in her own mind becomes the danger to him: the possessed mother lunges at her son, the governess's interrogation ends with the boy dead.",
+    "evidence_a": "Possessed mother tries to harm her son while the haunting stays ambiguous",
+    "evidence_b": "Governess's protective certainty ends with the boy dead in her arms",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is the obvious one for ambiguous domestic hauntings, and the endings differ: the Babadook ends in a truce and the child is a real ally, while the governess destroys the child."
+  }
+}

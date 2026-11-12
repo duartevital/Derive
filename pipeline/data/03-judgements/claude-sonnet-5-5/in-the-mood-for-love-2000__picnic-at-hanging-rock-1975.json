@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__picnic-at-hanging-rock-1975",
+  "a": "in-the-mood-for-love-2000",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Desire held under a formal, ornamented surface is a common trait of period dramas, and the withheld elements differ: a spoken love in one, an explanation in the other.",
+    "evidence_a": "Restrained longing in the tight dresses and narrow corridors",
+    "evidence_b": "Stifled sensuality of corsets and lace at the school",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any restrained period romance, such as The Age of Innocence, would fit this link equally well.",
+    "spoiler": false
+  }
+}

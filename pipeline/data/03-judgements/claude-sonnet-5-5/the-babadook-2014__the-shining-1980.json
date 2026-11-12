@@ -1,0 +1,25 @@
+{
+  "pair": "the-babadook-2014__the-shining-1980",
+  "a": "the-babadook-2014",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the danger in the house a haunting or a mind coming apart? Amelia's self-rewriting pop-up book appears amid her sleeplessness. Jack's apparitions each come with a mirror and an unreliable witness. Neither settles it.",
+    "evidence_a": "Amelia and the pop-up book that rewrites itself",
+    "evidence_b": "Jack and the apparitions paired with mirrors",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Ambiguity between haunting and madness is a common horror device, and The Shining's profile admits one door settles it for the supernatural.",
+    "spoiler": false
+  }
+}

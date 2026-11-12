@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__severance-2022",
+  "a": "dracula-1897",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow creeping unease around a withheld threat, but that is a generic suspense trait, and the Gothic invasion and the split-self workplace share no concrete idea.",
+    "evidence_a": "The Count's threat inferred from symptoms",
+    "evidence_b": "Lumon's sterile corridors and rationed answers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared creeping dread and withheld mystery fit countless horror and thriller works, so the line tells a newcomer nothing specific.",
+    "spoiler": false
+  }
+}

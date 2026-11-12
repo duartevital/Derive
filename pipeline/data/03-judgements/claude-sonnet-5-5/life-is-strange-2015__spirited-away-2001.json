@@ -1,0 +1,24 @@
+{
+  "pair": "life-is-strange-2015__spirited-away-2001",
+  "a": "life-is-strange-2015",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix a gentle, nostalgic tone with menace and a young protagonist, but that is broad coming-of-age fantasy territory, and their central questions (sacrificing a loved one vs. losing a name) and structures differ.",
+    "evidence_a": "Wistful dread over a small coastal town before the storm",
+    "evidence_b": "Uneasy enchantment at the abandoned tunnel and bathhouse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared wistful-yet-ominous tone is generic to fantasy about adolescents and doesn't hold up on specifics."
+  }
+}

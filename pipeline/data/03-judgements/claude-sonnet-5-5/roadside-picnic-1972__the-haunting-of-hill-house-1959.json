@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__the-haunting-of-hill-house-1959",
+  "a": "roadside-picnic-1972",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.707,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold explanations and show investigators failing, but that is shared genre habit, and the picnic images mean unrelated things, so no specific shared idea holds.",
+    "evidence_a": "The picnic left by the roadside",
+    "evidence_b": "The phantom picnic in daylight",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The matching picnic imagery is a coincidence of surface motif, not a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__nineteen-eighty-four-1949",
+  "a": "blade-runner-1982",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.717,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Whoever controls the record controls the self. Rachael's treasured family photographs turn out to belong to someone else's past. Winston's daily job is rewriting records and dropping the originals into the memory hole.",
+    "evidence_a": "Rachael's family photographs as false proof",
+    "evidence_b": "Winston's record rewriting and the memory hole",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "One work is about personal identity and implanted memory, the other about political control of history, so the shared idea of falsified records is looser than it sounds.",
+    "spoiler": false
+  }
+}

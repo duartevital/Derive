@@ -1,0 +1,24 @@
+{
+  "pair": "life-is-strange-2015__the-great-gatsby-1925",
+  "a": "life-is-strange-2015",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve trying to recover or repair the past, but Gatsby's nostalgic reclaiming of one lost romance is not Max's rewinding of mistakes, and the shared wistful tone and generic 'past can't be undone' idea fit many works.",
+    "evidence_a": "Rewind power whose small fixes summon a storm",
+    "evidence_b": "Gatsby's effort to repeat the past, with the green light",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Max succeeds at changing the past and pays for it, while Gatsby fails to recover it, so the two are opposite mechanisms and the link is loose."
+  }
+}

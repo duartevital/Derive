@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__the-stanley-parable-2013",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature absurd authority and playful menace, but Alice's court is a mock-justice satire while Stanley's narrator exposes authored choice, so the shared idea stays generic.",
+    "evidence_a": "The Queen's beheading orders and the trial",
+    "evidence_b": "The narrator's voice correcting Stanley",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Alice defies arbitrary authority to escape it, while Stanley's defiance is absorbed by the script, so the two handle the idea in opposite ways.",
+    "spoiler": false
+  }
+}

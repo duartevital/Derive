@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__what-remains-of-edith-finch-2017",
+  "a": "mulholland-drive-2001",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest link is imagined versions of the dead, but in Mulholland Drive that fantasy only appears through its late reveal, and otherwise the two differ in theme, mood and structure.",
+    "evidence_a": "Amnesiac, idealized version of the lover in Mulholland Drive",
+    "evidence_b": "Imagined fantasy episodes of the relatives' deaths in Edith Finch",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unreliable or dreamlike storytelling is common, and the guilt-fantasy reading of Mulholland Drive depends on a late reveal.",
+    "spoiler": false
+  }
+}

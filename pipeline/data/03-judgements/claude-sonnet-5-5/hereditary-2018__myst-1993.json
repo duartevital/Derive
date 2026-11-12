@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__myst-1993",
+  "a": "hereditary-2018",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is miniature worlds and makers wielding control over people, but in Hereditary that reading rests on a late reveal, and the moods, structures and questions differ.",
+    "evidence_a": "Annie's dollhouse miniatures",
+    "evidence_b": "Myst's linking books that create Ages",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Miniature models appear in both, but one is a grief metaphor and the other a literal world-creation device, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

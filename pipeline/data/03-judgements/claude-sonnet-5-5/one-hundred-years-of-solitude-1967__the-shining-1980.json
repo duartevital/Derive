@@ -1,0 +1,25 @@
+{
+  "pair": "one-hundred-years-of-solitude-1967__the-shining-1980",
+  "a": "one-hundred-years-of-solitude-1967",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a destructive pattern chosen or inherited? In Macondo, the Buendías repeat the same names and fates in each generation. At the Overlook Hotel, Jack Torrance's rage seems drawn out of him by the building's violent past.",
+    "evidence_a": "Buendía family's recurring names and fates in Macondo",
+    "evidence_b": "Jack Torrance's rage drawn out by the Overlook Hotel's murdered-family history",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The book's fatalism is generational and familial, while the film's is about a haunted place acting on one man, so the shared determinism is only loosely comparable.",
+    "spoiler": false
+  }
+}

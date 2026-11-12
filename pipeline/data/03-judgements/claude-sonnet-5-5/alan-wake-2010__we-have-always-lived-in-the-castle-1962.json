@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__we-have-always-lived-in-the-castle-1962",
+  "a": "alan-wake-2010",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Alan Wake's flashlight is a rationed physical weapon against shadows, while Merricat's buried charms are a ritual fence for a house, so the shared protective-object idea is only superficial and the rest is generic small-town menace.",
+    "evidence_a": "Alan's flashlight beam burning away shadow",
+    "evidence_b": "Merricat's buried and nailed-up charms",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Light as a real, depleting weapon and charms as a superstitious ritual play opposite roles, and plenty of horror works pair a protective talisman with a threat.",
+    "spoiler": false
+  }
+}

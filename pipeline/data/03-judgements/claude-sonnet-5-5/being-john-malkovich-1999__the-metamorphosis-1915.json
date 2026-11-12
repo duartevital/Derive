@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__the-metamorphosis-1915",
+  "a": "being-john-malkovich-1999",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Impossible events get flat, practical handling. Craig finds a portal behind a low-ceilinged office floor and soon sells tickets to it. Gregor Samsa wakes as a bug body and worries about missing his train.",
+    "evidence_a": "Craig's ticketed portal and the half-height office floor",
+    "evidence_b": "Gregor Samsa worrying about his train after waking transformed",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan treatment of the absurd is common to much Kafka-influenced work, and the two differ in tone, since one is giddy and the other bleak.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__blade-runner-1982",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "blade-runner-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a self-protective figure who lacks the compassion he is tested on, but it is a loose parallel and the two works differ in tone, structure and what the central figure is.",
+    "evidence_a": "The narrator, who chooses prudence over charity toward Bartleby",
+    "evidence_b": "Deckard, who lacks the empathy he tests for",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Lack of empathy in the powerful is a common theme and the two works handle it in unrelated ways, one through passive refusal and the other through a manhunt.",
+    "spoiler": false
+  }
+}

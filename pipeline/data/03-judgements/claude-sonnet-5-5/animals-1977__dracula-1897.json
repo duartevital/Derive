@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__dracula-1897",
+  "a": "animals-1977",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Predation appears in both, but Animals uses it as class satire of capitalism while Dracula uses it as foreign invasion and contagion, so the shared idea is only a loose metaphor.",
+    "evidence_a": "The dogs as ruthless predators",
+    "evidence_b": "Count Dracula, the foreign predator",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Predator imagery is too generic to link a class allegory with a vampire novel.",
+    "spoiler": false
+  }
+}

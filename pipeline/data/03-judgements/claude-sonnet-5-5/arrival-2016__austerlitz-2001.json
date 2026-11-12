@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__austerlitz-2001",
+  "a": "arrival-2016",
+  "b": "austerlitz-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.74,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry quiet grief and fragmentary images of a lost loved one in a grey palette, but that fits many elegiac works, and the sharper contrast of time direction depends on Arrival's midpoint reveal.",
+    "evidence_a": "the daughter's life in fragments",
+    "evidence_b": "the propaganda reel where Austerlitz thinks he sees his mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hushed grief, muted grey visuals and withheld fragments describe countless elegiac works, so the line would not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

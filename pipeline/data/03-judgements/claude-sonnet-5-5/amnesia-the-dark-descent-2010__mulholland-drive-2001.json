@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__mulholland-drive-2001",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a mind that erases its own guilt ever be rid of it? Daniel wakes in Brennenburg with no memory and a note from himself. Rita, the amnesiac in Mulholland Drive, finds clues of a hidden crime leaking in.",
+    "evidence_a": "Daniel, who drank a potion to forget and leaves notes to himself",
+    "evidence_b": "Rita, the amnesiac whose dreamlike story keeps leaking clues of a crime",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The link depends on a late reveal in Mulholland Drive, and its ambiguity differs from the game's clearer discovery of complicity.",
+    "spoiler": true
+  }
+}

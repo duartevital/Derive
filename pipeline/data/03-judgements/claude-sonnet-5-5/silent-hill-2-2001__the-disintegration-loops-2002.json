@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__the-disintegration-loops-2002",
+  "a": "silent-hill-2-2001",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a grieving, uneasy stillness, but the link stays at general melancholy, and the repeating double of the wife and the fraying tape loops do different things.",
+    "evidence_a": "Numb melancholy in empty rooms, static and fog",
+    "evidence_b": "Slow mourning in the fraying tape loops",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Grief, decay and repetition appear in many works, and the one concrete match (static and crackle) is a surface texture.",
+    "spoiler": false
+  }
+}
