@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { buildLabels, checkConcepts, recurringIdeas, slug, userMessage, type ProfileFile } from "./concepts.ts";
+import { buildLabels, checkConcepts, growSeeds, normId, recurringIdeas, slug, userMessage, type Concept, type ProfileFile } from "./concepts.ts";
 
 const profile = (id: string, themes: string[], symbols: string[] = []): ProfileFile => ({
   id,
@@ -34,9 +34,9 @@ test("userMessage lists adaptations and groups labels under each work", () => {
 
 test("checkConcepts drops a concept made only of a work and its adaptation", () => {
   const concept = { name: "Borrowed memory", concept_type: "theme" as const, definition: "d", label_ids: ["L002", "L004"] };
-  const res = checkConcepts({ concepts: [concept] }, labels, ["a", "b", "c"], [["c", "b"]]);
+  const res = checkConcepts({ concepts: [concept] }, labels, ["a", "b", "c"], [["c", "b"]], { min: 2 });
   assert.deepEqual(res.dropped, [{ name: "Borrowed memory", reason: "only a work and its adaptation" }]);
-  const wider = checkConcepts({ concepts: [{ ...concept, label_ids: ["L001", "L002", "L004"] }] }, labels, ["a", "b", "c"], [["c", "b"]]);
+  const wider = checkConcepts({ concepts: [{ ...concept, label_ids: ["L001", "L002", "L004"] }] }, labels, ["a", "b", "c"], [["c", "b"]], { min: 2 });
   assert.equal(wider.kept.length, 1);
 });
 
@@ -50,6 +50,8 @@ test("checkConcepts drops single-work concepts and reports unknown and reused id
     },
     labels,
     ["a", "b", "c", "d"],
+    [],
+    { min: 2 },
   );
   assert.deepEqual(res.kept.map((c) => [c.id, c.works]), [["concept-borrowed-memory", ["b", "c"]]]);
   assert.deepEqual(res.dropped, [{ name: "Lonely copy", reason: "1 work(s)" }]);
@@ -66,7 +68,10 @@ test("checkConcepts flags concepts above the cap and medium words", () => {
     { concepts: [{ name: "Shared idea", concept_type: "mood", definition: "Felt by every viewer", label_ids: ls.map((l) => l.id) }] },
     ls,
     many.map((p) => p.id),
+    [],
+    { target: 4, max: 5 },
   );
+  assert.deepEqual(res.over_target, ["concept-shared-idea"]);
   assert.deepEqual(res.over_cap, ["concept-shared-idea"]);
   assert.deepEqual(res.medium_words, [{ concept: "concept-shared-idea", words: ["viewer"] }]);
 });
@@ -82,4 +87,33 @@ test("recurringIdeas checks near-duplicate edges against concepts", () => {
     { works: ["b", "c", "x", "y"], concept: "concept-m" },
     { works: ["b", "x", "z"], concept: undefined },
   ]);
+});
+
+test("growSeeds keeps seed labels across renumbering and adds the model's labels once", () => {
+  const seed: Concept = {
+    id: "concept-borrowed-memory", name: "borrowed memory", concept_type: "theme", definition: "d", works: ["b", "c"],
+    labels: [{ id: "L900", work: "b", kind: "theme", text: "Borrowed memory" }, { id: "L901", work: "c", kind: "theme", text: "Gone" }],
+  };
+  const res = growSeeds([seed], labels, [{ id: "concept-borrowed-memory", label_ids: ["L001", "L002", "L999"] }, { id: "concept-nope", label_ids: [] }]);
+  assert.deepEqual(res.seeds[0].labels.map((l) => l.id), ["L002", "L001"]);
+  assert.deepEqual(res.seeds[0].works, ["a", "b"]);
+  assert.deepEqual(res.lost, ["concept-borrowed-memory: Gone"]);
+  assert.deepEqual(res.unknown, ["L999", "concept-nope"]);
+});
+
+test("checkConcepts keeps seeds whatever their size and does not let new concepts reuse their labels", () => {
+  const seed: Concept = { id: "concept-seed", name: "seed", concept_type: "mood", definition: "d", works: ["b"], labels: [labels[1]] };
+  const res = checkConcepts(
+    { concepts: [{ name: "New idea", concept_type: "theme", definition: "d", label_ids: ["L002", "L001", "L004"] }] },
+    labels, ["a", "b", "c"], [], { min: 2, seeds: [seed] },
+  );
+  assert.deepEqual(res.kept.map((c) => [c.id, c.works]), [["concept-seed", ["b"]], ["concept-new-idea", ["a", "c"]]]);
+  assert.deepEqual(res.reused_ids, ["L002"]);
+});
+
+test("normId restores dropped leading zeros", () => {
+  assert.equal(normId("L96"), "L096");
+  assert.equal(normId("L096"), "L096");
+  assert.equal(normId("L1234"), "L1234");
+  assert.equal(normId("concept-x"), "concept-x");
 });

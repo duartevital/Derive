@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A: concept nodes and `embodies` edges on the 29 works, then concepts in the app. Steps 1 to 3 done: the app loads `web/public/graph.json` (29 works, 16 concepts, 149 judged and 57 `embodies` edges, all AI-inferred and unreviewed, plus 4 factual). Part A done: concepts are selectable and help a lot. Part B (towards 120 works) is planned; steps 7 to 10 done: 121 works in `pipeline/works.yaml`, all ingested and profiled. Next: step 11, concepts at 120 works (1 or 2 model calls). Milestones 0 and 1 are done.
+Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A done: the app loads `web/public/graph.json` (29 works, 16 concepts, all edges AI-inferred and unreviewed), and concepts help a lot. Part B (towards 120 works): steps 7 to 11 done, so 121 works are ingested and profiled and 44 concepts cover all of them; the app still shows part A's graph until the export in step 14. Next: step 12, local embeddings and candidate pairs (free, new dependency).
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build` (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 
