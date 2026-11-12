@@ -1,6 +1,6 @@
 # MVP Specification
 
-_2026-11-11_
+_2026-11-12_
 
 ## Goal
 
@@ -8,7 +8,7 @@ Prove one thing: a stranger can open the site, click around for five minutes, an
 
 ## Scope
 
-_Personal side project: self-hosted static site, no budget beyond a domain._
+_Personal side project: static site (Cloudflare Pages for now, self-hosted later), no budget beyond a domain._
 
 **In:** a read-only web app with one pre-built graph, node and edge panels, dimension filter, random start, shareable trail via URL.
 

@@ -1,10 +1,10 @@
 # Project Vision
 
-_Last updated: 2026-11-10_
+_Last updated: 2026-11-12_
 
 ## Context
 
-This is a personal side project: built in spare time, self-hosted, no budget beyond a domain. Success means a finished, good-looking thing you're proud of. Growth is not the goal.
+This is a personal side project: built in spare time, hosted free now and self-hosted later, no budget beyond a domain. Success means a finished, good-looking thing you're proud of. Growth is not the goal.
 
 ## One sentence
 
