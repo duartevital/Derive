@@ -1,0 +1,24 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__frostpunk-2018",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each cruelty begins as a practical measure against a threat, then escalates past need: prisoners tortured for a substance to repel the shadow, child labour and executions adopted to keep the city warm.",
+    "evidence_a": "Torturing prisoners to harvest a substance to repel the pursuer, escalating to sadism",
+    "evidence_b": "Laws permitting child labour, forced shifts and executions offered as practical options",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Survival-justified cruelty is a common theme, and the works differ in that one reveals guilt retrospectively while the other makes the player complicit in real time."
+  }
+}

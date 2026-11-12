@@ -1,0 +1,24 @@
+{
+  "pair": "hiroshima-mon-amour-1959__to-the-moon-2011",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Both ask whether painful memory of the dead should be kept or let go. She dreads her dead German lover fading from memory, while a mother wipes her surviving son's memory of his dead brother, and both leave the answer open.",
+    "evidence_a": "She is anguished that her dead first love is fading from memory (\"forgetting as a second death\")",
+    "evidence_b": "A mother erases her surviving son's memory after one child dies; the doctors dispute altering his history",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The film is about witnessing and the limits of understanding an atrocity, while the game is about merciful deception, so the shared question on forgetting is only one strand of each."
+  }
+}

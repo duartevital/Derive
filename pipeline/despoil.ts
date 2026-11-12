@@ -1,0 +1,67 @@
+// Milestone 2 step 13 (milestone-2.md D13): one small call per edge accepted with judge.v2, rewriting its
+// explanation without spoilers, with question edges opening on the question, and marking links that only
+// work through a twist. Cheaper than judging again: the call sees two titles, the dimension, the explanation
+// and the evidence, not the profiles. The original judgement file is kept.
+// Reads 03-judgements/<model>/, writes 03-despoiled/<pair id>.json. Finished pairs are skipped.
+//
+//   npx tsx pipeline/despoil.ts --dry               calls and expected tokens
+//   npx tsx pipeline/despoil.ts --limit 5           the next 5
+//   npx tsx pipeline/despoil.ts                     all that are left
+
+import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { parseArgs } from "node:util";
+import { fileURLToPath } from "node:url";
+import { z } from "zod";
+import { callLLM, type Effort, type Model } from "./lib/llm.ts";
+import { notDone, quote } from "./lib/skip.ts";
+import { mediumWordsIn } from "./profile.ts";
+
+const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
+const DATA_DIR = join(PIPELINE_DIR, "data");
+export const PROMPT_VERSION = "despoil.v1";
+const MODEL: Model = "claude-sonnet-5-5";
+const EFFORT: Effort = "medium";
+const JUDGE_DIR = join(DATA_DIR, "03-judgements", MODEL);
+const OUT_DIR = join(DATA_DIR, "03-despoiled");
+// Measured on the first 5 calls: the CLI adds most of the input; the prompt and edge are under 1k tokens.
+const PER_CALL = { input: 3_250, output: 800 };
+
+export const Rewrite = z.object({ explanation: z.string(), spoiler: z.boolean(), changed: z.string().nullable() });
+
+export function userMessage(titleA: string, titleB: string, j: { dimension: string; explanation: string; evidence_a: string; evidence_b: string }): string {
+  return [
+    `Work A: ${titleA}`,
+    `Work B: ${titleB}`,
+    `Dimension: ${j.dimension}`,
+    `Explanation: ${j.explanation}`,
+    `Evidence in A: ${j.evidence_a}`,
+    `Evidence in B: ${j.evidence_b}`,
+  ].join("\n");
+}
+
+async function main() {
+  const { values } = parseArgs({ options: { limit: { type: "string" }, dry: { type: "boolean", default: false } } });
+  const accepted = readdirSync(JUDGE_DIR)
+    .map((f) => JSON.parse(readFileSync(join(JUDGE_DIR, f), "utf8")))
+    .filter((j) => j.prompt_version === "judge.v2" && j.judgement.verdict === "accept")
+    .sort((x, y) => (x.pair < y.pair ? -1 : 1));
+  const { todo, skipped } = notDone(accepted, (j) => join(OUT_DIR, `${j.pair}.json`));
+  const run = todo.slice(0, values.limit ? Number(values.limit) : todo.length);
+  console.log(`${accepted.length} judge.v2 accepts; ${skipped} already rewritten, ${todo.length} left. This run: ${quote(run.length, PER_CALL)}.`);
+  if (values.dry) return;
+
+  const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
+  const title = (id: string) => JSON.parse(readFileSync(join(DATA_DIR, "00-raw", `${id}.json`), "utf8")).title;
+  mkdirSync(OUT_DIR, { recursive: true });
+  for (const j of run) {
+    const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user: userMessage(title(j.a), title(j.b), j.judgement), schema: Rewrite, effort: EFFORT, label: `despoil:${j.pair}` });
+    const r = res.output;
+    writeFileSync(join(OUT_DIR, `${j.pair}.json`), JSON.stringify({ pair: j.pair, model: res.model, prompt_version: res.promptVersion, before: j.judgement.explanation, ...r }, null, 2) + "\n");
+    const words = r.explanation.split(/\s+/).filter(Boolean).length;
+    const flags = [words > 40 && "OVER-40-WORDS", mediumWordsIn(r.explanation).length && "MEDIUM", r.spoiler && "SPOILER"].filter(Boolean).join(" ");
+    console.log(`${j.pair}  ${r.changed ? "changed" : "same"}  ${flags}\n   ${r.explanation}`);
+  }
+}
+
+if (import.meta.main) await main();

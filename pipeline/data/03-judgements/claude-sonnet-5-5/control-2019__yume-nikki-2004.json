@@ -1,0 +1,24 @@
+{
+  "pair": "control-2019__yume-nikki-2004",
+  "a": "control-2019",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both offer uneasy, disorienting exploration of empty surreal spaces with an abrupt ending, but that is generic to surreal exploration games, and Control's combat, found documents and institutional plot differ sharply from Yume Nikki's silence and lack of plot.",
+    "evidence_a": "Shifting brutalist tower with oblique documents and abrupt ending",
+    "evidence_b": "Hub of dream doors with no plot and abrupt balcony ending",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared disorientation and withheld meaning would hold for many surreal or horror exploration games, so the line tells the reader nothing specific."
+  }
+}

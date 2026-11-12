@@ -1,0 +1,24 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-remains-of-the-day-1989",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Each is told in retrospect by a formal, self-justifying narrator whose propriety stops him acting on feeling. The reader sees the failure he explains away: the lawyer moving offices rather than helping, Stevens calling the maids' dismissal \"insignificant.\"",
+    "evidence_a": "Lawyer narrator relocates his office instead of helping the dying clerk, while justifying himself",
+    "evidence_b": "Stevens recounts the maids' dismissal as 'insignificant' and retreats into duty at the end",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is close to a generic unreliable-narrator link, and the two differ: Bartleby's narrator is the employer and the unknowable figure is another man, while Stevens is a servant whose own inner life is the mystery."
+  }
+}

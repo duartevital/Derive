@@ -1,0 +1,24 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__playtime-1967",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "playtime-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic and end in a breakdown of an ordered setting, but Alice's court collapses because one person defies it and ends in a dream reveal. Playtime's restaurant collapses by accident into communal joy, so the resemblance is only generic.",
+    "evidence_a": "Trial ends when Alice calls the court a pack of cards",
+    "evidence_b": "Unfinished restaurant falling apart into carnival",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Absurd systems that unravel are common to many satires, and the two collapses differ in cause, agency and tone."
+  }
+}

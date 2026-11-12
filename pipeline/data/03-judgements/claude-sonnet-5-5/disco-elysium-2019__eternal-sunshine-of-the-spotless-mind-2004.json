@@ -1,0 +1,24 @@
+{
+  "pair": "disco-elysium-2019__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "disco-elysium-2019",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Each man's identity is tied to a lost love he can't remember: the detective rebuilds himself from the wreckage it caused, while the patient finds that erasing her would erase part of himself.",
+    "evidence_a": "Amnesiac detective discovers his collapse was caused by a lost love, and rebuilds his identity through the murder investigation",
+    "evidence_b": "Procedure that deletes a lover also removes what made the protagonist who he is",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Amnesia and memory loss are a shared premise, and the two handle it differently: one recovers memory as a mystery, the other deletes it as a choice."
+  }
+}

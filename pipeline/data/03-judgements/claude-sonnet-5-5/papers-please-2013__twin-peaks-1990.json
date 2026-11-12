@@ -1,0 +1,24 @@
+{
+  "pair": "papers-please-2013__twin-peaks-1990",
+  "a": "papers-please-2013",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is bureaucratic complicity under an authoritarian state, the other is hidden rot and possession in a small town; the only overlap, a hidden darkness behind ordinary routine, is too generic to pass the swap test.",
+    "evidence_a": "Stamping approve/deny as cruelty delivered through procedure",
+    "evidence_b": "Respectable town concealing abuse, with evil inhabiting a family friend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show everyday routine masking harm, but that is true of countless works and the profiles show no distinctive shared handling."
+  }
+}

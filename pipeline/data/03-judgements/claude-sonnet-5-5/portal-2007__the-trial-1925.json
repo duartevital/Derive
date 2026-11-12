@@ -1,0 +1,24 @@
+{
+  "pair": "portal-2007__the-trial-1925",
+  "a": "portal-2007",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Each keeps its subject moving through an ordeal on a promised resolution the system never means to deliver: the cake behind the tests, the acquittal dangled by lawyers and officials. Both deliver the menace in a flat, deadpan register.",
+    "evidence_a": "Promised cake revealed as a lie by backstage graffiti",
+    "evidence_b": "Lawyers and intermediaries promising acquittal or insight, delivering only postponement",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "This is the generic Kafkaesque pairing, and the two differ sharply: Portal's subject escapes and the voice is chirpy, while Josef K. is executed in a system that never states what it wants."
+  }
+}

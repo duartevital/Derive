@@ -1,6 +1,6 @@
 # MVP Specification
 
-_2026-11-11_
+_2026-11-12_
 
 ## Goal
 
@@ -60,6 +60,7 @@ Edge
   provenance    factual | ai_inferred | curated | community
   source_ref    string      (Wikidata statement, URL, or model+prompt version)
   reviewed      bool
+  spoiler       bool        (the link rests on an ending, twist or late reveal; shown behind a click)
 ```
 
 Multiple edges between the same two nodes are allowed, one per dimension.
@@ -108,7 +109,7 @@ Creators are metadata on the work in the MVP, not nodes. Adding them as nodes pu
 Title, year, medium, creators, description. Then connections grouped by dimension, each a row: other node, explanation, provenance mark. Hovering a row highlights the edge. Clicking it travels there. A "more distant" section holds the high-surprise edges.
 
 ### Edge panel
-Both endpoints, dimension, explanation in large type, strength, provenance with source. If other edges exist between the same pair, list them as "also connected by". Link out to sources.
+Both endpoints, dimension, explanation in large type (behind a "reveal" click when the edge is marked `spoiler`), strength, provenance with source. If other edges exist between the same pair, list them as "also connected by". Link out to sources.
 
 ### Controls
 - **Dimension chips:** toggle which edge dimensions are visible. One tap to see only mood connections.

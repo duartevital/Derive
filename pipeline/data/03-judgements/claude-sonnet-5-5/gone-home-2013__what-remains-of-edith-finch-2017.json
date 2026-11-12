@@ -1,0 +1,24 @@
+{
+  "pair": "gone-home-2013__what-remains-of-edith-finch-2017",
+  "a": "gone-home-2013",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A journal written to one specific relative, a sister or an unborn son, is read aloud through an empty house. The player turns out to be its intended recipient, receiving the family's story only after the writer has gone.",
+    "evidence_a": "Younger sister's journal entries addressed to the returning older sister, voiced as rooms are searched",
+    "evidence_b": "Journal addressed to an unborn child, with the reveal that the narrator died and the visitor is her son",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are first-person house-exploration games with voiced journals, so the pairing leans on genre convention, and the author's absence is a departure in one and a death in the other."
+  }
+}

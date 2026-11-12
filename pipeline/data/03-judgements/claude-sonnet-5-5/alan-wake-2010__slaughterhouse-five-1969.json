@@ -1,0 +1,24 @@
+{
+  "pair": "alan-wake-2010__slaughterhouse-five-1969",
+  "a": "alan-wake-2010",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Both give the outcome away early, so tension comes from how and why rather than whether. Alan finds manuscript pages describing events before they happen, and Billy's death and the world's end are announced early, in passing.",
+    "evidence_a": "Manuscript pages found out of order foretelling coming events",
+    "evidence_b": "Protagonist's death and end of the world announced early and in passing",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Alan's foreknowledge is a trap he can try to resist, while Vonnegut's is a fatalist's calm, so the shared structure may mask opposite attitudes toward it."
+  }
+}

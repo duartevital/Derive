@@ -1,0 +1,24 @@
+{
+  "pair": "memento-2000__neuromancer-1984",
+  "a": "memento-2000",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each protagonist is offered a comforting fiction about a dead lover and must choose whether to live in it. Leonard burns the photo and keeps his purposeful lie; Case refuses the beach simulation of his murdered lover and moves on.",
+    "evidence_a": "Burning the photograph to keep hunting a self-made story about his wife's death",
+    "evidence_b": "Gray beach simulation of a murdered lover that he must refuse to continue",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The comfort is self-chosen and internal in one work but an externally constructed trap in the other, so the parallel may be looser than it sounds."
+  }
+}

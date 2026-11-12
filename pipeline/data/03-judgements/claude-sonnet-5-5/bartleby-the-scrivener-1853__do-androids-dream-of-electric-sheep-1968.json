@@ -1,0 +1,24 @@
+{
+  "pair": "bartleby-the-scrivener-1853__do-androids-dream-of-electric-sheep-1968",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "do-androids-dream-of-electric-sheep-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve strained compassion and deadpan unease, but Bartleby's opaque refusal and a narrator's prudent flight have no real counterpart in Androids' empathy test and counterfeit animals, so the overlap stays at the level of general mood and moral tone.",
+    "evidence_a": "Narrator moves his office rather than help Bartleby",
+    "evidence_b": "Empathy test and the tended fake toad",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared deadpan tone and \"what do we owe others\" framing fit many bleak literary works, so the line would not tell a reader anything specific."
+  }
+}

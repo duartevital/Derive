@@ -1,0 +1,24 @@
+{
+  "pair": "music-has-the-right-to-children-1998__year-zero-2007",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold their story and rely on fragments, but the moods and textures are opposites (warm nostalgic haze versus hostile paranoid noise), so the overlap is generic to experimental electronic albums.",
+    "evidence_a": "Clipped, looped child-voice fragments that hint at conversations and never resolve",
+    "evidence_b": "Fifteen-ish character fragments implying an unseen story, with noisy dissolving endings",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Withheld meaning and degraded textures are common to much electronic music, and the two albums use them for opposite emotional ends."
+  }
+}

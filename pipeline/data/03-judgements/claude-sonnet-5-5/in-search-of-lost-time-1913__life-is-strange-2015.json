@@ -1,0 +1,24 @@
+{
+  "pair": "in-search-of-lost-time-1913__life-is-strange-2015",
+  "a": "in-search-of-lost-time-1913",
+  "b": "life-is-strange-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve returning to the past through an object (a tea-soaked cake, a photograph), but one is passive involuntary memory and the other is a power to rewrite events, so the shared idea is only the generic theme of time and memory.",
+    "evidence_a": "cake dipped in tea triggering involuntary memory",
+    "evidence_b": "photograph used as a doorway to rewind the past",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Recovering a past by accident and in order to savor it is the opposite of rewinding it to change outcomes, so the link rests on a surface resemblance of past-access triggers."
+  }
+}

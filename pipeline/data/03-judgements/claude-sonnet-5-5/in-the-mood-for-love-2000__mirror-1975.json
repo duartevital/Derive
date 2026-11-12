@@ -1,0 +1,24 @@
+{
+  "pair": "in-the-mood-for-love-2000__mirror-1975",
+  "a": "in-the-mood-for-love-2000",
+  "b": "mirror-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.871,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry aching nostalgia and withhold something central (unseen spouses, unseen adult hero), but this is a generic art-film kinship, and the restrained unconsummated love and the fragmentary autobiographical guilt are different ideas.",
+    "evidence_a": "Spouses never shown; secret whispered into a ruin wall and sealed",
+    "evidence_b": "Adult protagonist's face withheld; three timelines converge on a death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Withholding a character and melancholic nostalgia are shared by many arthouse films, so the link would hold for many other pairs."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "catch-22-1961__the-truman-show-1998",
+  "a": "catch-22-1961",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Neither is held by walls: the airman by a rule no one can produce, Truman by a staged drowning that planted a fear of water. Each gets out only by rowing or sailing away.",
+    "evidence_a": "A quoted but never produced rule; rowing away to a neutral country",
+    "evidence_b": "Staged drowning planting a water phobia; sea crossing to the exit door",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Escape by boat is a common ending, and the traps differ in kind: a bureaucratic paradox versus a deliberate, benevolent-seeming stage set."
+  }
+}

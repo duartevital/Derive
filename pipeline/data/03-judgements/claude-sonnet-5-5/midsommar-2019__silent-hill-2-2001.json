@@ -1,0 +1,24 @@
+{
+  "pair": "midsommar-2019__silent-hill-2-2001",
+  "a": "midsommar-2019",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A grieving protagonist's unspoken pain is given outward form by the place itself. The commune echoes Dani's wails, and the town manifests James's guilt as an executioner. Each ends with that inner state discharged in fire or punishment.",
+    "evidence_a": "Villagers mimicking Dani's screams and moans, then the temple burning",
+    "evidence_b": "Town reshaping into James's private hell, with the blade-dragging executioner",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The mechanisms differ: the commune's mirroring is real, communal and comforting, while the town's projection is private and punishing, so the shared idea is loose."
+  }
+}

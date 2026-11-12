@@ -1,0 +1,24 @@
+{
+  "pair": "portal-2007__the-stanley-parable-2013",
+  "a": "portal-2007",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "One dry, courteous voice commands a silent worker through an emptied, sterile workplace, and its politeness makes the mounting threat funny and uneasy together. The incinerator, with a cherished box in one and a baby in the other, is where the joke turns cold.",
+    "evidence_a": "Chirpy supervising voice, 'euthanizing' euphemisms, companion cube sent to the incinerator",
+    "evidence_b": "Dry narrator over an empty office, baby-and-incinerator button loop",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is an obvious pairing, and the shared mood leans on a general similarity in setup (voice, empty facility, silent player) more than a distinct idea."
+  }
+}

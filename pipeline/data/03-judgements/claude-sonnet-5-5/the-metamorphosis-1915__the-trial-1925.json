@@ -1,0 +1,24 @@
+{
+  "pair": "the-metamorphosis-1915__the-trial-1925",
+  "a": "the-metamorphosis-1915",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.877,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Each protagonist helps carry out a judgment nobody states aloud. Gregor starves himself into the absence his family wants, and Josef K. absorbs a guilt never named until a quiet, shameful execution.",
+    "evidence_a": "Gradual starvation complying with the family's unspoken wish",
+    "evidence_b": "Guilt absorbed without a charge, ending in a quiet quarry execution",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is the signature Kafka pattern, so the link may rest on shared authorship more than on a distinct idea, and Gregor's family is a private circle while K.'s court is an institution."
+  }
+}

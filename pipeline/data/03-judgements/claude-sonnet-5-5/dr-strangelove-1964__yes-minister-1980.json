@@ -1,0 +1,24 @@
+{
+  "pair": "dr-strangelove-1964__yes-minister-1980",
+  "a": "dr-strangelove-1964",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both satirise leaders who don't control their institutions, but that holds for most political satire, and the mechanisms differ: an automatic doomsday device versus a civil servant's deliberate stalling.",
+    "evidence_a": "Doomsday device nobody was told about; president can't recall the bomber",
+    "evidence_b": "Permanent official defeats the minister through committees and stalling",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any political satire about elected leaders and entrenched systems (The Thick of It, Veep) would fit the same sentence equally well."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "hereditary-2018__nier-automata-2017",
+  "a": "hereditary-2018",
+  "b": "nier-automata-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both reveal late that events were designed by hidden parties, but this is a generic conspiracy-twist shared by many works, and the structures differ: one mid-story rupture versus repeated replays, with a bleak ending versus an earned hopeful one.",
+    "evidence_a": "Coronation recasting the family's ordeal as the matriarch's plan",
+    "evidence_b": "Repeated playthroughs revealing the commander's lie and the engineered war",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link reduces to \"a hidden design explains everything\", which fits countless conspiracy or fate stories and ignores the opposite endings."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "frostpunk-2018__year-zero-2007",
+  "a": "frostpunk-2018",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The overlap, people trading principles or freedoms for safety under pressure, is generic to dystopias, and the works differ in mode: one makes the player the ruler, the other gives a chorus of subjects in fragmentary noise.",
+    "evidence_a": "Laws permitting child labour and executions presented as practical options",
+    "evidence_b": "Bureau of Morality stripping civil liberties in the name of safety",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any authoritarian dystopia pair would satisfy \"fear justifies lost freedoms\", so the line names no idea unique to these two."
+  }
+}

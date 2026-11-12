@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__picnic-at-hanging-rock-1975",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v3",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "An ancient, silent mass of stone acts on people who approach it and is never explained. The monolith and Hanging Rock both defy the characters' understanding and order, and the stories decline to supply an answer.",
+    "evidence_a": "Silent black monolith that triggers change and is never explained",
+    "evidence_b": "Ancient rock whose crevices take the girls, resisting settlers' measurement and order",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many mystery or art-house works withhold explanations, and the monolith is a catalyst for evolution while the rock is a threat tied to colonial and repressed-desire themes, so the two stones function differently.",
+    "spoiler": false
+  }
+}

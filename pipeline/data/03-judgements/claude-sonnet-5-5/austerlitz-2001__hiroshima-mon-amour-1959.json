@@ -1,0 +1,24 @@
+{
+  "pair": "austerlitz-2001__hiroshima-mon-amour-1959",
+  "a": "austerlitz-2001",
+  "b": "hiroshima-mon-amour-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Documentary footage of atrocity is set against private loss, and neither work lets it hand the past back: Austerlitz can only guess at his mother's face in a ghetto reel, while the newsreel images of victims meet the refrain \"you saw nothing.\"",
+    "evidence_a": "propaganda reel of a ghetto in which he thinks he sees his mother",
+    "evidence_b": "newsreel images of victims set against the man's refrain that she has seen nothing",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Holocaust and atrocity-memory works commonly use archival images and fragmentary memory, so the link may be a shared genre convention rather than a specific kinship."
+  }
+}

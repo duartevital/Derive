@@ -1,0 +1,24 @@
+{
+  "pair": "rebecca-1938__what-remains-of-edith-finch-2017",
+  "a": "rebecca-1938",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A preserved bedroom turns a house into a monument to the dead that rules the living. Rebecca's room is kept intact by Mrs Danvers; the Finch bedrooms are sealed by Edith's mother.",
+    "evidence_a": "Rebecca's preserved bedroom kept as a shrine by Mrs Danvers",
+    "evidence_b": "Sealed memorial bedrooms of dead Finch relatives, closed by Edith's mother",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The preserved room is a stock Gothic motif, and the motives differ: Danvers keeps Rebecca's room out of devotion, while Edith's mother seals the rooms to protect her children."
+  }
+}

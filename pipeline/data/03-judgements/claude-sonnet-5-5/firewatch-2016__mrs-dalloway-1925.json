@@ -1,0 +1,24 @@
+{
+  "pair": "firewatch-2016__mrs-dalloway-1925",
+  "a": "firewatch-2016",
+  "b": "mrs-dalloway-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve kinship between people who never meet, but in Firewatch it is a sustained radio relationship and in Mrs Dalloway it is a hostess's one-off imagined kinship with a stranger's suicide, so the shared idea is too loose.",
+    "evidence_a": "Henry and Delilah's relationship formed only over the radio",
+    "evidence_b": "Clarissa feels kinship with Septimus on hearing of his suicide at the party",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two kinds of unmet connection differ (mutual and ongoing versus one-sided and imagined), and the rest of the profiles (summer setting, grief, regret) are generic overlap."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "frankenstein-1818__the-witch-2015",
+  "a": "frankenstein-1818",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each asks whether monstrousness is born or made by others' verdicts: the creature turns to murder only after being rejected for his looks, and Thomasin signs the devil's book only after her family has blamed her for everything.",
+    "evidence_a": "The creature, kind and self-educated, turns to murder after repeated rejection for his appearance",
+    "evidence_b": "Thomasin, scapegoated by her family, signs the devil's book and ascends with the coven",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Thomasin is accused of witchcraft and chooses a bargain with an evil that really exists, while the creature is rejected for his appearance and has no such choice. The two cases are not parallel."
+  }
+}

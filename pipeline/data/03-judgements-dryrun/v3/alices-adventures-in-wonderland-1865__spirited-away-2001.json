@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__spirited-away-2001",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v3",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Eating and drinking in the other world reshapes bodies, and the girl's grip on who she is rests on something fragile: Alice's half-recalled lessons, or a name a witch can take.",
+    "evidence_a": "Drink me/Eat me size changes leaving Alice unable to recite what she knew",
+    "evidence_b": "Witch takes a character of the child's name; parents turn into pigs after eating",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "This is a well-worn portal-fantasy comparison, and the identity markers (memory versus name) work quite differently.",
+    "spoiler": false
+  }
+}

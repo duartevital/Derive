@@ -1,0 +1,24 @@
+{
+  "pair": "lemonade-2016__the-downward-spiral-1994",
+  "a": "lemonade-2016",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are concept albums following one figure's emotional trajectory in sequence, but that is a shared format, and the arcs point opposite ways: Lemonade climbs to communal reconciliation, while The Downward Spiral subtracts toward dissolution.",
+    "evidence_a": "Eleven named grief stages ending in forgiveness and redemption",
+    "evidence_b": "Single descent from rage to suicide, bound by a recurring chromatic piano motif",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any concept album with a staged emotional arc would fit this link, and the two works' arcs and moods diverge more than they match."
+  }
+}

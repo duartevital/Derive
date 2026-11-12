@@ -1,0 +1,24 @@
+{
+  "pair": "in-search-of-lost-time-1913__in-the-aeroplane-over-the-sea-1998",
+  "a": "in-search-of-lost-time-1913",
+  "b": "in-the-aeroplane-over-the-sea-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The past returns through a bodily sensation rather than chronology: cake dipped in tea reopens a whole lost world, and skin against grass does the same in these dream-memories. Both trust the sensory flash over deliberate recollection.",
+    "evidence_a": "Cake dipped in tea and uneven paving stones restoring lost worlds",
+    "evidence_b": "Nostalgia returning as associations like skin against grass",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Proust's involuntary memory is lucid and ultimately composed into meaning, while the album's bodily memory is fragmentary fantasy mixed with horror, so the resemblance may be loose."
+  }
+}

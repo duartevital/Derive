@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__story-of-your-life-1998",
+  "a": "memento-2000",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v3",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Each interleaves two strands whose order bends to mirror the protagonist's relation to time: a man with no new memories, told partly backward, and a linguist who recalls her daughter's life before it happens, told out of sequence.",
+    "evidence_a": "Colour strand running backward in blocks, interleaved with a monochrome forward strand, for an amnesiac",
+    "evidence_b": "Alien-language decoding interleaved with second-person future-tense memories of a daughter",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Nonlinear interleaved structure is common, and the two works use it for opposite conditions (losing the past versus knowing the future).",
+    "spoiler": false
+  }
+}

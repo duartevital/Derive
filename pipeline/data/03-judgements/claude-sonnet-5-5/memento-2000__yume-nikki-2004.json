@@ -1,0 +1,24 @@
+{
+  "pair": "memento-2000__yume-nikki-2004",
+  "a": "memento-2000",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end on a late image that recasts the journey, but Memento's reveal explains everything while Yume Nikki's balcony jump deliberately explains nothing, so the shared idea is only a generic twist ending plus surface disorientation.",
+    "evidence_a": "Final reveal as the instant photo develops, exposing his guilt",
+    "evidence_b": "Balcony-jump image unlocked after collecting all 24 transformations",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Memento resolves its mystery through explicit revelation, whereas Yume Nikki's meaning is withheld by design, so the endings work in opposite ways."
+  }
+}

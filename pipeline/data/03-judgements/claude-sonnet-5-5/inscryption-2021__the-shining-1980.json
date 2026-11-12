@@ -1,0 +1,24 @@
+{
+  "pair": "inscryption-2021__the-shining-1980",
+  "a": "inscryption-2021",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic, disorienting dread in an isolated space, but this is shared horror genre mood; the specific mechanisms (a card-game host rewriting rules versus a hotel's impossible architecture and undecidable haunting) do not meet in one idea.",
+    "evidence_a": "Dim cabin with shadowy host who rewrites the rules",
+    "evidence_b": "Impossible hotel architecture and mirrored apparitions",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any isolated-setting horror work would fit the same claustrophobic, disorienting description, so the line fails the swap test."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "solaris-1961__the-metamorphosis-1915",
+  "a": "solaris-1961",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are claustrophobic dread and an unexplained central phenomenon, which many weird-fiction works share, and the two works use them differently: Solaris is cosmic and cerebral, while Kafka's is domestic and economic.",
+    "evidence_a": "Crew confined in a hovering station with returned visitors",
+    "evidence_b": "Gregor confined behind a locked bedroom door",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A critic could say both ask whether a being that is not what it was (Harey, Gregor) is still the one you loved, but the profiles treat this very differently, so the link is forced."
+  }
+}

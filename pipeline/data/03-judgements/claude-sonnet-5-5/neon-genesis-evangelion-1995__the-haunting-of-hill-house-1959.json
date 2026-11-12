@@ -1,0 +1,24 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-haunting-of-hill-house-1959",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.878,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lonely protagonist and psychological claustrophobia, but Shinji's drive for a father's approval and Eleanor's embrace of a house as home are different dynamics, and the endings (affirming self-acceptance versus chosen death) diverge.",
+    "evidence_a": "Shinji fighting for his estranged father's approval; womb inside the machine",
+    "evidence_b": "Eleanor wanting to stay in the house and driving into a tree",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on generic loneliness and psychological-horror overlap that would fit many works with troubled protagonists."
+  }
+}

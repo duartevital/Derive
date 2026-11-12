@@ -27,6 +27,7 @@ Rules:
 | D9 | Embedding model | `@huggingface/transformers` (transformers.js) in Node with a small English model (`bge-small-en-v1.5`, 384 dimensions) on CPU. New dependency; the model downloads once (about 35 MB) into a git-ignored folder. Four vectors per work: themes and questions, mood, aesthetic, narrative | Step 12 | decided 2026-11-11: as proposed; cap 8 and K = 3 set 2026-11-12 in step 12 |
 | D10 | Candidate pairs per work | Per facet, the top k nearest works, plus works sharing a concept, plus one distant pick (close on one facet, far on the rest, other medium); pairs already judged are skipped; at most 8 new candidates per work (12 in the first draft; changed in step 12, where 8 at K = 3 gave every work at least 5 candidates for fewer calls than K = 2 with 12). k is chosen in step 12 from how many of Milestone 0's 149 accepts fall inside the top k on the 29 works. That recall is an upper bound: top 3 of 28 works is a far bigger share than top 3 of 119, and bridges across neighbourhoods cannot be measured on the 29 | Step 12 | decided 2026-11-11: as proposed; cap 8 and K = 3 set 2026-11-12 in step 12 |
 | D11 | Concepts at 120 works | `concepts.v3` receives the 16 existing concepts (id, name, definition) and must keep them, so their ids stay stable for `?focus` and later trails; it may add works to them and adds new ones, to about 40 in total. 3 to 12 works per concept, hard cap 18 (15% of 120). Runs before candidates, because shared concepts are a candidate source | Step 11 | decided 2026-11-11: as proposed |
+| D13 | Spoilers in explanations | Decided 2026-11-12, after the first 150 judgements: 82 of the 220 accepts so far gave away endings or twists (Silent Hill 2's twist, Laura Palmer's killer), because the rubric asks for a concrete element from each work. `judge.v3` draws concrete elements from premise, setup, character traits, imagery, sound and structure; links that only work through a twist may still be accepted, worded vaguely and marked with a new `spoiler` field (shown behind a click in Milestone 3). `question` edges open with the question itself. The 220 accepts judged with `judge.v2` (149 from Milestone 0, 71 from step 13's first run) get one cheap rewrite call each with the same rules instead of being judged again | Step 13 | decided 2026-11-12 |
 | D12 | Cap on judged edges per work | Open until the degree distribution at 120 works is visible (step 14). `AI_ARCHITECTURE.md` suggests about 8; the Milestone 0 graph has up to 19 and reads fine | Step 14 | open |
 
 ## Part A: concepts on the 29 works
@@ -107,12 +108,16 @@ Notes from step 11: the step 1 concepts moved to `pipeline/data/05-concepts-seed
 - [x] `pipeline/candidates.ts` writes `02-candidates.json` per D10, ordered round-robin by work (each work's best candidate first), so a run stopped early still gives every work its strongest pairs. Each work's distant pick is third in its list, so the first two rounds are close pairs. Every candidate stores its trigger (facet, `concept` or `distant:<facet>`) and score
 - [x] Quote the judge run: number of candidate pairs and expected tokens. **909 pairs: about 5.64M input and 673k output tokens.** Triggers: mood 252, narrative 153, concept 147, themes 146, aesthetic 110, distant 101; 570 across media, 279 with an album
 
-### 13. Judge (model, about 700 to 1,100 calls) — PR 7
-- [ ] `judge.ts` reads `02-candidates.json`; unchanged `judge.v2`, Sonnet 5.5, effort medium, so old and new edges are comparable. Each judgement also stores the facet that triggered the candidate
-- [ ] Runs of a size you choose each time (150 calls is about 0.9M input tokens), outside working hours. Log every run below
+### 13. Judge (model, 909 calls plus about 230 small ones) — PR 7
+- [x] `judge.ts` reads `02-candidates.json` (`--candidates`), Sonnet 5.5, effort medium. Each judgement also stores the facet that triggered the candidate. `--limit` counts only pairs still to judge
+- [x] First run with `judge.v2`: 150 pairs. Then paused for spoilers (D13). 71 accepted (47%): across media 44/85, same medium 27/65, with an album 15/40. Dimensions: theme 34, question 21, narrative 9, mood 4, aesthetic 3. Specificity 3 on 64 of 71. 4 accepts over 40 words, 6 name a medium. Higher than Milestone 0's 37%: this run holds every work's two closest candidates
+- [x] `judge.v3` per D13, with a `spoiler` field; tested on about 10 pairs (including Amnesia ↔ Silent Hill 2, Kafka on the Shore ↔ Twin Peaks, 2001 ↔ Picnic at Hanging Rock) into a dry-run folder before any full run. Results in `03-judgements-dryrun/v3/`: the twists are gone or vague, Amnesia ↔ Silent Hill 2 and Kafka on the Shore ↔ Twin Peaks are marked `spoiler`, question edges open with the question; 3 of the 5 new pairs accepted. `judge.ts --out` writes a trial run elsewhere
+- [ ] `pipeline/despoil.ts`: one call per `judge.v2` accept (220), given the two titles, dimension, explanation and evidence; returns a rewritten explanation and `spoiler`. Writes `pipeline/data/03-despoiled/<pair id>.json`; the original judgement is kept. Written and tried on 5 (one over 40 words, one still hinting at an ending but marked `spoiler`); a call measures about 3.2k input and 0.8k output tokens, so the remaining 215 are about 0.7M input
+- [ ] The remaining 759 candidate pairs with `judge.v3`, in runs of a size you choose each time (150 calls is about 0.9M input tokens), outside working hours. Log every run below
 
 ### 14. Filters, export and checks (free) — PR 8
 - [ ] `filter.ts` on all accepted edges; decide D12 from the degree distribution
+- [ ] `export.ts` uses the rewritten explanation where one exists and carries `spoiler` onto each edge
 - [ ] `export.ts` builds the full graph; checks: connected, no orphans, no concept above 18 works. Report works per medium, edges per work, acceptance rate overall, across media and for albums
 
 ### 15. The app at full size (no model calls) — PR 8
@@ -129,6 +134,9 @@ Calls and tokens from `calls.jsonl` after each run.
 | 2026-11-11 | Concepts, `concepts.v2`, Sonnet | 1 | 15.7k | 5.3k |
 | 2026-11-11 | Profiles, `profile.v2`, Sonnet × 92 new works (2 runs) | 92 | 1.11M | 159k |
 | 2026-11-11 | Concepts, `concepts.v3` + `concepts-cover.v1`, Sonnet | 2 | 73k | 9.5k |
+| 2026-11-12 | Judge, `judge.v2`, Sonnet × first 150 candidates | 150 | 934k | 118k |
+| 2026-11-12 | Judge trial, `judge.v3`, Sonnet × 10 pairs (dry-run folder) | 10 | 66k | 9.4k |
+| 2026-11-12 | Spoiler rewrite trial, `despoil.v1`, Sonnet × 5 edges | 5 | 16k | 3.9k |
 
 ## Outcome
 

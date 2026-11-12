@@ -1,0 +1,24 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__mulholland-drive-2001",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Both show a mind rewriting a lover to dull the pain, and the rewrite leaks. The protagonist smuggles her into unrelated memories, while the dreamer's pliable amnesiac version of the lover she had killed keeps surfacing clues of the crime.",
+    "evidence_a": "Protagonist hides his lover in unrelated memories during the erasure",
+    "evidence_b": "Amnesiac, pliable double of the murdered lover, with crime clues leaking through",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The motives differ: one is a deliberate commercial erasure ending in hope, the other a guilt-driven dream ending in despair, so the parallel may be looser than it sounds."
+  }
+}

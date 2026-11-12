@@ -1,0 +1,24 @@
+{
+  "pair": "firewatch-2016__life-is-strange-2015",
+  "a": "firewatch-2016",
+  "b": "life-is-strange-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are choice-driven games with creeping unease and a mystery, but Firewatch's choices cannot change the outcome and its mystery deflates, while Life Is Strange's rewinds and final sacrifice decide everything and its mystery escalates, so the shared idea is only genre-level.",
+    "evidence_a": "Choices only colour the relationship; anticlimactic mundane explanation",
+    "evidence_b": "Rewind power and final two-way sacrifice; serial-killer reveal",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The two are near opposites on choice and consequence, so any line would stretch a shared label like 'creeping unease' beyond what the profiles support."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "ex-machina-2014__nineteen-eighty-four-1949",
+  "a": "ex-machina-2014",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both involve a trusting protagonist whose supposedly private alliance is secretly watched, but this is mostly shared surveillance subject matter, and the betrayals work differently (a machine using her examiner versus a regime's agents trapping a rebel).",
+    "evidence_a": "Power cuts give Caleb and Ava brief privacy while Nathan watches",
+    "evidence_b": "The rented room above the shop is monitored and the trusted figures are regime agents",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "This is the generic surveillance-dystopia parallel, and the manipulation runs in opposite directions, with a captive mind exploiting a human in one and a state exploiting a human in the other."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pair": "the-wire-2002__yes-minister-1980",
+  "a": "the-wire-2002",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The institution outlasts every reformer who passes through it. Ministers come and go while the permanent officials stay and every reform dies in committee. The city's cycles likewise end with new people in old roles.",
+    "evidence_a": "Each cycle ends with the same patterns continuing, new people in old roles",
+    "evidence_b": "Ministers come and go while the permanent official defeats reform through committees and stalling",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The tone differs completely (comic versus fatalist), and a pairing of institutional satires such as The Thick of It would make the same point."
+  }
+}

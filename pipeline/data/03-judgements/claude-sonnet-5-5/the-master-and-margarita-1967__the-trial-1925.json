@@ -1,0 +1,24 @@
+{
+  "pair": "the-master-and-margarita-1967__the-trial-1925",
+  "a": "the-master-and-margarita-1967",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Humiliation of petty officials is played as comedy that never cancels the threat beneath it: warders flogged in a storage room, bribe-takers turned into hogs, while arrest and disappearance stay real.",
+    "evidence_a": "Bribe-takers and informers turned into hogs amid slapstick, with disappearances underneath",
+    "evidence_b": "Officials flogging the men who arrested the protagonist, played deadpan in a storage room",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Comedy laced with menace is a standard trait of totalitarian-era satire, and the tones differ: Bulgakov's is anarchic farce, Kafka's is dry and airless."
+  }
+}

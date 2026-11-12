@@ -1,0 +1,24 @@
+{
+  "pair": "house-of-leaves-2000__the-shining-1980",
+  "a": "house-of-leaves-2000",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "A building's interior outgrows its exterior: an endless gray hallway inside a Virginia house, hotel rooms and windows that cannot physically fit together. Each makes the space itself the thing that lies to you.",
+    "evidence_a": "Ash-gray labyrinth inside a family house larger than its exterior",
+    "evidence_b": "Hotel interior whose rooms and windows cannot physically fit together",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is a well-known pairing, since House of Leaves openly echoes The Shining, and impossible architecture is a common haunted-house device."
+  }
+}

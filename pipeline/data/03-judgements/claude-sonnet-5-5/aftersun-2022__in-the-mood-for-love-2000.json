@@ -1,0 +1,24 @@
+{
+  "pair": "aftersun-2022__in-the-mood-for-love-2000",
+  "a": "aftersun-2022",
+  "b": "in-the-mood-for-love-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold the central truth and end on a ritual gesture, but one is a surge of release (the dance) and the other a burial of a secret (the wall), so the shared idea is just art-house elision.",
+    "evidence_a": "Airport goodbye turning into the dance floor, father's fate unstated",
+    "evidence_b": "Secret whispered into a ruined wall and sealed with mud",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unspoken feeling and elliptical, withholding structure appear in many quiet retrospective dramas, and the two endings work in opposite emotional directions."
+  }
+}

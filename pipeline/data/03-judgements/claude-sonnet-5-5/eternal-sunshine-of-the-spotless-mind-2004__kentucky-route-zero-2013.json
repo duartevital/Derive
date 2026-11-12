@@ -1,0 +1,24 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__kentucky-route-zero-2013",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "kentucky-route-zero-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend wry absurdity with melancholy and cool blue palettes, but this is a broad tonal overlap that fits many arthouse works, and their themes, structures and central questions diverge.",
+    "evidence_a": "Bureaucratic, lovesick technicians adding awkward comedy to a tragedy",
+    "evidence_b": "Deadpan bureaucratic detours played straight beside loss",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy inside melancholy is a common indie tone, so the line would hold for many other pairs."
+  }
+}

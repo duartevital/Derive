@@ -1,0 +1,24 @@
+{
+  "pair": "life-is-strange-2015__mrs-dalloway-1925",
+  "a": "life-is-strange-2015",
+  "b": "mrs-dalloway-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both lay dread under an ordinary bright surface and involve a past that won't stay put, but this is generic (small-town teen time-travel versus stream-of-consciousness modernism), and the concrete elements (rewind-induced storm, a stranger's suicide reinterpreted at a party) don't answer the same idea.",
+    "evidence_a": "Rewind power whose fixes summon a storm over the town",
+    "evidence_b": "Veteran's suicide mentioned as gossip at the party",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dread beneath a pleasant surface and the intrusion of the past are shared by many coming-of-age and modernist works, so the link would not distinguish these two."
+  }
+}

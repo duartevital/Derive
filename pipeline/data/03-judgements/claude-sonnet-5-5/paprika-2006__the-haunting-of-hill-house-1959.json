@@ -1,0 +1,24 @@
+{
+  "pair": "paprika-2006__the-haunting-of-hill-house-1959",
+  "a": "paprika-2006",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve repressed inner states surfacing as outside disturbances, but Paprika states this plainly through a device and ends in cathartic rebirth, while Hill House keeps it ambiguous and ends in doom, so the shared idea is generic psychological fantasy.",
+    "evidence_a": "Detective's repressed guilt surfacing in recurring nightmare",
+    "evidence_b": "Eleanor's suppressed resentment possibly driving the disturbances",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The unconscious-made-external premise appears in countless psychological horror and fantasy works, and the tone, ambiguity and resolution are opposite."
+  }
+}

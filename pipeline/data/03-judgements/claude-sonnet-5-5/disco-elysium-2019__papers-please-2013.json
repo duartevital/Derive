@@ -1,0 +1,24 @@
+{
+  "pair": "disco-elysium-2019__papers-please-2013",
+  "a": "disco-elysium-2019",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve blame and impoverished post-war settings, but Disco Elysium's responsibility is about a lost self and Papers Please's is about clerical complicity, so the overlap is only broad genre and setting.",
+    "evidence_a": "Amnesiac detective held accountable for his past self",
+    "evidence_b": "Inspector stamping deny/approve under a tightening rulebook",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both ask how far a person is accountable for harm done within a larger political system, but this is too loose to distinguish them from many political games."
+  }
+}

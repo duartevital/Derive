@@ -1,0 +1,24 @@
+{
+  "pair": "the-trial-1925__the-wicker-man-1973",
+  "a": "the-trial-1925",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v2",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Each protagonist's self-regard helps close the trap. Josef K.'s insistence on innocence, and his entitled blind spots, draw him deeper into the court, as Howie's rigid piety and condescension make him the ideal sacrifice.",
+    "evidence_a": "Accused man's entitled treatment of women and resistance that deepens his entanglement",
+    "evidence_b": "Devout, chaste officer whose virtues qualify him as the sacrifice",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The mechanisms differ: K. is entangled by a court with no stated charge, while Howie is lured by a deliberate plot, and the Trial's moral-blind-spot reading is more ambiguous than Howie's explicit zeal."
+  }
+}

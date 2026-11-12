@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__silent-hill-2-2001",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v3",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a man who hides his own crime from himself ever escape it? One follows a note he wrote to himself, the other a letter from his dead wife, and each trail gradually turns toward the searcher.",
+    "evidence_a": "Amnesia potion and a self-written note guiding the amnesiac down the castle",
+    "evidence_b": "A letter from his dead wife drawing the protagonist into the fog-bound town",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are well-known psychological horror games, so the pairing is obvious, and the link rests on a late reveal of the protagonist's guilt.",
+    "spoiler": true
+  }
+}
