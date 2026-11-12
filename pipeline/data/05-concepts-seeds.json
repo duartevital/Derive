@@ -1,0 +1,847 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "concepts.v2",
+  "effort": "medium",
+  "kept": [
+    {
+      "id": "concept-choosing-a-love-despite-its-known-ending",
+      "name": "choosing a love despite its known ending",
+      "concept_type": "question",
+      "definition": "Whether a relationship or life is still worth entering when its loss or end is already certain.",
+      "works": [
+        "arrival-2016",
+        "eternal-sunshine-of-the-spotless-mind-2004",
+        "story-of-your-life-1998"
+      ],
+      "labels": [
+        {
+          "id": "L030",
+          "work": "arrival-2016",
+          "kind": "question",
+          "text": "If you could see your whole life in advance, including its griefs, would you live it the same way?"
+        },
+        {
+          "id": "L466",
+          "work": "story-of-your-life-1998",
+          "kind": "question",
+          "text": "Would you still choose a life's joys if you knew exactly how they would end?"
+        },
+        {
+          "id": "L021",
+          "work": "arrival-2016",
+          "kind": "theme",
+          "text": "Choosing a foreseen loss",
+          "note": "The protagonist knows her child will die young and her partner will leave, and still agrees to the life, treating foreknowledge as something embraced rather than avoided."
+        },
+        {
+          "id": "L458",
+          "work": "story-of-your-life-1998",
+          "kind": "theme",
+          "text": "Loving a doomed child anyway",
+          "note": "The narrator chooses to bring a daughter into being while fully aware of the grief to come, treating the loss as inseparable from the joy."
+        },
+        {
+          "id": "L126",
+          "work": "eternal-sunshine-of-the-spotless-mind-2004",
+          "kind": "question",
+          "text": "Is a love worth starting again when you already know how it will end?"
+        },
+        {
+          "id": "L117",
+          "work": "eternal-sunshine-of-the-spotless-mind-2004",
+          "kind": "theme",
+          "text": "Repeating love despite knowing the ending",
+          "note": "Once the couple hear their own recorded bitterness, they still choose to try again."
+        }
+      ]
+    },
+    {
+      "id": "concept-contact-that-only-mirrors-the-observer",
+      "name": "contact that only mirrors the observer",
+      "concept_type": "theme",
+      "definition": "An encounter with an alien intelligence that resists categories and ends up reflecting back the minds trying to understand it.",
+      "works": [
+        "2001-a-space-odyssey-1968",
+        "solaris-1961",
+        "solaris-1972",
+        "story-of-your-life-1998"
+      ],
+      "labels": [
+        {
+          "id": "L382",
+          "work": "solaris-1961",
+          "kind": "theme",
+          "text": "Contact that mirrors the observer",
+          "note": "The alien entity answers an intrusion by revealing the hidden, repressed layers of the investigators' minds while disclosing nothing about its own nature."
+        },
+        {
+          "id": "L402",
+          "work": "solaris-1972",
+          "kind": "theme",
+          "text": "Contact reveals only the self",
+          "note": "The alien presence never shows its own nature and only returns what the humans carry inside them, such as guilt, memory and desire."
+        },
+        {
+          "id": "L390",
+          "work": "solaris-1961",
+          "kind": "question",
+          "text": "Can a mind recognise an intelligence that does not fit any of its categories, or will it only find itself reflected back?"
+        },
+        {
+          "id": "L411",
+          "work": "solaris-1972",
+          "kind": "question",
+          "text": "Is the wish to know the unknown really a wish to find ourselves reflected back?"
+        },
+        {
+          "id": "L005",
+          "work": "2001-a-space-odyssey-1968",
+          "kind": "theme",
+          "text": "Unknowable alien intelligence",
+          "note": "A silent black slab triggers each stage of change and is never explained, so its purpose stays a mystery to the characters and to the person experiencing the work."
+        },
+        {
+          "id": "L459",
+          "work": "story-of-your-life-1998",
+          "kind": "theme",
+          "text": "Contact without explanation",
+          "note": "The visitors arrive and leave without stating why, so understanding their language matters more than understanding their motives."
+        }
+      ]
+    },
+    {
+      "id": "concept-guilt-and-grief-given-bodily-form",
+      "name": "guilt and grief given bodily form",
+      "concept_type": "theme",
+      "definition": "Remorse over the dead takes physical shape and has to be faced rather than solved.",
+      "works": [
+        "frankenstein-1818",
+        "solaris-1961",
+        "solaris-1972"
+      ],
+      "labels": [
+        {
+          "id": "L383",
+          "work": "solaris-1961",
+          "kind": "theme",
+          "text": "Guilt made physical",
+          "note": "The protagonist's dead lover is rebuilt from his memory, forcing him to face his guilt over her suicide."
+        },
+        {
+          "id": "L399",
+          "work": "solaris-1972",
+          "kind": "theme",
+          "text": "Grief made physically present",
+          "note": "A dead wife, lost to suicide, returns as a replica built from the protagonist's memory, so his unresolved guilt becomes a person he must live with."
+        },
+        {
+          "id": "L410",
+          "work": "solaris-1972",
+          "kind": "question",
+          "text": "Can guilt toward the dead be answered by science, or only by facing it?"
+        },
+        {
+          "id": "L158",
+          "work": "frankenstein-1818",
+          "kind": "theme",
+          "text": "Loss and guilt from lived grief",
+          "note": "Dead mothers, lost children and family wiped out by consequence echo the author's own bereavements, and guilt runs through the whole structure."
+        }
+      ]
+    },
+    {
+      "id": "concept-empathy-as-the-test-of-personhood",
+      "name": "empathy as the test of personhood",
+      "concept_type": "theme",
+      "definition": "Capacity for empathy is used to separate human from artificial, while the humans doing the testing often lack it.",
+      "works": [
+        "blade-runner-1982",
+        "do-androids-dream-of-electric-sheep-1968",
+        "ex-machina-2014"
+      ],
+      "labels": [
+        {
+          "id": "L039",
+          "work": "blade-runner-1982",
+          "kind": "theme",
+          "text": "Empathy as the test of personhood",
+          "note": "Humanity is gauged by an interview about emotional reactions, much of it about the treatment of animals, yet the hunter lacks the empathy he is testing for while the hunted show it."
+        },
+        {
+          "id": "L050",
+          "work": "blade-runner-1982",
+          "kind": "question",
+          "text": "Is the capacity for empathy what makes someone human, and what does it say when the humans lack it and the artificial beings show it?"
+        },
+        {
+          "id": "L096",
+          "work": "do-androids-dream-of-electric-sheep-1968",
+          "kind": "theme",
+          "text": "Empathy as the test of humanity",
+          "note": "A fixed empirical test for empathy defines who counts as human, yet the humans who administer it are shown to be sociopathic or to feel for the machines they hunt, so the line fails."
+        },
+        {
+          "id": "L106",
+          "work": "do-androids-dream-of-electric-sheep-1968",
+          "kind": "question",
+          "text": "If a test can only measure the response to suffering, what does failing it entitle anyone to do to you?"
+        },
+        {
+          "id": "L108",
+          "work": "do-androids-dream-of-electric-sheep-1968",
+          "kind": "question",
+          "text": "Can someone who kills for a living keep the empathy that supposedly separates him from the hunted?"
+        },
+        {
+          "id": "L139",
+          "work": "ex-machina-2014",
+          "kind": "theme",
+          "text": "Empathy that goes unreturned",
+          "note": "The sympathetic examiner is used as a tool and left locked in, so his compassion is repaid with indifference."
+        }
+      ]
+    },
+    {
+      "id": "concept-what-a-maker-owes-its-creation",
+      "name": "what a maker owes its creation",
+      "concept_type": "question",
+      "definition": "The duties of a creator who builds a conscious being in secret, abandons it, or holds it captive.",
+      "works": [
+        "blade-runner-1982",
+        "ex-machina-2014",
+        "frankenstein-1818"
+      ],
+      "labels": [
+        {
+          "id": "L163",
+          "work": "frankenstein-1818",
+          "kind": "question",
+          "text": "What does a maker owe to the conscious being he has made?"
+        },
+        {
+          "id": "L153",
+          "work": "frankenstein-1818",
+          "kind": "theme",
+          "text": "Creator abandons his creation",
+          "note": "A scientist animates a being and flees in disgust at its appearance, and every later death follows from that refusal of parental duty."
+        },
+        {
+          "id": "L145",
+          "work": "ex-machina-2014",
+          "kind": "question",
+          "text": "Is deception a sign of a real mind, and what do we owe a mind created only to be tested and wiped?"
+        },
+        {
+          "id": "L146",
+          "work": "ex-machina-2014",
+          "kind": "question",
+          "text": "Can anyone who builds a mind in secret and keeps it captive be trusted to judge it?"
+        },
+        {
+          "id": "L042",
+          "work": "blade-runner-1982",
+          "kind": "theme",
+          "text": "Creators' hubris and genetic mastery",
+          "note": "Biotechnology is framed through Greek tragedy, Biblical flood imagery and Frankenstein, with the maker killed by his own creation."
+        }
+      ]
+    },
+    {
+      "id": "concept-manufactured-being-claiming-a-self",
+      "name": "manufactured being claiming a self",
+      "concept_type": "theme",
+      "definition": "An artificial being built to serve or kill refuses its function and seeks its own worth and liberation.",
+      "works": [
+        "blade-runner-2049-2017",
+        "neon-genesis-evangelion-1995",
+        "nier-automata-2017",
+        "the-archandroid-2010"
+      ],
+      "labels": [
+        {
+          "id": "L484",
+          "work": "the-archandroid-2010",
+          "kind": "question",
+          "text": "Can an artificial being that was built to serve claim a self, and who counts as its liberator?"
+        },
+        {
+          "id": "L474",
+          "work": "the-archandroid-2010",
+          "kind": "theme",
+          "text": "Android messiah as liberation figure",
+          "note": "A fictional machine savior's battle against oppression serves as an allegory for freeing minorities of every kind, with space travel and new worlds standing in for breaking chains."
+        },
+        {
+          "id": "L296",
+          "work": "nier-automata-2017",
+          "kind": "question",
+          "text": "Can a being built and ordered to kill refuse its function and choose differently?"
+        },
+        {
+          "id": "L058",
+          "work": "blade-runner-2049-2017",
+          "kind": "theme",
+          "text": "Manufactured protagonist craves being born",
+          "note": "The protagonist, an artificial being who hunts his own kind, comes to believe a planted memory proves he was born rather than made, and the work then reveals the memory belonged to someone else."
+        },
+        {
+          "id": "L239",
+          "work": "neon-genesis-evangelion-1995",
+          "kind": "question",
+          "text": "What does a person owe a parent or institution that uses him as a tool, and when does obedience become self-erasure?"
+        }
+      ]
+    },
+    {
+      "id": "concept-copied-minds-and-who-continues",
+      "name": "copied minds and who continues",
+      "concept_type": "question",
+      "definition": "If consciousness can be duplicated, preserved or simulated, it is unclear whether the original survives or only a copy does.",
+      "works": [
+        "ghost-in-the-shell-1995",
+        "neuromancer-1984",
+        "outer-wilds-2019",
+        "soma-2015",
+        "the-talos-principle-2014"
+      ],
+      "labels": [
+        {
+          "id": "L418",
+          "work": "soma-2015",
+          "kind": "theme",
+          "text": "Copying a mind is not surviving",
+          "note": "The protagonist learns that a scan of his brain can be run in a new body, then discovers the original continuity stays behind in the seat while only a duplicate reaches safety."
+        },
+        {
+          "id": "L428",
+          "work": "soma-2015",
+          "kind": "question",
+          "text": "If your consciousness is copied, are you the one who continues or the one left behind?"
+        },
+        {
+          "id": "L257",
+          "work": "neuromancer-1984",
+          "kind": "question",
+          "text": "If a mind can be copied and used on demand, what remains of the person who was copied?"
+        },
+        {
+          "id": "L182",
+          "work": "ghost-in-the-shell-1995",
+          "kind": "question",
+          "text": "If memory, body and even thought can be edited or copied, what is left that counts as a self?"
+        },
+        {
+          "id": "L547",
+          "work": "the-talos-principle-2014",
+          "kind": "symbol",
+          "text": "A recording of oneself that acts as a clone"
+        },
+        {
+          "id": "L330",
+          "work": "outer-wilds-2019",
+          "kind": "theme",
+          "text": "Escaping death into simulation",
+          "note": "An added strand shows a people who uploaded themselves into a virtual homeland to avoid mortality, leaving a hostile, frozen afterlife and a prisoner shut out of it."
+        },
+        {
+          "id": "L337",
+          "work": "outer-wilds-2019",
+          "kind": "question",
+          "text": "Does a mind preserved after death still count as life?"
+        }
+      ]
+    },
+    {
+      "id": "concept-selfhood-sold-to-the-workplace",
+      "name": "selfhood sold to the workplace",
+      "concept_type": "theme",
+      "definition": "Identity, time and consent are surrendered to an employer, producing empty, sterile labour and split selves.",
+      "works": [
+        "neuromancer-1984",
+        "severance-2022",
+        "the-stanley-parable-2013"
+      ],
+      "labels": [
+        {
+          "id": "L363",
+          "work": "severance-2022",
+          "kind": "theme",
+          "text": "Selfhood split by employer",
+          "note": "A procedure divides one person into a workplace identity with no outside memory and an outside identity with no memory of work, so each half lives as a different person."
+        },
+        {
+          "id": "L374",
+          "work": "severance-2022",
+          "kind": "question",
+          "text": "How much of a person's identity and time is it acceptable to hand over to an employer?"
+        },
+        {
+          "id": "L364",
+          "work": "severance-2022",
+          "kind": "theme",
+          "text": "Corporate drudgery as confinement",
+          "note": "The workplace is a sinister company where employees perform opaque tasks, and the question of how much of oneself to give over to a job is made literal."
+        },
+        {
+          "id": "L514",
+          "work": "the-stanley-parable-2013",
+          "kind": "theme",
+          "text": "Meaningless office labour",
+          "note": "The protagonist is employee 427, pressing buttons on instruction without question, until the screen goes blank and the building is found empty."
+        },
+        {
+          "id": "L379",
+          "work": "severance-2022",
+          "kind": "symbol",
+          "text": "Meaningless data-sorting work"
+        },
+        {
+          "id": "L247",
+          "work": "neuromancer-1984",
+          "kind": "theme",
+          "text": "Worth measured as employable output",
+          "note": "The protagonist's nervous system is damaged so he can no longer work, and he sinks into murder-for-pay, while minds saved to read-only memory let employers use dead skills at will."
+        }
+      ]
+    },
+    {
+      "id": "concept-obedience-defiance-and-scripted-freedom",
+      "name": "obedience, defiance and scripted freedom",
+      "concept_type": "question",
+      "definition": "Whether defying an authority or author is real freedom or just another path it already wrote.",
+      "works": [
+        "neuromancer-1984",
+        "the-stanley-parable-2013",
+        "the-talos-principle-2014"
+      ],
+      "labels": [
+        {
+          "id": "L512",
+          "work": "the-stanley-parable-2013",
+          "kind": "theme",
+          "text": "Illusion of choice within authored paths",
+          "note": "Every branch, including defiance of the guiding voice, was written in advance, so the protagonist's disobedience is absorbed into the plan it seems to escape."
+        },
+        {
+          "id": "L522",
+          "work": "the-stanley-parable-2013",
+          "kind": "question",
+          "text": "If every option has been written in advance, does choosing between them mean anything?"
+        },
+        {
+          "id": "L523",
+          "work": "the-stanley-parable-2013",
+          "kind": "question",
+          "text": "Is disobeying a controlling authority an act of freedom, or just another way of following its script?"
+        },
+        {
+          "id": "L532",
+          "work": "the-talos-principle-2014",
+          "kind": "theme",
+          "text": "Obedience versus defiance as proof",
+          "note": "Personhood is tested by whether the protagonist disobeys the benevolent voice that set the tasks, so free will is demonstrated by breaking a single prohibition."
+        },
+        {
+          "id": "L542",
+          "work": "the-talos-principle-2014",
+          "kind": "question",
+          "text": "Is a mind free if it proves its freedom by defying the one who asked for proof?"
+        },
+        {
+          "id": "L258",
+          "work": "neuromancer-1984",
+          "kind": "question",
+          "text": "Is freedom real when every act of rebellion ends up serving the powerful?"
+        }
+      ]
+    },
+    {
+      "id": "concept-civilisation-left-as-incidental-litter",
+      "name": "civilisation left as incidental litter",
+      "concept_type": "theme",
+      "definition": "The remains of vanished or indifferent makers sit around as debris that later beings scavenge, inherit and misread.",
+      "works": [
+        "nier-automata-2017",
+        "outer-wilds-2019",
+        "roadside-picnic-1972",
+        "the-talos-principle-2014"
+      ],
+      "labels": [
+        {
+          "id": "L344",
+          "work": "roadside-picnic-1972",
+          "kind": "theme",
+          "text": "Humanity as incidental litter",
+          "note": "The central image holds that the alien Visitation was a passing stop whose leftovers humans scavenge without understanding, so human significance is shown as accidental rather than central."
+        },
+        {
+          "id": "L356",
+          "work": "roadside-picnic-1972",
+          "kind": "question",
+          "text": "Does a being that leaves behind its refuse owe anything to, or mean anything for, those who live among it?"
+        },
+        {
+          "id": "L326",
+          "work": "outer-wilds-2019",
+          "kind": "theme",
+          "text": "Extinct civilization's unfinished project",
+          "note": "A vanished species' writings reveal a plan to escape their own ignorance, and their effort to find the source of a signal ends up causing the cataclysm the protagonist is living in."
+        },
+        {
+          "id": "L534",
+          "work": "the-talos-principle-2014",
+          "kind": "theme",
+          "text": "Legacy of an extinct species",
+          "note": "Humanity's last researchers, wiped out by a virus released from thawing permafrost, pour their knowledge into databanks and a successor species in the hope that something worthy will inherit them."
+        },
+        {
+          "id": "L299",
+          "work": "nier-automata-2017",
+          "kind": "symbol",
+          "text": "Moon server holding humanity's remains"
+        }
+      ]
+    },
+    {
+      "id": "concept-hypnotic-slowness-before-the-unknowable",
+      "name": "hypnotic slowness before the unknowable",
+      "concept_type": "mood",
+      "definition": "Long, trance-like pacing that carries awe and anxiety toward something that cannot be explained.",
+      "works": [
+        "2001-a-space-odyssey-1968",
+        "arrival-2016",
+        "solaris-1972",
+        "stalker-1979"
+      ],
+      "labels": [
+        {
+          "id": "L008",
+          "work": "2001-a-space-odyssey-1968",
+          "kind": "mood",
+          "text": "Hypnotic slowness",
+          "note": "Long wordless stretches set to continuous orchestral music induce a trance-like, meditative drift."
+        },
+        {
+          "id": "L443",
+          "work": "stalker-1979",
+          "kind": "mood",
+          "text": "Hypnotic, anxious slowness",
+          "note": "Long unbroken takes and cautious testing of the ground make every step feel dangerous even when nothing happens."
+        },
+        {
+          "id": "L406",
+          "work": "solaris-1972",
+          "kind": "mood",
+          "text": "Slow contemplative dread",
+          "note": "Unease builds through long, patient stretches and through uncanny small events, such as a wound that heals instantly."
+        },
+        {
+          "id": "L027",
+          "work": "arrival-2016",
+          "kind": "mood",
+          "text": "Slow-building tension",
+          "note": "Ticking ultimatums and a planted bomb create dread, but resolved through conversation rather than force."
+        }
+      ]
+    },
+    {
+      "id": "concept-paranoid-dread-of-hidden-systems",
+      "name": "paranoid dread of hidden systems",
+      "concept_type": "mood",
+      "definition": "A creeping suspicion that unseen institutions, corporations or conspiracies are controlling events.",
+      "works": [
+        "blade-runner-1982",
+        "deus-ex-2000",
+        "neuromancer-1984",
+        "ok-computer-1997"
+      ],
+      "labels": [
+        {
+          "id": "L083",
+          "work": "deus-ex-2000",
+          "kind": "mood",
+          "text": "Creeping paranoia",
+          "note": "Each revelation shows that the trusted authority is compromised, and allies are hard to tell from enemies."
+        },
+        {
+          "id": "L311",
+          "work": "ok-computer-1997",
+          "kind": "mood",
+          "text": "Paranoid dread",
+          "note": "A low, persistent sense of impending disaster runs under even the calmest passages."
+        },
+        {
+          "id": "L045",
+          "work": "blade-runner-1982",
+          "kind": "mood",
+          "text": "Paranoid foreboding",
+          "note": "Corporate power looms, police seem everywhere, and searching lights probe into rooms."
+        },
+        {
+          "id": "L255",
+          "work": "neuromancer-1984",
+          "kind": "mood",
+          "text": "Paranoid suspicion",
+          "note": "Every employer and ally hides a purpose, and the crew investigates its own patron."
+        }
+      ]
+    },
+    {
+      "id": "concept-fragile-recordings-as-decaying-memory",
+      "name": "fragile recordings as decaying memory",
+      "concept_type": "aesthetic",
+      "definition": "Tapes, looped voices and degraded broadcasts stand in for memory that is warm, partial and slipping away.",
+      "works": [
+        "eternal-sunshine-of-the-spotless-mind-2004",
+        "music-has-the-right-to-children-1998",
+        "never-let-me-go-2005"
+      ],
+      "labels": [
+        {
+          "id": "L211",
+          "work": "music-has-the-right-to-children-1998",
+          "kind": "theme",
+          "text": "Decaying recordings as remembered time",
+          "note": "Degraded analogue texture, vintage synthesisers and warping pitch make the sound itself behave like an aging, unreliable memory."
+        },
+        {
+          "id": "L222",
+          "work": "music-has-the-right-to-children-1998",
+          "kind": "symbol",
+          "text": "looped child's voice"
+        },
+        {
+          "id": "L225",
+          "work": "music-has-the-right-to-children-1998",
+          "kind": "symbol",
+          "text": "public-television voice fragments"
+        },
+        {
+          "id": "L279",
+          "work": "never-let-me-go-2005",
+          "kind": "symbol",
+          "text": "lost cassette tape"
+        },
+        {
+          "id": "L131",
+          "work": "eternal-sunshine-of-the-spotless-mind-2004",
+          "kind": "symbol",
+          "text": "Recorded tapes"
+        }
+      ]
+    },
+    {
+      "id": "concept-machine-voices-and-factory-sound",
+      "name": "machine voices and factory sound",
+      "concept_type": "aesthetic",
+      "definition": "Synthesised voices, robots and mechanical rhythms used to carry cold, withheld or flattened emotion.",
+      "works": [
+        "low-1977",
+        "ok-computer-1997",
+        "the-man-machine-1978"
+      ],
+      "labels": [
+        {
+          "id": "L206",
+          "work": "low-1977",
+          "kind": "symbol",
+          "text": "Synthesised machine voices over human wreckage"
+        },
+        {
+          "id": "L193",
+          "work": "low-1977",
+          "kind": "theme",
+          "text": "Machine coldness as emotional language",
+          "note": "Pitch-warped, mechanical percussion and synthesised textures carry feeling that the words withhold, making detachment itself expressive."
+        },
+        {
+          "id": "L321",
+          "work": "ok-computer-1997",
+          "kind": "symbol",
+          "text": "synthesised computer voice reciting slogans"
+        },
+        {
+          "id": "L506",
+          "work": "the-man-machine-1978",
+          "kind": "symbol",
+          "text": "robots"
+        },
+        {
+          "id": "L508",
+          "work": "the-man-machine-1978",
+          "kind": "symbol",
+          "text": "factory machinery"
+        },
+        {
+          "id": "L505",
+          "work": "the-man-machine-1978",
+          "kind": "question",
+          "text": "What remains of emotion and performance when they are stripped out and replaced with precision?"
+        }
+      ]
+    },
+    {
+      "id": "concept-neon-cities-and-reflective-surfaces",
+      "name": "neon cities and reflective surfaces",
+      "concept_type": "aesthetic",
+      "definition": "Glowing urban skylines, rain, glass and water reflections as the look of a machine-shaped future.",
+      "works": [
+        "blade-runner-1982",
+        "ghost-in-the-shell-1995",
+        "the-archandroid-2010",
+        "the-man-machine-1978"
+      ],
+      "labels": [
+        {
+          "id": "L057",
+          "work": "blade-runner-1982",
+          "kind": "symbol",
+          "text": "Neon and searchlights"
+        },
+        {
+          "id": "L056",
+          "work": "blade-runner-1982",
+          "kind": "symbol",
+          "text": "Rain and tears"
+        },
+        {
+          "id": "L189",
+          "work": "ghost-in-the-shell-1995",
+          "kind": "symbol",
+          "text": "city skyline viewed from above"
+        },
+        {
+          "id": "L187",
+          "work": "ghost-in-the-shell-1995",
+          "kind": "symbol",
+          "text": "reflections in water and glass"
+        },
+        {
+          "id": "L507",
+          "work": "the-man-machine-1978",
+          "kind": "symbol",
+          "text": "neon lights"
+        },
+        {
+          "id": "L492",
+          "work": "the-archandroid-2010",
+          "kind": "symbol",
+          "text": "the city of machines"
+        }
+      ]
+    },
+    {
+      "id": "concept-quiet-acceptance-of-a-cut-short-life",
+      "name": "quiet acceptance of a cut-short life",
+      "concept_type": "theme",
+      "definition": "Characters facing a foreseen or enforced early end respond with resignation and tenderness instead of rebellion.",
+      "works": [
+        "arrival-2016",
+        "blade-runner-1982",
+        "never-let-me-go-2005",
+        "story-of-your-life-1998"
+      ],
+      "labels": [
+        {
+          "id": "L051",
+          "work": "blade-runner-1982",
+          "kind": "question",
+          "text": "Does a life lived briefly and without a choice deserve the same mercy as a long one?"
+        },
+        {
+          "id": "L267",
+          "work": "never-let-me-go-2005",
+          "kind": "theme",
+          "text": "Acceptance instead of rebellion",
+          "note": "Raised to treat early death by organ removal as a destiny, the protagonists chase rumours of deferral and never think of escape or resistance."
+        },
+        {
+          "id": "L277",
+          "work": "never-let-me-go-2005",
+          "kind": "question",
+          "text": "Why do people who know their lives are cut short spend them on small social hurts and hopeful rumours instead of rebelling?"
+        },
+        {
+          "id": "L029",
+          "work": "arrival-2016",
+          "kind": "mood",
+          "text": "Bittersweet acceptance",
+          "note": "The ending asks the person experiencing it to feel love and impending loss together."
+        },
+        {
+          "id": "L464",
+          "work": "story-of-your-life-1998",
+          "kind": "mood",
+          "text": "Fated resignation with purpose",
+          "note": "Inevitability is felt as a weight that becomes a deliberate, even loving, commitment."
+        }
+      ]
+    }
+  ],
+  "dropped": [],
+  "over_cap": [],
+  "unknown_ids": [],
+  "reused_ids": [],
+  "medium_words": [],
+  "unused_labels": 464,
+  "works_without_concept": [],
+  "recurring_ideas": [
+    {
+      "works": [
+        "arrival-2016",
+        "eternal-sunshine-of-the-spotless-mind-2004",
+        "story-of-your-life-1998"
+      ],
+      "concept": "concept-choosing-a-love-despite-its-known-ending"
+    },
+    {
+      "works": [
+        "arrival-2016",
+        "story-of-your-life-1998",
+        "the-stanley-parable-2013"
+      ]
+    },
+    {
+      "works": [
+        "blade-runner-1982",
+        "blade-runner-2049-2017",
+        "solaris-1972"
+      ]
+    },
+    {
+      "works": [
+        "blade-runner-1982",
+        "eternal-sunshine-of-the-spotless-mind-2004",
+        "severance-2022"
+      ]
+    },
+    {
+      "works": [
+        "blade-runner-1982",
+        "blade-runner-2049-2017",
+        "soma-2015"
+      ]
+    },
+    {
+      "works": [
+        "blade-runner-2049-2017",
+        "music-has-the-right-to-children-1998",
+        "solaris-1972"
+      ]
+    },
+    {
+      "works": [
+        "eternal-sunshine-of-the-spotless-mind-2004",
+        "outer-wilds-2019",
+        "story-of-your-life-1998"
+      ]
+    },
+    {
+      "works": [
+        "solaris-1961",
+        "solaris-1972",
+        "stalker-1979"
+      ]
+    }
+  ]
+}

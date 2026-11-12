@@ -87,8 +87,10 @@ Order follows `AI_ARCHITECTURE.md`: works, ingest, profiles, concepts, embedding
 - [x] Runs of up to 50 calls (about 565k input and 90k output tokens each); 2 runs. Flag `low` confidence works; replace or drop them. Done 2026-11-11: 92 calls, all successful; 73 high, 19 medium, 0 low, so nothing replaced. 52 of the 92 profiles name the medium somewhere (mostly "episodes", "audience", "song", "scenes"), against 4 of 29 in Milestone 0; left as is, the judge's filter already flags medium words in explanations. One stray `">` at the start of Trout Mask Replica's `aesthetic` was removed by hand
 
 ### 11. Concepts at 120 works (model, 1 or 2 calls) — PR 5
-- [ ] `pipeline/prompts/concepts.v3.md` and `concepts.ts` per D11: existing concepts as fixed seeds, new ones added. About 2,300 labels: expect about 60k input and 10 to 15k output tokens; if the output is cut off, split the call by label kind
-- [ ] Free checks as in step 1, plus: all 16 existing concept ids still present, no concept above 18 works
+- [x] `pipeline/prompts/concepts.v3.md` and `concepts.ts` per D11: existing concepts as fixed seeds, new ones added. About 2,300 labels: expect about 60k input and 10 to 15k output tokens; if the output is cut off, split the call by label kind
+- [x] Free checks as in step 1, plus: all 16 existing concept ids still present, no concept above 18 works
+
+Notes from step 11: the step 1 concepts moved to `pipeline/data/05-concepts-seeds.json` and are fixed seeds: their labels are matched to the renumbered label ids by work and text, and only labels outside them are offered (2,218 of 2,304). `concepts.v3` (55k input, 5.8k output tokens) kept all 16 seeds, extended 2 and added 24 new concepts, but used one label per work per concept and left 29 works without a concept; the model also wrote 7 label ids without leading zeros (`L96`), which `concepts.ts` now reads correctly, bringing it to 24. A second, smaller call (`concepts-cover.v1`, 18k input, 3.7k output) offered only those 24 works' labels: it extended 9 concepts and added 4. Result in `05-concepts.json`: 44 concepts (21 theme, 9 aesthetic, 7 mood, 7 question), 3 to 11 works each (median 4), 40 across two or more media, every work in at least one (median 1, max 5), 204 `embodies` edges. Weakest new concept: "one maker's total control over the work" (four albums), which is about how the records were made rather than what they say; kept per D4.
 
 ### 12. Embeddings and candidates (free, new dependency) — PR 6
 - [ ] `pipeline/embed.ts` per D9 writes `pipeline/data/06-embeddings.json` (four vectors per work)
@@ -117,6 +119,7 @@ Calls and tokens from `calls.jsonl` after each run.
 | 2026-11-11 | Concepts, `concepts.v1`, Sonnet | 1 | 15.3k | 2.8k |
 | 2026-11-11 | Concepts, `concepts.v2`, Sonnet | 1 | 15.7k | 5.3k |
 | 2026-11-11 | Profiles, `profile.v2`, Sonnet × 92 new works (2 runs) | 92 | 1.11M | 159k |
+| 2026-11-11 | Concepts, `concepts.v3` + `concepts-cover.v1`, Sonnet | 2 | 73k | 9.5k |
 
 ## Outcome
 
@@ -131,5 +134,5 @@ Calls and tokens from `calls.jsonl` after each run.
 | D6: grow to 120 works? | Yes (2026-11-11) |
 | Part B: works per medium | 39 film and TV, 31 books, 26 games, 25 albums (121) |
 | Part B: accepted / judged | |
-| Part B: concepts | |
+| Part B: concepts | 44 (16 kept from part A), 3 to 11 works each, all 121 works covered |
 | Part B: edges per work (min, median, max) | |
