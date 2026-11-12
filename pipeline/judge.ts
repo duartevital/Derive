@@ -6,6 +6,7 @@
 //   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 --candidates --limit 150  next 150 unjudged candidates
 //   npx tsx pipeline/judge.ts --model claude-sonnet-5-5 soma-2015__stalker-1979    selected pairs
 //   add --out 03-judgements-dryrun/v3 to try a new prompt version without touching the real judgements
+//   add --shard 1/2 in one window and --shard 2/2 in another to run two batches in parallel
 // Pairs that already have a judgement file are skipped (--force judges them again); --limit counts only
 // pairs still to judge, so repeating a command continues where the last run stopped. Each run also stops
 // at MAX_RUN_CALLS. --dry prints the calls and expected tokens without calling.
@@ -91,7 +92,7 @@ export function explanationFlags(text: string): string[] {
 }
 
 async function main() {
-  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" }, candidates: { type: "boolean", default: false }, out: { type: "string" }, force: { type: "boolean", default: false }, dry: { type: "boolean", default: false } } });
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { model: { type: "string" }, limit: { type: "string" }, candidates: { type: "boolean", default: false }, out: { type: "string" }, shard: { type: "string" }, force: { type: "boolean", default: false }, dry: { type: "boolean", default: false } } });
   const model = values.model as Model | undefined;
   if (!model) throw new Error("Pass --model (claude-haiku-5-5 or claude-sonnet-5-5)");
   const source = values.candidates ? "02-candidates.json" : "02-pairs.json";
@@ -103,10 +104,15 @@ async function main() {
         return p;
       })
     : all;
+  // --shard 1/2 and --shard 2/2 split the pairs by position in the source file, so two runs in parallel
+  // never take the same pair, whenever each starts.
+  const [part, parts] = (values.shard ?? "1/1").split("/").map(Number);
+  if (!(parts >= 1 && part >= 1 && part <= parts)) throw new Error(`--shard must look like 1/2, got ${values.shard}`);
+  const sharded = selected.filter((p) => all.indexOf(p) % parts === part - 1);
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
   // --out writes elsewhere (a dry run of a new prompt); the default folder holds the judgements export uses.
   const outDir = join(DATA_DIR, values.out ?? join("03-judgements", model));
-  const { todo, skipped } = notDone(selected, (p) => join(outDir, `${p.id}.json`), values.force);
+  const { todo, skipped } = notDone(sharded,(p) => join(outDir, `${p.id}.json`), values.force);
   const pairs = todo.slice(0, values.limit ? Number(values.limit) : todo.length);
   console.log(`${source}: ${skipped} pair(s) already judged, ${todo.length} left. This run: ${quote(pairs.length, PER_CALL.judge)}.`);
   if (values.dry) return;
