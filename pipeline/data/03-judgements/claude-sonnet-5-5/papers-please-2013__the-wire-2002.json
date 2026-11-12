@@ -1,0 +1,25 @@
+{
+  "pair": "papers-please-2013__the-wire-2002",
+  "a": "papers-please-2013",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can one person do right inside an institution that punishes it? The border inspector in Papers, Please must turn strangers away to feed his family. The Wire's police department rewards self-protection over results.",
+    "evidence_a": "The border inspector stamping approve or deny while paying for his family's rent and heat",
+    "evidence_b": "The Wire's police department, built to reward self-protection over results",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Works like Brazil or The Lives of Others share the same institutional-conscience question, so the link is fairly generic.",
+    "spoiler": false
+  }
+}

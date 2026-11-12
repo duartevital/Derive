@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__memento-2000",
+  "a": "disco-elysium-2019",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a man answer for what he cannot remember? Harry Du Bois wakes wrecked in a hotel room and investigates a murder while learning who he was. Leonard hunts his wife's killer with tattoos and notes from his past self.",
+    "evidence_a": "Harry Du Bois, amnesiac detective whose murder case frames discovery of his own past",
+    "evidence_b": "Leonard, who cannot form new memories and relies on tattoos and notes",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Amnesiac investigators are a familiar trope, so the pairing is obvious and the responsibility question is treated very differently in each.",
+    "spoiler": false
+  }
+}

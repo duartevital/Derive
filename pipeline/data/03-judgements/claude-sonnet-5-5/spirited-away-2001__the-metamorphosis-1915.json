@@ -1,0 +1,25 @@
+{
+  "pair": "spirited-away-2001__the-metamorphosis-1915",
+  "a": "spirited-away-2001",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is bodily transformation and work, but Chihiro's parents become pigs through greed while Gregor's change is unexplained and exposes how his family values earning power, so the handling differs.",
+    "evidence_a": "Chihiro's parents turned into pigs",
+    "evidence_b": "Gregor Samsa's transformation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Transformation plus work is a loose category match, and the tone, cause and meaning of the change differ completely.",
+    "spoiler": false
+  }
+}

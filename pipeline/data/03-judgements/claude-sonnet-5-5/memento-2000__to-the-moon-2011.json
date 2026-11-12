@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__to-the-moon-2011",
+  "a": "memento-2000",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Memento's colour strand runs backward in short blocks, so Leonard's causes arrive after their effects. To the Moon walks back through Johnny's life from old age to childhood, so the origin of his wish comes last.",
+    "evidence_a": "Memento's backward colour strand, opening with a reversed killing, following Leonard",
+    "evidence_b": "To the Moon's reverse walk through Johnny's memories, from old age to childhood, via linking objects",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Reverse chronology is a known device, and the line rests on structure alone without touching the deeper shared concern with comforting false memories.",
+    "spoiler": false
+  }
+}

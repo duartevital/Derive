@@ -1,0 +1,25 @@
+{
+  "pair": "never-let-me-go-2005__the-turn-of-the-screw-1898",
+  "a": "never-let-me-go-2005",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a single retrospective voice and withheld explanations in a muted English country house, but the voices differ (Kathy's chatty calm versus the governess's hedged suspicion) and the link is mostly shared genre habits.",
+    "evidence_a": "Kathy's calm, digressive recollection",
+    "evidence_b": "the governess's hedged manuscript",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Circling narration and withheld facts are common to many gothic and retrospective novels, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

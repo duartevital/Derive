@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__the-master-and-margarita-1967",
+  "a": "nineteen-eighty-four-1949",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can truth outlast a state that edits or denies it? Winston's job is dropping records into the memory hole's furnace. The Master burns his own manuscript and is told it cannot be destroyed.",
+    "evidence_a": "Winston rewriting records and dropping originals into the memory hole furnace",
+    "evidence_b": "The Master's manuscript that cannot burn",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many works about totalitarian states pair record destruction with truth, and the two books answer the question very differently, so it is not clearly kept open in both.",
+    "spoiler": false
+  }
+}

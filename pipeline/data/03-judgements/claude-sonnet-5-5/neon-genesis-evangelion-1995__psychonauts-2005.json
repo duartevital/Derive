@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__psychonauts-2005",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "psychonauts-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a boy and a father, and both use psychology, but Evangelion's despairing, tragic treatment of a father's use of his son differs sharply from Psychonauts' comic, healing mind-entering, so the shared idea stays at category level.",
+    "evidence_a": "Shinji, summoned by his estranged father to pilot",
+    "evidence_b": "Raz, who ran from his father to join the psychic camp",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Father-son tension and psychological interiors appear in many works, and the tone and handling here are opposite.",
+    "spoiler": false
+  }
+}

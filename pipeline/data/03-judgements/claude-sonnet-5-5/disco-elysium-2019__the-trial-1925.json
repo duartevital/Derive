@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__the-trial-1925",
+  "a": "disco-elysium-2019",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a man answer for a wrong he cannot name? Harry, the amnesiac detective, cannot recall what he did. Josef K. is never told what he is charged with.",
+    "evidence_a": "Harry, the amnesiac detective who wakes in a wrecked room",
+    "evidence_b": "Josef K., prosecuted for an offence never named",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The causes differ: Harry's guilt is real but forgotten, while K.'s is unstated and may be imposed by the system, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

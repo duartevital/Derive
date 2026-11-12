@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__twin-peaks-1990",
+  "a": "silent-hill-2-2001",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use a strange American town and a dead woman's hidden story, but Silent Hill's town projects one man's guilt while Twin Peaks has an external evil, so the shared idea stays at setting and genre level.",
+    "evidence_a": "Silent Hill, the fog-bound town that reshapes itself",
+    "evidence_b": "Twin Peaks, the lumber town with the red-curtained room",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing is an obvious influence pairing, and the underlying mechanisms (projected guilt versus external possession) differ, so any line would be superficial.",
+    "spoiler": false
+  }
+}

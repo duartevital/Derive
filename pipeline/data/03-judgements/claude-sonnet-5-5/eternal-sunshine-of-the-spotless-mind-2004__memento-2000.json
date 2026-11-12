@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__memento-2000",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Joel's memories are erased in reverse, and Leonard's story unfolds backward in short blocks. Each starts after the damage and holds back the why, so causes surface only after their effects.",
+    "evidence_a": "Joel's memories collapsing in reverse order during the erasure",
+    "evidence_b": "Leonard's colour strand moving backward in short blocks",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is an obvious pairing, and the reverse order is motivated differently in each work: erasure in one, short-term memory loss in the other.",
+    "spoiler": false
+  }
+}

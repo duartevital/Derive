@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__gone-home-2013",
+  "a": "alan-wake-2010",
+  "b": "gone-home-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both scatter found pages and journals for the player to collect, but that is a common game device, and the pages work oppositely (Alan Wake's foretell events, Gone Home's recount the past), so no specific shared idea holds.",
+    "evidence_a": "Alan Wake's manuscript pages found out of order",
+    "evidence_b": "Sam's journal entries read aloud",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Collectible documents are a stock device in exploration games, and here they serve opposite purposes, prophecy versus reconstruction.",
+    "spoiler": false
+  }
+}

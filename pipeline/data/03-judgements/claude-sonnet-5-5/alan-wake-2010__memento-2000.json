@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__memento-2000",
+  "a": "alan-wake-2010",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you trust a warning in your own handwriting? Alan Wake finds manuscript pages he cannot remember writing that foretell events. Leonard follows notes and tattoos from a past self he cannot recall.",
+    "evidence_a": "Alan Wake's manuscript pages he cannot remember writing",
+    "evidence_b": "Leonard's notes, photos and tattoos in his own hand",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Alan's pages are supernatural prophecy that proves true, while Leonard's notes are fallible memory aids, so the trust question is handled quite differently.",
+    "spoiler": false
+  }
+}

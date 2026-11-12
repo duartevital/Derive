@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__slaughterhouse-five-1969",
+  "a": "dr-strangelove-1964",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Mass death is told in a flat, clerical voice, so the jokes land and the unease grows. General Turgidson's cheerful toll of ten to twenty million meets Billy Pilgrim's shrugging \"So it goes\".",
+    "evidence_a": "General Turgidson's cheerful casualty estimate of ten to twenty million",
+    "evidence_b": "Billy Pilgrim's \"So it goes\" refrain",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Deadpan black comedy about mass death is a common register, and the pairing of these two Cold War era satires is fairly obvious.",
+    "spoiler": false
+  }
+}

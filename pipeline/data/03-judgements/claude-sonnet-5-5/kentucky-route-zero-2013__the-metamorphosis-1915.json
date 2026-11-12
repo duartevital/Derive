@@ -1,0 +1,25 @@
+{
+  "pair": "kentucky-route-zero-2013__the-metamorphosis-1915",
+  "a": "kentucky-route-zero-2013",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Conway takes a distillery job to pay off a debt, and his injured leg becomes a glowing bone limb. Gregor Samsa wakes as an insect and worries about rent and trains. Debt reshapes a body and nobody asks why.",
+    "evidence_a": "Conway's debt-driven distillery job and glowing skeleton limb",
+    "evidence_b": "Gregor Samsa's unexplained transformation amid family debt, rent and work worries",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Conway's bodily change is gradual and tied to the supernatural road, while Gregor's is instant and the debt is his family's, so the parallel is loose.",
+    "spoiler": false
+  }
+}

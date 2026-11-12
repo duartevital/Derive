@@ -1,0 +1,25 @@
+{
+  "pair": "the-little-prince-1943__to-the-moon-2011",
+  "a": "the-little-prince-1943",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Can you read someone's love while they are still beside you? The Little Prince leaves his vain rose, misreading her bluster. River leaves folded paper rabbits for Johnny, who cannot decode them. Love is clear only later.",
+    "evidence_a": "The Little Prince's vain rose, whose bluster hid love",
+    "evidence_b": "River's paper rabbits and clues that Johnny cannot understand",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Misread love understood too late is a common romantic trope, and the causes differ: youthful pride in one, memory loss and a developmental disorder in the other.",
+    "spoiler": false
+  }
+}

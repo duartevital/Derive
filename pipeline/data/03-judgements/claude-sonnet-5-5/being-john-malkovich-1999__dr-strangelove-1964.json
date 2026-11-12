@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__dr-strangelove-1964",
+  "a": "being-john-malkovich-1999",
+  "b": "dr-strangelove-1964",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both play absurd events deadpan in bureaucratic settings, but that is a generic comic register, and the subjects (possession of a body versus nuclear deterrence) share no specific idea.",
+    "evidence_a": "The half-height office floor and ticketed portal",
+    "evidence_b": "The circular war room table and polite phone calls",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan absurdism inside institutions is shared by many satires, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

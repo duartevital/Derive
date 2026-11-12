@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__the-leftovers-2014",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can people live without an answer for those who vanished? The schoolgirls lost on Hanging Rock and the Departed of Mapleton are never explained, so the telling follows the community that unravels around the gap.",
+    "evidence_a": "Three schoolgirls and a teacher vanishing on Hanging Rock, never explained",
+    "evidence_b": "The Departure of 2% of humanity, never explained, with the Mapleton survivors left behind",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Unexplained disappearance with a withheld cause is a familiar mystery device, and the two differ in scale and tone, one intimate and period, the other global and contemporary.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-master-and-margarita-1967",
+  "a": "ok-computer-1997",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry paranoid dread under a pleasant surface, but the surfaces differ (lullaby sweetness versus slapstick farce) and the same dread fits many political or dystopian works.",
+    "evidence_a": "Lullaby-like sweetness over suicidal words",
+    "evidence_b": "Woland's slapstick pranks with informers and disappearances beneath",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared undertone of paranoia is generic and the comic and gentle surfaces are unlike each other.",
+    "spoiler": false
+  }
+}

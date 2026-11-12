@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__year-zero-2007",
+  "a": "neuromancer-1984",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.736,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel paranoid and cold, but that is shared dystopian mood, and Neuromancer's heist-and-AI plot has no real counterpart in Year Zero's chorus of fragments about civil liberties.",
+    "evidence_a": "Paranoid crew investigating its own patron",
+    "evidence_b": "Paranoid dread under the Bureau of Morality",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared paranoia and cold chrome texture fit nearly any near-future dystopia, so the link would pass the swap test with other works.",
+    "spoiler": false
+  }
+}

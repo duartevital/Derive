@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__memento-2000",
+  "a": "deus-ex-2000",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared paranoia and permanent body marks (augmentations versus Leonard's tattoos) are only loosely parallel, since one is about choosing capabilities and the other about storing facts, so no specific shared idea holds.",
+    "evidence_a": "Irreversible nanotech augmentations",
+    "evidence_b": "Leonard's tattoos as permanent notes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Permanent body modification serves opposite purposes in each work, so the link is a surface echo.",
+    "spoiler": false
+  }
+}

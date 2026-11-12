@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__the-witch-2015",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.719,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who pays when a frightened group needs someone to blame? Eleanor, freed from nursing her mother, is singled out at Hill House. Thomasin is blamed by her Puritan family after her baby brother vanishes.",
+    "evidence_a": "Eleanor, singled out by the group at Hill House",
+    "evidence_b": "Thomasin, blamed by her family after the infant vanishes",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Scapegoating of a young woman in a haunted setting is a familiar horror pattern, and the two situations differ, since Eleanor's exclusion comes later and from friends while Thomasin's comes from her own family.",
+    "spoiler": false
+  }
+}

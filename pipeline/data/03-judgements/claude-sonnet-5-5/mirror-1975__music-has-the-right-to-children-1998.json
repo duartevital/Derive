@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__music-has-the-right-to-children-1998",
+  "a": "mirror-1975",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Newsreel of war and the bomb is cut into the hero's childhood memories in The Mirror. Boards of Canada loop 1970s public-television voices into warm, faded synths. In each, a private past is built from shared footage.",
+    "evidence_a": "Newsreel of war and the atomic bomb cut into domestic memories",
+    "evidence_b": "Looped 1970s public-television voice fragments over detuned synths",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The newsreel in The Mirror marks national history intruding on a family, while the television voices are nostalgic comfort, so the borrowed-source idea is used to different ends.",
+    "spoiler": false
+  }
+}

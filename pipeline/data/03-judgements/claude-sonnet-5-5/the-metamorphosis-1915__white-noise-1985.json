@@ -1,0 +1,25 @@
+{
+  "pair": "the-metamorphosis-1915__white-noise-1985",
+  "a": "the-metamorphosis-1915",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Gregor Samsa wakes as an insect and worries about missing his train. Jack Gladney meets the black airborne toxic cloud with calm, witty talk. In both, real terror arrives in a flat, practical voice that makes it funnier and worse.",
+    "evidence_a": "Gregor Samsa fretting about his train and work while transformed",
+    "evidence_b": "Jack Gladney's calm, aphoristic talk during the black airborne toxic cloud",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Deadpan comedy over dread is common to much absurdist fiction, and the two differ in scale, one confined to a room and the other a media-saturated town.",
+    "spoiler": false
+  }
+}

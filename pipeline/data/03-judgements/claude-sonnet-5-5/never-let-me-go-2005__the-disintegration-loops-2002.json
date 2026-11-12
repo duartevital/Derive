@@ -1,0 +1,25 @@
+{
+  "pair": "never-let-me-go-2005__the-disintegration-loops-2002",
+  "a": "never-let-me-go-2005",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Kathy's chatty, affectionate memories of school and a lost cassette tape soften a terrible fact without ever raising alarm. Basinski's warm, pretty tape loops console in the same way while they slowly fray. Comfort and dread sit together.",
+    "evidence_a": "Kathy's calm, digressive recollection and the lost cassette tape",
+    "evidence_b": "Basinski's warm tape loops that slowly fray",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Soft nostalgia over dread is a common mood, and the loops have no voice or story, so the match is looser than it sounds.",
+    "spoiler": false
+  }
+}

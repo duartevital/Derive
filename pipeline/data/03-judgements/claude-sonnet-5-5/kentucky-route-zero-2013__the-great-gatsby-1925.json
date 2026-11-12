@@ -1,0 +1,25 @@
+{
+  "pair": "kentucky-route-zero-2013__the-great-gatsby-1925",
+  "a": "kentucky-route-zero-2013",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Kentucky Route Zero is about debt, decline and an errand that outlives its sender, while The Great Gatsby is about class and a reinvented self chasing a lost romance, so they share only a loose sense of melancholy.",
+    "evidence_a": "The antiques shop's final delivery to an unreachable address",
+    "evidence_b": "Gatsby's green light at the end of the dock",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wistful longing and decline in both is generic melancholy that fits many works, and the plots, themes and tone differ.",
+    "spoiler": false
+  }
+}

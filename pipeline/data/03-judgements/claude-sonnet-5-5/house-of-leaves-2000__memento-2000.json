@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__memento-2000",
+  "a": "house-of-leaves-2000",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a record be trusted when the person reading it wants to believe it? Johnny Truant's footnotes to a dead man's manuscript contradict the layers beneath. Leonard's Polaroids and tattoos steer him by captions he wrote himself.",
+    "evidence_a": "Johnny Truant's footnotes on Zampanò's manuscript",
+    "evidence_b": "Leonard's Polaroids and tattoos with his own captions",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are 2000 works about unreliable documents, so the pairing is fairly obvious, and Memento's trust problem is about memory while House of Leaves is about layered authorship.",
+    "spoiler": false
+  }
+}

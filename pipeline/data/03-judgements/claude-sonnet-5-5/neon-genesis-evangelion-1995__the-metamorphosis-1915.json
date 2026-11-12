@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-metamorphosis-1915",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does obedience to people who value you only for your use become self-erasure? Shinji climbs into the Eva to win his father's approval. Gregor Samsa keeps shrinking himself for a family that counted on his wages.",
+    "evidence_a": "Shinji piloting the Eva to win his estranged father's approval",
+    "evidence_b": "Gregor Samsa, the breadwinner who hides and shrinks to spare his family",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Shinji is a conscripted pilot fighting for humanity's survival while Gregor is a salaried son, so the shared worth-by-function idea may be broader than these two.",
+    "spoiler": false
+  }
+}

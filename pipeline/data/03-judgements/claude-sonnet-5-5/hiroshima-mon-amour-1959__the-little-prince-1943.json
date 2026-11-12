@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__the-little-prince-1943",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose one about seeing versus not seeing, and the two works use it for different ends: the man's \"you saw nothing\" is about the limits of witnessing atrocity, while the hat-drawing is satire of adult literalism.",
+    "evidence_a": "The man's refrain that she has seen nothing",
+    "evidence_b": "The boa constrictor drawing misread as a hat",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Blindness to the unseen appears in many works, and here it means different things: moral limits of witnessing versus lost childhood imagination.",
+    "spoiler": false
+  }
+}

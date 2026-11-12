@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__we-have-always-lived-in-the-castle-1962",
+  "a": "firewatch-2016",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a retreat into isolation, but Henry's flight from his wife's illness is framed as guilt while the Blackwood sisters' withdrawal is framed as triumph, so the shared idea is only the general category of isolation.",
+    "evidence_a": "Henry in the watchtower, talking to Delilah by radio",
+    "evidence_b": "Merricat and Constance sealed in the three remaining rooms",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Isolation is shared, but its meaning and emotional treatment are opposite in the two works.",
+    "spoiler": false
+  }
+}

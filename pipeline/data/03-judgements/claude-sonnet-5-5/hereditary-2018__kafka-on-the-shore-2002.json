@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__kafka-on-the-shore-2002",
+  "a": "hereditary-2018",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you escape a fate set by a parent, or does resisting feed it? Annie's family in Hereditary grieves under a dead mother's hidden design. Kafka Tamura flees his father's curse and walks into its pattern.",
+    "evidence_a": "Annie's family, arranged by the dead matriarch's hidden plan",
+    "evidence_b": "Kafka Tamura fleeing his father's prophecy",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hereditary's plan is a late reveal and it answers the question with futility, while Kafka on the Shore leaves it ambiguous, so the two are not equally open.",
+    "spoiler": true
+  }
+}

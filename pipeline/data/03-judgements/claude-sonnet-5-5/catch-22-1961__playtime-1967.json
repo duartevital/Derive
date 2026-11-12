@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__playtime-1967",
+  "a": "catch-22-1961",
+  "b": "playtime-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are deadpan satires of a closed system, but Catch-22's circular military rules and creeping dread differ from Playtime's glass-and-steel alienation that ends in release, so the overlap stays at general satire.",
+    "evidence_a": "The rule that is quoted but never produced",
+    "evidence_b": "The unfinished restaurant that falls apart",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan humor about an inescapable institution fits many satires, and the two works diverge on tone and arc.",
+    "spoiler": false
+  }
+}

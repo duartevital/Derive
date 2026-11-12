@@ -1,0 +1,25 @@
+{
+  "pair": "the-great-gatsby-1925__the-metamorphosis-1915",
+  "a": "the-great-gatsby-1925",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gatsby's self-invented dream and class barrier have no real counterpart in Gregor's family-bound worth-as-earner story, and the overlaps (indifferent survivors, a sacrificed outsider) are too general and rest on endings.",
+    "evidence_a": "Gatsby's reinvented self and the green light",
+    "evidence_b": "Gregor's locked bedroom and family dependence on his income",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The two share only a loose notion of people being discarded once they stop serving others, which fits many novels of that era.",
+    "spoiler": false
+  }
+}

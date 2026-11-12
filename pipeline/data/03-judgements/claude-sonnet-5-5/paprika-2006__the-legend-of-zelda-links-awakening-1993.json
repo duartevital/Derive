@@ -1,0 +1,25 @@
+{
+  "pair": "paprika-2006__the-legend-of-zelda-links-awakening-1993",
+  "a": "paprika-2006",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a dreamed world any less real than a waking one? Paprika's dream parade floods the city streets. Marin and the other islanders in Link's Awakening stay real to Link even once their home is called a dream.",
+    "evidence_a": "The dream parade of dolls and appliances flooding the city streets",
+    "evidence_b": "Marin and the islanders living in the sleeping Wind Fish's dream island",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The dream-versus-reality question is common, and the two works handle it in opposite ways, one dissolving the boundary and the other mourning a dreamed world's loss.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__papers-please-2013",
+  "a": "deus-ex-2000",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Whom do you serve when the institution you work for turns unjust? JC Denton, a UNATCO agent, must weigh his employer against his brother who defected. The Arstotzka border inspector weighs the state's rules against his family's needs.",
+    "evidence_a": "JC Denton, UNATCO agent whose brother defected",
+    "evidence_b": "The Arstotzka checkpoint inspector supporting his family",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many stories about employees of corrupt institutions ask this, and the two games handle it very differently, as a conspiracy thriller and a bureaucratic grind.",
+    "spoiler": false
+  }
+}

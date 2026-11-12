@@ -1,0 +1,25 @@
+{
+  "pair": "mrs-dalloway-1925__the-remains-of-the-day-1989",
+  "a": "mrs-dalloway-1925",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Clarissa Dalloway planning her party and Stevens driving west to Miss Kenton both spend a short stretch of present time pulled back to a love given up for propriety. The regret comes sideways, through memory.",
+    "evidence_a": "Clarissa Dalloway, who chose the reliable marriage over Peter Walsh, on the day of her party",
+    "evidence_b": "Stevens, who suppressed his feeling for Miss Kenton, on his motoring journey westward",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Regret over a forgone love in restrained English society is a common literary pattern, and the two differ sharply in voice and mood.",
+    "spoiler": false
+  }
+}

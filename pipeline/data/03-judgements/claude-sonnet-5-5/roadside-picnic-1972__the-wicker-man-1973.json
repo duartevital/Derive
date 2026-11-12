@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__the-wicker-man-1973",
+  "a": "roadside-picnic-1972",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a person being sacrificed for a goal, which appears late in Roadside Picnic and is too generic to carry a line, while the tone, setting and structure differ completely.",
+    "evidence_a": "The stalker's sacrificial companions",
+    "evidence_b": "The wicker effigy",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link drawn from sacrifice or a closed-off community would fit many other works in either genre.",
+    "spoiler": false
+  }
+}

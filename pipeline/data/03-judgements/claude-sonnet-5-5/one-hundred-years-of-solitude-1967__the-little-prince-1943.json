@@ -1,0 +1,25 @@
+{
+  "pair": "one-hundred-years-of-solitude-1967__the-little-prince-1943",
+  "a": "one-hundred-years-of-solitude-1967",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Buendías' private obsessions are tragic and inherited across generations, while the Little Prince's single-minded adults are satirical caricatures, so the shared idea of isolation is only a surface resemblance.",
+    "evidence_a": "The Buendías' obsessions, such as alchemy and the endless making of small golden fish",
+    "evidence_b": "The six single-occupant planets with isolated adults",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Isolated, obsessive people appear in countless fables and family sagas, and the tone and purpose differ completely between the two works.",
+    "spoiler": false
+  }
+}

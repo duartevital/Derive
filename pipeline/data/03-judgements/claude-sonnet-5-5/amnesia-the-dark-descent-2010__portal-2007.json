@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__portal-2007",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece backstory together from found notes and graffiti, but that is common in games, and the lying patron in Amnesia is only a late reveal, while Portal's deadpan comedy and puzzle structure have no counterpart.",
+    "evidence_a": "Daniel's handwritten notes and found diaries",
+    "evidence_b": "Graffiti in backstage areas",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Environmental storytelling through found documents is shared by countless games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

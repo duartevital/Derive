@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-truman-show-1998",
+  "a": "ok-computer-1997",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can affection be sincere when it arrives in the voice of an advert? OK Computer gives its blankest slogans to a synthesised computer voice. Truman's Seahaven neighbours greet him with a daily catchphrase while paid to perform love.",
+    "evidence_a": "Synthesised computer voice reciting slogans",
+    "evidence_b": "Truman's daily catchphrase farewell from paid Seahaven actors",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "OK Computer treats flattened emotion as liberating satire of consumer culture, while The Truman Show stages one man's captivity, so the shared question is framed quite differently.",
+    "spoiler": false
+  }
+}

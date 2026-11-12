@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__the-legend-of-zelda-links-awakening-1993",
+  "a": "inscryption-2021",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.738,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a world that gets erased near the end, which relies on late reveals and is too loose, since the erasures differ in cause and meaning.",
+    "evidence_a": "Inscryption's nested stages inside a buried floppy disk",
+    "evidence_b": "Link's Awakening island as the dream of the Wind Fish",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many games with nested or dreamed worlds would fit equally well, and the shared idea depends on endings.",
+    "spoiler": false
+  }
+}

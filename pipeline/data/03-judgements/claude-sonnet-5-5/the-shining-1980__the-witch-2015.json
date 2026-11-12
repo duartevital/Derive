@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__the-witch-2015",
+  "a": "the-shining-1980",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Isolated families turning on each other under an outside evil is common to many horror works, and the two handle it differently, since The Shining keeps the haunting undecidable while The Witch treats it as plainly real.",
+    "evidence_a": "Jack's rage drawn out by the Overlook Hotel",
+    "evidence_b": "The family's accusations against Thomasin",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea is just the isolated-family horror template, and other works such as The Babadook would fit equally well.",
+    "spoiler": false
+  }
+}

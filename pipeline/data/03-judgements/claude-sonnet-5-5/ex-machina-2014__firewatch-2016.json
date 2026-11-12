@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__firewatch-2016",
+  "a": "ex-machina-2014",
+  "b": "firewatch-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping unease around remote isolation and being watched, but that is shared setting and genre, and the works diverge on what the unease means (real manipulation versus paranoia fed by nothing).",
+    "evidence_a": "The compound where every conversation is secretly watched",
+    "evidence_b": "Henry's radio voice and the ransacked watchtower",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Remote isolated thrillers with a watcher and a single voice of contact would fit this same description.",
+    "spoiler": false
+  }
+}

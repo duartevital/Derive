@@ -1,0 +1,25 @@
+{
+  "pair": "midsommar-2019__the-witch-2015",
+  "a": "midsommar-2019",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a refuge worth taking if it welcomes the wronged and demands blood? Dani, grieving among the Hårga, and Thomasin, blamed by her Puritan family, are each offered a place by a group that costs others their lives.",
+    "evidence_a": "Dani, grieving, offered belonging by the Hårga commune",
+    "evidence_b": "Thomasin, blamed by her family, offered a bargain with the coven and Black Phillip",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The link rests on both endings, and the bright pagan commune and the dark Puritan forest are so different in tone that the shared offer of power to a wronged woman may be a thin pairing.",
+    "spoiler": true
+  }
+}

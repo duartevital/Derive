@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__myst-1993",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a past together from found notes and journals and branch into several endings, but that is shared genre craft, and Amnesia's dread, helplessness and guilt twist have no counterpart in Myst's calm, danger-free puzzle solving.",
+    "evidence_a": "Daniel's handwritten notes to himself and found diaries",
+    "evidence_b": "Torn journal pages on the island",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared structure of recovering backstory from documents and ending on a final choice is common to many adventure games, so it does not pass the swap test.",
+    "spoiler": false
+  }
+}

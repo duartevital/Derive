@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__to-the-moon-2011",
+  "a": "gone-home-2013",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "How much can you know a person from what they leave behind? Kaitlin pieces together her sister Sam's story from notes and journals in an empty house. Neil and Eva enter dying Johnny's memories through his mementos.",
+    "evidence_a": "Kaitlin handling Sam's notes and journals in the empty house",
+    "evidence_b": "Neil and Eva entering Johnny's memories through mementos such as paper rabbits",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Piecing a story together from objects is a common device in quiet story games, and Gone Home's version is literal exploration while To the Moon's is guided memory travel.",
+    "spoiler": false
+  }
+}

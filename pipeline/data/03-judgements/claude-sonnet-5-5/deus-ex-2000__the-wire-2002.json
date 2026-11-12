@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__the-wire-2002",
+  "a": "deus-ex-2000",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Institutional betrayal of the loyal individual is shared, but it fits many conspiracy thrillers, and Deus Ex's version depends on a mid-game turn while The Wire has no hidden hand at all.",
+    "evidence_a": "UNATCO agent marked for death by his own side",
+    "evidence_b": "Institutions scapegoating individuals, blame rolling downhill",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any conspiracy thriller or workplace drama pairs with The Wire on this idea, and Deus Ex's literal conspiracy is the opposite of The Wire's impersonal systemic failure.",
+    "spoiler": false
+  }
+}

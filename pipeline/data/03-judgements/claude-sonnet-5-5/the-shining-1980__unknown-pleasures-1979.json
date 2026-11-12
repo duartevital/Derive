@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__unknown-pleasures-1979",
+  "a": "the-shining-1980",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread and withhold resolution, but that is generic to horror and post-punk, and their textures differ sharply (warm opulent interiors against a cold, stripped sound).",
+    "evidence_a": "The Overlook Hotel's endless corridors and hedge maze",
+    "evidence_b": "The labyrinth symbol and sealed-in dread",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared dread is a broad genre quality, and the labyrinth image on one side is a single symbol that does not match the film's structural use of the maze.",
+    "spoiler": false
+  }
+}

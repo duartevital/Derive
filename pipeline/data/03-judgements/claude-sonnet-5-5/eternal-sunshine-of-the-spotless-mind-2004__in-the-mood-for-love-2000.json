@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__in-the-mood-for-love-2000",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "in-the-mood-for-love-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are melancholy romances about lost love and memory, but Clara's erasure procedure and the restrained, unspoken affair in 1962 Hong Kong handle love in opposite ways, and the burial link rests on the ending.",
+    "evidence_a": "The erasure clinic and the hidden lover in collapsing memories",
+    "evidence_b": "The secret whispered into a sealed wall",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Only a generic overlap of romance, memory and melancholy, with moods and structures that differ sharply.",
+    "spoiler": false
+  }
+}

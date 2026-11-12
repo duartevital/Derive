@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__the-shining-1980",
+  "a": "kid-a-2000",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The only concrete overlap is modernist orchestral strings against a cold surface, which is a shared sound palette and not a shared idea, since the moods and aims differ.",
+    "evidence_a": "swelling 20th-century-style strings",
+    "evidence_b": "dissonant modernist orchestral score",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works use dissonant strings and withhold explanation, so the link is only a shared texture.",
+    "spoiler": false
+  }
+}

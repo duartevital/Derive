@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__what-remains-of-edith-finch-2017",
+  "a": "arrival-2016",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.743,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Louise accepts a life whose griefs she already knows. Edith's journal for her unborn child tells her family's early deaths with fondness. Loss seen coming becomes a reason to hand love forward.",
+    "evidence_a": "Louise, who knows her daughter's fate and still chooses the life",
+    "evidence_b": "Edith's journal addressed to her unborn child",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Louise's foreknowledge is literal while Edith only fears a possible curse, so the two acceptances are not truly the same kind.",
+    "spoiler": true
+  }
+}

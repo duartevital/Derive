@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__the-man-machine-1978",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The two albums sit at opposite poles, with a fuzzed, handmade, emotionally overflowing sound against a clean, synthetic, impersonal one, so no shared idea holds beyond both being 1970s-90s concept albums with odd instrumentation.",
+    "evidence_a": "Fuzzed wall of strummed chords and singing saw",
+    "evidence_b": "Unmanned-factory synth sound of Die Mensch-Maschine",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both fuse body and other (two-headed body, human-machine), but that is a loose thematic echo that treats the idea in opposite registers.",
+    "spoiler": false
+  }
+}

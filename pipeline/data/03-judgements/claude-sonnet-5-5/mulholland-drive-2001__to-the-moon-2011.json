@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__to-the-moon-2011",
+  "a": "mulholland-drive-2001",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a kinder invented life ever settle the real one underneath? Betty's dreamlike romance with amnesiac Rita and the happier past the doctors implant in dying Johnny both strain against the true history.",
+    "evidence_a": "Betty's idealized fantasy with the amnesiac Rita",
+    "evidence_b": "Johnny's implanted false memories from the memory-wish doctors",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "In Mulholland Drive the fantasy is a self-made escape from guilt, while in To the Moon it is a sold kindness for someone else, so the shared question is looser than it sounds.",
+    "spoiler": true
+  }
+}

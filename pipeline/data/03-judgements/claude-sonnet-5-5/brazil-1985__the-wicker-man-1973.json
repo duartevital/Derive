@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__the-wicker-man-1973",
+  "a": "brazil-1985",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Festivity keeps curdling into dread. In Brazil, Sam Lowry's world has slapstick, Christmas trimmings and whimsical machines over torture. Sergeant Howie meets folk songs and polite hospitality on Summerisle while sensing he is being managed.",
+    "evidence_a": "Sam Lowry's pre-Christmas world of slapstick and whimsy over torture",
+    "evidence_b": "Sergeant Howie's welcome on Summerisle with folk songs and polite hospitality",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Comic or cheerful surfaces over menace are common in dark satire and folk horror, so the shared mood is fairly generic.",
+    "spoiler": false
+  }
+}

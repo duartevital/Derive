@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__blade-runner-1982",
+  "a": "blackstar-2016",
+  "b": "blade-runner-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Blade Runner's lonely saxophone floats over a slow synthesizer wash in neon-lit rain. Blackstar's fog-like saxophone swirls over pulsing synths in a black-on-black noir underworld. Each gives the night a smoky, cold, alien sound.",
+    "evidence_a": "Blackstar's fog-like saxophone swirls over pulsing synthesisers",
+    "evidence_b": "Blade Runner's lonely saxophone and synthesizer wash",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Saxophone plus synths in a noir mood is a common pairing, and the two scores otherwise sound quite different (jazz-electronic aggression versus slow ambient wash).",
+    "spoiler": false
+  }
+}

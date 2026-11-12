@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__in-search-of-lost-time-1913",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Memories surface by association, and the past proves most true when it arrives unbidden. Joel hides Clementine inside unrelated childhood scenes as the erasure advances. Proust's narrator is overtaken by a cake dipped in tea.",
+    "evidence_a": "Joel hiding Clementine in unrelated memories during the erasure",
+    "evidence_b": "The cake dipped in tea that restores a lost world",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "One work is about deleting memory and the other about recovering it, and the film's hiding is deliberate while Proust's memory is involuntary, so the link is loose.",
+    "spoiler": false
+  }
+}

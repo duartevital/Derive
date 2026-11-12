@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__the-little-prince-1943",
+  "a": "story-of-your-life-1998",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a tender, elegiac voice about loving someone who is lost, but that quiet sorrow fits many works and the plots, forms and ideas (alien linguistics and foreknowledge versus a satirical desert fable) do not otherwise connect.",
+    "evidence_a": "The narrator addressing her daughter before conception",
+    "evidence_b": "The narrator mourning the little prince",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Elegiac love-and-loss is a generic mood shared by countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

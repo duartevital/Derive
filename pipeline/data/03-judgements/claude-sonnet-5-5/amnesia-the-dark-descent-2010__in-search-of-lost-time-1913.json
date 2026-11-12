@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__in-search-of-lost-time-1913",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both recover a lost past in fragments, but Amnesia's chosen erasure of guilt and Proust's accidental, nostalgic involuntary memory are opposite in handling, so the link is only a shared subject.",
+    "evidence_a": "Amnesia potion and self-written notes",
+    "evidence_b": "cake dipped in tea",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Memory recovery is a shared topic, but the tone, purpose and mechanism differ so much that the line would mislead.",
+    "spoiler": false
+  }
+}

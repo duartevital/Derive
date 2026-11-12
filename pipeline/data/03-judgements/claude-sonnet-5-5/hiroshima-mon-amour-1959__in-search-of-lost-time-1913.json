@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__in-search-of-lost-time-1913",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A sleeper's twitching hand pulls the woman's buried first love into a Hiroshima hotel room. A cake dipped in tea does the same for Proust's narrator. Memory arrives by sensory accident and cannot be summoned at will.",
+    "evidence_a": "The twitching hand of a sleeper that triggers the woman's memory of her first love",
+    "evidence_b": "The cake dipped in tea that restores the narrator's lost past",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Sensory-triggered memory is a common device, and the pairing of Resnais with Proust is a well-worn comparison.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__life-is-strange-2015",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "life-is-strange-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you undo pain without undoing yourself? Joel pays a clinic to erase Clementine from his memory. Max can rewind any moment she regrets. In both, the fix threatens who the person is.",
+    "evidence_a": "Joel's procedure that erases Clementine from his memory",
+    "evidence_b": "Max's power to rewind moments she regrets",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many time-travel and memory stories pose the same question about undoing pain, so the link rests on a fairly common premise.",
+    "spoiler": false
+  }
+}

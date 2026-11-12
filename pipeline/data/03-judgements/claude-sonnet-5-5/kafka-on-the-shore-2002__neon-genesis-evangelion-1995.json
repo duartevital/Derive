@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__neon-genesis-evangelion-1995",
+  "a": "kafka-on-the-shore-2002",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A teenage boy's life bends around a father's claim on him. Kafka Tamura runs from his father's Oedipal curse. Shinji Ikari answers his estranged father's summons and keeps fighting for his approval.",
+    "evidence_a": "Kafka Tamura fleeing his father's prophecy",
+    "evidence_b": "Shinji Ikari summoned by his estranged father",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Absent or demanding fathers and Oedipal readings are common, and the two works handle the wound very differently, one through myth and the other through psychoanalysis.",
+    "spoiler": false
+  }
+}

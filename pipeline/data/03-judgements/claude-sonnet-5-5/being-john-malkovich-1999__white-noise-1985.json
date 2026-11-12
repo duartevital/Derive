@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__white-noise-1985",
+  "a": "being-john-malkovich-1999",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared deadpan absurdity is a common register, and the death-evasion parallel (Lester's body succession, Jack's pill and revenge plan) works only through a midway reveal and differs in kind.",
+    "evidence_a": "The half-height office floor and ticketed portal",
+    "evidence_b": "Jack Gladney's calm talk of the airborne toxic event",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan absurdity is shared by many satires, so swapping in another would leave the claim true.",
+    "spoiler": false
+  }
+}

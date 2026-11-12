@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__inscryption-2021",
+  "a": "bloodborne-2015",
+  "b": "inscryption-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does chasing understanding of a forbidden thing end up feeding it? Bloodborne's accumulating insight changes what the hunter perceives while its scholars spread ruin. Inscryption's Luke Carder keeps digging into a buried floppy disk despite warnings.",
+    "evidence_a": "Insight that alters perception, and scholars of cosmic beings who spread ruin",
+    "evidence_b": "Luke Carder digging into the buried floppy disk despite warnings",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Forbidden knowledge as contamination is a stock Lovecraftian trope, and Inscryption treats it as a meta frame rather than a central question.",
+    "spoiler": false
+  }
+}

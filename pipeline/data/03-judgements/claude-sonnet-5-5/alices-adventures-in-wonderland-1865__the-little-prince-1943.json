@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__the-little-prince-1943",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.7,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send a child through episodic meetings with eccentric adults who satirise grown-up behaviour, but this is a common children's-fable pattern, and the works differ in mood and in what they ask.",
+    "evidence_a": "Alice's chain of eccentric encounters",
+    "evidence_b": "The little prince's six planets with isolated adults",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared structure of a child meeting caricatured adults fits many children's fantasies, such as The Phantom Tollbooth, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__remain-in-light-1980",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "remain-in-light-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both induce a hypnotic trance, but one is cold, silent and ordered while the other is hot, dense and ecstatic, so the shared trait is too generic to carry a specific line.",
+    "evidence_a": "Long wordless stretches set to continuous orchestral music",
+    "evidence_b": "Long looping interludes of trance-like repetition",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hypnotic repetition is shared by many works, and the two feel opposite in temperature and texture.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-shining-1980",
+  "a": "mulholland-drive-2001",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mulholland Drive blurs two women through wigs and mirrors until the original is unclear. The Shining sets mirrored surfaces beside two Gradys, so Jack's identity feels like a role already waiting for him.",
+    "evidence_a": "Wigs and mirrors blurring the two women",
+    "evidence_b": "Mirrored surfaces and the two Gradys",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Doubles and mirrors are a common device, and the pairing of Lynch and Kubrick is an obvious one.",
+    "spoiler": false
+  }
+}

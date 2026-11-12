@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__blade-runner-2049-2017",
+  "a": "being-john-malkovich-1999",
+  "b": "blade-runner-2049-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The love questions only loosely rhyme, since attraction following an inhabitant differs from doubting a scripted partner, and the shared ending of watching others' happiness from outside is a spoiler on top of sharply different tone and look.",
+    "evidence_a": "Lotte's attraction to Malkovich while Craig occupies him",
+    "evidence_b": "K's devotion to the holographic Joi",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Love for a vessel versus love for a built companion are different questions, and the strongest parallel, the outsider watching others' reunion, only works as an ending spoiler.",
+    "spoiler": false
+  }
+}

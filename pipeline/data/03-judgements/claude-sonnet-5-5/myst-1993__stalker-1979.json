@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__stalker-1979",
+  "a": "myst-1993",
+  "b": "stalker-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Quiet emptiness that feels dangerous anyway. In the Zone, the Stalker tests the ground step by step while nothing happens. On the island of Myst, calm exploration hides a wrong choice that could swap you into a prison.",
+    "evidence_a": "Myst island's calm exploration where a wrong choice swaps you into a prison book",
+    "evidence_b": "The Stalker's cautious testing of the ground in the Zone",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Stalker's dread comes from a hostile, unpredictable Zone, while Myst's is a hidden consequence of a moral choice, so the shared feeling is looser than it sounds.",
+    "spoiler": false
+  }
+}

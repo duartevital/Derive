@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__to-the-moon-2011",
+  "a": "kafka-on-the-shore-2002",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are broad (objects carrying meaning, childhood loss leaving a hollow self, an inner realm of memory), and the strongest specific ones rest on late reveals, so no concrete shared idea survives the swap test.",
+    "evidence_a": "The painting of a boy by the sea",
+    "evidence_b": "The paper rabbits",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works use keepsake objects or dreamlike inner realms to carry unspoken meaning, so the link is generic.",
+    "spoiler": false
+  }
+}

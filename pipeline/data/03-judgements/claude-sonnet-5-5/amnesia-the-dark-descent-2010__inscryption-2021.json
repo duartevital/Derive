@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__inscryption-2021",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "inscryption-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is curiosity about a cursed artifact feeding harm, but that is a common horror setup, and the dim candle-lit rooms and piecemeal storytelling are genre habits, so it fails the swap test.",
+    "evidence_a": "Scholars consulted about the ancient orb",
+    "evidence_b": "The card-game creator digging into the buried floppy disk",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any cursed-artifact horror story has investigators undone by curiosity, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

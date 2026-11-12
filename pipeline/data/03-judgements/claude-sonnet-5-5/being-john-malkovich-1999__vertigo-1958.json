@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__vertigo-1958",
+  "a": "being-john-malkovich-1999",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do we love a person or the figure we project onto them? Craig, a puppeteer, steers John Malkovich's body to win Maxine. Scottie remakes a woman with new clothes and dyed hair to match his ideal.",
+    "evidence_a": "Craig, the puppeteer who controls Malkovich's body",
+    "evidence_b": "Scottie remodelling a woman through clothes and hair dye",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "In Malkovich the desire follows the inhabitant of a body, while in Vertigo it follows a fabricated image, so the two questions are only cousins.",
+    "spoiler": true
+  }
+}

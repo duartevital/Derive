@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__portal-2007",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both put a lone subject inside an institution that uses them, but Evangelion's tone is depressive and its question is about loneliness, while Portal's is deadpan comedy about an untrustworthy voice, so the overlap is only broad setup.",
+    "evidence_a": "Shinji, conscripted by his father to pilot",
+    "evidence_b": "GLaDOS supervising the tests",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Being used by an institution is true of many works, and the tones and central questions of these two do not match.",
+    "spoiler": false
+  }
+}

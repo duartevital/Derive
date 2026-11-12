@@ -1,0 +1,25 @@
+{
+  "pair": "the-disintegration-loops-2002__what-remains-of-edith-finch-2017",
+  "a": "the-disintegration-loops-2002",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are elegiac about preserving the past, but the loops' tape wearing away through playback and Edith Finch's sealed bedrooms trapping the living are different mechanisms, so the link stays at general mourning.",
+    "evidence_a": "Tape shedding its coating with each loop",
+    "evidence_b": "Sealed memorial bedrooms",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Preservation that harms is only a loose analogy, since one work erodes the thing itself and the other confines the mourners.",
+    "spoiler": false
+  }
+}

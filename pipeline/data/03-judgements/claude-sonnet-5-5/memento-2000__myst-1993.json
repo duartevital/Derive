@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__myst-1993",
+  "a": "memento-2000",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Whom do you believe when every scrap of evidence comes with a motive? Leonard trusts tattoos and notes in his own hand that others can plant. Myst's stranger weighs static-filled pleas from two imprisoned brothers.",
+    "evidence_a": "Leonard's tattoos, notes and photos that others can plant or misread",
+    "evidence_b": "The static-filled pleas of the two imprisoned brothers",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many mysteries hinge on unreliable evidence, and Leonard's problem is distrust of his own past self while Myst's is choosing between two outside captives.",
+    "spoiler": false
+  }
+}

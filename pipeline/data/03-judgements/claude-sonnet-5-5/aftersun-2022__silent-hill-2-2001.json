@@ -1,0 +1,25 @@
+{
+  "pair": "aftersun-2022__silent-hill-2-2001",
+  "a": "aftersun-2022",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a loved one's fate and use a recording, but Aftersun's camcorder footage is a grieving daughter's memory, while Silent Hill 2's videotape is a late guilt reveal, so the link is thin and spoiler-dependent.",
+    "evidence_a": "handheld camcorder footage",
+    "evidence_b": "videotape of a hidden act",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief, resort settings and a recording device are shared only loosely, and the moods and questions diverge: tender sorrow versus guilt and dread.",
+    "spoiler": false
+  }
+}

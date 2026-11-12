@@ -1,0 +1,25 @@
+{
+  "pair": "in-search-of-lost-time-1913__in-the-mood-for-love-2000",
+  "a": "in-search-of-lost-time-1913",
+  "b": "in-the-mood-for-love-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry aching nostalgia and claustrophobic intimacy, but the shared feeling is generic to romantic period pieces, and the concrete elements (Proust's madeleine and jealous interrogation, the film's restraint and sealed secret) point in different directions.",
+    "evidence_a": "Cake dipped in tea and feverish suspicion",
+    "evidence_b": "Secret sealed in a ruined wall",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Nostalgia and longing for a lost time appear in countless romances, so the pairing rests on category alone.",
+    "spoiler": false
+  }
+}

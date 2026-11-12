@@ -1,0 +1,25 @@
+{
+  "pair": "in-search-of-lost-time-1913__to-the-moon-2011",
+  "a": "in-search-of-lost-time-1913",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can one object hold a whole lost life? A taste of cake dipped in tea restores the narrator's vanished world in Proust. In To the Moon, the doctors enter a dying man's memories through mementos like paper rabbits.",
+    "evidence_a": "The cake dipped in tea and the uneven paving stones that restore lost worlds",
+    "evidence_b": "Mementos like the paper rabbits that link the dying man's memories",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Objects triggering memory is a common device, and To the Moon uses mementos as a navigation tool rather than treating accidental recall as truer than deliberate recollection.",
+    "spoiler": false
+  }
+}

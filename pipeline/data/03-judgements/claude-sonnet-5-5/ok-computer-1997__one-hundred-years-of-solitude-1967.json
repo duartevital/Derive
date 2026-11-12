@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__one-hundred-years-of-solitude-1967",
+  "a": "ok-computer-1997",
+  "b": "one-hundred-years-of-solitude-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic (critique of corporate power, alienation, melancholy), and OK Computer's numbed, fragmentary modern dread has no real counterpart in Macondo's generational, deadpan-magical, overripe saga.",
+    "evidence_a": "Riot police, media propaganda and corporate power in the political outburst",
+    "evidence_b": "The banana company massacre denied by officials in Macondo",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both set institutional power and denial against an isolated individual, but that fits many political works.",
+    "spoiler": false
+  }
+}

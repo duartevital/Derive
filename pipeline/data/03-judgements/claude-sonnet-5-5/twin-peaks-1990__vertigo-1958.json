@@ -1,0 +1,25 @@
+{
+  "pair": "twin-peaks-1990__vertigo-1958",
+  "a": "twin-peaks-1990",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a dreamy, unstable unease and a yearning score, which fits many mystery thrillers, and the double-woman idea only matches loosely and relies on late reveals.",
+    "evidence_a": "Slow synth theme and red-curtained room",
+    "evidence_b": "Circling orchestral score and warped perspective",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Laura Palmer's hidden life is revealed truth, while Madeleine is a staged fabrication, so the parallel between the two women does not hold.",
+    "spoiler": false
+  }
+}

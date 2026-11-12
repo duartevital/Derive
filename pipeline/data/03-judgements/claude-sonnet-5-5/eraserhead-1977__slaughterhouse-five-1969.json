@@ -1,0 +1,25 @@
+{
+  "pair": "eraserhead-1977__slaughterhouse-five-1969",
+  "a": "eraserhead-1977",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Horror is delivered with a blank face, so laughter and unease arrive together. In Eraserhead, a roast bird bleeds when carved and the dinner talk stays polite. Slaughterhouse-Five meets each death with the shrug \"So it goes.\"",
+    "evidence_a": "The roast bird that bleeds when carved at the awkward dinner",
+    "evidence_b": "The \"So it goes\" refrain after deaths",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan dark comedy is a common tone, and the two works differ in register, one visceral and surreal, the other dry and reportorial.",
+    "spoiler": false
+  }
+}

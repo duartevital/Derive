@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__the-turn-of-the-screw-1898",
+  "a": "slaughterhouse-five-1969",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open with a framing narrator introducing the story, but that device is common, and the tone, themes and questions (fatalistic grief versus suspicious certainty) differ too much for a specific shared idea.",
+    "evidence_a": "Author's preface about struggling to write the book",
+    "evidence_b": "Fireside manuscript read aloud",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A frame narrator is a generic literary device and does the same work in neither book.",
+    "spoiler": false
+  }
+}

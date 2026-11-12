@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__the-trial-1925",
+  "a": "brazil-1985",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you stay innocent while dealing with a system that never lets you go? Sam Lowry, who wants to be left alone, drifts into using the ministry's tools. Josef K. grows dependent on the court's lawyers.",
+    "evidence_a": "Sam Lowry, a clerk who drifts into using the ministry's tools",
+    "evidence_b": "Josef K., dependent on the court's lawyers and intermediaries",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Brazil is widely called Kafkaesque, so the pairing is obvious, and the complicity idea is common to many bureaucratic nightmares.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__papers-please-2013",
+  "a": "frostpunk-2018",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Cruelty shows up as a sensible option when warmth is scarce. Frostpunk offers child labour laws to keep the city heated. Papers, Please has its inspector deny strangers at the booth so his family's rent and heating get paid.",
+    "evidence_a": "Frostpunk's child labour and forced shift laws offered as ordinary options to keep the city warm",
+    "evidence_b": "The inspector's border booth, where mercy to applicants costs his family's rent and heat",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are strategy-like games about moral compromise under scarcity, so the pairing is fairly obvious and the scale differs, since one rules a city and the other stamps papers.",
+    "spoiler": false
+  }
+}

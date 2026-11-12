@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__the-metamorphosis-1915",
+  "a": "mirror-1975",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a man and his family, but The Mirror is about guilt and memory in a fragmented dreamlike form, while The Metamorphosis is about a family discarding a useless earner in linear, deadpan form, so the shared ground is only a general family setting.",
+    "evidence_a": "The protagonist's guilt toward his mother and ex-wife",
+    "evidence_b": "Gregor's family treating him as lost income",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The two handle family, guilt and debt in opposite ways, so any link would be forced.",
+    "spoiler": false
+  }
+}

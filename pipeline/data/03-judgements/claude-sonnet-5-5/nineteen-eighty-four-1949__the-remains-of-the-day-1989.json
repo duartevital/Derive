@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__the-remains-of-the-day-1989",
+  "a": "nineteen-eighty-four-1949",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Winston rewrites records and burns the originals so the Party's past stays convenient. Stevens edits his own history too, calling the dismissal of two maids 'insignificant', to spare himself.",
+    "evidence_a": "Winston's job rewriting records and dropping originals into the memory hole furnace",
+    "evidence_b": "Stevens calling the dismissal of two Jewish maids 'insignificant'",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two edits differ in kind, a state's deliberate forgery against a narrator's unconscious self-deception, so the link may be more a contrast than a shared idea.",
+    "spoiler": false
+  }
+}

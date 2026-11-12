@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__the-downward-spiral-1994",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both pair hushed confession with abrasive distortion and avoid a literal plot, but that is common to many rock concept albums, and their moods (feverish tenderness versus claustrophobic dread) point in opposite directions.",
+    "evidence_a": "Whispered close-up against a fuzzed wall of sound",
+    "evidence_b": "Whisper-to-scream voice over distorted industrial textures",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Quiet-to-loud dynamics and withheld meaning are generic traits of alternative rock albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__what-remains-of-edith-finch-2017",
+  "a": "myst-1993",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A vanished island family's story survives only as biased fragments. Myst's imprisoned brothers each blame the other in crackling messages. Edith Finch's deaths come through a diary and a comic, so each account must be doubted.",
+    "evidence_a": "The two imprisoned brothers blaming each other through static-filled messages",
+    "evidence_b": "Each death relayed through a different source, such as a diary or comic",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The moods differ sharply, and many exploration games about abandoned homes also rebuild a family's past from doubtful documents.",
+    "spoiler": false
+  }
+}

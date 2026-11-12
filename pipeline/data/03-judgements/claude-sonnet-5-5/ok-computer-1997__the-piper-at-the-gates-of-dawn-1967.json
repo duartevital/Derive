@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-piper-at-the-gates-of-dawn-1967",
+  "a": "ok-computer-1997",
+  "b": "the-piper-at-the-gates-of-dawn-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Lullaby sweetness hides something wrong. The soft tune of \"No Surprises\" carries suicidal words. The nursery-rhyme cats and eccentric characters of Piper drift in echo that makes the charm feel slightly off.",
+    "evidence_a": "\"No Surprises\" lullaby sweetness over suicidal words",
+    "evidence_b": "nursery-rhyme cats and eccentric characters in echo and reverb",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Sweet melody over dark content is common in pop, and the unease in Piper comes from hallucination and fragility, not despair.",
+    "spoiler": false
+  }
+}

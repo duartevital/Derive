@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__roadside-picnic-1972",
+  "a": "myst-1993",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve piecing together a story from abandoned objects, but that is shared setup, and the tone and stakes differ: Myst is quiet, solitary and comprehensible, while Roadside Picnic is grimy, social and built on incomprehension.",
+    "evidence_a": "Myst's journal pages and abandoned machines",
+    "evidence_b": "Artifacts in the Zone left by the Visitation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Leftover objects from absent beings is generic, and the works treat it in opposite ways, one as solvable mechanism and the other as unknowable refuse.",
+    "spoiler": false
+  }
+}

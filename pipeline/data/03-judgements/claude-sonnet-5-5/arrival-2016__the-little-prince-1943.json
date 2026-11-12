@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__the-little-prince-1943",
+  "a": "arrival-2016",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared quiet, bittersweet sorrow around a lost child or friend fits many melancholic stories, and the two works treat love, loss and foresight in different ways.",
+    "evidence_a": "Louise's hushed grief over her daughter",
+    "evidence_b": "The narrator mourning the Little Prince",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Visitor-from-elsewhere stories with quiet grief are common, and Arrival's chosen foreseen loss differs from the Prince's loss recognised only in absence.",
+    "spoiler": false
+  }
+}

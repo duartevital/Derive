@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__the-wicker-man-1973",
+  "a": "life-is-strange-2015",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of one life traded for a community is true of many sacrifice stories, and it sits in each ending, with Arcadia Bay's choice being a personal dilemma and the island's ritual being a trap set by others.",
+    "evidence_a": "The final two-way choice between Chloe and the town",
+    "evidence_b": "The wicker effigy and the islanders' harvest sacrifice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link depends on both endings, and the moral stance differs: a chosen sacrifice for love versus a murder engineered by a community.",
+    "spoiler": false
+  }
+}

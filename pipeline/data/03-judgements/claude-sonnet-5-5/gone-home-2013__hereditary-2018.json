@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__hereditary-2018",
+  "a": "gone-home-2013",
+  "b": "hereditary-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a family home holding hidden parental wounds, but Gone Home's quiet, hopeful teen love story and Hereditary's coerced fate and occult grief share only the generic family-secrets setting.",
+    "evidence_a": "The empty Oregon house with journals and a closed bedroom door",
+    "evidence_b": "The Utah family home with Annie's dollhouse miniatures",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Family secrets in a house, and a haunted-house feel, describe countless domestic dramas and horror stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

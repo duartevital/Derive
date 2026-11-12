@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__what-remains-of-edith-finch-2017",
+  "a": "hereditary-2018",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a family doomed through a matriarch's legacy, but Hereditary settles that the doom is a real plan while Edith Finch keeps curse versus coincidence open, so the shared idea reduces to a generic family curse.",
+    "evidence_a": "Annie's family arranged like dollhouse miniatures by her dead mother",
+    "evidence_b": "Edith Finch's sealed memorial bedrooms and the family curse",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link depends on Hereditary's late reveal of the plan, and the two works give opposite answers to whether the doom is real.",
+    "spoiler": false
+  }
+}

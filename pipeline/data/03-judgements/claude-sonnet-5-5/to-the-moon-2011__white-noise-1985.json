@@ -1,0 +1,25 @@
+{
+  "pair": "to-the-moon-2011__white-noise-1985",
+  "a": "to-the-moon-2011",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a manufactured fix for dying, memory implants against the black-market pill Dylar, but one treats it as sincere mercy and the other as deadpan satire, so the handling is not comparable.",
+    "evidence_a": "Memory implantation sold as deathbed wish fulfilment",
+    "evidence_b": "Dylar, the experimental pill for fear of death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both center on a commercial technology that soothes mortality, but the tones and questions diverge and the pill's failure is a late reveal.",
+    "spoiler": false
+  }
+}

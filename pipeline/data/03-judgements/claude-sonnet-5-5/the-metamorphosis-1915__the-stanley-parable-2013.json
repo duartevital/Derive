@@ -1,0 +1,25 @@
+{
+  "pair": "the-metamorphosis-1915__the-stanley-parable-2013",
+  "a": "the-metamorphosis-1915",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Gregor wakes transformed and fusses over missing his train. Stanley, employee 427, finds his office empty and keeps pressing buttons. Deadpan dutifulness in the face of the impossible makes the comedy uneasy in each.",
+    "evidence_a": "Gregor worrying about missing his train after waking transformed",
+    "evidence_b": "Stanley, employee 427, pressing buttons in the empty office",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Kafkaesque office absurdity is a common pairing, and Stanley's irony comes from a narrator while Gregor's comes from flat reporting.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__the-trial-1925",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap of opaque institutions and a doubted protagonist is broad dystopian territory, and the works differ on the core point: Kafka's Josef K. faces an unnamed charge from a hidden court, while Dick's hunter administers a fixed empathy test.",
+    "evidence_a": "The false police station and the empathy test",
+    "evidence_b": "The shadow court in the tenement attic",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any bureaucratic dystopia pairs with The Trial on this basis, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

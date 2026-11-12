@@ -1,0 +1,25 @@
+{
+  "pair": "playtime-1967__slaughterhouse-five-1969",
+  "a": "playtime-1967",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan humor over quiet wistfulness is the only overlap, and it fits many comedies, while Playtime's sterile modernity and Slaughterhouse-Five's war trauma and broken time share no concrete mechanism.",
+    "evidence_a": "Old Paris glimpsed only in glass reflections",
+    "evidence_b": "The \"So it goes\" refrain after deaths",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy with an undertone of sadness describes countless works, and the lost city is a different kind of loss in each.",
+    "spoiler": false
+  }
+}

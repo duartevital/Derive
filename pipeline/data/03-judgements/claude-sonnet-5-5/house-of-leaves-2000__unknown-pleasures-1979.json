@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__unknown-pleasures-1979",
+  "a": "house-of-leaves-2000",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread and a labyrinth image are shared, but they are generic labels, and the album's labyrinth is only a symbol with no concrete counterpart to the house's ash-gray hallway.",
+    "evidence_a": "The ash-gray labyrinth hallway inside the house",
+    "evidence_b": "The pulsar signal plot and sealed-in dread",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Claustrophobic dread fits many horror novels and post-punk records, so the pairing rests on a shared label and not on a specific idea.",
+    "spoiler": false
+  }
+}

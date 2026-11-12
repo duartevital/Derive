@@ -1,0 +1,25 @@
+{
+  "pair": "mrs-dalloway-1925__music-has-the-right-to-children-1998",
+  "a": "mrs-dalloway-1925",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a sunlit, wistful surface with unease underneath, but that is a common pairing, and one is personal memory in a single day while the other is borrowed, degraded collective memory.",
+    "evidence_a": "Bright June day in London over the veteran's terror",
+    "evidence_b": "Looped, warbling child's voice in sun-faded synth textures",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Nostalgia tinged with unease is a generic quality, and the mechanisms differ so much that the link rests on a loose analogy.",
+    "spoiler": false
+  }
+}

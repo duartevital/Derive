@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__yume-nikki-2004",
+  "a": "mirror-1975",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both ask for surrender to dreamlike images over decoding, but that fits many surreal works, and the Mirror's autobiographical guilt and memory has no counterpart in Yume Nikki's confinement.",
+    "evidence_a": "Rooms filling with water, hypnotic opening",
+    "evidence_b": "Hub of styled doors, unexplained realms",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dreamlike, unexplained imagery is shared by countless surreal works, so the link is only a genre-level resemblance.",
+    "spoiler": false
+  }
+}

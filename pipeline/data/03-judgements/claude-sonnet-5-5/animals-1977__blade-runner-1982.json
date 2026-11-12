@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__blade-runner-1982",
+  "a": "animals-1977",
+  "b": "blade-runner-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is that animals and hunting feature in both, which is subject matter, since one uses animals as class allegory and the other uses them as empathy tests and artificial status symbols.",
+    "evidence_a": "Dogs, pigs and sheep as classes",
+    "evidence_b": "Artificial animals and the empathy test",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both critique capitalism through hunters and hunted, but this is too generic and the moods and aesthetics differ sharply.",
+    "spoiler": false
+  }
+}

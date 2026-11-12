@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__slaughterhouse-five-1969",
+  "a": "ok-computer-1997",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A flat, unbothered voice delivers catastrophe while grief leaks through underneath. The synthesised voice reciting slogans in \"Fitter Happier\" and the \"So it goes\" refrain after every death both anesthetise, yet the ache still shows.",
+    "evidence_a": "The synthesised computer voice reciting slogans in \"Fitter Happier\"",
+    "evidence_b": "The \"So it goes\" refrain repeated after deaths",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "One work's numbness is paranoid dread aimed at consumer culture, the other's is gallows comedy about war, so the shared flatness may be only superficial.",
+    "spoiler": false
+  }
+}

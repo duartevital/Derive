@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__slaughterhouse-five-1969",
+  "a": "catch-22-1961",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Yossarian keeps meeting the deadpan loop of Catch-22. Billy Pilgrim meets death with the refrain \"So it goes\". In each, a repeated phrase makes laughter and unease arrive together.",
+    "evidence_a": "The circular, repeated rule Catch-22 and deadpan bureaucratic paradoxes",
+    "evidence_b": "The \"So it goes\" refrain repeated over a hundred times beside deaths",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is the most obvious pairing of two famous American anti-war satires, and other dark war comedies also pair deadpan jokes with death.",
+    "spoiler": false
+  }
+}

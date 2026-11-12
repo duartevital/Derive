@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__what-remains-of-edith-finch-2017",
+  "a": "the-shining-1980",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a family's doom a curse or a story told about it? Jack Torrance's rage at the Overlook Hotel might be his own or the building's. The Finch family's deaths each have ordinary causes, yet look like a curse.",
+    "evidence_a": "Jack Torrance's rage at the Overlook Hotel, which may be inherited, chosen or imposed by the place",
+    "evidence_b": "The Finch family curse, with deaths that could equally be accident or bad luck",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Shining is about one man's violence in a hotel, while Edith Finch is about a long line of deaths, so the shared ambiguity between supernatural and ordinary cause may be only loosely comparable.",
+    "spoiler": false
+  }
+}

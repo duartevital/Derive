@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__pornography-1982",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use a dense wall of sound, but one is warm, fuzzed and thrift-store playful while the other is cold, reverberant and bleak, so the shared texture is too generic and the moods diverge.",
+    "evidence_a": "Fuzzed wall of strummed chords with singing saw",
+    "evidence_b": "Reverb-heavy wall of sound with minor-mode organ swells",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dense, wall-like production is shared by many rock albums and the two differ sharply in temperature and tone.",
+    "spoiler": false
+  }
+}

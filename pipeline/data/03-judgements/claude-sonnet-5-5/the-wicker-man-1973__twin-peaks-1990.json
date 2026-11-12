@@ -1,0 +1,25 @@
+{
+  "pair": "the-wicker-man-1973__twin-peaks-1990",
+  "a": "the-wicker-man-1973",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "An outside investigator arriving in a pleasant, secretive community is a generic small-town mystery setup, and the communities differ in kind: Summerisle is collectively complicit, while Twin Peaks is a town blind to violence inside its own homes.",
+    "evidence_a": "Sergeant Howie investigating a missing girl on Summerisle",
+    "evidence_b": "Agent Cooper investigating Laura Palmer's death in Twin Peaks",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link rests on the shared outsider-detective-in-an-idyllic-town trope, which fits many works and ignores the opposite roles of the two communities.",
+    "spoiler": false
+  }
+}

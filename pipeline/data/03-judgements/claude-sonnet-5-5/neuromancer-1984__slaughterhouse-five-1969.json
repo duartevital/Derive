@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__slaughterhouse-five-1969",
+  "a": "neuromancer-1984",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are clipped prose and a numbed protagonist, which fit many works, and the fatalism of \"so it goes\" does not match Neuromancer's manipulated heist crew in any specific way.",
+    "evidence_a": "Case, the burnt-out console cowboy",
+    "evidence_b": "Billy Pilgrim and the \"so it goes\" refrain",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link about free will versus manipulation would lean on Neuromancer's late reveal of the hidden AI and stretch Billy's alien fatalism into a match.",
+    "spoiler": false
+  }
+}

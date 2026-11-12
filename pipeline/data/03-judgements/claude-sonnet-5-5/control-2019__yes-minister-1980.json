@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__yes-minister-1980",
+  "a": "control-2019",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.708,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a newcomer heading a bureaucracy, but Control treats procedure as a frame for the supernatural and Yes Minister as satire of civil-service obstruction, so the link is shared subject matter rather than a shared handling.",
+    "evidence_a": "Jesse appointed head of the Bureau",
+    "evidence_b": "Hacker, the naive minister at the Department of Administrative Affairs",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works about a new boss learning an institution would fit the same sentence, and the tones are opposite.",
+    "spoiler": false
+  }
+}

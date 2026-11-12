@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__lemonade-2016",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "lemonade-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both mix fuzzed guitars and brass and swing between hushed and loud, and both reach into history for a personal wound, but Lemonade is a clearly staged cycle while Aeroplane withholds meaning, so no specific shared idea holds.",
+    "evidence_a": "fuzzed strumming with brass and saw",
+    "evidence_b": "fuzzed stomping guitar with brass bands",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Fuzz plus brass and loud-quiet swings are common to many albums, and the two albums handle history and structure in opposite ways.",
+    "spoiler": false
+  }
+}

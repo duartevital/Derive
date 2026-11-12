@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__solaris-1972",
+  "a": "myst-1993",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a quiet, slow, uneasy atmosphere in an empty place, which fits many contemplative works, and the concrete elements (trapped brothers and linking books versus a grief replica and the ocean) do not meet on any shared idea.",
+    "evidence_a": "The empty island and its static-ridden pleas from the imprisoned brothers",
+    "evidence_b": "The orbital station and the replica of the dead wife",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Slow, solitary, uneasy mood is generic, and the questions about trusting captives and about a made person's reality are different.",
+    "spoiler": false
+  }
+}

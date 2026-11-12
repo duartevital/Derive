@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__ghost-in-the-shell-1995",
+  "a": "disco-elysium-2019",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What is left of a self when its memory can't be trusted? Harry, the amnesiac detective, rebuilds himself through a murder case. Major Kusanagi doubts her own possibly manufactured mind while she hunts a hacker.",
+    "evidence_a": "Harry, the amnesiac detective rebuilding his identity through the murder case",
+    "evidence_b": "Major Kusanagi, doubting whether her mind is manufactured",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Identity-and-memory investigation stories are common, and the two resolve the question very differently, with one about guilt and repair and the other about merging.",
+    "spoiler": false
+  }
+}

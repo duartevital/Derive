@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__the-master-and-margarita-1967",
+  "a": "blade-runner-1982",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.735,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general paranoid, surveilled atmosphere, which fits many dystopian or totalitarian works, while the concrete elements (replicant hunt versus devil's pranks and nested manuscript) pull in opposite directions.",
+    "evidence_a": "Searchlights probing rooms in Blade Runner's Los Angeles",
+    "evidence_b": "Informers and disappearances in the Moscow of The Master and Margarita",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Surveillance dread is common to both, but it is generic and the tones (melancholic noir versus anarchic farce) differ.",
+    "spoiler": false
+  }
+}

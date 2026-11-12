@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__the-downward-spiral-1994",
+  "a": "frankenstein-1818",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and remorse around a doomed figure, but Victor's ruin comes from abandoning a creation while the protagonist's comes from stripping away his own supports, so the shared idea stays at the level of general bleak guilt.",
+    "evidence_a": "Victor Frankenstein's feverish remorse",
+    "evidence_b": "the protagonist's numb exhaustion near the end",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dread, guilt and isolation fit many tragic works, so the link would pass the swap test with almost any gothic tragedy or concept album about despair.",
+    "spoiler": false
+  }
+}
