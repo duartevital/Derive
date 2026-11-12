@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-turn-of-the-screw-1898",
+  "a": "blackstar-2016",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does withholding the key fact deepen a story or evade it? Blackstar's refrain 'I can't give everything away' sits over lines that could be farewell or murder confession. The governess's account circles Miles's unnamed expulsion the same way.",
+    "evidence_a": "Refrain 'I can't give everything away' over farewell-or-murder-confession lines",
+    "evidence_b": "The governess's account circling Miles's unnamed reason for expulsion",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Ambiguity and withheld meaning are common to many cryptic works, and Blackstar's withholding is about a persona's mystique while James's is about a possibly unreliable witness.",
+    "spoiler": false
+  }
+}

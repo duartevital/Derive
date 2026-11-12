@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__mulholland-drive-2001",
+  "a": "disco-elysium-2019",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can forgetting who you were clear you of it? Harry, the amnesiac detective, solves a murder while uncovering his own ruin. Rita, the amnesiac with the blue key, chases an identity shaped by guilt.",
+    "evidence_a": "Harry Du Bois, the amnesiac detective investigating a murder",
+    "evidence_b": "Rita, the amnesiac with the blue key",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Amnesia as a route to guilt is a familiar mystery device, and Mulholland Drive's guilt link only becomes clear through its late reveal, while Disco Elysium resolves its question and Mulholland Drive leaves it unsettled.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__kafka-on-the-shore-2002",
+  "a": "brazil-1985",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Sam's dream flights in Brazil are a deliberate refuge from bureaucracy, while Kafka's dream-blurred blood and prophecy concern fate and guilt, so the shared \"dream meets reality\" is only loose and category-level.",
+    "evidence_a": "Sam's dreams of flying over clouds",
+    "evidence_b": "Kafka Tamura's blood with no memory",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dreams function oppositely in the two works, as escape in one and as unsettling cause of guilt in the other, so the link is superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__the-turn-of-the-screw-1898",
+  "a": "inscryption-2021",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both nest a found account inside a frame, but the fireside manuscript is a literary device for doubting one narrator, while the found footage and nested disk serve puzzle-solving and genre shifts, so the link stays generic.",
+    "evidence_a": "Found-footage frame around the content creator",
+    "evidence_b": "Fireside manuscript read aloud",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Found-document frames and claustrophobic dread are common across horror, so the pairing says little that is specific to these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "parasite-2019__the-great-gatsby-1925",
+  "a": "parasite-2019",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Gatsby's new fortune buys him a place at old money parties but never acceptance. The Kims' forged credentials get them into the Park house, yet the smell of their poor flat still marks them as outsiders.",
+    "evidence_a": "The Kims' forged credentials and the smell of their semi-basement flat",
+    "evidence_b": "Gatsby's new money West Egg fortune never accepted by old money East Egg",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Class barriers that wealth cannot cross is a common theme, and Parasite's poor-versus-rich divide is far harsher than Gatsby's new money versus old money snobbery.",
+    "spoiler": false
+  }
+}

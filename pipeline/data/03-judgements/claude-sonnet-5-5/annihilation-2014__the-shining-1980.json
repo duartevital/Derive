@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__the-shining-1980",
+  "a": "annihilation-2014",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build unexplained dread in an isolated place that works on the people inside it, but that is shared haunted-place horror and the profiles show no more specific common idea.",
+    "evidence_a": "The zone and its lighthouse",
+    "evidence_b": "The Overlook Hotel in winter",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is generic isolated-place dread, and the works differ in how perception is undermined (hypnotic suggestion versus ambiguous haunting).",
+    "spoiler": false
+  }
+}

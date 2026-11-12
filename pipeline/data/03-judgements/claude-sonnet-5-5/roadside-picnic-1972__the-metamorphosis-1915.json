@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__the-metamorphosis-1915",
+  "a": "roadside-picnic-1972",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a family member's animal change and an unexplained event, but they are handled to opposite ends (a provider who harms others for his family versus a provider discarded by his family), so no shared idea holds beyond a loose Kafkaesque feel.",
+    "evidence_a": "The stalker's daughter turning into a monkey",
+    "evidence_b": "Gregor Samsa's transformation behind the locked bedroom door",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are about a breadwinner whose family bond is tied to money and a body changed beyond explanation, but the moral and emotional directions diverge too much.",
+    "spoiler": false
+  }
+}

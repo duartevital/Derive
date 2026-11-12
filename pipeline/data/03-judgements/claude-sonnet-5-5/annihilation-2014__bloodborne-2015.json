@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__bloodborne-2015",
+  "a": "annihilation-2014",
+  "b": "bloodborne-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is seeing what lies beyond the human worth losing yourself? Annihilation's biologist enters Area X, where her body begins to change. Bloodborne's hunter gathers insight that reveals hidden horrors while estranging them from humanity.",
+    "evidence_a": "The biologist's immunity and bodily change inside Area X",
+    "evidence_b": "Insight that alters what the hunter perceives",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cosmic horror stories often pair forbidden perception with transformation, so the link is close to a genre trait.",
+    "spoiler": false
+  }
+}

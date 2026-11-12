@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__pornography-1982",
+  "a": "mulholland-drive-2001",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is despair that touches suicide, but that link runs through Mulholland Drive's ending, and its fantasy-as-escape-from-guilt differs from Pornography's self-loathing turned into a finished artifact.",
+    "evidence_a": "Fantasy built to escape guilt",
+    "evidence_b": "Album made as an alternative to suicide",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both turn despair into a constructed artifact, but that is a loose category and not a shared specific idea.",
+    "spoiler": false
+  }
+}

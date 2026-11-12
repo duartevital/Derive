@@ -1,0 +1,25 @@
+{
+  "pair": "the-trial-1925__the-truman-show-1998",
+  "a": "the-trial-1925",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Josef K. keeps going to work while a hidden court closes in. Truman stays on his island because staged trauma gave him a fear of water. Neither is locked in, yet each is held.",
+    "evidence_a": "Josef K., an accused man still free to go to his bank job",
+    "evidence_b": "Truman's staged drowning trauma and fear of water",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Truman's confinement is deliberately engineered by a visible creator, while Josef K.'s court is faceless, so the control works quite differently and the pairing is a familiar Kafkaesque comparison.",
+    "spoiler": false
+  }
+}

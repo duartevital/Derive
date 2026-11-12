@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__the-turn-of-the-screw-1898",
+  "a": "the-shining-1980",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a haunting real if only the person it consumes can see it? Jack Torrance's visions in the Overlook Hotel and the governess's figure on the tower at Bly keep madness and ghosts equally possible.",
+    "evidence_a": "Jack Torrance's apparitions paired with mirrors in the Overlook Hotel",
+    "evidence_b": "The governess's sightings of the figure on the tower at Bly",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Ambiguous hauntings in isolated houses are a common pairing, and the Overlook eventually leans toward the supernatural while Bly never settles.",
+    "spoiler": false
+  }
+}

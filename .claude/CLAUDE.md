@@ -43,7 +43,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A done: the app loads `web/public/graph.json` (29 works, 16 concepts, all edges AI-inferred and unreviewed), and concepts help a lot. Part B (towards 120 works): steps 7 to 12 done, so 121 works are profiled, 44 concepts cover all of them and 909 candidate pairs are chosen; the app still shows part A's graph until the export in step 14. Step 13 under way: 150 of 909 candidates judged with `judge.v2`, then paused for spoilers (D13); `judge.v5` and `despoil.v3` (named anchors, plain style, D14) are tried; the 220 old accepts are rewritten with `despoil.v3`; the remaining 759 pairs wait for your go-ahead.
+Active: Milestone 2, see `Plan/milestones/milestone-2.md`. Part A done: the app loads `web/public/graph.json` (29 works, 16 concepts, all edges AI-inferred and unreviewed), and concepts help a lot. Part B (towards 120 works): steps 7 to 12 done, so 121 works are profiled, 44 concepts cover all of them and 909 candidate pairs are chosen; the app still shows part A's graph until the export in step 14. Step 13 under way: 150 of 909 candidates judged with `judge.v2`, then paused for spoilers (D13); `judge.v5` and `despoil.v3` (named anchors, plain style, D14) are tried; the 220 old accepts are rewritten with `despoil.v3`; 300 more pairs judged with `judge.v5` (two parallel shards), 459 left.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build` (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

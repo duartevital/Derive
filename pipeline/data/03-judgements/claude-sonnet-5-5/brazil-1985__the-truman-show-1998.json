@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__the-truman-show-1998",
+  "a": "brazil-1985",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A small mechanical glitch cracks an ordered, cheerful system. In Brazil, a fly jammed in a teleprinter misprints one name. In The Truman Show, a stage light falls from the sky. Comedy turns slowly into dread.",
+    "evidence_a": "Fly jammed in a teleprinter misprinting a name",
+    "evidence_b": "Falling stage light in Truman's town",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "A trivial glitch kicking off a plot is a common device, and in The Truman Show the falling light is one of many glitches, not the single trigger.",
+    "spoiler": false
+  }
+}

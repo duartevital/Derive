@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__the-wire-2002",
+  "a": "roadside-picnic-1972",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a grim, fatalistic, working-class tone, but that is a broad category, and the sci-fi Zone and the Baltimore institutions do not meet on any specific shared idea.",
+    "evidence_a": "Redrick Schuhart, the stalker, selling artifacts from the Zone",
+    "evidence_b": "The Wire's institutions that scapegoat their own people",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fatalism and failing institutions describe many bleak works, so the line would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

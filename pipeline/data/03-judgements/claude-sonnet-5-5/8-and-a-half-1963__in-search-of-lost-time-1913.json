@@ -1,0 +1,25 @@
+{
+  "pair": "8-and-a-half-1963__in-search-of-lost-time-1913",
+  "a": "8-and-a-half-1963",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Guido, a director frozen on his film, keeps sliding into childhood memories and fantasies. Proust's narrator, long unable to begin writing, circles the same kind of material. In both, the block and the remembered past become one subject.",
+    "evidence_a": "Guido, the stalled director whose film is disguised autobiography",
+    "evidence_b": "the narrator's long failure to begin writing, fed by involuntary memory",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many works about artists mix memory and creative block, and the two differ in tone and in how they resolve the block.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "aftersun-2022__frostpunk-2018",
+  "a": "aftersun-2022",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.73,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Aftersun's private grief behind a father's cheerful holiday and Frostpunk's survival cruelty under a freezing generator share only a loose sense of dread beside fragile warmth, which fits many works.",
+    "evidence_a": "The father's hidden despair behind holiday cheer",
+    "evidence_b": "The giant coal-fired generator and its fragile warmth",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Warmth against looming dread is generic, and the intimate memory piece and the political survival sim differ in what the dread is about.",
+    "spoiler": false
+  }
+}

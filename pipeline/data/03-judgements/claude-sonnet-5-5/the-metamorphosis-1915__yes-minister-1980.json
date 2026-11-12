@@ -1,0 +1,25 @@
+{
+  "pair": "the-metamorphosis-1915__yes-minister-1980",
+  "a": "the-metamorphosis-1915",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a deadpan, claustrophobic tone in closed rooms, but Gregor's family tragedy and Sir Humphrey's institutional maneuvering share no specific idea beyond a generic dry-comedy surface.",
+    "evidence_a": "Gregor's locked bedroom door",
+    "evidence_b": "Closed office doors and circular speeches",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan tone and confined interiors are too common to link these two works, whose subjects and purposes differ completely.",
+    "spoiler": false
+  }
+}

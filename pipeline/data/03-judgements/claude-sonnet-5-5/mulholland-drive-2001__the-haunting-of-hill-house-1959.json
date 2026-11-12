@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-haunting-of-hill-house-1959",
+  "a": "mulholland-drive-2001",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the menace outside a woman or inside her buried feelings? Betty's bright Hollywood dream keeps leaking dark clues. Eleanor's unspoken resentment of her mother seems to feed the disturbances in Hill House.",
+    "evidence_a": "Betty's idealized dream of Hollywood, with clues of a crime leaking through",
+    "evidence_b": "Eleanor's suppressed resentment feeding the disturbances at Hill House",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Mulholland Drive's guilt is a late reveal while Hill House's resentment is stated early, and the film's dream logic is far from the book's ghost story ambiguity.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__solaris-1961",
+  "a": "memento-2000",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest link, guilt over a dead partner returning through memory, only holds for Memento through its late reveal, and otherwise the works differ in setting, structure and mood.",
+    "evidence_a": "Leonard's repressed guilt over his wife's death",
+    "evidence_b": "Kelvin's dead lover rebuilt from his memory",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief and guilt over a dead partner is common, and Memento's version is only a twist, so the pairing rests on a spoiler.",
+    "spoiler": false
+  }
+}

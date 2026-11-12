@@ -1,0 +1,25 @@
+{
+  "pair": "the-archandroid-2010__yes-minister-1980",
+  "a": "the-archandroid-2010",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.722,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A concept album about an android messiah and a satire of bureaucratic obstruction share no comparable idea, only a loose interest in power structures that is too generic to hold.",
+    "evidence_a": "The android messiah rising against the city of machines",
+    "evidence_b": "Sir Humphrey's circular, jargon-laden speeches",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve institutions of power resisting change, but that is true of countless works.",
+    "spoiler": false
+  }
+}

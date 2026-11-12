@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__mrs-dalloway-1925",
+  "a": "frostpunk-2018",
+  "b": "mrs-dalloway-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Frostpunk's burden of a leader's harsh survival choices has no real counterpart in Mrs Dalloway's single-day social memory study, so only vague overlap in pressure and mortality remains.",
+    "evidence_a": "The generator-centred city and its harsh laws",
+    "evidence_b": "Big Ben striking the half-hours",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only link is generic dread and mortality, which fits countless works.",
+    "spoiler": false
+  }
+}

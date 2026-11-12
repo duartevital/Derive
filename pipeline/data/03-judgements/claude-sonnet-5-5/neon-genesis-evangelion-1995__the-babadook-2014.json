@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-babadook-2014",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve claustrophobic dread and a strained parent-child bond, but Evangelion's loneliness and conscripted-child story and The Babadook's suppressed grief fit different questions, and the only match, accepting pain over a cure, rests on endings.",
+    "evidence_a": "Shinji, summoned by his estranged father to pilot the Eva",
+    "evidence_b": "Amelia, whose grief takes the form of the Babadook",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both end by choosing to live with pain rather than erase it, but that parallel is loose and depends on revealing the endings.",
+    "spoiler": false
+  }
+}

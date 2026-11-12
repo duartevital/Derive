@@ -1,0 +1,25 @@
+{
+  "pair": "paprika-2006__trout-mask-replica-1969",
+  "a": "paprika-2006",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both disorient, but Paprika's candy-bright, chirpy parade and Trout Mask Replica's raw, angular, claustrophobic jolts share no specific idea beyond general surreal disorientation.",
+    "evidence_a": "The parade of animated objects and dolls",
+    "evidence_b": "Interlocking off-kilter guitar lines in clashing keys",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Surreal disorientation is shared by countless avant-garde works, and the textures and moods here are opposite.",
+    "spoiler": false
+  }
+}

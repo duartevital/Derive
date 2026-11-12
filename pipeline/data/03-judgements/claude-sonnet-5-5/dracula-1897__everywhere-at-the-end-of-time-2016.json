@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__everywhere-at-the-end-of-time-2016",
+  "a": "dracula-1897",
+  "b": "everywhere-at-the-end-of-time-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread from something familiar turning wrong, but that is generic to horror, and the concrete elements (a vampire count's invasion versus a dementia-ridden ballroom) share no specific idea.",
+    "evidence_a": "Creeping dread from Dracula's inferred threat",
+    "evidence_b": "Wistful dance-band loops curdling into dread",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Slow-building dread is shared by countless horror works, and nothing ties these two together more closely.",
+    "spoiler": false
+  }
+}

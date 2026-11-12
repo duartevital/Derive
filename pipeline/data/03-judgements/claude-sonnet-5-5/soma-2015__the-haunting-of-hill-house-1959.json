@@ -1,0 +1,25 @@
+{
+  "pair": "soma-2015__the-haunting-of-hill-house-1959",
+  "a": "soma-2015",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are claustrophobic and end bleakly, but SOMA's dread comes from copied minds and identity while Hill House's comes from withheld horror and Eleanor's psyche, so the link stays at general mood.",
+    "evidence_a": "Flooded corridors of the undersea stations",
+    "evidence_b": "Hill House with its shut doors and night corridors",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Isolated, dread-filled settings with a lonely protagonist describe countless horror works, so nothing here is particular to these two.",
+    "spoiler": false
+  }
+}

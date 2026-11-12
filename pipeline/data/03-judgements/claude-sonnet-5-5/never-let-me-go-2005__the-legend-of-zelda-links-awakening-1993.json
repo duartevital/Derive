@@ -1,0 +1,25 @@
+{
+  "pair": "never-let-me-go-2005__the-legend-of-zelda-links-awakening-1993",
+  "a": "never-let-me-go-2005",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.734,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether lives of uncertain status matter, but Kathy's clones are denied personhood by society while Link's dream islanders are erased by his escape, so the questions and handling differ too much.",
+    "evidence_a": "Kathy and the clone students raised for donation",
+    "evidence_b": "The dream islanders and the Wind Fish's egg",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The overlap is a loose resemblance. One is about a society's exploitation, the other about a dream's dissolution, and the tones are not comparable.",
+    "spoiler": false
+  }
+}

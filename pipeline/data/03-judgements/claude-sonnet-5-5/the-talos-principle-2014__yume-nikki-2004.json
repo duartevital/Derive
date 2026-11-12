@@ -1,0 +1,25 @@
+{
+  "pair": "the-talos-principle-2014__yume-nikki-2004",
+  "a": "the-talos-principle-2014",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature a lone wanderer in a hub of realms with quiet unease, but that is a broad genre resemblance, and the works differ sharply in how they handle meaning, since Talos explains through terminals and Yume Nikki explains nothing.",
+    "evidence_a": "Lone protagonist in sunlit ruins with terminals",
+    "evidence_b": "Silent dreamer wandering the hub of styled doors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hub structure, collecting toward a final unlock and solitary unease describe many exploration games, so the link is category rather than a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-haunting-of-hill-house-1959",
+  "a": "hereditary-2018",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Annie in Hereditary carries bitterness toward the mother who pressured her into motherhood. Eleanor in Hill House carries anger from years nursing her invalid mother. In both, the horror finds its way in through that unspoken grievance.",
+    "evidence_a": "Annie, pressured into motherhood by her own mother",
+    "evidence_b": "Eleanor, freed from nursing her invalid mother",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Hereditary treats the haunting as an external plan, while Hill House leaves it ambiguous and possibly psychological, so the mother link works differently in each.",
+    "spoiler": false
+  }
+}

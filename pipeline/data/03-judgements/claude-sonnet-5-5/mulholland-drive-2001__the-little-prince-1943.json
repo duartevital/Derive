@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-little-prince-1943",
+  "a": "mulholland-drive-2001",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a dreamlike quality, but Mulholland Drive's menace and despair in Los Angeles have nothing in common with the gentle satire and melancholy of the Little Prince's desert fable.",
+    "evidence_a": "Dreamlike dread in Mulholland Drive's Los Angeles",
+    "evidence_b": "The Little Prince's dreamlike desert isolation",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Dreamlike is a generic label here, and the two works feel entirely different in tone and purpose.",
+    "spoiler": false
+  }
+}

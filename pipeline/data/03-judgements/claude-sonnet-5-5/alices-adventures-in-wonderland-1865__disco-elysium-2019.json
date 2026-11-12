@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__disco-elysium-2019",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "disco-elysium-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a protagonist whose self is shaken, but Alice's size changes and Disco Elysium's amnesia and inner voices are different mechanisms, so the link reduces to a generic identity crisis.",
+    "evidence_a": "Alice unable to recite what she knew after size changes",
+    "evidence_b": "Amnesiac detective arguing with his own inner voices",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Identity crisis is a common theme, and the two works handle it through unrelated devices.",
+    "spoiler": false
+  }
+}

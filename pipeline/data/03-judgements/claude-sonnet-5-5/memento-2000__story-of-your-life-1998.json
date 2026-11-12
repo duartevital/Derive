@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__story-of-your-life-1998",
+  "a": "memento-2000",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Leonard's colour scenes run backward in short blocks, so each starts without its cause, as his amnesia would have it. Louise's decoding of the alien language interleaves with memories of her daughter, copying the aliens' view of time.",
+    "evidence_a": "Leonard's backward colour strand in short blocks",
+    "evidence_b": "Louise's interleaved decoding strand and second-person daughter memories",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Many works interleave two timelines, and the reverse order of Memento differs from the nonlinear simultaneity of Story of Your Life.",
+    "spoiler": false
+  }
+}

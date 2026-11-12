@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__neuromancer-1984",
+  "a": "brazil-1985",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is an imagined refuge with a woman (Sam's flying dreams, Case's simulated beach with Linda), but one is a lifelong escape and the other a trap to refuse, and the rest is shared retro-dystopian grime.",
+    "evidence_a": "Sam's dreams of flying to rescue a woman",
+    "evidence_b": "Case's simulated gray beach with Linda",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The two simulations play opposite roles, so the link would be forced and leans on Brazil's ending.",
+    "spoiler": false
+  }
+}

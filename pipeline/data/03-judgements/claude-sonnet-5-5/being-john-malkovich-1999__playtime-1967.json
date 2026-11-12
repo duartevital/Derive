@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__playtime-1967",
+  "a": "being-john-malkovich-1999",
+  "b": "playtime-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use deadpan comedy in drab office spaces, but that is shared tone and setting, while the cores differ: borrowed identity in one, modernist conformity and collective release in the other.",
+    "evidence_a": "The half-height office floor",
+    "evidence_b": "The identical glass office interiors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan humor in grey offices is a broad category link, and the works' central ideas do not meet.",
+    "spoiler": false
+  }
+}

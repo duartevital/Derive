@@ -1,0 +1,25 @@
+{
+  "pair": "kentucky-route-zero-2013__yes-minister-1980",
+  "a": "kentucky-route-zero-2013",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both treat bureaucratic obstruction with polite deadpan, but that is the generic Kafkaesque register, and one is dreamlike decline while the other is a witty study of who holds power.",
+    "evidence_a": "Directions requiring chains of forms and misdirections",
+    "evidence_b": "Sir Humphrey's committees and stalling procedures",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any bureaucratic satire from Kafka to Brazil would fit the same line, and the two differ in tone and purpose.",
+    "spoiler": false
+  }
+}

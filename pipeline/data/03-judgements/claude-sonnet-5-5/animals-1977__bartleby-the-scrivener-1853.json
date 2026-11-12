@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__bartleby-the-scrivener-1853",
+  "a": "animals-1977",
+  "b": "bartleby-the-scrivener-1853",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both criticise a commercial order that has no room for kindness, but Animals attacks predatory classes through allegory while Bartleby offers a quiet, unexplained refusal, so the link stays at broad anti-capitalist subject matter.",
+    "evidence_a": "The bookending love song amid dogs, pigs and sheep",
+    "evidence_b": "The refrain 'I would prefer not to'",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared idea is generic critique of capitalism, and the two handle it in opposite ways: open rage versus withdrawn silence.",
+    "spoiler": false
+  }
+}

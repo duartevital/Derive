@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__year-zero-2007",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both albums imply a larger story without telling it, but this is a common concept-album trait, and their moods, subjects and sounds (warm fuzzed dream versus cold silver dystopia) point in opposite directions.",
+    "evidence_a": "Looping dream narratives with an unconfirmed central arc",
+    "evidence_b": "Fragments from different characters implying a collapsing 2022",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Withheld story is shared by many concept albums, and the two works handle it for opposite purposes, private dream versus political warning.",
+    "spoiler": false
+  }
+}

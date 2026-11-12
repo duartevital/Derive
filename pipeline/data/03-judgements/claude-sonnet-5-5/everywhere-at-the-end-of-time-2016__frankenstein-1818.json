@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__frankenstein-1818",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "frankenstein-1818",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and bleak stillness, but that is generic, and the concrete elements (a dementia-themed ballroom loop sequence versus a creator-creature nested confession) share no specific idea.",
+    "evidence_a": "The looping dance-band records decaying into drone",
+    "evidence_b": "The creature's rejection and the polar chase",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared dread and bleakness would fit countless works, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

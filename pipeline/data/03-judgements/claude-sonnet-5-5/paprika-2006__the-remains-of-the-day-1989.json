@@ -1,0 +1,25 @@
+{
+  "pair": "paprika-2006__the-remains-of-the-day-1989",
+  "a": "paprika-2006",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve repressed feeling, but Paprika's dream-logic spectacle and Stevens' formal self-justifying recollection handle it so differently that the link is only a general category.",
+    "evidence_a": "The detective's repressed memory of his dying friend",
+    "evidence_b": "Stevens' evasive recollections of Miss Kenton",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Repression of feeling is common across many works, and here the two treat it in opposite modes with opposite outcomes.",
+    "spoiler": false
+  }
+}

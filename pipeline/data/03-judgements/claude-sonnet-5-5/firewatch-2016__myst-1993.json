@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__myst-1993",
+  "a": "firewatch-2016",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lone explorer in an empty place hearing static-filled voices, but Firewatch's radio voice is a warm companion and Myst's are captives pleading, so the shared idea is mostly genre and setup.",
+    "evidence_a": "Delilah's voice on the walkie-talkie",
+    "evidence_b": "static-filled pleas from the imprisoned brothers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any first-person exploration game with sparse human contact and found clues would fit the same description.",
+    "spoiler": false
+  }
+}

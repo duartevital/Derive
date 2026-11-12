@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__the-remains-of-the-day-1989",
+  "a": "in-the-mood-for-love-2000",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is holding back a virtue or a way of hiding? Chow and Mrs. Chan refuse to repeat their spouses' betrayal and keep their longing unspoken. Stevens, the butler, equates dignity with suppressing feeling toward Miss Kenton.",
+    "evidence_a": "Mr. Chow and Mrs. Chan refusing to mirror their spouses' affair",
+    "evidence_b": "Stevens equating dignity with suppressing feeling toward Miss Kenton",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Restraint in a repressed romance is a common pairing, and the film frames it as principled while the book frames it as self-deception, so the question is not equally open in both.",
+    "spoiler": false
+  }
+}

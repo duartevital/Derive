@@ -1,0 +1,25 @@
+{
+  "pair": "the-trial-1925__yes-minister-1980",
+  "a": "the-trial-1925",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Josef K. is passed between lawyers and officials who promise answers and deliver none. Jim Hacker meets the same polite stonewalling from Sir Humphrey. Flat, deadpan delivery makes the blocked exits both funny and quietly menacing.",
+    "evidence_a": "Josef K. passed between lawyers and officials in the attic court",
+    "evidence_b": "Jim Hacker stonewalled by Sir Humphrey in closed offices",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link rests on the broad bureaucracy-as-comedy-of-frustration idea, and the tone differs: one is nightmarish dread, the other a cosy sitcom.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-witch-2015__we-have-always-lived-in-the-castle-1962",
+  "a": "the-witch-2015",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a cornered young woman's escape freedom if it costs her everything? Thomasin, blamed by her exiled Puritan family, and Merricat, mocked by her village, each reach an end that feels like victory and chills.",
+    "evidence_a": "Thomasin, blamed eldest daughter of the exiled family",
+    "evidence_b": "Merricat, narrator retreating into the ruined house",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The link rests on both endings, and the two ends differ greatly in kind, since one is a demonic bargain and the other a quiet domestic seclusion.",
+    "spoiler": true
+  }
+}

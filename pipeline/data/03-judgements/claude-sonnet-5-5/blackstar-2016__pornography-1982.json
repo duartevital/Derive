@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__pornography-1982",
+  "a": "blackstar-2016",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a farewell be built as a finished work? Blackstar stages dying with voices speaking from the point of death. Pornography was conceived as the band's ultimate closing statement, made in weeks among piles of empty bottles.",
+    "evidence_a": "Blackstar's voices speaking from the point of death",
+    "evidence_b": "Pornography as the band's 'ultimate' closing statement, made among empty bottles",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Blackstar's farewell is a calm, controlled exit while Pornography is a raw purge against suicide, so the shared idea of a final statement may be too loose.",
+    "spoiler": false
+  }
+}

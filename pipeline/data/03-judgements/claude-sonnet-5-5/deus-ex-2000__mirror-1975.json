@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__mirror-1975",
+  "a": "deus-ex-2000",
+  "b": "mirror-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.74,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A conspiracy thriller about institutional betrayal and a fragmentary autobiographical memory film share no concrete idea, only a loose link through family and a parent's past.",
+    "evidence_a": "The protagonist's brother who defected",
+    "evidence_b": "The narrator repeating his father's abandonment of a family",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The family-betrayal overlap is incidental and the works differ completely in mood, form and question.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__year-zero-2007",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and dread-laden, but that is a generic mood, and Hill House's withheld, ambiguous haunting has no concrete counterpart in Year Zero's political dystopia and noise collage.",
+    "evidence_a": "Four people sealed in Hill House",
+    "evidence_b": "Dense, noisy, hostile sound of Year Zero",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Withholding of explanation appears in both, but it is a broad trait and works very differently in each, so it would fit many other pairs.",
+    "spoiler": false
+  }
+}

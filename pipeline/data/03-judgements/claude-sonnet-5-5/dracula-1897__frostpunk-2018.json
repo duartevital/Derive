@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__frostpunk-2018",
+  "a": "dracula-1897",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared ground is a Victorian setting and a community turning harsh under threat, but Dracula's hunters face a monster while Frostpunk's leader faces cold and scarcity, so the moral questions only loosely match.",
+    "evidence_a": "The hunters' staking and beheading of Lucy",
+    "evidence_b": "Laws permitting child labour and steam executions in the generator city",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many survival or horror stories pair a threatened community with punitive measures, so the link is generic.",
+    "spoiler": false
+  }
+}

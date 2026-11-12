@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__kid-a-2000",
+  "a": "frostpunk-2018",
+  "b": "kid-a-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both offer small comforts against a cold, bleak surround, but Frostpunk's cold is literal and its dread comes from leadership choices, while Kid A's chill is dissociative detachment, so the link is too loose and generic.",
+    "evidence_a": "Frostpunk's heated district and pub raising hope",
+    "evidence_b": "Kid A's line \"the best you can is good enough\"",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Fragile comfort amid bleakness fits countless works, and the shared coldness is only a metaphor in one and literal in the other.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__house-of-leaves-2000",
+  "a": "arrival-2016",
+  "b": "house-of-leaves-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place family grief beneath a genre plot, but Arrival is about foreseen loss and translation while House of Leaves is about unreliable authorship and obsession, so no specific shared idea holds.",
+    "evidence_a": "Louise's visions of her daughter",
+    "evidence_b": "Johnny Truant's footnotes about his mother",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both use text or language as a way of experiencing space and time, but this is too loose and the moods and questions diverge.",
+    "spoiler": false
+  }
+}

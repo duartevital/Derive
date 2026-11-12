@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__kid-a-2000",
+  "a": "ghost-in-the-shell-1995",
+  "b": "kid-a-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Cold calm sits over a self that may not be real. Motoko's wordless drifts through rain and water carry doubt about her inner life, much as Kid A's \"I'm not here, this isn't happening\" keeps panic under glass.",
+    "evidence_a": "Motoko's wordless stretches of city and water, with doubt about her inner life",
+    "evidence_b": "The refrain \"I'm not here, this isn't happening\" and the sense of watching life from behind glass",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cold, detached unease is a common mood in cyberpunk and art rock, so the link may rest on a general vibe more than a precise shared quality.",
+    "spoiler": false
+  }
+}

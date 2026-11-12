@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-shining-1980",
+  "a": "dracula-1897",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is creeping dread and a mirror motif, which fits many gothic horror works, and the two treat evil differently (an outside invader in Dracula, a place-driven inner rage in The Shining).",
+    "evidence_a": "Dracula's mirror with no reflection",
+    "evidence_b": "The Shining's mirrors and reflective doors",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The mirror and dread overlap is generic to gothic horror, and the works' central ideas point in opposite directions.",
+    "spoiler": false
+  }
+}

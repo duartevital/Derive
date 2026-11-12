@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__bloodborne-2015",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "bloodborne-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is Gothic cosmic horror with scholars whose forbidden knowledge brings ruin, which is shared genre territory, and the games diverge in play and mood (helpless hiding versus aggressive combat).",
+    "evidence_a": "Scholars dismembered after studying the ancient orb",
+    "evidence_b": "Insight that alters perception of the city",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any Lovecraft-inspired horror game pairs on forbidden knowledge and lamplit Gothic dread, so the link is category, not a specific shared idea.",
+    "spoiler": false
+  }
+}

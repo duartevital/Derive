@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__the-downward-spiral-1994",
+  "a": "being-john-malkovich-1999",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve a threatened self and a claustrophobic mind, but one is a deadpan comedy about borrowing another's body and the other is a solitary descent, so the overlap stays at a general level of identity loss.",
+    "evidence_a": "Craig entering John Malkovich's head through the tunnel",
+    "evidence_b": "The protagonist's closed, deteriorating psyche in the downward spiral",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Identity erasure and interior-mind claustrophobia fit many works, and the two handle it in opposite ways: borrowing another's life versus subtracting one's own.",
+    "spoiler": false
+  }
+}

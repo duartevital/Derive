@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__the-leftovers-2014",
+  "a": "neuromancer-1984",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a reunion with the lost worth taking if it may be constructed? Case is tempted to stay with a simulated Linda Lee on a gray beach. The Leftovers later offers a machine said to reunite mourners with the Departed.",
+    "evidence_a": "Case's simulated reunion with Linda Lee on the gray beach",
+    "evidence_b": "The machine meant to reunite the living with the Departed",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Both reunions arrive late and the tone differs: Neuromancer treats it as a brisk trap in a thriller, while The Leftovers makes it the culmination of a long meditation on grief.",
+    "spoiler": true
+  }
+}

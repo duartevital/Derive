@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__papers-please-2013",
+  "a": "ex-machina-2014",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can an examiner trust his own sympathy? Caleb, sent to judge whether Ava is truly conscious, and the checkpoint inspector, deciding who may cross, both face one-on-one interviews where a plausible story and a human face pull at judgment.",
+    "evidence_a": "Caleb's one-on-one sessions testing Ava",
+    "evidence_b": "The border checkpoint booth inspector with approve and deny stamps",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link is a loose parallel between an examiner role in each, and other works such as Blade Runner fit it as well, while the stakes and tone differ greatly.",
+    "spoiler": false
+  }
+}

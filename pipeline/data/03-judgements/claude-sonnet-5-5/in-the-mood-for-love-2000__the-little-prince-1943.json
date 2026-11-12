@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__the-little-prince-1943",
+  "a": "in-the-mood-for-love-2000",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end in quiet, unresolved loss, but the restrained, claustrophobic adult longing of Hong Kong in 1962 and the dry fable of the rose and the desert share only a general melancholy.",
+    "evidence_a": "Mr. Chow and Mrs. Chan's unconsummated restraint",
+    "evidence_b": "The little prince's misread rose",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Understanding love only after separation is a common romantic trope, and the two works handle it in very different ways.",
+    "spoiler": false
+  }
+}

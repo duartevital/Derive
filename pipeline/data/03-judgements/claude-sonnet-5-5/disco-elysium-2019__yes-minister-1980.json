@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__yes-minister-1980",
+  "a": "disco-elysium-2019",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a shared dry, funny cynicism about politics and dialogue-heavy claustrophobia, which fits many political satires and talky dramas, while the concrete elements (a fractured mind versus bureaucratic obstruction) do not meet.",
+    "evidence_a": "Inner voices arguing in the protagonist's head",
+    "evidence_b": "Sir Humphrey's circular speeches in closed offices",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Humour over political failure and talky confinement is generic, and the two works locate the claustrophobia in entirely different places.",
+    "spoiler": false
+  }
+}

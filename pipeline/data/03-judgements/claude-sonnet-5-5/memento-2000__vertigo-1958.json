@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__vertigo-1958",
+  "a": "memento-2000",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Leonard, who cannot form new memories, is steered by notes in his own handwriting. Scottie, who freezes at heights, is chosen for that weakness and his ex-cop credibility. Each man's disability becomes the tool for someone else's plan.",
+    "evidence_a": "Leonard, whose amnesia is exploited via stale notes and his own handwriting",
+    "evidence_b": "Scottie, whose fear of heights and credibility are used by Elster",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Exploiting a protagonist's weakness is a common noir device, and in Vertigo the manipulation is a mid-film reveal, so the link is looser than it sounds.",
+    "spoiler": true
+  }
+}

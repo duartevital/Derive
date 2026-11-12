@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__firewatch-2016",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "firewatch-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The link is dementia as subject matter, but one renders the illness from inside a decaying mind and the other follows a spouse who flees it, so the handling is not comparable.",
+    "evidence_a": "The looping, decaying ballroom records",
+    "evidence_b": "Henry's retreat to the watchtower from his wife's dementia",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Sharing an illness as a topic is category overlap, and the moods, structures and questions diverge sharply.",
+    "spoiler": false
+  }
+}

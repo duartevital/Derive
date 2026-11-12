@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__portal-2007",
+  "a": "myst-1993",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both leave a lone silent protagonist in an empty place with unreliable voices, but Myst's pleading prisoners and Portal's hostile captor work differently, so the link is too generic to earn a line.",
+    "evidence_a": "Brothers Sirrus and Achenar pleading through static",
+    "evidence_b": "The cake-promising voice of GLaDOS",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any puzzle game with an unreliable narrator and environmental storytelling would fit this link equally well.",
+    "spoiler": false
+  }
+}

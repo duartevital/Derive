@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__the-witch-2015",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow dread and end bleak, but one traces a dissolving mind through corrupted dance-hall loops and the other a Puritan family's paranoia, so the shared mood is generic horror.",
+    "evidence_a": "The corrupted ballroom loops",
+    "evidence_b": "The exiled family's farm by the forest",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and a bleak ending describe countless horror works, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

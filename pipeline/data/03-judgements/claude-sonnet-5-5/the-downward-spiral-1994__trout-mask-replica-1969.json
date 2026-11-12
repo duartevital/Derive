@@ -1,0 +1,25 @@
+{
+  "pair": "the-downward-spiral-1994__trout-mask-replica-1969",
+  "a": "the-downward-spiral-1994",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and abrasive and both were made in an isolated house, but that is shared mood and backstory, while their structures differ: a tightening motif loop against fragments that never build.",
+    "evidence_a": "Home studio in a house with a murder history",
+    "evidence_b": "Locked, starving communal house in Los Angeles",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and abrasive texture describe many dense, confrontational albums, and the house link is trivia rather than a shared idea.",
+    "spoiler": false
+  }
+}

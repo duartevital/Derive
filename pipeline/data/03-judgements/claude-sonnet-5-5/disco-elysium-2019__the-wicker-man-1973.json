@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__the-wicker-man-1973",
+  "a": "disco-elysium-2019",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both have a cop investigating in an isolated district where the case turns out to concern him, but this holds for many noir stories, and the tones and stakes differ sharply.",
+    "evidence_a": "The murder case as a frame for the amnesiac detective's own identity",
+    "evidence_b": "Sergeant Howie's missing-person search on Summerisle",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The investigator-as-real-subject structure is a standard noir device, and Disco Elysium's protagonist is not a manipulated victim like Howie.",
+    "spoiler": false
+  }
+}

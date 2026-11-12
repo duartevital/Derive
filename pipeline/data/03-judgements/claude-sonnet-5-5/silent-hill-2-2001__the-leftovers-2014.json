@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__the-leftovers-2014",
+  "a": "silent-hill-2-2001",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a story that eases grief worth more than the truth? James goes to Silent Hill chasing a letter from his dead wife. The Leftovers' mourners join cults and prophets. Both use that search to postpone facing loss.",
+    "evidence_a": "James following a letter from his dead wife into Silent Hill",
+    "evidence_b": "Mourners joining cults, gurus and a self-styled messiah after the Departure",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Grief-as-quest and invented meaning is a common trope, and James's quest is private guilt while the Leftovers' search is communal and about an unexplained event.",
+    "spoiler": false
+  }
+}

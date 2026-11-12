@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1972__what-remains-of-edith-finch-2017",
+  "a": "solaris-1972",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn grief into a place, but Solaris makes the dead physically return while Edith Finch preserves them in sealed rooms and uncertain stories, so the shared idea stays at the level of grief and family.",
+    "evidence_a": "Replica of the dead wife on the station",
+    "evidence_b": "Sealed memorial bedrooms of the Finch house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief shown through haunted domestic space is common to many works, and the two handle it in opposite ways.",
+    "spoiler": false
+  }
+}

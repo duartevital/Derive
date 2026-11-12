@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__the-metamorphosis-1915",
+  "a": "neuromancer-1984",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Case, whose damaged nervous system ends his work, sinks into killing for pay. Gregor Samsa loses his ability to earn as his family's affection shrinks with his usefulness. In both, a person's worth is what they can produce.",
+    "evidence_a": "Case, whose damaged nervous system ends his work",
+    "evidence_b": "Gregor Samsa, family's breadwinner turned useless",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The treatment differs sharply, since Neuromancer's economics is a corporate system while Kafka's is a family, so the parallel may be only a surface similarity.",
+    "spoiler": false
+  }
+}

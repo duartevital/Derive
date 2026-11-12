@@ -1,0 +1,25 @@
+{
+  "pair": "the-stanley-parable-2013__yes-minister-1980",
+  "a": "the-stanley-parable-2013",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is dry British office comedy about someone nominally in charge being steered, which is genre and setting, and the mechanisms (scripted branching versus bureaucratic stalling) differ too much.",
+    "evidence_a": "The Narrator's dry commentary on Stanley, employee 427",
+    "evidence_b": "Sir Humphrey's circular, jargon-laden speeches",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any satire of bureaucracy with a deadpan British voice would fit this line equally well.",
+    "spoiler": false
+  }
+}

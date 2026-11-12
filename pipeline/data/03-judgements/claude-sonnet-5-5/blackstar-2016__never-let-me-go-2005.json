@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__never-let-me-go-2005",
+  "a": "blackstar-2016",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat art and acceptance in the face of death, but Blackstar's chosen, staged exit and menacing noir sound differ from the clones' imposed fate and muted pastoral calm, so the link stays at general mortality.",
+    "evidence_a": "Blackstar's death staged as final composition",
+    "evidence_b": "The students' gallery of art",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Authoring one's own death and being bred to die are opposite situations, so the shared theme is only that death looms.",
+    "spoiler": false
+  }
+}

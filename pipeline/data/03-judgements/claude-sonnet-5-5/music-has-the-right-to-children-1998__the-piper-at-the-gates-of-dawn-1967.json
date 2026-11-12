@@ -1,0 +1,25 @@
+{
+  "pair": "music-has-the-right-to-children-1998__the-piper-at-the-gates-of-dawn-1967",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "the-piper-at-the-gates-of-dawn-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Childlike sweetness that turns slightly wrong. A looped, warping child's voice in Music Has the Right to Children and nursery-rhyme whimsy drenched in echo in Piper at the Gates of Dawn each hold comfort and chill together.",
+    "evidence_a": "The looped, distorted child's voice",
+    "evidence_b": "Nursery-rhyme songs drenched in echo and reverb",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Childlike innocence tinged with unease is a common psychedelic and hauntological trope, and the two albums differ in method, one nostalgic and tape-worn, the other hallucinatory and cosmic.",
+    "spoiler": false
+  }
+}

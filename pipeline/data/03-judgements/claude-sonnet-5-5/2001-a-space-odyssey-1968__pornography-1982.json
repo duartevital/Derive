@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__pornography-1982",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel cold and dreadful, but the 2001 dread is calm, spacious and ordered while Pornography's is dense, claustrophobic and self-directed, so no specific shared idea holds.",
+    "evidence_a": "HAL's calm, soft-voiced menace",
+    "evidence_b": "Wall-like, claustrophobic sound with organ swells",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cold, withheld explanation and ceremonial grandeur are generic traits that fit many bleak works and do not link these two specifically.",
+    "spoiler": false
+  }
+}

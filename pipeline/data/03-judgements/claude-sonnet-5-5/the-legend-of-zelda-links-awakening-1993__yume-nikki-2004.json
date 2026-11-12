@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-links-awakening-1993__yume-nikki-2004",
+  "a": "the-legend-of-zelda-links-awakening-1993",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are dream worlds with collectible goals, but that is mostly shared setting, and the tones differ: Link's Awakening is whimsical and talkative while Yume Nikki withholds all meaning.",
+    "evidence_a": "The island as the dream of the sleeping deity in the egg",
+    "evidence_b": "The dream hub of styled doors entered from the apartment bed",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Dream-world settings are a common category, and the two works treat the dream in opposite ways, one as a revealed plot and the other as an unexplained space.",
+    "spoiler": false
+  }
+}

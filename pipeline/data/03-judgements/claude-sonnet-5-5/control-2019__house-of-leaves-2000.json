@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__house-of-leaves-2000",
+  "a": "control-2019",
+  "b": "house-of-leaves-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "A grey interior bigger than its outside gets wrapped in paperwork. In Control, the Oldest House is explained through memos, clearance levels and recordings. In House of Leaves, Navidson's house is buried under footnotes and invented citations.",
+    "evidence_a": "The Oldest House, with its memos, clearance levels and found recordings",
+    "evidence_b": "Navidson's house and its grey labyrinth, wrapped in footnotes and invented citations",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Control uses documents to world-build while House of Leaves uses its apparatus to parody scholarship and evade, so the shared device serves different purposes.",
+    "spoiler": false
+  }
+}

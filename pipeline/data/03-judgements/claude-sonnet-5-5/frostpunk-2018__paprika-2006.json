@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__paprika-2006",
+  "a": "frostpunk-2018",
+  "b": "paprika-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Frostpunk is about a leader's moral burden in a freezing city and Paprika is about dream and reality blurring, so they share no specific idea beyond a general sense of mounting dread.",
+    "evidence_a": "The generator at the centre of the concentric rings",
+    "evidence_b": "The parade of animated objects and dolls",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both build escalating dread toward a looming catastrophe, but that holds for many works and the profiles give no distinct shared mechanism.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__the-master-and-margarita-1967",
+  "a": "catch-22-1961",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who counts as sane when authority decides? Yossarian is held by a rule that makes wanting to escape proof he can fly. Ivan Bezdomny is sent to a clinic for describing the devil he met.",
+    "evidence_a": "Yossarian and the circular rule that makes asking to escape proof he must stay",
+    "evidence_b": "Ivan Bezdomny committed to the psychiatric clinic for describing the devil",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Madness as a label for inconvenient truth is a common satirical device, and the Catch-22 rule is about logic traps while the Bulgakov case is about denial of the supernatural.",
+    "spoiler": false
+  }
+}

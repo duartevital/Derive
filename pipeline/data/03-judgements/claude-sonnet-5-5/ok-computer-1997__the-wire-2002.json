@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-wire-2002",
+  "a": "ok-computer-1997",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both distrust powerful institutions, but OK Computer does so through abstract consumer alienation and The Wire through concrete institutional case studies, so the overlap is only a general anti-system stance.",
+    "evidence_a": "Synthesised voice reciting slogans",
+    "evidence_b": "Institutions scapegoating those within them",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared disillusion with modern systems fits many works, and the observer-like detachment is too loose to carry a specific link.",
+    "spoiler": false
+  }
+}

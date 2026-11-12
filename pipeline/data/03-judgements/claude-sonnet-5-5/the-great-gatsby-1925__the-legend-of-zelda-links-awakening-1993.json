@@ -1,0 +1,25 @@
+{
+  "pair": "the-great-gatsby-1925__the-legend-of-zelda-links-awakening-1993",
+  "a": "the-great-gatsby-1925",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gatsby's dream is a metaphor for an unreachable past, while Link's Awakening has a literal dreamed island, so the shared \"dream destroyed by waking or reaching it\" is a loose wordplay link.",
+    "evidence_a": "Gatsby's green light at the end of the dock",
+    "evidence_b": "The island as the dream of the sleeping Wind Fish in the egg",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The link equates a figurative dream of the past with a literal dreamed world, and the two stories treat loss in different ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__the-man-machine-1978",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a hypnotic, detached surface, but one work hides dread under warm sunlit longing and the other hides wit under cold mechanical repetition, so no specific shared idea holds.",
+    "evidence_a": "The trance at Hanging Rock",
+    "evidence_b": "The robots' repeated, danceable rhythms",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Hypnotic momentum is a generic quality, and the two works differ in temperature, theme and purpose.",
+    "spoiler": false
+  }
+}

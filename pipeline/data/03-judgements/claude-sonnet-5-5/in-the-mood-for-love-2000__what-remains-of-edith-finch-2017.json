@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__what-remains-of-edith-finch-2017",
+  "a": "in-the-mood-for-love-2000",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Sealed secrets and objects standing in for absent people appear in both, but the handling differs, since restrained longing in a cramped 1962 Hong Kong flat has little in common with an anthology of unreliable death stories.",
+    "evidence_a": "Handbag and tie, and the secret sealed in the ruined wall",
+    "evidence_b": "Sealed memorial bedrooms in the Finch house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap in sealing and material traces is a surface metaphor match, and the emotional purpose and structure of each work are unrelated.",
+    "spoiler": false
+  }
+}

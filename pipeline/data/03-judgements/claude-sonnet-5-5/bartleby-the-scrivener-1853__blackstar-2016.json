@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__blackstar-2016",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "blackstar-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold an inner truth, but Bartleby's unexplained passive refusal is opaque to others, while Blackstar's withholding is a staged, self-aware performance, so the shared idea stays too loose.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "The refrain \"I can't give everything away\"",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A refusal to explain oneself and a calculated tease of mystery are opposite motives, so the match is only surface-level.",
+    "spoiler": false
+  }
+}

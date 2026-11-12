@@ -1,0 +1,25 @@
+{
+  "pair": "the-turn-of-the-screw-1898__the-witch-2015",
+  "a": "the-turn-of-the-screw-1898",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does fear of corruption bring on the ruin it dreads? The governess at Bly suspects the children she means to protect. Thomasin's family blames her for the vanished infant. Suspicion in a sealed household does the damage.",
+    "evidence_a": "The governess at Bly, convinced the children are being corrupted",
+    "evidence_b": "Thomasin, blamed by her family after the infant vanishes",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "In The Witch the evil is real and shown to be real, while in The Turn of the Screw its reality is the open question, so the shared question is kept open only in one.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__the-turn-of-the-screw-1898",
+  "a": "rebecca-1938",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place a young, inexperienced woman in an isolated estate shadowed by the dead, but that is shared Gothic setup, and the mechanisms differ: Rebecca's reputation versus the governess's contested apparitions.",
+    "evidence_a": "Preserved bedroom shrine of Rebecca",
+    "evidence_b": "Governess seeing figures on the tower",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing is an obvious Gothic-genre match, and any haunted-house story with a young woman in charge would fit the same line.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__vertigo-1958",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Joel's erasure of Clementine and Scottie's remodelling of Judy both involve a man and a lost lover, but one is about deleting memory and the other about forcing a real woman into an image, so the shared idea is too loose.",
+    "evidence_a": "Joel hiding Clementine in unrelated memories",
+    "evidence_b": "Scottie remodelling Judy with clothes and hair dye",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any romance about loss and memory would fit, and the two works treat the idea in opposite ways, erasing versus preserving.",
+    "spoiler": false
+  }
+}

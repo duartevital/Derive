@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2007__the-metamorphosis-1915",
+  "a": "portal-2007",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared deadpan comedy over horror is a broad tonal category, and the sources differ: Portal's chirpy hostile machine voice versus Kafka's flat narration of a family's practical worries.",
+    "evidence_a": "The chirpy, euphemistic supervising voice",
+    "evidence_b": "Gregor worrying about his missed train after his transformation",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any dark comedy pairs deadpan with dread, and the two sources of that tone work in different ways.",
+    "spoiler": false
+  }
+}

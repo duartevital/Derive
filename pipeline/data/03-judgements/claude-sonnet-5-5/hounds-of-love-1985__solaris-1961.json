@@ -1,0 +1,25 @@
+{
+  "pair": "hounds-of-love-1985__solaris-1961",
+  "a": "hounds-of-love-1985",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature a dark, cold ocean, but in one it is a dream frame for a drifting woman's survival and in the other an unknowable alien mind, so the link rests on a shared image.",
+    "evidence_a": "The drifting woman in the cold night sea",
+    "evidence_b": "The black gelatinous ocean of Solaris",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A shared dark sea and cold awe is surface imagery, while the works differ in theme, structure and purpose.",
+    "spoiler": false
+  }
+}

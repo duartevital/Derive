@@ -1,0 +1,25 @@
+{
+  "pair": "the-master-and-margarita-1967__the-stanley-parable-2013",
+  "a": "the-master-and-margarita-1967",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is comic menace in offices and a story nested in a story, but Bulgakov's devil is not an author controlling a character, so the authorship and free-will link does not hold.",
+    "evidence_a": "The manuscript that cannot burn",
+    "evidence_b": "The narrator's scripted voice over Employee 427",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Absurdist satire of bureaucracy with a meta-fictional layer fits many works, and the two treat authorship very differently.",
+    "spoiler": false
+  }
+}

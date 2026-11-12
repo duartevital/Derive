@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__memento-2000",
+  "a": "control-2019",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Control's shifting brutalist tower and bureaucratic uncanny share no specific idea with Memento's motel-bound amnesiac, beyond loosely fragmentary documents and disorientation, which fit many mystery works.",
+    "evidence_a": "Found documents and recordings in the Oldest House",
+    "evidence_b": "Leonard's notes, photos and tattoos",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragmentary records and disorientation are generic mystery devices, and the works use them for different ends.",
+    "spoiler": false
+  }
+}

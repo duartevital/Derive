@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__kafka-on-the-shore-2002",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Dread and absurdity arrive in the same deadpan voice and are never explained. Aeroplane's two-headed body and cannibal images match Kafka on the Shore's fish falling from the sky and talking cats, all played straight.",
+    "evidence_a": "Two-headed body and cannibalism told in a wide-eyed tone",
+    "evidence_b": "Fish raining from the sky and Nakata's talking cats",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan surrealism is common to much dream-logic art, and the two sets of images differ in kind, one grotesque and the other whimsical.",
+    "spoiler": false
+  }
+}

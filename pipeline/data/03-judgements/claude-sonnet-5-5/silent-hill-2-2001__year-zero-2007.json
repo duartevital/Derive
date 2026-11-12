@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__year-zero-2007",
+  "a": "silent-hill-2-2001",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Static and claustrophobic dread appear in both, but Silent Hill 2 is a private tale of guilt and Year Zero is a political warning, so the overlap is only a shared texture.",
+    "evidence_a": "Static from a radio in the fog",
+    "evidence_b": "Silver and grey static in the sound",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Static and claustrophobia are generic tropes of horror and industrial music, so the line would fit many other pairs.",
+    "spoiler": false
+  }
+}
