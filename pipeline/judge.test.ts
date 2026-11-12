@@ -40,4 +40,6 @@ test("explanationFlags adds length and medium words", () => {
   const long = Array(41).fill("word").join(" ");
   assert.deepEqual(explanationFlags(long), ["OVER-40-WORDS"]);
   assert.deepEqual(explanationFlags("The film shows a town."), ["medium words: film"]);
+  assert.deepEqual(explanationFlags("One. Two? Three! Four."), ["OVER-3-SENTENCES"]);
+  assert.deepEqual(explanationFlags("Arthur C. Clarke wrote it in 1968."), []);
 });

@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__picnic-at-hanging-rock-1975",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v4",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ordered, clock-bound people meet something ancient they cannot measure. The black monolith drives change in the astronauts and bureaucrats around it. Hanging Rock takes the schoolgirls in their muslin and stopped-watch propriety. Neither is ever explained.",
+    "evidence_a": "The black monolith that triggers each stage and is never explained",
+    "evidence_b": "Hanging Rock and the watches stopped at noon",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Withheld explanation and an unknowable presence are common in slow, enigmatic cinema, and the rock is a place while the monolith is an agent.",
+    "spoiler": false
+  }
+}

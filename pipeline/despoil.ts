@@ -6,6 +6,7 @@
 //
 //   npx tsx pipeline/despoil.ts --dry               calls and expected tokens
 //   npx tsx pipeline/despoil.ts --limit 5           the next 5
+//   npx tsx pipeline/despoil.ts <pair id> ...       selected pairs
 //   npx tsx pipeline/despoil.ts                     all that are left
 
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -20,7 +21,8 @@ import { explanationFlags } from "./judge.ts";
 const PIPELINE_DIR = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(PIPELINE_DIR, "data");
 // v2 (D14): also names the anchor in each work and follows the plain style; up to 3 sentences.
-export const PROMPT_VERSION = "despoil.v2";
+// v3: aim for about 30 words; a character turning against the others counts as a spoiler.
+export const PROMPT_VERSION = "despoil.v3";
 const MODEL: Model = "claude-sonnet-5-5";
 const EFFORT: Effort = "medium";
 const JUDGE_DIR = join(DATA_DIR, "03-judgements", MODEL);
@@ -42,10 +44,11 @@ export function userMessage(titleA: string, titleB: string, j: { dimension: stri
 }
 
 async function main() {
-  const { values } = parseArgs({ options: { limit: { type: "string" }, dry: { type: "boolean", default: false } } });
+  const { values, positionals } = parseArgs({ allowPositionals: true, options: { limit: { type: "string" }, dry: { type: "boolean", default: false } } });
   const accepted = readdirSync(JUDGE_DIR)
     .map((f) => JSON.parse(readFileSync(join(JUDGE_DIR, f), "utf8")))
     .filter((j) => j.prompt_version === "judge.v2" && j.judgement.verdict === "accept")
+    .filter((j) => !positionals.length || positionals.includes(j.pair))
     .sort((x, y) => (x.pair < y.pair ? -1 : 1));
   // A rewrite from an older prompt version (the despoil.v1 trial) counts as not done.
   const current = (j: any) => {

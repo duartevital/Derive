@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__story-of-your-life-1998",
+  "a": "memento-2000",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v4",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Leonard's backward strand, told in blocks that each end where the last began, puts us inside his amnesia. Story of Your Life interleaves its alien-language account with memories of a daughter, so the telling imitates the heptapods' nonlinear thinking.",
+    "evidence_a": "Leonard's backward-moving colour strand in blocks that end where the prior began",
+    "evidence_b": "Interleaved strands of deciphering the heptapod language and second-person memories of the daughter",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Many works interleave two timelines, and the two structures serve opposite ends, one enacting memory loss and the other enacting expanded foresight.",
+    "spoiler": false
+  }
+}

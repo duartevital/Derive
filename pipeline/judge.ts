@@ -27,8 +27,9 @@ const DATA_DIR = join(PIPELINE_DIR, "data");
 // v3 (Milestone 2, D13): no spoilers, character traits as concrete elements, question edges open with the
 // question, and a `spoiler` field for links that only work through a twist.
 // v4 (D14): name the anchor in each work (character and trait, place, object), plain style without the
-// habits of machine-written prose, up to 3 sentences.
-export const PROMPT_VERSION = "judge.v4";
+// habits of machine-written prose, up to 3 sentences. v5: aim for about 30 words; a character turning
+// against the others counts as a spoiler.
+export const PROMPT_VERSION = "judge.v5";
 const EFFORT: Effort = "medium";
 
 export const Judgement = z.object({
@@ -78,9 +79,13 @@ export function styleIssuesIn(text: string): string[] {
   return STYLE_ISSUES.filter(([, re]) => re.test(text)).map(([name]) => name);
 }
 
+export function sentenceCount(text: string): number {
+  return (text.match(/[.?!](?=\s|$)/g) ?? []).length;
+}
+
 export function explanationFlags(text: string): string[] {
   const medium = mediumWordsIn(text);
-  return [wordCount(text) > 40 ? "OVER-40-WORDS" : "", medium.length ? `medium words: ${medium.join(",")}` : "", ...styleIssuesIn(text).map((s) => `style: ${s}`)].filter(Boolean);
+  return [wordCount(text) > 40 ? "OVER-40-WORDS" : "", sentenceCount(text) > 3 ? "OVER-3-SENTENCES" : "", medium.length ? `medium words: ${medium.join(",")}` : "", ...styleIssuesIn(text).map((s) => `style: ${s}`)].filter(Boolean);
 }
 
 async function main() {

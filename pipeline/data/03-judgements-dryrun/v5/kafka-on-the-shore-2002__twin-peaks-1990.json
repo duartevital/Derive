@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__twin-peaks-1990",
+  "a": "kafka-on-the-shore-2002",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Dread arrives wrapped in deadpan comedy. Nakata chats with cats and fish fall from the sky in a quiet library town. The Red Room's backwards speech sits beside Twin Peaks' soap opera eccentrics.",
+    "evidence_a": "Nakata talking to cats and fish raining from the sky",
+    "evidence_b": "The Red Room's backwards speech beside soap opera eccentrics",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan humor mixed with unease is common to much surrealist fiction, so the link may be broader than these two works.",
+    "spoiler": false
+  }
+}

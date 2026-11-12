@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__silent-hill-2-2001",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v4",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a man hide his crime from himself and escape it? Daniel wakes in Brennenburg Castle with a note he wrote to himself. James follows a letter from his dead wife through Silent Hill.",
+    "evidence_a": "Daniel, who wakes with no memory and a self-written note in Brennenburg Castle",
+    "evidence_b": "James, who follows a letter from his dead wife through Silent Hill",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing of two horror games, and the explanation only hints at the shared question without showing why each quest is a cover for buried guilt.",
+    "spoiler": true
+  }
+}
