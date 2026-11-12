@@ -1,6 +1,6 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-12. Status: **active**. Step 1 done; D1 decided, D2 to D9 proposed_
+_Last updated: 2026-11-12. Status: **active**. Steps 1 and 2 done; D1 decided, D2 to D9 proposed_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -40,9 +40,11 @@ Not re-planned here: dim background field, one glyph and hue per medium, concept
 Notes from step 1: a random start also writes its trail to the URL (`replaceState`), so the link can be copied straight away. A test checks that replaying a trail gives the same focus as the live clicks, revisits included. Checked headless on the built site: a trail link, a click, back, forward, `?focus` and a plain URL all give the expected focus, with no page errors. Other parameters survive, though `?fixture` comes back as `?fixture=`
 
 ### 2. Trail bar — PR 1
-- [ ] Bottom bar: breadcrumb of the trail (title per node, "›" between), current node last and highlighted. Long trails collapse the oldest into "…"
-- [ ] Clicking a crumb travels to that node (added to the end of the trail, per D1)
-- [ ] "Copy link" copies the current URL and says "Copied" for a moment. The legend line moves into the About overlay (step 7) to free the bottom edge
+- [x] Bottom bar: breadcrumb of the trail (title per node, "›" between), current node last and highlighted. Long trails collapse the oldest into "…"
+- [x] Clicking a crumb travels to that node (added to the end of the trail, per D1)
+- [x] "Copy link" copies the current URL and says "Copied" for a moment. The legend line moves into the About overlay (step 7) to free the bottom edge
+
+Notes from step 2: `web/src/TrailBar.tsx`. The last 7 crumbs show; older ones fold into "…", with their titles on hover. The bar spans the full width, the edge panel now stops above it, and the camera fit keeps nodes clear of it. Until step 7 the legend line sits just above the bar. Checked headless after an 11-click walk: the bar folds, a crumb click travels and updates the URL, and the copied link equals the page address
 
 ### 3. Node panel — PR 2
 - [ ] Clicking a node opens the side panel on it (same slot as the edge panel; opening an edge replaces it, closing the edge brings the node back). Shows title, year, medium, creators, description (D6, marked "From Wikipedia"), Wikipedia and Wikidata links. A concept shows its type and definition

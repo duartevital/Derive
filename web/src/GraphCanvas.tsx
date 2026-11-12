@@ -5,6 +5,7 @@ import { stress, toGraphology } from "./buildGraph.ts";
 import { EdgePanel, PANEL_WIDTH } from "./EdgePanel.tsx";
 import { expand, type Focus } from "./focus.ts";
 import { parseTrail, push, replay, trailSearch } from "./trail.ts";
+import { TRAIL_BAR_HEIGHT, TrailBar } from "./TrailBar.tsx";
 import { EdgeStyledProgram } from "./programs/edgeStyled.ts";
 import { NodeGlyphProgram } from "./programs/nodeGlyph.ts";
 import { BACKGROUND, withAlpha } from "./style.ts";
@@ -34,10 +35,11 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   const [data, setData] = useState<Graph | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [selected, setSelected] = useState<Node | null>(null);
+  const [trailNodes, setTrailNodes] = useState<Node[]>([]);
   const [opened, setOpened] = useState<Opened | null>(null);
   const [fps, setFps] = useState<number | null>(null);
   // Lets the panel (React) reach the renderer (effect).
-  const api = useRef<{ openEdge: (id: string) => void; closeEdge: () => void } | null>(null);
+  const api = useRef<{ openEdge: (id: string) => void; closeEdge: () => void; select: (id: string) => void } | null>(null);
 
   useEffect(() => {
     fetch(src)
@@ -64,6 +66,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     history.replaceState(null, "", trailSearch(location.search, trail) + location.hash);
 
     let focus: Focus = replay(trail, neighbors)!;
+    const showTrail = () => setTrailNodes(trail.map((id) => nodesById.get(id)!).filter(Boolean));
     let sharp = new Set(focus.shown);
     let hoveredEdge: string | null = null;
     let openedEdge: string | null = null;
@@ -150,13 +153,14 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       const xs = pts.map((p) => p.x);
       const ys = pts.map((p) => p.y);
       const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+      const BOTTOM = PAD + TRAIL_BAR_HEIGHT;
       const usableWidth = Math.max(200, width - 2 * PAD - PANEL_WIDTH);
-      const scale = Math.max((x1 - x0) / usableWidth, (y1 - y0) / (height - PAD - HEADER));
+      const scale = Math.max((x1 - x0) / usableWidth, (y1 - y0) / (height - BOTTOM - HEADER));
       const ratio = Math.min(1, Math.max(0.15, camera.ratio * scale));
       // Put the bounding box centre half a panel left of the screen centre,
-      // and below it by half the header, so nodes never sit under the header text.
+      // and shifted by half the difference between header and trail bar, so nodes sit under neither.
       const k = ratio / camera.ratio;
-      const center = renderer.viewportToFramedGraph({ x: (x0 + x1) / 2 + (PANEL_WIDTH / 2) * k, y: (y0 + y1) / 2 - ((HEADER - PAD) / 2) * k });
+      const center = renderer.viewportToFramedGraph({ x: (x0 + x1) / 2 + (PANEL_WIDTH / 2) * k, y: (y0 + y1) / 2 - ((HEADER - BOTTOM) / 2) * k });
       const state = { x: center.x, y: center.y, ratio };
       if (duration) camera.animate(state, { duration });
       else camera.setState(state);
@@ -185,7 +189,6 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       renderer.refresh();
       setOpened(null);
     };
-    api.current = { openEdge, closeEdge };
 
     // Moves to a new focus; nodes joining it animate out from `node`.
     const show = (next: Focus) => {
@@ -211,6 +214,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       trail = push(trail, node);
       history.pushState(null, "", trailSearch(location.search, trail) + location.hash);
       show(expand(focus, node, neighbors));
+      showTrail();
     };
     // Back and forward replay the trail in the URL.
     const onPopState = () => {
@@ -218,10 +222,13 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       if (!next.length) return;
       trail = next;
       show(replay(trail, neighbors)!);
+      showTrail();
     };
+    api.current = { openEdge, closeEdge, select };
     window.addEventListener("popstate", onPopState);
     fitFocus(0);
     setSelected(nodesById.get(start) ?? null);
+    showTrail();
 
     // The dim layer is not interactive: ignore anything outside the focus.
     renderer.on("clickNode", ({ node }) => {
@@ -285,12 +292,13 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         {selected?.kind === "concept" && <div style={{ opacity: 0.75, marginTop: 2 }}>Concept: {selected.description}</div>}
         <div style={{ opacity: 0.55, marginTop: 2 }}>Click a bright work or concept to move there, or a line to see why it exists.</div>
       </div>
-      <p style={{ position: "absolute", left: 16, bottom: 8, margin: 0, fontSize: 12, opacity: 0.6 }}>
+      <p style={{ position: "absolute", left: 16, bottom: TRAIL_BAR_HEIGHT + 8, margin: 0, fontSize: 12, opacity: 0.6 }}>
         {placeholder
           ? "Placeholder data: edges are not real connections."
           : "Rings are concepts. Solid line: documented fact. Dashed line: AI-inferred, not yet reviewed."}
         {fps !== null && ` · ${fps} fps`}
       </p>
+      <TrailBar trail={trailNodes} onSelect={(id) => api.current?.select(id)} />
       {opened && (
         <EdgePanel
           {...opened}
