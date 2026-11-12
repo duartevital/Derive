@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Concept } from "./concepts.ts";
-import { adaptationEdges, embodiesEdges, firstSentence, graphChecks, judgedEdge } from "./export.ts";
+import { adaptationEdges, degreeReport, embodiesEdges, firstSentence, graphChecks, judgedEdge } from "./export.ts";
 
 test("firstSentence keeps initials inside the sentence", () => {
   assert.equal(
@@ -15,12 +15,18 @@ test("firstSentence keeps initials inside the sentence", () => {
 test("judgedEdge is ai_inferred, unreviewed, with strength from specificity and the model as source", () => {
   const e = judgedEdge({
     pair: "a__b", a: "a", b: "b", model: "claude-sonnet-5-5", prompt_version: "judge.v2", dropped: null, flags: [],
-    judgement: { verdict: "accept", dimension: "mood", explanation: "x", specificity: 4, surprise: 3 },
+    judgement: { verdict: "accept", dimension: "mood", explanation: "old", specificity: 4, surprise: 3 },
+    explanation: "x", spoiler: true, rewrite: "despoil.v3",
   });
   assert.deepEqual(e, {
     id: "edge-a--mood--b", source: "a", target: "b", dimension: "mood", explanation: "x",
-    strength: 0.8, surprise: 3, provenance: "ai_inferred", source_ref: "claude-sonnet-5-5 judge.v2", reviewed: false,
+    strength: 0.8, surprise: 3, provenance: "ai_inferred", source_ref: "claude-sonnet-5-5 judge.v2 + despoil.v3", reviewed: false, spoiler: true,
   });
+});
+
+test("degreeReport counts judged edges per work, including works with none", () => {
+  const r = degreeReport(["a", "b", "c", "d"], [{ source: "a", target: "b" }, { source: "a", target: "c" }]);
+  assert.match(r, /min 0, median 1, .*max 2; 1 with none/);
 });
 
 test("adaptationEdges links only works inside the set, from adaptation to source", () => {

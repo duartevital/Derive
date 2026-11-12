@@ -48,7 +48,7 @@ async function main() {
   const { values, positionals } = parseArgs({ allowPositionals: true, options: { limit: { type: "string" }, dry: { type: "boolean", default: false }, fix: { type: "boolean", default: false } } });
   const accepted = readdirSync(JUDGE_DIR)
     .map((f) => JSON.parse(readFileSync(join(JUDGE_DIR, f), "utf8")))
-    .filter((j) => j.prompt_version === "judge.v2" && j.judgement.verdict === "accept")
+    .filter((j) => j.judgement.verdict === "accept" && (j.prompt_version === "judge.v2" || (values.fix && j.prompt_version === "judge.v5")))
     .filter((j) => !positionals.length || positionals.includes(j.pair))
     .sort((x, y) => (x.pair < y.pair ? -1 : 1));
   // A rewrite from an older prompt version (the despoil.v1 trial) counts as not done.
@@ -59,14 +59,17 @@ async function main() {
       return false;
     }
   };
-  // --fix: one more call for each current rewrite the code check flags, told what to fix. "the other" is
-  // left out here: in the first run it only flagged correct uses ("the other innies").
-  const saved = (j: any) => JSON.parse(readFileSync(join(OUT_DIR, `${j.pair}.json`), "utf8"));
-  const issues = (j: any): string[] => explanationFlags(saved(j).explanation).filter((f) => !f.includes("the other"));
-  const todo = values.fix ? accepted.filter((j) => current(j) && issues(j).length) : accepted.filter((j) => !current(j));
+  // --fix: one more call for each line the code check flags, told what to fix: a current rewrite, or a
+  // judge.v5 explanation (already written to the rules, so never rewritten in full). "the other" is left
+  // out here: in the first run it only flagged correct uses ("the other innies").
+  const latest = (j: any): string => (current(j) ? JSON.parse(readFileSync(join(OUT_DIR, `${j.pair}.json`), "utf8")).explanation : j.judgement.explanation);
+  const issues = (j: any): string[] => explanationFlags(latest(j)).filter((f) => !f.includes("the other"));
+  const todo = values.fix
+    ? accepted.filter((j) => (current(j) || j.prompt_version === "judge.v5") && issues(j).length)
+    : accepted.filter((j) => !current(j));
   const skipped = accepted.length - todo.length;
   const run = todo.slice(0, values.limit ? Number(values.limit) : todo.length);
-  console.log(`${accepted.length} judge.v2 accepts; ${skipped} already rewritten, ${todo.length} left. This run: ${quote(run.length, PER_CALL)}.`);
+  console.log(`${accepted.length} accepts; ${skipped} ${values.fix ? "pass the check" : "already rewritten"}, ${todo.length} left. This run: ${quote(run.length, PER_CALL)}.`);
   if (values.dry) return;
 
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
@@ -74,10 +77,11 @@ async function main() {
   mkdirSync(OUT_DIR, { recursive: true });
   for (const j of run) {
     const fixing = values.fix ? issues(j) : [];
-    const input = values.fix ? { ...j.judgement, explanation: saved(j).explanation } : j.judgement;
+    const input = values.fix ? { ...j.judgement, explanation: latest(j) } : j.judgement;
     const note = fixing.length ? `\n\nThis line breaks the rules: ${fixing.join(", ")}. Fix that and keep the rest.` : "";
     const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user: userMessage(title(j.a), title(j.b), input) + note, schema: Rewrite, effort: EFFORT, label: `despoil:${j.pair}` });
-    const r = res.output;
+    // A judge.v5 spoiler mark stays: the rewrite sees less of the works than the judge did.
+    const r = { ...res.output, spoiler: res.output.spoiler || j.judgement.spoiler === true };
     writeFileSync(join(OUT_DIR, `${j.pair}.json`), JSON.stringify({ pair: j.pair, model: res.model, prompt_version: res.promptVersion, before: j.judgement.explanation, ...(fixing.length ? { fixed: fixing } : {}), ...r }, null, 2) + "\n");
     const flags = [...explanationFlags(r.explanation), r.spoiler ? "SPOILER" : ""].filter(Boolean).join("  ");
     console.log(`${j.pair}  ${r.changed ? "changed" : "same"}  ${flags}\n   ${r.explanation}`);

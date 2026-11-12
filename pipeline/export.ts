@@ -27,6 +27,8 @@ export function firstSentence(text: string): string {
 }
 
 // Without facet embeddings or reviewer marks yet, strength is the judge's specificity scaled to 0..1.
+// The explanation is the final text from filter.ts (the rewrite where one exists); the source names both
+// prompt versions then.
 export function judgedEdge(e: FilteredEdge): Edge {
   const j = e.judgement;
   return {
@@ -34,13 +36,25 @@ export function judgedEdge(e: FilteredEdge): Edge {
     source: e.a,
     target: e.b,
     dimension: j.dimension,
-    explanation: j.explanation,
+    explanation: e.explanation,
     strength: j.specificity / 5,
     surprise: j.surprise,
     provenance: "ai_inferred",
-    source_ref: `${e.model} ${e.prompt_version}`,
+    source_ref: `${e.model} ${e.prompt_version}${e.rewrite ? ` + ${e.rewrite}` : ""}`,
     reviewed: false,
+    spoiler: e.spoiler,
   };
+}
+
+// D12: judged edges per work, to choose a cap from.
+export function degreeReport(works: string[], edges: { source: string; target: string }[]): string {
+  const deg = new Map(works.map((w) => [w, 0]));
+  for (const e of edges) for (const id of [e.source, e.target]) deg.set(id, (deg.get(id) ?? 0) + 1);
+  const d = [...deg.values()].sort((x, y) => x - y);
+  const at = (q: number) => d[Math.min(d.length - 1, Math.floor(q * d.length))];
+  const top = [...deg.entries()].sort((x, y) => y[1] - x[1]).slice(0, 5).map(([w, n]) => `${w} ${n}`);
+  return `Judged edges per work: min ${d[0]}, median ${at(0.5)}, 90th percentile ${at(0.9)}, max ${d.at(-1)}; ` +
+    `${d.filter((n) => n === 0).length} with none, ${d.filter((n) => n > 8).length} above 8, ${d.filter((n) => n > 12).length} above 12. Most: ${top.join(", ")}.`;
 }
 
 export function workNode(raw: any, profile: any): Node {
@@ -151,6 +165,9 @@ function main() {
     `Wrote ${OUT}: ${raws.length} works, ${concepts.length} concepts; ${judged.length} judged and ${embodies.length} embodies edges ` +
       `(ai_inferred, unreviewed), ${factual.length} factual edges.`,
   );
+  console.log(degreeReport(raws.map((r) => r.id), judged));
+  const byMedium = (m: string) => nodes.filter((n) => n.medium === m).length;
+  console.log(`Works per medium: ${["film", "tv", "book", "game", "album"].map((m) => `${m} ${byMedium(m)}`).join(", ")}. Spoiler edges: ${judged.filter((e) => e.spoiler).length}.`);
   const problems = graphChecks(graph);
   console.log(problems.length ? `Graph checks failed:\n  ${problems.join("\n  ")}` : "Graph checks: connected, no orphans, no concept above the cap.");
 }
