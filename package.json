@@ -7,7 +7,7 @@
     "build": "vite build web",
     "typecheck": "tsc --noEmit && tsc --noEmit -p web",
     "test": "tsx --test pipeline/**/*.test.ts web/src/**/*.test.ts",
-    "deploy": "npm run build && npx --yes wrangler@4 pages deploy web/dist --project-name derive"
+    "deploy": "npm run build && npx --yes wrangler@4 pages deploy web/dist --project-name derive --branch main"
   },
   "dependencies": {
     "@huggingface/transformers": "4.3.1",
