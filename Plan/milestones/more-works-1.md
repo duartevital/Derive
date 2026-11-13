@@ -1,6 +1,6 @@
 # More works, batch 1
 
-_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 6 done_
+_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 7 done_
 
 A separate track next to Milestone 3. It adds about 30 works to the five neighbourhoods we already have. It starts after Milestone 3 step 6 (factual edges, done), because the new works should go through its influence filter and extraction too. Nothing else in polish depends on it, so it gets its own file early (the same exception as Milestone 1 part A). Milestone 3 keeps its own model rule. The track as a whole stops at 1,000 works: past that, the app needs the database and backend from `SCALING.md`. The goal and what was decided are in `IMPLEMENTATION_ROADMAP.md` → "More works". This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -62,9 +62,11 @@ Notes from step 5: 30 calls, all successful; 27 high, 3 medium, 0 low, so nothin
 Notes from step 6: one call (`concepts-cover.v1`, 569 labels of the 30 works offered). All 44 ids kept; 22 concepts extended and 4 added: "old age as late reckoning" (Wild Strawberries, The Sense of an Ending, Synecdoche), "borrowed identity worn to get by" (Gattaca, Majora's Mask, Sorry to Bother You, Synecdoche), "knowledge pursued past any safe limit" (At the Mountains of Madness, Flowers for Algernon, Prey, Universal Paperclips) and the mood "beauty laid over private or public ruin" (Blue, Heaven or Las Vegas, Pet Sounds, What's Going On). 48 concepts, 3 to 11 works each (median 5), every work in at least one. A trial export with all 151 works passes the graph checks (250 `embodies`, 63 factual edges); `graph.json` is left as it is until step 9
 
 ### 7. Embeddings and candidates (free) — PR 4
-- [ ] `embed.ts` on all works (about 30 s), then `candidates.ts` per D5. Report per new work how many candidates are old works, and old works that gained a new-work candidate. Quote the judge run. Expect about 270 pairs, about 1.9M input and 190k output tokens
+- [x] `embed.ts` on all works (about 30 s), then `candidates.ts` per D5. Report per new work how many candidates are old works, and old works that gained a new-work candidate. Quote the judge run. Expect about 270 pairs, about 1.9M input and 190k output tokens
 
-### 8. Judge and fix pass (model, about 270 + 30 calls) — PR 4
+Notes from step 7: the 121 old works' vectors are unchanged (max difference 0). `candidates.ts --k 3`: 291 pairs, about 1.80M input and 215k output tokens, a little above the step 1 test (272) because the new works now share concepts. 35 are new-to-new; every new work has 5 to 14 old-work candidates and all 121 old works have one, so the guard did not fire. Triggers: mood 112, concept 47, distant 36, themes 34, aesthetic 34, narrative 28; 184 across media, 97 with an album. Checkpoint numbers for step 8: only 7 of the 30 new works have a factual link (13 links, 6 of them Inception), and 1 of the 291 candidates is already a factual pair
+
+### 8. Judge and fix pass (model, about 290 + 30 calls) — PR 4
 - [ ] **Checkpoint:** compare step 4's factual edges per new work with its judge candidates. If the new works got many factual links, cut their candidates before the run, but always keep the distant picks (`SCALING.md` → "Factual edges reduce the judge budget"). Record the counts and the rule used here: this batch is the small test batch that sets the judge minimum. Expect few cuts: Milestone 3 found 46 influences across 121 works, most works none
 - [ ] `judge.ts` with `judge.v5`, in two runs of at most 150 (or two shards in parallel, your call). Log each run below
 - [ ] `despoil.ts --fix` on the flagged accepts (about a quarter of them)
