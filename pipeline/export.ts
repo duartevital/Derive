@@ -14,6 +14,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Dimension, Edge, Graph, Node } from "../shared/types.ts";
 import { MAX_WORKS, type Concept } from "./concepts.ts";
+import type { RewriteFile } from "./despoil-embodies.ts";
 import type { Influence } from "./extract-influences.ts";
 import type { FilteredEdge } from "./filter.ts";
 import { INFLUENCE_PROPS, type WikidataLink } from "./influences.ts";
@@ -201,6 +202,16 @@ export function embodiesEdges(c: Concept, sourceRef: string): Edge[] {
   });
 }
 
+// The spoiler pass for embodies edges (despoil-embodies.ts): a rewrite applies while the line it rewrote is
+// still the edge's line, so a changed concept label falls back to its own words until it is rewritten again.
+export function applyRewrites(edges: Edge[], file: RewriteFile | null): Edge[] {
+  return edges.map((e) => {
+    const r = file?.rewrites[e.id];
+    if (!r || r.before !== e.explanation) return e;
+    return { ...e, explanation: r.explanation, ...(r.spoiler ? { spoiler: true } : {}), source_ref: `${e.source_ref} + ${file!.prompt_version}` };
+  });
+}
+
 export function graphChecks(graph: Graph): string[] {
   const neighbours = new Map(graph.nodes.map((n) => [n.id, new Set<string>()]));
   for (const e of graph.edges) {
@@ -243,7 +254,9 @@ function main() {
   const factual = [...adaptationEdges(raws), ...influences].filter((e) => inGraph.has(e.source) && inGraph.has(e.target));
   const conceptsFile = JSON.parse(readFileSync(join(DATA_DIR, "05-concepts.json"), "utf8"));
   const concepts: Concept[] = conceptsFile.kept;
-  const embodies = concepts.flatMap((c) => embodiesEdges(c, `${conceptsFile.model} ${conceptsFile.prompt_version}`));
+  const rewritesFile = join(DATA_DIR, "05-embodies-despoiled.json");
+  const rewrites: RewriteFile | null = existsSync(rewritesFile) ? JSON.parse(readFileSync(rewritesFile, "utf8")) : null;
+  const embodies = applyRewrites(concepts.flatMap((c) => embodiesEdges(c, `${conceptsFile.model} ${conceptsFile.prompt_version}`)), rewrites);
   nodes.push(...concepts.map(conceptNode));
   const graph: Graph = { nodes, edges: [...factual, ...judged, ...embodies] };
 
