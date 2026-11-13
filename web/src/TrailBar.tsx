@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
 import type { Node } from "../../shared/types.ts";
-import { CONCEPT_COLOR, MEDIUM_STYLE } from "./style.ts";
+import { FONT, RADIUS, TRAIL_BAR_HEIGHT, UI } from "./style.ts";
+import { Button, Mark } from "./ui.tsx";
 
 // Trail bar (MVP_SPEC.md → "Controls", Milestone 3 step 2): breadcrumb of the
 // trail, current node last; clicking a crumb travels there. The URL already
 // holds the trail (step 1), so "Copy link" copies the page address.
 
-export const TRAIL_BAR_HEIGHT = 44;
 const SHOWN = 7; // older crumbs collapse into "…"
 
 export function TrailBar({ trail, onSelect }: { trail: Node[]; onSelect: (id: string) => void }) {
@@ -38,9 +38,9 @@ export function TrailBar({ trail, onSelect }: { trail: Node[]; onSelect: (id: st
         alignItems: "center",
         gap: 12,
         padding: "0 16px",
-        background: "rgba(17, 20, 27, 0.94)",
-        borderTop: "1px solid #232836",
-        fontSize: 13,
+        background: UI.surface,
+        borderTop: `1px solid ${UI.line}`,
+        fontSize: FONT.body,
       }}
     >
       <span style={{ opacity: 0.5, flex: "none" }}>Trail</span>
@@ -65,9 +65,9 @@ export function TrailBar({ trail, onSelect }: { trail: Node[]; onSelect: (id: st
                   minWidth: 0,
                   padding: "3px 8px",
                   border: "1px solid",
-                  borderColor: current ? "#3a4152" : "transparent",
-                  borderRadius: 4,
-                  background: current ? "#1c212c" : "none",
+                  borderColor: current ? UI.lineStrong : "transparent",
+                  borderRadius: RADIUS.small,
+                  background: current ? UI.raised : "none",
                   color: "inherit",
                   font: "inherit",
                   cursor: current ? "default" : "pointer",
@@ -82,19 +82,9 @@ export function TrailBar({ trail, onSelect }: { trail: Node[]; onSelect: (id: st
           );
         })}
       </ol>
-      <button
-        onClick={copy}
-        style={{ flex: "none", padding: "4px 10px", border: "1px solid #3a4152", borderRadius: 4, background: "#1c212c", color: "inherit", font: "inherit", cursor: "pointer" }}
-      >
+      <Button onClick={copy} style={{ flex: "none" }}>
         {copied === "yes" ? "Copied" : copied === "failed" ? "Copy failed" : "Copy link"}
-      </button>
+      </Button>
     </nav>
   );
-}
-
-// Same marks as the edge panel: a square in the medium's hue, a ring for a concept.
-function Mark({ node }: { node: Node }) {
-  if (node.kind === "concept")
-    return <span style={{ width: 7, height: 7, borderRadius: "50%", border: `1.5px solid ${CONCEPT_COLOR}`, flex: "none" }} />;
-  return <span style={{ width: 9, height: 9, borderRadius: 2, background: node.medium ? MEDIUM_STYLE[node.medium].color : CONCEPT_COLOR, flex: "none" }} />;
 }

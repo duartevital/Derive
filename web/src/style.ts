@@ -27,6 +27,33 @@ export const DIMENSION_COLOR: Record<Dimension, string> = {
   related_concept: "#8890a0",
 };
 
+// Interface tokens: panels, bars and controls take their colours, type sizes
+// and radii from here, so the look is tuned in one place.
+export const UI = {
+  surface: "rgba(17, 20, 27, 0.94)", // panels, bars, dropdown
+  field: "#11141b", // text input
+  raised: "#1c212c", // buttons, current crumb
+  hover: "#1c2230", // row under the mouse, active option
+  line: "#232836", // panel edges, quiet borders, empty meter
+  lineQuiet: "#2c3242", // "why", dropdown, chips switched off
+  lineStrong: "#3a4152", // buttons, input
+  lineSpoiler: "#4a5163", // spoiler reveal
+  textStrong: "#eef0f4", // the edge explanation
+  text: "#dfe2e8", // descriptions
+  textSoft: "#c4c8d2", // explanations in rows
+  textMuted: "#9aa0ae", // small controls
+  meter: "#9aa3b5", // strength bar
+  distant: "#e8e1c8", // "More distant" heading
+};
+
+export const FONT = { tiny: 11, small: 12, body: 13, panel: 14, title: 20, lead: 21 };
+export const RADIUS = { small: 4, card: 6, pill: 12 };
+
+// Layout: the side panel on the right, the controls bar on top, the trail bar at the bottom.
+export const PANEL_WIDTH = 380;
+export const TOP_BAR_HEIGHT = 52;
+export const TRAIL_BAR_HEIGHT = 44;
+
 // "#rrggbb" + alpha → "rgba(...)" (Sigma parses rgba).
 export function withAlpha(hex: string, alpha: number): string {
   const n = parseInt(hex.slice(1), 16);

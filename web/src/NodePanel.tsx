@@ -1,8 +1,8 @@
-import type { ReactNode } from "react";
 import type { Edge, Node } from "../../shared/types.ts";
 import { connectionsOf, type Row } from "./connections.ts";
-import { DIMENSION_LABEL, Explanation, Mark, PANEL_STYLE, provenanceLabel, type Spoilers } from "./EdgePanel.tsx";
-import { DIMENSION_COLOR } from "./style.ts";
+import { DIMENSION_LABEL, Explanation, provenanceLabel, type Spoilers } from "./EdgePanel.tsx";
+import { DIMENSION_COLOR, FONT, RADIUS, UI } from "./style.ts";
+import { Button, ExternalLink, Mark, PANEL_STYLE, SectionHeading } from "./ui.tsx";
 
 // Node panel (MVP_SPEC.md → "Node panel", Milestone 3 step 3): the selected
 // node, then its connections grouped by dimension, plus "more distant" (D3).
@@ -24,7 +24,7 @@ export function NodePanel({ node, edges, nodesById, ...actions }: { node: Node; 
 
       {distant.length > 0 && (
         <section style={{ marginTop: 20 }}>
-          <Heading color="#e8e1c8">More distant</Heading>
+          <Heading color={UI.distant}>More distant</Heading>
           {distant.map((r) => (
             <ConnectionRow key={r.edge.id} row={r} showDimension {...actions} />
           ))}
@@ -42,7 +42,7 @@ export function NodePanel({ node, edges, nodesById, ...actions }: { node: Node; 
         </section>
       ))}
 
-      <p style={{ marginTop: 22, fontSize: 12, opacity: 0.5 }}>Click a row to travel there, or “why” to read the line on its own.</p>
+      <p style={{ marginTop: 22, fontSize: FONT.small, opacity: 0.5 }}>Click a row to travel there, or “why” to read the line on its own.</p>
     </aside>
   );
 }
@@ -51,50 +51,42 @@ function Header({ node }: { node: Node }) {
   if (node.kind === "concept")
     return (
       <header>
-        <h2 style={{ margin: 0, fontSize: 20, fontWeight: 600, display: "flex", alignItems: "center", gap: 8 }}>
-          <Mark node={node} />
-          {node.title}
-        </h2>
-        <div style={{ opacity: 0.55, fontSize: 12, marginTop: 2 }}>Concept · {node.concept_type}</div>
-        <p style={{ margin: "10px 0 0", color: "#dfe2e8" }}>{node.description}</p>
+        <Title node={node} />
+        <div style={{ opacity: 0.55, fontSize: FONT.small, marginTop: 2 }}>Concept · {node.concept_type}</div>
+        <p style={{ margin: "10px 0 0", color: UI.text }}>{node.description}</p>
       </header>
     );
   return (
     <header>
-      <h2 style={{ margin: 0, fontSize: 20, fontWeight: 600, display: "flex", alignItems: "center", gap: 8 }}>
-        <Mark node={node} />
-        {node.title}
-      </h2>
-      <div style={{ opacity: 0.6, fontSize: 13, marginTop: 2 }}>
+      <Title node={node} />
+      <div style={{ opacity: 0.6, fontSize: FONT.body, marginTop: 2 }}>
         {[node.medium, node.year].filter(Boolean).join(", ")}
         {node.creators.length > 0 && ` · ${node.creators.join(", ")}`}
       </div>
       {/* D6: the Wikipedia lead sentence, credited. */}
-      <p style={{ margin: "10px 0 4px", color: "#dfe2e8" }}>{node.description}</p>
-      <div style={{ fontSize: 12, opacity: 0.6, display: "flex", gap: 12 }}>
-        {node.links.wikipedia && (
-          <a href={node.links.wikipedia} target="_blank" rel="noreferrer" style={{ color: "inherit" }}>
-            From Wikipedia
-          </a>
-        )}
-        {node.links.wikidata && (
-          <a href={node.links.wikidata} target="_blank" rel="noreferrer" style={{ color: "inherit" }}>
-            Wikidata
-          </a>
-        )}
+      <p style={{ margin: "10px 0 4px", color: UI.text }}>{node.description}</p>
+      <div style={{ fontSize: FONT.small, opacity: 0.6, display: "flex", gap: 12 }}>
+        {node.links.wikipedia && <ExternalLink href={node.links.wikipedia}>From Wikipedia</ExternalLink>}
+        {node.links.wikidata && <ExternalLink href={node.links.wikidata}>Wikidata</ExternalLink>}
       </div>
     </header>
   );
 }
 
-function Heading({ color, children }: { color: string; children: ReactNode }) {
+function Title({ node }: { node: Node }) {
   return (
-    <div style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 12, letterSpacing: 0.4, marginBottom: 6 }}>
-      <span style={{ width: 18, height: 3, borderRadius: 2, background: color }} />
-      <span style={{ textTransform: "uppercase", opacity: 0.8 }}>{children}</span>
-    </div>
+    <h2 style={{ margin: 0, fontSize: FONT.title, fontWeight: 600, display: "flex", alignItems: "center", gap: 8 }}>
+      <Mark node={node} />
+      {node.title}
+    </h2>
   );
 }
+
+const Heading = ({ color, children }: { color: string; children: string }) => (
+  <SectionHeading color={color} style={{ marginBottom: 6 }}>
+    {children}
+  </SectionHeading>
+);
 
 // A div, not a button: it holds the "why" and spoiler buttons.
 function ConnectionRow({ row, showDimension, spoilers, onTravel, onOpenEdge, onHoverEdge }: { row: Row; showDimension?: boolean } & Actions) {
@@ -106,34 +98,34 @@ function ConnectionRow({ row, showDimension, spoilers, onTravel, onOpenEdge, onH
       onClick={() => onTravel(other.id)}
       onKeyDown={(ev) => ev.key === "Enter" && onTravel(other.id)}
       onMouseEnter={(ev) => {
-        ev.currentTarget.style.background = "#1a1f2a";
+        ev.currentTarget.style.background = UI.hover;
         onHoverEdge(edge.id);
       }}
       onMouseLeave={(ev) => {
         ev.currentTarget.style.background = "";
         onHoverEdge(null);
       }}
-      style={{ padding: "7px 8px", margin: "0 -8px 2px", borderRadius: 6, cursor: "pointer" }}
+      style={{ padding: "7px 8px", margin: "0 -8px 2px", borderRadius: RADIUS.card, cursor: "pointer" }}
     >
       <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
         <Mark node={other} />
         <span style={{ fontWeight: 500 }}>{other.title}</span>
-        {showDimension && <span style={{ fontSize: 12, color: DIMENSION_COLOR[edge.dimension] }}>{DIMENSION_LABEL[edge.dimension]}</span>}
+        {showDimension && <span style={{ fontSize: FONT.small, color: DIMENSION_COLOR[edge.dimension] }}>{DIMENSION_LABEL[edge.dimension]}</span>}
         <span style={{ flex: 1 }} />
-        <button
+        <Button
+          variant="quiet"
           onClick={(ev) => {
             ev.stopPropagation();
             onOpenEdge(edge.id);
           }}
-          style={{ padding: "0 6px", border: "1px solid #2c3242", borderRadius: 4, background: "none", color: "#9aa0ae", font: "inherit", fontSize: 12, cursor: "pointer" }}
         >
           why
-        </button>
+        </Button>
       </div>
-      <div style={{ fontSize: 13, color: "#c4c8d2", marginTop: 2 }}>
+      <div style={{ fontSize: FONT.body, color: UI.textSoft, marginTop: 2 }}>
         <Explanation edge={edge} spoilers={spoilers} />
       </div>
-      <div style={{ fontSize: 11, opacity: 0.45, marginTop: 2 }}>{provenanceLabel(edge)}</div>
+      <div style={{ fontSize: FONT.tiny, opacity: 0.45, marginTop: 2 }}>{provenanceLabel(edge)}</div>
     </div>
   );
 }

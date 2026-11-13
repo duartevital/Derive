@@ -2,15 +2,15 @@ import { useEffect, useRef, useState } from "react";
 import Sigma from "sigma";
 import type { Edge, Graph, Node } from "../../shared/types.ts";
 import { stress, toGraphology } from "./buildGraph.ts";
-import { EdgePanel, PANEL_WIDTH, type Spoilers } from "./EdgePanel.tsx";
+import { EdgePanel, type Spoilers } from "./EdgePanel.tsx";
 import { NodePanel } from "./NodePanel.tsx";
 import { expand, isShown, neighborsFrom, type Chip, type Focus } from "./focus.ts";
 import { parseTrail, push, replay, trailSearch } from "./trail.ts";
-import { TopBar, TOP_BAR_HEIGHT } from "./TopBar.tsx";
-import { TRAIL_BAR_HEIGHT, TrailBar } from "./TrailBar.tsx";
+import { TopBar } from "./TopBar.tsx";
+import { TrailBar } from "./TrailBar.tsx";
 import { EdgeStyledProgram } from "./programs/edgeStyled.ts";
 import { NodeGlyphProgram } from "./programs/nodeGlyph.ts";
-import { BACKGROUND, withAlpha } from "./style.ts";
+import { BACKGROUND, FONT, PANEL_WIDTH, TOP_BAR_HEIGHT, TRAIL_BAR_HEIGHT, withAlpha } from "./style.ts";
 
 // Plain Sigma in one component (Milestone 1 D2): the effect creates the renderer
 // and kills it on cleanup.
@@ -330,14 +330,14 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   return (
     <>
       <div ref={container} style={{ position: "absolute", inset: 0, background: BACKGROUND }} />
-      <p style={{ position: "absolute", left: 16, bottom: TRAIL_BAR_HEIGHT + 8, margin: 0, fontSize: 12, opacity: 0.6 }}>
+      <p style={{ position: "absolute", left: 16, bottom: TRAIL_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.small, opacity: 0.6 }}>
         {placeholder
           ? "Placeholder data: edges are not real connections."
           : "Rings are concepts. Solid line: documented fact. Dashed line: AI-inferred, not yet reviewed."}
         {fps !== null && ` · ${fps} fps`}
       </p>
       {lonely && selected && (
-        <p style={{ position: "absolute", left: 16, right: PANEL_WIDTH + 16, top: TOP_BAR_HEIGHT + 8, margin: 0, fontSize: 13, opacity: 0.75, textAlign: "center" }}>
+        <p style={{ position: "absolute", left: 16, right: PANEL_WIDTH + 16, top: TOP_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.body, opacity: 0.75, textAlign: "center" }}>
           {selected.node.title} has no connections of the types switched on.
         </p>
       )}

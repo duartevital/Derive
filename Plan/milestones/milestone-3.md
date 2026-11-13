@@ -88,7 +88,7 @@ Documented influences between our works as `factual` `influenced_by` edges (`MVP
 ### 9. Polish pass (timebox: two evenings, log the hours) — PR 6
 Stop when the time is used up; whatever is left is fine.
 - [ ] Transitions: nodes leaving the sharp layer fade into the dim field instead of snapping; the panel slides rather than appearing
-- [ ] Type and spacing: one font scale for panels and bars, explanations in large type as the spec asks, readable contrast on the dark background
+- [ ] Type and spacing: one font scale for panels and bars, explanations in large type as the spec asks, readable contrast on the dark background. The scale, surface colours and radii are already tokens (`FONT`, `UI`, `RADIUS` in `style.ts`, shared pieces in `ui.tsx`), so this means tuning values, not editing components
 - [ ] Visual identity per medium: check the five hues and glyphs read apart at small sizes and in the panel rows; adjust colours in `style.ts` only
 - [ ] The fps readout moves behind `?debug`
 - [ ] Usable at laptop widths down to about 1,100 px. Mobile stays out of scope
