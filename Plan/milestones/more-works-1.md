@@ -1,8 +1,8 @@
 # More works, batch 1
 
-_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided_
+_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; step 1 done, step 2 drafted and waiting for your edit_
 
-A separate track next to Milestone 3. It adds about 30 works to the five neighbourhoods we already have. It starts after Milestone 3 step 6 (factual edges), because that step changes ingest and adds the influence extraction, and the new works should go through the new pipeline once. Nothing else in polish depends on it, so it gets its own file early (the same exception as Milestone 1 part A). Milestone 3 keeps its own model rule. The track as a whole stops at 1,000 works: past that, the app needs the database and backend from `SCALING.md`. The goal and what was decided are in `IMPLEMENTATION_ROADMAP.md` → "More works". This file holds the steps. Tick a box in the same PR as the work it describes.
+A separate track next to Milestone 3. It adds about 30 works to the five neighbourhoods we already have. It starts after Milestone 3 step 6 (factual edges, done), because the new works should go through its influence filter and extraction too. Nothing else in polish depends on it, so it gets its own file early (the same exception as Milestone 1 part A). Milestone 3 keeps its own model rule. The track as a whole stops at 1,000 works: past that, the app needs the database and backend from `SCALING.md`. The goal and what was decided are in `IMPLEMENTATION_ROADMAP.md` → "More works". This file holds the steps. Tick a box in the same PR as the work it describes.
 
 Rules (carried over from Milestone 2 part B):
 - AI verdicts are accepted as they are. No review step.
@@ -19,7 +19,7 @@ Rules (carried over from Milestone 2 part B):
 | D2 | Batch size | About 30 new works per batch, which takes the graph to about 150 works. You click around before any next batch | — | decided 2026-11-13 |
 | D3 | Which works | Deepen the five existing neighbourhoods rather than adding a sixth. About 6 per neighbourhood, at least 8 of them bridges. Media aim: 7 film or TV, 7 books, 8 games, 8 albums, keeping close to `MVP_SPEC.md`'s ratio. Claude drafts, you edit | Step 2 | decided 2026-11-13 |
 | D4 | Edge cap with new works | Keep Milestone 2 D12 as it is: the best 10 judged edges per work, old or new. Strong new edges may push out edges an existing work shows today | Step 9 | decided 2026-11-13 |
-| D5 | Which candidate pairs to judge | Every work, old and new, is ranked against all works. A pair is kept when it touches at least one new work and is not already in `03-judgements/`; skipped pairs do not count toward a work's cap of 8. So new works get candidates among old ones, and old works get new works that land in their top K. Old-to-old pairs are dropped: those worth judging were judged in Milestone 2. Today `candidates.ts` skips only the Milestone 0 pairs in `02-pairs.json`, so a re-run would spend the caps on pairs already judged. K = 3 and cap 8 stay. Guard against a separate cloud of new works: if fewer than 5 of a new work's candidates are old works, its remaining slots go to the nearest old works first | Step 7 | decided 2026-11-13 |
+| D5 | Which candidate pairs to judge | Every work, old and new, is ranked against all works. A pair is kept when it touches at least one new work and is not already in `03-judgements/`; skipped pairs do not count toward a work's cap of 8. So new works get candidates among old ones. Each old work adds its single best new-work match too (`OLD_PICKS` = 1): with no limit an old work added up to 8, which in a test of 30 works gave 416 pairs instead of 272. Old-to-old pairs are dropped: those worth judging were judged in Milestone 2. Today `candidates.ts` skips only the Milestone 0 pairs in `02-pairs.json`, so a re-run would spend the caps on pairs already judged. K = 3 and cap 8 stay. Guard against a separate cloud of new works: if fewer than 5 of a new work's candidates are old works, its remaining slots go to the nearest old works first. How many pairs are finally judged is checked against the factual edges before the judge run (step 8) | Step 7 | decided 2026-11-13; one pick per old work decided after the step 1 test |
 | D6 | Concepts for the new works | Reuse the cover pass (`concepts-cover.v1`): all 44 concepts stay as seeds with stable ids, only the new works' labels are offered, and the model extends concepts or adds a few new ones. Concepts with 3 to 12 works. The hard cap goes from 18 to 22, which is 15% of about 150 works | Step 6 | decided 2026-11-13 |
 | D7 | Thin articles | As in Milestone 2 step 9: replace any work under 1,000 words before any profile call, and keep works from 1,000 to 1,500 words | Step 3 | decided 2026-11-13 |
 | D8 | Factual edges with new works | After ingest, the Milestone 3 step 6 sentence filter runs on all works, but only sentences that link to a new work or come from a new work's article are new. One extraction call per work with new sentences: about 30 for the new works plus the old works whose articles mention one. Same rules as Milestone 3 D10 and D11: not counted towards the cap, the sentence quoted with its source link | Step 4 | decided 2026-11-13 |
@@ -27,20 +27,24 @@ Rules (carried over from Milestone 2 part B):
 ## Steps
 
 ### 1. Make the pipeline add-only (free) — PR 1
-- [ ] `candidates.ts` per D5: skip every pair id with a judgement in `03-judgements/`, and emit only pairs with a new work, with the old-works guard. A work counts as new when no judged pair has it yet. Test with a small fixture
-- [ ] `concepts.ts` per D6: the cover pass runs on "works without a concept" again. The guard against running it twice becomes a guard against offering the same works twice. `MAX_WORKS` becomes 22
-- [ ] `--dry` on the current data prints 0 calls for profiles, judge and candidates
+- [x] `candidates.ts` per D5: skip every pair id with a judgement in `03-judgements/`, and emit only pairs with a new work, with the old-works guard and one pick per old work. A work counts as new when no judged pair has it yet. Tests with a small fixture
+- [x] `concepts.ts` per D6: the cover pass covers whatever works have no concept, each time it runs, and makes no call when there are none. `MAX_WORKS` becomes 22
+- [x] `--dry` on the current data prints 0 calls for profiles, judge and candidates
+
+Notes from step 1: with no new works, `candidates.ts` writes nothing and leaves Milestone 2's `02-candidates.json` as it is. Tested on real data by treating 30 existing works (6 per neighbourhood) as new: 272 pairs, 43 of them new-to-new; every new work has 5 to 13 old-work candidates (median 7) and all 91 old works get one. A separate cloud is not a risk at this spread: the guard did not fire. Without the one-pick limit the same test gave 416 pairs
 
 ### 2. Choose the works (free, your time) — PR 2
-- [ ] Draft about 30 works in `pipeline/works.yaml` per D3, each with `hoods` and a `why` line. Prefer works with a substantial article (themes or reception section)
+- [x] Draft about 30 works in `pipeline/works.yaml` per D3, each with `hoods` and a `why` line. Prefer works with a substantial article (themes or reception section)
 - [ ] **You:** edit and approve the list
-- [ ] `resolve.ts` on the new works. The top candidate is accepted when the year and medium match (Milestone 2 D8). Flagged ones are checked
+- [x] `resolve.ts` on the new works. The top candidate is accepted when the year and medium match (Milestone 2 D8). Flagged ones are checked
+
+Notes from step 2: 30 works, 6 per neighbourhood; 7 film or TV (6 films, 1 series: The Twilight Zone), 7 books, 8 games, 8 albums; 17 have a second neighbourhood. 27 resolved confidently. Of the 3 flagged, The Twilight Zone (Q742103, the 1959 series) and Inception (Q25188, the film) were right. Flowers for Algernon: the novel's item has no English article, so the work uses the short story's item (Q837934), whose article covers both; its id is `flowers-for-algernon-1959`. Thin articles are found at ingest (step 3)
 
 ### 3. Ingest (free) — PR 2
 - [ ] `ingest.ts` on the new works. Replace thin ones per D7, then record the counts per medium and per neighbourhood here
 
 ### 4. Factual edges (model, about 30 to 50 small calls) — PR 3
-- [ ] Sentence filter per D8; print the new candidate sentences for you to read
+- [ ] `influences.ts` per D8; print the new candidate sentences for you to read. `extract-influences.ts` skips works it has finished, so an old work whose article now links to a new work needs its new sentences offered anyway (and only those)
 - [ ] **Your go-ahead**, then the extraction calls with Milestone 3 step 6's prompt, unchanged. Expect about 1k input tokens each
 
 ### 5. Profiles (model, about 30 calls) — PR 3
@@ -50,9 +54,10 @@ Rules (carried over from Milestone 2 part B):
 - [ ] Cover pass per D6. Checks: all 44 concept ids still present, every new work in at least one concept, none above 22
 
 ### 7. Embeddings and candidates (free) — PR 4
-- [ ] `embed.ts` on all works (about 30 s), then `candidates.ts` per D5. Report per new work how many candidates are old works, and old works that gained a new-work candidate. Quote the judge run. Expect up to 240 pairs, about 1.7M input and 170k output tokens
+- [ ] `embed.ts` on all works (about 30 s), then `candidates.ts` per D5. Report per new work how many candidates are old works, and old works that gained a new-work candidate. Quote the judge run. Expect about 270 pairs, about 1.9M input and 190k output tokens
 
-### 8. Judge and fix pass (model, about 240 + 30 calls) — PR 4
+### 8. Judge and fix pass (model, about 270 + 30 calls) — PR 4
+- [ ] **Checkpoint:** compare step 4's factual edges per new work with its judge candidates. If the new works got many factual links, cut their candidates before the run, but always keep the distant picks (`SCALING.md` → "Factual edges reduce the judge budget"). Record the counts and the rule used here: this batch is the small test batch that sets the judge minimum
 - [ ] `judge.ts` with `judge.v5`, in two runs of at most 150 (or two shards in parallel, your call). Log each run below
 - [ ] `despoil.ts --fix` on the flagged accepts (about a quarter of them)
 

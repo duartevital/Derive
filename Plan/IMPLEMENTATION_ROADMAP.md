@@ -75,10 +75,10 @@ _Active. Steps: [`milestones/milestone-3.md`](milestones/milestone-3.md). Decide
 
 _Planned 2026-11-13. Steps: [`milestones/more-works-1.md`](milestones/more-works-1.md)._
 
-- Starts after Milestone 3 step 6, so new works go through the new ingest and get factual influence edges too.
+- Starts after Milestone 3 step 6, so new works get factual influence edges too.
 - Grow the graph in curated batches of about 30 works, deepening the five existing neighbourhoods. No new neighbourhood for now.
 - Same pipeline and prompts as Milestone 2 part B, made add-only: only new works are profiled, only pairs touching a new work are judged.
-- Each batch is about 30 profile calls and up to 270 judge and fix calls, roughly 2M input tokens. Each batch gets its own go-ahead.
+- Each batch is about 30 profile calls and about 270 judge calls plus a fix pass, roughly 2M input tokens. Each batch gets its own go-ahead.
 - The cap of 10 judged edges per work stays: strongest edges win, old or new.
 - **Ceiling: 1,000 works.** Up to there the app keeps loading one `graph.json` with no backend. Going past it needs the database and backend in [`SCALING.md`](SCALING.md), which belong to a later phase.
 - After each batch: click around, then decide whether to run another. Small and dense still wins: stop when new works stop adding good edges.

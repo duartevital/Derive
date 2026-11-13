@@ -1,15 +1,18 @@
 // Milestone 2 step 12 (plan: AI_ARCHITECTURE.md "Step 4: Candidate pairs", milestone-2.md D10): which pairs of
 // works the judge sees. Free: no model calls. Per work: the top K nearest works on each facet, works sharing a
-// concept, and one distant pick (close on one facet, far on the rest, other medium). Pairs already judged in
-// Milestone 0 are skipped; at most MAX_PER_WORK new candidates per work, ordered round-robin by work so a judge
-// run stopped early still gives every work its strongest pairs.
-// Reads 06-embeddings.json, 05-concepts.json, 02-pairs.json, 00-raw/; writes 02-candidates.json.
+// concept, and one distant pick (close on one facet, far on the rest, other medium). At most MAX_PER_WORK new
+// candidates per work, ordered round-robin by work so a judge run stopped early still gives every work its
+// strongest pairs.
+// Add-only (more-works-1.md D5): every pair with a judgement in 03-judgements/ is skipped, and only pairs that
+// touch a new work (one in no judged pair yet) are kept. Each new work gets at least MIN_OLD candidates among
+// the old works, so a batch of new works cannot form a cloud of its own.
+// Reads 06-embeddings.json, 05-concepts.json, 02-pairs.json, 03-judgements/, 00-raw/; writes 02-candidates.json.
 //
 //   npx tsx pipeline/candidates.ts --measure   recall of Milestone 0's accepts on the 29 works, for K = 2..5
 //   npx tsx pipeline/candidates.ts --k 3       write 02-candidates.json (the run used: K = 3, cap 8)
 
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { basename, dirname, join } from "node:path";
 import { parseArgs } from "node:util";
 import { fileURLToPath } from "node:url";
 import type { Concept } from "./concepts.ts";
@@ -19,6 +22,8 @@ import { PER_CALL, quote } from "./lib/skip.ts";
 
 const DATA_DIR = join(dirname(fileURLToPath(import.meta.url)), "data");
 export const MAX_PER_WORK = 8; // D10 said 12; 8 at K = 3 measured best (step 12). `--cap` overrides
+export const MIN_OLD = 5; // more-works-1.md D5: old-work candidates guaranteed to each new work
+export const OLD_PICKS = 1; // D5: new-work candidates an old work adds itself (8 gave 416 pairs for 30 new works, 1 gives 272)
 
 export type Trigger = Facet | "concept" | `distant:${Facet}`;
 export interface Candidate extends Pair {
@@ -86,6 +91,43 @@ export function rankFor(work: string, works: string[], k: number, conceptsOf: Ma
   return [...ranked.slice(0, 2), { other: far.other, trigger: `distant:${far.facet}`, score: far.score }, ...ranked.slice(2)];
 }
 
+// Works never judged yet: in no pair of the judged set.
+export function newWorks(works: string[], judged: Set<string>): Set<string> {
+  const seen = new Set([...judged].flatMap((id) => id.split("__")));
+  return new Set(works.filter((w) => !seen.has(w)));
+}
+
+// Old works ranked by their best facet, for topping up a new work's list.
+export function nearestOld(work: string, works: string[], isNew: Set<string>, sim: ReturnType<typeof similarities>): Ranked[] {
+  return works
+    .filter((o) => o !== work && !isNew.has(o))
+    .map((o) => {
+      const f = FACETS.reduce((b, g) => (sim(work, o, g) > sim(work, o, b) ? g : b));
+      return { other: o, trigger: f as Trigger, score: sim(work, o, f) };
+    })
+    .sort((x, y) => y.score - x.score);
+}
+
+// Add-only lists (D5). An old work keeps only its best `oldPicks` new-work candidates. A new work keeps its list, but if fewer
+// than `min` of its first `cap` are old works, the lowest new-to-new entries (never the distant pick) give way
+// to the nearest old works not already listed.
+export function addOnlyList(work: string, ranked: Ranked[], isNew: Set<string>, older: Ranked[], min: number, cap: number, oldPicks = OLD_PICKS): Ranked[] {
+  if (!isNew.has(work)) return ranked.filter((r) => isNew.has(r.other)).slice(0, oldPicks);
+  const out = ranked.slice(0, cap);
+  const extra = older.filter((r) => !ranked.some((x) => x.other === r.other));
+  let old = out.filter((r) => !isNew.has(r.other)).length;
+  while (old < min && extra.length) {
+    if (out.length >= cap) {
+      const i = out.findLastIndex((r) => isNew.has(r.other) && !r.trigger.startsWith("distant"));
+      if (i < 0) break;
+      out.splice(i, 1);
+    }
+    out.push(extra.shift()!);
+    old++;
+  }
+  return out;
+}
+
 // Round-robin over works: every work's first candidate, then every work's second, and so on.
 export function roundRobin(lists: Map<string, Ranked[]>, skip: Set<string>, maxPerWork: number): { a: string; b: string; trigger: Trigger; score: number }[] {
   const seen = new Set(skip);
@@ -117,7 +159,8 @@ function load() {
   const conceptsOf = new Map<string, Set<string>>();
   for (const c of concepts) for (const w of c.works) conceptsOf.set(w, (conceptsOf.get(w) ?? new Set()).add(c.id));
   const judged: Pair[] = JSON.parse(readFileSync(join(DATA_DIR, "02-pairs.json"), "utf8"));
-  return { vectors, raws, medium, conceptsOf, judged, sim: similarities(vectors) };
+  const judgedIds = new Set(readdirSync(join(DATA_DIR, "03-judgements"), { recursive: true, encoding: "utf8" }).filter((f) => f.endsWith(".json")).map((f) => basename(f, ".json")));
+  return { vectors, raws, medium, conceptsOf, judged, judgedIds, sim: similarities(vectors) };
 }
 
 function measure() {
@@ -137,10 +180,16 @@ function measure() {
 }
 
 function write(k: number, cap = MAX_PER_WORK) {
-  const { raws, medium, conceptsOf, judged, sim } = load();
+  const { raws, medium, conceptsOf, judgedIds, sim } = load();
   const works = Object.keys(raws).sort();
-  const lists = new Map(works.map((w) => [w, rankFor(w, works, k, conceptsOf, medium, sim)]));
-  const picked = roundRobin(lists, new Set(judged.map((p) => p.id)), cap);
+  const isNew = newWorks(works, judgedIds);
+  console.log(`${works.length} works, ${isNew.size} new; ${judgedIds.size} pairs already judged are skipped.`);
+  if (!isNew.size) {
+    console.log("No new works: nothing to judge. 02-candidates.json left as it is.");
+    return;
+  }
+  const lists = new Map(works.map((w) => [w, addOnlyList(w, rankFor(w, works, k, conceptsOf, medium, sim), isNew, isNew.has(w) ? nearestOld(w, works, isNew, sim) : [], MIN_OLD, cap)]));
+  const picked = roundRobin(lists, judgedIds, cap);
   const candidates: Candidate[] = picked.map((c) => ({ id: pairId(c.a, c.b), a: c.a, b: c.b, facts: facts(raws[c.a], raws[c.b]), trigger: c.trigger, score: Math.round(c.score * 1000) / 1000 }));
   writeFileSync(join(DATA_DIR, "02-candidates.json"), JSON.stringify(candidates, null, 2) + "\n");
 
@@ -149,7 +198,10 @@ function write(k: number, cap = MAX_PER_WORK) {
   const per = new Map<string, number>();
   for (const c of candidates) for (const w of [c.a, c.b]) per.set(w, (per.get(w) ?? 0) + 1);
   const counts = works.map((w) => per.get(w) ?? 0).sort((x, y) => x - y);
-  console.log(`K = ${k}, cap ${cap}: ${candidates.length} new candidate pairs (${judged.length} Milestone 0 pairs skipped).`);
+  console.log(`K = ${k}, cap ${cap}: ${candidates.length} new candidate pairs.`);
+  const oldOf = (w: string) => candidates.filter((c) => (c.a === w || c.b === w) && !isNew.has(c.a === w ? c.b : c.a)).length;
+  console.log(`Old-work candidates per new work: ${[...isNew].map((w) => `${w} ${oldOf(w)}`).join(", ")}.`);
+  console.log(`Old works with a new-work candidate: ${works.filter((w) => !isNew.has(w) && candidates.some((c) => c.a === w || c.b === w)).length}.`);
   console.log(`Triggers: ${by((c) => c.trigger.split(":")[0]).map(([t, n]) => `${t} ${n}`).join(", ")}`);
   console.log(`Across media: ${candidates.filter((c) => norm(c.a) !== norm(c.b)).length}. With an album: ${candidates.filter((c) => medium[c.a] === "album" || medium[c.b] === "album").length}.`);
   console.log(`Candidates per work, either side: min ${counts[0]}, median ${counts[counts.length >> 1]}, max ${counts.at(-1)}.`);

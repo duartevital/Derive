@@ -8,8 +8,9 @@
 //
 //   npx tsx pipeline/concepts.ts --dry            print the input size, no model call
 //   npx tsx pipeline/concepts.ts                  one call (cached after the first run)
-//   npx tsx pipeline/concepts.ts --cover [--dry]  step 11 second pass: one call that places the works
-//                                                 left without a concept (concepts-cover.v1), once only
+//   npx tsx pipeline/concepts.ts --cover [--dry]  one call that places the works without a concept
+//                                                 (concepts-cover.v1): step 11's second pass, and new
+//                                                 works in each More works batch (more-works-1.md D6)
 
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -26,10 +27,10 @@ const DATA_DIR = join(PIPELINE_DIR, "data");
 export const PROMPT_VERSION = "concepts.v3";
 const MODEL: Model = "claude-sonnet-5-5";
 const EFFORT: Effort = "medium";
-// D11, at about 120 works: new concepts on 3 to 12 works; 18 (15%) is the hard cap the export checks.
+// D11: new concepts on 3 to 12 works. Hard cap 15% of the works: 18 at 120, 22 at about 150 (more-works-1.md D6).
 export const MIN_WORKS = 3;
 export const TARGET_MAX_WORKS = 12;
-export const MAX_WORKS = 18;
+export const MAX_WORKS = 22;
 
 export type LabelKind = "theme" | "mood" | "question" | "symbol";
 
@@ -270,16 +271,20 @@ function loadProfiles(): ProfileFile[] {
 
 export const COVER_VERSION = "concepts-cover.v1";
 
-// Second pass (step 11): the works left without a concept after concepts.v3. All current concepts are
-// kept as seeds; the model may add the uncovered works' labels to them, or group them into new concepts.
+// Cover pass: the works without a concept (after concepts.v3 in step 11, or new in a More works batch). All
+// current concepts are kept as seeds with their ids; the model may add the uncovered works' labels to them,
+// or group them into new concepts. Runs again whenever there are works without a concept.
 async function cover(dry: boolean) {
   const file = JSON.parse(readFileSync(join(DATA_DIR, "05-concepts.json"), "utf8"));
-  if (file.passes?.includes(COVER_VERSION)) throw new Error("The cover pass already ran on 05-concepts.json");
   const profiles = loadProfiles();
   const labels = buildLabels(profiles);
   const adaptations = loadAdaptations();
   const current: Concept[] = growSeeds(file.kept, labels, []).seeds;
-  const uncovered = new Set<string>(file.works_without_concept);
+  const uncovered = new Set(profiles.map((p) => p.id).filter((w) => !current.some((c) => c.works.includes(w))));
+  if (!uncovered.size) {
+    console.log("Every work is in a concept: nothing to cover, no call.");
+    return;
+  }
   const offered = labels.filter((l) => uncovered.has(l.work));
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${COVER_VERSION}.md`), "utf8");
   const user = userMessage(profiles.filter((p) => uncovered.has(p.id) || current.some((c) => c.works.includes(p.id))), offered, adaptations, current);
@@ -291,7 +296,7 @@ async function cover(dry: boolean) {
   const res = await callLLM({ model: MODEL, promptVersion: COVER_VERSION, system, user, schema: ConceptsOutputV3, effort: EFFORT, label: "concepts-cover" });
   const grown = growSeeds(current, labels, res.output.extended);
   const checked = checkConcepts(res.output, labels, profiles.map((p) => p.id), adaptations, { seeds: grown.seeds });
-  const passes = [file.prompt_version, COVER_VERSION];
+  const passes = [...(file.passes ?? [file.prompt_version]), COVER_VERSION];
   writeFileSync(
     join(DATA_DIR, "05-concepts.json"),
     JSON.stringify({ model: res.model, prompt_version: passes.join("+"), passes, effort: EFFORT, ...checked, recurring_ideas: file.recurring_ideas }, null, 2) + "\n",
