@@ -1,0 +1,25 @@
+{
+  "pair": "to-the-moon-2011__wild-strawberries-1957",
+  "a": "to-the-moon-2011",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both revisit an old man's memories near death, but that is a shared category, and the emotional engines differ: coldness he must answer for versus a wish he cannot explain.",
+    "evidence_a": "Mementos linking memories in the dying man's mind",
+    "evidence_b": "Isak's dreams and memories triggered by people met on the drive",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any life-review story about a dying person, such as Eternal Sunshine or Citizen Kane, would fit the same sentence.",
+    "spoiler": false
+  }
+}

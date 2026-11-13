@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__mulholland-drive-2001",
+  "a": "majoras-mask-2000",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Dread mixed with tenderness and uncanny recast faces appear in both, but the overlap is general mood, and the Mulholland Drive version of recast faces depends on a mid-story fracture.",
+    "evidence_a": "Termina's warped familiar faces under the grimacing moon",
+    "evidence_b": "Same faces returning in different roles after the blue box opens",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many dreamlike or horror-tinged works pair dread with tenderness, so the link does not separate these two.",
+    "spoiler": false
+  }
+}

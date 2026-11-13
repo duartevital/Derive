@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__bleak-house-1853",
+  "a": "blade-runner-2049-2017",
+  "b": "bleak-house-1853",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a person's worth come from how they began? K, a manufactured hunter of his own kind, longs for proof he was born. Esther, raised to think her birth a disgrace, keeps saying she will fall into the background.",
+    "evidence_a": "K, a replicant who believes a planted memory proves he was born",
+    "evidence_b": "Esther, raised to believe her birth is a disgrace",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many stories about orphans and doubtful origins ask whether birth defines worth, so the link rests on a common motif.",
+    "spoiler": false
+  }
+}

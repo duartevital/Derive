@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1972__the-left-hand-of-darkness-1969",
+  "a": "solaris-1972",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both are slow, cool science fiction about alien contact and human assumptions, but the closest overlap (answers to the wrong question) is loose and fits many thoughtful science fiction works.",
+    "evidence_a": "The crew's radiation experiments and 'annihilator'",
+    "evidence_b": "Foretelling answering the wrong question",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link rests on generic genre traits of cerebral science fiction, and the two works use their wrong-question motifs for very different ends.",
+    "spoiler": false
+  }
+}

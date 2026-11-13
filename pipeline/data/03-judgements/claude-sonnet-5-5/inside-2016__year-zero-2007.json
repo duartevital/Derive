@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__year-zero-2007",
+  "a": "inside-2016",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "INSIDE never explains its world, and its glowing orbs in hidden rooms lead to a fuller reading. Year Zero likewise withholds its story, scattering it across murals and phone messages that must be found and pieced together.",
+    "evidence_a": "Glowing orbs hidden in secret rooms",
+    "evidence_b": "Murals and phone messages as clues",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The orbs unlock one alternate ending while Year Zero's clues build a whole backstory, so the two hidden layers do different jobs.",
+    "spoiler": false
+  }
+}

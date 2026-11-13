@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__prey-2017",
+  "a": "mirror-1975",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve memory and inherited guilt, but The Mirror's persistent nostalgic past and Prey's erasable implant memory and paranoid survival horror differ in handling, so the link stays at the level of the broad topic of memory.",
+    "evidence_a": "Fragmented childhood memories in the dacha",
+    "evidence_b": "Brain implants that wipe the protagonist's memory",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Memory is the shared subject, but one work mourns a past that will not leave and the other rebuilds a self from lost data, so the treatment is not comparable.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__inscryption-2021",
+  "a": "brave-new-world-1932",
+  "b": "inscryption-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Brave New World is about engineered contentment and consent, while Inscryption is about captivity by a gamemaster and fiction leaking into reality, so the overlap stays at general control and unease.",
+    "evidence_a": "The World State's sleep-teaching and soma",
+    "evidence_b": "The cabin host who rewrites the rules",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a controlling system that shapes its subjects, but that is too generic to pass the swap test.",
+    "spoiler": false
+  }
+}

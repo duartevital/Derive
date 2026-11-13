@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__majoras-mask-2000",
+  "a": "inside-2016",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and murky textures, but INSIDE's wordless pursuit and controlled bodies share no specific idea with Majora's Mask's looping clock and doomed townsfolk.",
+    "evidence_a": "Searchlights and masked guards hunting the boy",
+    "evidence_b": "The grimacing moon and the seventy-two-hour countdown",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Relentless dread and a murky palette fit many dark games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

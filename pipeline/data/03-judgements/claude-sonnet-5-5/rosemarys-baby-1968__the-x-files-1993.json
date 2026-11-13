@@ -1,0 +1,25 @@
+{
+  "pair": "rosemarys-baby-1968__the-x-files-1993",
+  "a": "rosemarys-baby-1968",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.867,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build paranoia around concealing authorities, but Rosemary's is domestic and isolating with no ally, while The X-Files runs on a trusted partnership and an episodic conspiracy, so the shared idea stays generic conspiracy paranoia.",
+    "evidence_a": "Rosemary, whose doctor phones the conspirators",
+    "evidence_b": "Mulder and Scully trusting only each other",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Conspiracy paranoia fits countless thrillers, and the works differ on whether the hero is believed or has an ally.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__spirit-of-eden-1988",
+  "a": "gattaca-1997",
+  "b": "spirit-of-eden-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a held-breath tension, but in Gattaca it comes from fear of exposure and in Spirit of Eden from hush breaking into noise, so the shared label is only superficial.",
+    "evidence_a": "Vincent's stray eyelash and routine checks",
+    "evidence_b": "Long quiet stretches broken by loud surges",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The tension in the two works has different sources and different effects, so the link rests on a shared phrase and not on a shared experience.",
+    "spoiler": false
+  }
+}

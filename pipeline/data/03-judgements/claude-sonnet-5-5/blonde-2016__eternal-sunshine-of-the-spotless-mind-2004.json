@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "blonde-2016",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Lost love returns as overlapping fragments instead of a told sequence. Frank Ocean's songs bleed together around a blonde figure in the back seat of a car. Joel's collapsing mind hides Clementine inside unrelated memories.",
+    "evidence_a": "Overlaid flashes of memory, songs bleeding into one another, the blonde figure in the back seat of a car",
+    "evidence_b": "Joel hiding Clementine in unrelated memories as his mind collapses",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Fragmented memory is a common device for heartbreak stories, and the two end differently, so the shared structure is looser than it sounds.",
+    "spoiler": false
+  }
+}

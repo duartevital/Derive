@@ -1,0 +1,25 @@
+{
+  "pair": "rosemarys-baby-1968__year-zero-2007",
+  "a": "rosemarys-baby-1968",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build paranoid dread, but that is a generic mood, and one is intimate domestic betrayal while the other is state-level dystopia with noisy industrial sound.",
+    "evidence_a": "Rosemary's neighbors and drinks",
+    "evidence_b": "Bureau of Morality",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Paranoia and withheld story are shared by many thrillers and concept albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

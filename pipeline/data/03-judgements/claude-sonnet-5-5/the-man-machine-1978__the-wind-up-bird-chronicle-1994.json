@@ -1,0 +1,25 @@
+{
+  "pair": "the-man-machine-1978__the-wind-up-bird-chronicle-1994",
+  "a": "the-man-machine-1978",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a deadpan, flat register, but Kraftwerk's impersonal machine calm celebrates automation while Murakami's domestic calm hides dread and buried history, so the shared tone is too generic.",
+    "evidence_a": "Flat, processed sparse voices over the unmanned-factory sound",
+    "evidence_b": "Toru Okada's calm domestic routine disturbed by odd calls",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan restraint is common to many works, and the two use it for opposite ends: satire of machines versus unease about the unknowable.",
+    "spoiler": false
+  }
+}

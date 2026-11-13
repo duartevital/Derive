@@ -1,0 +1,25 @@
+{
+  "pair": "closer-1980__dracula-1897",
+  "a": "closer-1980",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry cold, creeping dread, but that is a broad gothic mood, and the album's closed-in despair and restraint have no concrete counterpart in the novel's feverish, righteous hunt.",
+    "evidence_a": "The steady, leaden pulse and cavernous gray sound",
+    "evidence_b": "Creeping dread of the wrecked ship and wasting illness",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared cold, funereal gloom is generic and would hold for many gothic or post-punk works, so it fails the swap test.",
+    "spoiler": false
+  }
+}

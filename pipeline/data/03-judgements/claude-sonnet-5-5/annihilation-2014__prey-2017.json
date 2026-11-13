@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__prey-2017",
+  "a": "annihilation-2014",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A protagonist learns the reality shown to them was arranged. The biologist in Annihilation is conditioned by her team leader's hypnotic suggestion. Morgan Yu in Prey wakes in a staged apartment hiding a lab.",
+    "evidence_a": "The biologist conditioned by her team leader's scheduled hypnotic suggestion",
+    "evidence_b": "Morgan Yu's fake apartment hiding a lab on Talos I",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The hypnosis is a mid-book revelation in Annihilation, and many paranoid science fiction stories about staged realities could fit the same line.",
+    "spoiler": true
+  }
+}

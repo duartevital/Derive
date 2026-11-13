@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__the-left-hand-of-darkness-1969",
+  "a": "in-the-mood-for-love-2000",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have restrained, slow intimacy between guarded people, but that is a broad mood and the concrete elements (Hong Kong shared rooms and a sealed secret versus an ice trek between Genly Ai and Estraven) share no specific idea.",
+    "evidence_a": "Chow and Su's unconsummated restraint in shared Hong Kong housing",
+    "evidence_b": "Genly Ai and Estraven's slow-building trust on the ice crossing",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Restrained longing between two guarded people appears in many romances, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

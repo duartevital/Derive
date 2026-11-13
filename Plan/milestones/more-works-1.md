@@ -1,6 +1,6 @@
 # More works, batch 1
 
-_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 7 done_
+_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 8 done_
 
 A separate track next to Milestone 3. It adds about 30 works to the five neighbourhoods we already have. It starts after Milestone 3 step 6 (factual edges, done), because the new works should go through its influence filter and extraction too. Nothing else in polish depends on it, so it gets its own file early (the same exception as Milestone 1 part A). Milestone 3 keeps its own model rule. The track as a whole stops at 1,000 works: past that, the app needs the database and backend from `SCALING.md`. The goal and what was decided are in `IMPLEMENTATION_ROADMAP.md` → "More works". This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -67,9 +67,11 @@ Notes from step 6: one call (`concepts-cover.v1`, 569 labels of the 30 works off
 Notes from step 7: the 121 old works' vectors are unchanged (max difference 0). `candidates.ts --k 3`: 291 pairs, about 1.80M input and 215k output tokens, a little above the step 1 test (272) because the new works now share concepts. 35 are new-to-new; every new work has 5 to 14 old-work candidates and all 121 old works have one, so the guard did not fire. Triggers: mood 112, concept 47, distant 36, themes 34, aesthetic 34, narrative 28; 184 across media, 97 with an album. Checkpoint numbers for step 8: only 7 of the 30 new works have a factual link (13 links, 6 of them Inception), and 1 of the 291 candidates is already a factual pair
 
 ### 8. Judge and fix pass (model, about 290 + 30 calls) — PR 4
-- [ ] **Checkpoint:** compare step 4's factual edges per new work with its judge candidates. If the new works got many factual links, cut their candidates before the run, but always keep the distant picks (`SCALING.md` → "Factual edges reduce the judge budget"). Record the counts and the rule used here: this batch is the small test batch that sets the judge minimum. Expect few cuts: Milestone 3 found 46 influences across 121 works, most works none
-- [ ] `judge.ts` with `judge.v5`, in two runs of at most 150 (or two shards in parallel, your call). Log each run below
-- [ ] `despoil.ts --fix` on the flagged accepts (about a quarter of them)
+- [x] **Checkpoint:** compare step 4's factual edges per new work with its judge candidates. If the new works got many factual links, cut their candidates before the run, but always keep the distant picks (`SCALING.md` → "Factual edges reduce the judge budget"). Record the counts and the rule used here: this batch is the small test batch that sets the judge minimum. Expect few cuts: Milestone 3 found 46 influences across 121 works, most works none
+- [x] `judge.ts` with `judge.v5`, in two runs of at most 150 (or two shards in parallel, your call). Log each run below
+- [x] `despoil.ts --fix` on the flagged accepts (about a quarter of them)
+
+Notes from step 8: checkpoint: only 7 of the 30 new works have a factual link and 1 candidate is already a factual pair, so nothing was cut. At this size factual edges do not lower the judge budget: the answer for `SCALING.md`'s open "judge minimum" is the full budget until a work has several documented links. Judge: two shards in parallel (146 and 145 calls), no errors. 110 of 291 accepted (38%, Milestone 2: 39%); 58 across media, 30 of 97 with an album, 9 between two new works, 7 marked `spoiler`. Dimensions: question 43, theme 31, mood 17, narrative 15, aesthetic 4. By trigger: themes 24/34, concept 19/47, mood 43/112, narrative 12/28, aesthetic 8/34, distant 4/36. Every new work has an accepted edge except The Left Hand of Darkness (it is reached through concepts). Fix pass on this batch's accepts only (old ones the model left unchanged in Milestone 2 are not sent again): 23 calls, 22 now pass the check, 1 left as is
 
 ### 9. Filter, export and check (free) — PR 5
 - [ ] `filter.ts` and `export.ts` with the cap per D4. Includes the `influenced_by` edges from step 4. Checks: connected, no orphans, no concept above 22. Report works per medium, edges per work, acceptance rate, how many edges that ship today were pushed out by the cap, and for each new work how many kept judged edges reach old works. Name any new work linked only to other new works
@@ -85,6 +87,8 @@ Calls and tokens from `calls.jsonl` after each run.
 | 2026-11-13 | Influence extraction, `influence.v1`, Haiku × 14 articles | 14 | 45.7k | 4.4k |
 | 2026-11-13 | Profiles, `profile.v2`, Sonnet × 30 new works | 30 | 315k | 46k |
 | 2026-11-13 | Concepts, `concepts-cover.v1`, Sonnet | 1 | 21.2k | 4.9k |
+| 2026-11-13 | Judge, `judge.v5`, Sonnet × 291 candidates (two shards in parallel) | 291 | 2.05M | 223k |
+| 2026-11-13 | Fix pass, `despoil.v3 --fix`, Sonnet × 23 flagged accepts | 23 | 82.7k | 15.1k |
 
 ## Outcome
 

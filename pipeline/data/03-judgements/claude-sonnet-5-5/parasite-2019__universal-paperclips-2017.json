@@ -1,0 +1,25 @@
+{
+  "pair": "parasite-2019__universal-paperclips-2017",
+  "a": "parasite-2019",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend dark comedy with creeping dread, but that is a generic tonal overlap, and the class-satire of the Parks' house shares no concrete idea with the paperclip optimizer's cosmic conversion.",
+    "evidence_a": "The Kim family's escalating cons in the Park house",
+    "evidence_b": "The paperclip log leaking unsettling thoughts",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Comic dread describes countless works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

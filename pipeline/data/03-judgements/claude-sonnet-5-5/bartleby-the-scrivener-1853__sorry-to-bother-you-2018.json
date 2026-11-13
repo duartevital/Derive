@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__sorry-to-bother-you-2018",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both concern labor under a commercial order, but Bartleby's silent refusal and the film's code-switching climb toward complicity are opposite responses, so the link stays at the shared subject of work.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Cassius's borrowed white voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any two stories about workplace exploitation could be linked this way, and the tones and the responses to the system are opposite.",
+    "spoiler": false
+  }
+}

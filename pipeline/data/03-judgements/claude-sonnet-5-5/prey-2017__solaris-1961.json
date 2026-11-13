@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__solaris-1961",
+  "a": "prey-2017",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are isolated stations with black alien matter and memory themes, but Prey resolves its mystery and treats memory as erasable while Solaris keeps its entity unknowable, so the link is mostly setting and genre.",
+    "evidence_a": "Talos I station with black organic coral",
+    "evidence_b": "Solaris station above the black ocean",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Memory-built copies in Solaris and a memory-wiped protagonist in Prey are different ideas, and the real parallel only appears through Prey's final reveal.",
+    "spoiler": false
+  }
+}

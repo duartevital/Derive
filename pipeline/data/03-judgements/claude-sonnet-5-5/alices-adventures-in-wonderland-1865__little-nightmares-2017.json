@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__little-nightmares-2017",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Who eats and who gets eaten depends on size. Alice's Drink me bottle and cake move her up and down the food chain. Six, in her yellow raincoat, is a starving child among giant gorging guests.",
+    "evidence_a": "Alice's Drink me bottle and Eat me cake shifting her size in the eat-or-be-eaten order",
+    "evidence_b": "Six, the hungry child in the yellow raincoat, among the bloated guests and the kitchen",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Alice's food-chain theme is a minor undercurrent played for comedy, while hunger is the core of the other work, so the match is lopsided.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-sense-of-an-ending-2011__what-remains-of-edith-finch-2017",
+  "a": "the-sense-of-an-ending-2011",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a retelling of the past be trusted when the teller shapes it? Tony Webster's account of his youth is reopened by a withheld diary. The Finch family deaths come through sources like a comic and a fantasy, each open to doubt.",
+    "evidence_a": "Tony Webster's account of his youth, reopened by a withheld diary and a lawyer's letter",
+    "evidence_b": "Each Finch death told through a different source such as a comic or imagined fantasy",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "In one work the doubt comes from the narrator's self-serving memory, while in the other it comes from relatives' embellished stories, so the unreliability differs in kind.",
+    "spoiler": false
+  }
+}

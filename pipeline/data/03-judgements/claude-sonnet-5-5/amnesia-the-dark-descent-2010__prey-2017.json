@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__prey-2017",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is someone answerable for choices a forgotten self made? Daniel wakes in Brennenburg Castle after drinking an amnesia potion, guided by his own notes. Morgan Yu wakes on Talos I with memory removed and rebuilds past choices from recordings.",
+    "evidence_a": "Daniel's amnesia potion and handwritten notes to himself",
+    "evidence_b": "Morgan Yu's neuromod memory removal and recordings on Talos I",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are first-person horror games with amnesiac protagonists, so the pairing is fairly obvious, and Amnesia's memory loss is chosen while Prey's is imposed.",
+    "spoiler": false
+  }
+}

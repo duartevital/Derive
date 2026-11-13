@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__twin-peaks-1990",
+  "a": "majoras-mask-2000",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The grand threat serves as a frame for a town's small sorrows. Clock Town's separated couple and sick soldier outweigh the falling moon. In Twin Peaks, townsfolk affairs overshadow the hunt for Laura Palmer's killer.",
+    "evidence_a": "Clock Town's separated couple and sick soldier on fixed schedules",
+    "evidence_b": "The townsfolk's affairs around the hunt for Laura Palmer's killer",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many ensemble stories let side characters outweigh the main plot, and Twin Peaks does it through soap melodrama while Majora's Mask does it through a loop of timetables.",
+    "spoiler": false
+  }
+}

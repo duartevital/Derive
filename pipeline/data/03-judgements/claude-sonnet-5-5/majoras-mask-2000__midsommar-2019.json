@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__midsommar-2019",
+  "a": "majoras-mask-2000",
+  "b": "midsommar-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both set a festival against dread, but Majora's Mask is a looming-deadline loop under a dark moon, while Midsommar's unease is a sunlit slow creep, so the shared idea stays at the level of festival setting.",
+    "evidence_a": "Festival awaiting its date under the grimacing moon",
+    "evidence_b": "Midsummer festival under a sun that never sets",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A festival with menace underneath is a common folk-horror and fantasy trope, and the two works produce opposite kinds of dread.",
+    "spoiler": false
+  }
+}

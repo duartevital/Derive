@@ -1,0 +1,25 @@
+{
+  "pair": "the-turn-of-the-screw-1898__the-x-files-1993",
+  "a": "the-turn-of-the-screw-1898",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The governess's unverifiable visions may be projection, while Mulder's beliefs are largely borne out by a real conspiracy, so the shared \"lone believer\" idea is too loose and the moods are generic.",
+    "evidence_a": "The governess who alone sees the figures on the tower",
+    "evidence_b": "Mulder, whose beliefs Scully can rarely refute",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Mulder's beliefs are vindicated within the show's world, while the governess's certainty is the open question, so the handling is not comparable.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__the-sense-of-an-ending-2011",
+  "a": "memento-2000",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you trust your own account of your past? Leonard steers by notes and tattoos in his own hand that he cannot check. Tony Webster rereads his youth and finds his own telling under suspicion.",
+    "evidence_a": "Leonard's self-written notes, photo captions and tattoos",
+    "evidence_b": "Tony Webster's retelling of his youth and the bitter letter he rereads",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Leonard's unreliability comes from injury and Tony's from self-flattery, so the two cases differ in cause and the link may be looser than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__whats-going-on-1971",
+  "a": "story-of-your-life-1998",
+  "b": "whats-going-on-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a gentle, mournful calm, but that is a broad register shared by many elegiac works, and the concrete elements (alien language and a doomed daughter versus protest songs from a returning soldier) share no specific idea.",
+    "evidence_a": "The narrator's elegiac address to her unborn daughter",
+    "evidence_b": "Mournful tenderness of the album's layered vocals",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared tender sorrow is generic and would hold for almost any elegiac pairing, so it tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

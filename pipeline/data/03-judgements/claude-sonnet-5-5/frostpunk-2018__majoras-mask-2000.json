@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__majoras-mask-2000",
+  "a": "frostpunk-2018",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread around an approaching catastrophe, but Frostpunk is about a leader's moral compromises while Majora's Mask is about looping time and ordinary lives, so the shared deadline pressure is generic.",
+    "evidence_a": "The approaching great storm",
+    "evidence_b": "The grimacing moon and countdown clock",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any game with a looming apocalypse and a timer would fit the same line.",
+    "spoiler": false
+  }
+}

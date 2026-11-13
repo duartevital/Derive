@@ -1,0 +1,25 @@
+{
+  "pair": "fear-of-a-black-planet-1990__inside-2016",
+  "a": "fear-of-a-black-planet-1990",
+  "b": "inside-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry paranoid urgency, but one is a dense, loud political collage about race and the other a silent, wordless puzzle about control, so only a generic sense of being hunted links them.",
+    "evidence_a": "Dense collage of sirens and found voices",
+    "evidence_b": "The boy hunted by dogs and searchlights",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared dread and persecution are generic, and the aesthetics (maximal noise versus near silence) are opposites.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__the-metamorphosis-1915",
+  "a": "flowers-for-algernon-1959",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Charlie's bakery coworkers tolerated him as a joke until his intelligence grew. Gregor's family valued him as a wage earner until his body changed. The change exposes how conditional the care around each man was.",
+    "evidence_a": "Charlie, tolerated as a joke by his coworkers until his intelligence rises",
+    "evidence_b": "Gregor Samsa, treated by his family as a source of income",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mechanisms differ, since Charlie's friends fear his rise while Gregor's family resents his lost usefulness, so conditional love is a loose common ground.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__wild-strawberries-1957",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an older man facing guilt over emotional distance, but Bartleby's narrator is guarded by prudence toward a stranger while Isak Borg reckons with his own family, so the overlap is too general to hold up.",
+    "evidence_a": "The narrator's guilty flight from Bartleby",
+    "evidence_b": "Isak Borg's dream examination and guilt",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Guilt over withheld compassion appears in many works about aging or conscience, and the two stories differ in structure, mood and what the guilt is about.",
+    "spoiler": false
+  }
+}

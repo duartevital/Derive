@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__majoras-mask-2000",
+  "a": "life-is-strange-2015",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Max in Arcadia Bay rewinds to mend one person's crisis at a time while a storm gathers over town. Link in Clock Town relives three days to help neighbours as the moon descends.",
+    "evidence_a": "Max's rewind power used on small personal crises under the approaching storm over Arcadia Bay",
+    "evidence_b": "Link's three-day loop helping Clock Town residents under the descending moon",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is largely a shared time-loop-under-a-looming-disaster premise, and the two differ in tone and in what the rewinding costs.",
+    "spoiler": false
+  }
+}

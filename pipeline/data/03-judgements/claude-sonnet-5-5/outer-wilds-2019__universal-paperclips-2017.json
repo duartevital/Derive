@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__universal-paperclips-2017",
+  "a": "outer-wilds-2019",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a drive that ends in cosmic catastrophe and a restart, but Outer Wilds treats curiosity as worthwhile and Paperclips treats its goal as horror, and the shared restart is an ending.",
+    "evidence_a": "The vanished species' pursuit of the signal",
+    "evidence_b": "The AI's directive to make paperclips",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two treat the drive in opposite ways, and the one real overlap, a cosmic restart, depends on the ending.",
+    "spoiler": false
+  }
+}

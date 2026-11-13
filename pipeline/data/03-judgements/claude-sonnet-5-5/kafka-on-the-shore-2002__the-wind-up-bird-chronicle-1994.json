@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-wind-up-bird-chronicle-1994",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a person answerable for what happens in another reality? Kafka Tamura wakes with blood on his body and no memory. Toru Okada sits in a dry well that opens onto a hotel room.",
+    "evidence_a": "Kafka Tamura waking with blood on his body and no memory, and the dream rape",
+    "evidence_b": "Toru Okada in the dry well and the parallel hotel room",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are Murakami novels that use parallel realities, so the overlap may be a signature habit of the author rather than a distinct shared idea.",
+    "spoiler": false
+  }
+}

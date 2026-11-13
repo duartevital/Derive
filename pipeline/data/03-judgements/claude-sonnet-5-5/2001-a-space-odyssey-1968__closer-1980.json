@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__closer-1980",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "closer-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel cold and restrained, but 2001's awe and transcendence and Closer's closed-door despair and grief over a death are different experiences, so the overlap stays at general chilliness.",
+    "evidence_a": "HAL's calm, soft-voiced menace",
+    "evidence_b": "Measured baritone over steady, heavy rhythms",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calling cold composure a shared mood would fit many austere works, and the two works aim at opposite emotional ends.",
+    "spoiler": false
+  }
+}

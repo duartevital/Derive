@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__majoras-mask-2000",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have melancholy tenderness in small acts of care amid collapse, but the Dick novel's test of empathy and fake animals and the game's time loop and moon share no specific mechanism, so the link is only loose mood.",
+    "evidence_a": "The wife preparing to tend a mechanical toad",
+    "evidence_b": "Side characters' fixed schedules of sorrow under the moon",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Small kindnesses in a doomed world appear in countless works, so the shared mood does not pass the swap test.",
+    "spoiler": false
+  }
+}

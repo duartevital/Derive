@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__mulholland-drive-2001",
+  "a": "bleak-house-1853",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a faceless system that consumes hopeful people, but this is a broad pattern shared by many works, and the handling differs: Chancery's satirical, procedural delay against Hollywood's dreamlike, fracturing fantasy.",
+    "evidence_a": "The Chancery suit that consumes its heirs",
+    "evidence_b": "Hollywood power brokers who dictate casting",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared idea of a system destroying its hopeful participants fits countless institutional critiques and does not link these two specifically.",
+    "spoiler": false
+  }
+}

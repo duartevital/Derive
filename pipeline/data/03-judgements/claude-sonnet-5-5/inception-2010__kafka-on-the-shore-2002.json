@@ -1,0 +1,25 @@
+{
+  "pair": "inception-2010__kafka-on-the-shore-2002",
+  "a": "inception-2010",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both use dreams that blur into reality, but Inception treats it as a engineered heist with guilt over a wife while Kafka on the Shore treats it as a prophecy and parallel realm, so the shared idea stays at the level of dream subject matter.",
+    "evidence_a": "Cobb's projection of his late wife",
+    "evidence_b": "Kafka Tamura's blood with no memory",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dream responsibility is handled in opposite registers, a procedural thriller versus a surreal fable, so any link is only the shared dream subject.",
+    "spoiler": false
+  }
+}

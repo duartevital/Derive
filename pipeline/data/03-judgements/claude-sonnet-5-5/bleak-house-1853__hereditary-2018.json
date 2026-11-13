@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__hereditary-2018",
+  "a": "bleak-house-1853",
+  "b": "hereditary-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Chancery's faceless, endless process consuming hopeful heirs differs from a coven's deliberate plan using a family, and the shared dread and unwanted-child threads are too generic to survive the swap test.",
+    "evidence_a": "The Chancery lawsuit that consumes the estate",
+    "evidence_b": "The dead matriarch's hidden plan for the family",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both involve people trapped by forces older than them, but one is impersonal bureaucracy and the other is intentional occult design, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

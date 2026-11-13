@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__majoras-mask-2000",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared dread comes from different sources, a dwindling lantern and helpless hiding in one and a visible moon countdown with time loops in the other, so the link is only generic unease.",
+    "evidence_a": "Flickering lantern and dwindling oil",
+    "evidence_b": "Grimacing moon and countdown",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread under pressure is true of most horror and many adventure games, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

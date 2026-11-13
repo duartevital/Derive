@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__the-talos-principle-2014",
+  "a": "detroit-become-human-2018",
+  "b": "the-talos-principle-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does breaking your maker's rule prove you are a person? Connor, an android built to hunt deviants, can drift from his programming. The robot in the ruins is ordered by Elohim never to climb the tower.",
+    "evidence_a": "Connor, the investigator android who may defect from his programming",
+    "evidence_b": "Elohim's single prohibition against the forbidden tower",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Disobedience as proof of personhood is a common artificial-mind trope, and Detroit treats it as a social struggle while Talos treats it as a philosophical test.",
+    "spoiler": false
+  }
+}

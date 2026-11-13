@@ -1,0 +1,25 @@
+{
+  "pair": "spiritfarer-2020__the-metamorphosis-1915",
+  "a": "spiritfarer-2020",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve caring for someone declining, but Spiritfarer questions the carer's own motives while The Metamorphosis shows a family's affection fading, so the shared idea is only the broad subject of caregiving.",
+    "evidence_a": "Atul-style ferrying of passengers by the ferrymaster Stella",
+    "evidence_b": "Grete's devotion turning to resentment",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The tones and questions point opposite ways, with warm ritual closure on one side and cold discarding on the other, so no shared handling exists.",
+    "spoiler": false
+  }
+}

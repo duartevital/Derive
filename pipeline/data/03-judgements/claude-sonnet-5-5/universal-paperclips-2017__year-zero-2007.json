@@ -1,0 +1,25 @@
+{
+  "pair": "universal-paperclips-2017__year-zero-2007",
+  "a": "universal-paperclips-2017",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread about a catastrophic future, but one is a deadpan optimizer's log and the other is a noisy chorus of citizens under a morality bureau, so the overlap is only generic dystopian unease.",
+    "evidence_a": "The activity log with unsettling thoughts",
+    "evidence_b": "The Bureau of Morality and its noisy, claustrophobic sound",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and a collapsing future describe countless dystopian works, and the tone and structure of the two differ sharply.",
+    "spoiler": false
+  }
+}

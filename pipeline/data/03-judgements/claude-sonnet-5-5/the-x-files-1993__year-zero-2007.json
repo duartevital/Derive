@@ -1,0 +1,25 @@
+{
+  "pair": "the-x-files-1993__year-zero-2007",
+  "a": "the-x-files-1993",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry government-conspiracy paranoia, but that is shared subject matter and mood category, and the telling differs: The X-Files hands out conspiracy answers in episodes, while Year Zero scatters clues across murals and phone messages.",
+    "evidence_a": "Serialized alien-invasion conspiracy revealed in fragments",
+    "evidence_b": "Murals and phone messages as clues to the Bureau of Morality story",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any conspiracy thriller and any dystopian concept album would fit this same paranoid, fragmentary description.",
+    "spoiler": false
+  }
+}

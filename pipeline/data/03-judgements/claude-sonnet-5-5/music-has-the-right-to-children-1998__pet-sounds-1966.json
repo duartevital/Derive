@@ -1,0 +1,25 @@
+{
+  "pair": "music-has-the-right-to-children-1998__pet-sounds-1966",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "pet-sounds-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Sunny sweetness that cannot be trusted. The warbling looped child's voice on Music Has the Right to Children turns comfort slightly wrong. Pet Sounds sets its wish to be older inside bright harmonies that sit on dejection.",
+    "evidence_a": "The warbling looped child's voice over faded synthesisers",
+    "evidence_b": "The wish to be older sung in bright, sunny harmonies over dejection",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many nostalgic albums pair sweet surfaces with sadness, and the unease in one is uncanny while in the other it is confessional.",
+    "spoiler": false
+  }
+}

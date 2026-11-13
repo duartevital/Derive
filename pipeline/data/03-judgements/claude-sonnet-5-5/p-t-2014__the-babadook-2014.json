@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__the-babadook-2014",
+  "a": "p-t-2014",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are claustrophobic suburban house horrors about a household's buried violence, but that is shared genre and setting, and the profiles show no distinct shared handling of it.",
+    "evidence_a": "The looping L-shaped corridor and the radio broadcasting violence",
+    "evidence_b": "Amelia's house with the basement door and the self-rewriting pop-up storybook",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair of domestic haunting stories would fit this description, and the real differences (loop versus slow-burn, familicide versus grief) outweigh the overlap.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__little-nightmares-2017",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does surviving a monstrous place leave the survivor innocent? Daniel, who drank a potion to forget what he did, and Six, who eats to keep going, each help show the victim may be the predator too.",
+    "evidence_a": "Daniel's amnesia potion and self-written notes",
+    "evidence_b": "Six eating the live rat out of hunger",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two paths differ: Daniel's guilt is hidden and chosen forgetting, while Six's is open appetite, so the shared question is looser than it sounds and both are also just helpless stealth horror.",
+    "spoiler": true
+  }
+}

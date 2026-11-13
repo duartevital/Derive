@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__the-wind-up-bird-chronicle-1994",
+  "a": "brave-new-world-1932",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a deadpan tone that turns uneasy, which fits many satirical or uncanny works. Brave New World's engineered comfort and Murakami's drifting, unexplained domestic mystery share no specific idea.",
+    "evidence_a": "Cheerful deadpan slogans in the World State",
+    "evidence_b": "Flat domestic calm broken by odd calls and omens",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan unease is generic, and the two books differ in cause, target and structure.",
+    "spoiler": false
+  }
+}

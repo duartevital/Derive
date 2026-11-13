@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__silent-hill-2-2001",
+  "a": "majoras-mask-2000",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a warped town and grief-driven side characters, but Majora's Mask frames it as a looping countdown against doom while Silent Hill 2 treats it as projected guilt, so the shared idea stays at the level of genre and setting.",
+    "evidence_a": "The grimacing moon and the three-day loop",
+    "evidence_b": "The fog-bound town and the pyramid-helmeted executioner",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief and uncanny towns are common in games, and the two handle them in different ways, with no shared structure or question.",
+    "spoiler": false
+  }
+}

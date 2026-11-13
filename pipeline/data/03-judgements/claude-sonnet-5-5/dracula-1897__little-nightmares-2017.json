@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__little-nightmares-2017",
+  "a": "dracula-1897",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Lucy turning predator in Dracula is a horror of contagion seen from outside, while Six's hunger-driven turn in Little Nightmares is a moral drift of the survivor, so the shared \"victim becomes monster\" is too loose and mostly rests on late events.",
+    "evidence_a": "Lucy's turn into a hunter of children",
+    "evidence_b": "The protagonist in the yellow raincoat eating her way up the vessel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Mirrors, feeding and victims turning predatory are common horror motifs and the two works treat them to opposite ends.",
+    "spoiler": false
+  }
+}

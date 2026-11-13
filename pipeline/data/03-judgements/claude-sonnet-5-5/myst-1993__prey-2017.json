@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__prey-2017",
+  "a": "myst-1993",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Whom do you help when no one says the choice matters? Myst's imprisoned brothers Sirrus and Achenar plead through static. Prey's survivors on Talos I ask for aid unflagged. Those answers return in the ending.",
+    "evidence_a": "Sirrus and Achenar, the brothers trapped in red and blue books",
+    "evidence_b": "The survivors' dilemmas aboard Talos I",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Unflagged moral choices that affect the ending appear in many branching games, and Prey's survivors are optional side dilemmas rather than a central pair of captives.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__the-x-files-1993",
+  "a": "annihilation-2014",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve government concealment and paranoid dread, but that is shared genre territory, and the profiles diverge on the specifics: a calm biologist's isolation in a sealed zone versus a believer and skeptic duo against a conspiracy.",
+    "evidence_a": "The agency sending unnamed expeditions into the zone while hiding earlier ones",
+    "evidence_b": "The shadow faction hiding the invasion plan",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Institutional concealment and creeping dread describe countless conspiracy and weird fiction works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

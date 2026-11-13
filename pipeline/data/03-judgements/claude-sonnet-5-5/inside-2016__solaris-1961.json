@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__solaris-1961",
+  "a": "inside-2016",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share cold, eerie detachment and an open ending, but INSIDE's hunted flight through the helmet-controlled bodies has no real counterpart in Solaris's unknowable ocean and guilt-born visitors.",
+    "evidence_a": "mind-control helmet and slack bodies",
+    "evidence_b": "black gelatinous ocean",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Eerie detachment and an ambiguous ending are common to many bleak science fiction works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

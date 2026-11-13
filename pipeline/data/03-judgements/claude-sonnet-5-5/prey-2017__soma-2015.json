@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__soma-2015",
+  "a": "prey-2017",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a person still themselves once their memories are lifted out of them? Morgan Yu rebuilds a self from recordings after the implants are removed. Simon wakes in 2104 in a new body running a scan of his brain.",
+    "evidence_a": "Morgan Yu rebuilding identity after neuromod removal wipes memory",
+    "evidence_b": "Simon waking in 2104 as a brain scan in a new body",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Memory and identity is a common science fiction concern, and the two works treat it differently, one as erasure and the other as duplication.",
+    "spoiler": false
+  }
+}

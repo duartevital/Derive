@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__rosemarys-baby-1968",
+  "a": "ok-computer-1997",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Innocent sweetness is laid over dread. Rosemary's fragile hummed lullaby plays while her friendly neighbors close in. \"No Surprises\" sets a soothing, lullaby-like tune under words of suicidal hollowness.",
+    "evidence_a": "\"No Surprises\", lullaby-like sweetness over suicidal words",
+    "evidence_b": "Rosemary's hummed lullaby over the dread",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The lullaby-over-dread contrast is a common device, and the rest of the two works differ widely in tone and texture.",
+    "spoiler": false
+  }
+}

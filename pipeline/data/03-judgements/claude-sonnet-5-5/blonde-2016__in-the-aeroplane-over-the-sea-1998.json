@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__in-the-aeroplane-over-the-sea-1998",
+  "a": "blonde-2016",
+  "b": "in-the-aeroplane-over-the-sea-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Two characters share one body. Blonde's pitch-shifted and natural vocals sound like two people inside one person. The two-headed body in Aeroplane turns that doubling into a trap shared by two lovers.",
+    "evidence_a": "Two pitch-shifted voices in one body",
+    "evidence_b": "The two-headed body",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The doubling means different things: a divided self in Blonde, fused lovers in Aeroplane, so the shared device is partly a surface match.",
+    "spoiler": false
+  }
+}

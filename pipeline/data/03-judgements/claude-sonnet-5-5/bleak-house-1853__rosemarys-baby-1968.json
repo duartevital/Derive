@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__rosemarys-baby-1968",
+  "a": "bleak-house-1853",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bleak House's Chancery suit is an impersonal system, while Rosemary's Baby's menace is a conspiracy of friendly neighbors, so only a loose shared sense of dread links them.",
+    "evidence_a": "The endless Chancery lawsuit",
+    "evidence_b": "Rosemary's kindly neighbors and her husband's bargain",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hidden secrets and oppressive dread appear in countless gothic works, and the two sources of that dread differ completely.",
+    "spoiler": false
+  }
+}

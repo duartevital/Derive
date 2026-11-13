@@ -1,0 +1,25 @@
+{
+  "pair": "music-has-the-right-to-children-1998__spiritfarer-2020",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "spiritfarer-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are warm and wistful, but that is a broad shared tone. The album's looped child voices carry uncanny unease about memory, while Spiritfarer's cozy chores carry grief about dying, so no specific idea joins them.",
+    "evidence_a": "looped child's voice",
+    "evidence_b": "flower left by each departed spirit",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Warm, gentle melancholy is a generic mood that fits many soft, nostalgic works, so it would pass the swap test for almost any cozy pairing.",
+    "spoiler": false
+  }
+}

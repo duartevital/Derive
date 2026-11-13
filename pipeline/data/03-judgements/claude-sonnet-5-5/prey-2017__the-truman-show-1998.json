@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__the-truman-show-1998",
+  "a": "prey-2017",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Morgan Yu's tidy apartment turns out to be a set hiding a lab. Truman's sunlit town gives itself away through glitches like a falling stage light. Both teach their hero to doubt everyone nearby.",
+    "evidence_a": "Morgan Yu's fake apartment hiding a lab",
+    "evidence_b": "Truman's staged town and the falling stage light",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Prey's fake apartment is a quick opening twist while Truman's staging is the whole premise, so the structures differ in scale and in who is deceived.",
+    "spoiler": false
+  }
+}

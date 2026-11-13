@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__the-x-files-1993",
+  "a": "nineteen-eighty-four-1949",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a state hiding the truth and paranoia about who to trust, which fits many conspiracy stories, and the one specific link (trust in one person) only holds in Nineteen Eighty-Four through its late betrayal.",
+    "evidence_a": "Winston and Julia's rented room above the shop",
+    "evidence_b": "Mulder and Scully trusting only each other",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any government conspiracy thriller shares institutional concealment and paranoia, so the pairing is generic and the lovers' fate in Nineteen Eighty-Four contradicts the X-Files bond.",
+    "spoiler": false
+  }
+}

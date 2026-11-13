@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__the-wire-2002",
+  "a": "bleak-house-1853",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Jarndyce and Jarndyce, the Chancery suit that eats an estate in costs, is a process with no reason to end. The Wire treats the police and city hall as machines that grind down people who commit to them.",
+    "evidence_a": "Jarndyce and Jarndyce, the endless Chancery lawsuit",
+    "evidence_b": "The police department and city hall as comparable machines that scapegoat their own",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The Dickens comparison is the most familiar one made about The Wire, and Chancery is one institution while The Wire spreads its blame across many.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__silent-hill-2-2001",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread around a damaging truth, but one is cosmic prehistory found by expedition and the other is personal guilt projected by a town, so the overlap is generic horror.",
+    "evidence_a": "The narrator's warning after the Antarctic expedition",
+    "evidence_b": "James and the videotape of his hidden act",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Truth that harms the one who learns it, and dread without relief, fits most horror and does not tie these two together specifically.",
+    "spoiler": false
+  }
+}

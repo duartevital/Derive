@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__majoras-mask-2000",
+  "a": "gone-home-2013",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair early dread with a gentle ending, but Gone Home's trespassing unease and Majora's countdown dread are different experiences, and the shared shape is too generic to pass the swap test.",
+    "evidence_a": "Warning note on the front door",
+    "evidence_b": "Grimacing moon and countdown",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any suspense story that resolves warmly fits this description, and the endings are the only real overlap.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__whats-going-on-1971",
+  "a": "blue-1971",
+  "b": "whats-going-on-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can home still shelter you while the world outside falls apart? Joni Mitchell's homesick traveler drifts through Greece and Europe, longing for California. Marvin Gaye's returning soldier reaches home and finds hatred waiting.",
+    "evidence_a": "Homesick traveler in Greece and Europe longing for California",
+    "evidence_b": "The returning soldier who finds hostility at home",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Blue's homesickness is a personal, romantic ache while Gaye's homecoming is a social indictment, so the shared question is stretched across very different registers.",
+    "spoiler": false
+  }
+}

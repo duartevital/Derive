@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__outer-wilds-2019",
+  "a": "bleak-house-1853",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Chancery suit that devours its hopeful heirs and the 22-minute loop that rewards curiosity share only a vague sense of an endless process, and their moods and meanings point in opposite directions.",
+    "evidence_a": "The endless Chancery lawsuit",
+    "evidence_b": "The 22-minute loop ending in a supernova",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "An endless suit that ruins people is a satire of institutional decay, while the loop is a structure for discovery, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

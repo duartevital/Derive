@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__pet-sounds-1966",
+  "a": "blue-1971",
+  "b": "pet-sounds-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Private love is given sacred weight. Joni Mitchell's \"A Case of You\" turns a lover into communion wine in the bloodstream. Brian Wilson's \"God Only Knows\" gives a love song the hush of a hymn.",
+    "evidence_a": "\"A Case of You\", a lover as communion wine in the bloodstream",
+    "evidence_b": "\"God Only Knows\", a hymn-like love song with a prayer-like undertone",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Religious imagery in love songs is common in pop, and the two albums handle it differently, one through a lyrical image and the other through hymn-like sound and arrangement.",
+    "spoiler": false
+  }
+}

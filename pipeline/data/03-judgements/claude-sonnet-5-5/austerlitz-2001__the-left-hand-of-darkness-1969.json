@@ -1,0 +1,25 @@
+{
+  "pair": "austerlitz-2001__the-left-hand-of-darkness-1969",
+  "a": "austerlitz-2001",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Austerlitz is a secondhand, nested memory of an erased childhood, while The Left Hand of Darkness is a self-admittedly curated report on gender and trust, so the shared restrained, report-like tone is too general to carry a specific idea.",
+    "evidence_a": "The unnamed narrator relaying Austerlitz's life story",
+    "evidence_b": "Genly Ai's report with Estraven's diary entries",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both use assembled, multi-voiced accounts and a cool tone, but this describes many literary works and the themes and worlds do not meet.",
+    "spoiler": false
+  }
+}

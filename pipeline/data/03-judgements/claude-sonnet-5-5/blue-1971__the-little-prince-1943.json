@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__the-little-prince-1943",
+  "a": "blue-1971",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared tender melancholy, sparse style and episodic shape are generic traits that many folk records and fables also have, so no specific idea links the dulcimer vignettes to the fox and the rose.",
+    "evidence_a": "Plucked dulcimer and close-miked voice",
+    "evidence_b": "The rose under a glass globe",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any sparse, melancholy, episodic work fits the same description, and the love themes differ in kind (a costly bargain versus care as time invested).",
+    "spoiler": false
+  }
+}

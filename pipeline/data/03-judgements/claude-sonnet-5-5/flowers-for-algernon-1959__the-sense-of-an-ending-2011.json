@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__the-sense-of-an-ending-2011",
+  "a": "flowers-for-algernon-1959",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Charlie's misspelled progress reports show his coworkers mocking him before he sees it himself. Tony's memoir of his youth becomes the thing under suspicion. Each first-person account tells more than its narrator understands.",
+    "evidence_a": "Charlie's misspelled progress reports",
+    "evidence_b": "Tony's account of his youth, later put under suspicion",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Charlie's gap is naive innocence while Tony's is self-serving memory, so the two kinds of unreliability differ.",
+    "spoiler": false
+  }
+}

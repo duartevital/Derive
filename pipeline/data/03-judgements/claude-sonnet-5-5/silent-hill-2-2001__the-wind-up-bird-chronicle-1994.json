@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__the-wind-up-bird-chronicle-1994",
+  "a": "silent-hill-2-2001",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "A husband's search for his wife leading into a psychic space is a loose shared shape, but the works differ in tone, aim and texture, and the strongest link rests on SH2's late reveal.",
+    "evidence_a": "James following the letter from his dead wife",
+    "evidence_b": "Toru descending the dry well to the hotel room",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any Orpheus-style quest for a lost spouse fits this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

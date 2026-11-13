@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__spiritfarer-2020",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "spiritfarer-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both handle loss gently and with humour, but that is a shared subject and tone, and Joel's passive erasure and the ferrymaster's active farewell rituals share no specific structure or question.",
+    "evidence_a": "Joel's memory erasure at Lacuna",
+    "evidence_b": "The ferrymaster's farewells at the gateway",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief and memory are common subjects, so the pairing would hold for many works about loss.",
+    "spoiler": false
+  }
+}

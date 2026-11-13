@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__the-x-files-1993",
+  "a": "prey-2017",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared paranoia and hidden alien research are genre-level overlap, and the sources differ: Prey doubts objects and its own memory, while The X-Files doubts officials and relies on a partnership.",
+    "evidence_a": "Mimics disguised as furniture",
+    "evidence_b": "Smoke-wreathed government insiders",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Paranoid unease and concealed alien secrets describe many conspiracy science fiction works, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

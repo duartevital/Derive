@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__in-the-aeroplane-over-the-sea-1998",
+  "a": "blue-1971",
+  "b": "in-the-aeroplane-over-the-sea-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a close, unguarded confessional voice, but Blue is sparse, dry and vignette-based while Aeroplane is fuzzed, dreamlike and continuous, so the overlap is only generic intimate folk tenderness.",
+    "evidence_a": "Blue's close-miked voice with dulcimer",
+    "evidence_b": "Aeroplane's close-voiced confession under distortion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many confessional folk albums share an intimate voice and an unusual acoustic instrument, so the link would hold for countless pairs.",
+    "spoiler": false
+  }
+}

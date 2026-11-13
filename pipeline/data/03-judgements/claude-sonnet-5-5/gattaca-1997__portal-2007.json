@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__portal-2007",
+  "a": "gattaca-1997",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both have sterile, polished institutional interiors hiding something darker, but that is a shared genre look and the underlying ideas (genetic fate versus a lying AI's test) differ.",
+    "evidence_a": "Gattaca's clinical corporate offices",
+    "evidence_b": "Portal's white test chambers and GLaDOS",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Clean sterile sci-fi facilities with a sinister undertone describe countless dystopian works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}
