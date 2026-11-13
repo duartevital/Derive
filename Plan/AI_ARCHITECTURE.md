@@ -1,6 +1,6 @@
 # AI Architecture
 
-_2026-11-12_
+_2026-11-13_
 
 ## The idea in brief
 
@@ -71,9 +71,22 @@ One vector per facet per work: themes+questions, mood, aesthetic, narrative. Fou
 
 ### Step 4: Candidate pairs
 
-For each work, per facet, take the top 8 nearest works, plus works sharing two or more concepts, plus a few deliberately distant picks: high similarity on exactly one facet and low on the rest, different medium, different decade. That last group is where the surprising edges come from.
+For each work, per facet, take the top 3 nearest works, plus works sharing a concept, plus one deliberately distant pick: high similarity on one facet and low on the rest, different medium. That last pick is where the surprising edges come from. Deduplicate and keep at most 8 per work (measured best in Milestone 2 step 12).
 
-Deduplicate. Expect 15 to 25 candidates per work.
+Embeddings choose candidates; they cannot replace the judge (`pipeline/similarity-check.ts`, 2026-11-13, measured against the judge's verdicts). On all 406 pairs of Milestone 0's 29 works, similarity gives some signal (AUC 0.71; bottom fifth 14% accepted, top fifth 60%), but each work's closest works are accepted only 52% of the time, the same at top 1 as at top 8. Within the candidates the signal nearly vanishes (AUC 0.57), similarity does not track surprise (r = −0.07), and the best-matching facet sentences make poor explanations (often surface coincidences the judge rejected).
+
+Acceptance by trigger over the 909 Milestone 2 candidates, to use when scaling the candidate set:
+
+| Trigger | Candidates | Accepted | Mean surprise of accepts |
+|---|---|---|---|
+| themes | 146 | 56% | 3.0 |
+| concept | 147 | 56% | 3.0 |
+| mood | 252 | 44% | 2.9 |
+| narrative | 153 | 32% | 3.0 |
+| aesthetic | 110 | 27% | 2.9 |
+| distant | 101 | 14% | 3.9 (12 of 14 at 4+) |
+
+Aesthetic triggers are the cheapest to cut. Distant picks are rarely accepted but give the most surprising edges, which is their job. Ranking by mean facet similarity beats the best single facet (AUC 0.64 vs 0.57).
 
 ### Step 5: Pair judge (LLM, one call per candidate)
 
