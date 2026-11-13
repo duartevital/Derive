@@ -4,8 +4,9 @@ import type { Edge, Graph, Node } from "../../shared/types.ts";
 import { stress, toGraphology } from "./buildGraph.ts";
 import { EdgePanel, PANEL_WIDTH, type Spoilers } from "./EdgePanel.tsx";
 import { NodePanel } from "./NodePanel.tsx";
-import { expand, type Focus } from "./focus.ts";
+import { expand, isShown, neighborsFrom, type Chip, type Focus } from "./focus.ts";
 import { parseTrail, push, replay, trailSearch } from "./trail.ts";
+import { TopBar, TOP_BAR_HEIGHT } from "./TopBar.tsx";
 import { TRAIL_BAR_HEIGHT, TrailBar } from "./TrailBar.tsx";
 import { EdgeStyledProgram } from "./programs/edgeStyled.ts";
 import { NodeGlyphProgram } from "./programs/nodeGlyph.ts";
@@ -40,6 +41,9 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   const [trailNodes, setTrailNodes] = useState<Node[]>([]);
   const [opened, setOpened] = useState<Opened | null>(null);
   const [fps, setFps] = useState<number | null>(null);
+  // D2: dimension chips switched off, and whether that leaves the selection alone.
+  const [off, setOff] = useState<ReadonlySet<Chip>>(new Set());
+  const [lonely, setLonely] = useState(false);
   // D4: spoiler edges revealed during this visit.
   const [revealed, setRevealed] = useState<Set<string>>(new Set());
   const spoilers: Spoilers = { revealed, reveal: (id) => setRevealed((r) => new Set(r).add(id)) };
@@ -49,6 +53,8 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     closeEdge: () => void;
     select: (id: string) => void;
     hoverEdge: (id: string | null) => void;
+    setOff: (off: ReadonlySet<Chip>) => void;
+    random: () => void;
   } | null>(null);
 
   useEffect(() => {
@@ -65,7 +71,11 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     const g = toGraphology(source);
     const nodesById = new Map(source.nodes.map((n) => [n.id, n]));
     const edgesById = new Map(source.edges.map((e) => [e.id, e]));
-    const neighbors = (id: string) => g.neighbors(id);
+    // Neighbours through the dimensions still switched on (D2). Hidden edges join
+    // the dim field; positions never change.
+    let hidden: ReadonlySet<Chip> = new Set();
+    let neighbors = neighborsFrom(source.edges, hidden);
+    const shownEdge = (edge: string) => isShown(g.getEdgeAttribute(edge, "dimension"), hidden);
 
     // Start from the trail in the URL (D1), or a random work, and write it back
     // so the link can be copied straight away.
@@ -79,7 +89,9 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     const showTrail = () => setTrailNodes(trail.map((id) => nodesById.get(id)!).filter(Boolean));
     const showSelected = (id: string) => {
       const node = nodesById.get(id);
-      setSelected(node ? { node, edges: g.edges(id).map((e) => edgesById.get(e)!).filter(Boolean), nodesById } : null);
+      const edges = g.edges(id).filter(shownEdge).map((e) => edgesById.get(e)!).filter(Boolean);
+      setSelected(node ? { node, edges, nodesById } : null);
+      setLonely(edges.length === 0);
     };
     let sharp = new Set(focus.shown);
     let hoveredEdge: string | null = null;
@@ -90,14 +102,14 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
 
     const inFocus = (edge: string) => {
       const [s, t] = g.extremities(edge);
-      return sharp.has(s) && sharp.has(t);
+      return sharp.has(s) && sharp.has(t) && shownEdge(edge);
     };
     // Only edges of the selected node are bright, and only they respond to
     // hover and click; faint focus edges are background.
-    const isBright = (edge: string) => g.hasExtremity(edge, focus.selected);
+    const isBright = (edge: string) => g.hasExtremity(edge, focus.selected) && shownEdge(edge);
     // The selected node (work or concept) and its neighbours are fully lit; older focus nodes
     // (earlier neighbours, visited works) stay clickable but quieter.
-    const isNear = (node: string) => node === focus.selected || g.areNeighbors(node, focus.selected);
+    const isNear = (node: string) => node === focus.selected || neighbors(focus.selected).includes(node);
 
     const renderer = new Sigma(g, container.current, {
       nodeProgramClasses: { glyph: NodeGlyphProgram },
@@ -159,7 +171,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     // measured in screen pixels at the current camera, then scaled. The right
     // side is kept clear for the edge panel, so opening it never moves the graph.
     const PAD = 70; // room for labels
-    const HEADER = 120; // room at the top (the controls bar comes in Milestone 3 step 5)
+    const HEADER = TOP_BAR_HEIGHT + 40; // room for the controls bar and labels at the top
     const fitFocus = (duration: number) => {
       const camera = renderer.getCamera();
       const { width, height } = renderer.getDimensions();
@@ -244,7 +256,18 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       hoveredEdge = edge && g.hasEdge(edge) ? edge : null;
       renderer.refresh();
     };
-    api.current = { openEdge, closeEdge, select, hoverEdge };
+    // Chips: rebuild the neighbourhoods and replay the trail through them.
+    const setHidden = (next: ReadonlySet<Chip>) => {
+      hidden = next;
+      neighbors = neighborsFrom(source.edges, hidden);
+      show(replay(trail, neighbors)!);
+    };
+    // Random: a random work other than the current one, added to the trail.
+    const random = () => {
+      const others = works.filter((w) => w !== focus.selected);
+      select(others[Math.floor(Math.random() * others.length)]);
+    };
+    api.current = { openEdge, closeEdge, select, hoverEdge, setOff: setHidden, random };
     window.addEventListener("popstate", onPopState);
     fitFocus(0);
     showSelected(start);
@@ -313,6 +336,23 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
           : "Rings are concepts. Solid line: documented fact. Dashed line: AI-inferred, not yet reviewed."}
         {fps !== null && ` · ${fps} fps`}
       </p>
+      {lonely && selected && (
+        <p style={{ position: "absolute", left: 16, right: PANEL_WIDTH + 16, top: TOP_BAR_HEIGHT + 8, margin: 0, fontSize: 13, opacity: 0.75, textAlign: "center" }}>
+          {selected.node.title} has no connections of the types switched on.
+        </p>
+      )}
+      <TopBar
+        nodes={data?.nodes ?? []}
+        off={off}
+        onToggle={(chip) => {
+          const next = new Set(off);
+          if (!next.delete(chip)) next.add(chip);
+          setOff(next);
+          api.current?.setOff(next);
+        }}
+        onPick={(id) => api.current?.select(id)}
+        onRandom={() => api.current?.random()}
+      />
       <TrailBar trail={trailNodes} onSelect={(id) => api.current?.select(id)} />
       {opened ? (
         <EdgePanel

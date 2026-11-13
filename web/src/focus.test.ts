@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { expand } from "./focus.ts";
+import { expand, neighborsFrom, type Chip } from "./focus.ts";
 
 // a - b - c - d chain, plus a star around b.
 const adj: Record<string, string[]> = {
@@ -51,4 +51,22 @@ test("re-selecting a recent work does not duplicate it", () => {
   f = expand(f, "a", neighbors);
   assert.deepEqual(f.recent, ["b", "a"]);
   assert.deepEqual(f.visited, ["a", "b"]);
+});
+
+test("a chip off leaves its dimension out of the neighbourhood", () => {
+  const edges = [
+    { source: "a", target: "b", dimension: "mood" },
+    { source: "a", target: "c", dimension: "theme" },
+    { source: "d", target: "a", dimension: "embodies" },
+    { source: "a", target: "e", dimension: "adapted_from" },
+    { source: "a", target: "b", dimension: "theme" }, // second edge to b
+  ];
+  const all = neighborsFrom(edges, new Set());
+  assert.deepEqual(all("a"), ["b", "c", "d", "e"]);
+  const off = (...chips: Chip[]) => neighborsFrom(edges, new Set(chips));
+  assert.deepEqual(off("mood")("a"), ["c", "d", "e", "b"], "b stays: it is also a theme neighbour");
+  assert.deepEqual(off("theme")("a"), ["b", "d", "e"]);
+  assert.deepEqual(off("concepts", "facts")("a"), ["b", "c"]);
+  assert.deepEqual(off("theme", "mood")("b"), []);
+  assert.deepEqual(expand(null, "a", off("theme", "mood", "concepts")).shown, ["a", "e"]);
 });

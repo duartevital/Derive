@@ -32,3 +32,36 @@ export function expand(f: Focus | null, id: string, neighbors: Neighbors, cap = 
   }
   return { selected: id, visited, recent, shown };
 }
+
+// Dimension chips (Milestone 3 D2): a chip off leaves that dimension's edges
+// out of the neighbourhood. One chip can stand for several dimensions ("facts").
+export type Chip = "theme" | "question" | "mood" | "aesthetic" | "narrative" | "concepts" | "facts";
+export const CHIPS: Chip[] = ["theme", "question", "mood", "aesthetic", "narrative", "concepts", "facts"];
+
+export function chipOf(dimension: string): Chip | null {
+  if (dimension === "embodies") return "concepts";
+  if (dimension === "adapted_from" || dimension === "influenced_by") return "facts";
+  if (dimension === "related_concept") return "concepts";
+  return CHIPS.includes(dimension as Chip) ? (dimension as Chip) : null;
+}
+
+export const isShown = (dimension: string, off: ReadonlySet<Chip>) => {
+  const chip = chipOf(dimension);
+  return chip === null || !off.has(chip);
+};
+
+/** Neighbours through edges whose dimension is still on. */
+export function neighborsFrom(edges: { source: string; target: string; dimension: string }[], off: ReadonlySet<Chip>): Neighbors {
+  const adj = new Map<string, string[]>();
+  const add = (a: string, b: string) => {
+    const list = adj.get(a) ?? [];
+    if (!list.includes(b)) list.push(b);
+    adj.set(a, list);
+  };
+  for (const e of edges)
+    if (isShown(e.dimension, off)) {
+      add(e.source, e.target);
+      add(e.target, e.source);
+    }
+  return (id) => adj.get(id) ?? [];
+}

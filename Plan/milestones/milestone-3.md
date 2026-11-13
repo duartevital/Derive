@@ -1,6 +1,6 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-13. Status: **active**. Steps 1 to 4 done; D1, D3, D4 and D6 decided, the rest proposed_
+_Last updated: 2026-11-13. Status: **active**. Steps 1 to 5 done; D1 to D4, D6 and D9 decided, the rest proposed_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -22,14 +22,14 @@ Not re-planned here: dim background field, one glyph and hue per medium, concept
 | # | Question | Proposal | Needed by | Status |
 |---|---|---|---|---|
 | D1 | Trail format in the URL | `?trail=<id>,<id>,…` with the stable node ids, oldest first; the last one is selected. Opening the link replays the clicks through `expand()`, so the recipient sees the same focus. `?focus=<id>` keeps working as a trail of one. Each click updates the URL with `history.pushState`, so the browser's back button steps back along the trail. Unknown ids are skipped, not an error. Revisiting a node moves it to the end instead of repeating it. The trail keeps only the last 20 nodes (`TRAIL_CAP`), so the URL stays under about 1 KB; the focus only uses the last 2 selections, so a capped link still opens on the same view | Step 1 | decided 2026-11-12: as proposed, plus the cap of 20 (your call) |
-| D2 | What the dimension chips do | One chip per dimension: theme, question, mood, aesthetic, narrative, plus "concepts" (`embodies`) and "facts" (`adapted_from`). All on by default. A chip off hides those edges and leaves them out of `neighbors()`, so the sharp layer changes but nothing moves (positions are pinned). If the selected node loses every edge, the canvas says so instead of going empty. Chip state stays out of the URL: a shared trail opens with everything on | Step 5 | proposed |
+| D2 | What the dimension chips do | One chip per dimension: theme, question, mood, aesthetic, narrative, plus "concepts" (`embodies`) and "facts" (`adapted_from`). All on by default. A chip off hides those edges and leaves them out of `neighbors()`, so the sharp layer changes but nothing moves (positions are pinned). If the selected node loses every edge, the canvas says so instead of going empty. Chip state stays out of the URL: a shared trail opens with everything on | Step 5 | decided 2026-11-13: as proposed |
 | D3 | The "more distant" section in the node panel | Up to 2 edges per work, surprise 4 or 5, across medium, highest strength first; they leave the grouped list so nothing shows twice. On the capped graph 139 edges have surprise 4 or more; 92 works have at least one (median 2, max 9), so "surprise ≥ 4" alone is not a budget (vision principle 6). Concepts get no "more distant" section | Step 3 | decided 2026-11-13: as proposed |
 | D4 | How a spoiler is hidden | In the edge panel and in node panel rows, a `spoiler` edge shows "Spoiler: reveal" in place of the explanation; one click reveals that edge for the rest of the visit (kept in memory, not the URL). The dimension, endpoints and strength stay visible. The canvas draws spoiler edges like any other | Step 4 | decided 2026-11-13: as proposed |
 | D5 | Landing view with no URL parameters | Open on Blade Runner 2049 (`blade-runner-2049-2017`, 12 edges), the start of the example journey in `MVP_SPEC.md`. You may pick another. The Random button replaces the random start for people who want one | Step 6 | proposed |
 | D6 | Work descriptions | `MVP_SPEC.md` asks for a one-paragraph description written for this project; the graph has the Wikipedia lead sentence. Keep the lead sentence in Milestone 3, attributed to Wikipedia, with no model calls. Writing new ones would be about 121 calls and needs its own go-ahead, so it stays out unless you ask | Step 3 | decided 2026-11-13: as proposed (needed for step 3) |
 | D7 | Attribution and "about" | An in-app About overlay (a link in the corner, no second page): what Derive is in two sentences; the legend (medium glyphs, concept rings, line styles, dimension colours); edges are AI-inferred by Claude Sonnet from Wikipedia and Wikidata and not reviewed; work text and descriptions from Wikipedia under CC BY-SA 4.0, with each work's article linked from its node panel; Wikidata under CC0; no images | Step 7 | proposed |
 | D8 | Keeping the link unlisted | derivemap.pages.dev is unlisted already (no one links to it). Add `<meta name="robots" content="noindex">` and a `robots.txt` that disallows everything, so it stays out of search engines until Milestone 4 | Step 7 | proposed |
-| D9 | Title filter | Case- and accent-insensitive substring match on titles of works and concepts, at most 8 results with medium or "concept" next to each, arrow keys and Enter to pick. Picking a result travels there and adds it to the trail. No fuzzy matching | Step 5 | proposed |
+| D9 | Title filter | Case- and accent-insensitive substring match on titles of works and concepts, at most 8 results with medium or "concept" next to each, arrow keys and Enter to pick. Picking a result travels there and adds it to the trail. No fuzzy matching | Step 5 | decided 2026-11-13: as proposed |
 
 ## Steps
 
@@ -59,10 +59,12 @@ Notes from step 3: `web/src/NodePanel.tsx`. The panel is always open on the sele
 - [x] Per D4 in the edge panel and in node panel rows (and in the edge panel's "also connected by"). Check on a few of the 63 `spoiler` edges (Amnesia ↔ Silent Hill 2, Kafka on the Shore ↔ Twin Peaks)
 
 ### 5. Controls — PR 3
-- [ ] Top bar per the `MVP_SPEC.md` sketch: title filter, dimension chips, Random
-- [ ] Title filter per D9, from `web/src/titleMatch.ts` with tests
-- [ ] Dimension chips per D2: the filter goes into the `neighbors()` that `expand()` uses, and into which edges are drawn. Test in `focus.test.ts` that a filtered neighbourhood leaves out the hidden dimensions. Chip colours match the edge hues
-- [ ] Random jumps to a random work (not the current one) and adds it to the trail
+- [x] Top bar per the `MVP_SPEC.md` sketch: title filter, dimension chips, Random
+- [x] Title filter per D9, from `web/src/titleMatch.ts` with tests
+- [x] Dimension chips per D2: the filter goes into the `neighbors()` that `expand()` uses, and into which edges are drawn. Test in `focus.test.ts` that a filtered neighbourhood leaves out the hidden dimensions. Chip colours match the edge hues
+- [x] Random jumps to a random work (not the current one) and adds it to the trail
+
+Notes from step 5: `web/src/TopBar.tsx`; the filtered neighbours (`neighborsFrom`, `isShown`) are in `focus.ts`, the matching in `titleMatch.ts`. A hidden dimension's edges join the dim field and leave the node panel too, so "More distant" can disappear when its dimensions are off. Checked headless: "blade" lists both Blade Runners and Enter travels; with theme and question off Blade Runner 2049's focus goes from 25 to 10 nodes and only narrative and concept edges stay bright, with every node position unchanged; all chips off shows the "no connections" line; Random adds a new work to the trail. Found on the way: `embodies` explanations come from profile notes, which the spoiler pass (D13) never covered, and some give endings away (Blade Runner 2049's memory reveal). Not fixed here
 
 ### 6. Landing view — PR 4
 - [ ] With no `?trail` or `?focus`, open on the D5 work with its neighbourhood and node panel open. Never an empty canvas, never the whole graph
