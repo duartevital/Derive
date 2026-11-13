@@ -1,6 +1,6 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-13. Status: **active**. Steps 1 to 8 done; all decisions taken_
+_Last updated: 2026-11-13. Status: **active**. Steps 1 to 9 done; all decisions taken_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -59,6 +59,9 @@ Notes from step 3: `web/src/NodePanel.tsx`. The panel is always open on the sele
 
 ### 4. Spoiler reveal — PR 2
 - [x] Per D4 in the edge panel and in node panel rows (and in the edge panel's "also connected by"). Check on a few of the 63 `spoiler` edges (Amnesia ↔ Silent Hill 2, Kafka on the Shore ↔ Twin Peaks)
+- [x] Spoiler pass on `embodies` edges, which D13 never covered (found in step 5): their lines are profile notes and some gave endings away. `pipeline/despoil-embodies.ts` (`despoil-embodies.v1`, Sonnet, 10 edges per call, after your go-ahead) rewrites them without spoilers and with names for "the protagonist", and marks the ones that rest on a twist. Writes `05-embodies-despoiled.json`; `export.ts` applies a rewrite only while its source line is unchanged
+
+Notes on the embodies pass: 25 calls covered all 250 `embodies` edges, including the 30 works of More works batch 1; 204 lines changed, 37 marked spoiler. Blade Runner 2049's line no longer says the memory was someone else's, and it sits behind "Spoiler: reveal". The 204 edges already in `graph.json` were patched with the same `applyRewrites` (31 spoiler), so the More works export gets the same lines without adding its 30 works early. 31 rewrites still join two clauses with ", and" and 16 name a medium word; left as they are
 
 ### 5. Controls — PR 3
 - [x] Top bar per the `MVP_SPEC.md` sketch: title filter, dimension chips, Random
@@ -91,13 +94,22 @@ Notes from step 7: the random start was already there from step 1, so D5 needed 
 
 Notes from step 8: `web/src/About.tsx`, opened from an "About" button at the right end of the trail bar (in the top bar it made the chips wrap). The legend line on the canvas is gone; the overlay draws the five glyphs, the concept ring, both line styles and the chip colours. Checked headless: Esc, a click outside and × close it, a click inside does not; `robots.txt` is served and the built page carries the `noindex` tag
 
-### 9. Polish pass (timebox: two evenings, log the hours) — PR 6
+### 9. Polish pass (timebox: two evenings) — PR 6
 Stop when the time is used up; whatever is left is fine.
-- [ ] Transitions: nodes leaving the sharp layer fade into the dim field instead of snapping; the panel slides rather than appearing
-- [ ] Type and spacing: one font scale for panels and bars, explanations in large type as the spec asks, readable contrast on the dark background. The scale, surface colours and radii are already tokens (`FONT`, `UI`, `RADIUS` in `style.ts`, shared pieces in `ui.tsx`), so this means tuning values, not editing components
-- [ ] Visual identity per medium: check the five hues and glyphs read apart at small sizes and in the panel rows; adjust colours in `style.ts` only
-- [ ] The fps readout moves behind `?debug`
-- [ ] Usable at laptop widths down to about 1,100 px. Mobile stays out of scope
+- [x] Transitions: nodes leaving the sharp layer fade into the dim field instead of snapping; the panel slides rather than appearing
+- [x] Type and spacing: one font scale for panels and bars, explanations in large type as the spec asks, readable contrast on the dark background. The scale, surface colours, radii and now the faint text colours are tokens (`FONT`, `UI`, `RADIUS` in `style.ts`, shared pieces in `ui.tsx`), so later tuning means changing values, not editing components
+- [x] Visual identity per medium: check the five hues and glyphs read apart at small sizes and in the panel rows; adjust colours in `style.ts` only
+- [x] The fps readout moves behind `?debug`
+- [x] Usable at laptop widths down to about 1,100 px. Mobile stays out of scope
+
+Notes from step 9:
+- **Fixed first, a step 6 bug:** directed facts were grouped by dimension only, so Twin Peaks listed the games it influenced under "Influenced by". `connections.ts` now splits them by direction: "Influenced by" / "Influence on", "Adapted from" / "Adapted as", with a test.
+- **Repeated quote:** rows that share one quote sit together and print it once, under the last of them (Severance shows its "Media that influenced Severance…" line once). The quote stays word for word (D11).
+- **Transitions:** nodes and edges leaving the focus fade into the dim field over the existing 450 ms animation; positions never change (checked: 0 of 165 nodes moved over two travels, two chip toggles and a back step). The panel itself never moves; its content fades and slides in by a few pixels on every open, switch and travel (sliding the whole panel let the canvas show through on a node-to-edge switch). `prefers-reduced-motion` turns it off.
+- **Type and contrast:** faint text used inline `opacity`, so the 11 px provenance line came out at about 3.6:1. It now uses `UI.textFaint` (about 5.5:1) and `UI.textMuted`, which meant editing the components once. The spec's large type is the edge panel explanation, already 21 px.
+- **Visual identity:** the five hues read apart, so no colour change. Panel rows, crumbs and the title filter now show each medium's glyph (`Glyph` in `ui.tsx`, shared with the About legend) instead of the same square for all.
+- **fps:** shown only with `?debug`, which survives clicks.
+- **Laptop widths:** at 1,100 px the chips wrap to two rows; the camera fit measures the real bar height, and it now leaves room for label widths, so labels no longer run under the panel.
 
 ### 10. Check and close (your time) — PR 6
 - [ ] Walk the five user journeys in `MVP_SPEC.md` on the deployed site (`npm run deploy`), including a shared trail link opened in a private window
@@ -105,17 +117,17 @@ Stop when the time is used up; whatever is left is fine.
 
 ## Usage log
 
-Model calls only for step 6's extraction, after your go-ahead.
+Model calls only after your go-ahead: step 6's extraction and the embodies spoiler pass.
 
 | Date | Run | Calls | Input tokens | Output tokens |
 |---|---|---|---|---|
 | 2026-11-13 | Step 6 extraction, `influence.v1`, Haiku, 35 articles, no errors | 35 | 113,792 | 10,194 |
+| 2026-11-13 | Embodies spoiler pass, `despoil-embodies.v1`, Sonnet, 250 edges in batches of 10, no errors | 25 | 106,196 | 59,152 |
 
 ## Outcome
 
 | Measure | Value |
 |---|---|
-| Hours on the polish pass (step 9) | |
 | Journeys 1 to 5 work on the deployed site | |
 | Your verdict after ten minutes (step 10) | |
 | One-person test, if done: nodes reached, edges clicked, what they said | |

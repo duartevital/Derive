@@ -1,10 +1,11 @@
 import type { ButtonHTMLAttributes, CSSProperties, ReactNode } from "react";
-import type { Node } from "../../shared/types.ts";
+import type { Medium, Node } from "../../shared/types.ts";
 import { CONCEPT_COLOR, FONT, MEDIUM_STYLE, PANEL_WIDTH, RADIUS, TRAIL_BAR_HEIGHT, UI } from "./style.ts";
 
 // The few pieces the panels and bars share. Tokens live in style.ts.
 
-// The right-hand slot above the trail bar, for the edge and node panels.
+// The right-hand slot above the trail bar, for the edge and node panels. The slot never moves:
+// asides with className "panel" fade their content in (index.html), so switching panels is calm.
 export const PANEL_STYLE: CSSProperties = {
   position: "absolute",
   top: 0,
@@ -20,12 +21,25 @@ export const PANEL_STYLE: CSSProperties = {
   lineHeight: 1.45,
 };
 
-// A node's mark next to its title: a square in the medium's hue, a ring for a concept.
-export function Mark({ node }: { node: Node }) {
-  if (node.kind === "concept")
-    return <span style={{ width: 7, height: 7, borderRadius: "50%", border: `1.5px solid ${CONCEPT_COLOR}`, flex: "none" }} />;
-  return <span style={{ width: 9, height: 9, borderRadius: 2, background: node.medium ? MEDIUM_STYLE[node.medium].color : CONCEPT_COLOR, flex: "none" }} />;
+// The canvas glyphs, drawn small: circle, rounded square, diamond, hexagon, triangle; a ring for a concept.
+export function Glyph({ medium, size = 14 }: { medium?: Medium; size?: number }) {
+  const c = medium ? MEDIUM_STYLE[medium].color : CONCEPT_COLOR;
+  const shape = {
+    film: <circle cx="7" cy="7" r="5.5" fill={c} />,
+    tv: <rect x="1.5" y="1.5" width="11" height="11" rx="2.5" fill={c} />,
+    book: <polygon points="7,0.5 13.5,7 7,13.5 0.5,7" fill={c} />,
+    album: <polygon points="7,1 12.2,4 12.2,10 7,13 1.8,10 1.8,4" fill={c} />,
+    game: <polygon points="7,1 13.2,12.5 0.8,12.5" fill={c} />,
+  };
+  return (
+    <svg width={size} height={size} viewBox="0 0 14 14" style={{ flex: "none" }} aria-hidden>
+      {medium ? shape[medium] : <circle cx="7" cy="7" r="4.8" fill="none" stroke={c} strokeWidth="1.8" />}
+    </svg>
+  );
 }
+
+// A node's mark next to its title: its canvas glyph.
+export const Mark = ({ node }: { node: Node }) => <Glyph medium={node.kind === "concept" ? undefined : node.medium} size={11} />;
 
 // plain: Random, Copy link. quiet: small inline controls ("why"). chip: a toggle.
 type Variant = "plain" | "quiet" | "chip";
