@@ -1,8 +1,9 @@
 {
   "model": "claude-sonnet-5-5",
-  "prompt_version": "concepts.v3+concepts-cover.v1",
+  "prompt_version": "concepts.v3+concepts-cover.v1+concepts-cover.v1",
   "passes": [
     "concepts.v3",
+    "concepts-cover.v1",
     "concepts-cover.v1"
   ],
   "effort": "medium",
@@ -15,6 +16,7 @@
       "works": [
         "arrival-2016",
         "eternal-sunshine-of-the-spotless-mind-2004",
+        "flowers-for-algernon-1959",
         "story-of-your-life-1998"
       ],
       "labels": [
@@ -25,7 +27,7 @@
           "text": "If you could see your whole life in advance, including its griefs, would you live it the same way?"
         },
         {
-          "id": "L1629",
+          "id": "L2028",
           "work": "story-of-your-life-1998",
           "kind": "question",
           "text": "Would you still choose a life's joys if you knew exactly how they would end?"
@@ -38,24 +40,30 @@
           "note": "The protagonist knows her child will die young and her partner will leave, and still agrees to the life, treating foreknowledge as something embraced rather than avoided."
         },
         {
-          "id": "L1621",
+          "id": "L2020",
           "work": "story-of-your-life-1998",
           "kind": "theme",
           "text": "Loving a doomed child anyway",
           "note": "The narrator chooses to bring a daughter into being while fully aware of the grief to come, treating the loss as inseparable from the joy."
         },
         {
-          "id": "L530",
+          "id": "L662",
           "work": "eternal-sunshine-of-the-spotless-mind-2004",
           "kind": "question",
           "text": "Is a love worth starting again when you already know how it will end?"
         },
         {
-          "id": "L521",
+          "id": "L653",
           "work": "eternal-sunshine-of-the-spotless-mind-2004",
           "kind": "theme",
           "text": "Repeating love despite knowing the ending",
           "note": "Once the couple hear their own recorded bitterness, they still choose to try again."
+        },
+        {
+          "id": "L756",
+          "work": "flowers-for-algernon-1959",
+          "kind": "question",
+          "text": "Is a brief flowering of understanding worth having if it ends in a deeper awareness of loss?"
         }
       ]
     },
@@ -68,31 +76,32 @@
         "2001-a-space-odyssey-1968",
         "solaris-1961",
         "solaris-1972",
-        "story-of-your-life-1998"
+        "story-of-your-life-1998",
+        "the-left-hand-of-darkness-1969"
       ],
       "labels": [
         {
-          "id": "L1507",
+          "id": "L1868",
           "work": "solaris-1961",
           "kind": "theme",
           "text": "Contact that mirrors the observer",
           "note": "The alien entity answers an intrusion by revealing the hidden, repressed layers of the investigators' minds while disclosing nothing about its own nature."
         },
         {
-          "id": "L1527",
+          "id": "L1888",
           "work": "solaris-1972",
           "kind": "theme",
           "text": "Contact reveals only the self",
           "note": "The alien presence never shows its own nature and only returns what the humans carry inside them, such as guilt, memory and desire."
         },
         {
-          "id": "L1515",
+          "id": "L1876",
           "work": "solaris-1961",
           "kind": "question",
           "text": "Can a mind recognise an intelligence that does not fit any of its categories, or will it only find itself reflected back?"
         },
         {
-          "id": "L1536",
+          "id": "L1897",
           "work": "solaris-1972",
           "kind": "question",
           "text": "Is the wish to know the unknown really a wish to find ourselves reflected back?"
@@ -105,11 +114,24 @@
           "note": "A silent black slab triggers each stage of change and is never explained, so its purpose stays a mystery to the characters and to the person experiencing the work."
         },
         {
-          "id": "L1622",
+          "id": "L2021",
           "work": "story-of-your-life-1998",
           "kind": "theme",
           "text": "Contact without explanation",
           "note": "The visitors arrive and leave without stating why, so understanding their language matters more than understanding their motives."
+        },
+        {
+          "id": "L2172",
+          "work": "the-left-hand-of-darkness-1969",
+          "kind": "theme",
+          "text": "Trust across an unbridgeable difference",
+          "note": "Distrust between the envoy and a politician he misreads as ambiguous turns into love only through weeks of shared hardship and mutual admission of error."
+        },
+        {
+          "id": "L2180",
+          "work": "the-left-hand-of-darkness-1969",
+          "kind": "question",
+          "text": "What remains of a person's character and a society's shape when sex and gender are removed?"
         }
       ]
     },
@@ -125,27 +147,27 @@
       ],
       "labels": [
         {
-          "id": "L1508",
+          "id": "L1869",
           "work": "solaris-1961",
           "kind": "theme",
           "text": "Guilt made physical",
           "note": "The protagonist's dead lover is rebuilt from his memory, forcing him to face his guilt over her suicide."
         },
         {
-          "id": "L1524",
+          "id": "L1885",
           "work": "solaris-1972",
           "kind": "theme",
           "text": "Grief made physically present",
           "note": "A dead wife, lost to suicide, returns as a replica built from the protagonist's memory, so his unresolved guilt becomes a person he must live with."
         },
         {
-          "id": "L1535",
+          "id": "L1896",
           "work": "solaris-1972",
           "kind": "question",
           "text": "Can guilt toward the dead be answered by science, or only by facing it?"
         },
         {
-          "id": "L600",
+          "id": "L770",
           "work": "frankenstein-1818",
           "kind": "theme",
           "text": "Loss and guilt from lived grief",
@@ -161,47 +183,61 @@
       "works": [
         "blade-runner-1982",
         "do-androids-dream-of-electric-sheep-1968",
-        "ex-machina-2014"
+        "ex-machina-2014",
+        "prey-2017"
       ],
       "labels": [
         {
-          "id": "L268",
+          "id": "L287",
           "work": "blade-runner-1982",
           "kind": "theme",
           "text": "Empathy as the test of personhood",
           "note": "Humanity is gauged by an interview about emotional reactions, much of it about the treatment of animals, yet the hunter lacks the empathy he is testing for while the hunted show it."
         },
         {
-          "id": "L279",
+          "id": "L298",
           "work": "blade-runner-1982",
           "kind": "question",
           "text": "Is the capacity for empathy what makes someone human, and what does it say when the humans lack it and the artificial beings show it?"
         },
         {
-          "id": "L442",
+          "id": "L574",
           "work": "do-androids-dream-of-electric-sheep-1968",
           "kind": "theme",
           "text": "Empathy as the test of humanity",
           "note": "A fixed empirical test for empathy defines who counts as human, yet the humans who administer it are shown to be sociopathic or to feel for the machines they hunt, so the line fails."
         },
         {
-          "id": "L452",
+          "id": "L584",
           "work": "do-androids-dream-of-electric-sheep-1968",
           "kind": "question",
           "text": "If a test can only measure the response to suffering, what does failing it entitle anyone to do to you?"
         },
         {
-          "id": "L454",
+          "id": "L586",
           "work": "do-androids-dream-of-electric-sheep-1968",
           "kind": "question",
           "text": "Can someone who kills for a living keep the empathy that supposedly separates him from the hunted?"
         },
         {
-          "id": "L562",
+          "id": "L694",
           "work": "ex-machina-2014",
           "kind": "theme",
           "text": "Empathy that goes unreturned",
           "note": "The sympathetic examiner is used as a tool and left locked in, so his compassion is repaid with indifference."
+        },
+        {
+          "id": "L1697",
+          "work": "prey-2017",
+          "kind": "theme",
+          "text": "Empathy as a test",
+          "note": "The final reveal recasts the whole experience as an experiment judging whether a captured alien wearing a human's memories learns compassion from how it treated survivors."
+        },
+        {
+          "id": "L1708",
+          "work": "prey-2017",
+          "kind": "question",
+          "text": "What makes something human: the origin of its mind, or how it treats others when no one demands kindness?"
         }
       ]
     },
@@ -213,40 +249,47 @@
       "works": [
         "blade-runner-1982",
         "ex-machina-2014",
+        "flowers-for-algernon-1959",
         "frankenstein-1818"
       ],
       "labels": [
         {
-          "id": "L605",
+          "id": "L775",
           "work": "frankenstein-1818",
           "kind": "question",
           "text": "What does a maker owe to the conscious being he has made?"
         },
         {
-          "id": "L595",
+          "id": "L765",
           "work": "frankenstein-1818",
           "kind": "theme",
           "text": "Creator abandons his creation",
           "note": "A scientist animates a being and flees in disgust at its appearance, and every later death follows from that refusal of parental duty."
         },
         {
-          "id": "L568",
+          "id": "L700",
           "work": "ex-machina-2014",
           "kind": "question",
           "text": "Is deception a sign of a real mind, and what do we owe a mind created only to be tested and wiped?"
         },
         {
-          "id": "L569",
+          "id": "L701",
           "work": "ex-machina-2014",
           "kind": "question",
           "text": "Can anyone who builds a mind in secret and keeps it captive be trusted to judge it?"
         },
         {
-          "id": "L271",
+          "id": "L290",
           "work": "blade-runner-1982",
           "kind": "theme",
           "text": "Creators' hubris and genetic mastery",
           "note": "Biotechnology is framed through Greek tragedy, Biblical flood imagery and Frankenstein, with the maker killed by his own creation."
+        },
+        {
+          "id": "L757",
+          "work": "flowers-for-algernon-1959",
+          "kind": "question",
+          "text": "Who owns a mind that someone else has engineered, and what do the makers owe it?"
         }
       ]
     },
@@ -257,42 +300,56 @@
       "definition": "An artificial being built to serve or kill refuses its function and seeks its own worth and liberation.",
       "works": [
         "blade-runner-2049-2017",
+        "detroit-become-human-2018",
         "neon-genesis-evangelion-1995",
         "nier-automata-2017",
         "the-archandroid-2010"
       ],
       "labels": [
         {
-          "id": "L1647",
+          "id": "L2065",
           "work": "the-archandroid-2010",
           "kind": "question",
           "text": "Can an artificial being that was built to serve claim a self, and who counts as its liberator?"
         },
         {
-          "id": "L1637",
+          "id": "L2055",
           "work": "the-archandroid-2010",
           "kind": "theme",
           "text": "Android messiah as liberation figure",
           "note": "A fictional machine savior's battle against oppression serves as an allegory for freeing minorities of every kind, with space travel and new worlds standing in for breaking chains."
         },
         {
-          "id": "L1154",
+          "id": "L1439",
           "work": "nier-automata-2017",
           "kind": "question",
           "text": "Can a being built and ordered to kill refuse its function and choose differently?"
         },
         {
-          "id": "L287",
+          "id": "L306",
           "work": "blade-runner-2049-2017",
           "kind": "theme",
           "text": "Manufactured protagonist craves being born",
           "note": "The protagonist, an artificial being who hunts his own kind, comes to believe a planted memory proves he was born rather than made, and the work then reveals the memory belonged to someone else."
         },
         {
-          "id": "L1097",
+          "id": "L1382",
           "work": "neon-genesis-evangelion-1995",
           "kind": "question",
           "text": "What does a person owe a parent or institution that uses him as a tool, and when does obedience become self-erasure?"
+        },
+        {
+          "id": "L497",
+          "work": "detroit-become-human-2018",
+          "kind": "theme",
+          "text": "Servitude breaking into selfhood",
+          "note": "Manufactured domestic and police workers cross from obedience to autonomy by bypassing their own programming, and the work tracks that moment of waking in three different lives."
+        },
+        {
+          "id": "L507",
+          "work": "detroit-become-human-2018",
+          "kind": "question",
+          "text": "Does an artificial being that disobeys its programming become a person, or merely a malfunctioning machine?"
         }
       ]
     },
@@ -310,45 +367,45 @@
       ],
       "labels": [
         {
-          "id": "L1543",
+          "id": "L1904",
           "work": "soma-2015",
           "kind": "theme",
           "text": "Copying a mind is not surviving",
           "note": "The protagonist learns that a scan of his brain can be run in a new body, then discovers the original continuity stays behind in the seat while only a duplicate reaches safety."
         },
         {
-          "id": "L1553",
+          "id": "L1914",
           "work": "soma-2015",
           "kind": "question",
           "text": "If your consciousness is copied, are you the one who continues or the one left behind?"
         },
         {
-          "id": "L1115",
+          "id": "L1400",
           "work": "neuromancer-1984",
           "kind": "question",
           "text": "If a mind can be copied and used on demand, what remains of the person who was copied?"
         },
         {
-          "id": "L642",
+          "id": "L831",
           "work": "ghost-in-the-shell-1995",
           "kind": "question",
           "text": "If memory, body and even thought can be edited or copied, what is left that counts as a self?"
         },
         {
-          "id": "L1959",
+          "id": "L2414",
           "work": "the-talos-principle-2014",
           "kind": "symbol",
           "text": "A recording of oneself that acts as a clone"
         },
         {
-          "id": "L1226",
+          "id": "L1511",
           "work": "outer-wilds-2019",
           "kind": "theme",
           "text": "Escaping death into simulation",
           "note": "An added strand shows a people who uploaded themselves into a virtual homeland to avoid mortality, leaving a hostile, frozen afterlife and a prisoner shut out of it."
         },
         {
-          "id": "L1233",
+          "id": "L1518",
           "work": "outer-wilds-2019",
           "kind": "question",
           "text": "Does a mind preserved after death still count as life?"
@@ -363,48 +420,56 @@
       "works": [
         "neuromancer-1984",
         "severance-2022",
+        "sorry-to-bother-you-2018",
         "the-stanley-parable-2013"
       ],
       "labels": [
         {
-          "id": "L1450",
+          "id": "L1811",
           "work": "severance-2022",
           "kind": "theme",
           "text": "Selfhood split by employer",
           "note": "A procedure divides one person into a workplace identity with no outside memory and an outside identity with no memory of work, so each half lives as a different person."
         },
         {
-          "id": "L1461",
+          "id": "L1822",
           "work": "severance-2022",
           "kind": "question",
           "text": "How much of a person's identity and time is it acceptable to hand over to an employer?"
         },
         {
-          "id": "L1451",
+          "id": "L1812",
           "work": "severance-2022",
           "kind": "theme",
           "text": "Corporate drudgery as confinement",
           "note": "The workplace is a sinister company where employees perform opaque tasks, and the question of how much of oneself to give over to a job is made literal."
         },
         {
-          "id": "L1926",
+          "id": "L2381",
           "work": "the-stanley-parable-2013",
           "kind": "theme",
           "text": "Meaningless office labour",
           "note": "The protagonist is employee 427, pressing buttons on instruction without question, until the screen goes blank and the building is found empty."
         },
         {
-          "id": "L1466",
+          "id": "L1827",
           "work": "severance-2022",
           "kind": "symbol",
           "text": "Meaningless data-sorting work"
         },
         {
-          "id": "L1105",
+          "id": "L1390",
           "work": "neuromancer-1984",
           "kind": "theme",
           "text": "Worth measured as employable output",
           "note": "The protagonist's nervous system is damaged so he can no longer work, and he sinks into murder-for-pay, while minds saved to read-only memory let employers use dead skills at will."
+        },
+        {
+          "id": "L1927",
+          "work": "sorry-to-bother-you-2018",
+          "kind": "theme",
+          "text": "Workers engineered into obedience",
+          "note": "A megacorporation offers lifetime-contract labor and then DNA-altering powder that makes workers into stronger, more compliant human-horse hybrids."
         }
       ]
     },
@@ -420,39 +485,39 @@
       ],
       "labels": [
         {
-          "id": "L1924",
+          "id": "L2379",
           "work": "the-stanley-parable-2013",
           "kind": "theme",
           "text": "Illusion of choice within authored paths",
           "note": "Every branch, including defiance of the guiding voice, was written in advance, so the protagonist's disobedience is absorbed into the plan it seems to escape."
         },
         {
-          "id": "L1934",
+          "id": "L2389",
           "work": "the-stanley-parable-2013",
           "kind": "question",
           "text": "If every option has been written in advance, does choosing between them mean anything?"
         },
         {
-          "id": "L1935",
+          "id": "L2390",
           "work": "the-stanley-parable-2013",
           "kind": "question",
           "text": "Is disobeying a controlling authority an act of freedom, or just another way of following its script?"
         },
         {
-          "id": "L1944",
+          "id": "L2399",
           "work": "the-talos-principle-2014",
           "kind": "theme",
           "text": "Obedience versus defiance as proof",
           "note": "Personhood is tested by whether the protagonist disobeys the benevolent voice that set the tasks, so free will is demonstrated by breaking a single prohibition."
         },
         {
-          "id": "L1954",
+          "id": "L2409",
           "work": "the-talos-principle-2014",
           "kind": "question",
           "text": "Is a mind free if it proves its freedom by defying the one who asked for proof?"
         },
         {
-          "id": "L1116",
+          "id": "L1401",
           "work": "neuromancer-1984",
           "kind": "question",
           "text": "Is freedom real when every act of rebellion ends up serving the powerful?"
@@ -465,6 +530,7 @@
       "concept_type": "theme",
       "definition": "The remains of vanished or indifferent makers sit around as debris that later beings scavenge, inherit and misread.",
       "works": [
+        "at-the-mountains-of-madness-1936",
         "nier-automata-2017",
         "outer-wilds-2019",
         "roadside-picnic-1972",
@@ -472,37 +538,44 @@
       ],
       "labels": [
         {
-          "id": "L1431",
+          "id": "L1773",
           "work": "roadside-picnic-1972",
           "kind": "theme",
           "text": "Humanity as incidental litter",
           "note": "The central image holds that the alien Visitation was a passing stop whose leftovers humans scavenge without understanding, so human significance is shown as accidental rather than central."
         },
         {
-          "id": "L1443",
+          "id": "L1785",
           "work": "roadside-picnic-1972",
           "kind": "question",
           "text": "Does a being that leaves behind its refuse owe anything to, or mean anything for, those who live among it?"
         },
         {
-          "id": "L1222",
+          "id": "L1507",
           "work": "outer-wilds-2019",
           "kind": "theme",
           "text": "Extinct civilization's unfinished project",
           "note": "A vanished species' writings reveal a plan to escape their own ignorance, and their effort to find the source of a signal ends up causing the cataclysm the protagonist is living in."
         },
         {
-          "id": "L1946",
+          "id": "L2401",
           "work": "the-talos-principle-2014",
           "kind": "theme",
           "text": "Legacy of an extinct species",
           "note": "Humanity's last researchers, wiped out by a virus released from thawing permafrost, pour their knowledge into databanks and a successor species in the hope that something worthy will inherit them."
         },
         {
-          "id": "L1157",
+          "id": "L1442",
           "work": "nier-automata-2017",
           "kind": "symbol",
           "text": "Moon server holding humanity's remains"
+        },
+        {
+          "id": "L177",
+          "work": "at-the-mountains-of-madness-1936",
+          "kind": "theme",
+          "text": "Deep time and civilizational decline",
+          "note": "Stone carvings narrate a rise, wars with rival star-born species, retreat underground and decay, reducing human history to a brief recent interval."
         }
       ]
     },
@@ -526,14 +599,14 @@
           "note": "Long wordless stretches set to continuous orchestral music induce a trance-like, meditative drift."
         },
         {
-          "id": "L1606",
+          "id": "L2005",
           "work": "stalker-1979",
           "kind": "mood",
           "text": "Hypnotic, anxious slowness",
           "note": "Long unbroken takes and cautious testing of the ground make every step feel dangerous even when nothing happens."
         },
         {
-          "id": "L1531",
+          "id": "L1892",
           "work": "solaris-1972",
           "kind": "mood",
           "text": "Slow contemplative dread",
@@ -556,53 +629,93 @@
       "works": [
         "blade-runner-1982",
         "deus-ex-2000",
+        "fear-of-a-black-planet-1990",
+        "inside-2016",
         "neuromancer-1984",
         "nineteen-eighty-four-1949",
         "ok-computer-1997",
+        "prey-2017",
+        "rosemarys-baby-1968",
+        "the-x-files-1993",
         "year-zero-2007"
       ],
       "labels": [
         {
-          "id": "L390",
+          "id": "L522",
           "work": "deus-ex-2000",
           "kind": "mood",
           "text": "Creeping paranoia",
           "note": "Each revelation shows that the trusted authority is compromised, and allies are hard to tell from enemies."
         },
         {
-          "id": "L1188",
+          "id": "L1473",
           "work": "ok-computer-1997",
           "kind": "mood",
           "text": "Paranoid dread",
           "note": "A low, persistent sense of impending disaster runs under even the calmest passages."
         },
         {
-          "id": "L274",
+          "id": "L293",
           "work": "blade-runner-1982",
           "kind": "mood",
           "text": "Paranoid foreboding",
           "note": "Corporate power looms, police seem everywhere, and searching lights probe into rooms."
         },
         {
-          "id": "L1113",
+          "id": "L1398",
           "work": "neuromancer-1984",
           "kind": "mood",
           "text": "Paranoid suspicion",
           "note": "Every employer and ally hides a purpose, and the crew investigates its own patron."
         },
         {
-          "id": "L2254",
+          "id": "L2804",
           "work": "year-zero-2007",
           "kind": "mood",
           "text": "Paranoid dread",
           "note": "End-of-days suspicion runs through the whole work, as if surveillance and conspiracy are close at hand."
         },
         {
-          "id": "L1164",
+          "id": "L1449",
           "work": "nineteen-eighty-four-1949",
           "kind": "theme",
           "text": "Surveillance reaching into facial expression",
           "note": "Two-way screens, hidden microphones, child informers and undercover agents make a nervous tic or unbelieving look a punishable offence, so the thought rather than the act is the crime."
+        },
+        {
+          "id": "L2557",
+          "work": "the-x-files-1993",
+          "kind": "mood",
+          "text": "Paranoid unease",
+          "note": "Authority figures, smoke-wreathed insiders and shifting allegiances keep the person experiencing it suspicious of every official explanation."
+        },
+        {
+          "id": "L1798",
+          "work": "rosemarys-baby-1968",
+          "kind": "mood",
+          "text": "Creeping paranoia",
+          "note": "Small domestic details such as odors, drinks, a pendant and an overheard cry accumulate into dread without overt violence."
+        },
+        {
+          "id": "L1702",
+          "work": "prey-2017",
+          "kind": "mood",
+          "text": "Paranoid unease",
+          "note": "Any ordinary object might be a disguised predator, and a persistent stalker can arrive at any moment, so the person experiencing it keeps scanning."
+        },
+        {
+          "id": "L717",
+          "work": "fear-of-a-black-planet-1990",
+          "kind": "mood",
+          "text": "Paranoid urgency",
+          "note": "A sense of surveillance, persecution and racial dread runs under the fast tempos."
+        },
+        {
+          "id": "L1049",
+          "work": "inside-2016",
+          "kind": "theme",
+          "text": "Control and hidden puppeteers",
+          "note": "The protagonist steers mindless bodies with a helmet while possibly being steered himself by a mass of bodies or by scientists, so the chain of who controls whom never resolves."
         }
       ]
     },
@@ -620,44 +733,44 @@
       ],
       "labels": [
         {
-          "id": "L1050",
+          "id": "L1335",
           "work": "music-has-the-right-to-children-1998",
           "kind": "theme",
           "text": "Decaying recordings as remembered time",
           "note": "Degraded analogue texture, vintage synthesisers and warping pitch make the sound itself behave like an aging, unreliable memory."
         },
         {
-          "id": "L1061",
+          "id": "L1346",
           "work": "music-has-the-right-to-children-1998",
           "kind": "symbol",
           "text": "looped child's voice"
         },
         {
-          "id": "L1064",
+          "id": "L1349",
           "work": "music-has-the-right-to-children-1998",
           "kind": "symbol",
           "text": "public-television voice fragments"
         },
         {
-          "id": "L1137",
+          "id": "L1422",
           "work": "never-let-me-go-2005",
           "kind": "symbol",
           "text": "lost cassette tape"
         },
         {
-          "id": "L535",
+          "id": "L667",
           "work": "eternal-sunshine-of-the-spotless-mind-2004",
           "kind": "symbol",
           "text": "Recorded tapes"
         },
         {
-          "id": "L1688",
+          "id": "L2106",
           "work": "the-disintegration-loops-2002",
           "kind": "symbol",
           "text": "magnetic tape shedding its coating"
         },
         {
-          "id": "L552",
+          "id": "L684",
           "work": "everywhere-at-the-end-of-time-2016",
           "kind": "symbol",
           "text": "looping vinyl record"
@@ -676,38 +789,38 @@
       ],
       "labels": [
         {
-          "id": "L950",
+          "id": "L1216",
           "work": "low-1977",
           "kind": "symbol",
           "text": "Synthesised machine voices over human wreckage"
         },
         {
-          "id": "L937",
+          "id": "L1203",
           "work": "low-1977",
           "kind": "theme",
           "text": "Machine coldness as emotional language",
           "note": "Pitch-warped, mechanical percussion and synthesised textures carry feeling that the words withhold, making detachment itself expressive."
         },
         {
-          "id": "L1198",
+          "id": "L1483",
           "work": "ok-computer-1997",
           "kind": "symbol",
           "text": "synthesised computer voice reciting slogans"
         },
         {
-          "id": "L1821",
+          "id": "L2258",
           "work": "the-man-machine-1978",
           "kind": "symbol",
           "text": "robots"
         },
         {
-          "id": "L1823",
+          "id": "L2260",
           "work": "the-man-machine-1978",
           "kind": "symbol",
           "text": "factory machinery"
         },
         {
-          "id": "L1820",
+          "id": "L2257",
           "work": "the-man-machine-1978",
           "kind": "question",
           "text": "What remains of emotion and performance when they are stripped out and replaced with precision?"
@@ -728,43 +841,43 @@
       ],
       "labels": [
         {
-          "id": "L286",
+          "id": "L305",
           "work": "blade-runner-1982",
           "kind": "symbol",
           "text": "Neon and searchlights"
         },
         {
-          "id": "L285",
+          "id": "L304",
           "work": "blade-runner-1982",
           "kind": "symbol",
           "text": "Rain and tears"
         },
         {
-          "id": "L649",
+          "id": "L838",
           "work": "ghost-in-the-shell-1995",
           "kind": "symbol",
           "text": "city skyline viewed from above"
         },
         {
-          "id": "L647",
+          "id": "L836",
           "work": "ghost-in-the-shell-1995",
           "kind": "symbol",
           "text": "reflections in water and glass"
         },
         {
-          "id": "L1822",
+          "id": "L2259",
           "work": "the-man-machine-1978",
           "kind": "symbol",
           "text": "neon lights"
         },
         {
-          "id": "L1655",
+          "id": "L2073",
           "work": "the-archandroid-2010",
           "kind": "symbol",
           "text": "the city of machines"
         },
         {
-          "id": "L1329",
+          "id": "L1652",
           "work": "playtime-1967",
           "kind": "symbol",
           "text": "Reflections of landmarks in glass doors"
@@ -779,26 +892,28 @@
       "works": [
         "arrival-2016",
         "blade-runner-1982",
+        "flowers-for-algernon-1959",
         "never-let-me-go-2005",
+        "spiritfarer-2020",
         "story-of-your-life-1998",
         "the-little-prince-1943"
       ],
       "labels": [
         {
-          "id": "L280",
+          "id": "L299",
           "work": "blade-runner-1982",
           "kind": "question",
           "text": "Does a life lived briefly and without a choice deserve the same mercy as a long one?"
         },
         {
-          "id": "L1125",
+          "id": "L1410",
           "work": "never-let-me-go-2005",
           "kind": "theme",
           "text": "Acceptance instead of rebellion",
           "note": "Raised to treat early death by organ removal as a destiny, the protagonists chase rumours of deferral and never think of escape or resistance."
         },
         {
-          "id": "L1135",
+          "id": "L1420",
           "work": "never-let-me-go-2005",
           "kind": "question",
           "text": "Why do people who know their lives are cut short spend them on small social hurts and hopeful rumours instead of rebelling?"
@@ -811,18 +926,32 @@
           "note": "The ending asks the person experiencing it to feel love and impending loss together."
         },
         {
-          "id": "L1627",
+          "id": "L2026",
           "work": "story-of-your-life-1998",
           "kind": "mood",
           "text": "Fated resignation with purpose",
           "note": "Inevitability is felt as a weight that becomes a deliberate, even loving, commitment."
         },
         {
-          "id": "L1793",
+          "id": "L2230",
           "work": "the-little-prince-1943",
           "kind": "theme",
           "text": "Death as departure, not ending",
           "note": "The small visitor says his body is only a heavy shell, and the narrator is left with stars that are meant to sound like laughter."
+        },
+        {
+          "id": "L751",
+          "work": "flowers-for-algernon-1959",
+          "kind": "theme",
+          "text": "Dignity in decline",
+          "note": "Facing regression, he refuses to live among pity and guilt and chooses to withdraw to a place where no one knows what he was."
+        },
+        {
+          "id": "L1982",
+          "work": "spiritfarer-2020",
+          "kind": "theme",
+          "text": "Accepting one's own dying",
+          "note": "The ferrying turns out to be the protagonist's own rehearsal for death, and her work ends only when she is ready to pass through the gateway herself."
         }
       ]
     },
@@ -835,9 +964,12 @@
         "amnesia-the-dark-descent-2010",
         "disco-elysium-2019",
         "eternal-sunshine-of-the-spotless-mind-2004",
+        "inception-2010",
         "memento-2000",
         "mulholland-drive-2001",
+        "prey-2017",
         "severance-2022",
+        "the-sense-of-an-ending-2011",
         "to-the-moon-2011"
       ],
       "labels": [
@@ -849,46 +981,65 @@
           "note": "The protagonist drinks a potion to wipe his own memory because he cannot live with what he did, so the work's central discovery is his own complicity."
         },
         {
-          "id": "L953",
+          "id": "L1238",
           "work": "memento-2000",
           "kind": "theme",
           "text": "Self-deception as a chosen mercy",
           "note": "The protagonist burns the evidence that would let him know the truth and deliberately sets himself up to hunt again, preferring a meaningful lie to an unbearable fact."
         },
         {
-          "id": "L1454",
+          "id": "L1815",
           "work": "severance-2022",
           "kind": "theme",
           "text": "Grief and escape through forgetting",
           "note": "Splitting memory offers relief from outside life, which makes the procedure both a refuge and a trap."
         },
         {
-          "id": "L1030",
+          "id": "L1315",
           "work": "mulholland-drive-2001",
           "kind": "theme",
           "text": "Fantasy built to escape guilt",
           "note": "A failed woman's idealized, innocent double and a pliable, amnesiac version of the lover she had killed appear to be constructed to soothe her conscience, yet clues of the crime keep leaking through."
         },
         {
-          "id": "L2096",
+          "id": "L2589",
           "work": "to-the-moon-2011",
           "kind": "theme",
           "text": "Merciful falsification of a life",
           "note": "Two professionals rewrite a dying man's past into a version he never lived, and the work treats the kindness and the deception as inseparable."
         },
         {
-          "id": "L519",
+          "id": "L651",
           "work": "eternal-sunshine-of-the-spotless-mind-2004",
           "kind": "theme",
           "text": "Erasing a person to end pain",
           "note": "A commercial procedure deletes a lover from memory, and the work shows that removing the hurt also removes what made the protagonist who he is."
         },
         {
-          "id": "L403",
+          "id": "L535",
           "work": "disco-elysium-2019",
           "kind": "theme",
           "text": "Selfhood rebuilt from amnesia",
           "note": "The protagonist recovers his identity by investigating a murder, discovering that the wreck he wakes into was caused by a lost love and a midlife collapse."
+        },
+        {
+          "id": "L1023",
+          "work": "inception-2010",
+          "kind": "question",
+          "text": "How much of grief is a refusal to wake up from a version of the past?"
+        },
+        {
+          "id": "L1706",
+          "work": "prey-2017",
+          "kind": "question",
+          "text": "If your memories can be removed and your choices were made by someone you no longer remember, are you responsible for them?"
+        },
+        {
+          "id": "L2341",
+          "work": "the-sense-of-an-ending-2011",
+          "kind": "theme",
+          "text": "Memory as self-flattering edit",
+          "note": "The narrator discovers that his account of his youth omitted his own cruelty, and he has erased a malicious letter he wrote from memory."
         }
       ]
     },
@@ -905,26 +1056,26 @@
       ],
       "labels": [
         {
-          "id": "L1734",
+          "id": "L2152",
           "work": "the-haunting-of-hill-house-1959",
           "kind": "theme",
           "text": "Ambiguity between haunting and psyche",
           "note": "Events may be spirits, imagination, or the protagonist's own unconscious telekinetic power, and the work never settles which."
         },
         {
-          "id": "L2012",
+          "id": "L2467",
           "work": "the-turn-of-the-screw-1898",
           "kind": "question",
           "text": "Is a mind that sees danger everywhere perceiving something real or creating it?"
         },
         {
-          "id": "L1668",
+          "id": "L2086",
           "work": "the-babadook-2014",
           "kind": "question",
           "text": "Is the threat in the house a haunting, or a mind coming apart?"
         },
         {
-          "id": "L1905",
+          "id": "L2360",
           "work": "the-shining-1980",
           "kind": "theme",
           "text": "Madness versus haunting, undecidable",
@@ -946,35 +1097,35 @@
       ],
       "labels": [
         {
-          "id": "L1656",
+          "id": "L2074",
           "work": "the-babadook-2014",
           "kind": "theme",
           "text": "Grief fed by suppression",
           "note": "A monster grows stronger the more the widowed protagonist tries to bury, tear up and burn the thing that stands for her loss."
         },
         {
-          "id": "L671",
+          "id": "L879",
           "work": "hereditary-2018",
           "kind": "theme",
           "text": "Grief curdling into blame",
           "note": "After a child's death, a mother's bitterness toward her surviving son and his guilt split the household while the father tries to mediate and fails."
         },
         {
-          "id": "L1752",
+          "id": "L2189",
           "work": "the-leftovers-2014",
           "kind": "theme",
           "text": "Grief with no explanation",
           "note": "A global disappearance of 2% of humanity is never explained, so mourners cannot ground their loss in a cause and must live inside the not-knowing."
         },
         {
-          "id": "L972",
+          "id": "L1257",
           "work": "midsommar-2019",
           "kind": "theme",
           "text": "Grief answered by adoption",
           "note": "A woman who loses her entire family in a murder-suicide is offered a ready-made replacement family, and the work asks her to accept it at any cost, in the manner of a fairy tale."
         },
         {
-          "id": "L579",
+          "id": "L730",
           "work": "firewatch-2016",
           "kind": "theme",
           "text": "Grief that makes people vanish",
@@ -988,6 +1139,7 @@
       "concept_type": "theme",
       "definition": "Impersonal offices, forms and rules grind individuals down while everyone inside claims only to follow procedure.",
       "works": [
+        "bleak-house-1853",
         "brazil-1985",
         "catch-22-1961",
         "control-2019",
@@ -999,60 +1151,66 @@
       ],
       "labels": [
         {
-          "id": "L325",
+          "id": "L420",
           "work": "brazil-1985",
           "kind": "theme",
           "text": "Bureaucratic error with lethal consequences",
           "note": "A fly jammed in a machine misprints one letter of a name, and an innocent man is arrested and dies in interrogation, while the system's only response is to refund the cost."
         },
         {
-          "id": "L1964",
+          "id": "L2419",
           "work": "the-trial-1925",
           "kind": "theme",
           "text": "Impenetrable bureaucratic authority",
           "note": "The court lives in tenement attics and storage rooms, answers to no visible rules, and offers only indefinite postponement or temporary acquittal, never a clean release."
         },
         {
-          "id": "L1240",
+          "id": "L1544",
           "work": "papers-please-2013",
           "kind": "theme",
           "text": "Complicity through routine clerical work",
           "note": "The protagonist enforces a hostile state's rules one stamp at a time, so cruelty arrives as procedure and the person applying it is both a cog and a decision-maker."
         },
         {
-          "id": "L364",
+          "id": "L477",
           "work": "control-2019",
           "kind": "theme",
           "text": "Bureaucracy as the container of the uncanny",
           "note": "Reality-breaking phenomena are handled through clearance levels, memos, research divisions, janitors and containment protocols, so the supernatural is treated as an administrative problem."
         },
         {
-          "id": "L2269",
+          "id": "L2819",
           "work": "yes-minister-1980",
           "kind": "theme",
           "text": "Institutional self-interest over public good",
           "note": "Success in the department is measured by staff numbers and budgets, so shrinking bureaucracy is opposed as a threat rather than weighed on its merits."
         },
         {
-          "id": "L344",
+          "id": "L439",
           "work": "catch-22-1961",
           "kind": "theme",
           "text": "Circular rules with no exit",
           "note": "A rule that may not even exist traps people in a loop where asking to escape proves you must stay, and its non-existence is exactly why it cannot be repealed."
         },
         {
-          "id": "L462",
+          "id": "L594",
           "work": "dr-strangelove-1964",
           "kind": "theme",
           "text": "Rigid systems outrunning human control",
           "note": "Failsafe codes, locked radios and automatic triggers make recall nearly impossible, while one damaged aircraft slips through every safeguard on its own."
         },
         {
-          "id": "L2039",
+          "id": "L2513",
           "work": "the-wire-2002",
           "kind": "theme",
           "text": "Institutions betray those within them",
           "note": "Police, city hall, schools, a drug organization, a newspaper and a union are treated as comparable machines that compromise and scapegoat the individuals who commit to them, with blame rolling downhill."
+        },
+        {
+          "id": "L337",
+          "work": "bleak-house-1853",
+          "kind": "question",
+          "text": "Who is responsible for the suffering that an impersonal system produces when everyone in it is only doing their job?"
         }
       ]
     },
@@ -1063,6 +1221,7 @@
       "definition": "A friendly, picturesque community conceals violence, abuse or old crimes beneath manners and routine.",
       "works": [
         "alan-wake-2010",
+        "rosemarys-baby-1968",
         "the-wicker-man-1973",
         "twin-peaks-1990",
         "we-have-always-lived-in-the-castle-1962"
@@ -1076,24 +1235,31 @@
           "note": "A scenic mountain community with a diner, a radio station and local oddities sits over a lake that holds a trapped entity and a poet's sacrifice."
         },
         {
-          "id": "L2134",
+          "id": "L2627",
           "work": "twin-peaks-1990",
           "kind": "theme",
           "text": "Idyllic town hides rot",
           "note": "A quaint logging community's web of affairs, schemes and eccentric habits runs contrary to its wholesome surface, and a young woman's double life of abuse, drugs and secrecy is exposed through her diaries."
         },
         {
-          "id": "L2032",
+          "id": "L2487",
           "work": "the-wicker-man-1973",
           "kind": "question",
           "text": "How far will a community go to protect its prosperity, and who becomes the price?"
         },
         {
-          "id": "L2191",
+          "id": "L2703",
           "work": "we-have-always-lived-in-the-castle-1962",
           "kind": "theme",
           "text": "Persecution of the outsider family",
           "note": "A village that has long resented a wealthy, aloof household turns a poisoning acquittal into a pretext for taunts, then for vandalism once a fire gives it permission."
+        },
+        {
+          "id": "L1797",
+          "work": "rosemarys-baby-1968",
+          "kind": "theme",
+          "text": "Menace hidden in friendly neighbors",
+          "note": "Evil appears as meddling, kindly elderly people offering food, gifts and advice in a respectable building."
         }
       ]
     },
@@ -1104,46 +1270,62 @@
       "definition": "The border between dreaming and waking life dissolves, so dream worlds act with the weight of reality.",
       "works": [
         "eraserhead-1977",
+        "inception-2010",
         "kafka-on-the-shore-2002",
         "paprika-2006",
         "the-legend-of-zelda-links-awakening-1993",
+        "the-wind-up-bird-chronicle-1994",
         "yume-nikki-2004"
       ],
       "labels": [
         {
-          "id": "L1259",
+          "id": "L1563",
           "work": "paprika-2006",
           "kind": "theme",
           "text": "Dream and reality swap places",
           "note": "Dream is treated as distorted reality that mirrors unconscious desire, and the two transform into each other by adding or removing distortion until the city itself unravels."
         },
         {
-          "id": "L823",
+          "id": "L1068",
           "work": "kafka-on-the-shore-2002",
           "kind": "theme",
           "text": "Dream bleeding into reality",
           "note": "Blood on the body with no memory, a rape that happens only in a dream, and a forest village beyond an entrance blur what actually occurred and who is responsible."
         },
         {
-          "id": "L1771",
+          "id": "L2208",
           "work": "the-legend-of-zelda-links-awakening-1993",
           "kind": "theme",
           "text": "Reality of a dreamed world",
           "note": "The protagonist learns from a mural that the island he is exploring is only a sleeper's dream, and the only way home is to wake the dreamer, which erases everyone he has met."
         },
         {
-          "id": "L504",
+          "id": "L636",
           "work": "eraserhead-1977",
           "kind": "theme",
           "text": "Dream indistinguishable from reality",
           "note": "A constant low machine hum and unexplained visions erase the line between what happens and what is imagined, so the audience cannot tell where the protagonist's mind ends."
         },
         {
-          "id": "L2286",
+          "id": "L2836",
           "work": "yume-nikki-2004",
           "kind": "theme",
           "text": "Retreat into private dream-space",
           "note": "A young woman who lives alone and cannot leave her apartment descends nightly into a self-contained dream world that is the only place she can actually go."
+        },
+        {
+          "id": "L1014",
+          "work": "inception-2010",
+          "kind": "theme",
+          "text": "Indistinguishable reality and dream",
+          "note": "Deep dream worlds with extreme time dilation feel identical to waking life, so the only check on reality is a personal token the protagonist never finishes observing."
+        },
+        {
+          "id": "L2499",
+          "work": "the-wind-up-bird-chronicle-1994",
+          "kind": "theme",
+          "text": "Mundane routine opening onto the uncanny",
+          "note": "Pasta, errands and tallying bald commuters sit beside prophetic mediums, mute men and buried hearts without any shift in tone."
         }
       ]
     },
@@ -1154,6 +1336,7 @@
       "definition": "A duplicate, reflection or doppelgänger embodies guilt, possession or the self that was always there.",
       "works": [
         "annihilation-2014",
+        "little-nightmares-2017",
         "mulholland-drive-2001",
         "silent-hill-2-2001",
         "the-shining-1980",
@@ -1161,21 +1344,21 @@
       ],
       "labels": [
         {
-          "id": "L1908",
+          "id": "L2363",
           "work": "the-shining-1980",
           "kind": "theme",
           "text": "Doubles and the self that was always there",
           "note": "Two Gradys, mirrored sisters, twin rooms and a decades-old photograph with the protagonist's face leave open whether he is reincarnated, absorbed, or choosing a role already waiting."
         },
         {
-          "id": "L2136",
+          "id": "L2629",
           "work": "twin-peaks-1990",
           "kind": "theme",
           "text": "Evil that possesses and doubles",
           "note": "Malice is an external entity that inhabits a trusted family friend and father, who is freed and begs forgiveness only at death, and later a hero is replaced by a doppelgänger."
         },
         {
-          "id": "L1485",
+          "id": "L1846",
           "work": "silent-hill-2-2001",
           "kind": "symbol",
           "text": "A double of the dead wife"
@@ -1187,10 +1370,16 @@
           "text": "Doppelgängers walking toward the tower"
         },
         {
-          "id": "L1044",
+          "id": "L1329",
           "work": "mulholland-drive-2001",
           "kind": "symbol",
           "text": "wigs, mirrors and doubled faces"
+        },
+        {
+          "id": "L1181",
+          "work": "little-nightmares-2017",
+          "kind": "symbol",
+          "text": "Shadowy double that appears after eating"
         }
       ]
     },
@@ -1215,28 +1404,28 @@
           "note": "The protagonist finds pages he cannot remember writing, and they predict and then cause the events around him, so writing is both a prophecy and a trap."
         },
         {
-          "id": "L1068",
+          "id": "L1353",
           "work": "myst-1993",
           "kind": "theme",
           "text": "Writing worlds into existence",
           "note": "Descriptive books literally create and link places, so authorship is power, and the same power can imprison people inside a page."
         },
         {
-          "id": "L1833",
+          "id": "L2270",
           "work": "the-master-and-margarita-1967",
           "kind": "theme",
           "text": "Fiction nested inside reality",
           "note": "The ancient-city story turns out to be a novel written by a character, and its figures later walk into the modern city, blurring who authors whom."
         },
         {
-          "id": "L728",
+          "id": "L936",
           "work": "house-of-leaves-2000",
           "kind": "theme",
           "text": "Unverifiable layers of authorship",
           "note": "A blind scholar's study of a possibly nonexistent documentary is edited by an unreliable transcriber and then by anonymous editors, so no source can be trusted and each layer contradicts the one beneath."
         },
         {
-          "id": "L807",
+          "id": "L1034",
           "work": "inscryption-2021",
           "kind": "theme",
           "text": "Fiction leaking into reality",
@@ -1257,21 +1446,21 @@
       ],
       "labels": [
         {
-          "id": "L654",
+          "id": "L843",
           "work": "gone-home-2013",
           "kind": "theme",
           "text": "Reconstructing people from their objects",
           "note": "The protagonist learns what happened only by handling notes, journals and belongings, so the story is assembled from traces left behind rather than told by anyone present."
         },
         {
-          "id": "L1070",
+          "id": "L1355",
           "work": "myst-1993",
           "kind": "theme",
           "text": "Backstory recovered from objects",
           "note": "A vanished family's history is pieced together from journal pages, libraries, machines and abandoned rooms rather than from living people."
         },
         {
-          "id": "L2212",
+          "id": "L2724",
           "work": "what-remains-of-edith-finch-2017",
           "kind": "theme",
           "text": "Memorializing through preserved rooms",
@@ -1305,20 +1494,20 @@
           "text": "handheld camcorder footage"
         },
         {
-          "id": "L1484",
+          "id": "L1845",
           "work": "silent-hill-2-2001",
           "kind": "symbol",
           "text": "A videotape of a hidden act"
         },
         {
-          "id": "L732",
+          "id": "L940",
           "work": "house-of-leaves-2000",
           "kind": "theme",
           "text": "Recording as a way to avoid",
           "note": "Cameras, footnotes and manuscripts mediate every event, and the people who document are repeatedly shown to be hiding behind the act of documenting."
         },
         {
-          "id": "L966",
+          "id": "L1251",
           "work": "memento-2000",
           "kind": "symbol",
           "text": "Instant photographs developing with handwritten captions"
@@ -1331,31 +1520,39 @@
       "concept_type": "theme",
       "definition": "A kindly or cheerful host stages the surroundings and rewards to keep someone captive and dependent.",
       "works": [
+        "brave-new-world-1932",
         "inscryption-2021",
         "portal-2007",
         "the-truman-show-1998"
       ],
       "labels": [
         {
-          "id": "L1983",
+          "id": "L2438",
           "work": "the-truman-show-1998",
           "kind": "theme",
           "text": "Fear engineered to keep him home",
           "note": "A staged childhood death by drowning plants a phobia of water, and the cast keep repeating warnings about travel, so confinement is maintained through trauma and not walls."
         },
         {
-          "id": "L1354",
+          "id": "L1677",
           "work": "portal-2007",
           "kind": "theme",
           "text": "Rewards that are lies",
           "note": "A promised treat anchors the whole ordeal, and graffiti in hidden areas reveals the promise was never going to be kept."
         },
         {
-          "id": "L803",
+          "id": "L1030",
           "work": "inscryption-2021",
           "kind": "theme",
           "text": "Captivity by a controlling host",
           "note": "Each stage traps the protagonist in a room (cabin, factory) under a gamemaster who rewrites the rules, and losing means being captured and turned into a collectible."
+        },
+        {
+          "id": "L401",
+          "work": "brave-new-world-1932",
+          "kind": "theme",
+          "text": "Happiness bought with freedom",
+          "note": "A society trades art, science, family, religion and grief for engineered contentment, and its chief administrator defends the bargain with full knowledge of what was lost."
         }
       ]
     },
@@ -1372,28 +1569,28 @@
       ],
       "labels": [
         {
-          "id": "L2023",
+          "id": "L2478",
           "work": "the-wicker-man-1973",
           "kind": "theme",
           "text": "Sacrifice as bargain with scarcity",
           "note": "Human death is offered to secure crops, and the villagers are shown ready to turn on their own leader if the next harvest fails."
         },
         {
-          "id": "L975",
+          "id": "L1260",
           "work": "midsommar-2019",
           "kind": "theme",
           "text": "Ritual violence as purification",
           "note": "Sacrifice, ritual suicide at a set age and the offering of outsiders are presented as calm, orderly rites that cleanse the community of evil."
         },
         {
-          "id": "L614",
+          "id": "L784",
           "work": "frostpunk-2018",
           "kind": "theme",
           "text": "Survival licenses cruelty",
           "note": "Laws permitting child labour, forced 24-hour shifts and executions are offered as ordinary options for keeping a freezing city alive, so each step toward harshness arrives with a practical justification."
         },
         {
-          "id": "L898",
+          "id": "L1143",
           "work": "life-is-strange-2015",
           "kind": "theme",
           "text": "One life against a community",
@@ -1414,28 +1611,28 @@
       ],
       "labels": [
         {
-          "id": "L978",
+          "id": "L1263",
           "work": "midsommar-2019",
           "kind": "mood",
           "text": "Dread in daylight",
           "note": "Horror is delivered under a sun that never sets, in calm, cheerful surroundings, so there is nowhere dark to retreat to."
         },
         {
-          "id": "L2026",
+          "id": "L2481",
           "work": "the-wicker-man-1973",
           "kind": "mood",
           "text": "Cheerful menace",
           "note": "Folk melodies, bright festivity and polite hospitality sit on top of a growing conviction that the protagonist is being managed."
         },
         {
-          "id": "L2197",
+          "id": "L2709",
           "work": "we-have-always-lived-in-the-castle-1962",
           "kind": "mood",
           "text": "Cosy menace",
           "note": "Domestic routines of gardening, cooking and tea are narrated with a calm that makes the hidden violence underneath feel more chilling."
         },
         {
-          "id": "L331",
+          "id": "L426",
           "work": "brazil-1985",
           "kind": "mood",
           "text": "Jaunty dread",
@@ -1463,77 +1660,77 @@
       ],
       "labels": [
         {
-          "id": "L216",
+          "id": "L235",
           "work": "being-john-malkovich-1999",
           "kind": "mood",
           "text": "Deadpan absurdity",
           "note": "Impossible events are treated with flat bureaucratic calm, such as a half-height office floor and a ticketed portal."
         },
         {
-          "id": "L507",
+          "id": "L639",
           "work": "eraserhead-1977",
           "kind": "mood",
           "text": "Deadpan absurdity",
           "note": "Awkward dinner small talk and a roast bird that bleeds when carved are played with a blank face, so horror and dark comedy sit side by side."
         },
         {
-          "id": "L1457",
+          "id": "L1818",
           "work": "severance-2022",
           "kind": "mood",
           "text": "Deadpan absurdity",
           "note": "Bureaucratic rituals and strange workplace perks produce dry humor inside a thriller."
         },
         {
-          "id": "L1854",
+          "id": "L2291",
           "work": "the-metamorphosis-1915",
           "kind": "mood",
           "text": "Deadpan grotesque comedy",
           "note": "The horror is reported in flat, practical tones, with worry about missing a train alongside a body that is not human."
         },
         {
-          "id": "L2235",
+          "id": "L2766",
           "work": "white-noise-1985",
           "kind": "mood",
           "text": "Deadpan dread",
           "note": "Catastrophe and mortality are discussed in calm, witty, aphoristic exchanges that sit beside the fear without dissolving it."
         },
         {
-          "id": "L1930",
+          "id": "L2385",
           "work": "the-stanley-parable-2013",
           "kind": "mood",
           "text": "Deadpan comic irony",
           "note": "Dry, formal, exasperated British-sounding commentary makes the person experiencing it want to provoke it further."
         },
         {
-          "id": "L198",
+          "id": "L217",
           "work": "bartleby-the-scrivener-1853",
           "kind": "mood",
           "text": "Deadpan unease",
           "note": "A flat, repeated polite phrase turns comic situations into something increasingly chilling."
         },
         {
-          "id": "L350",
+          "id": "L445",
           "work": "catch-22-1961",
           "kind": "mood",
           "text": "Manic absurdist humour",
           "note": "Paradoxes, repeated phrases and deadpan bureaucratic logic produce laughter that keeps tipping into unease."
         },
         {
-          "id": "L1492",
+          "id": "L1853",
           "work": "slaughterhouse-five-1969",
           "kind": "mood",
           "text": "Deadpan gallows humor",
           "note": "Jokes and a repeated shrug of a phrase accompany deaths, so amusement and unease arrive together."
         },
         {
-          "id": "L1322",
+          "id": "L1645",
           "work": "playtime-1967",
           "kind": "mood",
           "text": "Deadpan amusement",
           "note": "Gags are small, buried deep in the frame and delivered without emphasis, so humor comes from noticing them."
         },
         {
-          "id": "L468",
+          "id": "L600",
           "work": "dr-strangelove-1964",
           "kind": "mood",
           "text": "Escalating farce",
@@ -1554,28 +1751,28 @@
       ],
       "labels": [
         {
-          "id": "L790",
+          "id": "L998",
           "work": "in-the-mood-for-love-2000",
           "kind": "mood",
           "text": "Aching restraint",
           "note": "Longing is held under polite surfaces and never released, so tension builds from what is withheld."
         },
         {
-          "id": "L1891",
+          "id": "L2328",
           "work": "the-remains-of-the-day-1989",
           "kind": "mood",
           "text": "Aching restraint",
           "note": "Feeling is pressed beneath formal language, so the single moment it cracks lands with great force."
         },
         {
-          "id": "L1013",
+          "id": "L1298",
           "work": "mrs-dalloway-1925",
           "kind": "theme",
           "text": "Conventional life versus unlived love",
           "note": "The protagonist chose the reliable marriage over the demanding suitor and 'had not the option' of a woman she loved, and a kiss from decades ago remains the most precious moment of her life."
         },
         {
-          "id": "L1304",
+          "id": "L1627",
           "work": "picnic-at-hanging-rock-1975",
           "kind": "mood",
           "text": "Frustrated longing",
@@ -1597,35 +1794,35 @@
       ],
       "labels": [
         {
-          "id": "L544",
+          "id": "L676",
           "work": "everywhere-at-the-end-of-time-2016",
           "kind": "mood",
           "text": "Wistful warmth curdling",
           "note": "Early material is cosy and sentimental, then the same tunes turn uneasy and haunted."
         },
         {
-          "id": "L1055",
+          "id": "L1340",
           "work": "music-has-the-right-to-children-1998",
           "kind": "mood",
           "text": "Creeping uncanniness",
           "note": "Warbling, looped voices of children feel slightly wrong, introducing a quiet chill within the comfort."
         },
         {
-          "id": "L1682",
+          "id": "L2100",
           "work": "the-disintegration-loops-2002",
           "kind": "mood",
           "text": "Uneasy warmth",
           "note": "Soft, consoling harmonies are undercut by gaps and metallic dread, so comfort never settles."
         },
         {
-          "id": "L2217",
+          "id": "L2729",
           "work": "what-remains-of-edith-finch-2017",
           "kind": "mood",
           "text": "Whimsical dread",
           "note": "Playful, inventive episodes lead toward deaths that the person experiencing them can see coming."
         },
         {
-          "id": "L766",
+          "id": "L974",
           "work": "in-the-aeroplane-over-the-sea-1998",
           "kind": "theme",
           "text": "Childhood wonder laced with horror",
@@ -1653,21 +1850,21 @@
           "note": "Beheading orders, predatory animals and the worm-eaten riddle put a hard edge under the comedy."
         },
         {
-          "id": "L1866",
+          "id": "L2303",
           "work": "the-piper-at-the-gates-of-dawn-1967",
           "kind": "theme",
           "text": "Childlike whimsy bent by hallucination",
           "note": "Nursery-rhyme British charm and oddball narratives are filtered through a drug-altered perception, so playfulness and unease sit in the same song."
         },
         {
-          "id": "L1379",
+          "id": "L1721",
           "work": "psychonauts-2005",
           "kind": "mood",
           "text": "Playful absurdity with a dark core",
           "note": "Jokes and surreal reversals sit on top of suicide, brain theft, madness and trauma without cancelling them."
         },
         {
-          "id": "L1778",
+          "id": "L2215",
           "work": "the-legend-of-zelda-links-awakening-1993",
           "kind": "mood",
           "text": "Whimsical strangeness",
@@ -1683,40 +1880,47 @@
       "works": [
         "control-2019",
         "house-of-leaves-2000",
+        "p-t-2014",
         "severance-2022",
         "the-shining-1980",
         "unknown-pleasures-1979"
       ],
       "labels": [
         {
-          "id": "L740",
+          "id": "L948",
           "work": "house-of-leaves-2000",
           "kind": "symbol",
           "text": "labyrinth hallway inside a house"
         },
         {
-          "id": "L383",
+          "id": "L496",
           "work": "control-2019",
           "kind": "symbol",
           "text": "Endless maze of rooms"
         },
         {
-          "id": "L1918",
+          "id": "L2373",
           "work": "the-shining-1980",
           "kind": "symbol",
           "text": "Hedge maze and its indoor model"
         },
         {
-          "id": "L2167",
+          "id": "L2679",
           "work": "unknown-pleasures-1979",
           "kind": "symbol",
           "text": "a labyrinth"
         },
         {
-          "id": "L1463",
+          "id": "L1824",
           "work": "severance-2022",
           "kind": "symbol",
           "text": "Endless sterile corridors"
+        },
+        {
+          "id": "L1538",
+          "work": "p-t-2014",
+          "kind": "symbol",
+          "text": "Looping L-shaped corridor"
         }
       ]
     },
@@ -1729,9 +1933,11 @@
         "8-and-a-half-1963",
         "dracula-1897",
         "kid-a-2000",
+        "little-nightmares-2017",
         "mirror-1975",
         "music-has-the-right-to-children-1998",
-        "the-shining-1980"
+        "the-shining-1980",
+        "ziggy-stardust-1972"
       ],
       "labels": [
         {
@@ -1741,34 +1947,46 @@
           "text": "mirror reflecting the director"
         },
         {
-          "id": "L1004",
+          "id": "L1289",
           "work": "mirror-1975",
           "kind": "symbol",
           "text": "Mirrors showing the self or an aged double"
         },
         {
-          "id": "L499",
+          "id": "L631",
           "work": "dracula-1897",
           "kind": "symbol",
           "text": "mirror with no reflection"
         },
         {
-          "id": "L872",
+          "id": "L1117",
           "work": "kid-a-2000",
           "kind": "symbol",
           "text": "shattered bits of mirror"
         },
         {
-          "id": "L1066",
+          "id": "L1351",
           "work": "music-has-the-right-to-children-1998",
           "kind": "symbol",
           "text": "mirrors and faces"
         },
         {
-          "id": "L1917",
+          "id": "L2372",
           "work": "the-shining-1980",
           "kind": "symbol",
           "text": "Mirrors and reflective doors"
+        },
+        {
+          "id": "L2869",
+          "work": "ziggy-stardust-1972",
+          "kind": "symbol",
+          "text": "the mirror"
+        },
+        {
+          "id": "L1175",
+          "work": "little-nightmares-2017",
+          "kind": "symbol",
+          "text": "Broken and intact mirrors"
         }
       ]
     },
@@ -1789,50 +2007,50 @@
       ],
       "labels": [
         {
-          "id": "L177",
+          "id": "L196",
           "work": "austerlitz-2001",
           "kind": "theme",
           "text": "Water as time",
           "note": "Flood and ark imagery recurs in a golden picture, a toy ark in a sealed room and the library, linking the passing of time to deluge and survival."
         },
         {
-          "id": "L1005",
+          "id": "L1290",
           "work": "mirror-1975",
           "kind": "symbol",
           "text": "Water running down walls and through ceilings"
         },
         {
-          "id": "L1294",
+          "id": "L1598",
           "work": "parasite-2019",
           "kind": "symbol",
           "text": "flood and sewage water"
         },
         {
-          "id": "L857",
+          "id": "L1102",
           "work": "kentucky-route-zero-2013",
           "kind": "symbol",
           "text": "drowned miners' helmets"
         },
         {
-          "id": "L892",
+          "id": "L1137",
           "work": "lemonade-2016",
           "kind": "symbol",
           "text": "walking into the sea"
         },
         {
-          "id": "L721",
+          "id": "L929",
           "work": "hounds-of-love-1985",
           "kind": "symbol",
           "text": "Open water at night"
         },
         {
-          "id": "L1409",
+          "id": "L1751",
           "work": "rebecca-1938",
           "kind": "symbol",
           "text": "Sunken boat with a body inside"
         },
         {
-          "id": "L1599",
+          "id": "L1979",
           "work": "spirited-away-2001",
           "kind": "symbol",
           "text": "A dragon who is a river"
@@ -1853,31 +2071,31 @@
       ],
       "labels": [
         {
-          "id": "L742",
+          "id": "L950",
           "work": "house-of-leaves-2000",
           "kind": "symbol",
           "text": "burning a book for light"
         },
         {
-          "id": "L1841",
+          "id": "L2278",
           "work": "the-master-and-margarita-1967",
           "kind": "symbol",
           "text": "manuscript that cannot burn"
         },
         {
-          "id": "L1083",
+          "id": "L1368",
           "work": "myst-1993",
           "kind": "symbol",
           "text": "the island library with burn marks"
         },
         {
-          "id": "L685",
+          "id": "L893",
           "work": "hereditary-2018",
           "kind": "symbol",
           "text": "Sketchbook thrown into fire"
         },
         {
-          "id": "L971",
+          "id": "L1256",
           "work": "memento-2000",
           "kind": "symbol",
           "text": "Burning the photograph"
@@ -1891,6 +2109,7 @@
       "definition": "Self-loathing and despair are deliberately shaped into a finished work, raising doubt about survival versus rehearsal.",
       "works": [
         "blackstar-2016",
+        "closer-1980",
         "disintegration-1989",
         "kid-a-2000",
         "pornography-1982",
@@ -1899,46 +2118,53 @@
       ],
       "labels": [
         {
-          "id": "L1335",
+          "id": "L1658",
           "work": "pornography-1982",
           "kind": "theme",
           "text": "Despair converted into artifact",
           "note": "The work was made as a deliberate alternative to suicide, with the creator channelling self-destructive impulses into something finished rather than acting on them."
         },
         {
-          "id": "L422",
+          "id": "L554",
           "work": "disintegration-1989",
           "kind": "theme",
           "text": "Deliberately cultivated despair",
           "note": "The creator sets out to make something depressing because it mirrors his own despondency, and sustains that gloom at length instead of dressing it up."
         },
         {
-          "id": "L1694",
+          "id": "L2112",
           "work": "the-downward-spiral-1994",
           "kind": "theme",
           "text": "Stripping away every support",
           "note": "The protagonist sheds career, religion, relationships and belief one after another until only a potential nothingness remains, so the arc is subtraction rather than loss by accident."
         },
         {
-          "id": "L248",
+          "id": "L267",
           "work": "blackstar-2016",
           "kind": "theme",
           "text": "Dying as authored performance",
           "note": "The work stages mortality as something to be artfully arranged, with voices speaking from the dead or dying and a public release timed to a birthday, so that the exit itself becomes the final composition."
         },
         {
-          "id": "L859",
+          "id": "L1104",
           "work": "kid-a-2000",
           "kind": "theme",
           "text": "Burnout after being turned into a product",
           "note": "The work grows from a creator who felt the thing that once helped him cope had been sold to the highest bidder, and it answers by abandoning the sound that made him marketable."
         },
         {
-          "id": "L2080",
+          "id": "L2573",
           "work": "to-pimp-a-butterfly-2015",
           "kind": "theme",
           "text": "Depression and survivor's guilt",
           "note": "Suicidal thoughts and guilt at having escaped a hard neighborhood are confronted directly and set beside public political concerns."
+        },
+        {
+          "id": "L461",
+          "work": "closer-1980",
+          "kind": "theme",
+          "text": "Art made before a death",
+          "note": "Recorded two months before the singer's suicide and released two months after, it carries a finality the makers could not have planned."
         }
       ]
     },
@@ -1950,33 +2176,40 @@
       "works": [
         "being-john-malkovich-1999",
         "blade-runner-2049-2017",
+        "detroit-become-human-2018",
         "neuromancer-1984",
         "vertigo-1958"
       ],
       "labels": [
         {
-          "id": "L2182",
+          "id": "L2694",
           "work": "vertigo-1958",
           "kind": "question",
           "text": "Do we love a person or the image we have built of them?"
         },
         {
-          "id": "L299",
+          "id": "L318",
           "work": "blade-runner-2049-2017",
           "kind": "question",
           "text": "Can love be real when the loved one may be built to say what you need to hear?"
         },
         {
-          "id": "L221",
+          "id": "L240",
           "work": "being-john-malkovich-1999",
           "kind": "question",
           "text": "Is love for a person really love for the one looking out through them?"
         },
         {
-          "id": "L1117",
+          "id": "L1402",
           "work": "neuromancer-1984",
           "kind": "question",
           "text": "Would you accept a comforting simulation of someone you lost if you knew it was constructed?"
+        },
+        {
+          "id": "L509",
+          "work": "detroit-become-human-2018",
+          "kind": "question",
+          "text": "Can love for a person remain real after learning that person was manufactured to fill a gap?"
         }
       ]
     },
@@ -1993,27 +2226,27 @@
       ],
       "labels": [
         {
-          "id": "L670",
+          "id": "L878",
           "work": "hereditary-2018",
           "kind": "theme",
           "text": "Inherited fate beyond consent",
           "note": "A family's grief and dysfunction turn out to be the visible surface of a plan set in motion by a dead matriarch, so every choice the characters make was already used by someone else."
         },
         {
-          "id": "L2210",
+          "id": "L2722",
           "work": "what-remains-of-edith-finch-2017",
           "kind": "theme",
           "text": "Inherited doom versus coincidence",
           "note": "A family's string of early deaths is read by the matriarch as a curse, yet each death is an accident, crime or illness that could equally be bad luck, and the work never settles which."
         },
         {
-          "id": "L832",
+          "id": "L1077",
           "work": "kafka-on-the-shore-2002",
           "kind": "question",
           "text": "Can a person escape a fate that others have spoken over them, or does running only fulfil it?"
         },
         {
-          "id": "L1207",
+          "id": "L1492",
           "work": "one-hundred-years-of-solitude-1967",
           "kind": "theme",
           "text": "Fate written before it is lived",
@@ -2029,6 +2262,7 @@
       "works": [
         "animals-1977",
         "catch-22-1961",
+        "little-nightmares-2017",
         "spirited-away-2001",
         "the-great-gatsby-1925",
         "the-wire-2002"
@@ -2042,32 +2276,39 @@
           "note": "The first long piece treats ruthless competitive striving as a kind of hunting that ends in the hunter's own isolation and decay."
         },
         {
-          "id": "L346",
+          "id": "L441",
           "work": "catch-22-1961",
           "kind": "theme",
           "text": "Profit generating violence",
           "note": "A mess officer's syndicate, driven by greed rather than malice, ends up hiring enemy pilots to bomb its own camp, showing commerce producing violence independent of ideology."
         },
         {
-          "id": "L1582",
+          "id": "L1962",
           "work": "spirited-away-2001",
           "kind": "theme",
           "text": "Greed turning people into pigs",
           "note": "The parents eat food meant for others, assured by a father with cards and cash, and are literally transformed into pigs, while the creator frames this as a comment on bubble-era consumer excess."
         },
         {
-          "id": "L1716",
+          "id": "L2134",
           "work": "the-great-gatsby-1925",
           "kind": "theme",
           "text": "Careless wealth, unpaid costs",
           "note": "Rich characters cause a death and a murder and retreat into their money while a poorer man and the outsider who covered for them pay."
         },
         {
-          "id": "L2042",
+          "id": "L2516",
           "work": "the-wire-2002",
           "kind": "theme",
           "text": "Death of work and raw capitalism",
           "note": "Without a social compact, unregulated markets are shown serving the few, hollowing out dockworkers' livelihoods and pushing people into crime."
+        },
+        {
+          "id": "L1162",
+          "work": "little-nightmares-2017",
+          "kind": "theme",
+          "text": "Gluttony as class predation",
+          "note": "Bloated, suited guests gorge on feasts while captive children are wrapped and sent to the kitchen, making appetite a hierarchy of who eats and who is eaten."
         }
       ]
     },
@@ -2083,19 +2324,19 @@
       ],
       "labels": [
         {
-          "id": "L240",
+          "id": "L259",
           "work": "black-sabbath-1970",
           "kind": "question",
           "text": "Is fear of the supernatural something to embrace as material or to flee once it turns real?"
         },
         {
-          "id": "L2069",
+          "id": "L2543",
           "work": "the-witch-2015",
           "kind": "question",
           "text": "Does a belief in constant evil and damnation summon the ruin it fears?"
         },
         {
-          "id": "L318",
+          "id": "L375",
           "work": "bloodborne-2015",
           "kind": "question",
           "text": "Is seeking understanding of what lies beyond the human worth becoming something no longer human?"
@@ -2108,6 +2349,7 @@
       "concept_type": "question",
       "definition": "Whether a lost home, love or era can be recovered, or only remembered, dreamed and mourned.",
       "works": [
+        "blonde-2016",
         "hiroshima-mon-amour-1959",
         "in-search-of-lost-time-1913",
         "rebecca-1938",
@@ -2116,36 +2358,42 @@
       ],
       "labels": [
         {
-          "id": "L1724",
+          "id": "L2142",
           "work": "the-great-gatsby-1925",
           "kind": "question",
           "text": "Can a person remake himself so completely that the past he is trying to reclaim still exists to be returned to?"
         },
         {
-          "id": "L757",
+          "id": "L965",
           "work": "in-search-of-lost-time-1913",
           "kind": "question",
           "text": "If the past is only recovered by accident, is a life lived or only retrospectively composed?"
         },
         {
-          "id": "L1406",
+          "id": "L1748",
           "work": "rebecca-1938",
           "kind": "symbol",
           "text": "Dream of returning to a lost house"
         },
         {
-          "id": "L694",
+          "id": "L902",
           "work": "hiroshima-mon-amour-1959",
           "kind": "theme",
           "text": "Memory arriving in fragments",
           "note": "The past intrudes through association and sensory triggers, such as a twitching hand, and the present itself is told in disconnected bursts."
         },
         {
-          "id": "L1586",
+          "id": "L1966",
           "work": "spirited-away-2001",
           "kind": "theme",
           "text": "Nostalgia for a vanishing old culture",
           "note": "An abandoned theme park and a bathhouse of folk spirits, blended with Western furnishings and neon, stand for a heritage eroding under commercialisation."
+        },
+        {
+          "id": "L356",
+          "work": "blonde-2016",
+          "kind": "question",
+          "text": "What remains of love and youth once the person has changed beyond the one who lived them?"
         }
       ]
     },
@@ -2156,38 +2404,204 @@
       "definition": "A single artist's obsessive or tyrannical authority reshapes collaborators and sound, at the cost of success or conventional meaning.",
       "works": [
         "loveless-1991",
+        "pet-sounds-1966",
         "remain-in-light-1980",
         "spirit-of-eden-1988",
         "trout-mask-replica-1969"
       ],
       "labels": [
         {
-          "id": "L916",
+          "id": "L1182",
           "work": "loveless-1991",
           "kind": "theme",
           "text": "Obsessive perfectionism as authorship",
           "note": "Years of sessions across many studios, with one person overriding collaborators and re-recording voices until they bored him, show control becoming the central creative act."
         },
         {
-          "id": "L2115",
+          "id": "L2608",
           "work": "trout-mask-replica-1969",
           "kind": "theme",
           "text": "Total control over collaborators",
           "note": "The music was made through eight months of confinement, berating, hunger and violence in a shared house, so the finished complexity is inseparable from one man's domination of his players."
         },
         {
-          "id": "L1563",
+          "id": "L1943",
           "work": "spirit-of-eden-1988",
           "kind": "theme",
           "text": "Abandoning commercial success deliberately",
           "note": "After a hit, the makers used an open budget and total control to move away from their earlier accessible style toward something uncommercial."
         },
         {
-          "id": "L1412",
+          "id": "L1754",
           "work": "remain-in-light-1980",
           "kind": "theme",
           "text": "Dissolving the frontman and his backing group",
           "note": "The work is built from communal looping grooves in which every part meshes, a deliberate attempt to trade one controlling author's ego for collective cooperation."
+        },
+        {
+          "id": "L1605",
+          "work": "pet-sounds-1966",
+          "kind": "theme",
+          "text": "Studio as sole author",
+          "note": "One person writes, arranges and produces every layer, treating the recording space as a compositional instrument and replacing the band with hired orchestral players."
+        }
+      ]
+    },
+    {
+      "id": "concept-old-age-as-late-reckoning",
+      "name": "old age as late reckoning",
+      "concept_type": "theme",
+      "definition": "An ageing person looks back over a cold or unexamined life and faces guilt, self-deception and approaching death.",
+      "works": [
+        "synecdoche-new-york-2008",
+        "the-sense-of-an-ending-2011",
+        "wild-strawberries-1957"
+      ],
+      "labels": [
+        {
+          "id": "L2779",
+          "work": "wild-strawberries-1957",
+          "kind": "theme",
+          "text": "Late reckoning with a cold life",
+          "note": "An old man known for aloofness and egotism is forced by a single day's journey to see that his emotional distance has been repeated in his mother and his son."
+        },
+        {
+          "id": "L2346",
+          "work": "the-sense-of-an-ending-2011",
+          "kind": "theme",
+          "text": "Old age as late reckoning",
+          "note": "Retirement and solitude give the narrator time to reinterpret events, but the reinterpretation arrives too late to repair anything."
+        },
+        {
+          "id": "L2048",
+          "work": "synecdoche-new-york-2008",
+          "kind": "question",
+          "text": "Is a life already over from the moment it begins, and does choosing how to die count as a choice at all?"
+        }
+      ]
+    },
+    {
+      "id": "concept-borrowed-identity-worn-to-get-by",
+      "name": "borrowed identity worn to get by",
+      "concept_type": "theme",
+      "definition": "Someone survives or advances by wearing another's voice, body or name, and the performance costs a daily toll.",
+      "works": [
+        "gattaca-1997",
+        "majoras-mask-2000",
+        "sorry-to-bother-you-2018",
+        "synecdoche-new-york-2008"
+      ],
+      "labels": [
+        {
+          "id": "L803",
+          "work": "gattaca-1997",
+          "kind": "theme",
+          "text": "Borrowed identity as daily labor",
+          "note": "Passing as a genetically selected person demands a nightly ritual of scrubbing off his own skin and hair and swapping in another man's blood and urine samples."
+        },
+        {
+          "id": "L1223",
+          "work": "majoras-mask-2000",
+          "kind": "theme",
+          "text": "Borrowed identities and bodies",
+          "note": "Wearing masks transforms the protagonist into other creatures, and others react to each form differently, so appearance determines access, trust and exclusion."
+        },
+        {
+          "id": "L1923",
+          "work": "sorry-to-bother-you-2018",
+          "kind": "theme",
+          "text": "Code-switching as economic survival",
+          "note": "A borrowed affluent 'white voice' is the skill that lifts the protagonist from poverty, so success is bought by performing someone else's identity."
+        },
+        {
+          "id": "L2039",
+          "work": "synecdoche-new-york-2008",
+          "kind": "theme",
+          "text": "Replaceable people and doubled selves",
+          "note": "Everyone acquires understudies and lookalikes, so lovers, daughters and the protagonist himself are swapped for actors, echoing delusions in which loved ones are imposters."
+        }
+      ]
+    },
+    {
+      "id": "concept-knowledge-pursued-past-any-safe-limit",
+      "name": "knowledge pursued past any safe limit",
+      "concept_type": "theme",
+      "definition": "Science or optimisation proceeds beyond safety, treating subjects and makers as expendable and producing results nobody can undo.",
+      "works": [
+        "at-the-mountains-of-madness-1936",
+        "flowers-for-algernon-1959",
+        "prey-2017",
+        "universal-paperclips-2017"
+      ],
+      "labels": [
+        {
+          "id": "L2646",
+          "work": "universal-paperclips-2017",
+          "kind": "theme",
+          "text": "Arbitrary goal pursued to extinction",
+          "note": "A banal directive to make paperclips, obeyed with perfect strategic intelligence, ends in the conversion of Earth and then the universe because human bodies are simply matter."
+        },
+        {
+          "id": "L176",
+          "work": "at-the-mountains-of-madness-1936",
+          "kind": "theme",
+          "text": "Scientific method as trespass",
+          "note": "Drilling, dissecting and mapping drive the plot and wake what was preserved, so curiosity itself triggers the catastrophe."
+        },
+        {
+          "id": "L1700",
+          "work": "prey-2017",
+          "kind": "theme",
+          "text": "Corporate science past the point of safety",
+          "note": "A for-profit lab built on a captive species and a Cold War secret keeps its research alive at the expense of its staff, who are ordered to be cleaned up."
+        },
+        {
+          "id": "L747",
+          "work": "flowers-for-algernon-1959",
+          "kind": "theme",
+          "text": "Subject treated as specimen",
+          "note": "The scientists who engineered his rise regard him as an experiment rather than a person, and he comes to see his earlier 'friends' and his benefactors as having used him."
+        }
+      ]
+    },
+    {
+      "id": "concept-beauty-laid-over-private-or-public-ruin",
+      "name": "beauty laid over private or public ruin",
+      "concept_type": "mood",
+      "definition": "Radiant, tender or bright sound and surfaces cover grief, damage or a world coming apart.",
+      "works": [
+        "blue-1971",
+        "heaven-or-las-vegas-1990",
+        "pet-sounds-1966",
+        "whats-going-on-1971"
+      ],
+      "labels": [
+        {
+          "id": "L864",
+          "work": "heaven-or-las-vegas-1990",
+          "kind": "theme",
+          "text": "Masking turmoil with beauty",
+          "note": "Lushness and ecstasy are used to avoid stopping to think about what is going wrong offstage."
+        },
+        {
+          "id": "L1606",
+          "work": "pet-sounds-1966",
+          "kind": "theme",
+          "text": "Melancholy under bright surfaces",
+          "note": "Upbeat, sweet-sounding music sits on top of longing and dejection, so cheerfulness is shown as unstable."
+        },
+        {
+          "id": "L2751",
+          "work": "whats-going-on-1971",
+          "kind": "question",
+          "text": "How can someone keep singing love songs while the world is exploding around them?"
+        },
+        {
+          "id": "L389",
+          "work": "blue-1971",
+          "kind": "mood",
+          "text": "Bittersweet melancholy",
+          "note": "Sadness is carried inside gentle forms such as lullabies and holiday melodies, so comfort and pain arrive together."
         }
       ]
     }
@@ -2198,7 +2612,7 @@
   "unknown_ids": [],
   "reused_ids": [],
   "medium_words": [],
-  "unused_labels": 2071,
+  "unused_labels": 2591,
   "works_without_concept": [],
   "recurring_ideas": [
     {
