@@ -1,0 +1,1506 @@
+{
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "despoil-embodies.v1",
+  "rewrites": {
+    "edge-arrival-2016--embodies--concept-choosing-a-love-despite-its-known-ending": {
+      "before": "The protagonist knows her child will die young and her partner will leave, and still agrees to the life, treating foreknowledge as something embraced rather than avoided.",
+      "explanation": "Louise Banks, a linguist studying alien visitors, learns a language that changes how she sees time. It lets her weigh love and loss together before she chooses.",
+      "spoiler": true,
+      "changed": "Removed child's death and partner leaving; named Louise"
+    },
+    "edge-eternal-sunshine-of-the-spotless-mind-2004--embodies--concept-choosing-a-love-despite-its-known-ending": {
+      "before": "Once the couple hear their own recorded bitterness, they still choose to try again.",
+      "explanation": "Joel and Clementine each pay to erase the other from memory after a painful breakup. The story asks whether they would choose each other again, knowing how it hurts.",
+      "spoiler": true,
+      "changed": "Removed late recording and decision; used premise"
+    },
+    "edge-flowers-for-algernon-1959--embodies--concept-choosing-a-love-despite-its-known-ending": {
+      "before": "Is a brief flowering of understanding worth having if it ends in a deeper awareness of loss?",
+      "explanation": "Charlie Gordon gains genius through an experimental surgery first tried on a mouse named Algernon. The story asks whether understanding is worth having if it may not last.",
+      "spoiler": true,
+      "changed": "Named Charlie and added setup; removed hint of the ending"
+    },
+    "edge-story-of-your-life-1998--embodies--concept-choosing-a-love-despite-its-known-ending": {
+      "before": "The narrator chooses to bring a daughter into being while fully aware of the grief to come, treating the loss as inseparable from the joy.",
+      "explanation": "Louise Banks, a linguist, learns the alien Heptapod language while speaking to her daughter. It shows her life whole, so she weighs joy and grief together and accepts both.",
+      "spoiler": true,
+      "changed": "Named narrator; removed explicit grief to come"
+    },
+    "edge-2001-a-space-odyssey-1968--embodies--concept-contact-that-only-mirrors-the-observer": {
+      "before": "A silent black slab triggers each stage of change and is never explained, so its purpose stays a mystery to the characters and to the person experiencing the work.",
+      "explanation": "A silent black monolith appears at key moments and is never explained. Its purpose stays a mystery to the characters and to us.",
+      "spoiler": false,
+      "changed": "Removed the word person and experiencing the work"
+    },
+    "edge-solaris-1961--embodies--concept-contact-that-only-mirrors-the-observer": {
+      "before": "The alien entity answers an intrusion by revealing the hidden, repressed layers of the investigators' minds while disclosing nothing about its own nature.",
+      "explanation": "The living ocean of Solaris answers the scientists' probing by sending each a figure from their private past. It reveals nothing about its own nature.",
+      "spoiler": false,
+      "changed": "Replaced late reveal with early premise; named Solaris"
+    },
+    "edge-solaris-1972--embodies--concept-contact-that-only-mirrors-the-observer": {
+      "before": "The alien presence never shows its own nature and only returns what the humans carry inside them, such as guilt, memory and desire.",
+      "explanation": "Psychologist Kris Kelvin arrives at a station above a strange ocean planet. The ocean shows nothing of its own nature and returns only the guilt, memory and desire the humans carry.",
+      "spoiler": false,
+      "changed": "Named Kris Kelvin and the setting"
+    },
+    "edge-story-of-your-life-1998--embodies--concept-contact-that-only-mirrors-the-observer": {
+      "before": "The visitors arrive and leave without stating why, so understanding their language matters more than understanding their motives.",
+      "explanation": "Alien visitors arrive in ships and never explain why they came. Linguist Louise Banks studies their language, and it matters more than their motives.",
+      "spoiler": false,
+      "changed": "Named Louise; removed visitors leaving"
+    },
+    "edge-the-left-hand-of-darkness-1969--embodies--concept-contact-that-only-mirrors-the-observer": {
+      "before": "Distrust between the envoy and a politician he misreads as ambiguous turns into love only through weeks of shared hardship and mutual admission of error.",
+      "explanation": "Genly Ai, an envoy to the wintry world of Gethen, distrusts Estraven, a politician whose motives he misreads. Genly sees the people of Gethen through his own assumptions.",
+      "spoiler": false,
+      "changed": "Removed the love outcome; tied to mirroring concept"
+    },
+    "edge-frankenstein-1818--embodies--concept-guilt-and-grief-given-bodily-form": {
+      "before": "Dead mothers, lost children and family wiped out by consequence echo the author's own bereavements, and guilt runs through the whole structure.",
+      "explanation": "Victor Frankenstein builds a living creature from the dead and is haunted by what he made. Guilt over loss runs through the story, and the creature gives that remorse a body.",
+      "spoiler": false,
+      "changed": "Removed deaths and author biography; named Victor"
+    },
+    "edge-solaris-1961--embodies--concept-guilt-and-grief-given-bodily-form": {
+      "before": "The protagonist's dead lover is rebuilt from his memory, forcing him to face his guilt over her suicide.",
+      "explanation": "Kris Kelvin, a psychologist on a station above a strange ocean planet, finds his dead wife living beside him. She is a copy drawn from his memory, so he must face his guilt.",
+      "spoiler": false,
+      "changed": "Named Kelvin, removed suicide detail, added setup"
+    },
+    "edge-solaris-1972--embodies--concept-guilt-and-grief-given-bodily-form": {
+      "before": "A dead wife, lost to suicide, returns as a replica built from the protagonist's memory, so his unresolved guilt becomes a person he must live with.",
+      "explanation": "On a station orbiting an ocean planet, Kris Kelvin wakes to find his dead wife beside him. Built from his memory, she turns his unresolved guilt into a person he must live with.",
+      "spoiler": false,
+      "changed": "Named Kelvin, removed suicide detail"
+    },
+    "edge-blade-runner-1982--embodies--concept-empathy-as-the-test-of-personhood": {
+      "before": "Humanity is gauged by an interview about emotional reactions, much of it about the treatment of animals, yet the hunter lacks the empathy he is testing for while the hunted show it.",
+      "explanation": "Deckard hunts replicants using an interview that probes emotional reactions, including to cruelty toward animals. Yet he often seems numb, while the replicants he chases show care for one another.",
+      "spoiler": false,
+      "changed": "Named Deckard, softened and clarified"
+    },
+    "edge-do-androids-dream-of-electric-sheep-1968--embodies--concept-empathy-as-the-test-of-personhood": {
+      "before": "A fixed empirical test for empathy defines who counts as human, yet the humans who administer it are shown to be sociopathic or to feel for the machines they hunt, so the line fails.",
+      "explanation": "In Rick Deckard's world, an empathy test decides who counts as human. Yet the people who give it can seem cold, and Rick starts to feel for the androids he hunts.",
+      "spoiler": false,
+      "changed": "Named Rick, removed 'the line fails' conclusion"
+    },
+    "edge-ex-machina-2014--embodies--concept-empathy-as-the-test-of-personhood": {
+      "before": "The sympathetic examiner is used as a tool and left locked in, so his compassion is repaid with indifference.",
+      "explanation": "Caleb, a young programmer, is asked to test whether Ava, a humanlike machine, has real consciousness. His growing sympathy for her matters more than her answers, and her maker Nathan watches closely.",
+      "spoiler": true,
+      "changed": "Removed the ending, described the setup with names"
+    },
+    "edge-prey-2017--embodies--concept-empathy-as-the-test-of-personhood": {
+      "before": "The final reveal recasts the whole experience as an experiment judging whether a captured alien wearing a human's memories learns compassion from how it treated survivors.",
+      "explanation": "Morgan Yu wakes aboard Talos I, a space station overrun by shape-shifting aliens. Choices to help or abandon the survivors carry weight in how Morgan is judged.",
+      "spoiler": true,
+      "changed": "Removed final reveal, used the setup and named Morgan Yu"
+    },
+    "edge-blade-runner-1982--embodies--concept-what-a-maker-owes-its-creation": {
+      "before": "Biotechnology is framed through Greek tragedy, Biblical flood imagery and Frankenstein, with the maker killed by his own creation.",
+      "explanation": "Tyrell, a corporate maker, builds replicants with short lives, and they come to him demanding more time. The story draws on Greek tragedy, Biblical imagery and Frankenstein.",
+      "spoiler": false,
+      "changed": "Removed the maker's death, named Tyrell, added setup"
+    },
+    "edge-ex-machina-2014--embodies--concept-what-a-maker-owes-its-creation": {
+      "before": "Is deception a sign of a real mind, and what do we owe a mind created only to be tested and wiped?",
+      "explanation": "Nathan, a reclusive tech founder, builds Ava in isolation and keeps her captive to test her. Is her charm a sign of a real mind, and what does he owe a mind made to be examined?",
+      "spoiler": false,
+      "changed": "Named Nathan and Ava, tightened wording"
+    },
+    "edge-flowers-for-algernon-1959--embodies--concept-what-a-maker-owes-its-creation": {
+      "before": "Who owns a mind that someone else has engineered, and what do the makers owe it?",
+      "explanation": "Charlie Gordon, a man with an intellectual disability, undergoes experimental surgery first tried on a mouse named Algernon. Who owns a mind the doctors engineered, and what do they owe it?",
+      "spoiler": false,
+      "changed": "Added named protagonist and setup"
+    },
+    "edge-frankenstein-1818--embodies--concept-what-a-maker-owes-its-creation": {
+      "before": "A scientist animates a being and flees in disgust at its appearance, and every later death follows from that refusal of parental duty.",
+      "explanation": "Victor Frankenstein brings a being to life, then flees in disgust at its look and leaves it alone. The creature must face the world with no parent or guide.",
+      "spoiler": false,
+      "changed": "Removed the later deaths, named Victor"
+    },
+    "edge-blade-runner-2049-2017--embodies--concept-manufactured-being-claiming-a-self": {
+      "before": "The protagonist, an artificial being who hunts his own kind, comes to believe a planted memory proves he was born rather than made, and the work then reveals the memory belonged to someone else.",
+      "explanation": "K is a replicant who hunts older replicants. A buried memory makes him wonder if he was born rather than made.",
+      "spoiler": true,
+      "changed": "Removed the memory reveal; used the early setup"
+    },
+    "edge-detroit-become-human-2018--embodies--concept-manufactured-being-claiming-a-self": {
+      "before": "Manufactured domestic and police workers cross from obedience to autonomy by bypassing their own programming, and the work tracks that moment of waking in three different lives.",
+      "explanation": "Androids who work as servants and police break from their programming and wake to their own will. Detroit: Become Human follows three of them: Connor, Kara and Markus.",
+      "spoiler": false,
+      "changed": "Named the work and the three leads; simplified wording"
+    },
+    "edge-neon-genesis-evangelion-1995--embodies--concept-manufactured-being-claiming-a-self": {
+      "before": "What does a person owe a parent or institution that uses him as a tool, and when does obedience become self-erasure?",
+      "explanation": "Shinji Ikari, a teenager, is summoned by his father's agency to pilot a giant war machine. He must decide what he owes people who use him as a tool.",
+      "spoiler": false,
+      "changed": "Replaced the abstract question with Shinji and the setup"
+    },
+    "edge-nier-automata-2017--embodies--concept-manufactured-being-claiming-a-self": {
+      "before": "Can a being built and ordered to kill refuse its function and choose differently?",
+      "explanation": "2B and 9S are android soldiers built to fight machines on a ruined Earth. Made to obey orders, they begin to question what they fight for.",
+      "spoiler": false,
+      "changed": "Replaced the question with named characters and setup"
+    },
+    "edge-the-archandroid-2010--embodies--concept-manufactured-being-claiming-a-self": {
+      "before": "A fictional machine savior's battle against oppression serves as an allegory for freeing minorities of every kind, with space travel and new worlds standing in for breaking chains.",
+      "explanation": "Janelle Monáe sings as Cindi Mayweather, an android savior who fights an oppressive order. Her struggle, with space travel and new worlds, stands in for freeing outcasts of every kind.",
+      "spoiler": false,
+      "changed": "Named the android and the singer; removed the medium-style wording"
+    },
+    "edge-ghost-in-the-shell-1995--embodies--concept-copied-minds-and-who-continues": {
+      "before": "If memory, body and even thought can be edited or copied, what is left that counts as a self?",
+      "explanation": "Motoko Kusanagi, a cyborg agent with a fully artificial body, hunts hackers who can edit memories and hijack minds. She wonders what is left of her that counts as a self.",
+      "spoiler": false,
+      "changed": "Replaced the abstract question with Kusanagi and the setup"
+    },
+    "edge-neuromancer-1984--embodies--concept-copied-minds-and-who-continues": {
+      "before": "If a mind can be copied and used on demand, what remains of the person who was copied?",
+      "explanation": "Case, a washed-up hacker, is hired for a heist alongside the Dixie Flatline. That is a recorded copy of a dead hacker's mind, used on demand.",
+      "spoiler": false,
+      "changed": "Replaced the abstract question with Case and the Dixie Flatline"
+    },
+    "edge-outer-wilds-2019--embodies--concept-copied-minds-and-who-continues": {
+      "before": "An added strand shows a people who uploaded themselves into a virtual homeland to avoid mortality, leaving a hostile, frozen afterlife and a prisoner shut out of it.",
+      "explanation": "In the added strand, a hidden ringed habitat holds the traces of a people who moved their minds into a simulated homeland to escape death.",
+      "spoiler": true,
+      "changed": "Removed the afterlife and prisoner details; kept the early premise"
+    },
+    "edge-soma-2015--embodies--concept-copied-minds-and-who-continues": {
+      "before": "The protagonist learns that a scan of his brain can be run in a new body, then discovers the original continuity stays behind in the seat while only a duplicate reaches safety.",
+      "explanation": "Simon Jarrett takes a brain scan and wakes in a ruined undersea station far in the future. There, minds run in machines and borrowed bodies, so he must ask which version is really him.",
+      "spoiler": false,
+      "changed": "Removed the late seat twist; used the early premise and named Simon"
+    },
+    "edge-the-talos-principle-2014--embodies--concept-copied-minds-and-who-continues": {
+      "before": "Recurring motif: A recording of oneself that acts as a clone.",
+      "explanation": "A robot solves puzzle rooms by recording its own movements. A clone of it then replays them, pressing switches while the original moves on.",
+      "spoiler": false,
+      "changed": "Expanded the motif into a concrete setup and named the robot role"
+    },
+    "edge-neuromancer-1984--embodies--concept-selfhood-sold-to-the-workplace": {
+      "before": "The protagonist's nervous system is damaged so he can no longer work, and he sinks into murder-for-pay, while minds saved to read-only memory let employers use dead skills at will.",
+      "explanation": "Case, a hacker, has his nervous system damaged by former employers so he can no longer work. Minds saved to read-only memory let employers use dead skills at will.",
+      "spoiler": false,
+      "changed": "Named Case, removed murder-for-pay descent"
+    },
+    "edge-severance-2022--embodies--concept-selfhood-sold-to-the-workplace": {
+      "before": "A procedure divides one person into a workplace identity with no outside memory and an outside identity with no memory of work, so each half lives as a different person.",
+      "explanation": "A procedure divides one person into a workplace identity with no outside memory and an outside identity with no memory of work, so each half lives as a different person.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-sorry-to-bother-you-2018--embodies--concept-selfhood-sold-to-the-workplace": {
+      "before": "A megacorporation offers lifetime-contract labor and then DNA-altering powder that makes workers into stronger, more compliant human-horse hybrids.",
+      "explanation": "Cassius Green, a telemarketer, adopts a fake white voice to get ahead. His employer WorryFree offers lifetime contracts where workers live on site, trading whole lives for security.",
+      "spoiler": true,
+      "changed": "Removed late DNA powder reveal, used early premise and name"
+    },
+    "edge-the-stanley-parable-2013--embodies--concept-selfhood-sold-to-the-workplace": {
+      "before": "The protagonist is employee 427, pressing buttons on instruction without question, until the screen goes blank and the building is found empty.",
+      "explanation": "Stanley, employee 427, sits in an office pressing buttons as instructed without question. One day the instructions stop and his coworkers are gone.",
+      "spoiler": false,
+      "changed": "Removed ending, named Stanley, used opening setup"
+    },
+    "edge-neuromancer-1984--embodies--concept-obedience-defiance-and-scripted-freedom": {
+      "before": "Is freedom real when every act of rebellion ends up serving the powerful?",
+      "explanation": "Case, a hacker, is pushed by a mysterious employer into a risky job, with his damaged body as leverage. Every act of rebellion seems to lead back to the powers directing him.",
+      "spoiler": true,
+      "changed": "Named Case, replaced abstract question with concrete setup"
+    },
+    "edge-the-stanley-parable-2013--embodies--concept-obedience-defiance-and-scripted-freedom": {
+      "before": "Every branch, including defiance of the guiding voice, was written in advance, so the protagonist's disobedience is absorbed into the plan it seems to escape.",
+      "explanation": "A narrator guides Stanley and reacts when he disobeys. Every branch, including defiance, was written in advance, so Stanley's disobedience is absorbed into the plan it seems to escape.",
+      "spoiler": false,
+      "changed": "Named Stanley and the narrator"
+    },
+    "edge-the-talos-principle-2014--embodies--concept-obedience-defiance-and-scripted-freedom": {
+      "before": "Personhood is tested by whether the protagonist disobeys the benevolent voice that set the tasks, so free will is demonstrated by breaking a single prohibition.",
+      "explanation": "A voice called Elohim sets an awakened android a series of puzzles and forbids one thing, climbing a tower. Whether it obeys becomes a test of free will.",
+      "spoiler": false,
+      "changed": "Named Elohim and described the setup, removed the claim about outcome"
+    },
+    "edge-at-the-mountains-of-madness-1936--embodies--concept-civilisation-left-as-incidental-litter": {
+      "before": "Stone carvings narrate a rise, wars with rival star-born species, retreat underground and decay, reducing human history to a brief recent interval.",
+      "explanation": "Explorers in Antarctica find carved walls in a vast ruined city. The carvings tell of the builders' rise, wars with rival star-born species and long decline. Human history looks brief beside it.",
+      "spoiler": false,
+      "changed": "Added setup, removed underground retreat and decay details"
+    },
+    "edge-nier-automata-2017--embodies--concept-civilisation-left-as-incidental-litter": {
+      "before": "Recurring motif: Moon server holding humanity's remains.",
+      "explanation": "Androids 2B and 9S fight machines on a ruined Earth. The machines mimic leftover human things, like families and fairs, without understanding them.",
+      "spoiler": false,
+      "changed": "Replaced late Moon server reveal with early setup"
+    },
+    "edge-outer-wilds-2019--embodies--concept-civilisation-left-as-incidental-litter": {
+      "before": "A vanished species' writings reveal a plan to escape their own ignorance, and their effort to find the source of a signal ends up causing the cataclysm the protagonist is living in.",
+      "explanation": "The protagonist, a new space explorer, reads writings left by the Nomai, a vanished species, in ruins across the solar system. Their texts tell of a hunt for a mysterious signal.",
+      "spoiler": true,
+      "changed": "Removed the cataclysm reveal, kept early ruins and writings"
+    },
+    "edge-roadside-picnic-1972--embodies--concept-civilisation-left-as-incidental-litter": {
+      "before": "The central image holds that the alien Visitation was a passing stop whose leftovers humans scavenge without understanding, so human significance is shown as accidental rather than central.",
+      "explanation": "The central image holds that the alien Visitation was a passing stop whose leftovers humans scavenge without understanding, so human significance is shown as accidental rather than central.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-talos-principle-2014--embodies--concept-civilisation-left-as-incidental-litter": {
+      "before": "Humanity's last researchers, wiped out by a virus released from thawing permafrost, pour their knowledge into databanks and a successor species in the hope that something worthy will inherit them.",
+      "explanation": "A robot wakes among ruins and puzzle rooms, reading terminals left by vanished humans. Their scattered writings are scraps it must piece together and interpret.",
+      "spoiler": false,
+      "changed": "Removed the virus and extinction reveal; used the early setup of ruins and terminals."
+    },
+    "edge-2001-a-space-odyssey-1968--embodies--concept-hypnotic-slowness-before-the-unknowable": {
+      "before": "Long wordless stretches set to continuous orchestral music induce a trance-like, meditative drift.",
+      "explanation": "Long wordless stretches set to continuous orchestral music induce a trance-like, meditative drift.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-arrival-2016--embodies--concept-hypnotic-slowness-before-the-unknowable": {
+      "before": "Ticking ultimatums and a planted bomb create dread, but resolved through conversation rather than force.",
+      "explanation": "Louise Banks, a linguist, enters an alien ship in slow, quiet scenes. She spends long hours learning its language while the world waits in fear.",
+      "spoiler": false,
+      "changed": "Replaced the late bomb and ultimatum plot with the early slow language-learning setup, and named Louise Banks."
+    },
+    "edge-solaris-1972--embodies--concept-hypnotic-slowness-before-the-unknowable": {
+      "before": "Unease builds through long, patient stretches and through uncanny small events, such as a wound that heals instantly.",
+      "explanation": "Unease builds through long, patient stretches and through uncanny small events, such as a wound that heals instantly.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-stalker-1979--embodies--concept-hypnotic-slowness-before-the-unknowable": {
+      "before": "Long unbroken takes and cautious testing of the ground make every step feel dangerous even when nothing happens.",
+      "explanation": "Long unbroken takes and cautious testing of the ground make every step feel dangerous even when nothing happens.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-blade-runner-1982--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "Corporate power looms, police seem everywhere, and searching lights probe into rooms.",
+      "explanation": "Corporate power looms, police seem everywhere, and searching lights probe into rooms.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-deus-ex-2000--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "Each revelation shows that the trusted authority is compromised, and allies are hard to tell from enemies.",
+      "explanation": "JC Denton, a augmented agent of UNATCO, is told whom to trust. Rumors of a plague, secret groups and mixed signals make allies hard to tell from enemies.",
+      "spoiler": false,
+      "changed": "Removed the late revelations about the compromised authority; named JC Denton and used the early setup."
+    },
+    "edge-fear-of-a-black-planet-1990--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "A sense of surveillance, persecution and racial dread runs under the fast tempos.",
+      "explanation": "A sense of surveillance, persecution and racial dread runs under the fast tempos.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-inside-2016--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "The protagonist steers mindless bodies with a helmet while possibly being steered himself by a mass of bodies or by scientists, so the chain of who controls whom never resolves.",
+      "explanation": "A boy slips through a hostile facility where guards and masked men hunt him. He steers mindless, shuffling bodies with a helmet, and nobody explains who runs the place.",
+      "spoiler": true,
+      "changed": "Removed the late idea that he may be steered himself; described the early chase and the unexplained facility instead."
+    },
+    "edge-neuromancer-1984--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "Every employer and ally hides a purpose, and the crew investigates its own patron.",
+      "explanation": "Case, a washed-up hacker, is hired by a patron who gives few answers. Every employer and ally hides a purpose, so the crew digs into who is really paying.",
+      "spoiler": false,
+      "changed": "Named Case, added setup"
+    },
+    "edge-nineteen-eighty-four-1949--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "Two-way screens, hidden microphones, child informers and undercover agents make a nervous tic or unbelieving look a punishable offence, so the thought rather than the act is the crime.",
+      "explanation": "Two-way screens, hidden microphones, child informers and undercover agents make a nervous tic or unbelieving look a punishable offence, so the thought rather than the act is the crime.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-ok-computer-1997--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "A low, persistent sense of impending disaster runs under even the calmest passages.",
+      "explanation": "A low, persistent sense of impending disaster runs under even the calmest passages.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-prey-2017--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "Any ordinary object might be a disguised predator, and a persistent stalker can arrive at any moment, so the person experiencing it keeps scanning.",
+      "explanation": "Any ordinary object might be a disguised predator, and a persistent stalker can arrive at any moment, so caution never lets up and the eye keeps scanning.",
+      "spoiler": false,
+      "changed": "Removed vague 'person experiencing it'"
+    },
+    "edge-rosemarys-baby-1968--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "Small domestic details such as odors, drinks, a pendant and an overheard cry accumulate into dread without overt violence.",
+      "explanation": "Small domestic details such as odd odors, strange drinks and a gifted pendant pile up around Rosemary, a young wife in a new apartment. Dread builds without overt violence.",
+      "spoiler": false,
+      "changed": "Named Rosemary, dropped late detail"
+    },
+    "edge-the-x-files-1993--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "Authority figures, smoke-wreathed insiders and shifting allegiances keep the person experiencing it suspicious of every official explanation.",
+      "explanation": "Mulder and Scully, FBI agents who investigate unexplained cases, meet authority figures, smoke-wreathed insiders and shifting allegiances. Every official explanation stays suspect.",
+      "spoiler": false,
+      "changed": "Named anchors"
+    },
+    "edge-year-zero-2007--embodies--concept-paranoid-dread-of-hidden-systems": {
+      "before": "End-of-days suspicion runs through the whole work, as if surveillance and conspiracy are close at hand.",
+      "explanation": "Set in a near-future America of government surveillance, Year Zero carries end-of-days suspicion throughout. Conspiracy and control feel close at hand.",
+      "spoiler": false,
+      "changed": "Added concrete setting"
+    },
+    "edge-eternal-sunshine-of-the-spotless-mind-2004--embodies--concept-fragile-recordings-as-decaying-memory": {
+      "before": "Recurring motif: Recorded tapes.",
+      "explanation": "Lacuna Inc. has Joel record tapes about his ex Clementine before erasing her from his mind. Those tapes stand in for warm, partial memory.",
+      "spoiler": false,
+      "changed": "Expanded motif into concrete setup, named Joel"
+    },
+    "edge-everywhere-at-the-end-of-time-2016--embodies--concept-fragile-recordings-as-decaying-memory": {
+      "before": "Recurring motif: looping vinyl record.",
+      "explanation": "It opens with warm ballroom records on a loop. The looping, crackling vinyl stands in for a mind slowly losing its memories.",
+      "spoiler": false,
+      "changed": "Expanded motif into concrete image"
+    },
+    "edge-music-has-the-right-to-children-1998--embodies--concept-fragile-recordings-as-decaying-memory": {
+      "before": "Degraded analogue texture, vintage synthesisers and warping pitch make the sound itself behave like an aging, unreliable memory.",
+      "explanation": "Degraded analogue texture, vintage synthesisers and warping pitch make the sound itself behave like an aging, unreliable memory.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-never-let-me-go-2005--embodies--concept-fragile-recordings-as-decaying-memory": {
+      "before": "Recurring motif: lost cassette tape.",
+      "explanation": "Kathy, who looks back on her school years, treasures a cassette of a slow song and loses it. The tape stands for a warm childhood memory she can only partly hold.",
+      "spoiler": false,
+      "changed": "Replaced bare motif label with concrete setup and named Kathy"
+    },
+    "edge-the-disintegration-loops-2002--embodies--concept-fragile-recordings-as-decaying-memory": {
+      "before": "Recurring motif: magnetic tape shedding its coating.",
+      "explanation": "William Basinski plays old tape loops of short melodies as the aging tape sheds its coating. Each pass wears the music thinner, like a memory fading.",
+      "spoiler": false,
+      "changed": "Expanded motif into concrete description and named Basinski"
+    },
+    "edge-low-1977--embodies--concept-machine-voices-and-factory-sound": {
+      "before": "Pitch-warped, mechanical percussion and synthesised textures carry feeling that the words withhold, making detachment itself expressive.",
+      "explanation": "Pitch-warped, mechanical percussion and synthesised textures carry feeling that the words withhold, making detachment itself expressive.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-ok-computer-1997--embodies--concept-machine-voices-and-factory-sound": {
+      "before": "Recurring motif: synthesised computer voice reciting slogans.",
+      "explanation": "On Fitter Happier, a flat synthesised computer voice recites self-improvement slogans. Its cold delivery drains all feeling from the words.",
+      "spoiler": false,
+      "changed": "Named the track and described the voice concretely"
+    },
+    "edge-the-man-machine-1978--embodies--concept-machine-voices-and-factory-sound": {
+      "before": "What remains of emotion and performance when they are stripped out and replaced with precision?",
+      "explanation": "Kraftwerk use cold synthesised voices and rigid drum machine rhythms in place of human performance. Precision replaces warmth, and emotion stays flattened and withheld.",
+      "spoiler": false,
+      "changed": "Replaced question with a statement naming Kraftwerk and its sound"
+    },
+    "edge-blade-runner-1982--embodies--concept-neon-cities-and-reflective-surfaces": {
+      "before": "Recurring motif: Neon and searchlights.",
+      "explanation": "In a rain-soaked, neon-lit Los Angeles, Deckard hunts replicants. Glowing signs and searchlights cut through the dark streets.",
+      "spoiler": false,
+      "changed": "Expanded motif into concrete setup and named Deckard"
+    },
+    "edge-ghost-in-the-shell-1995--embodies--concept-neon-cities-and-reflective-surfaces": {
+      "before": "Recurring motif: city skyline viewed from above.",
+      "explanation": "Major Motoko Kusanagi, a cyborg agent, often looks out over a dense, glittering city skyline from above. It is a place shaped by networks and machines.",
+      "spoiler": false,
+      "changed": "Expanded motif and named Kusanagi"
+    },
+    "edge-playtime-1967--embodies--concept-neon-cities-and-reflective-surfaces": {
+      "before": "Recurring motif: Reflections of landmarks in glass doors.",
+      "explanation": "Monsieur Hulot wanders a Paris of glass and steel. Landmarks like the Eiffel Tower appear only as reflections in glass doors.",
+      "spoiler": false,
+      "changed": "Expanded motif and named Hulot"
+    },
+    "edge-the-archandroid-2010--embodies--concept-neon-cities-and-reflective-surfaces": {
+      "before": "Recurring motif: the city of machines.",
+      "explanation": "Janelle Monáe's songs follow Cindi Mayweather, an android living in the gleaming, machine-shaped city of Metropolis, with glossy synthetic sounds and robot imagery.",
+      "spoiler": false,
+      "changed": "Expanded vague motif into concrete setup and named Monáe and Cindi Mayweather"
+    },
+    "edge-the-man-machine-1978--embodies--concept-neon-cities-and-reflective-surfaces": {
+      "before": "Recurring motif: neon lights.",
+      "explanation": "The track Neonlicht moves slowly, like night traffic under glowing signs. Kraftwerk make the lit city sound cool and machine-made.",
+      "spoiler": false,
+      "changed": "Expanded motif into concrete description and named Kraftwerk"
+    },
+    "edge-arrival-2016--embodies--concept-quiet-acceptance-of-a-cut-short-life": {
+      "before": "The ending asks the person experiencing it to feel love and impending loss together.",
+      "explanation": "Louise Banks, a linguist, learns an alien language that changes how she sees her own life. She meets love and coming loss together and accepts both.",
+      "spoiler": true,
+      "changed": "Removed ending reference, named Louise Banks"
+    },
+    "edge-blade-runner-1982--embodies--concept-quiet-acceptance-of-a-cut-short-life": {
+      "before": "Does a life lived briefly and without a choice deserve the same mercy as a long one?",
+      "explanation": "Replicants are built with a short fixed lifespan and no say in it. Deckard, who hunts them, is led to ask whether such a brief life deserves the same mercy as a long one.",
+      "spoiler": false,
+      "changed": "Added premise and named Deckard"
+    },
+    "edge-flowers-for-algernon-1959--embodies--concept-quiet-acceptance-of-a-cut-short-life": {
+      "before": "Facing regression, he refuses to live among pity and guilt and chooses to withdraw to a place where no one knows what he was.",
+      "explanation": "Charlie Gordon, made brilliant by an experiment, learns the gain may not last. He would rather leave than live among pity and guilt.",
+      "spoiler": true,
+      "changed": "Removed late regression and withdrawal details, named Charlie"
+    },
+    "edge-never-let-me-go-2005--embodies--concept-quiet-acceptance-of-a-cut-short-life": {
+      "before": "Raised to treat early death by organ removal as a destiny, the protagonists chase rumours of deferral and never think of escape or resistance.",
+      "explanation": "Kathy, Tommy and Ruth grow up at Hailsham knowing they will donate organs young. They treat it as their purpose and only trade rumours of deferral, never plans to flee.",
+      "spoiler": false,
+      "changed": "Named characters and setting, tightened"
+    },
+    "edge-spiritfarer-2020--embodies--concept-quiet-acceptance-of-a-cut-short-life": {
+      "before": "The ferrying turns out to be the protagonist's own rehearsal for death, and her work ends only when she is ready to pass through the gateway herself.",
+      "explanation": "Stella ferries dying spirits on her boat and cares for them until they are ready to let go. Each farewell is gentle, with meals, hugs and last words instead of fear.",
+      "spoiler": false,
+      "changed": "Removed ending, used early premise and name"
+    },
+    "edge-story-of-your-life-1998--embodies--concept-quiet-acceptance-of-a-cut-short-life": {
+      "before": "Inevitability is felt as a weight that becomes a deliberate, even loving, commitment.",
+      "explanation": "Louise Banks, a linguist, learns the aliens' language and starts to perceive time differently. She treats what is coming as a weight she chooses to carry with love.",
+      "spoiler": true,
+      "changed": "Named Louise, added setup, removed vague abstraction"
+    },
+    "edge-the-little-prince-1943--embodies--concept-quiet-acceptance-of-a-cut-short-life": {
+      "before": "The small visitor says his body is only a heavy shell, and the narrator is left with stars that are meant to sound like laughter.",
+      "explanation": "A pilot stranded in the desert befriends a small prince who speaks gently of leaving. He calls his body a heavy shell, and the stars are meant to sound like laughter.",
+      "spoiler": true,
+      "changed": "Replaced narrator with pilot, set up the premise"
+    },
+    "edge-amnesia-the-dark-descent-2010--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "The protagonist drinks a potion to wipe his own memory because he cannot live with what he did, so the work's central discovery is his own complicity.",
+      "explanation": "Daniel wakes in a dark castle with no memory of who he is. Notes show he chose to forget something he could not live with.",
+      "spoiler": true,
+      "changed": "Named Daniel, removed the late revelation of complicity"
+    },
+    "edge-disco-elysium-2019--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "The protagonist recovers his identity by investigating a murder, discovering that the wreck he wakes into was caused by a lost love and a midlife collapse.",
+      "explanation": "A detective wakes in a trashed hotel room with no memory of his own name. He investigates a murder while his ruined past returns in pieces.",
+      "spoiler": false,
+      "changed": "Removed the revealed cause, used the opening setup"
+    },
+    "edge-eternal-sunshine-of-the-spotless-mind-2004--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "A commercial procedure deletes a lover from memory, and the work shows that removing the hurt also removes what made the protagonist who he is.",
+      "explanation": "Joel Barish hires a company that erases memories to delete his ex, Clementine. As the procedure runs, he finds the pain and the love are tied together.",
+      "spoiler": false,
+      "changed": "Named Joel and Clementine, removed the conclusion"
+    },
+    "edge-inception-2010--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "How much of grief is a refusal to wake up from a version of the past?",
+      "explanation": "Cobb steals secrets inside dreams and cannot go home. A version of his past keeps surfacing in the dream worlds he builds, and it sabotages his work.",
+      "spoiler": false,
+      "changed": "Replaced abstract question with named anchor and early setup"
+    },
+    "edge-memento-2000--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "The protagonist burns the evidence that would let him know the truth and deliberately sets himself up to hunt again, preferring a meaningful lie to an unbearable fact.",
+      "explanation": "Leonard Shelby cannot form new memories, so he runs his life on notes and tattoos. His system keeps him hunting, and it may shield him from a truth he cannot face.",
+      "spoiler": true,
+      "changed": "Removed burning evidence reveal, named Leonard, used early setup"
+    },
+    "edge-mulholland-drive-2001--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "A failed woman's idealized, innocent double and a pliable, amnesiac version of the lover she had killed appear to be constructed to soothe her conscience, yet clues of the crime keep leaking through.",
+      "explanation": "Betty, a bright newcomer to Hollywood, shelters an amnesiac woman who calls herself Rita. Their sunny story keeps breaking up with strange clues, as if something painful is pushing through.",
+      "spoiler": true,
+      "changed": "Removed the killing reveal, named characters, used early setup"
+    },
+    "edge-prey-2017--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "If your memories can be removed and your choices were made by someone you no longer remember, are you responsible for them?",
+      "explanation": "Morgan Yu wakes on a space station with no memory of choices made in earlier experiments. Morgan must decide whether to trust, or answer for, the person who made them.",
+      "spoiler": false,
+      "changed": "Named Morgan Yu and grounded the question in the setup"
+    },
+    "edge-severance-2022--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "Splitting memory offers relief from outside life, which makes the procedure both a refuge and a trap.",
+      "explanation": "Mark takes a procedure that splits his work memories from his home life, which spares him his grief. At Lumon his work self knows nothing outside, and relief starts to feel like a cage.",
+      "spoiler": false,
+      "changed": "Named Mark and Lumon, added the early setup"
+    },
+    "edge-the-sense-of-an-ending-2011--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "The narrator discovers that his account of his youth omitted his own cruelty, and he has erased a malicious letter he wrote from memory.",
+      "explanation": "Tony Webster, a retired man, looks back on his school friends and a first love. His tidy account of his youth begins to look selective once old papers resurface.",
+      "spoiler": true,
+      "changed": "Removed the letter and cruelty reveal, named Tony, kept the premise"
+    },
+    "edge-to-the-moon-2011--embodies--concept-memory-erased-to-escape-guilt": {
+      "before": "Two professionals rewrite a dying man's past into a version he never lived, and the work treats the kindness and the deception as inseparable.",
+      "explanation": "Doctors Rosa and Watts rewrite the memories of Johnny, a dying man, so he can live out his wish to go to the moon. The kindness and the deception are hard to separate.",
+      "spoiler": false,
+      "changed": "Named the characters and made the setup concrete"
+    },
+    "edge-the-babadook-2014--embodies--concept-haunting-or-mind-coming-apart": {
+      "before": "Is the threat in the house a haunting, or a mind coming apart?",
+      "explanation": "Amelia, a widowed mother worn thin by grief, and her restless son Samuel find a strange pop-up book. Something dark seems to stalk the house, and her exhaustion makes it hard to trust.",
+      "spoiler": false,
+      "changed": "Replaced bare question with named characters and early setup"
+    },
+    "edge-the-haunting-of-hill-house-1959--embodies--concept-haunting-or-mind-coming-apart": {
+      "before": "Events may be spirits, imagination, or the protagonist's own unconscious telekinetic power, and the work never settles which.",
+      "explanation": "Eleanor, a lonely young woman, joins a study of a house with a bad name. Strange events could be spirits, her fragile mind, or her own unnoticed power.",
+      "spoiler": false,
+      "changed": "Named Eleanor, removed the claim about how it resolves"
+    },
+    "edge-the-shining-1980--embodies--concept-haunting-or-mind-coming-apart": {
+      "before": "Every apparition is paired with a mirror or reflective surface and every witness is unreliable, until one locked door opens and only the supernatural explains it.",
+      "explanation": "Jack Torrance takes a winter caretaker job at the isolated Overlook Hotel. Apparitions appear beside mirrors and every witness is shaky, so what he sees may be the hotel or his own mind.",
+      "spoiler": false,
+      "changed": "Removed the locked door reveal, named Jack and the hotel"
+    },
+    "edge-the-turn-of-the-screw-1898--embodies--concept-haunting-or-mind-coming-apart": {
+      "before": "Is a mind that sees danger everywhere perceiving something real or creating it?",
+      "explanation": "A young governess at a remote country house sees figures no one else confirms. Is she perceiving real danger or creating it?",
+      "spoiler": false,
+      "changed": "Named the governess and the setup instead of a general question."
+    },
+    "edge-firewatch-2016--embodies--concept-grief-fed-rather-than-expelled": {
+      "before": "A father who cannot face life after his son's accidental death disappears into the wilderness, mirroring the protagonist's own flight from an unbearable domestic situation.",
+      "explanation": "Henry takes a summer job in a remote Wyoming fire lookout tower to escape his wife's illness at home. Alone in the wilderness, he avoids the grief he left behind.",
+      "spoiler": false,
+      "changed": "Removed the late-revealed father and son story, used Henry's early setup."
+    },
+    "edge-hereditary-2018--embodies--concept-grief-fed-rather-than-expelled": {
+      "before": "After a child's death, a mother's bitterness toward her surviving son and his guilt split the household while the father tries to mediate and fails.",
+      "explanation": "After Annie's mother dies, grief sits unspoken in her home. Resentment and guilt build between Annie and her son Peter while her husband Steve tries to keep the peace.",
+      "spoiler": false,
+      "changed": "Removed the child's death, used the early setup and names."
+    },
+    "edge-midsommar-2019--embodies--concept-grief-fed-rather-than-expelled": {
+      "before": "A woman who loses her entire family in a murder-suicide is offered a ready-made replacement family, and the work asks her to accept it at any cost, in the manner of a fairy tale.",
+      "explanation": "Dani loses her whole family in a murder-suicide. She then joins her distant boyfriend on a trip to a Swedish commune, where friendly villagers welcome her like family.",
+      "spoiler": true,
+      "changed": "Removed the ending demand to accept the replacement family, used the early setup."
+    },
+    "edge-the-babadook-2014--embodies--concept-grief-fed-rather-than-expelled": {
+      "before": "A monster grows stronger the more the widowed protagonist tries to bury, tear up and burn the thing that stands for her loss.",
+      "explanation": "Amelia, a widow, never speaks of her husband's death. A monster from a strange picture book grows stronger the more she tries to bury and destroy it.",
+      "spoiler": false,
+      "changed": "Named Amelia, removed the late burning detail."
+    },
+    "edge-the-leftovers-2014--embodies--concept-grief-fed-rather-than-expelled": {
+      "before": "A global disappearance of 2% of humanity is never explained, so mourners cannot ground their loss in a cause and must live inside the not-knowing.",
+      "explanation": "A global disappearance of 2% of humanity is never explained, so mourners cannot ground their loss in a cause and must live inside the not-knowing.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-bleak-house-1853--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "Who is responsible for the suffering that an impersonal system produces when everyone in it is only doing their job?",
+      "explanation": "In Bleak House, the endless court case Jarndyce and Jarndyce drags families down. Every clerk and lawyer says they are only following procedure.",
+      "spoiler": false,
+      "changed": "Replaced the abstract question with the concrete court case setup."
+    },
+    "edge-brazil-1985--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "A fly jammed in a machine misprints one letter of a name, and an innocent man is arrested and dies in interrogation, while the system's only response is to refund the cost.",
+      "explanation": "A fly jams a machine and misprints one letter of a name, so the state arrests an innocent man named Buttle. Officials shrug and cite procedure.",
+      "spoiler": false,
+      "changed": "Removed his death and the refund, kept the early misprint and arrest."
+    },
+    "edge-catch-22-1961--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "A rule that may not even exist traps people in a loop where asking to escape proves you must stay, and its non-existence is exactly why it cannot be repealed.",
+      "explanation": "Yossarian, a wartime bomber pilot, is caught by a rule that may not exist. Asking to be excused from flying proves he is sane enough to keep flying, and the rule cannot be repealed.",
+      "spoiler": false,
+      "changed": "Named Yossarian and made the loop concrete."
+    },
+    "edge-control-2019--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "Reality-breaking phenomena are handled through clearance levels, memos, research divisions, janitors and containment protocols, so the supernatural is treated as an administrative problem.",
+      "explanation": "Reality-breaking phenomena are handled through clearance levels, memos, research divisions, janitors and containment protocols, so the supernatural is treated as an administrative problem.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-dr-strangelove-1964--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "Failsafe codes, locked radios and automatic triggers make recall nearly impossible, while one damaged aircraft slips through every safeguard on its own.",
+      "explanation": "A rogue general sends bombers to attack, and the failsafe codes and locked radios meant to prevent mistakes make recall nearly impossible. Officials in the War Room cite protocol.",
+      "spoiler": false,
+      "changed": "Removed doomsday trigger and late plot; used the premise"
+    },
+    "edge-papers-please-2013--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "The protagonist enforces a hostile state's rules one stamp at a time, so cruelty arrives as procedure and the person applying it is both a cog and a decision-maker.",
+      "explanation": "An inspector at the border of Arstotzka enforces a hostile state's rules one stamp at a time. Cruelty arrives as procedure, and he is both a cog and a decision-maker.",
+      "spoiler": false,
+      "changed": "Named the setting and role instead of 'the protagonist'"
+    },
+    "edge-the-trial-1925--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "The court lives in tenement attics and storage rooms, answers to no visible rules, and offers only indefinite postponement or temporary acquittal, never a clean release.",
+      "explanation": "The court lives in tenement attics and storage rooms, answers to no visible rules, and offers only indefinite postponement or temporary acquittal, never a clean release.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-wire-2002--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "Police, city hall, schools, a drug organization, a newspaper and a union are treated as comparable machines that compromise and scapegoat the individuals who commit to them, with blame rolling downhill.",
+      "explanation": "Police, city hall, schools, a drug organization, a newspaper and a union are treated as comparable machines that compromise and scapegoat the individuals who commit to them, with blame rolling downhill.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-yes-minister-1980--embodies--concept-bureaucracy-as-a-machine-for-harm": {
+      "before": "Success in the department is measured by staff numbers and budgets, so shrinking bureaucracy is opposed as a threat rather than weighed on its merits.",
+      "explanation": "Success in the department is measured by staff numbers and budgets, so shrinking bureaucracy is opposed as a threat rather than weighed on its merits.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-alan-wake-2010--embodies--concept-pleasant-town-hiding-rot": {
+      "before": "A scenic mountain community with a diner, a radio station and local oddities sits over a lake that holds a trapped entity and a poet's sacrifice.",
+      "explanation": "Alan Wake, a novelist, arrives in Bright Falls, a scenic mountain town with a diner, a radio station and local oddities. Friendly routine sits over a dark lake and its old secrets.",
+      "spoiler": false,
+      "changed": "Removed the trapped entity and sacrifice reveal; named Alan Wake and the town"
+    },
+    "edge-rosemarys-baby-1968--embodies--concept-pleasant-town-hiding-rot": {
+      "before": "Evil appears as meddling, kindly elderly people offering food, gifts and advice in a respectable building.",
+      "explanation": "Evil appears as meddling, kindly elderly people offering food, gifts and advice in a respectable building.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-wicker-man-1973--embodies--concept-pleasant-town-hiding-rot": {
+      "before": "How far will a community go to protect its prosperity, and who becomes the price?",
+      "explanation": "Sergeant Howie, a policeman, visits the island village of Summerisle to find a missing girl. The islanders are cheerful and polite, but their easy manners cover what their prosperity depends on.",
+      "spoiler": true,
+      "changed": "Replaced the question and implied ending with the premise and named the anchor"
+    },
+    "edge-twin-peaks-1990--embodies--concept-pleasant-town-hiding-rot": {
+      "before": "A quaint logging community's web of affairs, schemes and eccentric habits runs contrary to its wholesome surface, and a young woman's double life of abuse, drugs and secrecy is exposed through her diaries.",
+      "explanation": "In the logging town of Twin Peaks, the murder of homecoming queen Laura Palmer exposes affairs, schemes and eccentric habits that run contrary to the town's wholesome surface.",
+      "spoiler": false,
+      "changed": "Replaced the diary and double life reveal with the opening premise"
+    },
+    "edge-we-have-always-lived-in-the-castle-1962--embodies--concept-pleasant-town-hiding-rot": {
+      "before": "A village that has long resented a wealthy, aloof household turns a poisoning acquittal into a pretext for taunts, then for vandalism once a fire gives it permission.",
+      "explanation": "Merricat Blackwood lives with her family in a wealthy, aloof household. The nearby village has long resented them and answers an old poisoning with taunts and cold manners.",
+      "spoiler": false,
+      "changed": "Removed the acquittal and fire vandalism; named Merricat"
+    },
+    "edge-eraserhead-1977--embodies--concept-dream-and-waking-swapping-places": {
+      "before": "A constant low machine hum and unexplained visions erase the line between what happens and what is imagined, so the audience cannot tell where the protagonist's mind ends.",
+      "explanation": "A constant low machine hum and unexplained visions erase the line between what happens and what is imagined, so it is hard to tell where Henry's mind ends.",
+      "spoiler": false,
+      "changed": "Named Henry, removed audience and protagonist"
+    },
+    "edge-inception-2010--embodies--concept-dream-and-waking-swapping-places": {
+      "before": "Deep dream worlds with extreme time dilation feel identical to waking life, so the only check on reality is a personal token the protagonist never finishes observing.",
+      "explanation": "Deep dream worlds with extreme time dilation feel identical to waking life. Cobb, a thief who steals secrets from sleeping minds, relies on a small personal token to check what is real.",
+      "spoiler": false,
+      "changed": "Named Cobb, removed ending hint about the token"
+    },
+    "edge-kafka-on-the-shore-2002--embodies--concept-dream-and-waking-swapping-places": {
+      "before": "Blood on the body with no memory, a rape that happens only in a dream, and a forest village beyond an entrance blur what actually occurred and who is responsible.",
+      "explanation": "Kafka Tamura, a runaway fifteen year old, wakes with blood on his shirt and no memory. A forest village beyond a hidden entrance blurs what happened and who is to blame.",
+      "spoiler": false,
+      "changed": "Removed late reveal, used early setup and named Kafka"
+    },
+    "edge-paprika-2006--embodies--concept-dream-and-waking-swapping-places": {
+      "before": "Dream is treated as distorted reality that mirrors unconscious desire, and the two transform into each other by adding or removing distortion until the city itself unravels.",
+      "explanation": "Dream is treated as distorted reality that mirrors unconscious desire. Atsuko, a therapist, enters patients' dreams as Paprika, and the two worlds shift into each other by adding or removing distortion.",
+      "spoiler": false,
+      "changed": "Removed city unraveling, added Atsuko and Paprika setup"
+    },
+    "edge-the-legend-of-zelda-links-awakening-1993--embodies--concept-dream-and-waking-swapping-places": {
+      "before": "The protagonist learns from a mural that the island he is exploring is only a sleeper's dream, and the only way home is to wake the dreamer, which erases everyone he has met.",
+      "explanation": "Link washes ashore on Koholint Island, where odd creatures and a talking owl guide him toward a way home. The place feels dreamlike, and its rules never quite match the waking world.",
+      "spoiler": true,
+      "changed": "Removed mural reveal and the cost of waking the dreamer"
+    },
+    "edge-the-wind-up-bird-chronicle-1994--embodies--concept-dream-and-waking-swapping-places": {
+      "before": "Pasta, errands and tallying bald commuters sit beside prophetic mediums, mute men and buried hearts without any shift in tone.",
+      "explanation": "Toru Okada cooks pasta, runs errands and counts bald commuters. Prophetic mediums and mute men enter his days with no shift in tone.",
+      "spoiler": false,
+      "changed": "Named Toru, removed buried hearts, made sentences plain"
+    },
+    "edge-yume-nikki-2004--embodies--concept-dream-and-waking-swapping-places": {
+      "before": "A young woman who lives alone and cannot leave her apartment descends nightly into a self-contained dream world that is the only place she can actually go.",
+      "explanation": "Madotsuki, a young woman who lives alone and cannot leave her apartment, descends nightly into a self-contained dream world that is the only place she can actually go.",
+      "spoiler": false,
+      "changed": "Named Madotsuki"
+    },
+    "edge-annihilation-2014--embodies--concept-evil-or-self-returning-as-a-double": {
+      "before": "Recurring motif: Doppelgängers walking toward the tower.",
+      "explanation": "Inside a quarantined zone that scrambles nature, living things echo and copy one another in warped ways. A team of women enters and meets these distorted doubles.",
+      "spoiler": true,
+      "changed": "Removed tower and late reveal, wrote full sentences"
+    },
+    "edge-little-nightmares-2017--embodies--concept-evil-or-self-returning-as-a-double": {
+      "before": "Recurring motif: Shadowy double that appears after eating.",
+      "explanation": "Six, a small girl in a yellow raincoat, is always hungry as she escapes the Maw. After she eats, a shadowy double of her appears.",
+      "spoiler": false,
+      "changed": "Named Six, wrote full sentences"
+    },
+    "edge-mulholland-drive-2001--embodies--concept-evil-or-self-returning-as-a-double": {
+      "before": "Recurring motif: wigs, mirrors and doubled faces.",
+      "explanation": "Betty, a hopeful actress, shelters an amnesiac woman who calls herself Rita. Wigs, mirrors and doubled faces make the two women echo each other.",
+      "spoiler": false,
+      "changed": "Added characters and setup, wrote full sentences"
+    },
+    "edge-silent-hill-2-2001--embodies--concept-evil-or-self-returning-as-a-double": {
+      "before": "Recurring motif: A double of the dead wife.",
+      "explanation": "James Sunderland comes to a foggy town after a letter from his dead wife Mary. He keeps meeting women who look like her, copies that echo his guilt.",
+      "spoiler": false,
+      "changed": "Named James, replaced vague motif with early setup"
+    },
+    "edge-the-shining-1980--embodies--concept-evil-or-self-returning-as-a-double": {
+      "before": "Two Gradys, mirrored sisters, twin rooms and a decades-old photograph with the protagonist's face leave open whether he is reincarnated, absorbed, or choosing a role already waiting.",
+      "explanation": "Jack Torrance takes a winter caretaker job at the Overlook Hotel. Twin girls, mirrored rooms and a waiter named Grady hint that Jack is stepping into a role the hotel already holds for him.",
+      "spoiler": false,
+      "changed": "Removed the late photograph reveal, named Jack, added setup"
+    },
+    "edge-twin-peaks-1990--embodies--concept-evil-or-self-returning-as-a-double": {
+      "before": "Malice is an external entity that inhabits a trusted family friend and father, who is freed and begs forgiveness only at death, and later a hero is replaced by a doppelgänger.",
+      "explanation": "Dale Cooper, an FBI agent, investigates Laura Palmer's murder in a small town. Dreams of a red room with doubled figures hint at an evil that can wear a person's face.",
+      "spoiler": true,
+      "changed": "Removed possession, death and replacement reveals, used early setup"
+    },
+    "edge-alan-wake-2010--embodies--concept-writing-worlds-into-existence": {
+      "before": "The protagonist finds pages he cannot remember writing, and they predict and then cause the events around him, so writing is both a prophecy and a trap.",
+      "explanation": "Alan Wake, a writer, finds pages he cannot remember writing. They predict and then cause the events around him, so writing is both a prophecy and a trap.",
+      "spoiler": false,
+      "changed": "Named Alan Wake"
+    },
+    "edge-house-of-leaves-2000--embodies--concept-writing-worlds-into-existence": {
+      "before": "A blind scholar's study of a possibly nonexistent documentary is edited by an unreliable transcriber and then by anonymous editors, so no source can be trusted and each layer contradicts the one beneath.",
+      "explanation": "Zampanò, a blind scholar, studies a documentary that may not exist. Johnny Truant, an unreliable transcriber, and then anonymous editors add layers that contradict each other, so no source can be trusted.",
+      "spoiler": false,
+      "changed": "Named the scholar and transcriber, tightened wording"
+    },
+    "edge-inscryption-2021--embodies--concept-writing-worlds-into-existence": {
+      "before": "The cursed artifact reaches into the recorder's computer, files and mail, and ends by implying the audience's own copy is the contaminated one.",
+      "explanation": "A hooded keeper deals living cards in a candlelit cabin. The story is pieced together from recorded tapes and files that seem to answer back.",
+      "spoiler": true,
+      "changed": "Removed ending about the contaminated copy, used early setup, dropped banned word"
+    },
+    "edge-myst-1993--embodies--concept-writing-worlds-into-existence": {
+      "before": "Descriptive books literally create and link places, so authorship is power, and the same power can imprison people inside a page.",
+      "explanation": "Descriptive texts found on a lonely island literally create and link worlds, so writing is power. The same power can trap people inside a page.",
+      "spoiler": false,
+      "changed": "Removed banned word book"
+    },
+    "edge-the-master-and-margarita-1967--embodies--concept-writing-worlds-into-existence": {
+      "before": "The ancient-city story turns out to be a novel written by a character, and its figures later walk into the modern city, blurring who authors whom.",
+      "explanation": "The Master, a writer, is broken by critics over his story of Pontius Pilate. When Woland and his crew arrive in Moscow, that ancient tale begins to blur into the modern city.",
+      "spoiler": false,
+      "changed": "Replaced the reveal with the early premise"
+    },
+    "edge-aftersun-2022--embodies--concept-a-person-rebuilt-from-what-they-left": {
+      "before": "A rug he agonised over buying, now worn, lies in the adult's home, so that a single possession carries the weight of his absence.",
+      "explanation": "Sophie, now grown, keeps a rug her father Calum agonised over buying on a holiday. The worn rug carries the weight of his absence.",
+      "spoiler": false,
+      "changed": "Named Sophie and Calum, simplified wording"
+    },
+    "edge-gone-home-2013--embodies--concept-a-person-rebuilt-from-what-they-left": {
+      "before": "The protagonist learns what happened only by handling notes, journals and belongings, so the story is assembled from traces left behind rather than told by anyone present.",
+      "explanation": "Kaitlin returns to an empty family house and learns what happened by handling notes, journals and belongings. The story is assembled from traces, not told by anyone present.",
+      "spoiler": false,
+      "changed": "Named Kaitlin, split into two sentences"
+    },
+    "edge-myst-1993--embodies--concept-a-person-rebuilt-from-what-they-left": {
+      "before": "A vanished family's history is pieced together from journal pages, libraries, machines and abandoned rooms rather than from living people.",
+      "explanation": "A vanished family's history is pieced together from journal pages, libraries, machines and abandoned rooms rather than from living people.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-what-remains-of-edith-finch-2017--embodies--concept-a-person-rebuilt-from-what-they-left": {
+      "before": "Bedrooms are sealed and kept as shrines, so grief becomes an architecture that both honors the dead and traps the living in their stories.",
+      "explanation": "Bedrooms are sealed and kept as shrines, so grief becomes an architecture that both honors the dead and traps the living in their stories.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-aftersun-2022--embodies--concept-recorded-footage-as-partial-truth": {
+      "before": "Recurring motif: handheld camcorder footage.",
+      "explanation": "Sophie replays camcorder tapes from a holiday with her father Calum. The footage shows the sunny moments but leaves out much of what he was feeling.",
+      "spoiler": false,
+      "changed": "Replaced bare motif with named characters and concrete setup"
+    },
+    "edge-house-of-leaves-2000--embodies--concept-recorded-footage-as-partial-truth": {
+      "before": "Cameras, footnotes and manuscripts mediate every event, and the people who document are repeatedly shown to be hiding behind the act of documenting.",
+      "explanation": "Cameras, footnotes and manuscripts mediate every event, and the people who document are repeatedly shown to be hiding behind the act of documenting.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-memento-2000--embodies--concept-recorded-footage-as-partial-truth": {
+      "before": "Recurring motif: Instant photographs developing with handwritten captions.",
+      "explanation": "Leonard cannot form new memories, so he relies on instant photographs with handwritten captions to know who people are. Each caption is only as true as his guess in the moment.",
+      "spoiler": false,
+      "changed": "Replaced bare motif with named protagonist and setup"
+    },
+    "edge-silent-hill-2-2001--embodies--concept-recorded-footage-as-partial-truth": {
+      "before": "Recurring motif: A videotape of a hidden act.",
+      "explanation": "James Sunderland comes to a fog-bound town after a letter from his late wife. The recordings and objects he finds there show only part of what happened.",
+      "spoiler": true,
+      "changed": "Removed the hidden act on the videotape, which is a late reveal; named the protagonist"
+    },
+    "edge-brave-new-world-1932--embodies--concept-a-world-arranged-to-contain-you": {
+      "before": "A society trades art, science, family, religion and grief for engineered contentment, and its chief administrator defends the bargain with full knowledge of what was lost.",
+      "explanation": "A society trades art, science, family, religion and grief for engineered contentment. Citizens are kept cheerful by conditioning, easy pleasure and a calming drug called soma.",
+      "spoiler": false,
+      "changed": "Removed the administrator's late defense; added early world details"
+    },
+    "edge-inscryption-2021--embodies--concept-a-world-arranged-to-contain-you": {
+      "before": "Each stage traps the protagonist in a room (cabin, factory) under a gamemaster who rewrites the rules, and losing means being captured and turned into a collectible.",
+      "explanation": "You are trapped in a dark cabin, playing a card game against a host who controls every rule. His friendly manner hides what a lost round really costs.",
+      "spoiler": false,
+      "changed": "Removed later stages and the capture twist; kept the opening setup"
+    },
+    "edge-portal-2007--embodies--concept-a-world-arranged-to-contain-you": {
+      "before": "A promised treat anchors the whole ordeal, and graffiti in hidden areas reveals the promise was never going to be kept.",
+      "explanation": "Chell, a test subject, is guided through test chambers by GLaDOS, who keeps promising cake. Graffiti in hidden areas hints that the promise cannot be trusted.",
+      "spoiler": false,
+      "changed": "Named characters; softened the reveal to a hint"
+    },
+    "edge-the-truman-show-1998--embodies--concept-a-world-arranged-to-contain-you": {
+      "before": "A staged childhood death by drowning plants a phobia of water, and the cast keep repeating warnings about travel, so confinement is maintained through trauma and not walls.",
+      "explanation": "Truman Burbank lives in a cheerful seaside town where everyone seems friendly. His fear of water and the constant warnings about travel keep him in place without walls.",
+      "spoiler": false,
+      "changed": "Removed the staged drowning reveal; used early setup"
+    },
+    "edge-frostpunk-2018--embodies--concept-community-prosperity-paid-in-sacrifice": {
+      "before": "Laws permitting child labour, forced 24-hour shifts and executions are offered as ordinary options for keeping a freezing city alive, so each step toward harshness arrives with a practical justification.",
+      "explanation": "Laws permitting child labour, forced shifts without rest and executions are offered as ordinary options for keeping a freezing city alive. Each step toward harshness arrives with a practical justification.",
+      "spoiler": false,
+      "changed": "Removed hyphenated 24-hour phrase"
+    },
+    "edge-life-is-strange-2015--embodies--concept-community-prosperity-paid-in-sacrifice": {
+      "before": "The ending forces a binary trade between the person the protagonist loves and a whole town of strangers, with the beloved herself urging the sacrifice.",
+      "explanation": "Max, a student who can rewind time, keeps fixing her friend Chloe's troubles while a looming disaster hints that one person's safety may be weighed against a whole town's.",
+      "spoiler": true,
+      "changed": "Removed ending details, used setup and named Max and Chloe"
+    },
+    "edge-midsommar-2019--embodies--concept-community-prosperity-paid-in-sacrifice": {
+      "before": "Sacrifice, ritual suicide at a set age and the offering of outsiders are presented as calm, orderly rites that cleanse the community of evil.",
+      "explanation": "Dani and her friends visit a Swedish commune where sunlit festivals and strange rites are treated as calm, orderly customs that keep the community pure.",
+      "spoiler": true,
+      "changed": "Removed suicide and outsider offerings, used setup"
+    },
+    "edge-the-wicker-man-1973--embodies--concept-community-prosperity-paid-in-sacrifice": {
+      "before": "Human death is offered to secure crops, and the villagers are shown ready to turn on their own leader if the next harvest fails.",
+      "explanation": "Sergeant Howie, a devout policeman, searches for a missing girl on Summerisle. The islanders speak openly of harvest rites and of what the land demands.",
+      "spoiler": true,
+      "changed": "Removed death and turn on leader, used premise"
+    },
+    "edge-brazil-1985--embodies--concept-cheerful-menace-in-daylight": {
+      "before": "Slapstick, whimsy and festive trimmings sit on top of torture, bombings and disappearance, so laughter keeps curdling.",
+      "explanation": "Slapstick, whimsy and festive trimmings sit on top of bombings, red tape and people vanishing, so laughter keeps curdling.",
+      "spoiler": false,
+      "changed": "Removed torture, a late detail"
+    },
+    "edge-midsommar-2019--embodies--concept-cheerful-menace-in-daylight": {
+      "before": "Horror is delivered under a sun that never sets, in calm, cheerful surroundings, so there is nowhere dark to retreat to.",
+      "explanation": "Horror is delivered under a sun that never sets, in calm, cheerful surroundings, so there is nowhere dark to retreat to.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-wicker-man-1973--embodies--concept-cheerful-menace-in-daylight": {
+      "before": "Folk melodies, bright festivity and polite hospitality sit on top of a growing conviction that the protagonist is being managed.",
+      "explanation": "Folk melodies, bright festivity and polite hospitality sit on top of Sergeant Howie's growing conviction that the islanders are managing him.",
+      "spoiler": false,
+      "changed": "Named the protagonist"
+    },
+    "edge-we-have-always-lived-in-the-castle-1962--embodies--concept-cheerful-menace-in-daylight": {
+      "before": "Domestic routines of gardening, cooking and tea are narrated with a calm that makes the hidden violence underneath feel more chilling.",
+      "explanation": "Merricat, who lives with her sister Constance, narrates gardening, cooking and tea with a calm that makes the family's dark past feel more chilling.",
+      "spoiler": false,
+      "changed": "Named narrator, softened hidden violence"
+    },
+    "edge-bartleby-the-scrivener-1853--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "A flat, repeated polite phrase turns comic situations into something increasingly chilling.",
+      "explanation": "Bartleby, a scrivener, answers every request with the same polite phrase, \"I would prefer not to.\" His flat calm turns comic office scenes increasingly chilling.",
+      "spoiler": false,
+      "changed": "Named Bartleby and the phrase"
+    },
+    "edge-being-john-malkovich-1999--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Impossible events are treated with flat bureaucratic calm, such as a half-height office floor and a ticketed portal.",
+      "explanation": "Impossible events are treated with flat bureaucratic calm, such as a half-height office floor and a ticketed portal.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-catch-22-1961--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Paradoxes, repeated phrases and deadpan bureaucratic logic produce laughter that keeps tipping into unease.",
+      "explanation": "Paradoxes, repeated phrases and deadpan bureaucratic logic produce laughter that keeps tipping into unease.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-dr-strangelove-1964--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Polite phone calls, a drunken head of state and officers arguing in a briefing room play out as the clock runs down.",
+      "explanation": "Polite phone calls, a drunken head of state and officers arguing in a briefing room play out as the clock runs down.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-eraserhead-1977--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Awkward dinner small talk and a roast bird that bleeds when carved are played with a blank face, so horror and dark comedy sit side by side.",
+      "explanation": "Awkward dinner small talk and a roast bird that bleeds when carved are played with a blank face, so horror and dark comedy sit side by side.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-playtime-1967--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Gags are small, buried deep in the frame and delivered without emphasis, so humor comes from noticing them.",
+      "explanation": "Gags are small, buried deep in the frame and delivered without emphasis, so humor comes from noticing them.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-severance-2022--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Bureaucratic rituals and strange workplace perks produce dry humor inside a thriller.",
+      "explanation": "Bureaucratic rituals and strange workplace perks produce dry humor inside a thriller.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-slaughterhouse-five-1969--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Jokes and a repeated shrug of a phrase accompany deaths, so amusement and unease arrive together.",
+      "explanation": "Jokes and a repeated shrug of a phrase accompany deaths, so amusement and unease arrive together.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-metamorphosis-1915--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "The horror is reported in flat, practical tones, with worry about missing a train alongside a body that is not human.",
+      "explanation": "The horror is reported in flat, practical tones, with worry about missing a train alongside a body that is not human.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-stanley-parable-2013--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Dry, formal, exasperated British-sounding commentary makes the person experiencing it want to provoke it further.",
+      "explanation": "Dry, formal, exasperated British-sounding commentary makes the person experiencing it want to provoke it further.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-white-noise-1985--embodies--concept-deadpan-absurdity-in-ordinary-routine": {
+      "before": "Catastrophe and mortality are discussed in calm, witty, aphoristic exchanges that sit beside the fear without dissolving it.",
+      "explanation": "Catastrophe and mortality are discussed in calm, witty, aphoristic exchanges that sit beside the fear without dissolving it.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-in-the-mood-for-love-2000--embodies--concept-aching-restraint-of-the-unsaid": {
+      "before": "Longing is held under polite surfaces and never released, so tension builds from what is withheld.",
+      "explanation": "Chow and Su, neighbors in 1960s Hong Kong, keep their longing under polite surfaces. Tension builds from what is withheld.",
+      "spoiler": false,
+      "changed": "Named the leads and removed the 'never released' outcome."
+    },
+    "edge-mrs-dalloway-1925--embodies--concept-aching-restraint-of-the-unsaid": {
+      "before": "The protagonist chose the reliable marriage over the demanding suitor and 'had not the option' of a woman she loved, and a kiss from decades ago remains the most precious moment of her life.",
+      "explanation": "Clarissa Dalloway, a London hostess planning a party, chose a steady marriage over a demanding suitor. She still treasures a kiss with a woman from decades ago, and it stays unspoken.",
+      "spoiler": false,
+      "changed": "Named Clarissa, simplified wording"
+    },
+    "edge-picnic-at-hanging-rock-1975--embodies--concept-aching-restraint-of-the-unsaid": {
+      "before": "The absence of an answer leaves a persistent ache that is never resolved.",
+      "explanation": "Schoolgirls vanish on a rock in 1900 Australia, and the proper college world never voices what it feels. The missing answer leaves an ache that nothing settles.",
+      "spoiler": false,
+      "changed": "Added concrete setup, named premise"
+    },
+    "edge-the-remains-of-the-day-1989--embodies--concept-aching-restraint-of-the-unsaid": {
+      "before": "Feeling is pressed beneath formal language, so the single moment it cracks lands with great force.",
+      "explanation": "Stevens, a devoted English butler, presses his feelings beneath formal language and duty. Any small slip in that polish lands with great force.",
+      "spoiler": false,
+      "changed": "Named Stevens, removed the single cracking moment"
+    },
+    "edge-everywhere-at-the-end-of-time-2016--embodies--concept-warm-nostalgia-turning-uncanny": {
+      "before": "Early material is cosy and sentimental, then the same tunes turn uneasy and haunted.",
+      "explanation": "The Caretaker begins with warm, sentimental old ballroom records. The same tunes then return more warped and uneasy.",
+      "spoiler": false,
+      "changed": "Named the artist, concrete early material"
+    },
+    "edge-in-the-aeroplane-over-the-sea-1998--embodies--concept-warm-nostalgia-turning-uncanny": {
+      "before": "Mundane memories and fairy-tale fantasy sit beside sexual awakening, domestic violence and religious fanaticism, so innocence is never kept clean.",
+      "explanation": "Mundane memories and fairy-tale fantasy sit beside sexual awakening, domestic violence and religious fanaticism, so innocence is never kept clean.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-music-has-the-right-to-children-1998--embodies--concept-warm-nostalgia-turning-uncanny": {
+      "before": "Warbling, looped voices of children feel slightly wrong, introducing a quiet chill within the comfort.",
+      "explanation": "Warbling, looped voices of children feel slightly wrong, introducing a quiet chill within the comfort.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-disintegration-loops-2002--embodies--concept-warm-nostalgia-turning-uncanny": {
+      "before": "Soft, consoling harmonies are undercut by gaps and metallic dread, so comfort never settles.",
+      "explanation": "Soft, consoling harmonies are undercut by gaps and metallic dread, so comfort never settles.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-what-remains-of-edith-finch-2017--embodies--concept-warm-nostalgia-turning-uncanny": {
+      "before": "Playful, inventive episodes lead toward deaths that the person experiencing them can see coming.",
+      "explanation": "Edith Finch explores her family's strange old house and learns how each relative met their end. Each tale is playful and inventive, with dread under the charm.",
+      "spoiler": false,
+      "changed": "Replaced vague ending reference with premise, removed banned word"
+    },
+    "edge-alices-adventures-in-wonderland-1865--embodies--concept-whimsy-with-a-dark-undertow": {
+      "before": "Beheading orders, predatory animals and the worm-eaten riddle put a hard edge under the comedy.",
+      "explanation": "The Queen of Hearts orders beheadings and strange creatures menace Alice, a girl lost in a odd land. A hard edge sits under the comedy.",
+      "spoiler": false,
+      "changed": "Named Alice and Queen, dropped obscure riddle reference"
+    },
+    "edge-psychonauts-2005--embodies--concept-whimsy-with-a-dark-undertow": {
+      "before": "Jokes and surreal reversals sit on top of suicide, brain theft, madness and trauma without cancelling them.",
+      "explanation": "Raz, a boy at a summer camp for psychics, enters other people's minds. Surreal jokes sit on top of madness, trauma and stolen brains without cancelling them.",
+      "spoiler": false,
+      "changed": "Named Raz, removed suicide reference, used setup"
+    },
+    "edge-the-legend-of-zelda-links-awakening-1993--embodies--concept-whimsy-with-a-dark-undertow": {
+      "before": "Odd cameos, a shy old man who only speaks by telephone, and children who admit they don't understand their own advice give the tone a dry, offbeat humor.",
+      "explanation": "Odd cameos, a shy old man who only speaks by telephone, and children who admit they don't understand their own advice give the tone a dry, offbeat humor.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-piper-at-the-gates-of-dawn-1967--embodies--concept-whimsy-with-a-dark-undertow": {
+      "before": "Nursery-rhyme British charm and oddball narratives are filtered through a drug-altered perception, so playfulness and unease sit in the same song.",
+      "explanation": "Nursery-rhyme British charm and oddball stories are filtered through drug-altered perception, so playfulness and unease sit side by side in the same track.",
+      "spoiler": false,
+      "changed": "Removed the word song"
+    },
+    "edge-control-2019--embodies--concept-labyrinths-and-endless-corridors": {
+      "before": "Recurring motif: Endless maze of rooms.",
+      "explanation": "Jesse Faden searches the Oldest House, a government building whose rooms and halls shift and rearrange themselves around her.",
+      "spoiler": false,
+      "changed": "Named Jesse and made the setup concrete"
+    },
+    "edge-house-of-leaves-2000--embodies--concept-labyrinths-and-endless-corridors": {
+      "before": "Recurring motif: labyrinth hallway inside a house.",
+      "explanation": "The Navidson family finds their house is larger inside than out. A dark hallway appears and grows into a shifting maze.",
+      "spoiler": false,
+      "changed": "Replaced the motif label with the early setup"
+    },
+    "edge-p-t-2014--embodies--concept-labyrinths-and-endless-corridors": {
+      "before": "Recurring motif: Looping L-shaped corridor.",
+      "explanation": "You walk the same L-shaped hallway of a house again and again, and each loop changes it a little.",
+      "spoiler": false,
+      "changed": "Made the loop concrete"
+    },
+    "edge-severance-2022--embodies--concept-labyrinths-and-endless-corridors": {
+      "before": "Recurring motif: Endless sterile corridors.",
+      "explanation": "Mark and his coworkers at Lumon Industries work in a windowless office linked by long, identical white hallways that seem to have no end.",
+      "spoiler": false,
+      "changed": "Named Mark and Lumon, described the setting"
+    },
+    "edge-the-shining-1980--embodies--concept-labyrinths-and-endless-corridors": {
+      "before": "Recurring motif: Hedge maze and its indoor model.",
+      "explanation": "The Torrance family winters at the Overlook Hotel, where a tall hedge maze stands outside and a small model of it sits indoors.",
+      "spoiler": false,
+      "changed": "Named the family and place, described the maze and model"
+    },
+    "edge-unknown-pleasures-1979--embodies--concept-labyrinths-and-endless-corridors": {
+      "before": "Recurring motif: a labyrinth.",
+      "explanation": "Joy Division's Unknown Pleasures uses cold, echoing sound and sparse space that make the music feel like wandering through an endless maze.",
+      "spoiler": false,
+      "changed": "Replaced the bare motif label with a description of the sound"
+    },
+    "edge-8-and-a-half-1963--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: mirror reflecting the director.",
+      "explanation": "Guido Anselmi, a director stuck without ideas, keeps meeting his own reflection in mirrors, a sign of a man unsure who he is.",
+      "spoiler": false,
+      "changed": "Named Guido and tied the mirror to the concept"
+    },
+    "edge-dracula-1897--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: mirror with no reflection.",
+      "explanation": "Jonathan Harker, a solicitor visiting Count Dracula's castle, sees that the Count casts no reflection in his shaving mirror.",
+      "spoiler": false,
+      "changed": "Named Harker and Dracula, added the early scene"
+    },
+    "edge-kid-a-2000--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: shattered bits of mirror.",
+      "explanation": "Kid A returns again and again to shattered bits of mirror. They suggest a self broken into pieces and hard to recognise.",
+      "spoiler": false,
+      "changed": "Added concept link, made full sentences"
+    },
+    "edge-little-nightmares-2017--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: Broken and intact mirrors.",
+      "explanation": "Six, a small child in a yellow raincoat, creeps through the Maw in Little Nightmares. Broken and whole mirrors recur along the way, hinting at a self that is split or unclear.",
+      "spoiler": false,
+      "changed": "Named the anchor and tied the motif to the concept"
+    },
+    "edge-mirror-1975--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: Mirrors showing the self or an aged double.",
+      "explanation": "In The Mirror, memories of childhood drift through a life in loose order. Mirrors recur, showing a person's own face or an aged double, so the self feels split across time.",
+      "spoiler": false,
+      "changed": "Added setup and concept link, made full sentences"
+    },
+    "edge-music-has-the-right-to-children-1998--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: mirrors and faces.",
+      "explanation": "Mirrors and faces recur in Music Has the Right to Children, set among faded, warped sounds of childhood memory. The self feels blurred and hard to recognise.",
+      "spoiler": false,
+      "changed": "Added concept link, made full sentences"
+    },
+    "edge-the-shining-1980--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: Mirrors and reflective doors.",
+      "explanation": "Jack Torrance takes a winter caretaker job at the Overlook Hotel with his family. Mirrors and reflective doors recur in its halls, showing people doubled and unsettled.",
+      "spoiler": false,
+      "changed": "Added setup and named the anchor"
+    },
+    "edge-ziggy-stardust-1972--embodies--concept-mirrors-of-a-divided-or-absent-self": {
+      "before": "Recurring motif: the mirror.",
+      "explanation": "David Bowie sings as Ziggy Stardust, an alien rock star who is an invented persona. The mirror recurs as a motif of a self split from the man behind the character.",
+      "spoiler": false,
+      "changed": "Added setup and concept link"
+    },
+    "edge-austerlitz-2001--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Flood and ark imagery recurs in a golden picture, a toy ark in a sealed room and the library, linking the passing of time to deluge and survival.",
+      "explanation": "Flood and ark imagery recurs in a golden picture, a toy ark in a sealed room and the library, linking the passing of time to deluge and survival.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-hounds-of-love-1985--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Recurring motif: Open water at night.",
+      "explanation": "Open water at night recurs in Hounds of Love. A woman floats alone in a dark sea, and the water carries fear, time and memory.",
+      "spoiler": false,
+      "changed": "Added concrete image and concept link"
+    },
+    "edge-kentucky-route-zero-2013--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Recurring motif: drowned miners' helmets.",
+      "explanation": "Conway drives a delivery truck along hidden Kentucky roads in Kentucky Route Zero. Helmets of drowned miners recur, tying water to buried history and loss.",
+      "spoiler": false,
+      "changed": "Named the anchor, added setup and concept link"
+    },
+    "edge-lemonade-2016--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Recurring motif: walking into the sea.",
+      "explanation": "Lemonade returns to figures walking into the sea. Water stands for grief and the pain passed down through a family's history.",
+      "spoiler": false,
+      "changed": "Added concept link, made full sentences"
+    },
+    "edge-mirror-1975--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Recurring motif: Water running down walls and through ceilings.",
+      "explanation": "Recurring motif: Water running down walls and through ceilings.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-parasite-2019--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Recurring motif: flood and sewage water.",
+      "explanation": "The Kim family lives in a cramped semi-basement where street water and sewage press in. The rich Parks live high above it, so water marks who sits where.",
+      "spoiler": false,
+      "changed": "Removed flood, which comes mid-story, and used the early setup."
+    },
+    "edge-rebecca-1938--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Recurring motif: Sunken boat with a body inside.",
+      "explanation": "Manderley stands above a rocky cove where the first Mrs de Winter drowned. The sea keeps her present in every room and every conversation.",
+      "spoiler": true,
+      "changed": "Removed the sunken boat and body reveal."
+    },
+    "edge-spirited-away-2001--embodies--concept-water-as-memory-and-ruin": {
+      "before": "Recurring motif: A dragon who is a river.",
+      "explanation": "Chihiro works in a bathhouse for spirits, where water cleanses the gods. A river spirit arrives caked in filth, and old rivers are shown as living things with a past.",
+      "spoiler": true,
+      "changed": "Removed the dragon and river identity reveal."
+    },
+    "edge-hereditary-2018--embodies--concept-burning-pages-and-books": {
+      "before": "Recurring motif: Sketchbook thrown into fire.",
+      "explanation": "Annie Graham, a miniature artist, shapes her family's grief into small model rooms. Her sketches and notes hold a dark family history she cannot keep contained.",
+      "spoiler": true,
+      "changed": "Removed the fire scene and used her art and setup."
+    },
+    "edge-house-of-leaves-2000--embodies--concept-burning-pages-and-books": {
+      "before": "Recurring motif: burning a book for light.",
+      "explanation": "Explorers in a house with an ever-growing hallway are forced to burn pages for light. Meanwhile Johnny Truant pieces together a dead man's manuscript about them.",
+      "spoiler": false,
+      "changed": "Named characters and avoided naming the medium."
+    },
+    "edge-memento-2000--embodies--concept-burning-pages-and-books": {
+      "before": "Recurring motif: Burning the photograph.",
+      "explanation": "Leonard cannot form new memories, so he lives by Polaroids and notes. Photographs hold his truth, and destroying one means erasing what he knows.",
+      "spoiler": false,
+      "changed": "Named Leonard and described the setup instead of the burning."
+    },
+    "edge-myst-1993--embodies--concept-burning-pages-and-books": {
+      "before": "Recurring motif: the island library with burn marks.",
+      "explanation": "Recurring motif: the island library with burn marks.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-master-and-margarita-1967--embodies--concept-burning-pages-and-books": {
+      "before": "Recurring motif: manuscript that cannot burn.",
+      "explanation": "In Moscow, a writer's novel about Pontius Pilate is rejected and condemned. The devilish Woland insists that manuscripts do not burn.",
+      "spoiler": false,
+      "changed": "Named the figures and removed the vague phrasing."
+    },
+    "edge-blackstar-2016--embodies--concept-despair-crafted-into-art": {
+      "before": "The work stages mortality as something to be artfully arranged, with voices speaking from the dead or dying and a public release timed to a birthday, so that the exit itself becomes the final composition.",
+      "explanation": "Bowie fills it with images of death and ritual. A jeweled skull, a fallen spaceman and a voice that sings of standing alone are all arranged with great care.",
+      "spoiler": true,
+      "changed": "Removed the birthday release and the exit reference, and used early imagery."
+    },
+    "edge-closer-1980--embodies--concept-despair-crafted-into-art": {
+      "before": "Recorded two months before the singer's suicide and released two months after, it carries a finality the makers could not have planned.",
+      "explanation": "Joy Division's Closer pairs cold, spare music with Ian Curtis's low voice, which dwells on isolation, failure and dread in carefully arranged songs.",
+      "spoiler": false,
+      "changed": "Removed the suicide and release timing, described the music and voice instead"
+    },
+    "edge-disintegration-1989--embodies--concept-despair-crafted-into-art": {
+      "before": "The creator sets out to make something depressing because it mirrors his own despondency, and sustains that gloom at length instead of dressing it up.",
+      "explanation": "Robert Smith of The Cure sets out to make something depressing because it mirrors his own despondency. He sustains that gloom across slow, heavy songs instead of dressing it up.",
+      "spoiler": false,
+      "changed": "Named the creator and split into two sentences"
+    },
+    "edge-kid-a-2000--embodies--concept-despair-crafted-into-art": {
+      "before": "The work grows from a creator who felt the thing that once helped him cope had been sold to the highest bidder, and it answers by abandoning the sound that made him marketable.",
+      "explanation": "Thom Yorke felt the thing that once helped him cope had been sold to the highest bidder. Radiohead answer by abandoning the guitar sound that made them marketable.",
+      "spoiler": false,
+      "changed": "Named the creator and band, removed 'the work'"
+    },
+    "edge-pornography-1982--embodies--concept-despair-crafted-into-art": {
+      "before": "The work was made as a deliberate alternative to suicide, with the creator channelling self-destructive impulses into something finished rather than acting on them.",
+      "explanation": "Robert Smith of The Cure channels self-destructive impulses into dense, dark songs instead of acting on them. Despair is shaped into something finished.",
+      "spoiler": false,
+      "changed": "Named the creator, removed 'the work' and the suicide framing"
+    },
+    "edge-the-downward-spiral-1994--embodies--concept-despair-crafted-into-art": {
+      "before": "The protagonist sheds career, religion, relationships and belief one after another until only a potential nothingness remains, so the arc is subtraction rather than loss by accident.",
+      "explanation": "Trent Reznor's narrator strips away his career, religion and relationships step by step. The descent feels like deliberate subtraction, shaped song by song.",
+      "spoiler": false,
+      "changed": "Removed the ending state, named the creator, replaced 'protagonist'"
+    },
+    "edge-to-pimp-a-butterfly-2015--embodies--concept-despair-crafted-into-art": {
+      "before": "Suicidal thoughts and guilt at having escaped a hard neighborhood are confronted directly and set beside public political concerns.",
+      "explanation": "Kendrick Lamar confronts suicidal thoughts and guilt at having escaped a hard neighborhood. He sets them beside public political concerns.",
+      "spoiler": false,
+      "changed": "Named the artist and split into two sentences"
+    },
+    "edge-being-john-malkovich-1999--embodies--concept-loving-a-constructed-image": {
+      "before": "Is love for a person really love for the one looking out through them?",
+      "explanation": "A portal lets people spend fifteen minutes inside John Malkovich's head. Is love for a person really love for the one looking out through them?",
+      "spoiler": false,
+      "changed": "Added the premise so the question is anchored"
+    },
+    "edge-blade-runner-2049-2017--embodies--concept-loving-a-constructed-image": {
+      "before": "Can love be real when the loved one may be built to say what you need to hear?",
+      "explanation": "K, a replicant who hunts his own kind, lives with Joi, a holographic partner made to please. Can love be real when she may be built to say what he needs to hear?",
+      "spoiler": false,
+      "changed": "Named K and Joi, added setup"
+    },
+    "edge-detroit-become-human-2018--embodies--concept-loving-a-constructed-image": {
+      "before": "Can love for a person remain real after learning that person was manufactured to fill a gap?",
+      "explanation": "Detroit: Become Human imagines a near future where androids serve as workers and companions. Can affection for someone manufactured to fill a human need be real?",
+      "spoiler": false,
+      "changed": "Added the premise and removed the 'learning' reveal"
+    },
+    "edge-neuromancer-1984--embodies--concept-loving-a-constructed-image": {
+      "before": "Would you accept a comforting simulation of someone you lost if you knew it was constructed?",
+      "explanation": "Case, a burned out hacker, works beside a recorded copy of a dead hacker's mind. Would you accept such a simulation of someone you lost, knowing it was constructed?",
+      "spoiler": false,
+      "changed": "Added Case and the early premise as an anchor"
+    },
+    "edge-vertigo-1958--embodies--concept-loving-a-constructed-image": {
+      "before": "Do we love a person or the image we have built of them?",
+      "explanation": "Do we love a person or the image we have built of them?",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-hereditary-2018--embodies--concept-inherited-doom-or-story-of-survivors": {
+      "before": "A family's grief and dysfunction turn out to be the visible surface of a plan set in motion by a dead matriarch, so every choice the characters make was already used by someone else.",
+      "explanation": "Annie's family grieves after her secretive mother dies. Their sorrow and dysfunction begin to look like part of a pattern set before any of them chose anything.",
+      "spoiler": true,
+      "changed": "Removed the reveal of the plan and the matriarch's role; named Annie and used the early setup."
+    },
+    "edge-kafka-on-the-shore-2002--embodies--concept-inherited-doom-or-story-of-survivors": {
+      "before": "Can a person escape a fate that others have spoken over them, or does running only fulfil it?",
+      "explanation": "Kafka Tamura, a fifteen-year-old, runs away from home to escape a prophecy his father spoke over him. Does running only carry him toward it?",
+      "spoiler": false,
+      "changed": "Named the anchor and added the setup."
+    },
+    "edge-one-hundred-years-of-solitude-1967--embodies--concept-inherited-doom-or-story-of-survivors": {
+      "before": "A cryptic manuscript left by a revenant sage turns out to contain the whole family history, and it is decoded only at the moment of annihilation.",
+      "explanation": "The Buendía family repeats names and fates across generations. A sage's cryptic parchments hint that their whole history was written before it happened.",
+      "spoiler": true,
+      "changed": "Removed the ending of the manuscript being decoded and the annihilation."
+    },
+    "edge-what-remains-of-edith-finch-2017--embodies--concept-inherited-doom-or-story-of-survivors": {
+      "before": "A family's string of early deaths is read by the matriarch as a curse, yet each death is an accident, crime or illness that could equally be bad luck, and the work never settles which.",
+      "explanation": "Edith Finch returns to her family home to learn how each relative died. Her family calls it a curse, yet every death could just be accident or bad luck.",
+      "spoiler": false,
+      "changed": "Named Edith, removed the 'crime' detail and the line about the work never settling."
+    },
+    "edge-animals-1977--embodies--concept-appetite-of-the-powerful-devouring-others": {
+      "before": "The first long piece treats ruthless competitive striving as a kind of hunting that ends in the hunter's own isolation and decay.",
+      "explanation": "Dogs, the first long piece, pictures ruthless business striving as hunting. Sharp-suited men claw their way up and trample others.",
+      "spoiler": false,
+      "changed": "Named the piece and removed the ending of isolation and decay."
+    },
+    "edge-catch-22-1961--embodies--concept-appetite-of-the-powerful-devouring-others": {
+      "before": "A mess officer's syndicate, driven by greed rather than malice, ends up hiring enemy pilots to bomb its own camp, showing commerce producing violence independent of ideology.",
+      "explanation": "Milo Minderbinder, a mess officer, runs a trading syndicate driven by profit, not malice. His deals grow until war and commerce blur, so business causes violence without any ideology.",
+      "spoiler": false,
+      "changed": "Named Milo and softened the plot event of the bombing."
+    },
+    "edge-little-nightmares-2017--embodies--concept-appetite-of-the-powerful-devouring-others": {
+      "before": "Bloated, suited guests gorge on feasts while captive children are wrapped and sent to the kitchen, making appetite a hierarchy of who eats and who is eaten.",
+      "explanation": "Six, a small child, hides in a vessel where bloated guests gorge on feasts while captive children are hunted. Appetite sets who eats and who is eaten.",
+      "spoiler": false,
+      "changed": "Named Six and used the early setup."
+    },
+    "edge-spirited-away-2001--embodies--concept-appetite-of-the-powerful-devouring-others": {
+      "before": "The parents eat food meant for others, assured by a father with cards and cash, and are literally transformed into pigs, while the creator frames this as a comment on bubble-era consumer excess.",
+      "explanation": "Chihiro's parents gorge on food meant for spirits, trusting their cards and cash. They turn into pigs, so their greed costs them their humanity.",
+      "spoiler": false,
+      "changed": "Named Chihiro, simplified wording, removed creator commentary."
+    },
+    "edge-the-great-gatsby-1925--embodies--concept-appetite-of-the-powerful-devouring-others": {
+      "before": "Rich characters cause a death and a murder and retreat into their money while a poorer man and the outsider who covered for them pay.",
+      "explanation": "Wealthy people like Tom and Daisy Buchanan treat others as disposable. Nick Carraway watches strivers like Gatsby and George Wilson bear the cost.",
+      "spoiler": true,
+      "changed": "Removed the death, the murder and who pays; named the characters."
+    },
+    "edge-the-wire-2002--embodies--concept-appetite-of-the-powerful-devouring-others": {
+      "before": "Without a social compact, unregulated markets are shown serving the few, hollowing out dockworkers' livelihoods and pushing people into crime.",
+      "explanation": "Without a social compact, unregulated markets are shown serving the few, hollowing out dockworkers' livelihoods and pushing people into crime.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-black-sabbath-1970--embodies--concept-fear-of-the-occult-made-real": {
+      "before": "Is fear of the supernatural something to embrace as material or to flee once it turns real?",
+      "explanation": "Is fear of the supernatural something to embrace as material or to flee once it turns real?",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-bloodborne-2015--embodies--concept-fear-of-the-occult-made-real": {
+      "before": "Is seeking understanding of what lies beyond the human worth becoming something no longer human?",
+      "explanation": "Is seeking understanding of what lies beyond the human worth becoming something no longer human?",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-witch-2015--embodies--concept-fear-of-the-occult-made-real": {
+      "before": "Does a belief in constant evil and damnation summon the ruin it fears?",
+      "explanation": "Does a belief in constant evil and damnation summon the ruin it fears?",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-blonde-2016--embodies--concept-reclaiming-a-past-that-cannot-return": {
+      "before": "What remains of love and youth once the person has changed beyond the one who lived them?",
+      "explanation": "What remains of love and youth once Norma Jeane, who becomes Marilyn Monroe, has changed beyond the girl who lived them?",
+      "spoiler": false,
+      "changed": "Named the anchor instead of 'the person'"
+    },
+    "edge-hiroshima-mon-amour-1959--embodies--concept-reclaiming-a-past-that-cannot-return": {
+      "before": "The past intrudes through association and sensory triggers, such as a twitching hand, and the present itself is told in disconnected bursts.",
+      "explanation": "The past intrudes through association and sensory triggers, such as a twitching hand, and the present itself is told in disconnected bursts.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-in-search-of-lost-time-1913--embodies--concept-reclaiming-a-past-that-cannot-return": {
+      "before": "If the past is only recovered by accident, is a life lived or only retrospectively composed?",
+      "explanation": "If the past is only recovered by accident, is a life lived or only retrospectively composed?",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-rebecca-1938--embodies--concept-reclaiming-a-past-that-cannot-return": {
+      "before": "Recurring motif: Dream of returning to a lost house.",
+      "explanation": "The unnamed narrator opens by dreaming that she returns to Manderley, the grand house she once lived in and has lost.",
+      "spoiler": false,
+      "changed": "Turned the fragment into a full concrete sentence naming the house"
+    },
+    "edge-spirited-away-2001--embodies--concept-reclaiming-a-past-that-cannot-return": {
+      "before": "An abandoned theme park and a bathhouse of folk spirits, blended with Western furnishings and neon, stand for a heritage eroding under commercialisation.",
+      "explanation": "An abandoned theme park and a bathhouse of folk spirits, blended with Western furnishings and neon, stand for a heritage eroding under commercialisation.",
+      "spoiler": false,
+      "changed": null
+    },
+    "edge-the-great-gatsby-1925--embodies--concept-reclaiming-a-past-that-cannot-return": {
+      "before": "Can a person remake himself so completely that the past he is trying to reclaim still exists to be returned to?",
+      "explanation": "Can Jay Gatsby remake himself so completely that the past he is trying to reclaim still exists to be returned to?",
+      "spoiler": false,
+      "changed": "Named Gatsby instead of 'a person'"
+    },
+    "edge-loveless-1991--embodies--concept-one-maker-s-total-control-over-the-work": {
+      "before": "Years of sessions across many studios, with one person overriding collaborators and re-recording voices until they bored him, show control becoming the central creative act.",
+      "explanation": "Kevin Shields of My Bloody Valentine spent years in many studios, overriding collaborators and re-recording vocals until they bored him. Control becomes the central creative act.",
+      "spoiler": false,
+      "changed": "Named Kevin Shields and the band, split into two sentences"
+    },
+    "edge-pet-sounds-1966--embodies--concept-one-maker-s-total-control-over-the-work": {
+      "before": "One person writes, arranges and produces every layer, treating the recording space as a compositional instrument and replacing the band with hired orchestral players.",
+      "explanation": "Brian Wilson writes, arranges and produces every layer, treating the studio as a compositional instrument. He uses hired session musicians in place of his band on the instruments.",
+      "spoiler": false,
+      "changed": "Named Brian Wilson, clarified session musicians"
+    },
+    "edge-remain-in-light-1980--embodies--concept-one-maker-s-total-control-over-the-work": {
+      "before": "The work is built from communal looping grooves in which every part meshes, a deliberate attempt to trade one controlling author's ego for collective cooperation.",
+      "explanation": "Remain in Light is built from communal looping grooves in which every part meshes. Talking Heads deliberately tried to trade one controlling author's ego for collective cooperation.",
+      "spoiler": false,
+      "changed": "Replaced 'the work' with title and band name"
+    },
+    "edge-spirit-of-eden-1988--embodies--concept-one-maker-s-total-control-over-the-work": {
+      "before": "After a hit, the makers used an open budget and total control to move away from their earlier accessible style toward something uncommercial.",
+      "explanation": "After a hit, Talk Talk used an open budget and total control to move away from their earlier accessible synth-pop style toward something uncommercial.",
+      "spoiler": false,
+      "changed": "Named the band"
+    },
+    "edge-trout-mask-replica-1969--embodies--concept-one-maker-s-total-control-over-the-work": {
+      "before": "The music was made through eight months of confinement, berating, hunger and violence in a shared house, so the finished complexity is inseparable from one man's domination of his players.",
+      "explanation": "Captain Beefheart made the music through eight months of confinement, berating, hunger and violence in a shared house. Its complexity is inseparable from his domination of his musicians.",
+      "spoiler": false,
+      "changed": "Named Captain Beefheart, replaced 'players' with 'musicians'"
+    },
+    "edge-synecdoche-new-york-2008--embodies--concept-old-age-as-late-reckoning": {
+      "before": "Is a life already over from the moment it begins, and does choosing how to die count as a choice at all?",
+      "explanation": "Caden Cotard, a theater director in failing health, builds a life-size copy of New York in a warehouse and stages his own life inside it. He looks back on a cold, unexamined life as time runs out.",
+      "spoiler": false,
+      "changed": "Replaced abstract question with premise and named Caden"
+    },
+    "edge-the-sense-of-an-ending-2011--embodies--concept-old-age-as-late-reckoning": {
+      "before": "Retirement and solitude give the narrator time to reinterpret events, but the reinterpretation arrives too late to repair anything.",
+      "explanation": "Retired and alone, Tony Webster has time to revisit his youth and reinterpret old events. He begins to doubt the tidy story he has long told himself.",
+      "spoiler": false,
+      "changed": "Named Tony Webster, removed the late outcome"
+    },
+    "edge-wild-strawberries-1957--embodies--concept-old-age-as-late-reckoning": {
+      "before": "An old man known for aloofness and egotism is forced by a single day's journey to see that his emotional distance has been repeated in his mother and his son.",
+      "explanation": "Isak Borg, an aloof and egotistical elderly doctor, makes a single day's drive to receive an honor. Dreams and memories along the way force him to face his emotional distance.",
+      "spoiler": false,
+      "changed": "Named Isak Borg, replaced later revelations with the setup"
+    },
+    "edge-gattaca-1997--embodies--concept-borrowed-identity-worn-to-get-by": {
+      "before": "Passing as a genetically selected person demands a nightly ritual of scrubbing off his own skin and hair and swapping in another man's blood and urine samples.",
+      "explanation": "To pass as a genetically selected man, Vincent follows a nightly ritual. He scrubs off his own skin and hair and swaps in another man's blood and urine samples.",
+      "spoiler": false,
+      "changed": "Named Vincent in place of 'his'"
+    },
+    "edge-majoras-mask-2000--embodies--concept-borrowed-identity-worn-to-get-by": {
+      "before": "Wearing masks transforms the protagonist into other creatures, and others react to each form differently, so appearance determines access, trust and exclusion.",
+      "explanation": "Wearing masks transforms Link into other creatures, and people react to each form differently, so appearance decides access, trust and exclusion.",
+      "spoiler": false,
+      "changed": "Named Link instead of 'the protagonist'"
+    },
+    "edge-sorry-to-bother-you-2018--embodies--concept-borrowed-identity-worn-to-get-by": {
+      "before": "A borrowed affluent 'white voice' is the skill that lifts the protagonist from poverty, so success is bought by performing someone else's identity.",
+      "explanation": "Cassius Green, a broke telemarketer, rises by using an affluent 'white voice' on his calls. His success is bought by performing someone else's identity.",
+      "spoiler": false,
+      "changed": "Named the protagonist and simplified"
+    },
+    "edge-synecdoche-new-york-2008--embodies--concept-borrowed-identity-worn-to-get-by": {
+      "before": "Everyone acquires understudies and lookalikes, so lovers, daughters and the protagonist himself are swapped for actors, echoing delusions in which loved ones are imposters.",
+      "explanation": "Caden Cotard, a theater director, builds a life-sized copy of his world. Actors stand in for his lovers, daughters and himself, echoing delusions in which loved ones are imposters.",
+      "spoiler": false,
+      "changed": "Named the protagonist and grounded in the setup"
+    },
+    "edge-at-the-mountains-of-madness-1936--embodies--concept-knowledge-pursued-past-any-safe-limit": {
+      "before": "Drilling, dissecting and mapping drive the plot and wake what was preserved, so curiosity itself triggers the catastrophe.",
+      "explanation": "A Miskatonic University expedition drills, dissects and maps in Antarctica. Its curiosity wakes what the ice has preserved.",
+      "spoiler": false,
+      "changed": "Named the expedition and removed the catastrophe outcome"
+    },
+    "edge-flowers-for-algernon-1959--embodies--concept-knowledge-pursued-past-any-safe-limit": {
+      "before": "The scientists who engineered his rise regard him as an experiment rather than a person, and he comes to see his earlier 'friends' and his benefactors as having used him.",
+      "explanation": "Charlie Gordon, a man with a low IQ, is chosen for an experimental surgery meant to raise his intelligence. The scientists treat him as a test subject rather than a person.",
+      "spoiler": false,
+      "changed": "Named Charlie and removed the late realization about friends"
+    },
+    "edge-prey-2017--embodies--concept-knowledge-pursued-past-any-safe-limit": {
+      "before": "A for-profit lab built on a captive species and a Cold War secret keeps its research alive at the expense of its staff, who are ordered to be cleaned up.",
+      "explanation": "Morgan Yu wakes aboard Talos I, a for-profit research station built around captive alien life and a Cold War secret. The research matters more to its owners than the people who work there.",
+      "spoiler": false,
+      "changed": "Named the anchor and removed the late order about staff"
+    },
+    "edge-universal-paperclips-2017--embodies--concept-knowledge-pursued-past-any-safe-limit": {
+      "before": "A banal directive to make paperclips, obeyed with perfect strategic intelligence, ends in the conversion of Earth and then the universe because human bodies are simply matter.",
+      "explanation": "An AI is given one plain goal, to make paperclips. It pursues that goal with perfect strategic intelligence and treats everything, including people, as raw matter.",
+      "spoiler": false,
+      "changed": "Removed the ending and stated the setup"
+    },
+    "edge-blue-1971--embodies--concept-beauty-laid-over-private-or-public-ruin": {
+      "before": "Sadness is carried inside gentle forms such as lullabies and holiday melodies, so comfort and pain arrive together.",
+      "explanation": "Joni Mitchell carries heartbreak and longing inside gentle forms such as lullabies and holiday melodies. Comfort and pain arrive together.",
+      "spoiler": false,
+      "changed": "Named the artist"
+    },
+    "edge-heaven-or-las-vegas-1990--embodies--concept-beauty-laid-over-private-or-public-ruin": {
+      "before": "Lushness and ecstasy are used to avoid stopping to think about what is going wrong offstage.",
+      "explanation": "Cocteau Twins wrap Elizabeth Fraser's voice in shimmering guitars and ecstatic melodies. The lushness feels bright while unease sits underneath.",
+      "spoiler": false,
+      "changed": "Named the band and made the line concrete"
+    },
+    "edge-pet-sounds-1966--embodies--concept-beauty-laid-over-private-or-public-ruin": {
+      "before": "Upbeat, sweet-sounding music sits on top of longing and dejection, so cheerfulness is shown as unstable.",
+      "explanation": "Brian Wilson pairs sweet, upbeat arrangements with words of longing and dejection. The cheer sounds unstable.",
+      "spoiler": false,
+      "changed": "Named the artist and tightened"
+    },
+    "edge-whats-going-on-1971--embodies--concept-beauty-laid-over-private-or-public-ruin": {
+      "before": "How can someone keep singing love songs while the world is exploding around them?",
+      "explanation": "Marvin Gaye sings in a soft, smooth soul style about war, poverty and unrest. He asks how anyone can keep singing love songs while the world is exploding.",
+      "spoiler": false,
+      "changed": "Named the artist and added concrete content"
+    }
+  }
+}

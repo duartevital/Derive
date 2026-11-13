@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Concept } from "./concepts.ts";
-import { adaptationEdges, capEdges, degreeReport, embodiesEdges, firstSentence, graphChecks, judgedEdge, influenceEdges, wikidataInfluenceEdges, wikipediaInfluenceEdges } from "./export.ts";
+import { adaptationEdges, applyRewrites, capEdges, degreeReport, embodiesEdges, firstSentence, graphChecks, judgedEdge, influenceEdges, wikidataInfluenceEdges, wikipediaInfluenceEdges } from "./export.ts";
 
 test("firstSentence keeps initials inside the sentence", () => {
   assert.equal(
@@ -64,6 +64,21 @@ test("wikipediaInfluenceEdges quote the sentence, link the section at the revisi
   const raws = [{ id: "game", title: "Game", wikidata_url: "u1" }, { id: "show", title: "Show", wikidata_url: "u2" }, { id: "book", title: "Book", wikidata_url: "u3" }];
   const wikidata = wikidataInfluenceEdges([{ source: "game", target: "show", property: "P737" }, { source: "book", target: "show", property: "P941" }], raws);
   assert.deepEqual(influenceEdges(wikidata, [e]).map((x) => x.explanation), ["“Game drew on Show.”", "Wikidata: Book was inspired by Show."]);
+});
+
+test("applyRewrites uses a rewrite only while its source line is unchanged, and marks spoilers", () => {
+  const e = (id: string, explanation: string) => ({ id, source: "w", target: "c", dimension: "embodies" as const, explanation, strength: 0.6, surprise: 1, provenance: "ai_inferred" as const, source_ref: "m c.v3", reviewed: false });
+  const file = {
+    model: "claude-sonnet-5-5" as const,
+    prompt_version: "despoil-embodies.v1",
+    rewrites: {
+      a: { before: "old a", explanation: "new a", spoiler: true, changed: "x" },
+      b: { before: "stale", explanation: "new b", spoiler: false, changed: "x" },
+    },
+  };
+  const [a, b, c] = applyRewrites([e("a", "old a"), e("b", "old b"), e("c", "old c")], file);
+  assert.deepEqual([a.explanation, a.spoiler, a.source_ref], ["new a", true, "m c.v3 + despoil-embodies.v1"]);
+  assert.deepEqual([b.explanation, b.spoiler, c.explanation], ["old b", undefined, "old c"]);
 });
 
 const concept: Concept = {
