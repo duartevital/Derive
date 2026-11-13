@@ -1,12 +1,14 @@
 // Milestone 3 step 6, after influences.ts: one small call per article with candidate sentences, asking which
 // sentences state a real influence and in which direction. Only the sentences, their context and the titles go in.
 // Reads 07-influence-candidates.json, writes 07-influences.json (the confirmed ones, for export.ts).
-// Finished works are kept between runs (the LLM cache makes reruns free).
+// Add-only (more-works-1.md D8): 07-influences.json keeps a `checked` list of the sentences already sent. A run
+// sends only unchecked sentences (a new work's article, or an old article's sentence that now links to a new
+// work) and adds what it confirms to the influences already there.
 //
 //   npx tsx pipeline/extract-influences.ts --dry     calls and expected tokens
-//   npx tsx pipeline/extract-influences.ts           all works with candidates
+//   npx tsx pipeline/extract-influences.ts           all unchecked sentences
 
-import { readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { parseArgs } from "node:util";
 import { fileURLToPath } from "node:url";
@@ -44,6 +46,22 @@ export interface Influence {
   revid: number;
 }
 
+// A sentence is checked once for its exact set of linked works; a new link in it sends it again.
+export const candidateKey = (work: string, c: Candidate): string => `${work}|${c.sentence}|${[...c.targets].sort().join(",")}`;
+
+export function unchecked(articles: ArticleCandidates[], checked: Set<string>): ArticleCandidates[] {
+  return articles
+    .map((a) => ({ ...a, candidates: a.candidates.filter((c) => !checked.has(candidateKey(a.work, c))) }))
+    .filter((a) => a.candidates.length);
+}
+
+// Earlier influences first; a pair found again is not added twice.
+export function mergeInfluences(before: Influence[], found: Influence[]): Influence[] {
+  const out = [...before];
+  for (const f of found) if (!out.some((o) => o.source === f.source && o.target === f.target)) out.push(f);
+  return out;
+}
+
 export function userMessage(a: ArticleCandidates, title: (id: string) => string): string {
   const lines = [`Article's work: ${a.work} = ${title(a.work)}`, ""];
   a.candidates.forEach((c, i) => {
@@ -68,22 +86,31 @@ export function confirmed(a: ArticleCandidates, items: z.infer<typeof Verdicts>[
 
 async function main() {
   const { values } = parseArgs({ options: { dry: { type: "boolean", default: false } } });
-  const articles: ArticleCandidates[] = JSON.parse(readFileSync(join(DATA_DIR, "07-influence-candidates.json"), "utf8"));
-  console.log(`${articles.length} articles with candidates. This run: ${quote(articles.length, PER_CALL)} (cached calls are free).`);
-  if (values.dry) return;
+  const every: ArticleCandidates[] = JSON.parse(readFileSync(join(DATA_DIR, "07-influence-candidates.json"), "utf8"));
+  const outFile = join(DATA_DIR, "07-influences.json");
+  const before: { influences: Influence[]; checked?: string[] } = existsSync(outFile) ? JSON.parse(readFileSync(outFile, "utf8")) : { influences: [] };
+  const checked = new Set(before.checked ?? []);
+  const articles = unchecked(every, checked);
+  const sentences = articles.reduce((n, a) => n + a.candidates.length, 0);
+  console.log(`${every.length} articles with candidates; ${articles.length} with ${sentences} unchecked sentence(s). This run: ${quote(articles.length, PER_CALL)} (cached calls are free).`);
+  for (const a of articles) console.log(`  ${a.work}: ${a.candidates.length}`);
+  if (values.dry || !articles.length) return;
 
   const system = readFileSync(join(PIPELINE_DIR, "prompts", `${PROMPT_VERSION}.md`), "utf8");
   const title = (id: string) => JSON.parse(readFileSync(join(DATA_DIR, "00-raw", `${id}.json`), "utf8")).title;
-  const all: Influence[] = [];
+  const found: Influence[] = [];
   for (const a of articles) {
     const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user: userMessage(a, title), schema: Verdicts, effort: EFFORT, label: `influence:${a.work}` });
-    const found = confirmed(a, res.output.items);
-    all.push(...found);
-    console.log(`${a.work}: ${found.length} influence(s) from ${a.candidates.length} sentence(s)${res.cached ? " (cached)" : ""}`);
-    for (const f of found) console.log(`   ${f.source} influenced by ${f.target}`);
+    const got = confirmed(a, res.output.items);
+    found.push(...got);
+    for (const c of a.candidates) checked.add(candidateKey(a.work, c));
+    console.log(`${a.work}: ${got.length} influence(s) from ${a.candidates.length} sentence(s)${res.cached ? " (cached)" : ""}`);
+    for (const f of got) console.log(`   ${f.source} influenced by ${f.target}`);
+    // Written after every call, so a stopped run keeps what it has done.
+    const influences = mergeInfluences(before.influences, found);
+    writeFileSync(outFile, JSON.stringify({ model: MODEL, prompt_version: PROMPT_VERSION, influences, checked: [...checked].sort() }, null, 2) + "\n");
   }
-  writeFileSync(join(DATA_DIR, "07-influences.json"), JSON.stringify({ model: MODEL, prompt_version: PROMPT_VERSION, influences: all }, null, 2) + "\n");
-  console.log(`\n${all.length} influences confirmed.`);
+  console.log(`\n${found.length} influence(s) confirmed in this run, ${mergeInfluences(before.influences, found).length} in all.`);
 }
 
 if (import.meta.main) await main();

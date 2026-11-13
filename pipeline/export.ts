@@ -127,7 +127,7 @@ export function adaptationEdges(raws: any[]): Edge[] {
 // D11: a Wikidata-only influence gets a short template with the Wikidata link, from the influenced work to its influence.
 export function wikidataInfluenceEdges(links: WikidataLink[], raws: any[]): Edge[] {
   const byId = new Map(raws.map((r) => [r.id, r]));
-  return links.map((l): Edge => {
+  return links.filter((l) => byId.has(l.source) && byId.has(l.target)).map((l): Edge => {
     const [from, to] = [byId.get(l.source), byId.get(l.target)];
     return {
       id: edgeId(l.source, "influenced_by", l.target),
@@ -224,8 +224,12 @@ export function graphChecks(graph: Graph): string[] {
 }
 
 function main() {
-  const raws = readdirSync(join(DATA_DIR, "00-raw")).map((f) => JSON.parse(readFileSync(join(DATA_DIR, "00-raw", f), "utf8")));
-  const nodes = raws.map((r) => workNode(r, JSON.parse(readFileSync(join(DATA_DIR, "01-profiles", `${r.id}.json`), "utf8"))));
+  // A work enters the graph once it has a profile (more-works-1.md: new works are ingested before they are profiled).
+  const ingested = readdirSync(join(DATA_DIR, "00-raw")).map((f) => JSON.parse(readFileSync(join(DATA_DIR, "00-raw", f), "utf8")));
+  const raws = ingested.filter((r) => existsSync(join(DATA_DIR, "01-profiles", `${r.id}.json`)));
+  if (raws.length < ingested.length) console.log(`${ingested.length - raws.length} ingested works not profiled yet, left out with their edges.`);
+  const inGraph = new Set(raws.map((r) => r.id));
+  const nodes =raws.map((r) => workNode(r, JSON.parse(readFileSync(join(DATA_DIR, "01-profiles", `${r.id}.json`), "utf8"))));
   const filtered: FilteredEdge[] = JSON.parse(readFileSync(join(DATA_DIR, "04-filtered.json"), "utf8"));
   const all = filtered.filter((e) => !e.dropped).map(judgedEdge);
   console.log(`Before the cap: ${degreeReport(raws.map((r) => r.id), all)}`);
@@ -236,7 +240,7 @@ function main() {
     wikidataInfluenceEdges(JSON.parse(readFileSync(join(DATA_DIR, "00-wikidata-links.json"), "utf8")), raws),
     existsSync(confirmedFile) ? wikipediaInfluenceEdges(JSON.parse(readFileSync(confirmedFile, "utf8")).influences) : [],
   );
-  const factual = [...adaptationEdges(raws), ...influences];
+  const factual = [...adaptationEdges(raws), ...influences].filter((e) => inGraph.has(e.source) && inGraph.has(e.target));
   const conceptsFile = JSON.parse(readFileSync(join(DATA_DIR, "05-concepts.json"), "utf8"));
   const concepts: Concept[] = conceptsFile.kept;
   const embodies = concepts.flatMap((c) => embodiesEdges(c, `${conceptsFile.model} ${conceptsFile.prompt_version}`));
