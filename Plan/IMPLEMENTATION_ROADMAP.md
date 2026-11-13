@@ -2,7 +2,7 @@
 
 _Updated 2026-11-13 for a personal side project: evenings and weekends, no budget beyond a domain, hosted on Cloudflare Pages for now, self-hosted later._
 
-**Active milestone: 3.** Steps and checkboxes: [`milestones/milestone-3.md`](milestones/milestone-3.md). Milestones 0 to 2 are done: [`milestones/milestone-0.md`](milestones/milestone-0.md), [`milestones/milestone-1.md`](milestones/milestone-1.md), [`milestones/milestone-2.md`](milestones/milestone-2.md).
+**Active milestone: 3.** Steps and checkboxes: [`milestones/milestone-3.md`](milestones/milestone-3.md). Alongside it: the **More works** track, [`milestones/more-works-1.md`](milestones/more-works-1.md). Milestones 0 to 2 are done: [`milestones/milestone-0.md`](milestones/milestone-0.md), [`milestones/milestone-1.md`](milestones/milestone-1.md), [`milestones/milestone-2.md`](milestones/milestone-2.md).
 
 Each milestone gets its own step-by-step file in `milestones/` when it becomes active, or earlier for a part that does not depend on the previous milestone's result. This file keeps the goals, go/no-go criteria and decisions taken; the milestone file keeps the steps.
 
@@ -70,6 +70,18 @@ _Active. Steps: [`milestones/milestone-3.md`](milestones/milestone-3.md). Decide
 - Documented influences as factual edges, from Wikidata and Wikipedia sentences (added 2026-11-13; the first small version of the factual layer in `SCALING.md`).
 - A chosen landing neighbourhood. Never open on an empty canvas.
 - Runs locally and on an unlisted Cloudflare Pages link for showing people in person. No review gate: AI verdicts as they are, labelled AI-inferred.
+
+## More works (alongside Milestone 3)
+
+_Planned 2026-11-13. Steps: [`milestones/more-works-1.md`](milestones/more-works-1.md)._
+
+- Starts after Milestone 3 step 6, so new works go through the new ingest and get factual influence edges too.
+- Grow the graph in curated batches of about 30 works, deepening the five existing neighbourhoods. No new neighbourhood for now.
+- Same pipeline and prompts as Milestone 2 part B, made add-only: only new works are profiled, only pairs touching a new work are judged.
+- Each batch is about 30 profile calls and up to 270 judge and fix calls, roughly 2M input tokens. Each batch gets its own go-ahead.
+- The cap of 10 judged edges per work stays: strongest edges win, old or new.
+- **Ceiling: 1,000 works.** Up to there the app keeps loading one `graph.json` with no backend. Going past it needs the database and backend in [`SCALING.md`](SCALING.md), which belong to a later phase.
+- After each batch: click around, then decide whether to run another. Small and dense still wins: stop when new works stop adding good edges.
 
 ## Milestone 4: Publish and show people (optional, much later)
 
