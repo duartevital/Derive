@@ -2,7 +2,8 @@ import { useEffect, useRef, useState } from "react";
 import Sigma from "sigma";
 import type { Edge, Graph, Node } from "../../shared/types.ts";
 import { stress, toGraphology } from "./buildGraph.ts";
-import { EdgePanel, PANEL_WIDTH } from "./EdgePanel.tsx";
+import { EdgePanel, PANEL_WIDTH, type Spoilers } from "./EdgePanel.tsx";
+import { NodePanel } from "./NodePanel.tsx";
 import { expand, type Focus } from "./focus.ts";
 import { parseTrail, push, replay, trailSearch } from "./trail.ts";
 import { TRAIL_BAR_HEIGHT, TrailBar } from "./TrailBar.tsx";
@@ -34,12 +35,21 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   const container = useRef<HTMLDivElement>(null);
   const [data, setData] = useState<Graph | null>(null);
   const [error, setError] = useState<string | null>(null);
-  const [selected, setSelected] = useState<Node | null>(null);
+  // The selected node with its edges, for the node panel.
+  const [selected, setSelected] = useState<{ node: Node; edges: Edge[]; nodesById: Map<string, Node> } | null>(null);
   const [trailNodes, setTrailNodes] = useState<Node[]>([]);
   const [opened, setOpened] = useState<Opened | null>(null);
   const [fps, setFps] = useState<number | null>(null);
+  // D4: spoiler edges revealed during this visit.
+  const [revealed, setRevealed] = useState<Set<string>>(new Set());
+  const spoilers: Spoilers = { revealed, reveal: (id) => setRevealed((r) => new Set(r).add(id)) };
   // Lets the panel (React) reach the renderer (effect).
-  const api = useRef<{ openEdge: (id: string) => void; closeEdge: () => void; select: (id: string) => void } | null>(null);
+  const api = useRef<{
+    openEdge: (id: string) => void;
+    closeEdge: () => void;
+    select: (id: string) => void;
+    hoverEdge: (id: string | null) => void;
+  } | null>(null);
 
   useEffect(() => {
     fetch(src)
@@ -67,6 +77,10 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
 
     let focus: Focus = replay(trail, neighbors)!;
     const showTrail = () => setTrailNodes(trail.map((id) => nodesById.get(id)!).filter(Boolean));
+    const showSelected = (id: string) => {
+      const node = nodesById.get(id);
+      setSelected(node ? { node, edges: g.edges(id).map((e) => edgesById.get(e)!).filter(Boolean), nodesById } : null);
+    };
     let sharp = new Set(focus.shown);
     let hoveredEdge: string | null = null;
     let openedEdge: string | null = null;
@@ -145,7 +159,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     // measured in screen pixels at the current camera, then scaled. The right
     // side is kept clear for the edge panel, so opening it never moves the graph.
     const PAD = 70; // room for labels
-    const HEADER = 120; // room for the title, concept definition and hint at the top left
+    const HEADER = 120; // room at the top (the controls bar comes in Milestone 3 step 5)
     const fitFocus = (duration: number) => {
       const camera = renderer.getCamera();
       const { width, height } = renderer.getDimensions();
@@ -195,6 +209,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       const node = next.selected;
       const before = sharp;
       focus = next;
+      hoveredEdge = null; // a panel row under the mouse is gone after the move
       sharp = new Set(focus.shown);
       if (openedEdge && !isBright(openedEdge)) closeEdge();
       const joining = new Set(focus.shown.filter((n) => !before.has(n)));
@@ -207,7 +222,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         renderer.refresh();
       }
       fitFocus(ANIMATION_MS);
-      setSelected(nodesById.get(node) ?? null);
+      showSelected(node);
     };
     // A click adds to the trail and to the browser history.
     const select = (node: string) => {
@@ -224,10 +239,15 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       show(replay(trail, neighbors)!);
       showTrail();
     };
-    api.current = { openEdge, closeEdge, select };
+    // Hovering a node panel row highlights its edge (all of them are bright edges).
+    const hoverEdge = (edge: string | null) => {
+      hoveredEdge = edge && g.hasEdge(edge) ? edge : null;
+      renderer.refresh();
+    };
+    api.current = { openEdge, closeEdge, select, hoverEdge };
     window.addEventListener("popstate", onPopState);
     fitFocus(0);
-    setSelected(nodesById.get(start) ?? null);
+    showSelected(start);
     showTrail();
 
     // The dim layer is not interactive: ignore anything outside the focus.
@@ -287,11 +307,6 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   return (
     <>
       <div ref={container} style={{ position: "absolute", inset: 0, background: BACKGROUND }} />
-      <div style={{ position: "absolute", left: 16, top: 12, fontSize: 13, maxWidth: 560 }}>
-        {selected?.title ?? "Loading…"}
-        {selected?.kind === "concept" && <div style={{ opacity: 0.75, marginTop: 2 }}>Concept: {selected.description}</div>}
-        <div style={{ opacity: 0.55, marginTop: 2 }}>Click a bright work or concept to move there, or a line to see why it exists.</div>
-      </div>
       <p style={{ position: "absolute", left: 16, bottom: TRAIL_BAR_HEIGHT + 8, margin: 0, fontSize: 12, opacity: 0.6 }}>
         {placeholder
           ? "Placeholder data: edges are not real connections."
@@ -299,12 +314,23 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         {fps !== null && ` · ${fps} fps`}
       </p>
       <TrailBar trail={trailNodes} onSelect={(id) => api.current?.select(id)} />
-      {opened && (
+      {opened ? (
         <EdgePanel
           {...opened}
+          spoilers={spoilers}
           onOpen={(id) => api.current?.openEdge(id)}
           onClose={() => api.current?.closeEdge()}
         />
+      ) : (
+        selected && (
+          <NodePanel
+            {...selected}
+            spoilers={spoilers}
+            onTravel={(id) => api.current?.select(id)}
+            onOpenEdge={(id) => api.current?.openEdge(id)}
+            onHoverEdge={(id) => api.current?.hoverEdge(id)}
+          />
+        )
       )}
     </>
   );

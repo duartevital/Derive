@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import type { Edge, Node } from "../../shared/types.ts";
 import { CONCEPT_COLOR, DIMENSION_COLOR, MEDIUM_STYLE } from "./style.ts";
 import { TRAIL_BAR_HEIGHT } from "./TrailBar.tsx";
@@ -6,7 +7,7 @@ import { TRAIL_BAR_HEIGHT } from "./TrailBar.tsx";
 
 export const PANEL_WIDTH = 380;
 
-const DIMENSION_LABEL: Record<Edge["dimension"], string> = {
+export const DIMENSION_LABEL: Record<Edge["dimension"], string> = {
   embodies: "Embodies",
   theme: "Theme",
   question: "Question",
@@ -18,10 +19,55 @@ const DIMENSION_LABEL: Record<Edge["dimension"], string> = {
   related_concept: "Related concept",
 };
 
-function provenanceLabel(e: Edge): string {
+export function provenanceLabel(e: Edge): string {
   if (e.provenance === "factual") return "Documented fact";
   if (e.provenance === "ai_inferred") return e.reviewed ? "AI-inferred, reviewed" : "AI-inferred, not yet reviewed";
   return e.provenance === "curated" ? "Curated" : "Community";
+}
+
+// Shared by the edge and node panels: the right-hand slot above the trail bar.
+export const PANEL_STYLE: CSSProperties = {
+  position: "absolute",
+  top: 0,
+  right: 0,
+  bottom: TRAIL_BAR_HEIGHT,
+  width: PANEL_WIDTH,
+  boxSizing: "border-box",
+  padding: "20px 22px",
+  overflowY: "auto",
+  background: "rgba(17, 20, 27, 0.94)",
+  borderLeft: "1px solid #232836",
+  fontSize: 14,
+  lineHeight: 1.45,
+};
+
+// D4: a spoiler edge shows a reveal button in place of its explanation until
+// clicked; the reveal lasts for the visit (the set lives in GraphCanvas).
+export interface Spoilers {
+  revealed: Set<string>;
+  reveal: (edgeId: string) => void;
+}
+
+export function Explanation({ edge, spoilers, style }: { edge: Edge; spoilers: Spoilers; style?: CSSProperties }) {
+  if (!edge.spoiler || spoilers.revealed.has(edge.id)) return <span style={style}>{edge.explanation}</span>;
+  return (
+    <button
+      onClick={(ev) => {
+        ev.stopPropagation();
+        spoilers.reveal(edge.id);
+      }}
+      title="This link rests on an ending, twist or late reveal"
+      style={{ ...style, display: "inline-block", padding: "2px 8px", border: "1px dashed #4a5163", borderRadius: 4, background: "none", color: "#b9bfcc", font: "inherit", fontSize: 13, cursor: "pointer" }}
+    >
+      Spoiler: reveal
+    </button>
+  );
+}
+
+export function Mark({ node }: { node: Node }) {
+  if (node.kind === "concept")
+    return <span style={{ width: 7, height: 7, borderRadius: "50%", border: `1.5px solid ${CONCEPT_COLOR}`, flex: "none" }} />;
+  return <span style={{ width: 9, height: 9, borderRadius: 2, background: node.medium ? MEDIUM_STYLE[node.medium].color : CONCEPT_COLOR, flex: "none" }} />;
 }
 
 function Endpoint({ node }: { node: Node }) {
@@ -67,6 +113,7 @@ export function EdgePanel({
   source,
   target,
   others,
+  spoilers,
   onOpen,
   onClose,
 }: {
@@ -74,27 +121,13 @@ export function EdgePanel({
   source: Node;
   target: Node;
   others: Edge[]; // other edges between the same pair
+  spoilers: Spoilers;
   onOpen: (id: string) => void;
   onClose: () => void;
 }) {
   const isUrl = /^https?:\/\//.test(edge.source_ref);
   return (
-    <aside
-      style={{
-        position: "absolute",
-        top: 0,
-        right: 0,
-        bottom: TRAIL_BAR_HEIGHT,
-        width: PANEL_WIDTH,
-        boxSizing: "border-box",
-        padding: "20px 22px",
-        overflowY: "auto",
-        background: "rgba(17, 20, 27, 0.94)",
-        borderLeft: "1px solid #232836",
-        fontSize: 14,
-        lineHeight: 1.45,
-      }}
-    >
+    <aside style={PANEL_STYLE}>
       <button
         onClick={onClose}
         aria-label="Close"
@@ -112,7 +145,9 @@ export function EdgePanel({
         <span style={{ textTransform: "uppercase", opacity: 0.8 }}>{DIMENSION_LABEL[edge.dimension]}</span>
       </div>
 
-      <p style={{ fontSize: 21, lineHeight: 1.35, margin: "10px 0 18px", color: "#eef0f4" }}>{edge.explanation}</p>
+      <p style={{ fontSize: 21, lineHeight: 1.35, margin: "10px 0 18px", color: "#eef0f4" }}>
+        <Explanation edge={edge} spoilers={spoilers} />
+      </p>
 
       <dl style={{ display: "grid", gridTemplateColumns: "auto 1fr", gap: "6px 14px", margin: 0, fontSize: 13 }}>
         <dt style={{ opacity: 0.55 }}>Strength</dt>
@@ -141,26 +176,24 @@ export function EdgePanel({
         <div style={{ marginTop: 20 }}>
           <div style={{ fontSize: 12, opacity: 0.55, marginBottom: 6 }}>Also connected by</div>
           {others.map((o) => (
-            <button
+            // A div, not a button: it may hold the spoiler reveal button.
+            <div
               key={o.id}
+              role="button"
+              tabIndex={0}
               onClick={() => onOpen(o.id)}
+              onKeyDown={(ev) => ev.key === "Enter" && onOpen(o.id)}
               style={{
-                display: "block",
-                width: "100%",
-                textAlign: "left",
-                background: "none",
                 border: "1px solid #232836",
                 borderRadius: 6,
-                color: "inherit",
                 padding: "6px 8px",
                 marginBottom: 6,
                 cursor: "pointer",
-                font: "inherit",
                 fontSize: 13,
               }}
             >
-              <span style={{ color: DIMENSION_COLOR[o.dimension] }}>{DIMENSION_LABEL[o.dimension]}</span> — {o.explanation}
-            </button>
+              <span style={{ color: DIMENSION_COLOR[o.dimension] }}>{DIMENSION_LABEL[o.dimension]}</span> — <Explanation edge={o} spoilers={spoilers} />
+            </div>
           ))}
         </div>
       )}
