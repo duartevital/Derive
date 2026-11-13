@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-x-files-1993",
+  "a": "dracula-1897",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Van Helsing fights with crucifixes and blood transfusions in the same kit. Dana Scully, a devout medical scientist, also holds faith and science together while cases keep testing her rationalism.",
+    "evidence_a": "Van Helsing's arsenal of crucifixes, wafers and blood transfusions",
+    "evidence_b": "Dana Scully, the devout medical scientist",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Dracula's faith and science are tools used together against a known enemy, while Scully's pairing is an inner tension, so the match is looser than it sounds.",
+    "spoiler": false
+  }
+}

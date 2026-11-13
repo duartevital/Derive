@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__pet-sounds-1966",
+  "a": "ok-computer-1997",
+  "b": "pet-sounds-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Sweet, soothing music over sad words and an album sequenced as one whole with no plot fits many albums, and the warm, sincere Pet Sounds is opposite in temperature and stance to the cold, ironic OK Computer.",
+    "evidence_a": "lullaby-like sweetness over hollow words",
+    "evidence_b": "upbeat, sweet music over longing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Bright-over-sad is a common pop device, so the link would not survive swapping in another album.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-sense-of-an-ending-2011",
+  "a": "majoras-mask-2000",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Majora's Mask's repeating three-day loop and doomed town share only a loose notion of revisiting the past with Tony Webster's retrospective self-scrutiny, which is too thin and differs in mechanism and tone.",
+    "evidence_a": "The seventy-two-hour loop under the grimacing moon",
+    "evidence_b": "Tony's reread bitter letter and withheld diary",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Revisiting the past is a generic device, and the loop is literal while the memoir's revision is psychological.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-x-files-1993",
+  "a": "ok-computer-1997",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry late-1990s paranoia and a cool palette, but that is a shared era and mood category, and OK Computer's aliens are an escape fantasy while The X-Files' aliens are an invasion.",
+    "evidence_a": "Paranoid dread under calm passages",
+    "evidence_b": "Paranoid unease around smoke-wreathed insiders",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared paranoia fits many 1990s works, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

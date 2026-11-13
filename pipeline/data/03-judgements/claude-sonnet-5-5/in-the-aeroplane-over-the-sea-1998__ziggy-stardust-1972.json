@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__ziggy-stardust-1972",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "ziggy-stardust-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both albums end in a communal catharsis, but one is a ragged, fuzzed dream mythology and the other a glam rock-star parable, so the overlap is generic album shape and not a specific shared idea.",
+    "evidence_a": "Ragged full-band singalong surge",
+    "evidence_b": "Ziggy begging the crowd to take his hands",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are 'concept albums' with loose myths and a crowd-facing finale, which is too common a trait to justify a line.",
+    "spoiler": false
+  }
+}

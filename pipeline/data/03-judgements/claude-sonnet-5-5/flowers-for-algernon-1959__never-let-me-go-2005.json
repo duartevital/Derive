@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__never-let-me-go-2005",
+  "a": "flowers-for-algernon-1959",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Charlie Gordon's trusting progress reports show us how he is being used before he sees it himself. Kathy H.'s chatty memories of Hailsham leak the same unease through euphemism and hints.",
+    "evidence_a": "Charlie Gordon's misspelled, trusting progress reports",
+    "evidence_b": "Kathy H.'s calm, euphemistic recollections of school",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Dramatic irony through a naive first-person narrator is common, and in Flowers the narrator later overtakes the audience while Kathy never does.",
+    "spoiler": false
+  }
+}

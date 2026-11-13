@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__papers-please-2013",
+  "a": "bleak-house-1853",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is to blame for the suffering a system causes when everyone in it is only doing a job? Chancery's lawyers drain hopeful suitors by routine. The Arstotzka border inspector turns people away by stamp.",
+    "evidence_a": "The Court of Chancery and its endless lawsuit",
+    "evidence_b": "The Arstotzka checkpoint inspector with approve and deny stamps",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Any story about bureaucracy, such as Kafka's The Trial, would fit, and Bleak House's lawyers are bystanders to victims while the inspector is the one who must choose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "synecdoche-new-york-2008__white-noise-1985",
+  "a": "synecdoche-new-york-2008",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Caden's warehouse replica of New York grows until he cannot tell rehearsal from life. In White Noise, an agency treats a real toxic cloud as a drill. The most photographed barn vanishes behind its own signs.",
+    "evidence_a": "Caden's full-scale replica of the city in the warehouse",
+    "evidence_b": "The toxic cloud treated as a simulation rehearsal, and the most photographed barn",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Caden's replica is a personal artistic obsession, while DeLillo's simulations are mass-media and bureaucratic, so the shared idea may be looser than it sounds.",
+    "spoiler": false
+  }
+}

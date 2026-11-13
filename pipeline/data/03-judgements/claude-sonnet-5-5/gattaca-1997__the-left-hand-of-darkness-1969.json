@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__the-left-hand-of-darkness-1969",
+  "a": "gattaca-1997",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a cool, restrained tone and a quiet ending, but that is common to literary science fiction, and their central ideas (genetic ranking versus removed gender) do not meet in a concrete way.",
+    "evidence_a": "Vincent's cool, controlled melancholy",
+    "evidence_b": "Genly Ai's restrained, report-like voice",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared restraint and quiet grief would fit many serious science fiction works, so the line fails the swap test.",
+    "spoiler": false
+  }
+}

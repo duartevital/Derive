@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__majoras-mask-2000",
+  "a": "flowers-for-algernon-1959",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread of a known deadline, but one is a personal mental decline and the other a looping apocalypse, so the overlap is generic doom and no specific shared idea.",
+    "evidence_a": "Algernon the mouse, whose decline foretells the protagonist's fate",
+    "evidence_b": "The grimacing moon and countdown clock",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Many stories use a visible countdown or foreshadowed fate, so the link says nothing particular about these two.",
+    "spoiler": false
+  }
+}

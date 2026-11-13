@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__ok-computer-1997",
+  "a": "detroit-become-human-2018",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The landfill image appears in both, but one is a literal dump of discarded androids and the other a metaphor for buried feeling, so the link is a surface echo and the earnest melodrama of one clashes with the numbed detachment of the other.",
+    "evidence_a": "Landfill of broken androids",
+    "evidence_b": "Heart like a landfill",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared landfill is a coincidence of imagery, and the works differ in tone, stance and what the image means.",
+    "spoiler": false
+  }
+}

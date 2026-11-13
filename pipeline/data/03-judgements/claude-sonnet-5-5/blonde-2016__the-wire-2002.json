@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__the-wire-2002",
+  "a": "blonde-2016",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.736,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Blonde's hazy, drifting private memory and The Wire's flat, unsentimental institutional ensemble share no specific idea beyond loose bleakness, so any similarly sad work would fit as well.",
+    "evidence_a": "Guitar loops with no drums",
+    "evidence_b": "Gospel-blues theme re-recorded each cycle",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both avoid score-driven catharsis and end on unresolved notes, but that is too generic to anchor a line.",
+    "spoiler": false
+  }
+}

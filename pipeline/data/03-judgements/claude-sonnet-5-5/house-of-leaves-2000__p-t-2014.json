@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__p-t-2014",
+  "a": "house-of-leaves-2000",
+  "b": "p-t-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn a family home into a disorienting space with domestic damage beneath, but that is a general haunted-house pattern, and the works handle it differently (a vast descending maze with layered scholarship versus one short looping hallway).",
+    "evidence_a": "The ash-gray labyrinth inside the Virginia house",
+    "evidence_b": "The looping L-shaped corridor",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any haunted-house story pairs a mundane home with hidden family trauma, so the link passes the swap test poorly.",
+    "spoiler": false
+  }
+}

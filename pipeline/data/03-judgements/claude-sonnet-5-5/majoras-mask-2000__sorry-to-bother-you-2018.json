@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__sorry-to-bother-you-2018",
+  "a": "majoras-mask-2000",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is borrowed identity, but Majora's Mask uses transformation masks for access while Sorry to Bother You uses the white voice as class critique, so the handling and point differ.",
+    "evidence_a": "Masks that change the hero's form and how others react",
+    "evidence_b": "The borrowed white voice",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Disguise granting access is a common trope, and here it serves opposite purposes: play mechanic versus social satire.",
+    "spoiler": false
+  }
+}

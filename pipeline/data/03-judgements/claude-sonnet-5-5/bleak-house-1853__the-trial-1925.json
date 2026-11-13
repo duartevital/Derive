@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__the-trial-1925",
+  "a": "bleak-house-1853",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What becomes of people who give their lives to a legal process that never needs to end? Bleak House's Jarndyce and Jarndyce suit drains its hopeful claimants. Josef K.'s court keeps him tied to lawyers and postponement.",
+    "evidence_a": "The endless Chancery suit of Jarndyce and Jarndyce",
+    "evidence_b": "Josef K.'s shadow court and its indefinite postponement",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is a fairly obvious pairing, and Bleak House satirises a real institution with a social aim while The Trial is an opaque, almost metaphysical court.",
+    "spoiler": false
+  }
+}

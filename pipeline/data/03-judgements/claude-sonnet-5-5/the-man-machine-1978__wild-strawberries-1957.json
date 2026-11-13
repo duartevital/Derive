@@ -1,0 +1,25 @@
+{
+  "pair": "the-man-machine-1978__wild-strawberries-1957",
+  "a": "the-man-machine-1978",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared elegiac warmth under a cool surface is too general, and the works differ in structure, subject and texture, so no specific shared idea survives the swap test.",
+    "evidence_a": "The elegiac glow beneath the mechanical surface",
+    "evidence_b": "Elegiac tenderness of Isak's memories of the berry patch",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Emotional distance is central to both, but in one it is a pose of impersonal precision and in the other a personal failing, so the comparison is superficial.",
+    "spoiler": false
+  }
+}

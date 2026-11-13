@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-up-bird-chronicle-1994__yume-nikki-2004",
+  "a": "the-wind-up-bird-chronicle-1994",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Toru Okada sits alone at the bottom of a dry well and reaches a parallel hotel room where his real conflict plays out. Madotsuki sleeps in her bed and enters a dream hub of doors. Stillness is the way in.",
+    "evidence_a": "Toru Okada in the dry well reaching the parallel hotel room",
+    "evidence_b": "Madotsuki's bed as threshold to the dream hub of doors",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Entering an inner world from a bedroom or enclosed space is a common device, and Toru is passive while Madotsuki actively explores, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

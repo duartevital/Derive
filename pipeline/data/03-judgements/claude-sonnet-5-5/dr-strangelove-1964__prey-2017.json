@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__prey-2017",
+  "a": "dr-strangelove-1964",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.742,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a Cold War backdrop and institutional settings, which is shared setting and era, while the satirical doomsday-machine farce and the paranoid memory-wipe survival horror share no specific idea.",
+    "evidence_a": "The doomsday machine nobody was told about",
+    "evidence_b": "Talos-style memory-wiped protagonist on the Cold War-era orbital station",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve institutions whose Cold War secrets spiral beyond control, but this is too generic to hold.",
+    "spoiler": false
+  }
+}

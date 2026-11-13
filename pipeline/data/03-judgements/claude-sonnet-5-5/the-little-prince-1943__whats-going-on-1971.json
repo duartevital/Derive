@@ -1,0 +1,25 @@
+{
+  "pair": "the-little-prince-1943__whats-going-on-1971",
+  "a": "the-little-prince-1943",
+  "b": "whats-going-on-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Criticism of a hard world delivered with tenderness instead of outrage. The businessman who claims to own stars is met with deadpan calm. Marvin Gaye meets war and neglect with a softly asked 'what's going on'.",
+    "evidence_a": "The businessman who owns stars, presented deadpan",
+    "evidence_b": "The hushed, multitracked 'what's going on' question",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Gentle satire of adult absurdity and mournful protest over war and poverty are different registers, so the shared tenderness may be thin.",
+    "spoiler": false
+  }
+}

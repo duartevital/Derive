@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sounds-1966__the-great-gatsby-1925",
+  "a": "pet-sounds-1966",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Sad feeling under a bright, polished surface is common to many works, and the two differ in cause, with inner doubt in one and class and wealth in the other.",
+    "evidence_a": "Sunny harmonies over longing",
+    "evidence_b": "Gatsby's green light and glittering parties",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wistful longing beneath glamour fits countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

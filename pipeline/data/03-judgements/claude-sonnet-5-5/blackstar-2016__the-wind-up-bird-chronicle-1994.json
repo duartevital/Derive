@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-wind-up-bird-chronicle-1994",
+  "a": "blackstar-2016",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both leave their meaning partly unexplained, but that is common to ambiguous art, and their moods differ: Blackstar is a staged farewell with brooding menace, while Murakami's novel is a deadpan domestic search.",
+    "evidence_a": "Closing piece that withholds a definitive meaning",
+    "evidence_b": "Unexplained mysteries around the dry well and the cheek mark",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Open-endedness and uncanny ambiguity are shared by countless works and do not tie these two together specifically.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__what-remains-of-edith-finch-2017",
+  "a": "blue-1971",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair tender sorrow with intimate, vignette-based memory, but that is a broad shared register, and their treatment of the child and the past differs (cryptic withholding versus a journal handed down).",
+    "evidence_a": "Little Green, the lullaby-like piece to a given-up daughter",
+    "evidence_b": "Edith's journal addressed to her unborn child",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Separate vignettes held together by one intimate, elegiac voice describes many memoir-like albums and anthology stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__pet-sounds-1966",
+  "a": "ghost-in-the-shell-1995",
+  "b": "pet-sounds-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve doubt about an authentic inner self, but the cold, clinical cyberpunk identity puzzle and the warm, sunny confessional about love and growing up share no concrete idea beyond that general loneliness.",
+    "evidence_a": "The protagonist's doubt about her ghost inside a replaceable shell",
+    "evidence_b": "The narrator's self-doubt and alienation in love songs",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared existential unease is generic, and the moods and aesthetics are opposites, cold and detached against warm and vulnerable.",
+    "spoiler": false
+  }
+}

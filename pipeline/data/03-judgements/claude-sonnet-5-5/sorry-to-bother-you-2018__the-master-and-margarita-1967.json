@@ -1,0 +1,25 @@
+{
+  "pair": "sorry-to-bother-you-2018__the-master-and-margarita-1967",
+  "a": "sorry-to-bother-you-2018",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are absurdist satires with menace under the jokes, but that fits many satires, and the systems differ: one absorbs truth for profit, the other denies it as madness.",
+    "evidence_a": "Cassius's white voice and the corporate escalation",
+    "evidence_b": "Woland's retinue humiliating Moscow officials",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Satire of a repressive or exploitative system with grotesque escalation is a broad genre trait, not a specific shared idea.",
+    "spoiler": false
+  }
+}

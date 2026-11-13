@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__the-metamorphosis-1915",
+  "a": "brave-new-world-1932",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Horror told in a flat, practical voice. Gregor Samsa wakes as an insect and worries about catching his train. The hatchery tour in Brave New World chats cheerfully about engineered castes, and the comedy curdles the same way.",
+    "evidence_a": "The hatchery tour's cheerful, deadpan talk of engineered castes and casual death",
+    "evidence_b": "Gregor Samsa, an insect in bed, worried about missing his train",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan delivery of the monstrous is common to many satires, and the two works differ in scale, one a social system and the other a single room.",
+    "spoiler": false
+  }
+}

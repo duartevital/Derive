@@ -1,0 +1,25 @@
+{
+  "pair": "little-nightmares-2017__spirited-away-2001",
+  "a": "little-nightmares-2017",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Six, a child in a yellow raincoat, crosses a vessel where bloated guests gorge on feasts. Chihiro's parents eat food meant for others and become pigs. Appetite here marks who turns into less than human.",
+    "evidence_a": "Bloated, suited guests gorging at the feasts on the vessel while Six hides",
+    "evidence_b": "Chihiro's parents eating the food trap and turning into pigs",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Gluttony as a moral marker is a common fable motif, and the two works use it differently, one as class predation and the other as a comment on consumer excess.",
+    "spoiler": false
+  }
+}

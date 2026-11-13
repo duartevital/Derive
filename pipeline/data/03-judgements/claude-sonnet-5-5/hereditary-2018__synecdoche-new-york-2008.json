@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__synecdoche-new-york-2008",
+  "a": "hereditary-2018",
+  "b": "synecdoche-new-york-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Annie builds miniature rooms of her own family's life. Caden builds a full-scale replica of his own life with actors. The model starts to make the real people around them feel like figures placed by someone else.",
+    "evidence_a": "Annie's dollhouse miniatures of her family's life",
+    "evidence_b": "Caden's full-scale replica of his life in the warehouse",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The two works use the model for different ends, one as occult plot machinery and the other as a study of art swallowing life, so the parallel is more visual than thematic.",
+    "spoiler": false
+  }
+}

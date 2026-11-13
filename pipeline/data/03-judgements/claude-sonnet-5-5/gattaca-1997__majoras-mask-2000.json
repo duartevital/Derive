@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__majoras-mask-2000",
+  "a": "gattaca-1997",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is borrowed identity, but Vincent's nightly deception under genetic sorting and the protagonist's mask transformations in Majora's Mask differ in purpose and weight, so the link is too loose to hold.",
+    "evidence_a": "Vincent passing with another man's blood and urine samples",
+    "evidence_b": "Masks that turn the hero into other creatures",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Masks in Majora's Mask are a gameplay tool for access, while Gattaca's borrowed identity is a sustained act of concealment under discrimination, so the shared theme is only superficial.",
+    "spoiler": false
+  }
+}

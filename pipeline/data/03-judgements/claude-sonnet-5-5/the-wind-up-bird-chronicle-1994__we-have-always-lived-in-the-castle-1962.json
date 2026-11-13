@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-up-bird-chronicle-1994__we-have-always-lived-in-the-castle-1962",
+  "a": "the-wind-up-bird-chronicle-1994",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Calm domestic routine hiding violence is the only overlap, and it fits many unsettling domestic stories, while the works differ in voice, stakes and what the calm conceals.",
+    "evidence_a": "Toru's pasta and errands beside tales of flaying",
+    "evidence_b": "Merricat's tea and gardening beside the poisoning",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calm narration over hidden violence is a common domestic-gothic device, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

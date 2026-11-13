@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__the-turn-of-the-screw-1898",
+  "a": "p-t-2014",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both withhold the explanation of a past household tragedy and breed dread in a closed domestic space, but that is the common ghost-story pattern, and the profiles tie the ambiguity to different sources (a looping corridor versus a governess's possibly projected sightings).",
+    "evidence_a": "The looping L-shaped corridor with the radio",
+    "evidence_b": "The governess's unverifiable sightings of the dead servants",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any haunted-house story withholds its backstory and builds claustrophobic dread, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

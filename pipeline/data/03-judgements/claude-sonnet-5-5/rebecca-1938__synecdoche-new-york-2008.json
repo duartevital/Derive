@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__synecdoche-new-york-2008",
+  "a": "rebecca-1938",
+  "b": "synecdoche-new-york-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only concrete overlap is a burning house, which in Rebecca is the ending and in Synecdoche is a deadpan running gag, so the two share an image but not an idea.",
+    "evidence_a": "Fire glowing on the horizon",
+    "evidence_b": "House perpetually on fire",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A shared fire image is a coincidence, and the dead rival versus art-swallowing-life themes handle their ideas in unrelated ways.",
+    "spoiler": false
+  }
+}

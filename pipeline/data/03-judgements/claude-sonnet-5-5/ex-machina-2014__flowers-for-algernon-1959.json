@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__flowers-for-algernon-1959",
+  "a": "ex-machina-2014",
+  "b": "flowers-for-algernon-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared idea of makers treating an engineered mind as a test specimen fits many creation stories, and the two works differ in tone, structure and whose mind is tested.",
+    "evidence_a": "Ava, tested in Nathan's sessions",
+    "evidence_b": "Charlie Gordon, treated as an experiment by the scientists",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Frankenstein, Blade Runner or Never Let Me Go would fit the same line equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

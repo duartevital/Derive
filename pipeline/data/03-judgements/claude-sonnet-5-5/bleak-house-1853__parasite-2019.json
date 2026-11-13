@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__parasite-2019",
+  "a": "bleak-house-1853",
+  "b": "parasite-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The nearest link is the poor body crossing into rich space (Tom-All-Alone's disease versus the Parks' noticing of odour), but contagion and smell as class marker do different work, so it stays a general class-satire resemblance.",
+    "evidence_a": "Tom-All-Alone's disease reaching the heroine",
+    "evidence_b": "Mr Park's disgust at the smell",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Contagion that proves class separation false is not the same as smell that reinforces class separation, so the link is forced.",
+    "spoiler": false
+  }
+}

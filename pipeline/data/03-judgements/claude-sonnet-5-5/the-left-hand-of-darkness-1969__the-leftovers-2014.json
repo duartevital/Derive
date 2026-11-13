@@ -1,0 +1,25 @@
+{
+  "pair": "the-left-hand-of-darkness-1969__the-leftovers-2014",
+  "a": "the-left-hand-of-darkness-1969",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Le Guin's faith in unknowing is a serene balance of light and dark, while the unexplained Departure drives grief and false saviors, so the shared idea of not-knowing is too loose to hold.",
+    "evidence_a": "The Handdara faith in unknowing and foretelling that answers the wrong question",
+    "evidence_b": "The never-explained disappearance of 2% of humanity",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Unknowing is a calm practice in one work and an unbearable wound in the other, so the connection is only a surface echo.",
+    "spoiler": false
+  }
+}

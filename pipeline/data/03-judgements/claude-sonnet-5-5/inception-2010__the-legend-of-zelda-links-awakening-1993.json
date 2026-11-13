@@ -1,0 +1,25 @@
+{
+  "pair": "inception-2010__the-legend-of-zelda-links-awakening-1993",
+  "a": "inception-2010",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a world you cannot prove real matter less if its people matter to you? Cobb keeps spinning his top to check reality. Link learns that Koholint Island and its residents may be only a sleeper's dream.",
+    "evidence_a": "Cobb's spinning top as a reality check he never finishes observing",
+    "evidence_b": "Koholint Island revealed by the mural as a sleeper's dream",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The link rests on the shared dream setting, and the two works answer the question from opposite sides, one about holding on to a dream and the other about leaving it.",
+    "spoiler": true
+  }
+}

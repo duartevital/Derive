@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__wild-strawberries-1957",
+  "a": "story-of-your-life-1998",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both blend a present-day frame with intimate memory and end in calm acceptance, but that is a common pattern, and the future-told daughter and the regretful past of Isak's drive differ in function.",
+    "evidence_a": "Narrator's second-person memories of her daughter, interleaved with deciphering the aliens' language",
+    "evidence_b": "Isak's single-day drive interrupted by dreams and memories",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works braid a present frame with memory, and here one looks forward to a fated loss while the other looks back with regret.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__the-x-files-1993",
+  "a": "alan-wake-2010",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared flashlight in night woods and the paranoid, dryly funny dread are common to supernatural thrillers, and the flashlight means different things in each (a survival weapon versus an investigator's tool).",
+    "evidence_a": "Flashlight beam burning away shadow",
+    "evidence_b": "Flashlight beam in night woods",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any horror or mystery set in dark woods uses flashlights and paranoia, so the link is only genre texture.",
+    "spoiler": false
+  }
+}

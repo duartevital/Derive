@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__prey-2017",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a protagonist used as a tool by an institution, but that is a broad shared setup, and Evangelion's family trauma and merged souls have no real counterpart in Prey's amnesia and empathy test.",
+    "evidence_a": "Shinji, conscripted by his father to pilot the Eva",
+    "evidence_b": "Morgan Yu, whose memory is wiped by Transtar",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The pairing rests on generic institutional exploitation and identity themes that fit many science fiction works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__outer-wilds-2019",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can curiosity be ethical when its cost is unknowable? Dyer decodes the carved murals of the alien city under the mountains. The Hatchling pieces together the Nomai's spiral wall-writing. Each reading brings pity for the dead and a price.",
+    "evidence_a": "Dyer decoding the carved murals in the alien stone city",
+    "evidence_b": "The Hatchling reading the Nomai's spiral wall-writing",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Outer Wilds treats curiosity as worthwhile and redemptive while Lovecraft treats it as a trespass to warn against, so the shared question is answered in opposite ways.",
+    "spoiler": false
+  }
+}

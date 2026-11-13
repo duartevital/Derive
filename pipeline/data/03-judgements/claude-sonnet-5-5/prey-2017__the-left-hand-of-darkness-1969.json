@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__the-left-hand-of-darkness-1969",
+  "a": "prey-2017",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Prey's erasable memory and paranoia about disguised objects have no specific counterpart in Le Guin's study of gender, loyalty and trust on a frozen world, so only the generic science fiction outsider setting overlaps.",
+    "evidence_a": "Morgan Yu's memory wiped by neuromod removal",
+    "evidence_b": "Genly Ai, lone envoy on the planet Gethen",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve an isolated protagonist who must doubt received assumptions, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

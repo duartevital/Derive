@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__mrs-dalloway-1925",
+  "a": "majoras-mask-2000",
+  "b": "mrs-dalloway-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Clock Town keeps preparing its carnival while the grimacing moon falls. Clarissa Dalloway keeps planning her party while Big Ben tolls the half-hours. Festive bustle sits directly on dread, and small private griefs outweigh it.",
+    "evidence_a": "Clock Town's carnival preparations under the descending moon",
+    "evidence_b": "Clarissa Dalloway's party and Big Ben striking the half-hours",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Festivity over dread and a visible clock are common devices, and the doom in one is literal while in the other it is mortality in general.",
+    "spoiler": false
+  }
+}

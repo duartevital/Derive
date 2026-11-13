@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__synecdoche-new-york-2008",
+  "a": "slaughterhouse-five-1969",
+  "b": "synecdoche-new-york-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Death gets a flat, routine delivery that makes amusement and unease arrive together. Billy Pilgrim's shrugging \"So it goes\" follows each death. Hazel's house, perpetually on fire, is handled as an ordinary real-estate matter.",
+    "evidence_a": "The \"So it goes\" refrain after each death",
+    "evidence_b": "Hazel's perpetually burning house treated as routine real estate",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan treatment of death is common to many dark comedies, and the two devices work differently, one a verbal refrain and the other a situational absurdity.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__the-remains-of-the-day-1989",
+  "a": "gattaca-1997",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Vincent's nightly ritual of hiding his body to pass as someone else and Stevens's habit of suppressing feeling in the name of dignity both involve concealment, but they differ in kind and purpose, so the link is only loose resemblance.",
+    "evidence_a": "Vincent's nightly scrubbing and sample-swapping",
+    "evidence_b": "Stevens's emotional restraint as dignity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gattaca's voice-over is honest and its concealment is a survival tactic against an unjust system, while Stevens's concealment is self-deception, so the shared idea is superficial.",
+    "spoiler": false
+  }
+}

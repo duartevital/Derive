@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__heaven-or-las-vegas-1990",
+  "a": "frostpunk-2018",
+  "b": "heaven-or-las-vegas-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a fragile warmth against an ominous backdrop, which is too generic, and Frostpunk's oppressive moral dread has little in common with the album's ecstatic, dreamlike glow.",
+    "evidence_a": "The heated districts and the generator's glow against the cold",
+    "evidence_b": "The shimmering, reverb-soaked guitars with an undertow of unease",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragile warmth set against threat fits countless works, so the line would not tell anyone anything specific.",
+    "spoiler": false
+  }
+}

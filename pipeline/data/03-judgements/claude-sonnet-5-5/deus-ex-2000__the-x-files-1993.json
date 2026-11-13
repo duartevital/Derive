@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__the-x-files-1993",
+  "a": "deus-ex-2000",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are government conspiracy thrillers with paranoid mood and betrayal by the agent's own side, which fits many works in the genre, and the Deus Ex link relies on a mid-game reveal.",
+    "evidence_a": "Deus Ex's agent marked for death by his own counter-terror body",
+    "evidence_b": "The X-Files' Mulder betrayed by handlers and a shadow faction",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is the obvious conspiracy-thriller pairing and would hold for many other works, so it adds nothing a reader would not already guess.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__rosemarys-baby-1968",
+  "a": "inside-2016",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a protagonist managed by hidden handlers, but INSIDE is a wordless chase about collective control and Rosemary's Baby is a domestic story of spousal betrayal and gaslighting, so the overlap stays generic.",
+    "evidence_a": "The boy steering bodies with a mind-control helmet",
+    "evidence_b": "Rosemary, whose pregnancy is managed by her neighbors",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The control in INSIDE is institutional and mechanical, while the control in Rosemary's Baby is intimate and social, so the shared idea is only loose paranoia about being manipulated.",
+    "spoiler": false
+  }
+}

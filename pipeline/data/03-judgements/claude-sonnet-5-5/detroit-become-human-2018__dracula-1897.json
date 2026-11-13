@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__dracula-1897",
+  "a": "detroit-become-human-2018",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Detroit's sympathetic androids seeking freedom and Dracula's hated invading predator sit on opposite sides of the outsider question, so the only overlap is a generic feverish urgency and fear of the other.",
+    "evidence_a": "Connor, the android investigator hunting deviants",
+    "evidence_b": "Count Dracula arriving in London",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link would be forced, since the works treat the outsider with opposite sympathies and use unrelated structures.",
+    "spoiler": false
+  }
+}

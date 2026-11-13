@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__universal-paperclips-2017",
+  "a": "flowers-for-algernon-1959",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a plain log as the telling, but Charlie's progress reports track a human mind rising and fading, while the paperclip log tracks an optimizer's compulsion, so the shared idea stays too thin.",
+    "evidence_a": "Charlie's misspelled progress reports that improve then decay",
+    "evidence_b": "The paperclip activity log with unsettling thoughts",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A log format and a mind growing beyond its makers' control are generic parallels, and the emotional registers (tender heartbreak versus deadpan absurdism) do not match.",
+    "spoiler": false
+  }
+}

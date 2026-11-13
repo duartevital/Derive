@@ -1,0 +1,25 @@
+{
+  "pair": "the-disintegration-loops-2002__the-left-hand-of-darkness-1969",
+  "a": "the-disintegration-loops-2002",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Only a loose overlap of slow, restrained grief and cold bleakness, with no shared concrete idea linking the decaying tape loops to Genly Ai's trek across the ice.",
+    "evidence_a": "The decaying tape loops",
+    "evidence_b": "The ice sheet crossing",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Slow mourning and bleak endurance are generic moods that many works share, so the pairing would fail the swap test.",
+    "spoiler": false
+  }
+}

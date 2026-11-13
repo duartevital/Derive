@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__the-shining-1980",
+  "a": "p-t-2014",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Did something outside the man push him to destroy his family? In P.T., a radio rants over a household's collapse into familicide. In The Shining, the Overlook Hotel seems to draw Jack's rage out of him.",
+    "evidence_a": "The radio broadcasting violence, hinted as a signal that pushed the father",
+    "evidence_b": "The Overlook Hotel pulling rage out of Jack Torrance",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious since both are haunted-house horror about a murdered family, and the external cause differs (a broadcast signal versus a place).",
+    "spoiler": false
+  }
+}

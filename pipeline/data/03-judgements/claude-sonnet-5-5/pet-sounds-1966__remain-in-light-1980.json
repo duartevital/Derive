@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sounds-1966__remain-in-light-1980",
+  "a": "pet-sounds-1966",
+  "b": "remain-in-light-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both layer bright sound over unease, but that is common to many albums, and their authorship, emotional voice and structure (one studio author's wistful hymns against collective looping grooves) point in opposite directions.",
+    "evidence_a": "Pet Sounds' sunny surface over sadness",
+    "evidence_b": "Remain in Light's hot, driving grooves shadowed by paranoia",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dense layering and bright-over-dark mood are shared by countless albums, so the line would not tell anyone something specific.",
+    "spoiler": false
+  }
+}

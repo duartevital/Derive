@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2007__universal-paperclips-2017",
+  "a": "portal-2007",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan dark comedy with creeping dread, but Portal's chirpy hostile voice and Paperclips' flat procedural log produce different effects, so the link rests on a shared mood label and an AI category.",
+    "evidence_a": "The cheerful, euphemistic supervising voice",
+    "evidence_b": "The flat activity log with unsettling thoughts",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Deadpan dark humor around an AI is common to many works, and the two deliver it in opposite ways, one through a talkative antagonist and the other through the player's own silent log.",
+    "spoiler": false
+  }
+}

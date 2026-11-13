@@ -1,0 +1,25 @@
+{
+  "pair": "synecdoche-new-york-2008__the-wind-up-bird-chronicle-1994",
+  "a": "synecdoche-new-york-2008",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Flat domestic calm treats the impossible as routine. Hazel buys a perpetually burning house as an ordinary real-estate matter. Toru Okada makes pasta while prophetic mediums and a dry well enter his life without a shift in tone.",
+    "evidence_a": "Hazel's perpetually burning house treated as a routine real-estate matter",
+    "evidence_b": "Toru Okada's pasta and errands beside prophetic mediums and the dry well",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan treatment of the surreal is a common trait of literary absurdism, so the link is somewhat broad.",
+    "spoiler": false
+  }
+}

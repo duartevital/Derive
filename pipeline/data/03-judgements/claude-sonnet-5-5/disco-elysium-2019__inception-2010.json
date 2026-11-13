@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__inception-2010",
+  "a": "disco-elysium-2019",
+  "b": "inception-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve ideas taking root in a mind and a guilt-ridden man, but Disco Elysium's internalised thoughts are self-chosen while Inception's are planted by others, so the shared idea is loose and the moods and aesthetics differ.",
+    "evidence_a": "a thought slowly being internalised",
+    "evidence_b": "planting an idea that feels self-generated",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Thought internalisation in one is voluntary self-reflection and in the other is external manipulation, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__flowers-for-algernon-1959",
+  "a": "detroit-become-human-2018",
+  "b": "flowers-for-algernon-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve engineered minds treated as property or specimens, but that is a shared sci-fi premise, and the handling differs: Detroit's branching rebellion and melodrama versus Charlie's private, fading, tragic record.",
+    "evidence_a": "Androids as ownable corporate property",
+    "evidence_b": "Charlie treated as an experiment by the scientists",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link would hold equally for Frankenstein or any story of a made being, so it is category rather than a specific shared idea.",
+    "spoiler": false
+  }
+}

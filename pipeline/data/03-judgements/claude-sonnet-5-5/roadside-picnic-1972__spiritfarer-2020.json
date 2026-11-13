@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__spiritfarer-2020",
+  "a": "roadside-picnic-1972",
+  "b": "spiritfarer-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose one about love and motive, and the works treat it in opposite registers, with grimy fatalism against cozy gentle grief, so no specific shared idea holds up.",
+    "evidence_a": "Redrick Schuhart selling artifacts to provide for his family",
+    "evidence_b": "Stella tending passengers, questioned by the owl",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both ask whether care for others hides a self-serving motive, but in Roadside Picnic this is a minor note and the shared claim would fit many works about caregiving.",
+    "spoiler": false
+  }
+}

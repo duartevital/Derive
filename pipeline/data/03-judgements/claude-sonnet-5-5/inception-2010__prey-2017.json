@@ -1,0 +1,25 @@
+{
+  "pair": "inception-2010__prey-2017",
+  "a": "inception-2010",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Doubting whether the world is real and carrying an unknown or guilty past are common science fiction ideas, and the two works handle them differently (a heist about dreams versus a station survival story about erased memory).",
+    "evidence_a": "Cobb's spinning top as a reality check",
+    "evidence_b": "The fake apartment hiding a lab",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The fake apartment and the totem both signal doubt about reality, but that is a genre staple and not a shared way of handling it.",
+    "spoiler": false
+  }
+}

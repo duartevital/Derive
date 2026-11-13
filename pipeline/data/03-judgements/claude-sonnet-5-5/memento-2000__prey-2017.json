@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__prey-2017",
+  "a": "memento-2000",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a person answerable for choices made by a self they can't remember? Leonard steers by tattoos and captioned instant photos from his past self. Morgan Yu must trust recordings and notes left by a former self.",
+    "evidence_a": "Leonard's tattoos and captioned instant photos",
+    "evidence_b": "Morgan Yu rebuilding identity from recordings and notes after memory wipe",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Memory-loss and untrustworthy-past-self stories are a familiar pairing, and the two differ in tone and structure beyond that shared question.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__the-left-hand-of-darkness-1969",
+  "a": "story-of-your-life-1998",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a cool, report-like voice and an outsider learning an alien way of thinking, which is shared anthropological science fiction texture, and the foretelling link in Le Guin's book is too minor to carry the line.",
+    "evidence_a": "The linguist narrator's field-report voice",
+    "evidence_b": "Genly Ai's report-like account",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any cerebral first-contact story with a detached outsider narrator would fit the same description.",
+    "spoiler": false
+  }
+}

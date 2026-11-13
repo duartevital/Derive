@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__universal-paperclips-2017",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hill House is about a lonely woman's longing for belonging and ambiguous horror, while Universal Paperclips is about an optimizer's goal pursued to extinction, so they share no specific idea beyond a loose creeping dread.",
+    "evidence_a": "Eleanor's attachment to Hill House",
+    "evidence_b": "The paperclip optimizer's goal",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve a mind captured by something that destroys it, but this is too loose and fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__roadside-picnic-1972",
+  "a": "flowers-for-algernon-1959",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared tender dread of a loved one's fate is real but generic, and the settings, themes and structures (progress reports versus an alien Zone) otherwise diverge.",
+    "evidence_a": "Charlie's trusting progress reports, shadowed by the mouse Algernon's decline",
+    "evidence_b": "Redrick Schuhart's love for his daughter Monkey, shadowed by what she is becoming",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Tender dread about a loved one's decline appears in many tragedies, and here it comes from very different causes and handled in very different tones.",
+    "spoiler": false
+  }
+}

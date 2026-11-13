@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__majoras-mask-2000",
+  "a": "dracula-1897",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread under a deadline, but that is generic for horror and adventure, and the concrete elements (Dracula's pooled diaries, Majora's rewinding loop) do not share a specific idea.",
+    "evidence_a": "Dracula's dated diaries, telegrams and pursuit",
+    "evidence_b": "The grimacing moon and seventy-two-hour countdown",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and deadline pressure is generic and fails the swap test.",
+    "spoiler": false
+  }
+}

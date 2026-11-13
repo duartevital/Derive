@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__majoras-mask-2000",
+  "a": "detroit-become-human-2018",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Detroit's reviewable branching chart and Majora's Mask's seventy-two-hour reset loop both let a player retry, but one is branching choice and the other is time repetition, so the shared idea is only loose.",
+    "evidence_a": "Rewindable branching chart",
+    "evidence_b": "Seventy-two-hour loop with rewinding melody",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Reviewing a branch chart to replay choices is not the same as a diegetic time loop that carries knowledge forward, so the structures differ.",
+    "spoiler": false
+  }
+}

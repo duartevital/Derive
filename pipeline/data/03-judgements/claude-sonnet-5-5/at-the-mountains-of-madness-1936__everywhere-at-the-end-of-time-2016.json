@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__everywhere-at-the-end-of-time-2016",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "everywhere-at-the-end-of-time-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread and end without relief, but one is a clinical expedition report about deep time and the other is a warm ballroom fading into dementia, so no specific shared idea holds.",
+    "evidence_a": "The black bubbling formless mass in the tunnel",
+    "evidence_b": "The drone of emptiness after the collapsing loop",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and an unresolved ending are common to much horror, so the link would pass for many other pairs.",
+    "spoiler": false
+  }
+}

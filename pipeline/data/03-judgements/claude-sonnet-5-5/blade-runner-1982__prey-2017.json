@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__prey-2017",
+  "a": "blade-runner-1982",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is empathy what makes someone human, whatever their origin? Deckard's interview probes emotional reactions to animals in Blade Runner. Prey quietly tracks how Morgan Yu treats the survivors on Talos I.",
+    "evidence_a": "Deckard's empathy interview about treatment of animals",
+    "evidence_b": "Morgan Yu's unflagged choices about survivors on Talos I",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Prey's empathy test is a late reveal, and the games differ in that Blade Runner shows the test openly while Prey hides it.",
+    "spoiler": true
+  }
+}

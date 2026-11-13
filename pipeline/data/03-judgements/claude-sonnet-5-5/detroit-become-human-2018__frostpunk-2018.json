@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__frostpunk-2018",
+  "a": "detroit-become-human-2018",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask players to make hard moral choices under pressure, but that is shared genre, and Detroit's question of nonviolent versus violent liberation differs from Frostpunk's question of cruelty for survival.",
+    "evidence_a": "The android movement choosing peace or war",
+    "evidence_b": "Laws permitting child labour and executions in the freezing city",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both turn on means versus ends in a besieged community, but the stakes and the viewpoint (the oppressed versus the ruler) are too different for a single shared idea.",
+    "spoiler": false
+  }
+}

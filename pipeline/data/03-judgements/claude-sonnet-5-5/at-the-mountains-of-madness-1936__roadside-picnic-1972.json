@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__roadside-picnic-1972",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Humans are the leftovers. The carved murals in the buried city suggest life on Earth is residue from its makers' project. The stalkers of Roadside Picnic scavenge the litter of a Visitation that never noticed them.",
+    "evidence_a": "Murals showing Earth's life as leftover residue of the makers' project",
+    "evidence_b": "The stalkers scavenging the picnic left by the Visitation",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cosmic human insignificance is common in science fiction, and the two differ since one has ancient makers and the other has indifferent visitors.",
+    "spoiler": false
+  }
+}

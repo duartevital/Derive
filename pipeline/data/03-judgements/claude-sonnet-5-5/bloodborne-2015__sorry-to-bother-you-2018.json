@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__sorry-to-bother-you-2018",
+  "a": "bloodborne-2015",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is people turned into beasts by an institution, but Bloodborne's blood-medicine plague and cosmic dread differ in handling from the film's labor satire, and the link rests on a late reveal.",
+    "evidence_a": "Blood-based medicine that cures and makes beasts",
+    "evidence_b": "WorryFree's horse-hybrid workers",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Human-to-beast transformation by an institution is a genre trope, and the two works use it for opposite purposes: cosmic horror versus economic satire.",
+    "spoiler": false
+  }
+}

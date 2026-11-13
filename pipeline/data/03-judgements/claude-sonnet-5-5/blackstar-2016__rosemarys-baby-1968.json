@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__rosemarys-baby-1968",
+  "a": "blackstar-2016",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and withhold a final reveal, but Blackstar's staged death and shifting masks have no real counterpart in Rosemary's Baby's domestic betrayal and gaslighting, so the overlap is only general unease.",
+    "evidence_a": "The closing piece that withholds a definitive meaning",
+    "evidence_b": "The cradle that is never fully shown",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Withholding and ambiguity are common to many dark works, and here they serve very different purposes.",
+    "spoiler": false
+  }
+}

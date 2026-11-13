@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__solaris-1972",
+  "a": "majoras-mask-2000",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and uncanny unease around grief and loss, but Majora's Mask frames it as a ticking-clock loop and Solaris as a contemplative haunting, so the shared idea stays at the level of general mood.",
+    "evidence_a": "The grimacing moon and the lonely masked villain",
+    "evidence_b": "The replica of the dead wife",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Repeated resets in one and repeated resurrections in the other are only a surface parallel, since the loop is a game mechanic about mastery and the resurrections are about guilt.",
+    "spoiler": false
+  }
+}

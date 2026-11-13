@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__little-nightmares-2017",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a protagonist who may be turning into what they face, but one is about empathy tests and fake animals and the other about hunger and predation, so the link is thin.",
+    "evidence_a": "Rick Deckard, who hunts androids and doubts his own empathy",
+    "evidence_b": "Six, the child in the yellow raincoat who eats to survive",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hunter-becomes-hunted and survivor-becomes-predator are generic arcs, and the two works handle them with different concerns and different moods.",
+    "spoiler": false
+  }
+}

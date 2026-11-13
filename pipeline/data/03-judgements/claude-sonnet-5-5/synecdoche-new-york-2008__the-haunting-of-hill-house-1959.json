@@ -1,0 +1,25 @@
+{
+  "pair": "synecdoche-new-york-2008__the-haunting-of-hill-house-1959",
+  "a": "synecdoche-new-york-2008",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The nearest idea is a woman drawn to a dangerous house (Hazel's burning house, Eleanor's Hill House), but Hazel's house is about fate and routine absurdity while Eleanor's is about belonging, and the shared ambiguity or dread is generic.",
+    "evidence_a": "Hazel's perpetually burning house",
+    "evidence_b": "Eleanor's attachment to Hill House",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The house parallel is superficial because the two houses do different thematic work and the shared uncertainty is common to many unsettling works.",
+    "spoiler": false
+  }
+}

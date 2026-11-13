@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-wind-up-bird-chronicle-1994",
+  "a": "ok-computer-1997",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Calm surfaces hide dread. OK Computer lays lullaby sweetness over a heart like a landfill. Toru cooks pasta and runs errands while testimonies of a man skinned alive arrive in the same flat, unbothered voice.",
+    "evidence_a": "Lullaby-like sweetness over the \"heart like a landfill\" lyrics",
+    "evidence_b": "Toru's pasta and errands beside calmly told testimony of a man skinned alive",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Calm surface over dread is a common mood in much 1990s alienation art, so the link is looser than the named images suggest.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__rosemarys-baby-1968",
+  "a": "dracula-1897",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who decides what happens to a woman's body once something has invaded it? Lucy wastes away while Van Helsing and her suitors direct her treatment. Rosemary's pregnancy is run by neighbors and a doctor who wave off her pain.",
+    "evidence_a": "Lucy's wasting illness managed by Van Helsing and the men with transfusions",
+    "evidence_b": "Rosemary's pregnancy managed by the neighbors and her chosen doctor",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Dracula frames the men's control over Lucy as rescue and Rosemary's Baby frames it as violation, so the question is not kept open in the same way.",
+    "spoiler": false
+  }
+}

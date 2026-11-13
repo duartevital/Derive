@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__ziggy-stardust-1972",
+  "a": "gone-home-2013",
+  "b": "ziggy-stardust-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is queer identity and music subculture, which is shared subject matter, and the handling differs: Gone Home is quiet domestic rejection, Ziggy Stardust is flamboyant persona-as-artifice and doomed stardom.",
+    "evidence_a": "Sam's closed bedroom door and journal entries",
+    "evidence_b": "Ziggy's costume and ambiguous gender",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both piece a story together from fragments, but that structural link is loose and the tones, intentions and stakes do not match.",
+    "spoiler": false
+  }
+}

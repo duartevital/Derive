@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__austerlitz-2001",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "austerlitz-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both read a buried past through preserved traces in a level, reporting voice, but one is cosmic prehistory and the other is personal Holocaust loss, so the link is a general tone and not a specific shared idea.",
+    "evidence_a": "Carved murals decoded as history in the buried city",
+    "evidence_b": "Austerlitz's photographs of anonymous people and archives",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Deciphering ruins and records for a hidden past is common to many works, and the narrators' relation to events (firsthand warning versus nested secondhand retelling) differs.",
+    "spoiler": false
+  }
+}

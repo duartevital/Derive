@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__silent-hill-2-2001",
+  "a": "inside-2016",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is really steering the hero? INSIDE's boy steers slack bodies with a helmet while possibly being steered himself. James follows a letter from his dead wife that Silent Hill 2's town keeps undermining.",
+    "evidence_a": "The boy who steers mindless bodies with a helmet while possibly being controlled himself",
+    "evidence_b": "James following the letter from his dead wife, which is steadily undermined",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two sources of hidden control differ: external puppeteers in INSIDE versus the protagonist's own repressed mind in Silent Hill 2, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

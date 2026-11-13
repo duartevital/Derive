@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__the-piper-at-the-gates-of-dawn-1967",
+  "a": "blonde-2016",
+  "b": "the-piper-at-the-gates-of-dawn-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a general drug-tinged haze and studio-treated voices, and the sound differs: Blonde is pale, drumless and withheld, while Piper is saturated, hooky and giddy.",
+    "evidence_a": "Two pitch-shifted voices",
+    "evidence_b": "Echo and reverb halos",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Hazy psychedelia and vocal effects are shared by many albums, so the link is category rather than a specific idea.",
+    "spoiler": false
+  }
+}

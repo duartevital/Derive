@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__majoras-mask-2000",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and melancholy pity around a doomed past, but Lovecraft's cold expedition report and Zelda's looping festival town share no specific structure, image or question.",
+    "evidence_a": "Antarctic expedition's carved murals of a dead civilization",
+    "evidence_b": "Clock Town under the grimacing moon",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and pity for the doomed describe many works in both genres, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

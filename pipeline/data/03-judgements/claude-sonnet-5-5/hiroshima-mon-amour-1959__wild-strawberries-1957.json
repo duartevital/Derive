@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__wild-strawberries-1957",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Over a single day, present sights set off memories of a first love. A sleeper's twitching hand pulls the French actress back to her German soldier. Isak Borg's young hitchhikers pull him back to the berry patch and his lost sweetheart.",
+    "evidence_a": "The twitching hand that triggers the French actress's memory of her German lover",
+    "evidence_b": "Isak Borg's hitchhiking young travelers and the wild strawberry patch memory",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Memory triggered by present stimuli inside a one-day frame is a common art-film device, and the two works treat it very differently (fragmented flashes versus watched dreams).",
+    "spoiler": false
+  }
+}

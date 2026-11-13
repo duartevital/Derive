@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__the-leftovers-2014",
+  "a": "blue-1971",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry unresolved sorrow with some wry humor, but that is a broad mood overlap, and the concrete elements (a personal love-and-loss song cycle versus a mass disappearance) do not meet on a specific shared idea.",
+    "evidence_a": "Blue's closing unresolved chord",
+    "evidence_b": "The Leftovers' unexplained Departure",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unresolved sadness with dark wit describes many melancholic works, so the link would pass the swap test for countless others.",
+    "spoiler": false
+  }
+}

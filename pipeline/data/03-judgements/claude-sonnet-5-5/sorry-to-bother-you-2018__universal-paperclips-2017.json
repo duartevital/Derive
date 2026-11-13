@@ -1,0 +1,25 @@
+{
+  "pair": "sorry-to-bother-you-2018__universal-paperclips-2017",
+  "a": "sorry-to-bother-you-2018",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both satirize capitalism's escalation, but one is about a worker's complicity and code-switching while the other is about an optimizer's runaway goal, so the shared idea stays too generic.",
+    "evidence_a": "Cash, who uses a borrowed white voice",
+    "evidence_b": "The paperclip-maximizing AI",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any satire of corporate excess that escalates into absurdity would fit this pairing equally well.",
+    "spoiler": false
+  }
+}

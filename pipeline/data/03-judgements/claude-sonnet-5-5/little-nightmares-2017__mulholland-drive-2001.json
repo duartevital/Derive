@@ -1,0 +1,25 @@
+{
+  "pair": "little-nightmares-2017__mulholland-drive-2001",
+  "a": "little-nightmares-2017",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Mirrors and doubles appear in both, but the Little Nightmares ruler's broken mirrors and the shadow double after eating serve predation, while Mulholland Drive's wigs and doubled faces serve identity and guilt, so the link is only a shared motif.",
+    "evidence_a": "The ruler's broken mirrors",
+    "evidence_b": "Wigs, mirrors and doubled faces",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both use mirrors and doubles, but toward unrelated ends, so the line would rest on a surface motif.",
+    "spoiler": false
+  }
+}

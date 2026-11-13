@@ -1,0 +1,25 @@
+{
+  "pair": "the-sense-of-an-ending-2011__ziggy-stardust-1972",
+  "a": "the-sense-of-an-ending-2011",
+  "b": "ziggy-stardust-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Tony's self-flattering memory and Ziggy's openly built persona with shifting witnesses both involve unreliable accounts, but one is private self-deception and the other flamboyant artifice, so no specific shared idea holds.",
+    "evidence_a": "Tony's erased malicious letter",
+    "evidence_b": "Ziggy's shifting, unreliable witnesses",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Unreliable narration is common to many works, and the two treat it in opposite ways, concealed self-deception versus declared artifice.",
+    "spoiler": false
+  }
+}
