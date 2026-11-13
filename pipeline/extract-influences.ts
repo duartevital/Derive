@@ -79,7 +79,7 @@ async function main() {
     const res = await callLLM({ model: MODEL, promptVersion: PROMPT_VERSION, system, user: userMessage(a, title), schema: Verdicts, effort: EFFORT, label: `influence:${a.work}` });
     const found = confirmed(a, res.output.items);
     all.push(...found);
-    console.log(`${a.work}: ${found.length} of ${a.candidates.length} sentence(s)${res.cached ? " (cached)" : ""}`);
+    console.log(`${a.work}: ${found.length} influence(s) from ${a.candidates.length} sentence(s)${res.cached ? " (cached)" : ""}`);
     for (const f of found) console.log(`   ${f.source} influenced by ${f.target}`);
   }
   writeFileSync(join(DATA_DIR, "07-influences.json"), JSON.stringify({ model: MODEL, prompt_version: PROMPT_VERSION, influences: all }, null, 2) + "\n");

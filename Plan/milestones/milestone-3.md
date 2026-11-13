@@ -1,6 +1,6 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-13. Status: **active**. Steps 1 to 5 done, step 6 waiting for your go-ahead on 35 calls; D1 to D4, D6, D9 to D11 decided, the rest proposed_
+_Last updated: 2026-11-13. Status: **active**. Steps 1 to 6 done; D1 to D4, D6, D9 to D11 decided, the rest proposed_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -73,10 +73,10 @@ Documented influences between our works as `factual` `influenced_by` edges (`MVP
 - [x] Export adds Wikidata "influenced by" (P737) and "inspired by" (P941) links between works as `influenced_by` edges. Adds at least Link's Awakening → Twin Peaks
 - [x] The full Wikipedia article (wikitext at the revision ingest read), with each sentence's link targets resolved to Wikidata IDs. Wikipedia only, no model calls
 - [x] Local sentence filter in the pipeline, with tests: an influence cue word and a link to another of our works, plus the sentence before it for context. Prints the candidates per work for you to read before any model call
-- [ ] **Your go-ahead**, then one small extraction call per article that has candidates (35, about 3.5k tokens in each with the CLI's share, Haiku; logged below): which sentences state a real influence, and in which direction
-- [ ] Export the confirmed ones; the edge and node panels show the quote with its source link. Record the count and a few examples in the notes
+- [x] **Your go-ahead**, then one small extraction call per article that has candidates (35, about 3.5k tokens in each with the CLI's share, Haiku; logged below): which sentences state a real influence, and in which direction
+- [x] Export the confirmed ones; the edge and node panels show the quote with its source link. Record the count and a few examples in the notes
 
-Notes from step 6 so far: `pipeline/influences.ts` fetches the Wikidata claims (`00-wikidata-links.json`) and the articles, and writes the filtered sentences (`07-influence-candidates.json`); `pipeline/extract-influences.ts` is the extraction call (`influence.v1`). The articles are not added to `00-raw/` by ingest as first planned: re-fetching would change the text under existing profiles, and the full articles are several MB. They sit in the git-ignored `data/cache/articles/`, reproducible from the revision id. Wikidata gives only 1 link (Link's Awakening → Twin Peaks, now in `graph.json`). The filter finds 52 sentences in 35 of 121 articles, most of them plain influence statements (Disco Elysium ← The Wire, Kid A ← Remain in Light, Severance ← Brazil and Playtime) and a few comparisons for the call to drop (Yes Minister and Nineteen Eighty-Four, Firewatch and Gone Home). A Wikipedia quote replaces the Wikidata template for the same pair
+Notes from step 6: `pipeline/influences.ts` fetches the Wikidata claims (`00-wikidata-links.json`) and the articles, and writes the filtered sentences (`07-influence-candidates.json`); `pipeline/extract-influences.ts` is the extraction call (`influence.v1`). The articles are not added to `00-raw/` by ingest as first planned: re-fetching would change the text under existing profiles, and the full articles are several MB. They sit in the git-ignored `data/cache/articles/`, reproducible from the revision id. Wikidata gives only 1 link (Link's Awakening → Twin Peaks, now in `graph.json`). The filter finds 52 sentences in 35 of 121 articles, most of them plain influence statements (Disco Elysium ← The Wire, Kid A ← Remain in Light, Severance ← Brazil and Playtime) and a few comparisons for the call to drop (Yes Minister and Nineteen Eighty-Four, Firewatch and Gone Home). A Wikipedia quote replaces the Wikidata template for the same pair. The call confirmed 52 influences and dropped the comparisons; after merging the same pair found in both articles, `graph.json` has 46 `influenced_by` edges (50 factual in all), the Link's Awakening one now quoted. Twin Peaks and Severance have 7 each; Disco Elysium ← The Wire, Kid A ← Remain in Light, The Leftovers ← Picnic at Hanging Rock, Midsommar ← The Wicker Man. Quotes run 13 to 69 words (median 31). One sentence that names several of our works appears on each of those edges (Severance shows it four times), left for the step 9 polish pass
 
 ### 7. Landing view — PR 5
 - [ ] With no `?trail` or `?focus`, open on the D5 work with its neighbourhood and node panel open. Never an empty canvas, never the whole graph
@@ -105,6 +105,7 @@ Model calls only for step 6's extraction, after your go-ahead.
 
 | Date | Run | Calls | Input tokens | Output tokens |
 |---|---|---|---|---|
+| 2026-11-13 | Step 6 extraction, `influence.v1`, Haiku, 35 articles, no errors | 35 | 113,792 | 10,194 |
 
 ## Outcome
 
