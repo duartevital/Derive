@@ -1,6 +1,6 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-13. Status: **active**. Steps 1 to 6 done; D1 to D4, D6, D9 to D11 decided, the rest proposed_
+_Last updated: 2026-11-13. Status: **active**. Steps 1 to 8 done; all decisions taken_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -25,10 +25,10 @@ Not re-planned here: dim background field, one glyph and hue per medium, concept
 | D2 | What the dimension chips do | One chip per dimension: theme, question, mood, aesthetic, narrative, plus "concepts" (`embodies`) and "facts" (`adapted_from`, `influenced_by`). All on by default. A chip off hides those edges and leaves them out of `neighbors()`, so the sharp layer changes but nothing moves (positions are pinned). If the selected node loses every edge, the canvas says so instead of going empty. Chip state stays out of the URL: a shared trail opens with everything on | Step 5 | decided 2026-11-13: as proposed |
 | D3 | The "more distant" section in the node panel | Up to 2 edges per work, surprise 4 or 5, across medium, highest strength first; they leave the grouped list so nothing shows twice. On the capped graph 139 edges have surprise 4 or more; 92 works have at least one (median 2, max 9), so "surprise ≥ 4" alone is not a budget (vision principle 6). Concepts get no "more distant" section | Step 3 | decided 2026-11-13: as proposed |
 | D4 | How a spoiler is hidden | In the edge panel and in node panel rows, a `spoiler` edge shows "Spoiler: reveal" in place of the explanation; one click reveals that edge for the rest of the visit (kept in memory, not the URL). The dimension, endpoints and strength stay visible. The canvas draws spoiler edges like any other | Step 4 | decided 2026-11-13: as proposed |
-| D5 | Landing view with no URL parameters | Open on Blade Runner 2049 (`blade-runner-2049-2017`, 12 edges), the start of the example journey in `MVP_SPEC.md`. You may pick another. The Random button replaces the random start for people who want one | Step 7 | proposed |
+| D5 | Landing view with no URL parameters | A random work, with its neighbourhood and node panel open; the trail it starts is written to the URL. Each visit without a shared link starts somewhere else. (Proposed first: always Blade Runner 2049) | Step 7 | decided 2026-11-13: random (your call) |
 | D6 | Work descriptions | `MVP_SPEC.md` asks for a one-paragraph description written for this project; the graph has the Wikipedia lead sentence. Keep the lead sentence in Milestone 3, attributed to Wikipedia, with no model calls. Writing new ones would be about 121 calls and needs its own go-ahead, so it stays out unless you ask | Step 3 | decided 2026-11-13: as proposed (needed for step 3) |
-| D7 | Attribution and "about" | An in-app About overlay (a link in the corner, no second page): what Derive is in two sentences; the legend (medium glyphs, concept rings, line styles, dimension colours); edges are AI-inferred by Claude Sonnet from Wikipedia and Wikidata and not reviewed; work text and descriptions from Wikipedia under CC BY-SA 4.0, with each work's article linked from its node panel; Wikidata under CC0; no images | Step 8 | proposed |
-| D8 | Keeping the link unlisted | derivemap.pages.dev is unlisted already (no one links to it). Add `<meta name="robots" content="noindex">` and a `robots.txt` that disallows everything, so it stays out of search engines until Milestone 4 | Step 8 | proposed |
+| D7 | Attribution and "about" | An in-app About overlay (a link in the corner, no second page): what Derive is in two sentences; the legend (medium glyphs, concept rings, line styles, dimension colours); edges are AI-inferred by Claude Sonnet from Wikipedia and Wikidata and not reviewed; work text and descriptions from Wikipedia under CC BY-SA 4.0, with each work's article linked from its node panel; Wikidata under CC0; no images | Step 8 | decided 2026-11-13: as proposed, text agreed |
+| D8 | Keeping the link unlisted | derivemap.pages.dev is unlisted already (no one links to it). Add `<meta name="robots" content="noindex">` and a `robots.txt` that disallows everything, so it stays out of search engines until Milestone 4 | Step 8 | decided 2026-11-13: as proposed |
 | D9 | Title filter | Case- and accent-insensitive substring match on titles of works and concepts, at most 8 results with medium or "concept" next to each, arrow keys and Enter to pick. Picking a result travels there and adds it to the trail. No fuzzy matching | Step 5 | decided 2026-11-13: as proposed |
 | D10 | Factual edges and the edge cap | `adapted_from` and `influenced_by` edges do not count towards the cap of 10 judged edges per work (Milestone 2 D12). They are a separate kind of edge and there are few of them | Step 6 | decided 2026-11-13: as proposed |
 | D11 | Explanation on an `influenced_by` edge | The Wikipedia sentence that states the influence, quoted as it is, with a link to the article section (`source_ref`). Wikidata-only links get a short template ("Wikidata: X was influenced by Y") with the Wikidata link. Quotes are CC BY-SA, covered by the attribution in step 8 | Step 6 | decided 2026-11-13: as proposed |
@@ -79,13 +79,17 @@ Documented influences between our works as `factual` `influenced_by` edges (`MVP
 Notes from step 6: `pipeline/influences.ts` fetches the Wikidata claims (`00-wikidata-links.json`) and the articles, and writes the filtered sentences (`07-influence-candidates.json`); `pipeline/extract-influences.ts` is the extraction call (`influence.v1`). The articles are not added to `00-raw/` by ingest as first planned: re-fetching would change the text under existing profiles, and the full articles are several MB. They sit in the git-ignored `data/cache/articles/`, reproducible from the revision id. Wikidata gives only 1 link (Link's Awakening → Twin Peaks, now in `graph.json`). The filter finds 52 sentences in 35 of 121 articles, most of them plain influence statements (Disco Elysium ← The Wire, Kid A ← Remain in Light, Severance ← Brazil and Playtime) and a few comparisons for the call to drop (Yes Minister and Nineteen Eighty-Four, Firewatch and Gone Home). A Wikipedia quote replaces the Wikidata template for the same pair. The call confirmed 52 influences and dropped the comparisons; after merging the same pair found in both articles, `graph.json` has 46 `influenced_by` edges (50 factual in all), the Link's Awakening one now quoted. Twin Peaks and Severance have 7 each; Disco Elysium ← The Wire, Kid A ← Remain in Light, The Leftovers ← Picnic at Hanging Rock, Midsommar ← The Wicker Man. Quotes run 13 to 69 words (median 31). One sentence that names several of our works appears on each of those edges (Severance shows it four times), left for the step 9 polish pass
 
 ### 7. Landing view — PR 5
-- [ ] With no `?trail` or `?focus`, open on the D5 work with its neighbourhood and node panel open. Never an empty canvas, never the whole graph
-- [ ] A one-line hint the first time only ("Click a line to see why it exists"), gone after the first click
+- [x] With no `?trail` or `?focus`, open on the D5 work with its neighbourhood and node panel open. Never an empty canvas, never the whole graph
+- [x] A one-line hint the first time only ("Click a line to see why it exists"), gone after the first click
+
+Notes from step 7: the random start was already there from step 1, so D5 needed no code. The hint sits in the bottom-left line where the legend was; "first time" means per browser (a `localStorage` flag; with storage blocked it shows on every visit)
 
 ### 8. About, attribution, unlisted — PR 5
-- [ ] About overlay per D7, opened from a corner link and closed with Esc or a click outside
-- [ ] Provenance styling checked against the legend: factual solid, AI-inferred dashed with the "not reviewed" mark in both panels
-- [ ] D8: `noindex` meta tag in `web/index.html`, `web/public/robots.txt`
+- [x] About overlay per D7, opened from a corner link and closed with Esc or a click outside
+- [x] Provenance styling checked against the legend: factual solid, AI-inferred dashed with the "not reviewed" mark in both panels
+- [x] D8: `noindex` meta tag in `web/index.html`, `web/public/robots.txt`
+
+Notes from step 8: `web/src/About.tsx`, opened from an "About" button at the right end of the trail bar (in the top bar it made the chips wrap). The legend line on the canvas is gone; the overlay draws the five glyphs, the concept ring, both line styles and the chip colours. Checked headless: Esc, a click outside and × close it, a click inside does not; `robots.txt` is served and the built page carries the `noindex` tag
 
 ### 9. Polish pass (timebox: two evenings, log the hours) — PR 6
 Stop when the time is used up; whatever is left is fine.
