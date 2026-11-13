@@ -1,14 +1,12 @@
 import { useState } from "react";
 import type { Node } from "../../shared/types.ts";
-import { Mark, PANEL_WIDTH } from "./EdgePanel.tsx";
 import { CHIPS, type Chip } from "./focus.ts";
-import { DIMENSION_COLOR } from "./style.ts";
+import { DIMENSION_COLOR, FONT, PANEL_WIDTH, RADIUS, TOP_BAR_HEIGHT, UI } from "./style.ts";
 import { matchTitles } from "./titleMatch.ts";
+import { Button, Mark } from "./ui.tsx";
 
 // Controls (MVP_SPEC.md → "Controls", Milestone 3 step 5): title filter (D9),
 // dimension chips (D2) and Random, across the top, left of the side panel.
-
-export const TOP_BAR_HEIGHT = 52;
 
 const CHIP_LABEL: Record<Chip, string> = {
   theme: "Theme",
@@ -29,16 +27,6 @@ const CHIP_COLOR: Record<Chip, string> = {
   concepts: DIMENSION_COLOR.embodies,
   facts: DIMENSION_COLOR.adapted_from,
 };
-
-const buttonStyle = {
-  padding: "4px 10px",
-  border: "1px solid #3a4152",
-  borderRadius: 4,
-  background: "#1c212c",
-  color: "inherit",
-  font: "inherit",
-  cursor: "pointer",
-} as const;
 
 export function TopBar({
   nodes,
@@ -66,7 +54,7 @@ export function TopBar({
         alignItems: "center",
         gap: 14,
         padding: "0 16px",
-        fontSize: 13,
+        fontSize: FONT.body,
         pointerEvents: "none", // the canvas stays clickable between controls
       }}
     >
@@ -75,31 +63,16 @@ export function TopBar({
         {CHIPS.map((chip) => {
           const on = !off.has(chip);
           return (
-            <button
-              key={chip}
-              onClick={() => onToggle(chip)}
-              aria-pressed={on}
-              style={{
-                ...buttonStyle,
-                padding: "3px 9px",
-                borderRadius: 12,
-                display: "flex",
-                alignItems: "center",
-                gap: 6,
-                borderColor: on ? "#3a4152" : "#262b37",
-                background: on ? "#1c212c" : "transparent",
-                opacity: on ? 1 : 0.45,
-              }}
-            >
+            <Button key={chip} variant="chip" aria-pressed={on} onClick={() => onToggle(chip)}>
               <span style={{ width: 8, height: 8, borderRadius: "50%", background: on ? CHIP_COLOR[chip] : "transparent", border: `1.5px solid ${CHIP_COLOR[chip]}` }} />
               {CHIP_LABEL[chip]}
-            </button>
+            </Button>
           );
         })}
       </div>
-      <button onClick={onRandom} style={{ ...buttonStyle, pointerEvents: "auto", flex: "none" }}>
+      <Button onClick={onRandom} style={{ pointerEvents: "auto", flex: "none" }}>
         Random
-      </button>
+      </Button>
     </div>
   );
 }
@@ -132,7 +105,7 @@ function TitleFilter({ nodes, onPick }: { nodes: Node[]; onPick: (id: string) =>
         }}
         placeholder="Find a title…"
         aria-label="Find a title"
-        style={{ width: 200, padding: "5px 10px", border: "1px solid #3a4152", borderRadius: 4, background: "#11141b", color: "inherit", font: "inherit" }}
+        style={{ width: 200, padding: "5px 10px", border: `1px solid ${UI.lineStrong}`, borderRadius: RADIUS.small, background: UI.field, color: "inherit", font: "inherit" }}
       />
       {query.trim() && (
         <ul
@@ -145,9 +118,9 @@ function TitleFilter({ nodes, onPick }: { nodes: Node[]; onPick: (id: string) =>
             padding: 4,
             width: 300,
             listStyle: "none",
-            background: "rgba(17, 20, 27, 0.97)",
-            border: "1px solid #2c3242",
-            borderRadius: 6,
+            background: UI.surface,
+            border: `1px solid ${UI.lineQuiet}`,
+            borderRadius: RADIUS.card,
             zIndex: 10,
           }}
         >
@@ -162,11 +135,11 @@ function TitleFilter({ nodes, onPick }: { nodes: Node[]; onPick: (id: string) =>
                 e.preventDefault(); // keep focus in the input
                 pick(n);
               }}
-              style={{ display: "flex", alignItems: "center", gap: 8, padding: "5px 8px", borderRadius: 4, cursor: "pointer", background: i === active ? "#1f2532" : "none" }}
+              style={{ display: "flex", alignItems: "center", gap: 8, padding: "5px 8px", borderRadius: RADIUS.small, cursor: "pointer", background: i === active ? UI.hover : "none" }}
             >
               <Mark node={n} />
               <span style={{ flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{n.title}</span>
-              <span style={{ opacity: 0.5, fontSize: 12 }}>{n.kind === "concept" ? "concept" : [n.medium, n.year].filter(Boolean).join(", ")}</span>
+              <span style={{ opacity: 0.5, fontSize: FONT.small }}>{n.kind === "concept" ? "concept" : [n.medium, n.year].filter(Boolean).join(", ")}</span>
             </li>
           ))}
         </ul>
