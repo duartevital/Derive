@@ -1,6 +1,6 @@
 # Implementation Roadmap
 
-_Updated 2026-11-12 for a personal side project: evenings and weekends, no budget beyond a domain, hosted on Cloudflare Pages for now, self-hosted later._
+_Updated 2026-11-13 for a personal side project: evenings and weekends, no budget beyond a domain, hosted on Cloudflare Pages for now, self-hosted later._
 
 **Active milestone: 3.** Steps and checkboxes: [`milestones/milestone-3.md`](milestones/milestone-3.md). Milestones 0 to 2 are done: [`milestones/milestone-0.md`](milestones/milestone-0.md), [`milestones/milestone-1.md`](milestones/milestone-1.md), [`milestones/milestone-2.md`](milestones/milestone-2.md).
 
@@ -75,6 +75,8 @@ _Active. Steps: [`milestones/milestone-3.md`](milestones/milestone-3.md). Decide
 - Rate the 40-edge sample (Milestone 0 steps 7 and 8) and review the edges: only reviewed edges go public.
 - Move hosting from Cloudflare Pages to your home server behind your existing reverse proxy, on your domain, and share the link openly.
 - Send the link to 3 to 5 friends. Ask what they found interesting and whether they'd open it again. This replaces the formal ten-stranger test.
+
+Beyond Milestone 4, growing towards a public product with a backend, a database and many more works: direction in [`SCALING.md`](SCALING.md).
 
 ## Where you can stop
 

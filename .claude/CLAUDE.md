@@ -20,6 +20,7 @@ All plan documents live in `Plan/`. They are **living documents**: they must des
 | `Plan/milestones/milestone-N.md` | Working on the active milestone. Step-by-step checklist, open decisions, usage log, outcome |
 | `Plan/TECH_RESEARCH.md` | Questioning a library, data source or licence decision |
 | `Plan/COMPETITOR_ANALYSIS.md` | Questioning positioning or borrowing an idea |
+| `Plan/SCALING.md` | Discussing the phase after the personal project: many more works, other edge sources, backend, database |
 
 Rules:
 
