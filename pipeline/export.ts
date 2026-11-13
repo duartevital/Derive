@@ -2,17 +2,21 @@
 // Nodes: the works, plus the concepts from 05-concepts.json (Milestone 2 step 2).
 // Edges: the accepted judge edges not dropped by filter.ts, capped per work (D12, `capEdges`), one `embodies` edge per work and concept,
 // all `ai_inferred` and `reviewed: false` (AI verdicts accepted as they are, see the roadmap), plus the
-// Wikidata `based on` links between works as `factual` `adapted_from` edges.
+// Wikidata `based on` links between works as `factual` `adapted_from` edges, and the Wikidata "influenced by" and
+// "inspired by" links from influences.ts and the Wikipedia sentences confirmed by extract-influences.ts as
+// `factual` `influenced_by` edges (Milestone 3 D11). Factual edges sit outside the cap (D10).
 // Prints graph checks: connected, no orphan nodes, no concept above the size cap.
 //
 //   npx tsx pipeline/export.ts
 
-import { readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { Dimension, Edge, Graph, Node } from "../shared/types.ts";
 import { MAX_WORKS, type Concept } from "./concepts.ts";
+import type { Influence } from "./extract-influences.ts";
 import type { FilteredEdge } from "./filter.ts";
+import { INFLUENCE_PROPS, type WikidataLink } from "./influences.ts";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA_DIR = join(ROOT, "pipeline", "data");
@@ -120,6 +124,56 @@ export function adaptationEdges(raws: any[]): Edge[] {
   );
 }
 
+// D11: a Wikidata-only influence gets a short template with the Wikidata link, from the influenced work to its influence.
+export function wikidataInfluenceEdges(links: WikidataLink[], raws: any[]): Edge[] {
+  const byId = new Map(raws.map((r) => [r.id, r]));
+  return links.map((l): Edge => {
+    const [from, to] = [byId.get(l.source), byId.get(l.target)];
+    return {
+      id: edgeId(l.source, "influenced_by", l.target),
+      source: l.source,
+      target: l.target,
+      dimension: "influenced_by",
+      explanation: `Wikidata: ${from.title} was ${INFLUENCE_PROPS[l.property]} ${to.title}.`,
+      strength: 1,
+      surprise: 1,
+      provenance: "factual",
+      source_ref: `${from.wikidata_url}#${l.property}`,
+      reviewed: true,
+    };
+  });
+}
+
+// D11: the Wikipedia sentence that states the influence, quoted, with a link to the article section at the
+// revision read. One edge per direction: the first sentence found wins.
+export function wikipediaInfluenceEdges(influences: Influence[]): Edge[] {
+  const out = new Map<string, Edge>();
+  for (const f of influences) {
+    const id = edgeId(f.source, "influenced_by", f.target);
+    const anchor = f.section ? `#${encodeURIComponent(f.section.replace(/ /g, "_"))}` : "";
+    if (!out.has(id))
+      out.set(id, {
+        id,
+        source: f.source,
+        target: f.target,
+        dimension: "influenced_by",
+        explanation: `“${f.sentence}”`,
+        strength: 1,
+        surprise: 1,
+        provenance: "factual",
+        source_ref: `https://en.wikipedia.org/w/index.php?title=${encodeURIComponent(f.article.replace(/ /g, "_"))}&oldid=${f.revid}${anchor}`,
+        reviewed: true,
+      });
+  }
+  return [...out.values()];
+}
+
+// A Wikipedia quote replaces the Wikidata template for the same pair and direction.
+export function influenceEdges(wikidata: Edge[], wikipedia: Edge[]): Edge[] {
+  const quoted = new Set(wikipedia.map((e) => e.id));
+  return [...wikipedia, ...wikidata.filter((e) => !quoted.has(e.id))];
+}
+
 export function conceptNode(c: Concept): Node {
   return { id: c.id, kind: "concept", concept_type: c.concept_type, title: c.name, creators: [], description: c.definition, links: {} };
 }
@@ -177,7 +231,12 @@ function main() {
   console.log(`Before the cap: ${degreeReport(raws.map((r) => r.id), all)}`);
   const judged = capEdges(all, new Map(raws.map((r) => [r.id, r.medium])));
   console.log(`Cap of ${EDGE_CAP} per work (${CROSS_SLOTS} slots kept for cross-medium edges): ${judged.length} of ${all.length} judged edges kept.`);
-  const factual = adaptationEdges(raws);
+  const confirmedFile = join(DATA_DIR, "07-influences.json");
+  const influences = influenceEdges(
+    wikidataInfluenceEdges(JSON.parse(readFileSync(join(DATA_DIR, "00-wikidata-links.json"), "utf8")), raws),
+    existsSync(confirmedFile) ? wikipediaInfluenceEdges(JSON.parse(readFileSync(confirmedFile, "utf8")).influences) : [],
+  );
+  const factual = [...adaptationEdges(raws), ...influences];
   const conceptsFile = JSON.parse(readFileSync(join(DATA_DIR, "05-concepts.json"), "utf8"));
   const concepts: Concept[] = conceptsFile.kept;
   const embodies = concepts.flatMap((c) => embodiesEdges(c, `${conceptsFile.model} ${conceptsFile.prompt_version}`));

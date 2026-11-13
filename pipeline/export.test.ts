@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { Concept } from "./concepts.ts";
-import { adaptationEdges, capEdges, degreeReport, embodiesEdges, firstSentence, graphChecks, judgedEdge } from "./export.ts";
+import { adaptationEdges, capEdges, degreeReport, embodiesEdges, firstSentence, graphChecks, judgedEdge, influenceEdges, wikidataInfluenceEdges, wikipediaInfluenceEdges } from "./export.ts";
 
 test("firstSentence keeps initials inside the sentence", () => {
   assert.equal(
@@ -38,6 +38,32 @@ test("adaptationEdges links only works inside the set, from adaptation to source
   assert.equal(edges.length, 1);
   assert.equal(edges[0].id, "edge-film--adapted_from--novel");
   assert.equal(edges[0].provenance, "factual");
+});
+
+test("wikidataInfluenceEdges are factual, from the influenced work to its influence, with the Wikidata claim as source", () => {
+  const raws = [
+    { id: "game", title: "Game", wikidata_url: "https://www.wikidata.org/wiki/Q1" },
+    { id: "show", title: "Show", wikidata_url: "https://www.wikidata.org/wiki/Q2" },
+  ];
+  assert.deepEqual(wikidataInfluenceEdges([{ source: "game", target: "show", property: "P737" }], raws), [
+    {
+      id: "edge-game--influenced_by--show", source: "game", target: "show", dimension: "influenced_by",
+      explanation: "Wikidata: Game was influenced by Show.", strength: 1, surprise: 1, provenance: "factual",
+      source_ref: "https://www.wikidata.org/wiki/Q1#P737", reviewed: true,
+    },
+  ]);
+});
+
+test("wikipediaInfluenceEdges quote the sentence, link the section at the revision, and replace the Wikidata template", () => {
+  const f = { source: "game", target: "show", sentence: "Game drew on Show.", section: "Video games", article: "Show (TV series)", revid: 42 };
+  const [e, ...rest] = wikipediaInfluenceEdges([f, { ...f, sentence: "Again." }]);
+  assert.equal(rest.length, 0); // one edge per direction
+  assert.equal(e.id, "edge-game--influenced_by--show");
+  assert.equal(e.explanation, "“Game drew on Show.”");
+  assert.equal(e.source_ref, "https://en.wikipedia.org/w/index.php?title=Show_(TV_series)&oldid=42#Video_games");
+  const raws = [{ id: "game", title: "Game", wikidata_url: "u1" }, { id: "show", title: "Show", wikidata_url: "u2" }, { id: "book", title: "Book", wikidata_url: "u3" }];
+  const wikidata = wikidataInfluenceEdges([{ source: "game", target: "show", property: "P737" }, { source: "book", target: "show", property: "P941" }], raws);
+  assert.deepEqual(influenceEdges(wikidata, [e]).map((x) => x.explanation), ["“Game drew on Show.”", "Wikidata: Book was inspired by Show."]);
 });
 
 const concept: Concept = {

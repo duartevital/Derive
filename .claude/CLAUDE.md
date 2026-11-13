@@ -44,7 +44,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Milestone 2 done (2026-11-12): the app loads the full graph (121 works, 44 concepts, 371 judged edges, capped at 10 per work by D12), live on derivemap.pages.dev. Active: Milestone 3 (polish), see `Plan/milestones/milestone-3.md`: steps 1 to 5 (trail in the URL, trail bar, node panel, spoiler reveal, controls) done; step 6 (documented influences as factual edges, about 121 small model calls after your go-ahead) is next; D5, D7 and D8 waiting for your decision.
+Milestone 2 done (2026-11-12): the app loads the full graph (121 works, 44 concepts, 371 judged edges, capped at 10 per work by D12), live on derivemap.pages.dev. Active: Milestone 3 (polish), see `Plan/milestones/milestone-3.md`: steps 1 to 5 (trail in the URL, trail bar, node panel, spoiler reveal, controls) done; step 6 (documented influences as factual edges) has its fetch and filter done and waits for your go-ahead on 35 small extraction calls; D5, D7 and D8 waiting for your decision.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build`, `npm run deploy` (build + upload to Cloudflare Pages; needs `npx wrangler login` once) (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

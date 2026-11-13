@@ -1,6 +1,6 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-13. Status: **active**. Steps 1 to 5 done; D1 to D4, D6, D9 to D11 decided, the rest proposed_
+_Last updated: 2026-11-13. Status: **active**. Steps 1 to 5 done, step 6 waiting for your go-ahead on 35 calls; D1 to D4, D6, D9 to D11 decided, the rest proposed_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -70,11 +70,13 @@ Notes from step 5: `web/src/TopBar.tsx`; the filtered neighbours (`neighborsFrom
 
 ### 6. Factual edges from Wikidata and Wikipedia — PR 4
 Documented influences between our works as `factual` `influenced_by` edges (`MVP_SPEC.md` edge dimensions), per D10 and D11. Bounded: no judge changes, no re-judging, no backend.
-- [ ] Export adds Wikidata "influenced by" (P737) and "inspired by" (P941) links between works as `influenced_by` edges. Adds at least Link's Awakening → Twin Peaks (`pipeline/wikidata-links.ts`)
-- [ ] Ingest keeps the full Wikipedia article, including the Production and Development sections it skips now, with each sentence's link targets resolved to Wikidata IDs. Wikipedia only, no model calls
-- [ ] Local sentence filter in the pipeline, with tests: an influence cue word and a link to another of our works, plus the sentence before it for context. Prints the candidates per work for you to read before any model call
-- [ ] **Your go-ahead**, then one small extraction call per work that has candidates (at most 121, about 1k tokens in each, cheapest model; logged below): which sentences state a real influence, and in which direction
+- [x] Export adds Wikidata "influenced by" (P737) and "inspired by" (P941) links between works as `influenced_by` edges. Adds at least Link's Awakening → Twin Peaks
+- [x] The full Wikipedia article (wikitext at the revision ingest read), with each sentence's link targets resolved to Wikidata IDs. Wikipedia only, no model calls
+- [x] Local sentence filter in the pipeline, with tests: an influence cue word and a link to another of our works, plus the sentence before it for context. Prints the candidates per work for you to read before any model call
+- [ ] **Your go-ahead**, then one small extraction call per article that has candidates (35, about 3.5k tokens in each with the CLI's share, Haiku; logged below): which sentences state a real influence, and in which direction
 - [ ] Export the confirmed ones; the edge and node panels show the quote with its source link. Record the count and a few examples in the notes
+
+Notes from step 6 so far: `pipeline/influences.ts` fetches the Wikidata claims (`00-wikidata-links.json`) and the articles, and writes the filtered sentences (`07-influence-candidates.json`); `pipeline/extract-influences.ts` is the extraction call (`influence.v1`). The articles are not added to `00-raw/` by ingest as first planned: re-fetching would change the text under existing profiles, and the full articles are several MB. They sit in the git-ignored `data/cache/articles/`, reproducible from the revision id. Wikidata gives only 1 link (Link's Awakening → Twin Peaks, now in `graph.json`). The filter finds 52 sentences in 35 of 121 articles, most of them plain influence statements (Disco Elysium ← The Wire, Kid A ← Remain in Light, Severance ← Brazil and Playtime) and a few comparisons for the call to drop (Yes Minister and Nineteen Eighty-Four, Firewatch and Gone Home). A Wikipedia quote replaces the Wikidata template for the same pair
 
 ### 7. Landing view — PR 5
 - [ ] With no `?trail` or `?focus`, open on the D5 work with its neighbourhood and node panel open. Never an empty canvas, never the whole graph
@@ -99,7 +101,7 @@ Stop when the time is used up; whatever is left is fine.
 
 ## Usage log
 
-No model calls planned. If one is agreed, it goes here.
+Model calls only for step 6's extraction, after your go-ahead.
 
 | Date | Run | Calls | Input tokens | Output tokens |
 |---|---|---|---|---|
