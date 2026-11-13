@@ -42,6 +42,7 @@ export const UI = {
   text: "#dfe2e8", // descriptions
   textSoft: "#c4c8d2", // explanations in rows
   textMuted: "#9aa0ae", // small controls
+  textFaint: "#878d9a", // metadata, provenance, hints: about 5.5:1 on the panel
   meter: "#9aa3b5", // strength bar
   distant: "#e8e1c8", // "More distant" heading
 };
@@ -53,6 +54,23 @@ export const RADIUS = { small: 4, card: 6, pill: 12 };
 export const PANEL_WIDTH = 380;
 export const TOP_BAR_HEIGHT = 52;
 export const TRAIL_BAR_HEIGHT = 44;
+
+// "#rrggbb" or "rgba(...)" → [r, g, b, a].
+function rgba(c: string): number[] {
+  if (c.startsWith("#")) {
+    const n = parseInt(c.slice(1, 7), 16);
+    return [(n >> 16) & 255, (n >> 8) & 255, n & 255, 1];
+  }
+  const [r, g, b, a = 1] = c.slice(c.indexOf("(") + 1, -1).split(",").map(Number);
+  return [r, g, b, a];
+}
+
+// Colour between a (t = 0) and b (t = 1), for fades on the canvas.
+export function mix(a: string, b: string, t: number): string {
+  const [x, y] = [rgba(a), rgba(b)];
+  const v = x.map((n, i) => n + (y[i] - n) * t);
+  return `rgba(${Math.round(v[0])},${Math.round(v[1])},${Math.round(v[2])},${v[3].toFixed(3)})`;
+}
 
 // "#rrggbb" + alpha → "rgba(...)" (Sigma parses rgba).
 export function withAlpha(hex: string, alpha: number): string {

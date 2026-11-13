@@ -9,6 +9,11 @@ import { Button, ExternalLink, Mark, PANEL_STYLE, SectionHeading } from "./ui.ts
 // Hovering a row highlights its edge; clicking it travels to the other node;
 // "why" opens the edge panel.
 
+// Directed facts seen from the other end: the influence, the original.
+const REVERSE_LABEL: Partial<Record<Edge["dimension"], string>> = { influenced_by: "Influence on", adapted_from: "Adapted as" };
+const groupLabel = (node: Node, g: { dimension: Edge["dimension"]; reverse: boolean }) =>
+  g.dimension === "embodies" ? (node.kind === "concept" ? "Works" : "Concepts") : g.reverse ? REVERSE_LABEL[g.dimension]! : DIMENSION_LABEL[g.dimension];
+
 interface Actions {
   spoilers: Spoilers;
   onTravel: (id: string) => void;
@@ -19,7 +24,7 @@ interface Actions {
 export function NodePanel({ node, edges, nodesById, ...actions }: { node: Node; edges: Edge[]; nodesById: Map<string, Node> } & Actions) {
   const { distant, groups } = connectionsOf(node, edges, nodesById);
   return (
-    <aside style={PANEL_STYLE}>
+    <aside className="panel" style={PANEL_STYLE}>
       <Header node={node} />
 
       {distant.length > 0 && (
@@ -32,17 +37,15 @@ export function NodePanel({ node, edges, nodesById, ...actions }: { node: Node; 
       )}
 
       {groups.map((g) => (
-        <section key={g.dimension} style={{ marginTop: 20 }}>
-          <Heading color={DIMENSION_COLOR[g.dimension]}>
-            {g.dimension === "embodies" ? (node.kind === "concept" ? "Works" : "Concepts") : DIMENSION_LABEL[g.dimension]}
-          </Heading>
+        <section key={`${g.dimension}-${g.reverse}`} style={{ marginTop: 20 }}>
+          <Heading color={DIMENSION_COLOR[g.dimension]}>{groupLabel(node, g)}</Heading>
           {g.rows.map((r) => (
             <ConnectionRow key={r.edge.id} row={r} {...actions} />
           ))}
         </section>
       ))}
 
-      <p style={{ marginTop: 22, fontSize: FONT.small, opacity: 0.5 }}>Click a row to travel there, or “why” to read the line on its own.</p>
+      <p style={{ marginTop: 22, fontSize: FONT.small, color: UI.textFaint }}>Click a row to travel there, or “why” to read the line on its own.</p>
     </aside>
   );
 }
@@ -52,20 +55,20 @@ function Header({ node }: { node: Node }) {
     return (
       <header>
         <Title node={node} />
-        <div style={{ opacity: 0.55, fontSize: FONT.small, marginTop: 2 }}>Concept · {node.concept_type}</div>
+        <div style={{ color: UI.textFaint, fontSize: FONT.small, marginTop: 2 }}>Concept · {node.concept_type}</div>
         <p style={{ margin: "10px 0 0", color: UI.text }}>{node.description}</p>
       </header>
     );
   return (
     <header>
       <Title node={node} />
-      <div style={{ opacity: 0.6, fontSize: FONT.body, marginTop: 2 }}>
+      <div style={{ color: UI.textMuted, fontSize: FONT.body, marginTop: 2 }}>
         {[node.medium, node.year].filter(Boolean).join(", ")}
         {node.creators.length > 0 && ` · ${node.creators.join(", ")}`}
       </div>
       {/* D6: the Wikipedia lead sentence, credited. */}
       <p style={{ margin: "10px 0 4px", color: UI.text }}>{node.description}</p>
-      <div style={{ fontSize: FONT.small, opacity: 0.6, display: "flex", gap: 12 }}>
+      <div style={{ fontSize: FONT.small, color: UI.textMuted, display: "flex", gap: 12 }}>
         {node.links.wikipedia && <ExternalLink href={node.links.wikipedia}>From Wikipedia</ExternalLink>}
         {node.links.wikidata && <ExternalLink href={node.links.wikidata}>Wikidata</ExternalLink>}
       </div>
@@ -122,10 +125,15 @@ function ConnectionRow({ row, showDimension, spoilers, onTravel, onOpenEdge, onH
           why
         </Button>
       </div>
-      <div style={{ fontSize: FONT.body, color: UI.textSoft, marginTop: 2 }}>
-        <Explanation edge={edge} spoilers={spoilers} />
-      </div>
-      <div style={{ fontSize: FONT.tiny, opacity: 0.45, marginTop: 2 }}>{provenanceLabel(edge)}</div>
+      {/* One quote naming several works prints once, under the last of them. */}
+      {!row.sameAsNext && (
+        <>
+          <div style={{ fontSize: FONT.body, color: UI.textSoft, marginTop: 2 }}>
+            <Explanation edge={edge} spoilers={spoilers} />
+          </div>
+          <div style={{ fontSize: FONT.tiny, color: UI.textFaint, marginTop: 2 }}>{provenanceLabel(edge)}</div>
+        </>
+      )}
     </div>
   );
 }

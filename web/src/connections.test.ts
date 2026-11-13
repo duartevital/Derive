@@ -71,3 +71,30 @@ test("concepts get no more distant section", () => {
     ["game", "album"],
   );
 });
+
+test("directed facts split by direction: the node's influences apart from what it influenced", () => {
+  const edges = [
+    edge("film", "film2", "influenced_by", 1, 1), // film was influenced by film2
+    edge("game", "film", "influenced_by", 1, 1), // game was influenced by film
+    edge("album", "film", "adapted_from", 1, 1), // album adapts film
+  ];
+  const { groups } = connectionsOf(byId.get("film")!, edges, byId);
+  assert.deepEqual(
+    groups.map((g) => [g.dimension, g.reverse, g.rows.map((r) => r.other.id)]),
+    [
+      ["adapted_from", true, ["album"]],
+      ["influenced_by", false, ["film2"]],
+      ["influenced_by", true, ["game"]],
+    ],
+  );
+});
+
+test("rows sharing one quote sit together and print it once, under the last", () => {
+  const quoted = (target: string, text: string) => ({ ...edge("film", target, "influenced_by", 1, 1), explanation: text });
+  const edges = [quoted("film2", "Q1"), quoted("album", "Q2"), quoted("game", "Q1"), quoted("book", "Q1")];
+  const [g] = connectionsOf(byId.get("film")!, edges, byId).groups;
+  assert.deepEqual(
+    g.rows.map((r) => [r.other.id, !!r.sameAsNext]),
+    [["film2", true], ["game", true], ["book", false], ["album", false]],
+  );
+});

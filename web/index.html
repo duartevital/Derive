@@ -6,6 +6,9 @@
     <meta name="robots" content="noindex, nofollow" />
     <title>Derive</title>
     <style>
+      @keyframes panel-in { from { opacity: 0; transform: translateX(6px); } }
+      .panel > * { animation: panel-in 160ms ease-out both; }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
       html, body, #root { height: 100%; margin: 0; background: #0b0d12; color: #d8dbe2; font-family: system-ui, sans-serif; }
     </style>
   </head>
