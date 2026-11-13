@@ -1,6 +1,6 @@
 # More works, batch 1
 
-_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 4 done_
+_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 6 done_
 
 A separate track next to Milestone 3. It adds about 30 works to the five neighbourhoods we already have. It starts after Milestone 3 step 6 (factual edges, done), because the new works should go through its influence filter and extraction too. Nothing else in polish depends on it, so it gets its own file early (the same exception as Milestone 1 part A). Milestone 3 keeps its own model rule. The track as a whole stops at 1,000 works: past that, the app needs the database and backend from `SCALING.md`. The goal and what was decided are in `IMPLEMENTATION_ROADMAP.md` → "More works". This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -52,10 +52,14 @@ Notes from step 3: 3 articles under 1,000 words were replaced with the same medi
 Notes from step 4: `extract-influences.ts` is add-only now: `07-influences.json` keeps a `checked` list (the 52 sentences of Milestone 3 step 6 were recorded as checked first), and a run sends only unchecked sentences, writing after every call. The filter found 71 sentences in 44 of 151 articles; 21 were new, in 14 articles (Inception 6, The X-Files 3, and old articles that now link to a new work). Wikidata adds 1 link. 14 calls confirmed 21 influences, 64 in all (58 distinct pairs; export merges a pair found in both articles). New ones include Inception ← Memento, Paprika, Solaris, Blade Runner and 2001; The X-Files ← Twin Peaks; Deus Ex ← The X-Files; Outer Wilds ← Majora's Mask; Prey ← Gone Home; Nineteen Eighty-Four ← Brave New World; The ArchAndroid ← Ziggy Stardust. Export waits for step 9, when the new works have profiles and concepts. Until then `export.ts` leaves out works without a profile, and their edges, so it keeps working on `main` (the graph is unchanged)
 
 ### 5. Profiles (model, about 30 calls) — PR 3
-- [ ] `profile.ts --dry`, then one run. Expect about 340k input and 55k output tokens. Flag `low` confidence works and replace or drop them
+- [x] `profile.ts --dry`, then one run. Expect about 340k input and 55k output tokens. Flag `low` confidence works and replace or drop them
+
+Notes from step 5: 30 calls, all successful; 27 high, 3 medium, 0 low, so nothing replaced. A few profiles name the medium ("songs", "episodes"), left as in Milestone 2
 
 ### 6. Concepts (model, 1 call) — PR 3
-- [ ] Cover pass per D6. Checks: all 44 concept ids still present, every new work in at least one concept, none above 22
+- [x] Cover pass per D6. Checks: all 44 concept ids still present, every new work in at least one concept, none above 22
+
+Notes from step 6: one call (`concepts-cover.v1`, 569 labels of the 30 works offered). All 44 ids kept; 22 concepts extended and 4 added: "old age as late reckoning" (Wild Strawberries, The Sense of an Ending, Synecdoche), "borrowed identity worn to get by" (Gattaca, Majora's Mask, Sorry to Bother You, Synecdoche), "knowledge pursued past any safe limit" (At the Mountains of Madness, Flowers for Algernon, Prey, Universal Paperclips) and the mood "beauty laid over private or public ruin" (Blue, Heaven or Las Vegas, Pet Sounds, What's Going On). 48 concepts, 3 to 11 works each (median 5), every work in at least one. A trial export with all 151 works passes the graph checks (250 `embodies`, 63 factual edges); `graph.json` is left as it is until step 9
 
 ### 7. Embeddings and candidates (free) — PR 4
 - [ ] `embed.ts` on all works (about 30 s), then `candidates.ts` per D5. Report per new work how many candidates are old works, and old works that gained a new-work candidate. Quote the judge run. Expect about 270 pairs, about 1.9M input and 190k output tokens
@@ -77,6 +81,8 @@ Calls and tokens from `calls.jsonl` after each run.
 | Date | Run | Calls | Input tokens | Output tokens |
 |---|---|---|---|---|
 | 2026-11-13 | Influence extraction, `influence.v1`, Haiku × 14 articles | 14 | 45.7k | 4.4k |
+| 2026-11-13 | Profiles, `profile.v2`, Sonnet × 30 new works | 30 | 315k | 46k |
+| 2026-11-13 | Concepts, `concepts-cover.v1`, Sonnet | 1 | 21.2k | 4.9k |
 
 ## Outcome
 
