@@ -67,6 +67,7 @@ _Active. Steps: [`milestones/milestone-3.md`](milestones/milestone-3.md). Decide
 - Dimension filter, random start, title filter, trail in the URL.
 - Dim background field of the full graph, visual identity per medium, transitions.
 - Provenance styling, source links, attribution page.
+- Documented influences as factual edges, from Wikidata and Wikipedia sentences (added 2026-11-13; the first small version of the factual layer in `SCALING.md`).
 - A chosen landing neighbourhood. Never open on an empty canvas.
 - Runs locally and on an unlisted Cloudflare Pages link for showing people in person. No review gate: AI verdicts as they are, labelled AI-inferred.
 
