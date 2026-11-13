@@ -8,7 +8,7 @@ import { Button, Mark } from "./ui.tsx";
 // Controls (MVP_SPEC.md → "Controls", Milestone 3 step 5): title filter (D9),
 // dimension chips (D2) and Random, across the top, left of the side panel.
 
-const CHIP_LABEL: Record<Chip, string> = {
+export const CHIP_LABEL: Record<Chip, string> = {
   theme: "Theme",
   question: "Question",
   mood: "Mood",
@@ -18,7 +18,7 @@ const CHIP_LABEL: Record<Chip, string> = {
   facts: "Facts",
 };
 // Chip colours match the edge hues.
-const CHIP_COLOR: Record<Chip, string> = {
+export const CHIP_COLOR: Record<Chip, string> = {
   theme: DIMENSION_COLOR.theme,
   question: DIMENSION_COLOR.question,
   mood: DIMENSION_COLOR.mood,

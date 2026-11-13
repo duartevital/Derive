@@ -5,11 +5,11 @@ import { Button, Mark } from "./ui.tsx";
 
 // Trail bar (MVP_SPEC.md → "Controls", Milestone 3 step 2): breadcrumb of the
 // trail, current node last; clicking a crumb travels there. The URL already
-// holds the trail (step 1), so "Copy link" copies the page address.
+// holds the trail (step 1), so "Copy link" copies the page address. "About" opens the D7 overlay.
 
 const SHOWN = 7; // older crumbs collapse into "…"
 
-export function TrailBar({ trail, onSelect }: { trail: Node[]; onSelect: (id: string) => void }) {
+export function TrailBar({ trail, onSelect, onAbout }: { trail: Node[]; onSelect: (id: string) => void; onAbout: () => void }) {
   const [copied, setCopied] = useState<"yes" | "failed" | null>(null);
   useEffect(() => {
     if (!copied) return;
@@ -84,6 +84,9 @@ export function TrailBar({ trail, onSelect }: { trail: Node[]; onSelect: (id: st
       </ol>
       <Button onClick={copy} style={{ flex: "none" }}>
         {copied === "yes" ? "Copied" : copied === "failed" ? "Copy failed" : "Copy link"}
+      </Button>
+      <Button onClick={onAbout} style={{ flex: "none" }}>
+        About
       </Button>
     </nav>
   );
