@@ -1,6 +1,6 @@
 # MVP Specification
 
-_2026-11-12_
+_2026-11-13_
 
 ## Goal
 
@@ -16,7 +16,7 @@ _Personal side project: static site (Cloudflare Pages for now, self-hosted later
 
 ## Dataset
 
-About **120 works and 40 concepts**, hand-picked.
+About **120 works and 40 concepts**, hand-picked, then grown in batches of about 30 works into the same neighbourhoods, up to a ceiling of 1,000 works (see `IMPLEMENTATION_ROADMAP.md` → "More works").
 
 | Medium | Count | Why this many |
 |---|---|---|
