@@ -1,13 +1,13 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-13. Status: **active**. Steps 1 to 5 done; D1 to D4, D6 and D9 decided, the rest proposed_
+_Last updated: 2026-11-13. Status: **active**. Steps 1 to 5 done; D1 to D4, D6, D9 to D11 decided, the rest proposed_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
-Milestone 3 turns the spike into the interface `MVP_SPEC.md` → "Interface" describes: node panel, controls, trail bar, spoiler reveal, attribution, a chosen landing view. The data is the Milestone 2 graph as it is: 121 works, 44 concepts, 371 judged edges (capped at 10 per work, D12 of Milestone 2), 204 `embodies` and 4 factual edges, 63 marked `spoiler`.
+Milestone 3 turns the spike into the interface `MVP_SPEC.md` → "Interface" describes: node panel, controls, trail bar, spoiler reveal, attribution, a chosen landing view. It also adds documented influences as factual edges (step 6, added 2026-11-13), the first small version of the factual layer in `SCALING.md`, so provenance styling and source links have real facts to show. The data is the Milestone 2 graph as it is: 121 works, 44 concepts, 371 judged edges (capped at 10 per work, D12 of Milestone 2), 204 `embodies` and 4 factual edges, 63 marked `spoiler`.
 
 Rules:
-- **No model calls.** Polish works on the graph we have. Anything that would need the model (new descriptions, more edges) is a decision for you first, with the call count quoted.
+- **No model calls, except step 6's extraction** (about 121 small calls, run only after your go-ahead). Anything else that would need the model (new descriptions, more judged edges) is a decision for you first, with the call count quoted.
 - AI verdicts stay as they are, labelled AI-inferred and not reviewed (decided 2026-11-11). No review gate.
 - Positions stay pinned (Milestone 1 D3): no control moves a node that is already on screen.
 - No new dependency unless a step below names it. Plain React state, no router, no state library, no fuzzy-search library.
@@ -22,14 +22,16 @@ Not re-planned here: dim background field, one glyph and hue per medium, concept
 | # | Question | Proposal | Needed by | Status |
 |---|---|---|---|---|
 | D1 | Trail format in the URL | `?trail=<id>,<id>,…` with the stable node ids, oldest first; the last one is selected. Opening the link replays the clicks through `expand()`, so the recipient sees the same focus. `?focus=<id>` keeps working as a trail of one. Each click updates the URL with `history.pushState`, so the browser's back button steps back along the trail. Unknown ids are skipped, not an error. Revisiting a node moves it to the end instead of repeating it. The trail keeps only the last 20 nodes (`TRAIL_CAP`), so the URL stays under about 1 KB; the focus only uses the last 2 selections, so a capped link still opens on the same view | Step 1 | decided 2026-11-12: as proposed, plus the cap of 20 (your call) |
-| D2 | What the dimension chips do | One chip per dimension: theme, question, mood, aesthetic, narrative, plus "concepts" (`embodies`) and "facts" (`adapted_from`). All on by default. A chip off hides those edges and leaves them out of `neighbors()`, so the sharp layer changes but nothing moves (positions are pinned). If the selected node loses every edge, the canvas says so instead of going empty. Chip state stays out of the URL: a shared trail opens with everything on | Step 5 | decided 2026-11-13: as proposed |
+| D2 | What the dimension chips do | One chip per dimension: theme, question, mood, aesthetic, narrative, plus "concepts" (`embodies`) and "facts" (`adapted_from`, `influenced_by`). All on by default. A chip off hides those edges and leaves them out of `neighbors()`, so the sharp layer changes but nothing moves (positions are pinned). If the selected node loses every edge, the canvas says so instead of going empty. Chip state stays out of the URL: a shared trail opens with everything on | Step 5 | decided 2026-11-13: as proposed |
 | D3 | The "more distant" section in the node panel | Up to 2 edges per work, surprise 4 or 5, across medium, highest strength first; they leave the grouped list so nothing shows twice. On the capped graph 139 edges have surprise 4 or more; 92 works have at least one (median 2, max 9), so "surprise ≥ 4" alone is not a budget (vision principle 6). Concepts get no "more distant" section | Step 3 | decided 2026-11-13: as proposed |
 | D4 | How a spoiler is hidden | In the edge panel and in node panel rows, a `spoiler` edge shows "Spoiler: reveal" in place of the explanation; one click reveals that edge for the rest of the visit (kept in memory, not the URL). The dimension, endpoints and strength stay visible. The canvas draws spoiler edges like any other | Step 4 | decided 2026-11-13: as proposed |
-| D5 | Landing view with no URL parameters | Open on Blade Runner 2049 (`blade-runner-2049-2017`, 12 edges), the start of the example journey in `MVP_SPEC.md`. You may pick another. The Random button replaces the random start for people who want one | Step 6 | proposed |
+| D5 | Landing view with no URL parameters | Open on Blade Runner 2049 (`blade-runner-2049-2017`, 12 edges), the start of the example journey in `MVP_SPEC.md`. You may pick another. The Random button replaces the random start for people who want one | Step 7 | proposed |
 | D6 | Work descriptions | `MVP_SPEC.md` asks for a one-paragraph description written for this project; the graph has the Wikipedia lead sentence. Keep the lead sentence in Milestone 3, attributed to Wikipedia, with no model calls. Writing new ones would be about 121 calls and needs its own go-ahead, so it stays out unless you ask | Step 3 | decided 2026-11-13: as proposed (needed for step 3) |
-| D7 | Attribution and "about" | An in-app About overlay (a link in the corner, no second page): what Derive is in two sentences; the legend (medium glyphs, concept rings, line styles, dimension colours); edges are AI-inferred by Claude Sonnet from Wikipedia and Wikidata and not reviewed; work text and descriptions from Wikipedia under CC BY-SA 4.0, with each work's article linked from its node panel; Wikidata under CC0; no images | Step 7 | proposed |
-| D8 | Keeping the link unlisted | derivemap.pages.dev is unlisted already (no one links to it). Add `<meta name="robots" content="noindex">` and a `robots.txt` that disallows everything, so it stays out of search engines until Milestone 4 | Step 7 | proposed |
+| D7 | Attribution and "about" | An in-app About overlay (a link in the corner, no second page): what Derive is in two sentences; the legend (medium glyphs, concept rings, line styles, dimension colours); edges are AI-inferred by Claude Sonnet from Wikipedia and Wikidata and not reviewed; work text and descriptions from Wikipedia under CC BY-SA 4.0, with each work's article linked from its node panel; Wikidata under CC0; no images | Step 8 | proposed |
+| D8 | Keeping the link unlisted | derivemap.pages.dev is unlisted already (no one links to it). Add `<meta name="robots" content="noindex">` and a `robots.txt` that disallows everything, so it stays out of search engines until Milestone 4 | Step 8 | proposed |
 | D9 | Title filter | Case- and accent-insensitive substring match on titles of works and concepts, at most 8 results with medium or "concept" next to each, arrow keys and Enter to pick. Picking a result travels there and adds it to the trail. No fuzzy matching | Step 5 | decided 2026-11-13: as proposed |
+| D10 | Factual edges and the edge cap | `adapted_from` and `influenced_by` edges do not count towards the cap of 10 judged edges per work (Milestone 2 D12). They are a separate kind of edge and there are few of them | Step 6 | decided 2026-11-13: as proposed |
+| D11 | Explanation on an `influenced_by` edge | The Wikipedia sentence that states the influence, quoted as it is, with a link to the article section (`source_ref`). Wikidata-only links get a short template ("Wikidata: X was influenced by Y") with the Wikidata link. Quotes are CC BY-SA, covered by the attribution in step 8 | Step 6 | decided 2026-11-13: as proposed |
 
 ## Steps
 
@@ -42,9 +44,9 @@ Notes from step 1: a random start also writes its trail to the URL (`replaceStat
 ### 2. Trail bar — PR 1
 - [x] Bottom bar: breadcrumb of the trail (title per node, "›" between), current node last and highlighted. Long trails collapse the oldest into "…"
 - [x] Clicking a crumb travels to that node (added to the end of the trail, per D1)
-- [x] "Copy link" copies the current URL and says "Copied" for a moment. The legend line moves into the About overlay (step 7) to free the bottom edge
+- [x] "Copy link" copies the current URL and says "Copied" for a moment. The legend line moves into the About overlay (step 8) to free the bottom edge
 
-Notes from step 2: `web/src/TrailBar.tsx`. The last 7 crumbs show; older ones fold into "…", with their titles on hover. The bar spans the full width, the edge panel now stops above it, and the camera fit keeps nodes clear of it. Until step 7 the legend line sits just above the bar. Checked headless after an 11-click walk: the bar folds, a crumb click travels and updates the URL, and the copied link equals the page address
+Notes from step 2: `web/src/TrailBar.tsx`. The last 7 crumbs show; older ones fold into "…", with their titles on hover. The bar spans the full width, the edge panel now stops above it, and the camera fit keeps nodes clear of it. Until step 8 the legend line sits just above the bar. Checked headless after an 11-click walk: the bar folds, a crumb click travels and updates the URL, and the copied link equals the page address
 
 ### 3. Node panel — PR 2
 - [x] Clicking a node opens the side panel on it (same slot as the edge panel; opening an edge replaces it, closing the edge brings the node back). Shows title, year, medium, creators, description (D6, marked "From Wikipedia"), Wikipedia and Wikidata links. A concept shows its type and definition
@@ -53,7 +55,7 @@ Notes from step 2: `web/src/TrailBar.tsx`. The last 7 crumbs show; older ones fo
 - [x] "More distant" section per D3, from `web/src/connections.ts` with tests (grouping and the D3 pick in one module)
 - [x] The header loses the concept definition and hint it shows now (both move into the panel); the camera fit keeps the panel side clear as it does for the edge panel
 
-Notes from step 3: `web/src/NodePanel.tsx`. The panel is always open on the selected node; the edge panel takes its place while an edge is open. On a work the `embodies` group is headed "Concepts", on a concept "Works". The top-left header is gone (its title, definition and hint are in the panel); the room for it stays for the step 5 controls. Long labels on the right of the focus can still run under the panel, left for the step 8 polish pass. Checked headless on Silent Hill 2, Blade Runner 2049 and a concept: groups and "More distant" as expected, hovering a row thickens its edge, "why" opens the edge panel and closing it brings the node back, a row click travels and updates the trail
+Notes from step 3: `web/src/NodePanel.tsx`. The panel is always open on the selected node; the edge panel takes its place while an edge is open. On a work the `embodies` group is headed "Concepts", on a concept "Works". The top-left header is gone (its title, definition and hint are in the panel); the room for it stays for the step 5 controls. Long labels on the right of the focus can still run under the panel, left for the step 9 polish pass. Checked headless on Silent Hill 2, Blade Runner 2049 and a concept: groups and "More distant" as expected, hovering a row thickens its edge, "why" opens the edge panel and closing it brings the node back, a row click travels and updates the trail
 
 ### 4. Spoiler reveal — PR 2
 - [x] Per D4 in the edge panel and in node panel rows (and in the edge panel's "also connected by"). Check on a few of the 63 `spoiler` edges (Amnesia ↔ Silent Hill 2, Kafka on the Shore ↔ Twin Peaks)
@@ -66,16 +68,24 @@ Notes from step 3: `web/src/NodePanel.tsx`. The panel is always open on the sele
 
 Notes from step 5: `web/src/TopBar.tsx`; the filtered neighbours (`neighborsFrom`, `isShown`) are in `focus.ts`, the matching in `titleMatch.ts`. A hidden dimension's edges join the dim field and leave the node panel too, so "More distant" can disappear when its dimensions are off. Checked headless: "blade" lists both Blade Runners and Enter travels; with theme and question off Blade Runner 2049's focus goes from 25 to 10 nodes and only narrative and concept edges stay bright, with every node position unchanged; all chips off shows the "no connections" line; Random adds a new work to the trail. Found on the way: `embodies` explanations come from profile notes, which the spoiler pass (D13) never covered, and some give endings away (Blade Runner 2049's memory reveal). Not fixed here
 
-### 6. Landing view — PR 4
+### 6. Factual edges from Wikidata and Wikipedia — PR 4
+Documented influences between our works as `factual` `influenced_by` edges (`MVP_SPEC.md` edge dimensions), per D10 and D11. Bounded: no judge changes, no re-judging, no backend.
+- [ ] Export adds Wikidata "influenced by" (P737) and "inspired by" (P941) links between works as `influenced_by` edges. Adds at least Link's Awakening → Twin Peaks (`pipeline/wikidata-links.ts`)
+- [ ] Ingest keeps the full Wikipedia article, including the Production and Development sections it skips now, with each sentence's link targets resolved to Wikidata IDs. Wikipedia only, no model calls
+- [ ] Local sentence filter in the pipeline, with tests: an influence cue word and a link to another of our works, plus the sentence before it for context. Prints the candidates per work for you to read before any model call
+- [ ] **Your go-ahead**, then one small extraction call per work that has candidates (at most 121, about 1k tokens in each, cheapest model; logged below): which sentences state a real influence, and in which direction
+- [ ] Export the confirmed ones; the edge and node panels show the quote with its source link. Record the count and a few examples in the notes
+
+### 7. Landing view — PR 5
 - [ ] With no `?trail` or `?focus`, open on the D5 work with its neighbourhood and node panel open. Never an empty canvas, never the whole graph
 - [ ] A one-line hint the first time only ("Click a line to see why it exists"), gone after the first click
 
-### 7. About, attribution, unlisted — PR 4
+### 8. About, attribution, unlisted — PR 5
 - [ ] About overlay per D7, opened from a corner link and closed with Esc or a click outside
 - [ ] Provenance styling checked against the legend: factual solid, AI-inferred dashed with the "not reviewed" mark in both panels
 - [ ] D8: `noindex` meta tag in `web/index.html`, `web/public/robots.txt`
 
-### 8. Polish pass (timebox: two evenings, log the hours) — PR 5
+### 9. Polish pass (timebox: two evenings, log the hours) — PR 6
 Stop when the time is used up; whatever is left is fine.
 - [ ] Transitions: nodes leaving the sharp layer fade into the dim field instead of snapping; the panel slides rather than appearing
 - [ ] Type and spacing: one font scale for panels and bars, explanations in large type as the spec asks, readable contrast on the dark background
@@ -83,7 +93,7 @@ Stop when the time is used up; whatever is left is fine.
 - [ ] The fps readout moves behind `?debug`
 - [ ] Usable at laptop widths down to about 1,100 px. Mobile stays out of scope
 
-### 9. Check and close (your time) — PR 5
+### 10. Check and close (your time) — PR 6
 - [ ] Walk the five user journeys in `MVP_SPEC.md` on the deployed site (`npm run deploy`), including a shared trail link opened in a private window
 - [ ] **You:** click around for ten minutes. Optional: show it to one person in person, as Milestone 1 step 8 meant to. Record both in **Outcome**, and the end of Milestone 3 in `IMPLEMENTATION_ROADMAP.md`
 
@@ -98,8 +108,8 @@ No model calls planned. If one is agreed, it goes here.
 
 | Measure | Value |
 |---|---|
-| Hours on the polish pass (step 8) | |
+| Hours on the polish pass (step 9) | |
 | Journeys 1 to 5 work on the deployed site | |
-| Your verdict after ten minutes (step 9) | |
+| Your verdict after ten minutes (step 10) | |
 | One-person test, if done: nodes reached, edges clicked, what they said | |
 | Decision | |

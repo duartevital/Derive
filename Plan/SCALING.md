@@ -1,6 +1,6 @@
 # Scaling and Publishing Phase
 
-_2026-11-13. Direction for the phase after the personal project, when publishing becomes the goal. Not a milestone: nothing here is built until that phase is planned in the roadmap. Measurements come from `pipeline/similarity-check.ts` and `pipeline/wikidata-links.ts` on the 121 works of Milestone 2._
+_2026-11-13. Direction for the phase after the personal project, when publishing becomes the goal. Not a milestone: nothing here is built until that phase is planned in the roadmap, except the first factual edges (Milestone 3 step 6). Measurements come from `pipeline/similarity-check.ts` and `pipeline/wikidata-links.ts` on the 121 works of Milestone 2._
 
 ## Goal and what changes
 
@@ -40,6 +40,8 @@ Decided 2026-11-13: a work's documented links lower how many of its pairs are ju
 Mixed provenance also makes browsing richer: from a dark, moody book by mood to a horror film, then by documented inspiration to the horror game that inspired it.
 
 ## Pipeline changes
+
+A first version of items 1 to 3, on the 121 works, is built in Milestone 3 step 6 (decided 2026-11-13), so this phase starts from a measured result.
 
 1. **Ingest the whole article with its links.** Today ingest keeps plain text and skips Production and Development, which is where influences are usually written. Keeping link targets resolves "Twin Peaks" in a sentence to its Wikidata ID, with no name matching.
 2. **Filter sentences locally, without AI.** Keep sentences with an influence cue (influenced, inspired, homage, cited, alludes, reference, legacy and similar) and a link to a work or creator, plus one neighbouring sentence for context. Measured: the cue filter alone keeps 7% of the text, about 200 words per work (median 4 sentences; some works have none).
