@@ -1,6 +1,6 @@
 # More works, batch 1
 
-_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; step 1 done, step 2 drafted and waiting for your edit_
+_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 4 done_
 
 A separate track next to Milestone 3. It adds about 30 works to the five neighbourhoods we already have. It starts after Milestone 3 step 6 (factual edges, done), because the new works should go through its influence filter and extraction too. Nothing else in polish depends on it, so it gets its own file early (the same exception as Milestone 1 part A). Milestone 3 keeps its own model rule. The track as a whole stops at 1,000 works: past that, the app needs the database and backend from `SCALING.md`. The goal and what was decided are in `IMPLEMENTATION_ROADMAP.md` → "More works". This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -35,17 +35,21 @@ Notes from step 1: with no new works, `candidates.ts` writes nothing and leaves 
 
 ### 2. Choose the works (free, your time) — PR 2
 - [x] Draft about 30 works in `pipeline/works.yaml` per D3, each with `hoods` and a `why` line. Prefer works with a substantial article (themes or reception section)
-- [ ] **You:** edit and approve the list
+- [x] **You:** edit and approve the list. Approved 2026-11-13 as drafted
 - [x] `resolve.ts` on the new works. The top candidate is accepted when the year and medium match (Milestone 2 D8). Flagged ones are checked
 
 Notes from step 2: 30 works, 6 per neighbourhood; 7 film or TV (6 films, 1 series: The Twilight Zone), 7 books, 8 games, 8 albums; 17 have a second neighbourhood. 27 resolved confidently. Of the 3 flagged, The Twilight Zone (Q742103, the 1959 series) and Inception (Q25188, the film) were right. Flowers for Algernon: the novel's item has no English article, so the work uses the short story's item (Q837934), whose article covers both; its id is `flowers-for-algernon-1959`. Thin articles are found at ingest (step 3)
 
 ### 3. Ingest (free) — PR 2
-- [ ] `ingest.ts` on the new works. Replace thin ones per D7, then record the counts per medium and per neighbourhood here
+- [x] `ingest.ts` on the new works. Replace thin ones per D7, then record the counts per medium and per neighbourhood here
+
+Notes from step 3: 3 articles under 1,000 words were replaced with the same medium and neighbourhood: The Twilight Zone (863 words) by The X-Files (Q2744, uncanny and sf), Funeral (844) by Joni Mitchell's Blue (Q804554), Rage Against the Machine (618) by Marvin Gaye's What's Going On (Q901648). 8 works between 1,000 and 1,500 words are kept (Gattaca, At the Mountains of Madness, Little Nightmares, Closer, Wild Strawberries, The Sense of an Ending, Spiritfarer, Universal Paperclips). 151 works: film 39, TV 7, book 38, game 34, album 33. New works by first neighbourhood: 6 each; 18 have a second
 
 ### 4. Factual edges (model, about 10 to 20 small calls) — PR 3
-- [ ] `influences.ts` per D8; print the new candidate sentences for you to read. `extract-influences.ts` skips works it has finished, so an old work whose article now links to a new work needs its new sentences offered anyway (and only those)
-- [ ] **Your go-ahead**, then `extract-influences.ts` with `influence.v1`, unchanged. Expect about 3.5k input tokens each (Milestone 3 measured, CLI share included)
+- [x] `influences.ts` per D8; print the new candidate sentences for you to read. `extract-influences.ts` skips works it has finished, so an old work whose article now links to a new work needs its new sentences offered anyway (and only those)
+- [x] **Your go-ahead**, then `extract-influences.ts` with `influence.v1`, unchanged. Expect about 3.5k input tokens each (Milestone 3 measured, CLI share included)
+
+Notes from step 4: `extract-influences.ts` is add-only now: `07-influences.json` keeps a `checked` list (the 52 sentences of Milestone 3 step 6 were recorded as checked first), and a run sends only unchecked sentences, writing after every call. The filter found 71 sentences in 44 of 151 articles; 21 were new, in 14 articles (Inception 6, The X-Files 3, and old articles that now link to a new work). Wikidata adds 1 link. 14 calls confirmed 21 influences, 64 in all (58 distinct pairs; export merges a pair found in both articles). New ones include Inception ← Memento, Paprika, Solaris, Blade Runner and 2001; The X-Files ← Twin Peaks; Deus Ex ← The X-Files; Outer Wilds ← Majora's Mask; Prey ← Gone Home; Nineteen Eighty-Four ← Brave New World; The ArchAndroid ← Ziggy Stardust. Export waits for step 9, when the new works have profiles and concepts. Until then `export.ts` leaves out works without a profile, and their edges, so it keeps working on `main` (the graph is unchanged)
 
 ### 5. Profiles (model, about 30 calls) — PR 3
 - [ ] `profile.ts --dry`, then one run. Expect about 340k input and 55k output tokens. Flag `low` confidence works and replace or drop them
@@ -72,6 +76,7 @@ Calls and tokens from `calls.jsonl` after each run.
 
 | Date | Run | Calls | Input tokens | Output tokens |
 |---|---|---|---|---|
+| 2026-11-13 | Influence extraction, `influence.v1`, Haiku × 14 articles | 14 | 45.7k | 4.4k |
 
 ## Outcome
 
