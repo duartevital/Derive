@@ -11,7 +11,7 @@ import { TopBar } from "./TopBar.tsx";
 import { TrailBar } from "./TrailBar.tsx";
 import { EdgeStyledProgram } from "./programs/edgeStyled.ts";
 import { NodeGlyphProgram } from "./programs/nodeGlyph.ts";
-import { BACKGROUND, FONT, PANEL_WIDTH, TOP_BAR_HEIGHT, TRAIL_BAR_HEIGHT, withAlpha } from "./style.ts";
+import { BACKGROUND, FONT, mix, PANEL_WIDTH, TOP_BAR_HEIGHT, TRAIL_BAR_HEIGHT, withAlpha, UI } from "./style.ts";
 
 // Plain Sigma in one component (Milestone 1 D2): the effect creates the renderer
 // and kills it on cleanup.
@@ -120,7 +120,9 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     let hoveredEdge: string | null = null;
     let openedEdge: string | null = null;
     // Nodes joining the focus animate out from the clicked node (D3); the rest never move.
-    let anim: { from: { x: number; y: number }; nodes: Set<string>; t0: number } | null = null;
+    // Nodes and edges leaving it fade into the dim field in place (step 9).
+    let anim: { from: { x: number; y: number }; nodes: Set<string>; before: Set<string>; t0: number } | null = null;
+    const progress = () => (anim ? 1 - (1 - Math.min(1, (performance.now() - anim.t0) / ANIMATION_MS)) ** 3 : 1); // ease out
     let raf = 0;
 
     const inFocus = (edge: string) => {
@@ -155,6 +157,10 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       },
       nodeReducer: (node, attrs) => {
         if (!sharp.has(node)) {
+          if (anim?.before.has(node)) {
+            const k = progress();
+            return { ...attrs, color: mix(attrs.color, DIM_NODE, k), glow: 0, size: attrs.size * (1 - 0.4 * k), label: null, forceLabel: false, zIndex: 0 };
+          }
           return { ...attrs, color: DIM_NODE, glow: 0, size: attrs.size * 0.6, label: null, forceLabel: false, zIndex: 0 };
         }
         const out: Record<string, unknown> = isNear(node)
@@ -165,8 +171,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         // Endpoints of the hovered or opened edge always show their labels.
         for (const e of [hoveredEdge, openedEdge]) if (e && g.hasExtremity(e, node)) out.forceLabel = true;
         if (anim?.nodes.has(node)) {
-          const t = Math.min(1, (performance.now() - anim.t0) / ANIMATION_MS);
-          const k = 1 - (1 - t) ** 3; // ease out
+          const k = progress();
           out.x = anim.from.x + (attrs.x - anim.from.x) * k;
           out.y = anim.from.y + (attrs.y - anim.from.y) * k;
         }
@@ -177,7 +182,14 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       // the focus are faint but clickable; everything else is the dim field.
       // (The trail belongs in the trail bar, Milestone 3, not on the canvas.)
       edgeReducer: (edge, attrs) => {
-        if (!inFocus(edge)) return { ...attrs, color: DIM_EDGE, size: 0.5, dashed: false, zIndex: 0 };
+        if (!inFocus(edge)) {
+          const [s, t] = g.extremities(edge);
+          if (anim && anim.before.has(s) && anim.before.has(t) && shownEdge(edge)) {
+            const k = progress();
+            return { ...attrs, color: mix(withAlpha(attrs.color, 0.16), DIM_EDGE, k), size: 0.6 - 0.1 * k, dashed: k < 0.5 && attrs.dashed, zIndex: 0 };
+          }
+          return { ...attrs, color: DIM_EDGE, size: 0.5, dashed: false, zIndex: 0 };
+        }
         if (edge === hoveredEdge || edge === openedEdge) return { ...attrs, size: attrs.size * 1.8 + 1, zIndex: 3 };
         if (isBright(edge)) return { ...attrs, zIndex: 2 };
         return { ...attrs, color: withAlpha(attrs.color, 0.16), size: 0.6, zIndex: 1 };
@@ -193,23 +205,32 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     // Move the camera to fit the sharp layer (Sigma v3 has no helper for this),
     // measured in screen pixels at the current camera, then scaled. The right
     // side is kept clear for the edge panel, so opening it never moves the graph.
-    const PAD = 70; // room for labels
-    const HEADER = TOP_BAR_HEIGHT + 40; // room for the controls bar and labels at the top
+    const PAD = 50; // room around the nodes
+    // Labels draw to the right of nodes at a fixed pixel size, so they need room the zoom does not give.
+    const measure = document.createElement("canvas").getContext("2d")!;
+    measure.font = "12px system-ui, sans-serif";
+    const labelWidth = new Map(g.mapNodes((n, a) => [n, measure.measureText(String(a.label ?? "")).width + 16] as const));
     const fitFocus = (duration: number) => {
       const camera = renderer.getCamera();
       const { width, height } = renderer.getDimensions();
+      // The controls bar is one row, or two when the chips wrap on a narrow screen.
+      const HEADER = (document.getElementById("top-bar")?.offsetHeight ?? TOP_BAR_HEIGHT) + 30;
       const pts = focus.shown.map((n) => renderer.graphToViewport(g.getNodeAttributes(n) as { x: number; y: number }));
       const xs = pts.map((p) => p.x);
       const ys = pts.map((p) => p.y);
       const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
       const BOTTOM = PAD + TRAIL_BAR_HEIGHT;
-      const usableWidth = Math.max(200, width - 2 * PAD - PANEL_WIDTH);
-      const scale = Math.max((x1 - x0) / usableWidth, (y1 - y0) / (height - BOTTOM - HEADER));
+      // How far labels reach past the rightmost node once zoomed by k (two passes are close enough).
+      const labelRoom = (k: number) => Math.max(0, ...pts.map((p, i) => labelWidth.get(focus.shown[i])! - (x1 - p.x) * k));
+      const fit = (room: number) => Math.max((x1 - x0) / Math.max(200, width - 2 * PAD - PANEL_WIDTH - room), (y1 - y0) / (height - BOTTOM - HEADER));
+      const first = fit(labelRoom(1));
+      const scale = fit(labelRoom(1 / first));
       const ratio = Math.min(1, Math.max(0.15, camera.ratio * scale));
       // Put the bounding box centre half a panel left of the screen centre,
       // and shifted by half the difference between header and trail bar, so nodes sit under neither.
       const k = ratio / camera.ratio;
-      const center = renderer.viewportToFramedGraph({ x: (x0 + x1) / 2 + (PANEL_WIDTH / 2) * k, y: (y0 + y1) / 2 - ((HEADER - BOTTOM) / 2) * k });
+      const room = labelRoom(1 / k);
+      const center = renderer.viewportToFramedGraph({ x: (x0 + x1) / 2 + ((PANEL_WIDTH + room) / 2) * k, y: (y0 + y1) / 2 - ((HEADER - BOTTOM) / 2) * k });
       const state = { x: center.x, y: center.y, ratio };
       if (duration) camera.animate(state, { duration });
       else camera.setState(state);
@@ -248,9 +269,9 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       sharp = new Set(focus.shown);
       if (openedEdge && !isBright(openedEdge)) closeEdge();
       const joining = new Set(focus.shown.filter((n) => !before.has(n)));
-      if (joining.size) {
+      if (joining.size || [...before].some((n) => !sharp.has(n))) {
         const { x, y } = g.getNodeAttributes(node);
-        anim = { from: { x, y }, nodes: joining, t0: performance.now() };
+        anim = { from: { x, y }, nodes: joining, before, t0: performance.now() };
         cancelAnimationFrame(raf);
         raf = requestAnimationFrame(animate);
       } else {
@@ -324,7 +345,8 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     // Probe hooks for headless checks (hit area, frame time, expansion, panel).
     (window as unknown as { __derive: unknown }).__derive = { renderer, graph: g, select, openEdge, focus: () => focus };
 
-    // Rough frame-rate readout.
+    // Rough frame-rate readout, with ?debug only (step 9).
+    const debug = new URLSearchParams(location.search).has("debug");
     let frames = 0;
     let last = performance.now();
     let fpsRaf = 0;
@@ -338,7 +360,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       }
       fpsRaf = requestAnimationFrame(tick);
     };
-    fpsRaf = requestAnimationFrame(tick);
+    if (debug) fpsRaf = requestAnimationFrame(tick);
 
     return () => {
       window.removeEventListener("popstate", onPopState);
@@ -353,11 +375,11 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   return (
     <>
       <div ref={container} style={{ position: "absolute", inset: 0, background: BACKGROUND }} />
-      <p style={{ position: "absolute", left: 16, bottom: TRAIL_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.small, opacity: 0.6 }}>
+      <p style={{ position: "absolute", left: 16, bottom: TRAIL_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.small, color: UI.textMuted }}>
         {[placeholder && "Placeholder data: edges are not real connections.", hint && "Click a line to see why it exists.", fps !== null && `${fps} fps`].filter(Boolean).join(" · ")}
       </p>
       {lonely && selected && (
-        <p style={{ position: "absolute", left: 16, right: PANEL_WIDTH + 16, top: TOP_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.body, opacity: 0.75, textAlign: "center" }}>
+        <p style={{ position: "absolute", left: 16, right: PANEL_WIDTH + 16, top: TOP_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.body, color: UI.textMuted, textAlign: "center" }}>
           {selected.node.title} has no connections of the types switched on.
         </p>
       )}
@@ -384,6 +406,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
       ) : (
         selected && (
           <NodePanel
+            key={selected.node.id} // travelling slides the panel in again
             {...selected}
             spoilers={spoilers}
             onTravel={(id) => api.current?.select(id)}

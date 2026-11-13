@@ -64,7 +64,7 @@ function Endpoint({ node }: { node: Node }) {
       <Mark node={node} />
       <span>
         {node.links.wikipedia ? <ExternalLink href={node.links.wikipedia}>{node.title}</ExternalLink> : node.title}
-        <span style={{ opacity: 0.55 }}>
+        <span style={{ color: UI.textFaint }}>
           {" "}
           · {node.medium}
           {node.year ? `, ${node.year}` : ""}
@@ -81,8 +81,8 @@ function Concept({ node }: { node: Node }) {
       <Mark node={node} />
       <span>
         {node.title}
-        <div style={{ opacity: 0.55, fontSize: FONT.small }}>Concept · {node.concept_type}</div>
-        <div style={{ opacity: 0.7, fontSize: FONT.body, marginTop: 2 }}>{node.description}</div>
+        <div style={{ color: UI.textFaint, fontSize: FONT.small }}>Concept · {node.concept_type}</div>
+        <div style={{ color: UI.textMuted, fontSize: FONT.body, marginTop: 2 }}>{node.description}</div>
       </span>
     </div>
   );
@@ -107,7 +107,7 @@ export function EdgePanel({
 }) {
   const isUrl = /^https?:\/\//.test(edge.source_ref);
   return (
-    <aside style={PANEL_STYLE}>
+    <aside className="panel" style={PANEL_STYLE}>
       <button
         onClick={onClose}
         aria-label="Close"
@@ -129,17 +129,17 @@ export function EdgePanel({
       </p>
 
       <dl style={{ display: "grid", gridTemplateColumns: "auto 1fr", gap: "6px 14px", margin: 0, fontSize: FONT.body }}>
-        <dt style={{ opacity: 0.55 }}>Strength</dt>
+        <dt style={{ color: UI.textFaint }}>Strength</dt>
         <dd style={{ margin: 0, display: "flex", alignItems: "center", gap: 8 }}>
           <span style={{ width: 90, height: 4, borderRadius: 2, background: UI.line }}>
             <span style={{ display: "block", width: `${edge.strength * 100}%`, height: "100%", borderRadius: 2, background: UI.meter }} />
           </span>
           {edge.strength.toFixed(2)}
         </dd>
-        <dt style={{ opacity: 0.55 }}>Source</dt>
+        <dt style={{ color: UI.textFaint }}>Source</dt>
         <dd style={{ margin: 0 }}>
           {provenanceLabel(edge)}
-          <div style={{ opacity: 0.55, fontSize: FONT.small, wordBreak: "break-all" }}>
+          <div style={{ color: UI.textFaint, fontSize: FONT.small, wordBreak: "break-all" }}>
             {isUrl ? <ExternalLink href={edge.source_ref}>{edge.source_ref}</ExternalLink> : edge.source_ref}
           </div>
         </dd>
@@ -147,7 +147,7 @@ export function EdgePanel({
 
       {others.length > 0 && (
         <div style={{ marginTop: 20 }}>
-          <div style={{ fontSize: FONT.small, opacity: 0.55, marginBottom: 6 }}>Also connected by</div>
+          <div style={{ fontSize: FONT.small, color: UI.textFaint, marginBottom: 6 }}>Also connected by</div>
           {others.map((o) => (
             // A div, not a button: it may hold the spoiler reveal button.
             <div

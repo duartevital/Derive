@@ -1,6 +1,6 @@
 # Milestone 3: Polish
 
-_Last updated: 2026-11-13. Status: **active**. Steps 1 to 8 done; all decisions taken_
+_Last updated: 2026-11-13. Status: **active**. Steps 1 to 9 done; all decisions taken_
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -93,11 +93,21 @@ Notes from step 8: `web/src/About.tsx`, opened from an "About" button at the rig
 
 ### 9. Polish pass (timebox: two evenings, log the hours) — PR 6
 Stop when the time is used up; whatever is left is fine.
-- [ ] Transitions: nodes leaving the sharp layer fade into the dim field instead of snapping; the panel slides rather than appearing
-- [ ] Type and spacing: one font scale for panels and bars, explanations in large type as the spec asks, readable contrast on the dark background. The scale, surface colours and radii are already tokens (`FONT`, `UI`, `RADIUS` in `style.ts`, shared pieces in `ui.tsx`), so this means tuning values, not editing components
-- [ ] Visual identity per medium: check the five hues and glyphs read apart at small sizes and in the panel rows; adjust colours in `style.ts` only
-- [ ] The fps readout moves behind `?debug`
-- [ ] Usable at laptop widths down to about 1,100 px. Mobile stays out of scope
+- [x] Transitions: nodes leaving the sharp layer fade into the dim field instead of snapping; the panel slides rather than appearing
+- [x] Type and spacing: one font scale for panels and bars, explanations in large type as the spec asks, readable contrast on the dark background. The scale, surface colours, radii and now the faint text colours are tokens (`FONT`, `UI`, `RADIUS` in `style.ts`, shared pieces in `ui.tsx`), so later tuning means changing values, not editing components
+- [x] Visual identity per medium: check the five hues and glyphs read apart at small sizes and in the panel rows; adjust colours in `style.ts` only
+- [x] The fps readout moves behind `?debug`
+- [x] Usable at laptop widths down to about 1,100 px. Mobile stays out of scope
+
+Notes from step 9:
+- **Fixed first, a step 6 bug:** directed facts were grouped by dimension only, so Twin Peaks listed the games it influenced under "Influenced by". `connections.ts` now splits them by direction: "Influenced by" / "Influence on", "Adapted from" / "Adapted as", with a test.
+- **Repeated quote:** rows that share one quote sit together and print it once, under the last of them (Severance shows its "Media that influenced Severance…" line once). The quote stays word for word (D11).
+- **Transitions:** nodes and edges leaving the focus fade into the dim field over the existing 450 ms animation; positions never change (checked: 0 of 165 nodes moved over two travels, two chip toggles and a back step). The panel itself never moves; its content fades and slides in by a few pixels on every open, switch and travel (sliding the whole panel let the canvas show through on a node-to-edge switch). `prefers-reduced-motion` turns it off.
+- **Type and contrast:** faint text used inline `opacity`, so the 11 px provenance line came out at about 3.6:1. It now uses `UI.textFaint` (about 5.5:1) and `UI.textMuted`, which meant editing the components once. The spec's large type is the edge panel explanation, already 21 px.
+- **Visual identity:** the five hues read apart, so no colour change. Panel rows, crumbs and the title filter now show each medium's glyph (`Glyph` in `ui.tsx`, shared with the About legend) instead of the same square for all.
+- **fps:** shown only with `?debug`, which survives clicks.
+- **Laptop widths:** at 1,100 px the chips wrap to two rows; the camera fit measures the real bar height, and it now leaves room for label widths, so labels no longer run under the panel.
+- **Hours:** not logged yet; your number goes in the outcome table.
 
 ### 10. Check and close (your time) — PR 6
 - [ ] Walk the five user journeys in `MVP_SPEC.md` on the deployed site (`npm run deploy`), including a shared trail link opened in a private window

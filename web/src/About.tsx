@@ -1,30 +1,14 @@
 import { useEffect, type ReactNode } from "react";
 import type { Medium } from "../../shared/types.ts";
 import { CHIPS } from "./focus.ts";
-import { CONCEPT_COLOR, FONT, MEDIUM_STYLE, RADIUS, UI } from "./style.ts";
+import { FONT, RADIUS, UI } from "./style.ts";
 import { CHIP_COLOR, CHIP_LABEL } from "./TopBar.tsx";
+import { Glyph } from "./ui.tsx";
 
 // About overlay (D7, Milestone 3 step 8): what Derive is, the legend, sources and licences.
 // Opened from the top bar; Esc or a click outside closes it.
 
 const MEDIA: [Medium, string][] = [["film", "Film"], ["tv", "Series"], ["book", "Book"], ["album", "Album"], ["game", "Game"]];
-
-// The canvas glyphs, drawn small: circle, rounded square, diamond, hexagon, triangle; a ring for a concept.
-function Glyph({ medium }: { medium?: Medium }) {
-  const c = medium ? MEDIUM_STYLE[medium].color : CONCEPT_COLOR;
-  const shape = {
-    film: <circle cx="7" cy="7" r="5.5" fill={c} />,
-    tv: <rect x="1.5" y="1.5" width="11" height="11" rx="2.5" fill={c} />,
-    book: <polygon points="7,0.5 13.5,7 7,13.5 0.5,7" fill={c} />,
-    album: <polygon points="7,1 12.2,4 12.2,10 7,13 1.8,10 1.8,4" fill={c} />,
-    game: <polygon points="7,1 13.2,12.5 0.8,12.5" fill={c} />,
-  };
-  return (
-    <svg width="14" height="14" viewBox="0 0 14 14" style={{ flex: "none" }} aria-hidden>
-      {medium ? shape[medium] : <circle cx="7" cy="7" r="4.8" fill="none" stroke={c} strokeWidth="1.8" />}
-    </svg>
-  );
-}
 
 const Line = ({ dashed }: { dashed?: boolean }) => (
   <svg width="28" height="6" style={{ flex: "none" }} aria-hidden>

@@ -43,10 +43,10 @@ export function TrailBar({ trail, onSelect, onAbout }: { trail: Node[]; onSelect
         fontSize: FONT.body,
       }}
     >
-      <span style={{ opacity: 0.5, flex: "none" }}>Trail</span>
+      <span style={{ color: UI.textFaint, flex: "none" }}>Trail</span>
       <ol style={{ display: "flex", alignItems: "center", gap: 6, margin: 0, padding: 0, listStyle: "none", minWidth: 0, flex: 1, overflow: "hidden", whiteSpace: "nowrap" }}>
         {hidden.length > 0 && (
-          <li style={{ opacity: 0.5 }} title={hidden.map((n) => n.title).join(" › ")}>
+          <li style={{ color: UI.textFaint }} title={hidden.map((n) => n.title).join(" › ")}>
             … ›
           </li>
         )}

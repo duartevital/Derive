@@ -42,18 +42,20 @@ export function TopBar({
   onRandom: () => void;
 }) {
   return (
+    // On narrow screens the chips wrap to a second row; the camera fit measures the bar by its id.
     <div
+      id="top-bar"
       style={{
         position: "absolute",
         top: 0,
         left: 0,
         right: PANEL_WIDTH,
-        height: TOP_BAR_HEIGHT,
+        minHeight: TOP_BAR_HEIGHT,
         boxSizing: "border-box",
         display: "flex",
         alignItems: "center",
         gap: 14,
-        padding: "0 16px",
+        padding: "9px 16px",
         fontSize: FONT.body,
         pointerEvents: "none", // the canvas stays clickable between controls
       }}
@@ -124,7 +126,7 @@ function TitleFilter({ nodes, onPick }: { nodes: Node[]; onPick: (id: string) =>
             zIndex: 10,
           }}
         >
-          {results.length === 0 && <li style={{ padding: "5px 8px", opacity: 0.55 }}>No title matches</li>}
+          {results.length === 0 && <li style={{ padding: "5px 8px", color: UI.textFaint }}>No title matches</li>}
           {results.map((n, i) => (
             <li
               key={n.id}
@@ -139,7 +141,7 @@ function TitleFilter({ nodes, onPick }: { nodes: Node[]; onPick: (id: string) =>
             >
               <Mark node={n} />
               <span style={{ flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{n.title}</span>
-              <span style={{ opacity: 0.5, fontSize: FONT.small }}>{n.kind === "concept" ? "concept" : [n.medium, n.year].filter(Boolean).join(", ")}</span>
+              <span style={{ color: UI.textFaint, fontSize: FONT.small }}>{n.kind === "concept" ? "concept" : [n.medium, n.year].filter(Boolean).join(", ")}</span>
             </li>
           ))}
         </ul>
