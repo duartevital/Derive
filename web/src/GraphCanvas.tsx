@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import Sigma from "sigma";
 import type { Edge, Graph, Node } from "../../shared/types.ts";
+import { About } from "./About.tsx";
 import { stress, toGraphology } from "./buildGraph.ts";
 import { EdgePanel, type Spoilers } from "./EdgePanel.tsx";
 import { NodePanel } from "./NodePanel.tsx";
@@ -31,6 +32,7 @@ interface Opened {
 const DIM_NODE = withAlpha("#5a6070", 0.35);
 const DIM_EDGE = withAlpha("#5a6070", 0.08);
 const ANIMATION_MS = 450;
+const HINT_KEY = "derive.hint-seen";
 
 export function GraphCanvas({ src, placeholder }: { src: string; placeholder: boolean }) {
   const container = useRef<HTMLDivElement>(null);
@@ -44,6 +46,27 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
   // D2: dimension chips switched off, and whether that leaves the selection alone.
   const [off, setOff] = useState<ReadonlySet<Chip>>(new Set());
   const [lonely, setLonely] = useState(false);
+  const [about, setAbout] = useState(false);
+  const closeAbout = useCallback(() => setAbout(false), []);
+  // Step 7: a one-line hint on the first visit only, gone after the first click.
+  const [hint, setHint] = useState(() => {
+    try {
+      return !localStorage.getItem(HINT_KEY);
+    } catch {
+      return true;
+    }
+  });
+  useEffect(() => {
+    if (!hint) return;
+    const done = () => {
+      setHint(false);
+      try {
+        localStorage.setItem(HINT_KEY, "1");
+      } catch {}
+    };
+    window.addEventListener("pointerdown", done, { once: true });
+    return () => window.removeEventListener("pointerdown", done);
+  }, [hint]);
   // D4: spoiler edges revealed during this visit.
   const [revealed, setRevealed] = useState<Set<string>>(new Set());
   const spoilers: Spoilers = { revealed, reveal: (id) => setRevealed((r) => new Set(r).add(id)) };
@@ -331,10 +354,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
     <>
       <div ref={container} style={{ position: "absolute", inset: 0, background: BACKGROUND }} />
       <p style={{ position: "absolute", left: 16, bottom: TRAIL_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.small, opacity: 0.6 }}>
-        {placeholder
-          ? "Placeholder data: edges are not real connections."
-          : "Rings are concepts. Solid line: documented fact. Dashed line: AI-inferred, not yet reviewed."}
-        {fps !== null && ` · ${fps} fps`}
+        {[placeholder && "Placeholder data: edges are not real connections.", hint && "Click a line to see why it exists.", fps !== null && `${fps} fps`].filter(Boolean).join(" · ")}
       </p>
       {lonely && selected && (
         <p style={{ position: "absolute", left: 16, right: PANEL_WIDTH + 16, top: TOP_BAR_HEIGHT + 8, margin: 0, fontSize: FONT.body, opacity: 0.75, textAlign: "center" }}>
@@ -353,7 +373,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
         onPick={(id) => api.current?.select(id)}
         onRandom={() => api.current?.random()}
       />
-      <TrailBar trail={trailNodes} onSelect={(id) => api.current?.select(id)} />
+      <TrailBar trail={trailNodes} onSelect={(id) => api.current?.select(id)} onAbout={() => setAbout(true)} />
       {opened ? (
         <EdgePanel
           {...opened}
@@ -372,6 +392,7 @@ export function GraphCanvas({ src, placeholder }: { src: string; placeholder: bo
           />
         )
       )}
+      {about && <About onClose={closeAbout} />}
     </>
   );
 }
