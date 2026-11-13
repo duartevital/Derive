@@ -22,7 +22,7 @@ Rules (carried over from Milestone 2 part B):
 | D5 | Which candidate pairs to judge | Every work, old and new, is ranked against all works. A pair is kept when it touches at least one new work and is not already in `03-judgements/`; skipped pairs do not count toward a work's cap of 8. So new works get candidates among old ones. Each old work adds its single best new-work match too (`OLD_PICKS` = 1): with no limit an old work added up to 8, which in a test of 30 works gave 416 pairs instead of 272. Old-to-old pairs are dropped: those worth judging were judged in Milestone 2. Today `candidates.ts` skips only the Milestone 0 pairs in `02-pairs.json`, so a re-run would spend the caps on pairs already judged. K = 3 and cap 8 stay. Guard against a separate cloud of new works: if fewer than 5 of a new work's candidates are old works, its remaining slots go to the nearest old works first. How many pairs are finally judged is checked against the factual edges before the judge run (step 8) | Step 7 | decided 2026-11-13; one pick per old work decided after the step 1 test |
 | D6 | Concepts for the new works | Reuse the cover pass (`concepts-cover.v1`): all 44 concepts stay as seeds with stable ids, only the new works' labels are offered, and the model extends concepts or adds a few new ones. Concepts with 3 to 12 works. The hard cap goes from 18 to 22, which is 15% of about 150 works | Step 6 | decided 2026-11-13 |
 | D7 | Thin articles | As in Milestone 2 step 9: replace any work under 1,000 words before any profile call, and keep works from 1,000 to 1,500 words | Step 3 | decided 2026-11-13 |
-| D8 | Factual edges with new works | After ingest, the Milestone 3 step 6 sentence filter runs on all works, but only sentences that link to a new work or come from a new work's article are new. One extraction call per work with new sentences: about 30 for the new works plus the old works whose articles mention one. Same rules as Milestone 3 D10 and D11: not counted towards the cap, the sentence quoted with its source link | Step 4 | decided 2026-11-13 |
+| D8 | Factual edges with new works | After ingest, the Milestone 3 step 6 sentence filter runs on all works, but only sentences that link to a new work or come from a new work's article are new. One extraction call per article with new sentences (`influence.v1`, Haiku). In Milestone 3 only 35 of 121 articles had any, so expect 10 to 20 calls: new works' articles plus old ones that mention a new work. Same rules as Milestone 3 D10 and D11: not counted towards the cap, the sentence quoted with its source link | Step 4 | decided 2026-11-13 |
 
 ## Steps
 
@@ -43,9 +43,9 @@ Notes from step 2: 30 works, 6 per neighbourhood; 7 film or TV (6 films, 1 serie
 ### 3. Ingest (free) — PR 2
 - [ ] `ingest.ts` on the new works. Replace thin ones per D7, then record the counts per medium and per neighbourhood here
 
-### 4. Factual edges (model, about 30 to 50 small calls) — PR 3
+### 4. Factual edges (model, about 10 to 20 small calls) — PR 3
 - [ ] `influences.ts` per D8; print the new candidate sentences for you to read. `extract-influences.ts` skips works it has finished, so an old work whose article now links to a new work needs its new sentences offered anyway (and only those)
-- [ ] **Your go-ahead**, then the extraction calls with Milestone 3 step 6's prompt, unchanged. Expect about 1k input tokens each
+- [ ] **Your go-ahead**, then `extract-influences.ts` with `influence.v1`, unchanged. Expect about 3.5k input tokens each (Milestone 3 measured, CLI share included)
 
 ### 5. Profiles (model, about 30 calls) — PR 3
 - [ ] `profile.ts --dry`, then one run. Expect about 340k input and 55k output tokens. Flag `low` confidence works and replace or drop them
@@ -57,7 +57,7 @@ Notes from step 2: 30 works, 6 per neighbourhood; 7 film or TV (6 films, 1 serie
 - [ ] `embed.ts` on all works (about 30 s), then `candidates.ts` per D5. Report per new work how many candidates are old works, and old works that gained a new-work candidate. Quote the judge run. Expect about 270 pairs, about 1.9M input and 190k output tokens
 
 ### 8. Judge and fix pass (model, about 270 + 30 calls) — PR 4
-- [ ] **Checkpoint:** compare step 4's factual edges per new work with its judge candidates. If the new works got many factual links, cut their candidates before the run, but always keep the distant picks (`SCALING.md` → "Factual edges reduce the judge budget"). Record the counts and the rule used here: this batch is the small test batch that sets the judge minimum
+- [ ] **Checkpoint:** compare step 4's factual edges per new work with its judge candidates. If the new works got many factual links, cut their candidates before the run, but always keep the distant picks (`SCALING.md` → "Factual edges reduce the judge budget"). Record the counts and the rule used here: this batch is the small test batch that sets the judge minimum. Expect few cuts: Milestone 3 found 46 influences across 121 works, most works none
 - [ ] `judge.ts` with `judge.v5`, in two runs of at most 150 (or two shards in parallel, your call). Log each run below
 - [ ] `despoil.ts --fix` on the flagged accepts (about a quarter of them)
 
