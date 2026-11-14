@@ -1,6 +1,6 @@
 # More works, batch 1
 
-_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 8 done_
+_Last updated: 2026-11-13. Status: **planned**. D1 to D8 decided; steps 1 to 8 done, step 9 waiting for your check_
 
 A separate track next to Milestone 3. It adds about 30 works to the five neighbourhoods we already have. It starts after Milestone 3 step 6 (factual edges, done), because the new works should go through its influence filter and extraction too. Nothing else in polish depends on it, so it gets its own file early (the same exception as Milestone 1 part A). Milestone 3 keeps its own model rule. The track as a whole stops at 1,000 works: past that, the app needs the database and backend from `SCALING.md`. The goal and what was decided are in `IMPLEMENTATION_ROADMAP.md` → "More works". This file holds the steps. Tick a box in the same PR as the work it describes.
 
@@ -74,8 +74,10 @@ Notes from step 7: the 121 old works' vectors are unchanged (max difference 0). 
 Notes from step 8: checkpoint: only 7 of the 30 new works have a factual link and 1 candidate is already a factual pair, so nothing was cut. At this size factual edges do not lower the judge budget: the answer for `SCALING.md`'s open "judge minimum" is the full budget until a work has several documented links. Judge: two shards in parallel (146 and 145 calls), no errors. 110 of 291 accepted (38%, Milestone 2: 39%); 58 across media, 30 of 97 with an album, 9 between two new works, 7 marked `spoiler`. Dimensions: question 43, theme 31, mood 17, narrative 15, aesthetic 4. By trigger: themes 24/34, concept 19/47, mood 43/112, narrative 12/28, aesthetic 8/34, distant 4/36. Every new work has an accepted edge except The Left Hand of Darkness (it is reached through concepts). Fix pass on this batch's accepts only (old ones the model left unchanged in Milestone 2 are not sent again): 23 calls, 22 now pass the check, 1 left as is
 
 ### 9. Filter, export and check (free) — PR 5
-- [ ] `filter.ts` and `export.ts` with the cap per D4. Includes the `influenced_by` edges from step 4. Checks: connected, no orphans, no concept above 22. Report works per medium, edges per work, acceptance rate, how many edges that ship today were pushed out by the cap, and for each new work how many kept judged edges reach old works. Name any new work linked only to other new works
-- [ ] Update the counts that Milestone 3 quotes (works, edges, landing node) if they changed
+- [x] `filter.ts` and `export.ts` with the cap per D4. Includes the `influenced_by` edges from step 4. Checks: connected, no orphans, no concept above 22. Report works per medium, edges per work, acceptance rate, how many edges that ship today were pushed out by the cap, and for each new work how many kept judged edges reach old works. Name any new work linked only to other new works
+- [x] Update the counts that Milestone 3 quotes (works, edges, landing node) if they changed
+
+Notes from step 9: 625 accepted judged edges, 440 kept after the cap of 10 (371 before the batch); 250 `embodies` and 63 factual edges; 67 marked `spoiler`. Checks pass: connected, no orphans, no concept above 22. 151 works: film 39, TV 7, book 38, game 34, album 33. 25 of the 371 judged edges that shipped before were pushed out by the cap, spread over 44 works (at most 2 each: Mirror, The Metamorphosis, Blade Runner 2049, OK Computer, Memento, Low). Every new work reaches old works through judged edges, except The Left Hand of Darkness, which has none and is reached through its concepts; no new work links only to other new works. New works keep 1 to 8 judged edges to old works (median 2): busy old works are full, so many accepted edges to them were capped. Works with no judged edge: Hounds of Love, Psychonauts, The Left Hand of Darkness (4 before the batch). `graph.json` is 1.16 MB; the app builds
 - [ ] **You:** click around and record it in **Outcome**. Decide whether to run another batch
 
 ## Usage log

@@ -4,7 +4,7 @@ _Last updated: 2026-11-13. Status: **active**. Steps 1 to 9 done; all decisions 
 
 Goal and criteria are in `IMPLEMENTATION_ROADMAP.md`. This file holds the steps. Tick a box in the same PR as the work it describes.
 
-Milestone 3 turns the spike into the interface `MVP_SPEC.md` → "Interface" describes: node panel, controls, trail bar, spoiler reveal, attribution, a chosen landing view. It also adds documented influences as factual edges (step 6, added 2026-11-13), the first small version of the factual layer in `SCALING.md`, so provenance styling and source links have real facts to show. The data is the Milestone 2 graph as it is: 121 works, 44 concepts, 371 judged edges (capped at 10 per work, D12 of Milestone 2), 204 `embodies` and 4 factual edges, 63 marked `spoiler`.
+Milestone 3 turns the spike into the interface `MVP_SPEC.md` → "Interface" describes: node panel, controls, trail bar, spoiler reveal, attribution, a chosen landing view. It also adds documented influences as factual edges (step 6, added 2026-11-13), the first small version of the factual layer in `SCALING.md`, so provenance styling and source links have real facts to show. The data is the Milestone 2 graph as it is: 121 works, 44 concepts, 371 judged edges (capped at 10 per work, D12 of Milestone 2), 204 `embodies` and 4 factual edges, 63 marked `spoiler`. More works batch 1 (2026-11-14) grew it to 151 works, 48 concepts, 440 judged, 250 `embodies` and 63 factual edges, 67 marked `spoiler`.
 
 Rules:
 - **No model calls, except step 6's extraction** (about 121 small calls, run only after your go-ahead). Anything else that would need the model (new descriptions, more judged edges) is a decision for you first, with the call count quoted.
