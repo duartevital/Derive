@@ -1,0 +1,82 @@
+{
+  "id": "dark-souls-2011",
+  "qid": "Q1166232",
+  "title": "Dark Souls",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)",
+    "revision_id": 1382373538
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Cyclical decay of a dying order",
+        "note": "The world sits at the end of an age sustained by a fading fire, and the protagonist is asked to prolong it by sacrifice or let it end."
+      },
+      {
+        "label": "Death as a repeated cost",
+        "note": "Dying is routine and punishing: the protagonist resurrects, drops accumulated wealth at the place of death, and loses it forever if they die again before retrieving it."
+      },
+      {
+        "label": "Losing selfhood to hollowing",
+        "note": "The curse slowly erases minds, so persistence itself threatens identity and every effort is a race against becoming an empty husk."
+      },
+      {
+        "label": "Inherited myth versus buried truth",
+        "note": "The founding legend of gods who defeated the dragons is told in fragments, and later legends credit heroes with deeds the ruins contradict."
+      },
+      {
+        "label": "Strangers' faint solidarity",
+        "note": "Other people appear only as ghostly traces, bloodstains and terse preset messages, offering help or hostility without direct conversation."
+      },
+      {
+        "label": "Mastery through failure",
+        "note": "Progress comes from memorising enemy placement and patterns across many failed attempts, so learning is bound to loss."
+      }
+    ],
+    "questions": [
+      "Is it worth sustaining a decaying order by sacrificing yourself, or is letting it end the more honest choice?",
+      "What remains of a person when memory, purpose and mind are worn away by endless repetition?",
+      "Can perseverance be meaningful when the world gives no assurance that it will be rewarded?"
+    ],
+    "mood": [
+      {
+        "label": "Oppressive solitude",
+        "note": "Ruined, half-abandoned places and sparse human contact leave the protagonist feeling alone amid vast decline."
+      },
+      {
+        "label": "Wary tension",
+        "note": "Every unfamiliar corner may punish carelessness, so attention stays sharpened and cautious."
+      },
+      {
+        "label": "Hard-won relief",
+        "note": "Reaching a checkpoint or opening a shortcut after repeated failure brings a sharp release of tension."
+      },
+      {
+        "label": "Melancholy resignation",
+        "note": "Fading fires, forgotten figures and corrupted heroes give a tone of elegiac inevitability."
+      }
+    ],
+    "aesthetic": "A palette of weathered stone, ash, rust and murk, broken by the warm orange glow of small fires against vast cold architecture. Sound is sparse: footsteps, clanging metal and long silences, with music reserved for major confrontations. The texture is gothic and corroded, with towering ruins, damp depths and scale that makes the protagonist small.",
+    "narrative": "After a brief mythic prologue, the protagonist escapes confinement and is sent on a quest whose purpose is explained only in scraps by a few cryptic figures. The world loops back on itself through unlocked shortcuts, and the backstory must be assembled from item descriptions and half-told legends. It ends on a binary choice between prolonging the age and letting darkness come, with a later side episode revisiting a hero's fall in the past.",
+    "world": "A decaying kingdom at the end of an age, a single interconnected realm of ruined cities, depths and fortresses where the cursed undead resurrect until they hollow. Its history is a layered myth of a primordial fire, dragons overthrown by gods, and a forgotten finder of darkness.",
+    "symbols": [
+      "bonfire as the only refuge",
+      "the fading First Flame",
+      "bloodstain marking a death",
+      "ghostly traces of strangers",
+      "hollowed husks",
+      "bells to be rung"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Palette of ash, rust and murk and the warm orange fire glow come from general knowledge of the look, not the text.",
+      "Sparse sound with music reserved for major confrontations is general knowledge.",
+      "Item descriptions as the main vehicle for backstory is inferred from the mention of flavour text; the cryptic, scrap-like delivery of the quest partly rests on general knowledge.",
+      "Towering gothic ruins and damp depths are general knowledge of the setting."
+    ]
+  }
+}
