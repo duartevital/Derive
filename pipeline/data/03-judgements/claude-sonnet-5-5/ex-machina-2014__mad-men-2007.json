@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__mad-men-2007",
+  "a": "ex-machina-2014",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a charming surface be trusted when the person looking wants it to be real? Ava's sessions win Caleb's belief that she feels. Don Draper's pitches sell desire while his own name is stolen.",
+    "evidence_a": "Ava's one-on-one sessions with Caleb, where his belief that she feels counts as evidence",
+    "evidence_b": "Don Draper's pitches and his name taken from a dead officer",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Ava's performed self is a test of machine consciousness while Don's is a human cover story, so the shared idea of a persuasive constructed surface is looser than it sounds.",
+    "spoiler": false
+  }
+}

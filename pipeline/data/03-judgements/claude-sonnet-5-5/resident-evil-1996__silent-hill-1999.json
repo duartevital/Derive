@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__silent-hill-1999",
+  "a": "resident-evil-1996",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps (hidden threats through fixed camera or fog, vulnerability, endings that depend on who was saved) are shared survival horror conventions, and the two games differ in cause and tone.",
+    "evidence_a": "Fixed camera angles hiding corners",
+    "evidence_b": "Fog and flashlight limiting visibility",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any other survival horror game from the same era, such as Alone in the Dark, would fit the same explanation.",
+    "spoiler": false
+  }
+}

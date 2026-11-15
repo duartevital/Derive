@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__gone-girl-2012",
+  "a": "dark-2017",
+  "b": "gone-girl-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a disappearance driving a mystery and a shared label of claustrophobic dread, but Winden's time loops and Amy's staged marriage con produce unrelated structures and ideas.",
+    "evidence_a": "Winden's missing child and sense of enclosure",
+    "evidence_b": "Nick and Amy's mutual surveillance",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Missing-person mysteries with dread are common, so the link is only genre and subject matter.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "melodrama-2017__sgt-peppers-lonely-hearts-club-band-1967",
+  "a": "melodrama-2017",
+  "b": "sgt-peppers-lonely-hearts-club-band-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Melodrama stages its songs as one house party, from arrival to lonely comedown. Sgt. Pepper stages its songs as a bandstand show with an opening and a reprise. In each, the frame is loose and the unity is tonal.",
+    "evidence_a": "The house party arc, from arrival to lonely aftermath",
+    "evidence_b": "The staged bandstand show with its opening and reprise",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many concept albums use a loose event frame, and Pepper's frame is mostly abandoned while Melodrama's drives its sequencing.",
+    "spoiler": false
+  }
+}

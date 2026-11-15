@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__something-wicked-this-way-comes-1962",
+  "a": "blue-velvet-1986",
+  "b": "something-wicked-this-way-comes-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Jeffrey, who hides in Dorothy's closet to see what he shouldn't, and restless Jim, pulled toward the night carnival, show a young person's own appetite as the way a hidden evil gets a hold on a quiet town.",
+    "evidence_a": "Jeffrey watching from the closet, drawn into the underworld",
+    "evidence_b": "Jim, reckless and restless, drawn to the carnival",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Bradbury's evil is supernatural and defeated by cheerful acceptance, while Lynch's is human and left ambiguous, so the shared idea may be too loose.",
+    "spoiler": false
+  }
+}

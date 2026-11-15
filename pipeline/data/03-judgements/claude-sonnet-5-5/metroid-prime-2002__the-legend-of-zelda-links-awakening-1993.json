@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__the-legend-of-zelda-links-awakening-1993",
+  "a": "metroid-prime-2002",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The best overlap is a world gated by collected tools across a fixed sequence, which is shared by countless exploration games, while the dream-island tragedy and the ruin-reading contamination story don't truly meet.",
+    "evidence_a": "Abilities regained in fixed order, twelve keys",
+    "evidence_b": "Eight instruments gained through eight trials",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "It is only the shared item-gated structure of the Metroid and Zelda lineage, which is category, not a specific idea.",
+    "spoiler": false
+  }
+}

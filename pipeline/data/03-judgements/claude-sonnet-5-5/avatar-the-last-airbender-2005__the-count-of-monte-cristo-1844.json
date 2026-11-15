@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__the-count-of-monte-cristo-1844",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "the-count-of-monte-cristo-1844",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Aang's dilemma over killing a tyrant and Dantès' claim to play providence both involve judging enemies, but one is a child's vow of nonviolence and the other is an engineered revenge, so the shared question is too loose.",
+    "evidence_a": "Aang, raised to hold all life sacred, facing a tyrant",
+    "evidence_b": "Dantès as the Count, punishing three betrayers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories about justice and mercy fit this description, and the tones and structures here are very different.",
+    "spoiler": false
+  }
+}

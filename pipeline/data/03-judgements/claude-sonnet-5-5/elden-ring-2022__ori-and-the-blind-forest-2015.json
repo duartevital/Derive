@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__ori-and-the-blind-forest-2015",
+  "a": "elden-ring-2022",
+  "b": "ori-and-the-blind-forest-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both restore a broken world around a giant tree at a cost, but Elden Ring burns the tree itself while Ori's sacrifice is a personal loss, so the shared idea is too loose and relies on late reveals.",
+    "evidence_a": "The wall of thorns and the sacred tree that must be burned",
+    "evidence_b": "The flash of light that burns and heals",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Renewal through loss is common to many fantasy quests, and the two tones (punishing dark fantasy versus tender storybook) differ.",
+    "spoiler": false
+  }
+}

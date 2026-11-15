@@ -1,0 +1,25 @@
+{
+  "pair": "beloved-1987__the-metamorphosis-1915",
+  "a": "beloved-1987",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared claustrophobic house with an uncanny presence handled as domestic routine is real, but it fits many magical realist and gothic works, and the drain runs in opposite directions (Sethe is consumed by Beloved, Gregor by his family).",
+    "evidence_a": "124's house with Beloved, a presence welcomed domestically",
+    "evidence_b": "Gregor's locked bedroom door and the family's logistical response",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Confined homes with an impossible presence absorbed as routine are common, so the link is genre-level and the mechanisms differ.",
+    "spoiler": false
+  }
+}

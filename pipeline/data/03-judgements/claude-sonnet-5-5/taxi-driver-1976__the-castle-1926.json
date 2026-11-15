@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-castle-1926",
+  "a": "taxi-driver-1976",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature an isolated outsider who cannot connect, but Travis's private righteous rage and K.'s comic pursuit of an unreachable authority are different engines, so the overlap is only a generic loneliness.",
+    "evidence_a": "Travis Bickle, the insomniac night-shift cabbie",
+    "evidence_b": "K., the surveyor who cannot reach the castle",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared isolation and claustrophobia is true of many alienation stories and does not tie these two together.",
+    "spoiler": false
+  }
+}

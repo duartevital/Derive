@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__something-wicked-this-way-comes-1962",
+  "a": "kafka-on-the-shore-2002",
+  "b": "something-wicked-this-way-comes-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a wish to escape time cost you yourself? Miss Saeki leaves part of her soul behind to keep happiness forever. Miss Foley becomes a stranded little girl when the carnival grants her wish.",
+    "evidence_a": "Miss Saeki, who left part of her soul in another reality to keep happiness forever",
+    "evidence_b": "Miss Foley, the teacher turned into a stranded little girl by the carnival",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Kafka on the Shore treats the split soul as melancholy loss while Something Wicked treats the granted wish as a trap to be beaten, so the shared question is answered in very different ways.",
+    "spoiler": false
+  }
+}

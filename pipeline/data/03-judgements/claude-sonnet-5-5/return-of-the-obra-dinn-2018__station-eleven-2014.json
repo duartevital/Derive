@@ -1,0 +1,25 @@
+{
+  "pair": "return-of-the-obra-dinn-2018__station-eleven-2014",
+  "a": "return-of-the-obra-dinn-2018",
+  "b": "station-eleven-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a catastrophe together out of order, but Obra Dinn's deduction puzzle over frozen deaths and Station Eleven's braided timelines with a late-linking comic differ in kind, so the link is only generic non-linear reconstruction.",
+    "evidence_a": "Obra Dinn's frozen final moments and ledger of sketched faces",
+    "evidence_b": "Station Eleven's comic and museum of obsolete objects",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many nonlinear stories about disaster reconstruct the past from fragments, so the connection fails the swap test.",
+    "spoiler": false
+  }
+}

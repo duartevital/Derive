@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__the-handmaids-tale-1985",
+  "a": "celeste-2018",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Celeste's struggle with an inner dark double and The Handmaid's Tale's oppression by an outside regime share only a loose idea of surviving hardship, which fits many works.",
+    "evidence_a": "Madeline's dark double",
+    "evidence_b": "Offred's assigned name and red dress",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Inner self-conflict and imposed social oppression are different subjects, so any link would be forced.",
+    "spoiler": false
+  }
+}

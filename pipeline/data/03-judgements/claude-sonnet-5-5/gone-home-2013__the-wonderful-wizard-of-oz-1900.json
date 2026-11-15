@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__the-wonderful-wizard-of-oz-1900",
+  "a": "gone-home-2013",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat home and a letdown of expected menace, but Gone Home's quiet house of family secrets and Oz's colour-coded quest share no specific idea, and their views of home point in opposite directions.",
+    "evidence_a": "Note taped to the front door",
+    "evidence_b": "Screen hiding the ruler",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both defuse a frightening setup into something gentler, but that is a loose similarity of mood that many works share.",
+    "spoiler": false
+  }
+}

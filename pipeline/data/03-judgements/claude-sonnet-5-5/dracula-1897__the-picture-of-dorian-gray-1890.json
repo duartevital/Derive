@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-picture-of-dorian-gray-1890",
+  "a": "dracula-1897",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlap is mostly late-Victorian Gothic and creeping dread, and the evil is shown by inference in different ways: Dracula's by pooled documents, Dorian's by a gap of years and rumour.",
+    "evidence_a": "Dracula assembled from letters, diaries and logs",
+    "evidence_b": "Dorian's eighteen-year jump of rumour and glimpses",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing is the obvious Victorian Gothic pairing, and the withheld-evil structure is mechanically different in each work.",
+    "spoiler": false
+  }
+}

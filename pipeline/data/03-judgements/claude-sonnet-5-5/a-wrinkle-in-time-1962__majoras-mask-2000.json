@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__majoras-mask-2000",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have uncanny dread and a child hero, but the dread comes from different sources (enforced sameness versus a countdown moon), so the link is only generic genre overlap.",
+    "evidence_a": "Camazotz's identical grey houses and synchronised bouncing balls",
+    "evidence_b": "Clock Town under the grimacing moon",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Familiar places turned wrong and a young hero out of depth fit many children's fantasies, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

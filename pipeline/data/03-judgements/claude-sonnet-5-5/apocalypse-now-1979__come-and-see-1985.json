@@ -1,0 +1,25 @@
+{
+  "pair": "apocalypse-now-1979__come-and-see-1985",
+  "a": "apocalypse-now-1979",
+  "b": "come-and-see-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Atrocity gets a soundtrack and a party. Kilgore's helicopters attack to loud orchestral music and end with an offer to surf. In Come and See, soldiers burn villagers amid drunken music and pose for a souvenir photograph.",
+    "evidence_a": "Kilgore's air assault with loudspeaker orchestral music and the surfing offer",
+    "evidence_b": "The burning of villagers amid drunken celebration and the souvenir photograph",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Apocalypse Now makes the spectacle thrilling while Come and See makes it numbing, so the shared handling is looser than it appears, and many war films pair violence with incongruous music.",
+    "spoiler": false
+  }
+}

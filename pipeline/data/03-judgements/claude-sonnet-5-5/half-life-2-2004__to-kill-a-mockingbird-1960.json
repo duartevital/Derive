@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__to-kill-a-mockingbird-1960",
+  "a": "half-life-2-2004",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only broad ideas like oppression and community betrayal, and nothing concrete links Half-Life 2's occupied City 17 to Maycomb's prejudice in a way that would fail the swap test.",
+    "evidence_a": "City 17 under the puppet ruler",
+    "evidence_b": "Maycomb's jury verdict",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve ordinary people facing a corrupt system, but that is true of countless works.",
+    "spoiler": false
+  }
+}

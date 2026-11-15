@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__undertale-2015",
+  "a": "fight-club-1999",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve violence and a hidden self, but Fight Club treats fighting as a cure for numbness while Undertale treats it as a tallied harm, so the shared idea is only a loose topical overlap.",
+    "evidence_a": "The basement fistfights",
+    "evidence_b": "The spare or kill option in every encounter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The works take opposite stances on violence, so linking them on that subject says nothing true and specific about how either handles it.",
+    "spoiler": false
+  }
+}

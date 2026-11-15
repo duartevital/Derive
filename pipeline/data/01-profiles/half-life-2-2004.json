@@ -1,0 +1,83 @@
+{
+  "id": "half-life-2-2004",
+  "qid": "Q193581",
+  "title": "Half-Life 2",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Half-Life_2",
+    "revision_id": 1382828043
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Occupation by a distant empire",
+        "note": "Earth has been conquered after an earlier catastrophe, and the protagonist enters a city run by a puppet ruler who was once a colleague, so the oppressor is partly homegrown collaboration."
+      },
+      {
+        "label": "Silent protagonist as instrument",
+        "note": "The central figure never speaks and is repeatedly switched on and off by a stranger who places him in stasis, so his agency is borrowed and his purposes are never his own."
+      },
+      {
+        "label": "Collaboration and betrayal within resistance",
+        "note": "A trusted ally turns out to be a spy for the occupiers, and the ruler lies to her about his plans, so loyalties fracture on both sides."
+      },
+      {
+        "label": "Family as basic dramatic bond",
+        "note": "Father and daughter, a pet robot and a lone priest are built as emotionally legible people with animated faces, so the stakes rest on small attachments rather than abstract causes."
+      },
+      {
+        "label": "Physical matter as tool and weapon",
+        "note": "Everyday objects, grenades and debris can be pulled, thrown, stacked or held as shields, so problems are solved by manipulating the world's weight rather than only by firepower."
+      },
+      {
+        "label": "Lost time and displacement",
+        "note": "Twenty years in stasis and a week lost to a failed teleport mean the protagonist keeps arriving after events have moved on without him."
+      }
+    ],
+    "questions": [
+      "Who is responsible when a person is steered through events by an unseen patron whose aims are never explained?",
+      "What makes someone collaborate with an occupying power, and does that choice ever allow a return?",
+      "Can a lone, voiceless individual meaningfully liberate a society, or is he only the spark for others' rebellion?"
+    ],
+    "mood": [
+      {
+        "label": "Oppressive dread",
+        "note": "Surveillance, subdued captives and a looming tower hang over a decaying city, and the dread peaks in a zombie-infested abandoned town."
+      },
+      {
+        "label": "Kinetic improvisation",
+        "note": "Pulling, hurling and driving through hostile terrain gives a playful, inventive urgency to the fighting."
+      },
+      {
+        "label": "Companionable warmth",
+        "note": "Allies who react with expressive faces and small jokes offset the bleakness and make rescues feel personal."
+      },
+      {
+        "label": "Unresolved unease",
+        "note": "A mysterious figure who stops time to approve of events leaves the victory feeling owned by someone else."
+      }
+    ],
+    "aesthetic": "By the text, the setting blends an Eastern European city with industrial canals, prison complexes, depleted coastlines and a vast skyscraper fortress, giving a grey, weathered, totalitarian look set against wasteland. Surfaces and bodies behave with real weight, and faces are rendered with finely observed muscle movement. Pacing of sensory texture alternates between tight corridors and wide open stretches covered at speed.",
+    "narrative": "A continuous journey with no cutaways: the protagonist arrives by train, is passed from ally to ally, and travels by canal, coast and tower toward the ruler's summit. Plot is delivered through events happening around him rather than through exposition, and a failed teleport skips a week so that a rebellion erupts offstage. It ends at the ruler's fall in a reactor explosion, then a time freeze and return to stasis that leave the larger purpose and the captives' fate open.",
+    "world": "A near-future Earth ruled by a multidimensional alien empire through a human puppet administrator, centered on an Eastern European-style police-state city under a giant tower, with canals, a prison, a ruined coast and abandoned towns beyond it.",
+    "symbols": [
+      "gravity-manipulating tool",
+      "the tower at the city's heart",
+      "teleporter that fails",
+      "stasis and the man who time-freezes",
+      "depleted waterline",
+      "pet robot as family member"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Protagonist never speaks (general knowledge of the silent protagonist).",
+      "The look as grey, weathered and totalitarian, and the tight-versus-open alternation, rests partly on general knowledge of the visuals.",
+      "Surveillance and oppressive dread rest partly on general knowledge of the city's atmosphere.",
+      "Allies' small jokes are from general knowledge.",
+      "Ravenholm as a peak of dread is partly general knowledge."
+    ]
+  }
+}

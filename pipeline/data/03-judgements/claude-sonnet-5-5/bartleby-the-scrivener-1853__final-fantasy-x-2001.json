@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__final-fantasy-x-2001",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "final-fantasy-x-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's passive refusal inside a Wall Street office and Final Fantasy X's rejection of a sanctioned sacrifice share only a loose idea of refusal, and the refusals differ in kind, tone and purpose.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "The pilgrimage's sanctioned sacrifice that the party rejects",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Bartleby's refusal is inexplicable and self-destructive, while the heroes' refusal is a reasoned, collective act of hope, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

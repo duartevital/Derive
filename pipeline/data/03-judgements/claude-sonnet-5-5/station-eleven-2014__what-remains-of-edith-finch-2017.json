@@ -1,0 +1,25 @@
+{
+  "pair": "station-eleven-2014__what-remains-of-edith-finch-2017",
+  "a": "station-eleven-2014",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a pattern in scattered lives real, or only a story imposed afterward? Station Eleven links strangers through a borrowed cigarette and a comic. Edith Finch's matriarch reads her family's deaths as a curse that may be plain bad luck.",
+    "evidence_a": "A borrowed cigarette and the comic linking strangers by coincidence",
+    "evidence_b": "The matriarch's reading of the family deaths as a curse",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Station Eleven's coincidences are a gentle web of connection while Edith Finch's pattern is a family doom, so the two questions differ in tone and stakes.",
+    "spoiler": false
+  }
+}

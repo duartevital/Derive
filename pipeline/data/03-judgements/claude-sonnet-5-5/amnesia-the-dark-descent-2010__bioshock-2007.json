@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__bioshock-2007",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "bioshock-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Daniel wakes in Brennenburg Castle with no memory and a note from himself. Jack follows a friendly voice down through Rapture. Each descends through ruin, gathering fragments, and learns his own past was hidden from him on purpose.",
+    "evidence_a": "Daniel's amnesia and the note to himself",
+    "evidence_b": "Jack guided by a friendly voice through Rapture",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are first-person horror descents with hidden-identity reveals, an obvious pairing, and the concealment differs (self-chosen erasure versus fabricated origins imposed by others).",
+    "spoiler": true
+  }
+}

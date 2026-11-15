@@ -1,0 +1,25 @@
+{
+  "pair": "heart-of-darkness-1899__perfect-blue-1997",
+  "a": "heart-of-darkness-1899",
+  "b": "perfect-blue-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both build dread and unreliable perception, but Heart of Darkness is about colonial complicity and Perfect Blue is about a performer's fractured identity, so no specific shared idea survives the swap test.",
+    "evidence_a": "Kurtz, spoken of long before he appears",
+    "evidence_b": "Mima's double in an idol costume",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only overlap is a vague creeping dread and an ambiguous ending, which fits many psychological thrillers.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__the-catcher-in-the-rye-1951",
+  "a": "fleabag-2016",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Does a wisecracking voice tell the truth or hide from it? Fleabag jokes and sleeps her way around a private wound. Holden Caulfield sneers and digresses around his. Each confides in us while dodging the one subject that hurts.",
+    "evidence_a": "Fleabag's asides and compulsive jokes covering her guilt",
+    "evidence_b": "Holden Caulfield's sardonic digressions and the baseball glove covered in poems",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Unreliable, defended first-person narrators who mask grief are a common type, so the link is less exclusive than it sounds.",
+    "spoiler": false
+  }
+}

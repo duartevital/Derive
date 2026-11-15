@@ -1,0 +1,25 @@
+{
+  "pair": "abbey-road-1969__alan-wake-2010",
+  "a": "abbey-road-1969",
+  "b": "alan-wake-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is loose, scraps stitched into a whole versus scattered manuscript pages that foretell events, and the two handle fragments in unrelated ways.",
+    "evidence_a": "Side-long medley of fragments",
+    "evidence_b": "Manuscript pages scattered out of order",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragments assembled into a whole and found pages that predict events share only a surface resemblance, and the moods, aims and structures differ completely.",
+    "spoiler": false
+  }
+}

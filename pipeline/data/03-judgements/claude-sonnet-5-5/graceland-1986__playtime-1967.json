@@ -1,0 +1,25 @@
+{
+  "pair": "graceland-1986__playtime-1967",
+  "a": "graceland-1986",
+  "b": "playtime-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Graceland is warm and communal from its first track, while Playtime is cool and alienated until its late release, so the shared communal joy is only a loose resemblance.",
+    "evidence_a": "Massed voices and interlocking players on Graceland",
+    "evidence_b": "The restaurant's communal breakdown in Playtime",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The two differ in nearly every respect, and the one overlap, communal warmth, appears on opposite terms and could be said of many works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__wuthering-heights-1847",
+  "a": "silent-hill-2-2001",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a man driven by a dead beloved in a bleak, haunted place, but that is shared subject matter, and the handling differs: guilt and self-deception in one, possessive revenge and property in the other.",
+    "evidence_a": "James, following a letter from his dead wife",
+    "evidence_b": "Heathcliff opening Catherine's grave",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief-haunted widowers and ghosts in fog or on moors appear across gothic works, so the link fits many pairs.",
+    "spoiler": false
+  }
+}

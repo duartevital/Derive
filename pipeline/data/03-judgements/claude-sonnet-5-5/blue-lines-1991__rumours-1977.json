@@ -1,0 +1,25 @@
+{
+  "pair": "blue-lines-1991__rumours-1977",
+  "a": "blue-lines-1991",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are night-time studio albums made by a close group, but Blue Lines is a languid, trancelike mood piece and Rumours is glossy, brisk breakup drama, so no specific shared idea holds.",
+    "evidence_a": "Domestic studio in a baby's room",
+    "evidence_b": "Noon-to-midnight schedule collapsing into 4 AM",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Late-night group studio sessions and a polished surface over inner feeling are common to many albums and do not link these two specifically.",
+    "spoiler": false
+  }
+}

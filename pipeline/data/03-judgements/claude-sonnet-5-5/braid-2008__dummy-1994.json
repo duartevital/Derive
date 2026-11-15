@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__dummy-1994",
+  "a": "braid-2008",
+  "b": "dummy-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are melancholy and reflective, but that is a broad shared mood, and Braid's time-rewind puzzles and reversal have no real counterpart in Dummy's scuffed-vinyl spy-noir textures.",
+    "evidence_a": "Braid's regretful narrating voice and acoustic score",
+    "evidence_b": "Dummy's wounded, fragile voice and wide silence",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared melancholy would fit countless wistful works, so the line names no idea specific to these two.",
+    "spoiler": false
+  }
+}

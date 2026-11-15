@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__hyperion-1989",
+  "a": "blackstar-2016",
+  "b": "hyperion-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both mix genres and withhold a final answer, but Blackstar's open ending is an accepting farewell while Hyperion's is a cliffhanger, so the shared structure is too loose to hold.",
+    "evidence_a": "Seven pieces in shifting styles, ending on a harmonica piece that withholds meaning",
+    "evidence_b": "Seven pilgrims whose six accounts each use a different genre and voice",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any genre-collage album and any frame-tale novel would match this, and the seven count is a coincidence.",
+    "spoiler": false
+  }
+}

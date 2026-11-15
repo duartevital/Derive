@@ -1,0 +1,25 @@
+{
+  "pair": "heart-of-darkness-1899__zodiac-2007",
+  "a": "heart-of-darkness-1899",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both build toward an elusive figure known by reputation, but Kurtz is met and judged while the Zodiac killer stays unknown, and the shared dread is generic.",
+    "evidence_a": "Kurtz, spoken of long before he appears",
+    "evidence_b": "The Zodiac killer's letters and ciphers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on creeping dread and an absent figure, which fits many mysteries and journey stories.",
+    "spoiler": false
+  }
+}

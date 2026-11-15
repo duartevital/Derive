@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__neuromancer-1984",
+  "a": "fight-club-1999",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is a manufactured persona hiding a controlling will, but it rests on late twists in both and the mechanisms differ, so the shared idea is thin.",
+    "evidence_a": "Tyler, the projected double",
+    "evidence_b": "Armitage, the constructed personality steered by an AI",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Tyler is the narrator's own mind, while Armitage is a personality overwritten by an outside AI, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

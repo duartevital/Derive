@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__the-picture-of-dorian-gray-1890",
+  "a": "gone-girl-2012",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.881,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Does a flawless surface make the person? Amy's self-flattering diary and Cool Girl act hide a ruined marriage. Dorian's unmarked face hides a portrait rotting in a locked room.",
+    "evidence_a": "Amy's polished diary and Cool Girl persona",
+    "evidence_b": "Dorian's unageing face and the portrait in the locked room",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Hidden rot behind a polished public face is a common trope, and the two works treat it differently, one as supernatural displacement and the other as deliberate social con.",
+    "spoiler": false
+  }
+}

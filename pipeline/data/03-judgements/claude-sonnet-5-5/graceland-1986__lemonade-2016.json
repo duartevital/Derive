@@ -1,0 +1,25 @@
+{
+  "pair": "graceland-1986__lemonade-2016",
+  "a": "graceland-1986",
+  "b": "lemonade-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who owns a musical style, those who began it or those who made it famous? Paul Simon draws on South African township music on Graceland. Beyoncé claims rock and country on Lemonade as ground first made by Black artists.",
+    "evidence_a": "Paul Simon building songs on South African township rhythms despite the cultural boycott",
+    "evidence_b": "Beyoncé reoccupying rock and country as forms originated by Black artists",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two sit on opposite sides of the ownership question, since Simon is the outsider borrower and Beyoncé reclaims her own tradition, so the shared question is only loosely the same.",
+    "spoiler": false
+  }
+}

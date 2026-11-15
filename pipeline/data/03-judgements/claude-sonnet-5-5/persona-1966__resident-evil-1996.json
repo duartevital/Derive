@@ -1,0 +1,25 @@
+{
+  "pair": "persona-1966__resident-evil-1996",
+  "a": "persona-1966",
+  "b": "resident-evil-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic isolation in a closed setting, but that is generic, and Persona's identity merging and performance questions have no counterpart in Resident Evil's scarcity horror and mole plot.",
+    "evidence_a": "The isolated seaside cottage with two women",
+    "evidence_b": "The mansion with locked doors and scarce supplies",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobia in a sealed location is shared by countless works, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

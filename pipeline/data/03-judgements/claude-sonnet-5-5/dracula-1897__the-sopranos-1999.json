@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-sopranos-1999",
+  "a": "dracula-1897",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Dracula's pooled letters and diaries against a hidden monster share nothing specific with the suburban mob drama of Tony Soprano, and any overlap (family, violence, dread) is generic.",
+    "evidence_a": "Dracula's assembled diaries and letters",
+    "evidence_b": "Tony Soprano's therapy sessions",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as tainted bodies or complicity, would be too loose to survive the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ori-and-the-blind-forest-2015__the-walking-dead-2012",
+  "a": "ori-and-the-blind-forest-2015",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve protecting a child and grief, but Ori's harm done by a guardian's love and Lee's hardening of Clementine are different ideas, so the link is only a shared orphan and guardian category.",
+    "evidence_a": "Kuro, the owl whose theft of the core is a mother's protection",
+    "evidence_b": "Lee teaching Clementine to defend herself",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Orphaned children and protective guardians appear in countless works, so this line would pass the swap test for many pairs.",
+    "spoiler": false
+  }
+}

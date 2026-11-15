@@ -1,0 +1,25 @@
+{
+  "pair": "astral-weeks-1968__in-search-of-lost-time-1913",
+  "a": "astral-weeks-1968",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Astral Weeks drifts through a Belfast childhood street that is invented from composites yet feels like confession. Proust's narrator chases his lost past through the cake dipped in tea, and memory circles by association instead of plot.",
+    "evidence_a": "The tree-lined Belfast street of memory, built from composites",
+    "evidence_b": "The cake dipped in tea and involuntary memory",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Astral Weeks invents its memories as composites while Proust's are involuntary recoveries, so the shared idea of nostalgic, associative memory is looser than it sounds.",
+    "spoiler": false
+  }
+}

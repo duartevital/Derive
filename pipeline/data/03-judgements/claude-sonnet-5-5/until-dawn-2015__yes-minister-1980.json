@@ -1,0 +1,25 @@
+{
+  "pair": "until-dawn-2015__yes-minister-1980",
+  "a": "until-dawn-2015",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a sense of audience complicity, which arises from different devices (player choices versus confiding asides) and is too loose to name a shared idea.",
+    "evidence_a": "The therapist's direct-address interviews",
+    "evidence_b": "The confiding asides to the audience",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Complicity in Until Dawn comes from making fatal choices, while in Yes Minister it comes from enjoying clever schemes, so the shared label hides a real difference.",
+    "spoiler": false
+  }
+}

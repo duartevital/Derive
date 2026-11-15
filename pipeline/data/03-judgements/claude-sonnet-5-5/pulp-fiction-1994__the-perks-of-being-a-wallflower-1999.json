@@ -1,0 +1,25 @@
+{
+  "pair": "pulp-fiction-1994__the-perks-of-being-a-wallflower-1999",
+  "a": "pulp-fiction-1994",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both lean on a dense layer of borrowed pop culture, but Pulp Fiction uses it as ironic, detached pastiche while The Perks of Being a Wallflower uses it as earnest self-discovery, so the handling is opposite.",
+    "evidence_a": "Recycled pop references and the undated dance",
+    "evidence_b": "Charlie's borrowed books, songs and the midnight stage show",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared pop-culture saturation is a surface similarity, and the tone and purpose of the references are opposite.",
+    "spoiler": false
+  }
+}

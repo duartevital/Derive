@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__enders-game-1985",
+  "a": "come-and-see-1985",
+  "b": "enders-game-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show children damaged by war, but Flyora is a helpless witness to massacre while Ender is a manipulated commander, so the shared idea stays at the level of category.",
+    "evidence_a": "Flyora, the boy who digs up a rifle",
+    "evidence_b": "Ender in the orbiting training station",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Child-in-war and guilt over deaths are generic, and the stronger overlap relies on Ender's late reveal.",
+    "spoiler": false
+  }
+}

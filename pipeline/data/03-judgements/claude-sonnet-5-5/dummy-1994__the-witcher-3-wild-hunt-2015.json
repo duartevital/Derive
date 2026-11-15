@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__the-witcher-3-wild-hunt-2015",
+  "a": "dummy-1994",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and late-night weariness, but that is a broad shared mood. Dummy's cold, spare, plotless dread has little in common with the sprawling, warm, choice-driven Witcher 3.",
+    "evidence_a": "Dummy's chilled melancholy and wide silence",
+    "evidence_b": "Geralt's weary melancholy on gallows-lined roads",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy is common to countless works, and the two differ in texture, scale and warmth.",
+    "spoiler": false
+  }
+}

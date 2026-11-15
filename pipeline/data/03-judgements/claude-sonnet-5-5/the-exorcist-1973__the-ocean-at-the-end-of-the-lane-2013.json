@@ -1,0 +1,25 @@
+{
+  "pair": "the-exorcist-1973__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "the-exorcist-1973",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is a sacrifice made for a child, but it rests on both endings and differs in kind, since the Exorcist's adults see the threat and the boy's adults in the book do not.",
+    "evidence_a": "Father Karras offering himself in place of Regan",
+    "evidence_b": "The girl Lettie taking the blow meant for the boy",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Domestic dread and an ancient evil entering an ordinary home are shared by many horror stories, and the sacrifice link depends on spoilers.",
+    "spoiler": false
+  }
+}

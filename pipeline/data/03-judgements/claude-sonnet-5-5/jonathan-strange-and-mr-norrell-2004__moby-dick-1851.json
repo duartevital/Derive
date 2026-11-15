@@ -1,0 +1,25 @@
+{
+  "pair": "jonathan-strange-and-mr-norrell-2004__moby-dick-1851",
+  "a": "jonathan-strange-and-mr-norrell-2004",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Scholarly digressions slow the story to a crawl. Marginal footnotes hold back Jonathan Strange for a quarter of the telling. Ishmael's cetology chapters and sermons interrupt the hunt for the white whale with the same mock learning.",
+    "evidence_a": "Footnotes that mention Strange before he enters the main text",
+    "evidence_b": "Ishmael's cetology essays and anatomical catalogues interrupting the pursuit",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Digressive, encyclopedic narration is common in long Victorian and earlier novels, and the two works use digression to different ends (deferral versus inquiry).",
+    "spoiler": false
+  }
+}

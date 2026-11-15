@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__the-gunslinger-1982",
+  "a": "final-fantasy-x-2001",
+  "b": "the-gunslinger-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve sacrifice on a long journey, but the Final Fantasy X party refuses the sanctioned sacrifice while Roland sacrifices a child to keep going, so the handling is opposite.",
+    "evidence_a": "The pilgrimage's sacrificial ritual",
+    "evidence_b": "Roland letting the boy Jake fall",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Sacrifice and a linear quest toward a distant goal are generic, and the two works treat them in opposite ways.",
+    "spoiler": false
+  }
+}

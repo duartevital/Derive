@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-of-us-2013__the-witcher-3-wild-hunt-2015",
+  "a": "the-last-of-us-2013",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does protecting a girl mean choosing for her? Joel escorts Ellie, whose body holds a cure nobody asks her about. Geralt searches for Ciri, hunted by empires, while weighing guiding her against letting her choose.",
+    "evidence_a": "Joel escorting Ellie, whose body holds the cure and who is never asked",
+    "evidence_b": "Geralt searching for Ciri, wanted by empires, while his found family tries to let her decide her own fate",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are gruff-father-and-surrogate-daughter games, so the pairing is obvious, and the Witcher's question is about a grown woman's autonomy while Joel's concerns a child.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__until-dawn-2015",
+  "a": "double-indemnity-1944",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a framing device, since Walter's dictaphone confession and the therapist's interviews both interrupt the story, but one is a guilty narrator's account and the other is a profile of the player, so the link is too thin.",
+    "evidence_a": "Walter's dictaphone confession",
+    "evidence_b": "The therapist's direct-address interviews",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A confession told in flashback and a therapist quizzing the player between chapters share nothing in structure, tone or purpose.",
+    "spoiler": false
+  }
+}

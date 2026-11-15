@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__catch-22-1961",
+  "a": "atlanta-2016",
+  "b": "catch-22-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Absurd events are delivered flatly in plain sunlight, so laughter and dread arrive together. Earn's Atlanta meets surreal logic with a shrug. Yossarian's bomber base does the same with its mission quota that rises whenever it is reached.",
+    "evidence_a": "Earn's Atlanta, where absurd events are delivered flatly and humour sours",
+    "evidence_b": "Yossarian's bomber base and its quota of missions that rises when reached",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan absurdism that sours is common to much dark comedy, and the two works differ greatly in setting and in what the absurdity targets.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "klara-and-the-sun-2021__the-perks-of-being-a-wallflower-1999",
+  "a": "klara-and-the-sun-2021",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Klara narrates in a formal, childlike voice and does not grasp the adults' plans. Charlie confides in plain letters and does not grasp what shadows his past. Calm sentences carry a dread the narrators cannot name.",
+    "evidence_a": "Klara's naive first-person voice, blind to the adults' plans",
+    "evidence_b": "Charlie's candid letters to an unnamed friend",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The naive narrator who understands less than the reader is a common device, and the two voices differ: Klara is an android with literal perception while Charlie is a confessional teenager.",
+    "spoiler": false
+  }
+}

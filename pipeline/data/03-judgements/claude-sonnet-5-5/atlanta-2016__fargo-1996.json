@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__fargo-1996",
+  "a": "atlanta-2016",
+  "b": "fargo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.873,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both deliver absurd or grim events with flat deadpan, but that is a common dark-comedy register, and the settings, themes and plot shapes share nothing more specific.",
+    "evidence_a": "Deadpan unease around Earn's surreal errands",
+    "evidence_b": "Deadpan dark comedy around the woodchipper and the car argument",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy that sours into dread describes many works, so the link would fail the swap test.",
+    "spoiler": false
+  }
+}

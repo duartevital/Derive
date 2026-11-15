@@ -1,0 +1,25 @@
+{
+  "pair": "mad-men-2007__the-bell-jar-1963",
+  "a": "mad-men-2007",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is mostly shared era, Manhattan setting and constrained roles for women, which fits many mid-century works, while the central concerns differ: Don's manufactured identity versus Esther's depression and collapse of achievement.",
+    "evidence_a": "Peggy and Joan pushing against workplace sexism",
+    "evidence_b": "Esther offered only housewife or typist roles",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Era, city and sexism are category overlap, and the works handle them with different focus, tone and point of view.",
+    "spoiler": false
+  }
+}

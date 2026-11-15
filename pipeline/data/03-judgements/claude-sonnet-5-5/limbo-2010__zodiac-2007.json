@@ -1,0 +1,25 @@
+{
+  "pair": "limbo-2010__zodiac-2007",
+  "a": "limbo-2010",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both withhold a final payoff and carry creeping dread, but Limbo's wordless monochrome nightmare and Zodiac's dense, document-heavy procedural share no specific idea beyond that general unresolved feeling.",
+    "evidence_a": "The ending cut to black as the girl stands up",
+    "evidence_b": "Text epilogue saying the Zodiac case remains open",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Unresolved endings and dread are common to many works, and the two differ in nearly every other respect, from information density to aesthetic.",
+    "spoiler": false
+  }
+}

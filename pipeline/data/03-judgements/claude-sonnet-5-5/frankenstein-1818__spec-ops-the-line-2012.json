@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__spec-ops-the-line-2012",
+  "a": "frankenstein-1818",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a protagonist whose acts bring deaths and guilt, but the handling differs, with Victor fleeing his creature and Walker rewriting his own blame, so the overlap stays at general guilt and hubris.",
+    "evidence_a": "Victor Frankenstein abandoning his creature",
+    "evidence_b": "Walker pushing past the order to withdraw",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any tragedy of consequence and guilt would fit this description equally well.",
+    "spoiler": false
+  }
+}

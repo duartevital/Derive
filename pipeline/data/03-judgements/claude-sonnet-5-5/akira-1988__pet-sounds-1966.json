@@ -1,0 +1,25 @@
+{
+  "pair": "akira-1988__pet-sounds-1966",
+  "a": "akira-1988",
+  "b": "pet-sounds-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.732,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Akira's cyclical catastrophe and bodily horror around Tetsuo have no matching element in Pet Sounds' inward, tender love songs, so only loose themes like alienated youth overlap.",
+    "evidence_a": "Tetsuo, the resentful friend whose power unmakes his body",
+    "evidence_b": "Pet Sounds' wish to be older and its drift to disillusioned solitude",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Alienated youth is a broad category that fits countless works, and the moods and aesthetics of the two are opposite.",
+    "spoiler": false
+  }
+}

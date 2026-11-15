@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__the-witcher-3-wild-hunt-2015",
+  "a": "fallout-3-2008",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Searching for a missing relative by collecting other people's accounts. The Vault 101 dweller learns who their father James was from strangers. Geralt tracks Ciri through witnesses while side detours tug at both errands.",
+    "evidence_a": "The Vault 101 dweller following testimony about their father James",
+    "evidence_b": "Geralt following a chain of witnesses to Ciri's trail",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many open-world role-playing games frame the main quest as a search, and here the missing person is a father in one work and an adopted daughter in the other.",
+    "spoiler": false
+  }
+}

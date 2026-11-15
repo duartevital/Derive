@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "metroid-prime-2002",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Samus scans the ruins of the bird-like Chozo to piece together how they vanished. Link recovers his lost memories as optional fragments among Hyrule's dormant machines. Neither tells its history unless the lone explorer chooses to dig.",
+    "evidence_a": "Samus scanning Chozo ruins for backstory",
+    "evidence_b": "Link's optional recovered memories and dormant machines",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Optional fragmentary lore in a lone explorer's ruined world is common to many exploration games, so the link is close to a genre trait.",
+    "spoiler": false
+  }
+}

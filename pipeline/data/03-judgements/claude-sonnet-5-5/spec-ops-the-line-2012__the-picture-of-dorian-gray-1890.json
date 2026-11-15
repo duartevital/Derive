@@ -1,0 +1,25 @@
+{
+  "pair": "spec-ops-the-line-2012__the-picture-of-dorian-gray-1890",
+  "a": "spec-ops-the-line-2012",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a man who needs to look good face what he has done? Dorian Gray locks his cost away in an attic portrait. Walker, pushing deeper into Dubai as a rescuer, shields his own self-image.",
+    "evidence_a": "Captain Walker pressing on in Dubai as a self-styled rescuer",
+    "evidence_b": "Dorian Gray's ageing portrait in the locked attic room",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The shared idea of self-serving guilt avoidance is broad, and the two mechanisms (a supernatural portrait versus memory distortion) differ a lot.",
+    "spoiler": true
+  }
+}

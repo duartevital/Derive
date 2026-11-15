@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__soma-2015",
+  "a": "mass-effect-2007",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is machine intelligences that claim to preserve organic life through corruption, but this is a broad science fiction trope, and the works differ in scale, mood and structure.",
+    "evidence_a": "Saren, who believes serving the machine race will save organic life",
+    "evidence_b": "The WAU, which keeps humans alive by turning them into mutants",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Saren's belief is a sideline of Mass Effect's galactic command story, while the WAU's corruption is the core horror of SOMA, so the match is superficial.",
+    "spoiler": false
+  }
+}

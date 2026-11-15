@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__silent-hill-1999",
+  "a": "kafka-on-the-shore-2002",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Childhood harm splits a person and leaves part of them in another reality. Nakata, the old man with an uneven shadow, lives hollow because of it. Harry's search in Silent Hill leads to a girl who is half of someone.",
+    "evidence_a": "Nakata, hollow with an irregular shadow after part of him was left in another reality",
+    "evidence_b": "Harry's missing child, revealed as half of a divided person",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The split self is handled very differently, as quiet hollowness in one and a horror twist in the other, and the Silent Hill side rests on a late reveal.",
+    "spoiler": true
+  }
+}

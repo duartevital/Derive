@@ -1,0 +1,25 @@
+{
+  "pair": "fez-2012__journey-2012",
+  "a": "fez-2012",
+  "b": "journey-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Wordless play and ruins of a vanished people are shared, but Fez is an open code-cracking hunt and Journey is a linear pilgrimage about anonymous companionship, so the overlap stays at genre and tone.",
+    "evidence_a": "Fez's ciphered alphabet and obelisks",
+    "evidence_b": "Journey's wall art and ruins",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are 2012 wordless indie games with melancholy ruins, which is a category match, and their core ideas (puzzle-solving perspective versus anonymous companionship) differ.",
+    "spoiler": false
+  }
+}

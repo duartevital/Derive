@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__infinite-jest-1996",
+  "a": "fargo-1996",
+  "b": "infinite-jest-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is deadpan humour over grim events, which fits many dark comedies, and the two differ sharply in texture, structure and concerns.",
+    "evidence_a": "Deadpan dark comedy around the woodchipper",
+    "evidence_b": "Comic melancholy in the recovery house and tennis academy",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy laid over sadness describes countless works, so the line would not tell a reader anything specific about either one.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "beloved-1987__solaris-1972",
+  "a": "beloved-1987",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Buried guilt walks in and stays. Sethe's house at 124 welcomes a mysterious young woman who forces open what she has sealed away. Kelvin's station hosts Hari, a replica of his dead wife, built from his memory.",
+    "evidence_a": "The mysterious young woman who arrives at Sethe's house, 124",
+    "evidence_b": "Hari, the replica of Kelvin's dead wife on the station",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Beloved's presence is a ghost with an opaque origin, while Hari is a made copy drawn from Kelvin's mind, so the shared mechanism is looser than the shared premise suggests.",
+    "spoiler": false
+  }
+}

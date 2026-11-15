@@ -1,0 +1,25 @@
+{
+  "pair": "the-fellowship-of-the-ring-2001__the-wonderful-wizard-of-oz-1900",
+  "a": "the-fellowship-of-the-ring-2001",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are road quests that gather a companion band, but that is genre shape, and their themes, moods and endings point in opposite directions (corrupting power and elegy versus exposed illusion and comic homecoming).",
+    "evidence_a": "The company gathered at the council",
+    "evidence_b": "Dorothy's companions on the yellow brick road",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Any quest fantasy with a gathered company would fit this same explanation, so it fails the swap test.",
+    "spoiler": false
+  }
+}

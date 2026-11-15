@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__the-handmaids-tale-1985",
+  "a": "fahrenheit-451-1953",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are dystopias that restrict reading and grow from present-day tendencies, but that is shared genre and subject, and the causes differ: public appetite for comfort in one, a theocratic coup in the other.",
+    "evidence_a": "Montag's firemen burning books",
+    "evidence_b": "Offred's Scrabble tiles in a forbidden library",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Banned reading and a warning built from real precedents is an obvious dystopian pairing that fits many other works.",
+    "spoiler": false
+  }
+}

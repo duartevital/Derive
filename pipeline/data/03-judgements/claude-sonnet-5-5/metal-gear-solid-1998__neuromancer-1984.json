@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__neuromancer-1984",
+  "a": "metal-gear-solid-1998",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have handlers who hide the real mission and plant something lethal in the operative, but this is a common espionage setup, and the MGS virus only counts as a late twist while Neuromancer's poison is known from the start.",
+    "evidence_a": "Snake's hidden virus",
+    "evidence_b": "Case's poison with a timer",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea is generic spy-thriller manipulation, and the two situations differ because Case knows about his poison and Snake does not.",
+    "spoiler": false
+  }
+}

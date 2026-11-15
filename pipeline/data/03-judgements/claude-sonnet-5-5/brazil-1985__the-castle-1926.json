@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__the-castle-1926",
+  "a": "brazil-1985",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "One clerical slip starts each story and the system will not own it. In Brazil a fly in the teleprinter misprints a name. In The Castle, K. is summoned as a surveyor by a mistake the authority calls flawless.",
+    "evidence_a": "The fly jammed in the teleprinter that misprints a name",
+    "evidence_b": "K., summoned as surveyor through a clerical mistake the Castle insists is flawless",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Brazil is widely called Kafkaesque, so the pairing is an obvious one, and the two systems differ in tone, with Brazil's cheerful machinery against the Castle's reverent opacity.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__the-walking-dead-2012",
+  "a": "frostpunk-2018",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are survival games with moral choices inside a fixed main storyline, which is a genre trait of choice-driven games, and the guilt and harshness themes do not line up on a concrete shared element.",
+    "evidence_a": "Frostpunk's child labour and execution laws",
+    "evidence_b": "Lee teaching Clementine to defend herself",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Fixed beats with varying manner and morally costly choices describe most choice-driven survival games, so the link is category not idea.",
+    "spoiler": false
+  }
+}

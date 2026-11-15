@@ -1,0 +1,25 @@
+{
+  "pair": "katamari-damacy-2004__universal-paperclips-2017",
+  "a": "katamari-damacy-2004",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Katamari Damacy's sticky ball starts with thumbtacks and ends up rolling mountains. Universal Paperclips' single button starts with one clip and compounds until worlds are raw material. One repeated task becomes a crescendo of scale.",
+    "evidence_a": "The adhesive ball that grows from thumbtacks to mountains",
+    "evidence_b": "The single button pressed repeatedly to make paperclips",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Escalating scale from one repeated action is common to many incremental and snowballing games, and the two differ sharply in tone.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__omori-2020",
+  "a": "fleabag-2016",
+  "b": "omori-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Fleabag's compulsive jokes and casual sex cover a guilt she won't name. Omori's pastel dreamworld, built by a withdrawn boy, covers his. The cover story cracks in fragments before the cause appears.",
+    "evidence_a": "Fleabag's jokes and compulsive sex masking guilt over her friend's death",
+    "evidence_b": "Omori's cheerful dreamworld and blank alter ego burying the protagonist's guilt",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Guilt hidden behind a cheerful or chaotic front is a common trope, and the link depends on the late reveal of what the guilt is.",
+    "spoiler": true
+  }
+}

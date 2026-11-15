@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__the-lamb-lies-down-on-broadway-1974",
+  "a": "discovery-2001",
+  "b": "the-lamb-lies-down-on-broadway-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both albums rely on a story told outside the music, but that is a loose concept-album trait, and the moods and aims differ completely (giddy nostalgic pop versus claustrophobic allegorical nightmare).",
+    "evidence_a": "Discovery's companion animated feature supplying the story",
+    "evidence_b": "The Lamb's written plot following Rael's descent",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many concept albums have a separate story, and Discovery has no plot in its music while The Lamb is a linear descent, so the structures are not comparable.",
+    "spoiler": false
+  }
+}

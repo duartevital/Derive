@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__spec-ops-the-line-2012",
+  "a": "bioshock-2007",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for what you did when you were only following orders? Jack follows a friendly voice through drowned Rapture. Walker presses on through buried Dubai. Each story later turns that obedience into guilt.",
+    "evidence_a": "Jack obeying the friendly guiding voice in Rapture",
+    "evidence_b": "Walker pushing past the order to withdraw in buried Dubai",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "It is a well-known pairing, and BioShock mostly answers the question with mind control while Spec Ops keeps it open.",
+    "spoiler": true
+  }
+}

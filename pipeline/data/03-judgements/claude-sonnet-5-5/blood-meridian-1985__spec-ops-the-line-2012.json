@@ -1,0 +1,25 @@
+{
+  "pair": "blood-meridian-1985__spec-ops-the-line-2012",
+  "a": "blood-meridian-1985",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Glanton's scalp hunters are paid to protect frontier towns, then cheat those same towns. Captain Walker's rescue mission in buried Dubai turns, one justified step at a time, against the survivors he came to save.",
+    "evidence_a": "Glanton's scalp hunters, contracted for bounty, then defrauding the people they were hired to protect",
+    "evidence_b": "Captain Walker's recon-and-extract order escalating against Dubai's survivors",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Protectors turning on the people they were sent to protect is a familiar pattern from Heart of Darkness and Apocalypse Now, and the profiles frame the two betrayals quite differently.",
+    "spoiler": false
+  }
+}

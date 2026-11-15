@@ -1,0 +1,25 @@
+{
+  "pair": "the-chronic-1992__thriller-1982",
+  "a": "the-chronic-1992",
+  "b": "thriller-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both are polished funk-bass and synth records, but The Chronic's slow, stoned swagger and Thriller's glossy, urgent pop-horror spectacle differ in mood, and their views on violence are opposed rather than shared.",
+    "evidence_a": "Swampy bass with a whistling high synthesizer",
+    "evidence_b": "Synthesizers over funk bass and drums",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared funk-and-synth polish is a genre-level resemblance, and the albums differ in tempo, mood and stance.",
+    "spoiler": false
+  }
+}

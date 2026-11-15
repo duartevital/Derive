@@ -1,0 +1,25 @@
+{
+  "pair": "good-kid-maad-city-2012__the-shawshank-redemption-1994",
+  "a": "good-kid-maad-city-2012",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Kendrick's loved, pulling neighbourhood and Shawshank's hated prison both shape their people, but the attachment, the tone and the structure differ too much for a specific shared idea.",
+    "evidence_a": "Compton streets that pull the teenager back",
+    "evidence_b": "Brooks, who cannot survive release from Shawshank",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A prison that people come to depend on is not the same as a home someone loves and struggles to leave.",
+    "spoiler": false
+  }
+}

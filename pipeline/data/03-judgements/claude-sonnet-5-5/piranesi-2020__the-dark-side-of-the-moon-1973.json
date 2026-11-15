@@ -1,0 +1,25 @@
+{
+  "pair": "piranesi-2020__the-dark-side-of-the-moon-1973",
+  "a": "piranesi-2020",
+  "b": "the-dark-side-of-the-moon-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry calm surfaces over low dread, but that is a common mood, and the concrete elements (marble halls and journals versus ticking clocks and coins) share no specific idea.",
+    "evidence_a": "Piranesi's calm journal routines in the endless halls",
+    "evidence_b": "Heartbeats and ticking clocks under the calm surfaces",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Serene unease is shared by countless works, and the two differ in cause, since one is captivity and the other is everyday pressure.",
+    "spoiler": false
+  }
+}

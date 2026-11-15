@@ -1,0 +1,25 @@
+{
+  "pair": "black-sabbath-1970__half-life-2-2004",
+  "a": "black-sabbath-1970",
+  "b": "half-life-2-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry oppressive dread and a grim industrial backdrop, but that is generic atmosphere and no concrete shared idea ties the album's tolling riff to the game's occupied city.",
+    "evidence_a": "tritone toll with bells, thunder and rain",
+    "evidence_b": "City 17 under the looming tower",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Grim industrial dread is shared by countless works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

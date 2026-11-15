@@ -1,0 +1,81 @@
+{
+  "id": "resident-evil-1996",
+  "qid": "Q1248594",
+  "title": "Resident Evil",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)",
+    "revision_id": 1384116008
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Scarcity as the engine of dread",
+        "note": "Ammunition, healing items and carrying space are all rationed so the protagonist cannot kill everything and must choose what to flee, carry or leave behind."
+      },
+      {
+        "label": "Corporate science gone feral",
+        "note": "The horror is traced to a pharmaceutical company's secret weapons research, so the monsters are manufactured products of a virus rather than supernatural curses."
+      },
+      {
+        "label": "Betrayal inside the trusted team",
+        "note": "A mole in the elite unit, who also blackmails a teammate with threats to his family, turns the group's own captain into the hidden threat."
+      },
+      {
+        "label": "Isolation inside a grand house",
+        "note": "An elite squad is separated one by one and left alone in an ornate mansion of locked doors, whose layout must be learned and unlocked piece by piece."
+      },
+      {
+        "label": "Hubris of a weaponised creature",
+        "note": "The antagonist unleashes his ultimate weapon to prove its worth, and it kills him first before turning on the survivors."
+      },
+      {
+        "label": "Survival of others as a choice",
+        "note": "Whether the partner and the other playable character live depends on the protagonist's actions, giving the escape several outcomes."
+      }
+    ],
+    "questions": [
+      "How far will an institution go in making living things into weapons, and who pays when the product escapes control?",
+      "Can you trust the people beside you when one of them is secretly working for the force that put you in danger?",
+      "When resources run out, what is the cost of saving one companion rather than preserving your own safety?"
+    ],
+    "mood": [
+      {
+        "label": "Anticipatory dread",
+        "note": "Fear builds from hesitation before unexplored corridors and the knowledge that each fight drains scarce supplies."
+      },
+      {
+        "label": "Claustrophobic isolation",
+        "note": "Allies vanish or are found dead, so the protagonist spends most of the time alone in a closed, hostile building."
+      },
+      {
+        "label": "Campy unease",
+        "note": "Stilted dialogue and B-movie plotting sit beside genuinely frightening encounters, giving a lurid, pulpy tone."
+      },
+      {
+        "label": "Tense relief",
+        "note": "Safe rooms and the act of saving offer brief calm before the next risk."
+      }
+    ],
+    "aesthetic": "Dim, ornate interiors of old mansion rooms, rendered as fixed painterly backdrops with detailed figures moving across them, seen from static, often awkward angles that hide what lies around corners. Sound is sparse: long eerie silences, creaking, footsteps and sudden sound stingers, with music placed sparingly. Texture is gothic and cluttered with keys, crests and puzzle objects, mixed with cold laboratory spaces below, and an overall pulp-horror sheen.",
+    "narrative": "A squad is driven into a mansion, split apart, and the protagonist explores a looping, interlocking space where keys and items open the next area while the conspiracy is revealed through discovered documents and bodies. The pace is slow and puzzle-driven, withholding the identity of the mole and the purpose of the house until an underground laboratory. It ends in a rush of betrayal, a boss battle, a self-destruct countdown and an escape whose result varies by who survived; the protagonist can be one of two people with differing routes.",
+    "world": "A fictional forested mountain region in the American Midwest, with a nearby city and an old mansion that hides a pharmaceutical corporation's underground bioweapons laboratory. A virus there turns living creatures into flesh-eating zombies and oversized mutants.",
+    "symbols": [
+      "Mansion hiding a laboratory",
+      "Typewriter and ink ribbon for saving",
+      "Heartbeat monitor instead of a health counter",
+      "Herbs combined to heal",
+      "Keys and locked doors",
+      "Helicopter and flare as escape"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Mood: the pulpy campy tone and the sparse, sudden sound stingers are partly from general impressions beyond the text, which mentions only 'eerie silences', chilling music and laughable dialogue.",
+      "Aesthetic: 'dim', 'gothic', 'painterly' and 'cluttered with crests' describe look from general knowledge; the text only states pre-rendered backgrounds and fixed camera angles.",
+      "Narrative: documents as the way the conspiracy is revealed, and the looping interlocking layout, are from general knowledge."
+    ]
+  }
+}

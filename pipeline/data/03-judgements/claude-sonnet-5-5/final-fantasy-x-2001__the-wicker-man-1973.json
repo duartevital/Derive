@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__the-wicker-man-1973",
+  "a": "final-fantasy-x-2001",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A believer is walked step by step toward a sanctioned sacrifice whose purpose is hidden from them. Yuna's pilgrimage through Spira and Sergeant Howie's search on Summerisle each rest on a faith that sustains order through that ritual.",
+    "evidence_a": "Yuna's pilgrimage through Spira, sanctioned by a clergy hiding the rite's true cost",
+    "evidence_b": "Sergeant Howie's investigation on Summerisle, where the islanders' ritual is withheld from him",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The tones and stakes differ sharply: Spira's clergy deceive the faithful out of mercy while Summerisle's islanders trap an outsider, so the shared idea may be too loose.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-dispossessed-1974",
+  "a": "boyhood-2014",
+  "b": "the-dispossessed-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Boyhood's year-by-year growth of Mason and The Dispossessed's anarchist utopia and twin-world politics share no specific idea beyond a loosely hopeful ending.",
+    "evidence_a": "Mason's year-sized episodes",
+    "evidence_b": "The wall around the spaceport",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both end on open, tentative hope, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

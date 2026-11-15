@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__spec-ops-the-line-2012",
+  "a": "final-fantasy-vii-1997",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Cloud's heroic past and Walker's blame of the dead Colonel Konrad are memories the hero has bent to protect himself. Early scenes are later recast as the hero's own distortion, so first impressions cannot be trusted.",
+    "evidence_a": "Cloud's false persona stitched from a dead friend's stories",
+    "evidence_b": "Walker blaming the dead Colonel Konrad, revealed through the unpowered radio",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Unreliable protagonists are common, and the two works use the distortion for different ends, a rebuilt identity versus an evaded guilt.",
+    "spoiler": true
+  }
+}

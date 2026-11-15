@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-thing-1982",
+  "a": "alien-1979",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The overlap is genre: isolated crew, derelict alien craft, slimy practical creature effects and slow dread, while the cores differ (corporate betrayal and invasion versus imitation and suspicion).",
+    "evidence_a": "Chest bursting open, murky industrial ship",
+    "evidence_b": "Wet practical creature work, Antarctic station",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is the obvious pairing of two sci-fi horror films, and any other claustrophobic creature feature would fit the same line.",
+    "spoiler": false
+  }
+}

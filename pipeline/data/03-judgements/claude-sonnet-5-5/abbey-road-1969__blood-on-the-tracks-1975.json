@@ -1,0 +1,25 @@
+{
+  "pair": "abbey-road-1969__blood-on-the-tracks-1975",
+  "a": "abbey-road-1969",
+  "b": "blood-on-the-tracks-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a relationship ending and a record that mixes two textures, but Abbey Road's split is a planned compromise over structure while Blood on the Tracks' split is a polish fix, and their sounds and moods run opposite.",
+    "evidence_a": "Abbey Road's split between standalone songs and the side-long medley",
+    "evidence_b": "Blood on the Tracks' half-redone sessions with two textures",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A band breakup and a marriage collapse are different subjects, and the two-texture overlap is incidental to production history rather than a shared idea in the music.",
+    "spoiler": false
+  }
+}

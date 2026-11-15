@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__the-graduate-1967",
+  "a": "atlanta-2016",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan comedy with unease and sunlit settings, but Earn is driven by money and ambition while Ben drifts with no want, so the shared idea is too generic to hold.",
+    "evidence_a": "Earn's deadpan, sour-turning episodes",
+    "evidence_b": "Ben's awkward encounters and floating in the pool",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan awkwardness and sun-flat settings are common to many comedies and do not link these two specifically.",
+    "spoiler": false
+  }
+}

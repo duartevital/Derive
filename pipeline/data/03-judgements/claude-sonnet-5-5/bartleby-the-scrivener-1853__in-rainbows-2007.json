@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__in-rainbows-2007",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "in-rainbows-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's refusal and isolation in a crowded office only loosely echoes the album's failed connection and mortality, and the link would fit many works about alienation.",
+    "evidence_a": "Bartleby facing the blank brick wall",
+    "evidence_b": "ripples on a blank shore",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared idea is generic alienation, and the two moods and forms differ too much to support a specific line.",
+    "spoiler": false
+  }
+}

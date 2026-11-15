@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__hades-2020",
+  "a": "dark-2017",
+  "b": "hades-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use repetition and hidden family secrets, but Winden's fatalistic closed loop and Zagreus's warm, defiant escape attempts handle them in opposite ways, so the shared idea stays generic.",
+    "evidence_a": "Winden's families repeating wounds across generations",
+    "evidence_b": "Zagreus's repeated escape attempts and the forbidden name of his mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Repeated attempts that feed the cycle they try to escape is a real parallel, but the tone and the stance toward fate are too different to support one line.",
+    "spoiler": false
+  }
+}

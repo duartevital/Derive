@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__station-eleven-2014",
+  "a": "gattaca-1997",
+  "b": "station-eleven-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end on quiet, restrained hope after loss, but that mood is common, and the concrete elements (genetic registry and impostor labor versus plague collapse and traveling troupe) share no specific idea.",
+    "evidence_a": "Vincent's quiet launch at the end",
+    "evidence_b": "Electric lights seen from a control tower",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Restrained hope and withheld information are shared by countless speculative stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

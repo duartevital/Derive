@@ -1,0 +1,25 @@
+{
+  "pair": "heart-of-darkness-1899__stand-by-me-1986",
+  "a": "heart-of-darkness-1899",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a retrospective frame and a journey toward a long-anticipated destination, but that structure is common to many quest tales and their tone and concerns diverge.",
+    "evidence_a": "Marlow's upriver journey toward the rumoured Kurtz",
+    "evidence_b": "The boys' walk along the tracks toward the corpse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any framed journey story fits this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

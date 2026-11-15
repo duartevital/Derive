@@ -1,0 +1,25 @@
+{
+  "pair": "in-rainbows-2007__the-perks-of-being-a-wallflower-1999",
+  "a": "in-rainbows-2007",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Euphoria shadowed by loss is the only shared quality, and it fits many albums and coming-of-age novels, so the swap test fails.",
+    "evidence_a": "Handclaps and children's cheering against the melancholy",
+    "evidence_b": "Charlie's euphoric belonging with an older friend group that will pass",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Joy tinged with transience is generic, and the two works handle it in very different ways, one through sound and one through a confessional diary voice.",
+    "spoiler": false
+  }
+}

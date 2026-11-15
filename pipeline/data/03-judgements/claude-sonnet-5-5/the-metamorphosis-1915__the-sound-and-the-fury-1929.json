@@ -1,0 +1,25 @@
+{
+  "pair": "the-metamorphosis-1915__the-sound-and-the-fury-1929",
+  "a": "the-metamorphosis-1915",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a failing family and a helpless member, but Gregor's family revives as he declines while the Compsons decay, so the shared idea stays at the level of family-in-decline category.",
+    "evidence_a": "Gregor, whose family's care turns to disgust",
+    "evidence_b": "Benjy and Caddy's kindness toward him",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The pair shares only a broad family-breakdown theme, and the endings that might connect them are reveals.",
+    "spoiler": false
+  }
+}

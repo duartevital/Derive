@@ -1,0 +1,25 @@
+{
+  "pair": "pulp-fiction-1994__the-breakfast-club-1985",
+  "a": "pulp-fiction-1994",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.714,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both rely on long dialogue in confined rooms, but one uses talk to deflate violence with ironic detachment and the other uses it for sincere confession, so no specific shared idea holds.",
+    "evidence_a": "Long casual talk beside killing in confined rooms",
+    "evidence_b": "Confessions in the school library",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dialogue-driven films in confined spaces are common, and the tones are opposite.",
+    "spoiler": false
+  }
+}

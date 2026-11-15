@@ -1,0 +1,25 @@
+{
+  "pair": "pale-fire-1962__what-remains-of-edith-finch-2017",
+  "a": "pale-fire-1962",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do patterns in loss point to a hidden design, or do we find them because we need them? John Shade seeks coincidences after his daughter dies in Pale Fire. Edie Finch calls her family's deaths a curse.",
+    "evidence_a": "John Shade seeking meaningful coincidences after his daughter's death",
+    "evidence_b": "Edie Finch reading her family's early deaths as a curse",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The pattern-versus-coincidence question is common in grief stories, and the works differ in tone, one comic and one tender.",
+    "spoiler": false
+  }
+}

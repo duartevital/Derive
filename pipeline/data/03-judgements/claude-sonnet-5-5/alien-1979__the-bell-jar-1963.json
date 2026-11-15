@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-bell-jar-1963",
+  "a": "alien-1979",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and bleak, but one is an external hunter in ship ducts and the other is an internal depression, so the shared mood is generic and the link would hold for many works.",
+    "evidence_a": "Air ducts and narrow compartments on the towing ship",
+    "evidence_b": "The glass jar pressing down",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Claustrophobia caused by a monster and claustrophobia caused by depression are different experiences, so the pairing rests on a word.",
+    "spoiler": false
+  }
+}

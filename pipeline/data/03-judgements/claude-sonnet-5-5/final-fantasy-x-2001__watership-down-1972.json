@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__watership-down-1972",
+  "a": "final-fantasy-x-2001",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is comforting hope worth keeping if it depends on not asking what sustains it? Yuna's pilgrimage under Yevon's clergy and Cowslip's plentiful warren with its snares both rest on a price kept quiet.",
+    "evidence_a": "Yuna's pilgrimage sanctioned by Yevon's clergy",
+    "evidence_b": "Cowslip's warren with food and hidden snares",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The hidden price in Final Fantasy X is a cycle of ritual sacrifice tied to institutional religion, while in Watership Down it is a farmer's snare scheme, so the parallel may be looser than it sounds.",
+    "spoiler": true
+  }
+}

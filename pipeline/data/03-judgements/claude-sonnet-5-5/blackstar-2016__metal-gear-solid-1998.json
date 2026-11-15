@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__metal-gear-solid-1998",
+  "a": "blackstar-2016",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blackstar's masked persona and withheld confession are about an artist staging his own exit, while Metal Gear Solid's impersonators are plot deception, so the link is only a loose shared idea of unreliable voices.",
+    "evidence_a": "The voice that admits it wants to fool everyone again",
+    "evidence_b": "The disguised commander and the dead man who keeps talking",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Unreliable voices appear in countless works, and the two handle deception for different ends, personal myth against espionage plot.",
+    "spoiler": false
+  }
+}

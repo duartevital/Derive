@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__until-dawn-2015",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a looming deadline (the comet and eclipse versus dawn), which is a generic device and not a shared idea about tone, theme or structure.",
+    "evidence_a": "The comet and eclipse as deadlines",
+    "evidence_b": "Dawn as the deadline",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A countdown to a fixed moment appears in countless stories, and these two use it for opposite moods, earnest adventure and campy slasher horror.",
+    "spoiler": false
+  }
+}

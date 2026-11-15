@@ -1,0 +1,25 @@
+{
+  "pair": "kind-of-blue-1959__the-third-man-1949",
+  "a": "kind-of-blue-1959",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Kind of Blue's calm, spacious modal drift and The Third Man's tilted, shadowy unease share only a loose melancholy, with no specific idea tying the scales to the zither or the sewers.",
+    "evidence_a": "Scales handed out instead of chords",
+    "evidence_b": "Plucked zither score against grim events",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy and a sparse, single-voice sound are too generic to link the two, and their moods differ in kind: cool calm against creeping dread.",
+    "spoiler": false
+  }
+}

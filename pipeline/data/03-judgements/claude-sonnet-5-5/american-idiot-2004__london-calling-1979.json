@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__london-calling-1979",
+  "a": "american-idiot-2004",
+  "b": "london-calling-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does constant consumption numb a country into apathy? American Idiot's television screens cut war footage with ads. London Calling's supermarket is a numbing space where buying replaces political feeling.",
+    "evidence_a": "Television screens showing war cut with advertisements",
+    "evidence_b": "The supermarket as numbing space",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Two punk-rooted rock albums criticising consumer culture is an expected pairing, and the media and shopping targets differ in kind.",
+    "spoiler": false
+  }
+}

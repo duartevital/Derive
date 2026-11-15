@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__the-name-of-the-rose-1980",
+  "a": "dark-2017",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in a sealed community with a hidden passage or maze, but that is shared setting and genre, and their views of pattern are opposite.",
+    "evidence_a": "Winden and its cave passage",
+    "evidence_b": "the abbey's labyrinthine library",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Closed-community mystery dread fits many works, and Dark's total determinism contradicts the Rose's patternlessness.",
+    "spoiler": false
+  }
+}

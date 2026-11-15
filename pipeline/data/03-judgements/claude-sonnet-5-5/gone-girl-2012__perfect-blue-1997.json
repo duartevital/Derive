@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__perfect-blue-1997",
+  "a": "gone-girl-2012",
+  "b": "perfect-blue-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A counterfeit diary speaks for a woman and others believe it over her. Amy's curated diary and the website mimicking Mimi's diary each replace a real inner life with a more convincing script.",
+    "evidence_a": "Amy's forged diary",
+    "evidence_b": "Website mimicking Mimi's diary",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The diaries have different authors and aims, since Amy writes hers herself as a weapon while a fan writes Mimi's, so the parallel is looser than it sounds.",
+    "spoiler": true
+  }
+}

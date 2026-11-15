@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__the-crying-of-lot-49-1966",
+  "a": "atlanta-2016",
+  "b": "the-crying-of-lot-49-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix absurd comedy with unease and withhold explanation, but that is a broad shared tone, and the telling differs: Atlanta is flat, episodic and deadpan, while Lot 49 is a dense, feverish single quest built on paranoid pattern-seeking.",
+    "evidence_a": "Deadpan unease in Atlanta's unexplained surreal events",
+    "evidence_b": "The muted post horn and W.A.S.T.E. clues",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many surreal comedies withhold explanation and sit in sun-bleached settings, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

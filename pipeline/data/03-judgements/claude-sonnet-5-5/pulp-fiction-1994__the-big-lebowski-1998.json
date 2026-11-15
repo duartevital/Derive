@@ -1,0 +1,25 @@
+{
+  "pair": "pulp-fiction-1994__the-big-lebowski-1998",
+  "a": "pulp-fiction-1994",
+  "b": "the-big-lebowski-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Pulp Fiction's locked briefcase glows with contents the story never explains. The Big Lebowski's ransom briefcase drives a tangled kidnapping plot that then refuses to pay off. Each treats the prize as a joke on the chase.",
+    "evidence_a": "The locked briefcase with the unexplained golden glow",
+    "evidence_b": "The ransom briefcase in the Lebowski kidnapping plot",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The briefcase as MacGuffin is a stock device, and Pulp Fiction's glow is a mystery kept open while Lebowski's case is a deflation, so the two effects differ.",
+    "spoiler": true
+  }
+}

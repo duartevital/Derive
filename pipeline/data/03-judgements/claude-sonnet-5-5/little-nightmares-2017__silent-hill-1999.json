@@ -1,0 +1,25 @@
+{
+  "pair": "little-nightmares-2017__silent-hill-1999",
+  "a": "little-nightmares-2017",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair an underpowered protagonist with a small flashlight beam in rusted darkness, but that is shared survival-horror texture and fails the swap test, since many horror games would fit equally well.",
+    "evidence_a": "Six's lighter and flashlight in the rusted vessel",
+    "evidence_b": "Harry's flashlight beam in fog and corroded alternate town",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Helpless vulnerability and flashlight-in-the-dark are genre staples, so the link says nothing specific about these two works.",
+    "spoiler": false
+  }
+}

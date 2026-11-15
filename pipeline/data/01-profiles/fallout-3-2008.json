@@ -1,0 +1,81 @@
+{
+  "id": "fallout-3-2008",
+  "qid": "Q221164",
+  "title": "Fallout 3",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Fallout_3",
+    "revision_id": 1383531353
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Search for a missing parent",
+        "note": "A sheltered 19-year-old leaves the only home they have known to trace a father who left without explanation, and learns about him through other people's accounts of his past."
+      },
+      {
+        "label": "Inherited project of cleaning water",
+        "note": "The parents' unfinished effort to purify a river basin becomes the stake of the whole journey, tying family loss to the question of whether the ruined region can be made drinkable for everyone."
+      },
+      {
+        "label": "Self-sacrifice versus delegation",
+        "note": "The climax offers dying in an irradiated chamber, sending an ally, or letting the machine explode, so the protagonist's willingness to pay with their own life is the final test."
+      },
+      {
+        "label": "Morality tracked as a number",
+        "note": "Small acts such as giving water to a beggar or breaking into a house shift a running good/bad score that changes how strangers, recruits and slavers treat the protagonist."
+      },
+      {
+        "label": "Mid-century optimism amid ruin",
+        "note": "1940s and 1950s popular music and period Americana play over a nuclear-scarred national capital, setting nostalgic cheer against a landscape of mutation, addiction and slavery."
+      },
+      {
+        "label": "Remnants of a state turned genocidal",
+        "note": "The surviving government is led by a machine intelligence that wants to poison the water supply to kill every mutated organism, humans included."
+      }
+    ],
+    "questions": [
+      "Is a parent's unfinished mission an inheritance to complete or a burden to put down?",
+      "If goodness is measured by individual acts, does a tally of kindness and theft say anything about who someone is?",
+      "Who should bear the lethal cost of a shared good when you could ask someone else to pay it?"
+    ],
+    "mood": [
+      {
+        "label": "Lonely desolation",
+        "note": "Long stretches of barren land with only wind and blowing dust leave the person experiencing it alone with the ruin."
+      },
+      {
+        "label": "Oppressive bleakness",
+        "note": "The tone is deliberately grim, and the capital region is harder, more irradiated and more hostile than the rest of the map."
+      },
+      {
+        "label": "Wry nostalgic irony",
+        "note": "Cheerful decades-old music and cheerful retro imagery play against scenes of devastation."
+      },
+      {
+        "label": "Curious wandering",
+        "note": "Distant landmarks and random encounters pull attention away from the main errand toward small discoveries."
+      }
+    ],
+    "aesthetic": "Wide, flat, desaturated wastes of dust and dead trees, broken by the white silhouettes of ruined national monuments and craters where landmarks once stood. Retro-futurist machinery, such as bulky wrist computers, pre-war robots and sealed bunkers, sits against big-band-era crooning. Sound is sparse and wind-heavy, and the orchestral score appears only now and then. Violence can drop into slow motion with a cinematic feel.",
+    "narrative": "A tightly sealed prologue of growing up underground ends with an unexplained departure. The protagonist then follows a trail of testimony about the father's past across an open region, with a large amount of optional material that can be explored in any order. The main line withholds the father's purpose and the identity of the hostile government's leader until late, loses the father midway, and ends in a march with a giant robot and a final choice about who dies in the irradiated chamber.",
+    "world": "The Washington, D.C. region in 2277, two hundred years after a nuclear war, with ruined monuments, a subway system dividing the zones, and scattered settlements built inside wrecks. Survivors live in vaults, a steel-clad paramilitary order, slaver camps and a radio-station community.",
+    "symbols": [
+      "Sealed vault door opening onto the wasteland",
+      "Washington Monument on the horizon",
+      "Irradiated water and the purifier",
+      "Wrist-worn computer and vintage radio",
+      "Giant pre-war robot",
+      "Crater where the White House stood"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The wasteland is described as desaturated and the monuments as white; colour palette comes from general knowledge.",
+      "Big-band-era crooning style of the vintage music is inferred from general knowledge; the text only says songs from the 1940s and 1950s.",
+      "Slaver camps and the settlements built inside wrecks are partly general knowledge; the text only mentions slavers and small settlements."
+    ]
+  }
+}

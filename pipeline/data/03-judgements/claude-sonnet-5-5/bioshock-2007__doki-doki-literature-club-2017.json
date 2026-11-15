@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__doki-doki-literature-club-2017",
+  "a": "bioshock-2007",
+  "b": "doki-doki-literature-club-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Was a choice ever yours if the story steered it? In BioShock, Atlas's friendly voice supplies objectives that later look like control. In Doki Doki, the poem word choices barely change what happens.",
+    "evidence_a": "Atlas's guiding voice and the hypnotic trigger phrase",
+    "evidence_b": "The poem word choices that change nothing",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mechanisms differ: BioShock hides control behind a trusted guide, while Doki Doki openly shows choices are meaningless, so the shared question is looser than it sounds.",
+    "spoiler": true
+  }
+}

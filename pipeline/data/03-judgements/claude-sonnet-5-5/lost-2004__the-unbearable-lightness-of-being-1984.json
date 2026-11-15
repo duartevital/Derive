@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__the-unbearable-lightness-of-being-1984",
+  "a": "lost-2004",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both interleave lives out of time order, but Lost uses flashbacks to feed a mystery plot, while Kundera's essayistic revisiting has no puzzle, so the shared structure is too generic and the surgeon parallel is only incidental.",
+    "evidence_a": "Lost's flashbacks to each survivor's past life",
+    "evidence_b": "Tomas, the surgeon, and the interwoven timelines",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Non-linear, multi-viewpoint storytelling and a surgeon protagonist are common, and the two works use time for different ends.",
+    "spoiler": false
+  }
+}

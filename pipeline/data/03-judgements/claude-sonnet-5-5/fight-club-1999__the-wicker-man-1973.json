@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-wicker-man-1973",
+  "a": "fight-club-1999",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a charismatic leader and a community that turns dangerous, but this is a generic cult-like category, and the specific mechanisms differ (a split self and consumerism versus a revived pagan faith used to sacrifice an outsider).",
+    "evidence_a": "Tyler's fight clubs",
+    "evidence_b": "Lord Summerisle's island community",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about a charismatic leader and a menacing group would fit this link equally well.",
+    "spoiler": false
+  }
+}

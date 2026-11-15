@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__the-murder-of-roger-ackroyd-1926",
+  "a": "half-life-2-2004",
+  "b": "the-murder-of-roger-ackroyd-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is hidden betrayal by a trusted figure, which is a generic trope here, and the works differ in setting, tone, structure and what the betrayal does.",
+    "evidence_a": "Barney-style ally revealed as a spy for the occupiers",
+    "evidence_b": "Dr. Sheppard, narrator who withholds the decisive facts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A traitor ally in a resistance story and a culprit narrator in a whodunit share only the idea of a trusted person hiding the truth.",
+    "spoiler": false
+  }
+}

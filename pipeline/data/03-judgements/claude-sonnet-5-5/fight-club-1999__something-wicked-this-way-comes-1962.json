@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__something-wicked-this-way-comes-1962",
+  "a": "fight-club-1999",
+  "b": "something-wicked-this-way-comes-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a seductive tempter and a feverish pull, but that fits many tempter stories, and the profiles share no specific idea beyond it.",
+    "evidence_a": "Tyler's charm and the pull of the fights",
+    "evidence_b": "The carnival's promises of changed ages",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Tyler's appeal is rebellion against consumerism, while the carnival preys on fear of aging, so the temptation is not the same kind.",
+    "spoiler": false
+  }
+}

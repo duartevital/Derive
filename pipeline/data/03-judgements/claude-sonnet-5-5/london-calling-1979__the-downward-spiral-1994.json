@@ -1,0 +1,25 @@
+{
+  "pair": "london-calling-1979__the-downward-spiral-1994",
+  "a": "london-calling-1979",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both albums carry anger and paranoid unease, but London Calling spreads it across a city's characters and genres while The Downward Spiral seals it inside one mind, so the shared idea stays at category level.",
+    "evidence_a": "The city broadcasting a warning",
+    "evidence_b": "The downward spiral",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Anger and dread are generic to rock albums, and the structures are opposites (a city mosaic against a single descent).",
+    "spoiler": false
+  }
+}

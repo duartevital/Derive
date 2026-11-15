@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__black-mirror-2011",
+  "a": "alien-1979",
+  "b": "black-mirror-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is creeping dread and a cold, bleak tone, which fits countless horror and dystopian works, and the concrete elements (the Nostromo crew's hidden directive and Black Mirror's tech-amplified flaws) do not meet on one shared idea.",
+    "evidence_a": "Mother, the ship's computer serving a hidden corporate directive",
+    "evidence_b": "Black Mirror's rating scores and social feeds",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show systems that betray people, but Alien's betrayal is a corporate order while Black Mirror's comes from users' own flaws, so the link is forced.",
+    "spoiler": false
+  }
+}

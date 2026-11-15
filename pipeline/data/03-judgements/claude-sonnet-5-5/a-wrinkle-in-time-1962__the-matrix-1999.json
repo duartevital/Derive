@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__the-matrix-1999",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas are a controlling system behind an ordinary-looking surface and love deciding the climax, but the first is generic dystopia and the second only appears at the ending, so neither is specific enough.",
+    "evidence_a": "Camazotz with identical houses and synchronised bouncing balls",
+    "evidence_b": "The simulated city hiding the pods",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Conformity imposed by a controlling mind and a simulated comfortable world differ in kind, and the love link rests on endings.",
+    "spoiler": false
+  }
+}

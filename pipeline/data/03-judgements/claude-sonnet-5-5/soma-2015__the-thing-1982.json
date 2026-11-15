@@ -1,0 +1,25 @@
+{
+  "pair": "soma-2015__the-thing-1982",
+  "a": "soma-2015",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a copy that sincerely believes it is the original count as the real person? SOMA's robots insist they are human. The Thing's imitations may not know they are copies, so the crew cannot tell.",
+    "evidence_a": "SOMA's robots and facility AI insisting they are human",
+    "evidence_b": "The Thing's imitations that may not know they are copies",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Sincere, unaware copies are a common trope in science fiction and horror, and the two works frame the stakes differently (moral status versus trust).",
+    "spoiler": false
+  }
+}

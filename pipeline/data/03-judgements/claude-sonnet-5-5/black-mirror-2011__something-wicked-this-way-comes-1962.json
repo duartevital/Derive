@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__something-wicked-this-way-comes-1962",
+  "a": "black-mirror-2011",
+  "b": "something-wicked-this-way-comes-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a generic \"desire gives the danger its hold\" and creeping dread, which fits many cautionary tales, while the carnival's folk-horror and joy-as-weapon ending have no counterpart in Black Mirror's technology satire.",
+    "evidence_a": "Technology amplifying users' flaws",
+    "evidence_b": "The carnival feeding on wishes to change age",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are be-careful-what-you-wish-for stories, but that framing is too broad to be specific to these two.",
+    "spoiler": false
+  }
+}

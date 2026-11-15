@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__silent-hill-1999",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.873,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The links are loose: Shinji is drafted by his father while Harry freely searches for his daughter, and both settings turn psychological only in general terms, so the pairing rests on shared psychological-horror genre.",
+    "evidence_a": "Shinji, conscripted by his father to pilot an Eva",
+    "evidence_b": "Harry, searching Silent Hill for his missing daughter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn a tormented mind into the real stakes of the story, but that is common across psychological fiction.",
+    "spoiler": false
+  }
+}

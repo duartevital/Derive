@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__until-dawn-2015",
+  "a": "metal-gear-solid-1998",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.867,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The closest overlap is a playful tone beside grim stakes and some paranoia, but that fits many games, and the two settings, structures and central questions differ.",
+    "evidence_a": "Cardboard box disguise beside deadly stakes",
+    "evidence_b": "Campy, cliché-winking tone of the lodge night",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Glib humor against grim stakes and distrust of allies is common in genre games, so the line says little that is specific to these two.",
+    "spoiler": false
+  }
+}

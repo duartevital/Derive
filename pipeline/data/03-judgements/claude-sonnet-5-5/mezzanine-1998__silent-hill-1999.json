@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__silent-hill-1999",
+  "a": "mezzanine-1998",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Dread here comes from enclosure rather than shocks. Mezzanine's heavy bass and murky layers feel like a sealed low room. Silent Hill's fog leaves Harry Mason a few steps of sight, with static as his only warning.",
+    "evidence_a": "Mezzanine's heavy bass and murky, sealed-room textures",
+    "evidence_b": "Silent Hill's fog limiting sight to a few steps, Harry Mason's flashlight and radio static",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Claustrophobic dread is a common mood, and the link rests on a loose analogy between sonic density and fog rather than a shared structure.",
+    "spoiler": false
+  }
+}

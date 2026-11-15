@@ -1,0 +1,25 @@
+{
+  "pair": "the-gunslinger-1982__the-wonderful-wizard-of-oz-1900",
+  "a": "the-gunslinger-1982",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are linear quests across a desert toward a distant center with a wizard at the heart, but the tone, the treatment of the wizard and the meaning of the quest are opposite, so the overlap is only genre shape.",
+    "evidence_a": "The Gunslinger's pursuit of the man in black",
+    "evidence_b": "Dorothy's road to the Wizard behind the screen",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared quest structure and a wizard figure are generic fantasy features, while the moods and the meaning of the journey are opposite.",
+    "spoiler": false
+  }
+}

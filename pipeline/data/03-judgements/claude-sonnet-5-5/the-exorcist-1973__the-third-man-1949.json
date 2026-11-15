@@ -1,0 +1,25 @@
+{
+  "pair": "the-exorcist-1973__the-third-man-1949",
+  "a": "the-exorcist-1973",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use a figure lit in a doorway or fog and sparse unorthodox sound, but the scores, themes and structures differ, so this is only a shared visual device.",
+    "evidence_a": "Backlit figure arriving in fog",
+    "evidence_b": "Face revealed by a sudden flash of light in a doorway",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The backlit-figure image is a common noir and horror lighting trope, and the sound designs (dissonant strings against a jaunty zither) are opposites.",
+    "spoiler": false
+  }
+}

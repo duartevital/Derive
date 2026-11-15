@@ -1,0 +1,25 @@
+{
+  "pair": "baba-is-you-2019__enter-the-wu-tang-36-chambers-1993",
+  "a": "baba-is-you-2019",
+  "b": "enter-the-wu-tang-36-chambers-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.742,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Baba Is You treats identity as a rewritable word-sentence, while the Wu-Tang album uses borrowed personas as armor, and these are only loosely analogous with no shared handling or experience.",
+    "evidence_a": "Word tiles forming sentences that reassign identity",
+    "evidence_b": "Masked or alias personas",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The link between rewritable identity in a puzzle and chosen aliases in rap is a loose metaphor, since one is a mechanic and the other a self-mythologizing pose.",
+    "spoiler": false
+  }
+}

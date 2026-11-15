@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__roadside-picnic-1972",
+  "a": "mass-effect-2007",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve alien leftovers and institutions that fail to grasp them, but Mass Effect's relays and beacons are a deliberate trap by a purposeful enemy, while Roadside Picnic's litter is indifferent, so the shared idea stays generic.",
+    "evidence_a": "The Council dismissing proof of the machine threat",
+    "evidence_b": "The picnic left by the roadside",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The works treat alien artifacts in opposite ways, as a designed threat versus indifferent refuse, so the link is only shared genre.",
+    "spoiler": false
+  }
+}

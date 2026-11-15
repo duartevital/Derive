@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2-2018__the-picture-of-dorian-gray-1890",
+  "a": "red-dead-redemption-2-2018",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Dutch's failing ideals and Lord Henry's seductive doctrine both involve a charismatic mentor, but Dutch is corrupted himself and pays for it, while Lord Henry never faces consequences, and redemption or mentor-blame links would fit many other works.",
+    "evidence_a": "Dutch, the leader promising one last job",
+    "evidence_b": "Lord Henry's doctrine of beauty and sensation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story with a charismatic mentor or a repentant sinner would fit this line equally well.",
+    "spoiler": false
+  }
+}

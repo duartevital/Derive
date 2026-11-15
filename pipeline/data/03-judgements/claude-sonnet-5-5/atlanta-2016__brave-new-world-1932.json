@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__brave-new-world-1932",
+  "a": "atlanta-2016",
+  "b": "brave-new-world-1932",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only shared quality is deadpan comedy that curdles into unease, which fits many satires, and the worlds, themes and structures otherwise share no concrete idea.",
+    "evidence_a": "Deadpan absurd events in Atlanta",
+    "evidence_b": "Cheerful slogans about engineered castes",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan satire that sours is a generic quality, and Atlanta's racial surrealism and Brave New World's engineered contentment are unrelated in handling.",
+    "spoiler": false
+  }
+}

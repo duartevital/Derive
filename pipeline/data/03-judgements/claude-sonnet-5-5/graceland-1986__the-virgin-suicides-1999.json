@@ -1,0 +1,25 @@
+{
+  "pair": "graceland-1986__the-virgin-suicides-1999",
+  "a": "graceland-1986",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Graceland's bright, brisk dance rhythms over hunger and loss differ from the slow, hazy dread of The Virgin Suicides, so the shared \"sunny surface over darkness\" is loose and the textures and pacing do not match.",
+    "evidence_a": "Bouncing basslines over lines about loss and hunger",
+    "evidence_b": "Sun-faded suburban light beside the sisters' confinement",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works pair a pleasant surface with underlying sorrow, and these two feel almost opposite in tempo and texture.",
+    "spoiler": false
+  }
+}

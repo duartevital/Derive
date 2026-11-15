@@ -1,0 +1,25 @@
+{
+  "pair": "aftersun-2022__the-sound-and-the-fury-1929",
+  "a": "aftersun-2022",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can an absent loved one be put into words by someone who remembers them? The adult Sophie pieces her father Calum together from camcorder footage. The Compson brothers circle their sister Caddy, who never speaks for herself.",
+    "evidence_a": "Adult Sophie reconstructing Calum from camcorder footage",
+    "evidence_b": "Caddy, the absent sister never given her own voice",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Calum speaks and appears on screen in the footage, while Caddy has no voice at all, and many memory-driven works share this fragmentary approach.",
+    "spoiler": false
+  }
+}

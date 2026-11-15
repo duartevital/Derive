@@ -1,0 +1,25 @@
+{
+  "pair": "music-has-the-right-to-children-1998__stardew-valley-2016",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "stardew-valley-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Warm retro nostalgia with a thread of melancholy fits many cosy pastoral works, and Stardew Valley's chiptune comfort has none of the album's uncanny looped child voices or borrowed broadcast memory.",
+    "evidence_a": "Looped child's voice and faded synthesisers",
+    "evidence_b": "Chiptune melodies and the overgrown inherited farm",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are drifting, plotless, nostalgic and pastoral, but that is generic cosiness and the album's unease and degraded memory have no counterpart in the game.",
+    "spoiler": false
+  }
+}

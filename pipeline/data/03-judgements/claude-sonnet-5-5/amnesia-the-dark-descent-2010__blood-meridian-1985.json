@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__blood-meridian-1985",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "blood-meridian-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and moral unease, but Amnesia's helpless, hiding-in-the-dark guilt story and Blood Meridian's flat, philosophical frontier carnage differ too much in structure and feeling to share a specific idea.",
+    "evidence_a": "Daniel's amnesia potion and the dwindling lantern",
+    "evidence_b": "The judge's philosophy of war",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and cruelty are shared by countless horror and violent works, so the link is only generic tone.",
+    "spoiler": false
+  }
+}

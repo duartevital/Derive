@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__until-dawn-2015",
+  "a": "no-country-for-old-men-2007",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Chigurh's coin toss hands a life to chance and dodges blame, while Until Dawn's timed choices put blame on the chooser, so the responsibility link is loose and the moods and sound design differ.",
+    "evidence_a": "Chigurh's coin toss over victims' lives",
+    "evidence_b": "No-reload timed choices in Until Dawn",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A deliberate coin toss to escape responsibility and a panicked timed choice are different moral situations, so the shared question is forced.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__the-lighthouse-2019",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Mirror of Erised and the locked lamp both involve a coveted object, but one is a gentle test of wanting and the other a feverish curse, so the shared idea is only surface similarity.",
+    "evidence_a": "Mirror showing desire",
+    "evidence_b": "The locked lantern and its blinding lens",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Desire for a forbidden object appears in countless stories, and the tone, handling and outcome differ completely.",
+    "spoiler": false
+  }
+}

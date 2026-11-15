@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__pulp-fiction-1994",
+  "a": "cowboy-bebop-1998",
+  "b": "pulp-fiction-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Cowboy Bebop lets blues and big band drive its pacing as it recombines western and noir. Pulp Fiction runs surf guitar and soul under an underworld built from old genre pictures. Borrowed style becomes native language.",
+    "evidence_a": "Jazz and blues driven pacing with western, noir and pulp pastiche",
+    "evidence_b": "Wall to wall surf guitar and soul with no composed score, retro diners and pawnshops",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pastiche and a needle-drop soundtrack are common to many stylish crime works, and Bebop's sincere melancholy differs from Pulp Fiction's ironic hollowness.",
+    "spoiler": false
+  }
+}

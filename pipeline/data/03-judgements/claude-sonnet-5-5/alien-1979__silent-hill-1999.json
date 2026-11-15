@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__silent-hill-1999",
+  "a": "alien-1979",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared murk, narrow light beams and industrial sound are common to many horror works, and the themes diverge (corporate betrayal versus a parent's search through a girl's inner world).",
+    "evidence_a": "Helmet beams barely cutting through surface haze",
+    "evidence_b": "Narrow flashlight beam in grey fog",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Dark, low-visibility, industrial-sounding horror describes countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

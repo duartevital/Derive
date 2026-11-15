@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__the-unbearable-lightness-of-being-1984",
+  "a": "night-in-the-woods-2017",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared wry melancholy and restless drift fit many literary dramas and indie stories, and the concrete elements (Possum Springs' dead mine, Prague under occupation) share no specific idea beyond that.",
+    "evidence_a": "Mae's aimless wandering in Possum Springs",
+    "evidence_b": "Tomas and Tereza's drifting between cities",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The tone match is generic, and the two works differ in setting, stakes and structure.",
+    "spoiler": false
+  }
+}

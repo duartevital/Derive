@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__mass-effect-2007",
+  "a": "bloodborne-2015",
+  "b": "mass-effect-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve ancient godlike or machine powers behind institutions, but that is shared genre territory, and the handling differs: Bloodborne's fragmentary, withheld lore and bodily horror against Mass Effect's expository, command-driven space opera.",
+    "evidence_a": "Blood-based medicine of the Healing Church",
+    "evidence_b": "The Reapers' cycle of harvest",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Any cosmic-threat story with corrupt institutions would fit the same description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__lady-bird-2017",
+  "a": "fleabag-2016",
+  "b": "lady-bird-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair sharp comic dialogue with sudden hurt and a church scene, but that is common to many dramedies about young women and family, and the performed self works differently in each.",
+    "evidence_a": "Fleabag's asides to the unseen confidant",
+    "evidence_b": "Lady Bird renaming herself and lying about her family's wealth",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Funny-then-wounding tone and strained family bonds fit countless comedies of this kind, so the line would not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

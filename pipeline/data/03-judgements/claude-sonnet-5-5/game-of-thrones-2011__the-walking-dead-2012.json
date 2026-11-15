@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-walking-dead-2012",
+  "a": "game-of-thrones-2011",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea that humans are worse than the monsters fits most grim survival or war stories, and the two works differ in focus: court power struggles against a bond between a man and a child.",
+    "evidence_a": "Worst horrors come from human beings, not the rare magic",
+    "evidence_b": "Survivor groups, like the farm that hides cannibals, outweigh the dead as a threat",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "This pairing rests on generic bleakness and an obvious genre-adjacent comparison, and it would hold for any grim survival story.",
+    "spoiler": false
+  }
+}

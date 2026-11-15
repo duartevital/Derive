@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__heart-of-darkness-1899",
+  "a": "dracula-1897",
+  "b": "heart-of-darkness-1899",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Kurtz is rumoured and argued over for most of Marlow's river journey, then met only briefly. Dracula never tells his own side. He is pieced together from Jonathan Harker's diary and his enemies' letters.",
+    "evidence_a": "Dracula, assembled from Harker's diary, letters, logs and clippings",
+    "evidence_b": "Kurtz, discussed for most of Marlow's journey upriver",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Dracula does speak and appear on the page early, so the withheld-figure structure is much weaker there than for Kurtz, and the pairing is an obvious one for two Victorian imperial texts.",
+    "spoiler": false
+  }
+}

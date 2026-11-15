@@ -1,0 +1,25 @@
+{
+  "pair": "jonathan-strange-and-mr-norrell-2004__the-witcher-3-wild-hunt-2015",
+  "a": "jonathan-strange-and-mr-norrell-2004",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are unhurried, muted northern fantasies with folk-tale darkness, but that is shared genre and texture, and the cores differ: Strange & Norrell is a dry drawing-room satire of rationalist magic, while Witcher 3 is a weary search for an adopted daughter.",
+    "evidence_a": "Footnotes and digressions that defer the title character",
+    "evidence_b": "Geralt's detours from the search for Ciri",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Leisurely pacing and a cold northern palette describe many fantasy works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "dishonored-2012",
+  "qid": "Q323264",
+  "title": "Dishonored",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Dishonored",
+    "revision_id": 1384557955
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Violence as chosen, tracked consequence",
+        "note": "Actions are never labelled good or evil, but a running tally of killing and disruption quietly changes the city's infestation, the allies' loyalty and which ending arrives."
+      },
+      {
+        "label": "Betrayal by the cause you serve",
+        "note": "The resistance that frees the framed bodyguard poisons him and plans to rule through the child heir, so the new regime repeats the old one's grab for power."
+      },
+      {
+        "label": "Disease as political instrument",
+        "note": "The plague was deliberately imported to thin the poor, then slipped out of control, and the regime uses it as a pretext to seize or purge whoever it likes."
+      },
+      {
+        "label": "Energy extracted from living things",
+        "note": "Whale oil fuels both the city's wealth and its weapons, and the same industrial extraction breeds corruption while a bone-carved, otherworldly power sits alongside it."
+      },
+      {
+        "label": "Power granted by an amoral patron",
+        "note": "A god-and-devil figure hands out supernatural gifts and refuses to judge their use, leaving the silent protagonist, who stands in for the person controlling him, to supply his own morality."
+      },
+      {
+        "label": "Guilt and the wish for redemption",
+        "note": "A hired killer who murdered the ruler in front of her child is haunted enough to seek a changed future, though his motive is thinly drawn."
+      }
+    ],
+    "questions": [
+      "If a world reacts to your cruelty without ever condemning it, who is responsible for the kind of person you become?",
+      "Can someone who was framed and betrayed seek justice without becoming the instrument of the same corruption?",
+      "Is a power that comes with no instructions and no judgement a gift or a test?"
+    ],
+    "mood": [
+      {
+        "label": "Unsettled vigilance",
+        "note": "Music drifts in and out like a fog without signalling danger, so threat feels constant and comfort is withheld."
+      },
+      {
+        "label": "Predatory patience",
+        "note": "Hiding, eavesdropping, lingering and choosing the moment to strike create a tense, watchful stillness."
+      },
+      {
+        "label": "Bleak, grimy dread",
+        "note": "Blood-weeping plague victims, rats, walls that disintegrate trespassers and propaganda loudspeakers make the city feel diseased and oppressive."
+      },
+      {
+        "label": "Playful mischief",
+        "note": "Combining powers into unexpected tricks gives a sandbox-like delight against the grim backdrop."
+      }
+    ],
+    "aesthetic": "A grimy, soot-and-damp industrial port city drawn from late nineteenth-century London and Edinburgh, with whale-oil machinery, armored figures on tall mechanical legs and barriers of glowing energy. The look is stylised and painterly, and areas stay well lit rather than hiding detail in darkness. Sound is a thin, violin-heavy ambient drone with reversed-sound textures, set against lengthy overheard chatter and loudspeaker propaganda.",
+    "narrative": "The story moves through self-contained assignments, each a mini-narrative against a target, with a home base to return to between them. It opens with a murder and a frame-up, then a sudden reversal in which the allies turn traitor, and a final push against their leader. The ending splits by accumulated disruption: a golden age with a long, peaceful life, a plague-choked city, or collapse and flight. The ending comes abruptly, and the larger plot is thinner than the individual episodes.",
+    "world": "A plague-ridden, whale-oil-powered island empire capital under an oppressive regime, where industry coexists with a supernatural Void and a dreamlike realm reached by a mysterious patron. Districts are sealed by lethal light walls, and the poor die while the rich shut themselves away.",
+    "symbols": [
+      "rats swarming through plague streets",
+      "a mask hiding the protagonist's face",
+      "whale oil and whale-bone runes",
+      "a mechanically altered heart that whispers secrets",
+      "walls of light that disintegrate",
+      "a poisoned drink shared in celebration"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The Void is described as a supernatural realm; the text only mentions Daud 'enters the Void' without defining it.",
+      "The look is described as painterly and the sound as a thin drone; the text says only 'ambient, violin-heavy' and 'steampunk-inspired' and does not give these details."
+    ]
+  }
+}

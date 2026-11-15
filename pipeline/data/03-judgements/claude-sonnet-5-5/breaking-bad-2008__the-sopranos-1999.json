@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-sopranos-1999",
+  "a": "breaking-bad-2008",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does providing for a family excuse what pays for it? Walter White keeps citing his family as the reason he cooks, while Tony Soprano's household enjoys comforts whose violent source his wife Carmela declines to look at.",
+    "evidence_a": "Walter White citing family as his motive, and the stash of money for the family",
+    "evidence_b": "Carmela Soprano enjoying the household's affluence while denying its violent source",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is the most obvious pairing of two prestige crime dramas, and the two handle the question differently, since Walter's family excuse is his own ego while Carmela's is willful blindness.",
+    "spoiler": false
+  }
+}

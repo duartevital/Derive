@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__vespertine-2001",
+  "a": "discovery-2001",
+  "b": "vespertine-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can sound made by machines carry real warmth? Daft Punk's vocoded, pitch corrected voices sing of longing on Discovery. Björk builds the tenderness of Vespertine from shuffled cards, cracked ice and static loops.",
+    "evidence_a": "Vocoded, pitch corrected voices singing about longing",
+    "evidence_b": "Shuffled cards, cracked ice and static loops as handmade machine sound",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The moods and sounds are opposites, and many electronic albums from 2001 ask whether machines can feel human, so the link is broad.",
+    "spoiler": false
+  }
+}

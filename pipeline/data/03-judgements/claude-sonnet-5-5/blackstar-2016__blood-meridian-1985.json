@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__blood-meridian-1985",
+  "a": "blackstar-2016",
+  "b": "blood-meridian-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is dark menace and an ending that withholds its meaning, but Blackstar's staged farewell and Blood Meridian's flat frontier carnage differ in what they do with that withholding, so the link stays generic.",
+    "evidence_a": "Blackstar's closing piece that withholds a definitive meaning",
+    "evidence_b": "The closed outhouse door in Blood Meridian",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Withheld endings and noir dread appear in countless dark works, and here they serve opposite purposes, personal farewell versus impersonal cosmic violence.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__limbo-2010",
+  "a": "hades-2020",
+  "b": "limbo-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What does dying over and over buy you? Zagreus returns by the river to his palace, stronger and closer to the household. Limbo's boy dies to bear traps and the spider, and each death teaches the next try.",
+    "evidence_a": "Zagreus returning to the palace by the river after each death",
+    "evidence_b": "The boy dying to bear traps and the giant spider",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Death as a learning loop is common to many retry-based games, and the two answer the question in opposite tones, warm versus bleak.",
+    "spoiler": false
+  }
+}

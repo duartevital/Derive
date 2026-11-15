@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__planescape-torment-1999",
+  "a": "dark-city-1998",
+  "b": "planescape-torment-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "If memories are wiped, what remains of you? John Murdoch wakes beside a corpse and still acts like himself. The Nameless One wakes in a mortuary and rebuilds himself from tattoos left by his past selves.",
+    "evidence_a": "John Murdoch, amnesiac who wakes with a corpse and keeps acting like himself",
+    "evidence_b": "The Nameless One, who wakes in a mortuary and reads tattoos left by past selves",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Amnesiac protagonists who wake near death are common, and the two works answer the question differently, so the link may feel like a generic amnesia pairing.",
+    "spoiler": false
+  }
+}

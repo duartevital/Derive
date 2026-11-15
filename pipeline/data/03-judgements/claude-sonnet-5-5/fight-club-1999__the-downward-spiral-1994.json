@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-downward-spiral-1994",
+  "a": "fight-club-1999",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Is wrecking your own life a way to take control of it? Fight Club's narrator seeks feeling in basement fistfights and a smashed home. The Downward Spiral's protagonist deliberately strips away career, faith and relationships.",
+    "evidence_a": "The narrator's basement fistfights and smashed catalogue-furnished life",
+    "evidence_b": "The protagonist who sheds career, religion and relationships by choice",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Fight Club's destruction is outward, collective and aimed at consumerism, while the album's is a solipsistic private descent, so the shared idea may be looser than it sounds.",
+    "spoiler": false
+  }
+}

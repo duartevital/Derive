@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__stand-by-me-1986",
+  "a": "fleabag-2016",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Crude humour that gives way to sudden grief is shared, but it describes most comedy-dramas, and the two works use it for different purposes, so the link fails the swap test.",
+    "evidence_a": "Fleabag's rapid-fire jokes undercut by sorrow",
+    "evidence_b": "The boys' bawdy banter and Gordie's sudden weeping",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any dramedy pairs humour with grief, so this line says nothing particular about these two works.",
+    "spoiler": false
+  }
+}

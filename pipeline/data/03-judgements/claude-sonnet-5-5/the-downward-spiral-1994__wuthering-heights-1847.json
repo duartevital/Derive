@@ -1,0 +1,25 @@
+{
+  "pair": "the-downward-spiral-1994__wuthering-heights-1847",
+  "a": "the-downward-spiral-1994",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is claustrophobic dread and brutal intensity, which fits many bleak works, and the album's solipsistic self-subtraction has no real counterpart in the novel's two-generation revenge story.",
+    "evidence_a": "Claustrophobic dread of the sealed mind",
+    "evidence_b": "Snowed-in rooms and the ghost at the window",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread is generic, and the two works build it from unrelated materials with different concerns.",
+    "spoiler": false
+  }
+}

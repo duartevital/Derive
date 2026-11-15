@@ -1,0 +1,25 @@
+{
+  "pair": "limbo-2010__nier-automata-2017",
+  "a": "limbo-2010",
+  "b": "nier-automata-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are melancholy games in ruined worlds, but Limbo withholds all explanation while NieR: Automata is built on repeated revelations, so the shared idea stays at genre-level tone.",
+    "evidence_a": "The ruined neon hotel sign",
+    "evidence_b": "The orbiting bunker above a dead Earth",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Melancholy in a ruined world fits many bleak games, so the pair shares only a general tone.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "persona-1966__silent-hill-1999",
+  "a": "persona-1966",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The split-identity overlap only works through Silent Hill's late reveal about the child, and the shared dread and disorientation is generic to psychological horror, so the pairing fails the swap test.",
+    "evidence_a": "Overlaid faces of Alma and Elisabet",
+    "evidence_b": "The town's fog and its slip into a rusted alternate reality",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Merging identities in Persona is a psychological intimacy between two women, while Silent Hill's split soul is a supernatural plot device, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

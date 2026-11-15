@@ -1,0 +1,25 @@
+{
+  "pair": "kind-of-blue-1959__mezzanine-1998",
+  "a": "kind-of-blue-1959",
+  "b": "mezzanine-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Contested credit is the only overlap, and it differs in kind (an uncredited pianist versus a cleared sample), while the sound runs opposite, airy and sparse against crowded and claustrophobic.",
+    "evidence_a": "Pianist who may have written parts credited to the leader",
+    "evidence_b": "Renamed song with the sample removed",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Uncredited bandmate authorship and unlicensed sampling are different issues, so the line forces a parallel.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-long-goodbye-1953__the-witcher-3-wild-hunt-2015",
+  "a": "the-long-goodbye-1953",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a weary, dry-humoured professional drifting through a hard world, but that is a broad noir and dark-fantasy trait, and the drives differ (loyalty to a deceiving friend versus a search for an adopted daughter).",
+    "evidence_a": "Marlowe's weary, dry defiance",
+    "evidence_b": "Geralt's weary melancholy and tired humour",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any hard-boiled detective and any grizzled fantasy hero would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

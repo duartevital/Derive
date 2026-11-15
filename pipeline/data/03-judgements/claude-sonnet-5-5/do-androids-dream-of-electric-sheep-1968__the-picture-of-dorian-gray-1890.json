@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__the-picture-of-dorian-gray-1890",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn on moral worth and empathy, but Dick's empathy test and fake animals have no real counterpart in Wilde's portrait and hedonist philosophy, so the link stays at a general level.",
+    "evidence_a": "the empathy test",
+    "evidence_b": "the portrait that ages in secret",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any story about morality and appearance could be paired this way, so the link is generic.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "bioshock-2007",
+  "qid": "Q57270",
+  "title": "BioShock",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/BioShock",
+    "revision_id": 1384556294
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Free will as engineered obedience",
+        "note": "The protagonist's every compliant act turns out to have been triggered by a hypnotic phrase, and the person guiding him is revealed as his controller, so the work recasts earlier obedience as conditioning."
+      },
+      {
+        "label": "Selfish utopia collapsing into war",
+        "note": "A hidden city founded on rejecting altruism and state control decays through wealth disparity, addictive genetic enhancement and revolt into a ruined, barricaded society."
+      },
+      {
+        "label": "The oppressed becoming oppressors",
+        "note": "Founders and rebels alike are people who fled one kind of persecution and rebuilt domination in their new refuge, with a populist liberator who is a con man in disguise."
+      },
+      {
+        "label": "Exploiting children for power",
+        "note": "The valuable substance is harvested from orphaned girls kept brainwashed and guarded by engineered protectors, and the protagonist must decide to rescue or consume them."
+      },
+      {
+        "label": "Manufactured origins and false memories",
+        "note": "The protagonist's life, parentage and age were fabricated: he was grown rapidly from an embryo and implanted with a normal past to be activated later."
+      },
+      {
+        "label": "Choice that shapes only the ending",
+        "note": "A single repeated moral decision about the girls determines whether the closing narration is warm or condemning, while the central story beats stay fixed."
+      }
+    ],
+    "questions": [
+      "If your obedience was trained so gradually that it felt like your own decision, was it ever a choice?",
+      "Can a society built on pure self-interest avoid turning people into resources, and what do you owe the powerless when exploiting them would make you stronger?",
+      "Is a person who frees themselves from oppression more or less likely to become an oppressor?"
+    ],
+    "mood": [
+      {
+        "label": "Creeping dread",
+        "note": "Ruined, flooded corridors, deranged survivors and lumbering armored guardians keep tension high in a place that was once grand."
+      },
+      {
+        "label": "Complicit betrayal",
+        "note": "The revelation that a trusted voice has been steering the protagonist makes the earlier helpfulness feel retroactively sickening."
+      },
+      {
+        "label": "Melancholy grandeur",
+        "note": "The remains of ambitious design and culture sit beside the carnage, so the collapse feels mournful as well as horrifying."
+      },
+      {
+        "label": "Moral unease",
+        "note": "Harming or sparing vulnerable girls carries a direct reward and cost, which makes each encounter uncomfortable."
+      }
+    ],
+    "aesthetic": "A drowned mid-century city of ornate decoration and decaying luxury, lit by flickering signs, dim amber glow and leaking water. Dense, damp and claustrophobic, with the sound of creaking metal, muffled depth and eerie period music against the splicers' murmuring and screams. Bursts of fire, electricity and blood punctuate the stillness.",
+    "narrative": "The work unfolds as a guided descent through connected districts, with a friendly voice supplying objectives while the city's history surfaces in fragments of the past. It withholds the protagonist's origin and the guide's identity until a confrontation midway to late in the story, when control is taken from the protagonist and the logic of the whole journey flips. After a final fight against the transformed guide, it ends in one of two epilogues, set by the earlier rescue-or-harvest choices.",
+    "world": "A secret underwater art-deco city founded in the 1940s as a utopia free of government and religion, now in ruins after a New Year's Eve war in 1958 and the subsequent social collapse. It is inhabited by mutated addicts and mechanical defenders, with a few sane survivors hiding.",
+    "symbols": [
+      "Hypnotic trigger phrase",
+      "Lighthouse and descending bathysphere",
+      "Little girls guarded by armored giants",
+      "Syringes of glowing genetic substance",
+      "Golf club",
+      "Ruined ballroom grandeur underwater"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Art-deco styling of the city, amber lighting and period music are drawn from general knowledge rather than the supplied text.",
+      "Specific sound design (creaking metal, splicer murmuring) is general knowledge.",
+      "The hypnotic phrase's literal use of a golf club as a recurring image is from the text, but the characterization of it as a motif is interpretive."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__phoenix-wright-ace-attorney-2001",
+  "a": "metal-gear-solid-1998",
+  "b": "phoenix-wright-ace-attorney-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared playful tone beside deadly stakes and the duel-like confrontations are common to many Japanese games, and the two works handle deception and guidance in opposite ways.",
+    "evidence_a": "Cardboard box disguise beside deadly stakes",
+    "evidence_b": "Quirky courtroom absurdity around murders",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Absurd humor mixed with serious stakes and boss-like duels is a generic trait of the medium and era, not a specific shared idea.",
+    "spoiler": false
+  }
+}

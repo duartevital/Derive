@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-1999__unknown-pleasures-1979",
+  "a": "silent-hill-1999",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share claustrophobic dread and a cold industrial texture, but that is a general gloomy-industrial overlap, and the concrete elements (fog and a missing child versus a pulsar plot and a bass pulse) do not point to one specific shared idea.",
+    "evidence_a": "Fog-bound town with abrasive industrial noise",
+    "evidence_b": "Pulsar signal plot and pick-driven bass pulse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any bleak industrial-sounding horror work could be paired with any post-punk album on the same grounds of dread and coldness.",
+    "spoiler": false
+  }
+}

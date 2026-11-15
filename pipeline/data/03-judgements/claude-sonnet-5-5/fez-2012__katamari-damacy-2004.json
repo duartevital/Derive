@@ -1,0 +1,25 @@
+{
+  "pair": "fez-2012__katamari-damacy-2004",
+  "a": "fez-2012",
+  "b": "katamari-damacy-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Obstacles depend on viewpoint. In Fez, rotating among four flat views turns impossible gaps into solid roads. In Katamari Damacy, the tiny prince's growth turns streets that once blocked him into material he rolls up.",
+    "evidence_a": "Fez's rotating four-sided view that makes gaps walkable",
+    "evidence_b": "Katamari's growing ball that turns obstacles into collectibles",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mechanisms differ, since Fez changes the angle of view while Katamari changes the size of the player, so the shared idea is loose.",
+    "spoiler": false
+  }
+}

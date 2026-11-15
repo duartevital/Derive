@@ -1,0 +1,83 @@
+{
+  "id": "planescape-torment-1999",
+  "qid": "Q847638",
+  "title": "Planescape: Torment",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Planescape:_Torment",
+    "revision_id": 1384342232
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Identity as accumulated, erased selves",
+        "note": "The protagonist wakes after each death with a different personality and no memory, so who he is must be reconstructed from tattoos, notes and the grudges of people he wronged."
+      },
+      {
+        "label": "Atonement defeated by forgetting",
+        "note": "The original man sought endless life to atone for terrible sins, but the memory loss that came with it ensured he never could, and later selves repeat or compound the damage."
+      },
+      {
+        "label": "Cost of survival borne by others",
+        "note": "Each resurrection kills someone else, and companions are bound to him by oaths, guilt or past harm he no longer remembers."
+      },
+      {
+        "label": "Belief reshaping reality",
+        "note": "Thoughts, convictions and philosophies physically govern the multiverse, with factions organised around worldviews and places that shift plane according to chaos."
+      },
+      {
+        "label": "Mortality as a separate entity",
+        "note": "The death removed from him persists as an independent being that enjoys its freedom and hides the truth, so ending the curse means confronting a part of himself."
+      },
+      {
+        "label": "Moral self-definition through choices",
+        "note": "Alignment drifts with his actions and changes how others respond, so character is shaped by accumulating small decisions rather than assigned at the start."
+      }
+    ],
+    "questions": [
+      "What can change the nature of a person, and is any change real if the one who changed cannot remember it?",
+      "Can a person atone for wrongs they no longer remember committing, and does the forgetting cancel the debt?",
+      "Is it justifiable to buy your own continued existence with other people's deaths?"
+    ],
+    "mood": [
+      {
+        "label": "Melancholic curiosity",
+        "note": "The slow recovery of a forgotten past carries regret, since each answer reveals more harm done by earlier selves."
+      },
+      {
+        "label": "Macabre, wry humour",
+        "note": "A cynical floating skull, talking corpses and grotesque oddities keep the dread leavened with sardonic banter."
+      },
+      {
+        "label": "Unsettling strangeness",
+        "note": "Creatures and places are grotesque and bewildering rather than frightening, so the world feels like a cabinet of talkative curiosities."
+      },
+      {
+        "label": "Intimate, confessional weight",
+        "note": "Long conversations with companions and ghosts press on guilt and self-knowledge more than on danger."
+      }
+    ],
+    "aesthetic": "Painted, richly detailed backdrops viewed from a fixed angled distance, crowded with oddities, in dark, bruised and sickly colours. Dense, text-heavy and talkative in texture, with fine-grained voice and music that sets a gloomy, ornate mood. Slums, mortuaries, burning fortresses and infernal plains give a cluttered, decaying, baroque feel at modest resolution.",
+    "narrative": "A slow, wandering structure that starts with amnesia in a morgue and follows tattooed clues from one informant to the next, with side stories and companions' histories branching off. Fights are optional or secondary, and revelations come through long exchanges. It withholds the protagonist's origin until a confrontation with his past selves, then resolves in a final choice among fighting, merging or self-destruction, ending with him in an endless war.",
+    "world": "A multiverse of linked planes of existence, centred on a vast city on an endlessly tall spire. Portals connect the city to infernal and chaotic realms, and factions based on worldview govern its districts under a silent, feared overseer.",
+    "symbols": [
+      "tattoos left as messages by past selves",
+      "floating talking skull",
+      "mortuary where he wakes",
+      "the unanswered question about what changes a man",
+      "fortress holding regrets",
+      "maze prison",
+      "merging with former selves"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Overseer of the city is silent (the text says only that she oversees it).",
+      "The ending, a war that is eternal, is mildly paraphrased; 'endless' is inferred from 'fight forever'.",
+      "Voice and music being 'gloomy, ornate' and the colours being 'bruised and sickly' go beyond the text, which says only that the art, colour and sound were praised and the setting is dark.",
+      "Burning fortresses: fire imagery comes only from the pyromaniac companion and is otherwise inferred."
+    ]
+  }
+}

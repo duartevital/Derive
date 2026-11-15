@@ -1,0 +1,25 @@
+{
+  "pair": "ori-and-the-blind-forest-2015__the-road-2006",
+  "a": "ori-and-the-blind-forest-2015",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Protective parental love that harms others appears in both, but in Ori it rests on a mid-game reveal and a mythic frame, while The Road's father only compromises his own goodness, so the shared idea is loose.",
+    "evidence_a": "Kuro taking the core to protect her unborn child",
+    "evidence_b": "The father robbing and killing to keep the boy alive",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories about parents and children share this, and the two works treat it differently, as consoling myth versus bleak realism.",
+    "spoiler": false
+  }
+}

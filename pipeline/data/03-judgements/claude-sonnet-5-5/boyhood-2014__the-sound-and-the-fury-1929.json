@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-sound-and-the-fury-1929",
+  "a": "boyhood-2014",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.867,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both concern time and failing parents, but Boyhood renders time as gentle accumulation while Faulkner's novel makes it a burden of broken clocks and a clinging past, so the shared idea is only broad subject matter.",
+    "evidence_a": "Year-by-year episodes with no title cards",
+    "evidence_b": "Broken watch and clocks that disagree",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Time and family dysfunction are shared subjects only, and the treatments (tender and open versus bleak and fragmentary) are opposite.",
+    "spoiler": false
+  }
+}

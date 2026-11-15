@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__the-haunting-of-hill-house-1959",
+  "a": "black-mirror-2011",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread is the only real overlap, and it is generic to horror. Black Mirror's dread comes from visible traps and twists, while Hill House's comes from unseen, unexplained terrors.",
+    "evidence_a": "Black Mirror's step-by-step slide into a trap",
+    "evidence_b": "Hill House's unseen hand held in the dark",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both dramatise how a person's own flaws or wants bring about their doom, but this is too loose to hold without becoming generic.",
+    "spoiler": false
+  }
+}

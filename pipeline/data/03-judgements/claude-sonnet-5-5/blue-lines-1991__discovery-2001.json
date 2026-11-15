@@ -1,0 +1,25 @@
+{
+  "pair": "blue-lines-1991__discovery-2001",
+  "a": "blue-lines-1991",
+  "b": "discovery-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both build electronic albums from borrowed samples and yearning vocals, but Blue Lines is slow, nocturnal and cool while Discovery is bright, giddy and nostalgic, so the overlap is only a shared sampling method.",
+    "evidence_a": "Blue Lines' sampled, genre-blended tracks",
+    "evidence_b": "Discovery's looped diva samples and vocoded voices",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Sampling and a loose track sequence are common to many electronic albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

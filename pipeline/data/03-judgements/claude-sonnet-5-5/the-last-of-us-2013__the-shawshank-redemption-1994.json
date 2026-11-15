@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-of-us-2013__the-shawshank-redemption-1994",
+  "a": "the-last-of-us-2013",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a brutal-then-tender tone and a restrained score, which fits many grim dramas, and the themes and structures differ (a loving lie and surrogate parenthood versus patient hope and a prison escape).",
+    "evidence_a": "Tender wariness between Joel and Ellie",
+    "evidence_b": "Brutal then tender prison life",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared brutal-yet-tender mood and sparse score describe countless serious dramas, so the line would tell a reader nothing specific.",
+    "spoiler": false
+  }
+}

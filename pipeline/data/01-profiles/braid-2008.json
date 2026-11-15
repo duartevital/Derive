@@ -1,0 +1,81 @@
+{
+  "id": "braid-2008",
+  "qid": "Q897376",
+  "title": "Braid",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Braid_(video_game)",
+    "revision_id": 1384556489
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Regret and undoing a mistake",
+        "note": "The protagonist pursues someone he wronged hoping to reconcile or erase an earlier error, and the final reversal shows the pursuit is the harm."
+      },
+      {
+        "label": "Pursuer revealed as threat",
+        "note": "A rescue quest is recast at the end when the one seeking the princess is shown to be the monster she flees."
+      },
+      {
+        "label": "Time as a puzzle medium",
+        "note": "Each of six sections gives a different rule for time (free rewind, immune objects, position-linked flow, a replaying shadow, a slowing ring, full reversal), so the same events are reinterpreted under each rule."
+      },
+      {
+        "label": "Forgiveness versus irreversibility",
+        "note": "Unlimited rewinding removes the penalty of failure in play, while the story suggests real wrongs cannot be taken back."
+      },
+      {
+        "label": "Desire distorting perception",
+        "note": "Longing and frustration colour how the quest is narrated, so the account in the text passages cannot be taken at face value."
+      },
+      {
+        "label": "Reworking a genre's conventions",
+        "note": "The running-and-stomping platform tradition is kept but altered so that failure, restarting and rescue are all questioned."
+      }
+    ],
+    "questions": [
+      "Can a wrong be undone by going back, or does going back only repeat it?",
+      "How far can a story told by the person who caused the harm be trusted?",
+      "Is the thing you chase worth having if your pursuit frightens it?"
+    ],
+    "mood": [
+      {
+        "label": "Contemplative melancholy",
+        "note": "Long, organic acoustic music and a regretful narrating voice give a wistful, reflective tone."
+      },
+      {
+        "label": "Cerebral absorption",
+        "note": "Hard puzzles demand sustained thought, while unlimited rewind keeps frustration low."
+      },
+      {
+        "label": "Dawning unease",
+        "note": "The last section reframes earlier sweetness into something uncomfortable, a retroactive chill."
+      },
+      {
+        "label": "Obscure intimacy",
+        "note": "Fragmentary passages and an unclear relationship leave the person experiencing it assembling meaning alone."
+      }
+    ],
+    "aesthetic": "Hand-painted, impressionist backdrops sit behind crisp, traditional side-view construction. Green glows and violet tints mark objects that obey different time rules. The sound is unhurried acoustic strings, harp and woodwind, in pieces long enough not to loop obviously and strange when played backward.",
+    "narrative": "A home leads into six sections, each opened by a short text passage that hints at the quest and the section's time rule, while collected fragments assemble into pictures that carry the story. The relationship between the two figures stays vague until the last section, where time runs backward and the same events replay in reverse to reveal who the pursuer really is. Further texts after completion expand the account without fully resolving it.",
+    "world": "A fairy-tale world of monsters, a princess and a knight, entered through the rooms of a house under a night sky whose stars match hidden collectibles. Each region runs under its own law of time.",
+    "symbols": [
+      "Rewinding time",
+      "Jigsaw pieces forming pictures",
+      "Princess and monster",
+      "Green glow and violet shadow",
+      "Constellation outside the house",
+      "A ring that warps time"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The painterly colour feel is inferred from the description of hand-painted impressionist art.",
+      "Reading the narrating voice as unreliable is an interpretation beyond the plot text.",
+      "Instrument timbres (strings, harp, woodwind) are partly inferred from the artists named."
+    ]
+  }
+}

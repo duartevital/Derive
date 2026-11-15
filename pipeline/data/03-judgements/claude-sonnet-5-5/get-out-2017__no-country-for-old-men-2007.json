@@ -1,0 +1,25 @@
+{
+  "pair": "get-out-2017__no-country-for-old-men-2007",
+  "a": "get-out-2017",
+  "b": "no-country-for-old-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both let silence and small sounds carry menace (the spoon on the teacup, the rustling wrapper), but that is a common thriller technique, and the themes and structures differ.",
+    "evidence_a": "Spoon scraping a teacup",
+    "evidence_b": "Rustling wrapper and squeaking sign",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Sparse sound design with quiet menace is shared by many thrillers, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

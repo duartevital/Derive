@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__soma-2015",
+  "a": "resident-evil-1996",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is claustrophobic isolation in a closed hostile building, which is shared survival-horror genre, and the works differ in core ways (Resident Evil rations ammunition to fight, SOMA offers only evasion).",
+    "evidence_a": "The mansion with its underground laboratory",
+    "evidence_b": "Flooded undersea stations",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Isolation and slow dread in a decaying facility with bioengineered monsters is just survival-horror genre, and the swap test fails.",
+    "spoiler": false
+  }
+}

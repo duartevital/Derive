@@ -1,0 +1,25 @@
+{
+  "pair": "something-wicked-this-way-comes-1962__twin-peaks-1990",
+  "a": "something-wicked-this-way-comes-1962",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea is a small town hiding darkness under ordinary life, which is a genre category, and the evil works differently in each (a carnival feeding on wishes versus an entity possessing people).",
+    "evidence_a": "The carnival arriving by night train in a Midwestern town",
+    "evidence_b": "Twin Peaks and its red-curtained room",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair of small-town supernatural horror stories would fit this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

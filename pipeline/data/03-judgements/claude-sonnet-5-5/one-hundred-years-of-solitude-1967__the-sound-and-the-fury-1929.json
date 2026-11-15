@@ -1,0 +1,25 @@
+{
+  "pair": "one-hundred-years-of-solitude-1967__the-sound-and-the-fury-1929",
+  "a": "one-hundred-years-of-solitude-1967",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a family leave its past behind? The Buendías of Macondo repeat the same names and fates, so seven generations feel like a spiral. Benjy Compson cannot tell past from present, so the Compsons' story circles too.",
+    "evidence_a": "The Buendías' recurring names and fates in Macondo",
+    "evidence_b": "Benjy, who cannot tell past from present, and the clocks that disagree",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many family-decline novels treat the past as inescapable, and Faulkner's influence on García Márquez makes this a fairly obvious pairing.",
+    "spoiler": false
+  }
+}

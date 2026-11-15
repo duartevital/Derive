@@ -1,0 +1,25 @@
+{
+  "pair": "fez-2012__the-witcher-3-wild-hunt-2015",
+  "a": "fez-2012",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are unhurried open-world games with a melancholy tone, but that is shared genre and pacing, and their concrete elements (Fez's cipher puzzles, Geralt's moral contracts) do not meet.",
+    "evidence_a": "Fez's wordless, pressure-free exploration",
+    "evidence_b": "Geralt's wandering across sprawling regions",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unhurried wandering and melancholy describe many exploration games and do not tie these two together specifically.",
+    "spoiler": false
+  }
+}

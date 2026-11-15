@@ -1,0 +1,25 @@
+{
+  "pair": "the-road-2006__the-walking-dead-2012",
+  "a": "the-road-2006",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does protecting a child mean teaching them to kill or die? The father in The Road shows his son how to use the revolver's last rounds. Lee, a convicted man, hardens the orphaned Clementine to survive.",
+    "evidence_a": "The father teaching the boy to use the revolver with two rounds",
+    "evidence_b": "Lee, a convicted man, preparing the orphaned girl Clementine to defend herself",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are post-apocalyptic stories of a man guarding a child, so the pairing is obvious, and the revolver lesson is far darker than Lee teaching Clementine self-defense.",
+    "spoiler": false
+  }
+}

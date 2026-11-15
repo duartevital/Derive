@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__limbo-2010",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "limbo-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread and withheld meaning are shared, but they are generic to horror, and the concrete elements (Antarctic ruins and a report-like warning versus a wordless boy in a trap-filled forest) share no specific mechanism.",
+    "evidence_a": "The silenced camp and the unseen final horror",
+    "evidence_b": "The giant spider and hidden traps in the forest",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dread and indifferent hostile worlds describe most horror, so the line would pass the swap test with any other horror work.",
+    "spoiler": false
+  }
+}

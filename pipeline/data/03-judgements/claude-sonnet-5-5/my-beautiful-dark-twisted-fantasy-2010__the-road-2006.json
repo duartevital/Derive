@@ -1,0 +1,25 @@
+{
+  "pair": "my-beautiful-dark-twisted-fantasy-2010__the-road-2006",
+  "a": "my-beautiful-dark-twisted-fantasy-2010",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.744,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Fatigue under glitter in the album and exhausted tenderness in the novel are different feelings, and no concrete shared idea survives the swap test.",
+    "evidence_a": "Fatigued despair under the glitter",
+    "evidence_b": "Exhausted tenderness between father and son",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Opposite aesthetics (maximalist gilded excess versus spare grey ash) and unrelated themes make any bridge forced.",
+    "spoiler": false
+  }
+}

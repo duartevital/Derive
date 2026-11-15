@@ -1,0 +1,25 @@
+{
+  "pair": "the-bloody-chamber-1979__wuthering-heights-1847",
+  "a": "the-bloody-chamber-1979",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does refinement cost a self its wild nature? Cathy must choose between the rough Heights and the genteel Thrushcross Grange. The Bloody Chamber's heroines meet wolves and tigers that refuse to be tamed into gentlemen.",
+    "evidence_a": "Wolves and tigers that are not tamed into men",
+    "evidence_b": "Cathy's choice between Wuthering Heights and Thrushcross Grange",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Wuthering Heights keeps the question open as loss, while Carter answers it with acceptance, and Cathy's wildness is a human temperament, not a literal beast.",
+    "spoiler": false
+  }
+}

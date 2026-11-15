@@ -1,0 +1,25 @@
+{
+  "pair": "howls-moving-castle-2004__in-the-court-of-the-crimson-king-1969",
+  "a": "howls-moving-castle-2004",
+  "b": "in-the-court-of-the-crimson-king-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat war as menace, but Howl's Moving Castle answers it with domestic kindness and a joyful household while the album offers only futility and doom, so the shared subject is a category and not a shared idea.",
+    "evidence_a": "Howl, a pacifist wizard who turns monstrous in the war",
+    "evidence_b": "the court and its crimson ruler",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "War as devastation and fragile tenderness beside menace appear in many works, and the two handle them with opposite attitudes.",
+    "spoiler": false
+  }
+}

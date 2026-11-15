@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__madvillainy-2004",
+  "a": "atlanta-2016",
+  "b": "madvillainy-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Silliness and dread arrive in the same unbothered tone. Paper Boi's strange errands in Atlanta play deadpan until the joke sours. Madvillain, the masked cartoon supervillain, slurs comic-book bravado over dusty, grim samples.",
+    "evidence_a": "Paper Boi's deadpan surreal errands that turn sour",
+    "evidence_b": "Madvillain's slurred cartoon bravado over dusty samples",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan humour with a dark edge is common to many surreal comedies and hip hop records, and the shared hip hop setting does much of the work.",
+    "spoiler": false
+  }
+}

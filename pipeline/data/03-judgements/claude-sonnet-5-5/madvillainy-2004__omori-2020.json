@@ -1,0 +1,25 @@
+{
+  "pair": "madvillainy-2004__omori-2020",
+  "a": "madvillainy-2004",
+  "b": "omori-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Cartoon play over a dark undertow and masked personas appear in both, but they work differently (opaque collage versus a guilt-driven dream), and the link is too loose to survive the swap test.",
+    "evidence_a": "Cartoon supervillain in a metal mask",
+    "evidence_b": "Pastel dreamscape with sudden gruesome intrusions",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Whimsy mixed with menace is common to many works, and the mask in one is a stylistic persona while in the other it hides guilt.",
+    "spoiler": false
+  }
+}

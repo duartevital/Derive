@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__the-castle-1926",
+  "a": "double-indemnity-1944",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.704,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve paperwork and bureaucracy, but Double Indemnity's claims system is a legible tool that a clever man games, while The Castle's administration is unknowable and never reached, so the handling is opposite.",
+    "evidence_a": "The double indemnity clause and claims files",
+    "evidence_b": "The Castle's misdirected and destroyed paperwork",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap is only the shared subject of bureaucracy, and the moods, structures and attitudes toward the system differ completely.",
+    "spoiler": false
+  }
+}

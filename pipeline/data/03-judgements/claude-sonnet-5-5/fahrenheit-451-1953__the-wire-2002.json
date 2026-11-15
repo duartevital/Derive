@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__the-wire-2002",
+  "a": "fahrenheit-451-1953",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Fahrenheit 451 locates blame in a public that chose comfort, while The Wire locates it in institutions that trap individuals, so the shared question about responsibility is only loosely parallel and fits many dystopian and institutional dramas.",
+    "evidence_a": "Montag, a fireman who burns books for a society that stopped reading",
+    "evidence_b": "Institutions that scapegoat the individuals inside them",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two answer the blame question in opposite ways and differ in tone, form and setting, so no concrete shared idea holds up.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__children-of-men-2006",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "children-of-men-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is unrelieved dread, which fits many bleak works, while the Antarctic cosmic-horror expedition and the near-future refugee thriller differ in theme, form and aesthetic.",
+    "evidence_a": "Creeping dread at the silenced camp",
+    "evidence_b": "Grinding dread of bombings and rationing",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread is shared by countless bleak stories, so naming it says nothing specific about these two.",
+    "spoiler": false
+  }
+}

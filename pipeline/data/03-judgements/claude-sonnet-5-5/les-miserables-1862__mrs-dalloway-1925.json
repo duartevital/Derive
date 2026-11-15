@@ -1,0 +1,25 @@
+{
+  "pair": "les-miserables-1862__mrs-dalloway-1925",
+  "a": "les-miserables-1862",
+  "b": "mrs-dalloway-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Valjean's hunted past and Clarissa's intruding memories, or the two suicides, only loosely resemble each other, and the forms differ (an essayistic epic against a one-day stream of consciousness), so no specific shared idea survives the swap test.",
+    "evidence_a": "Valjean's concealed past",
+    "evidence_b": "Clarissa Dalloway's memories of the past",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both involve a past that will not stay buried and a suicide linked to institutional failure, but that is generic and relies on late events.",
+    "spoiler": false
+  }
+}

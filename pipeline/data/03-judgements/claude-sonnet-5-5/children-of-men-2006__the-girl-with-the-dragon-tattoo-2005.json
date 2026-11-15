@@ -1,0 +1,25 @@
+{
+  "pair": "children-of-men-2006__the-girl-with-the-dragon-tattoo-2005",
+  "a": "children-of-men-2006",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is dread and a bleak, institutionally rotten society, which is shared genre territory, and the two works differ in theme, structure and texture (road chase versus slow archival sleuthing).",
+    "evidence_a": "Grinding dread of Britain's police state",
+    "evidence_b": "Creeping dread of the closed island estate",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dread and documentary texture are shared by many grim thrillers, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

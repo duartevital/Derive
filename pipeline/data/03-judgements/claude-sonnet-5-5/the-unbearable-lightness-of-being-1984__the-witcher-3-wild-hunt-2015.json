@@ -1,0 +1,25 @@
+{
+  "pair": "the-unbearable-lightness-of-being-1984__the-witcher-3-wild-hunt-2015",
+  "a": "the-unbearable-lightness-of-being-1984",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a dry, weary melancholy under political upheaval, but that is a broad shared tone, and no concrete element on each side ties them together beyond it.",
+    "evidence_a": "Tomas, the surgeon, in occupied Prague",
+    "evidence_b": "Geralt on the gallows-lined roads",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wry melancholy and politics intruding on private life describe many works, so swapping in another would leave the claim true.",
+    "spoiler": false
+  }
+}

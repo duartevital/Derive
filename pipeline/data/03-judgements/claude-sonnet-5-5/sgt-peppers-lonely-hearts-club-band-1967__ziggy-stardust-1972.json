@@ -1,0 +1,25 @@
+{
+  "pair": "sgt-peppers-lonely-hearts-club-band-1967__ziggy-stardust-1972",
+  "a": "sgt-peppers-lonely-hearts-club-band-1967",
+  "b": "ziggy-stardust-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a made-up persona free an artist to be more honest? Sgt. Pepper's invented band lets a famous act hide behind a costume. Ziggy Stardust is openly stitched from borrowed parts and glitter.",
+    "evidence_a": "The fictional Sgt. Pepper's band the act hides behind",
+    "evidence_b": "Ziggy Stardust, a costume stitched from other performers",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing, and the two works treat the persona differently, since one uses it to escape an image and the other builds a doomed myth around it.",
+    "spoiler": false
+  }
+}

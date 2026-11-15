@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__the-stanley-parable-2013",
+  "a": "atlanta-2016",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend deadpan humour with creeping unease in flat, plain settings, but that describes many surreal comedies, and the cores differ: racial surrealism and fame versus free will and authored choice.",
+    "evidence_a": "Absurd events delivered flatly in sun-flat parking lots",
+    "evidence_b": "The Narrator's dry commentary in the empty beige office",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared deadpan unease is a generic tonal label that fits many surreal comedies, and the two works' themes and structures do not connect.",
+    "spoiler": false
+  }
+}

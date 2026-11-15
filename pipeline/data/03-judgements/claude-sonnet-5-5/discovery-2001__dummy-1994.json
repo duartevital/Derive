@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__dummy-1994",
+  "a": "discovery-2001",
+  "b": "dummy-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Daft Punk blur real and invented history by playing some of their own old-sounding samples themselves. Portishead press original material to vinyl, scuff it and run it through a broken amplifier. Each manufactures a past to feel through.",
+    "evidence_a": "Invented samples the creators played themselves, mixed with real old-record samples",
+    "evidence_b": "Original material pressed to disc, scuffed and sent through a broken amplifier",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The moods are opposite, giddy joy versus cold dread, and many sample-based albums fake or borrow old sounds, so the link is narrower than it sounds.",
+    "spoiler": false
+  }
+}

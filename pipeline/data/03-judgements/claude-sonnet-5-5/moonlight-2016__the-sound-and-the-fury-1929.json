@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__the-sound-and-the-fury-1929",
+  "a": "moonlight-2016",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold connecting events and make the audience infer, but Moonlight does it in a linear three-part sequence and Faulkner through out-of-order minds, so the shared idea is too generic.",
+    "evidence_a": "Triptych of Little, Chiron, Black",
+    "evidence_b": "Four sections told by Benjy, Quentin, Jason and an outside observer",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gaps that the audience must fill describe many elliptical works, and the two structures differ in kind.",
+    "spoiler": false
+  }
+}

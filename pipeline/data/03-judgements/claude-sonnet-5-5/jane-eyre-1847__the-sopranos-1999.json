@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-sopranos-1999",
+  "a": "jane-eyre-1847",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Jane's conscience-driven refusal and her hidden-wife secret have no real counterpart in Tony Soprano's unredeemed, comfort-funded suburban crime life, so the overlap is only loose talk of family and hypocrisy.",
+    "evidence_a": "Jane refusing Rochester despite loving him",
+    "evidence_b": "Tony Soprano's therapy sessions that never change him",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Hypocrisy behind respectable households is shared by countless works, and the tones, structures and endings differ completely.",
+    "spoiler": false
+  }
+}

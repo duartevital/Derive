@@ -1,0 +1,25 @@
+{
+  "pair": "abbey-road-1969__rumours-1977",
+  "a": "abbey-road-1969",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Polished studio sheen covers a band that can barely stand each other. Abbey Road's four collaborators, working under a strict producer, stitch scraps into a smooth medley. Rumours' two ex-couples harmonise through their own breakups.",
+    "evidence_a": "Abbey Road's side-long medley of stitched fragments made by a fracturing band",
+    "evidence_b": "Rumours' ex-couples harmonising on songs about each other's breakups",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many albums by fracturing bands pair glossy production with internal strife, and Abbey Road's friction is quieter and not sung about, unlike Rumours.",
+    "spoiler": false
+  }
+}

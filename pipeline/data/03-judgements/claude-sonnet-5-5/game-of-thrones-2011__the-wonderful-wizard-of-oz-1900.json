@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-wonderful-wizard-of-oz-1900",
+  "a": "game-of-thrones-2011",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve thrones and rulers, but Game of Thrones treats power as selfish appetite and war while Oz exposes authority as stagecraft, so the shared idea is only the generic subject of rule.",
+    "evidence_a": "The Iron Throne",
+    "evidence_b": "Screen hiding the ruler",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The works contrast in tone, structure and view of power, so any link would be forced.",
+    "spoiler": false
+  }
+}

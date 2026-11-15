@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__the-haunting-of-hill-house-1959",
+  "a": "dark-2017",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and inevitability in an enclosed place, but that is shared genre mood, and the sources of the doom (time loops versus an ambiguous haunting) differ too much for a specific link.",
+    "evidence_a": "Winden, the town as trap",
+    "evidence_b": "Hill House, regarded as a living thing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many horror and mystery works pair a closed location with fatalistic dread, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

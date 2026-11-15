@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__freaks-and-geeks-1999",
+  "a": "fleabag-2016",
+  "b": "freaks-and-geeks-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Comedy that curdles into sadness and awkward family dinners are shared, but that fits many tragicomedies, and the works differ in what they are about (Fleabag's concealed guilt versus teenage fitting-in).",
+    "evidence_a": "Fleabag's jokes undercut by sudden sorrow",
+    "evidence_b": "Freaks and Geeks' affectionate cringe over family dinner confrontations",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any tragicomedy with family scenes would satisfy this, so the line fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "limbo-2010__oxenfree-2016",
+  "a": "limbo-2010",
+  "b": "oxenfree-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A sibling at the emotional center and a looping structure are shared, but Limbo's wordless search and trap-filled dread differ from Oxenfree's talkative ghost story, and the loop link relies on late reveals.",
+    "evidence_a": "The nameless boy searching for his sister",
+    "evidence_b": "Alex and her dead brother Michael",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Sibling grief and circular endings appear in many works, and the two handle them in opposite ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__the-wonderful-wizard-of-oz-1900",
+  "a": "half-life-2-2004",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send a displaced newcomer along a road toward a ruler's city, but that is a generic quest shape, and the tone, the nature of the ruler and the theme of power differ completely.",
+    "evidence_a": "Gordon Freeman's journey toward Breen's tower",
+    "evidence_b": "Dorothy's road to the Wizard in the Emerald City",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Breen as a human puppet ruler and the Wizard as a humbug ruler are both frauds in power, but Breen's power is real and backed by an empire, so the parallel breaks down.",
+    "spoiler": false
+  }
+}

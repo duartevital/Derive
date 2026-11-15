@@ -1,0 +1,25 @@
+{
+  "pair": "mad-men-2007__the-college-dropout-2004",
+  "a": "mad-men-2007",
+  "b": "the-college-dropout-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is ambition and materialism questioned from inside, but Mad Men's invented self and The College Dropout's refusal of the school path are different ideas, and the shared warm nostalgic glow is too generic.",
+    "evidence_a": "Don Draper's stolen name and the product pitch",
+    "evidence_b": "Sped-up soul samples and the graduation skit",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Calling both critiques of consumerism that indulge in it is a loose analogy, since one is a hidden-identity drama and the other a boastful declaration of self.",
+    "spoiler": false
+  }
+}

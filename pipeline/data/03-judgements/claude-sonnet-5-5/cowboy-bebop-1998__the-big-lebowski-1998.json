@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__the-big-lebowski-1998",
+  "a": "cowboy-bebop-1998",
+  "b": "the-big-lebowski-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a listless drifter with comic episodes edged by sadness, but Bebop's fatalistic, haunted past and Lebowski's deflated, forgiving farce differ in what drives that tone, so the link stays at genre and mood category.",
+    "evidence_a": "Spike's cool melancholy and slapstick episodes",
+    "evidence_b": "The Dude's woozy detachment and farce edged with sadness",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many episodic crime comedies with a laid-back lead and a misfit circle would fit the same description.",
+    "spoiler": false
+  }
+}

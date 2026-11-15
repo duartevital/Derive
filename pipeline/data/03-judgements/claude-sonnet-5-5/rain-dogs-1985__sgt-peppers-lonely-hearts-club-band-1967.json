@@ -1,0 +1,25 @@
+{
+  "pair": "rain-dogs-1985__sgt-peppers-lonely-hearts-club-band-1967",
+  "a": "rain-dogs-1985",
+  "b": "sgt-peppers-lonely-hearts-club-band-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Carnivalesque brass and loose vignettes are shared, but Rain Dogs is grimy, street-level and handmade while Sgt. Pepper is a polished studio-built concept show, so the overlap stays at generic circus flavour.",
+    "evidence_a": "Funeral brass and carnivalesque shabbiness of Rain Dogs",
+    "evidence_b": "Fairground and brass-band show of Sgt. Pepper",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many albums use circus or brass colouring and loose vignettes, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

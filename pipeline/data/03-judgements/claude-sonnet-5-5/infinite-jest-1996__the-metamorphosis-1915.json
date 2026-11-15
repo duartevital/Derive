@@ -1,0 +1,25 @@
+{
+  "pair": "infinite-jest-1996__the-metamorphosis-1915",
+  "a": "infinite-jest-1996",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan comedy with isolation, but that is common to much dark comedy, and the dense maximalist style of one and the spare, exact style of the other share no specific idea.",
+    "evidence_a": "Comic melancholy of the recovery house and tennis academy",
+    "evidence_b": "Gregor worrying about his train while turned into a bug",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Deadpan humor over sadness is generic and fits countless works, so the pairing passes no swap test.",
+    "spoiler": false
+  }
+}

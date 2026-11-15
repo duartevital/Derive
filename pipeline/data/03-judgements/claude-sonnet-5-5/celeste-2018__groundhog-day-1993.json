@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__groundhog-day-1993",
+  "a": "celeste-2018",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn repetition into growth, but Celeste's retry loop is a game mechanic and its resolution is coexisting with a hostile double, while Groundhog Day's is curing narcissism, so the overlap is generic.",
+    "evidence_a": "Madeline's repeated retries and her dark double Badeline",
+    "evidence_b": "Phil Connors' repeating Groundhog Day",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any time-loop story or hard game would fit the same line, and the inner problems differ in kind.",
+    "spoiler": false
+  }
+}

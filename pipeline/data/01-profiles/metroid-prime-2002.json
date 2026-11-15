@@ -1,0 +1,81 @@
+{
+  "id": "metroid-prime-2002",
+  "qid": "Q1765733",
+  "title": "Metroid Prime",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Metroid_Prime",
+    "revision_id": 1383239812
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Exploration over combat",
+        "note": "Progress comes from scanning, mapping and revisiting places with new abilities rather than from killing, so the protagonist is mainly an investigator of a dead civilization."
+      },
+      {
+        "label": "Contamination from a fallen impact",
+        "note": "A mutagenic substance from a meteor killed an earlier culture and now drives a militarized faction's experiments, so every region shows a different stage of corruption."
+      },
+      {
+        "label": "Power lost and re-earned",
+        "note": "The protagonist begins with her full toolkit, loses it in an explosion, and must regain each ability in a fixed order that gates access to the world."
+      },
+      {
+        "label": "Reading history from ruins",
+        "note": "Backstory is not told directly but extracted by scanning objects, so the fate of the vanished builders is pieced together by the person exploring."
+      },
+      {
+        "label": "Exploitation of a dangerous resource",
+        "note": "The antagonists breed and weaponize the substance for gain, and their own creations slaughter them before the protagonist arrives."
+      },
+      {
+        "label": "Enemy that mirrors the hero",
+        "note": "The final creature absorbs the protagonist's own corrupted-resistant suit and, in the hidden ending, rebuilds itself in her shape."
+      }
+    ],
+    "questions": [
+      "What happens to those who try to harness a force that already destroyed a wiser people?",
+      "Is a solitary investigator a witness to ruin, or just another intruder in it?",
+      "Can you defeat something that has been made from the same power you use against it?"
+    ],
+    "mood": [
+      {
+        "label": "Solitary unease",
+        "note": "The protagonist is alone in abandoned, hostile spaces, with only a sealed helmet view and ambient sound for company."
+      },
+      {
+        "label": "Patient curiosity",
+        "note": "Locked doors, scannable clues and unreachable ledges create a steady pull to return once the right tool is found."
+      },
+      {
+        "label": "Tense claustrophobia",
+        "note": "Narrow passages, a first-person helmet view and hazard meters keep pressure close to the body."
+      },
+      {
+        "label": "Elegiac discovery",
+        "note": "Ruins of a dead people carry quiet sadness beneath the hostility."
+      }
+    ],
+    "aesthetic": "A visor-framed view with overlaid readouts, radar and glowing scan colours, moving through contrasting biomes: volcanic orange tunnels, cold blue mountains, overgrown ancient stone, and glowing toxic mines. The look blends organic alien ruins with industrial machinery, with a moody ambient soundscape and sparse, mechanical or echoing effects. Tempo alternates between slow, quiet traversal and short, intense boss encounters.",
+    "narrative": "It opens on a doomed ship with a boss fight and an explosion that strips the protagonist's abilities, then settles into a long, non-linear but gated loop across connected regions. Backstory is withheld and optional, surfacing only as scanned fragments, while the goal of collecting twelve scattered keys structures the middle. It ends with a final fight in a crater and an escape, plus a hidden coda for completionists in which the enemy reforms in the protagonist's likeness.",
+    "world": "A single alien planet of linked biomes, including ruins of a vanished bird-like civilization, geothermal caverns, frozen cliffs and mines, scarred by a meteor crater and occupied by a militarized pirate faction running biological experiments.",
+    "symbols": [
+      "Visor overlays and swappable sight modes",
+      "Rolling sphere in narrow tunnels",
+      "Glowing mutagenic mineral",
+      "Twelve scattered keys",
+      "Sealed containment seal around a crater",
+      "Suit stripped of upgrades"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Described colour palettes of biomes (orange volcanic, blue cold, glowing toxic mines) and ambient sound texture are inferred from general knowledge and region descriptions.",
+      "The Chozo being bird-like is from general knowledge.",
+      "The suit being 'corruption-resistant' is inferred from the Phazon Suit's name."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__taxi-driver-1976",
+  "a": "dark-2017",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread, but Winden's time-loop fatalism and Travis Bickle's isolated, self-justifying rage are different things, and the only overlap, a hint of cycles, rests on endings.",
+    "evidence_a": "Winden's enclosed town and missing child",
+    "evidence_b": "Travis Bickle's night-shift cab and diary",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread is true of countless thrillers, and the cyclical ending link is a late reveal and applies differently in each work.",
+    "spoiler": false
+  }
+}

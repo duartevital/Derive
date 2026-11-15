@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__the-unbearable-lightness-of-being-1984",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Restless drift and a late quiet note are shared, but Holden's sardonic teenage wandering and Tomas's essayistic, politically driven lightness differ in cause and tone, so the link stays generic.",
+    "evidence_a": "Holden's drift through New York",
+    "evidence_b": "Tomas's leaving of cities and lovers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Drifting characters and a calm closing scene appear in countless literary novels, so the pairing rests on a loose resemblance.",
+    "spoiler": false
+  }
+}

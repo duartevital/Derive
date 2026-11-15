@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__quadrophenia-1973",
+  "a": "fahrenheit-451-1953",
+  "b": "quadrophenia-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Montag's loyalty to the firemen cracking and Jimmy's mod tribe failing him are both group-belonging stories, but that is generic. Their causes, tones and shapes differ, so the link fails the swap test.",
+    "evidence_a": "Montag, a fireman who starts to doubt his work",
+    "evidence_b": "Jimmy, the mod whose idol is a bellboy",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Many coming-of-age or dystopian works have a member whose faith in his group collapses, so the link could be drawn to almost any of them.",
+    "spoiler": false
+  }
+}

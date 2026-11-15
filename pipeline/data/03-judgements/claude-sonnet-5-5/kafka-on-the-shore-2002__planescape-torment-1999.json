@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__planescape-torment-1999",
+  "a": "kafka-on-the-shore-2002",
+  "b": "planescape-torment-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is someone answerable for what they cannot remember doing? Kafka Tamura wakes with blood on his body and no memory of how. The Nameless One wakes in a morgue and meets grudges from selves he cannot recall.",
+    "evidence_a": "Kafka Tamura's blood with no memory",
+    "evidence_b": "The Nameless One's grudges from past selves",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Kafka's gap is a dream or trance in a magical-realist frame, while the Nameless One's is literal amnesia across lives, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

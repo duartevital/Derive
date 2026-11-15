@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__resident-evil-1996",
+  "a": "metroid-prime-2002",
+  "b": "resident-evil-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Gated worlds opened by keys and backstory found in scanned or discovered fragments are shared by many exploration games, and the tone, look and central conflict differ.",
+    "evidence_a": "Twelve scattered keys and scanned backstory",
+    "evidence_b": "Mansion keys and discovered documents",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap is the generic key-and-lock structure of the genre, not a distinct shared idea.",
+    "spoiler": false
+  }
+}

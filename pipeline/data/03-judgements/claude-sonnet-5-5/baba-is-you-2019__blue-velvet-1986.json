@@ -1,0 +1,25 @@
+{
+  "pair": "baba-is-you-2019__blue-velvet-1986",
+  "a": "baba-is-you-2019",
+  "b": "blue-velvet-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a deadpan absurdity, but it is a loose tonal overlap, and the puzzle logic of Baba Is You has no real counterpart in the voyeuristic dread of Blue Velvet.",
+    "evidence_a": "Deadpan word-block statements like one object being another",
+    "evidence_b": "Small-town earnestness beside atrocity",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared deadpan tone is generic, and the two works differ completely in theme, structure and emotional effect.",
+    "spoiler": false
+  }
+}

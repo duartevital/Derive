@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__piranesi-2020",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The quiet dread of Camazotz's identical houses and Piranesi's serene marble halls both sit under a calm surface, but one is enforced sameness and the other is contentment in a cage, so the link is too loose to hold.",
+    "evidence_a": "Camazotz's identical grey houses and synchronised bouncing balls",
+    "evidence_b": "Piranesi's cheerful routines in the endless halls",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unease under a calm surface and a hidden controller appear in many fantasies, and the two works handle them in opposite ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "persona-1966__the-shining-1980",
+  "a": "persona-1966",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Is creative work still meaningful once it has gone hollow? Elisabet, the actress, stops speaking because performing feels empty. Jack, the writer at the Overlook, fills stacked pages with one repeated proverb.",
+    "evidence_a": "Elisabet's chosen silence as refusal of performing",
+    "evidence_b": "Jack's repeated proverb typed on stacked pages",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two emptinesses differ: Elisabet rejects performance by choice, while Jack's hollow output is a sign of his decline, so the parallel may be forced.",
+    "spoiler": false
+  }
+}

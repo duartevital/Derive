@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__the-wonderful-wizard-of-oz-1900",
+  "a": "kingdom-hearts-2002",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send a young hero through self-contained realms with gathered companions, but that is the generic episodic portal-quest shape, and their themes and tones diverge (friendship as power versus powers already possessed, earnest melancholy versus brisk deflation).",
+    "evidence_a": "Sora's raft-born journey through sealed worlds",
+    "evidence_b": "Dorothy's cyclone and yellow brick road through colour-coded quarters",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any episodic fantasy quest with companions would fit this explanation equally well.",
+    "spoiler": false
+  }
+}

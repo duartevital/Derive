@@ -1,0 +1,25 @@
+{
+  "pair": "bitches-brew-1970__grand-theft-auto-v-2013",
+  "a": "bitches-brew-1970",
+  "b": "grand-theft-auto-v-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bitches Brew is about a leader ceding control to improvising players and reinventing a famous style, while Grand Theft Auto V is about criminals who cannot retire, so only a loose restlessness connects them.",
+    "evidence_a": "Miles Davis giving the ensemble only chords and a mood hint",
+    "evidence_b": "Michael, the retired bank robber pulled back into crime",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared restlessness and menace is generic mood vocabulary, and the two works handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

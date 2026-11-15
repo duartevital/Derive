@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__spec-ops-the-line-2012",
+  "a": "dracula-1897",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are creeping dread and a descent into a hostile place, which fit many horror and war works, while Dracula's collective documents and righteous hunters oppose Spec Ops' single unreliable, guilty narrator.",
+    "evidence_a": "The hunters' pooled letters and diaries",
+    "evidence_b": "Walker's distorted memory and the unpowered radio",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dracula's hunters become punitive and Spec Ops' soldiers justify escalating violence, but Dracula endorses its hunters while Spec Ops condemns its protagonist, so the shared idea is not really shared.",
+    "spoiler": false
+  }
+}

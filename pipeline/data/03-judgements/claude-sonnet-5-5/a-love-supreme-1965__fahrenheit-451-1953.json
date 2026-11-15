@@ -1,0 +1,25 @@
+{
+  "pair": "a-love-supreme-1965__fahrenheit-451-1953",
+  "a": "a-love-supreme-1965",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.709,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The saxophone reciting a poem without words and the exiles who memorize books share only a loose idea of text carried outside print, which is too thin and different in purpose to hold.",
+    "evidence_a": "the saxophone reciting the printed poem wordlessly",
+    "evidence_b": "exiles carrying memorized books",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Devotional gratitude and anti-censorship satire share no real emotional or structural idea, so the link is forced.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "straight-outta-compton-1988__the-chronic-1992",
+  "a": "straight-outta-compton-1988",
+  "b": "the-chronic-1992",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does reporting street violence without a lesson make it more honest, or only easier to enjoy? Straight Outta Compton states its neighbourhood flatly. The Chronic lets gunplay interrupt a hazy party.",
+    "evidence_a": "Unjudged neighbourhood vignettes with no moral lesson or plea for sympathy",
+    "evidence_b": "Gunplay interrupting a party, delivered in a lazy drawl",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Most gangsta rap from Los Angeles in this era raises the same honesty-versus-glamour question, so the link leans on genre.",
+    "spoiler": false
+  }
+}

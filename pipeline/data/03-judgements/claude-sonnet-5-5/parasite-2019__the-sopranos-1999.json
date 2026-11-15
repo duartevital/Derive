@@ -1,0 +1,25 @@
+{
+  "pair": "parasite-2019__the-sopranos-1999",
+  "a": "parasite-2019",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "The Kim family's slick, funny scheming and Tony Soprano's easy charm both win affection, then make it uncomfortable. Laughter sits right beside dread, and the comedy never lets the danger fade.",
+    "evidence_a": "The Kim family's escalating comic cons",
+    "evidence_b": "Tony Soprano, charming and dangerous, in his suburban home and therapy sessions",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Funny-then-frightening and likable-but-dangerous leads describe many crime dramas and black comedies, so the mood link is fairly broad.",
+    "spoiler": false
+  }
+}

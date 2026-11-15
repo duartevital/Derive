@@ -1,0 +1,25 @@
+{
+  "pair": "pornography-1982__wuthering-heights-1847",
+  "a": "pornography-1982",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread is the only shared quality, and it comes from different sources: a dense wall of sound in Pornography and snowed-in rooms and a ghost in Wuthering Heights, so the link is too generic.",
+    "evidence_a": "Pornography's dense, echo-laden wall of sound",
+    "evidence_b": "Wuthering Heights' snowed-in rooms and the ghost at the window",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any bleak gothic work and any dark album share an airless mood, so the pairing says nothing specific about these two.",
+    "spoiler": false
+  }
+}

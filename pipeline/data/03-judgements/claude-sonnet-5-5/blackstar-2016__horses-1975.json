@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__horses-1975",
+  "a": "blackstar-2016",
+  "b": "horses-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat death as a threshold, but Blackstar stages its own exit in cold polished electronics while Horses mourns other people in raw garage rock, so the shared idea stays at the level of general death imagery.",
+    "evidence_a": "Blackstar's figure looking up from heaven",
+    "evidence_b": "Horses' winged figure stuck to marble",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Death as a change of state and jazz-inflected rock are common across many albums, and the two works handle mortality from opposite angles.",
+    "spoiler": false
+  }
+}

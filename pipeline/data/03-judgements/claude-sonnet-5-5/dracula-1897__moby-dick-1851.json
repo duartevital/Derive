@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__moby-dick-1851",
+  "a": "dracula-1897",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A monster known only through those who hunt it. Dracula never speaks and is pieced together from the hunters' diaries and logs. The white whale stays a blank wall that Ahab and others fill with their own meaning.",
+    "evidence_a": "Dracula assembled from the hunters' diaries, ship's log and clippings",
+    "evidence_b": "The white whale as blank wall, and the nailed gold coin read differently by each onlooker",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Dracula is a real predator whose nature the records reveal, while the whale is a projection, so the two enemies are known in opposite ways.",
+    "spoiler": false
+  }
+}

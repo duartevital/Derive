@@ -1,0 +1,25 @@
+{
+  "pair": "good-kid-maad-city-2012__klara-and-the-sun-2021",
+  "a": "good-kid-maad-city-2012",
+  "b": "klara-and-the-sun-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a soft-spoken voice relaying hard events, but that gentle tone is common, and the settings, narrators and concerns (leaving a violent neighborhood versus a robot's devotion to a sick child) do not meet on a specific shared idea.",
+    "evidence_a": "Kendrick's soft-spoken, tempered voice",
+    "evidence_b": "Klara's calm, courteous narration",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tender understatement is shared by countless coming-of-age and literary works, so it would hold if either work were swapped for another.",
+    "spoiler": false
+  }
+}

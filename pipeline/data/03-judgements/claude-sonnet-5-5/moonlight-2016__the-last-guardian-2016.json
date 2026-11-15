@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__the-last-guardian-2016",
+  "a": "moonlight-2016",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Juan feeding the guarded boy and the boy feeding the wounded creature both show trust earned through care, but that is a common pattern, and the works differ in what the care means and where it leads.",
+    "evidence_a": "Juan feeding and teaching the silent boy",
+    "evidence_b": "The boy feeding the chained creature and pulling out its spears",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Trust earned through feeding a wary, hurt being is a generic bonding trope, and the swap test fails.",
+    "spoiler": false
+  }
+}

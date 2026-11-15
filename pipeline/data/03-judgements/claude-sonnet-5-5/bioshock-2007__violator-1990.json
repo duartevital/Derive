@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__violator-1990",
+  "a": "bioshock-2007",
+  "b": "violator-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap in grand, cold, melancholy gloom and a false saviour figure is loose genre-level atmosphere, and BioShock's warm decay and violent dread differ from Violator's clinical, restrained polish.",
+    "evidence_a": "Ruined underwater ballroom grandeur",
+    "evidence_b": "A perfectly formed void",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Brooding grandeur and a false saviour are generic gothic traits, and the two works feel opposite in texture, amber decay against blue-white sterility.",
+    "spoiler": false
+  }
+}

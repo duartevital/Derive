@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__braid-2008",
+  "a": "blonde-2016",
+  "b": "braid-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are wistful and fragmentary, but Blonde's drifting, hazy memory without resolution and Braid's puzzle-driven regret built on a retroactive reversal are different ideas, and the overlap stays at general melancholy.",
+    "evidence_a": "Overlaid flashes of memory",
+    "evidence_b": "Fragmentary text passages about the quest",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Fragmentary, nostalgic melancholy is shared by many works, and the two handle memory and regret in unrelated ways.",
+    "spoiler": false
+  }
+}

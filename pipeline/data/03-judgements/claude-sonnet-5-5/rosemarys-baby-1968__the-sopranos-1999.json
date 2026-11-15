@@ -1,0 +1,25 @@
+{
+  "pair": "rosemarys-baby-1968__the-sopranos-1999",
+  "a": "rosemarys-baby-1968",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest link is complicity in comfort bought by hidden harm, but it rests on the husband's bargain, a late reveal, and the two works treat it very differently (paranoid horror versus darkly comic crime drama).",
+    "evidence_a": "Guy's career luck after a rival's sudden blindness",
+    "evidence_b": "Carmela denying the source of the household's comfort",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Guy actively sells his wife while Carmela passively looks away, so the shared complicity question is only superficially the same.",
+    "spoiler": false
+  }
+}

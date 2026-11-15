@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-outsiders-1967",
+  "a": "fight-club-1999",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve male violence and a retrospective narrator, but Fight Club's violence cures consumerist numbness while The Outsiders' violence is a class feud, so the shared idea stays at the level of subject matter.",
+    "evidence_a": "Fistfights in a basement",
+    "evidence_b": "The gang war between Greasers and Socs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any link drawn would rest on shared male violence or a late-revealed framing device, which fits many other works.",
+    "spoiler": false
+  }
+}

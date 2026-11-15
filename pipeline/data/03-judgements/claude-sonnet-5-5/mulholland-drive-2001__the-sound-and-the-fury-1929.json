@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-sound-and-the-fury-1929",
+  "a": "mulholland-drive-2001",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Benjy's opening section in The Sound and the Fury is a jumble of time frames that later voices slowly clarify. Mulholland Drive's blue box opens onto a second part that recasts the first part's faces in a harsher light.",
+    "evidence_a": "The blue box opening onto a second part that replays the first in a harsher register",
+    "evidence_b": "Benjy's opening section, clarified by the later narrators' sections",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many works retell events from a new angle, and Faulkner's later sections add voices while Lynch's second part recasts roles, so the structures differ in mechanism.",
+    "spoiler": true
+  }
+}

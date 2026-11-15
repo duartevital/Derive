@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__resident-evil-1996",
+  "a": "alien-1979",
+  "b": "resident-evil-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is really on your side when the company behind the monster has people inside your team? The Nostromo crew in Alien and the S.T.A.R.S. squad in Resident Evil each carry a hidden corporate agenda among them.",
+    "evidence_a": "The Nostromo crew and a hidden company directive served by a disguised crew member",
+    "evidence_b": "The S.T.A.R.S. squad with a mole serving the pharmaceutical corporation",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The link rests on a mid-game traitor reveal in both works, and Resident Evil is an obvious Alien-style descendant, so the pairing is expected.",
+    "spoiler": true
+  }
+}

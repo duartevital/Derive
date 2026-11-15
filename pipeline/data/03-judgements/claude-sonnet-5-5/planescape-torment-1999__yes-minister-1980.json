@@ -1,0 +1,25 @@
+{
+  "pair": "planescape-torment-1999__yes-minister-1980",
+  "a": "planescape-torment-1999",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The only overlap is that both are talkative and dialogue-driven, which is a shared texture and not a shared idea, since Torment's amnesia and atonement have no counterpart in the minister's institutional maneuvering.",
+    "evidence_a": "Text-heavy conversations with companions",
+    "evidence_b": "Long circular speeches in Sir Humphrey's jargon",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dialogue density is common to many works, and the two differ completely in theme, mood and structure.",
+    "spoiler": false
+  }
+}

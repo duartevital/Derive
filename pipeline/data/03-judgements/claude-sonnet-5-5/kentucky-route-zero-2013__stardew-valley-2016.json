@@ -1,0 +1,25 @@
+{
+  "pair": "kentucky-route-zero-2013__stardew-valley-2016",
+  "a": "kentucky-route-zero-2013",
+  "b": "stardew-valley-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What do you owe a place that is fading? Stardew Valley answers with a grandfather's overgrown farm to revive. Kentucky Route Zero asks it among flooded towns and repurposed buildings, and lets leaving count as honest.",
+    "evidence_a": "Kentucky Route Zero's washed-out towns and repurposed buildings, where residents weigh staying against leaving",
+    "evidence_b": "Stardew Valley's overgrown inherited farm and the run-down community hall",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Stardew Valley mostly answers the question with staying and rebuilding, so the question is not really kept open in both.",
+    "spoiler": false
+  }
+}

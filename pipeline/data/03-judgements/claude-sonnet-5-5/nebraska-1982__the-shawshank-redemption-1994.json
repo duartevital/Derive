@@ -1,0 +1,25 @@
+{
+  "pair": "nebraska-1982__the-shawshank-redemption-1994",
+  "a": "nebraska-1982",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is hope endurance or self-deception? Nebraska's dead dog on the roadside, poked in hope of revival, leaves it open. Shawshank's Red calls hope dangerous while Andy keeps chipping at his wall.",
+    "evidence_a": "Dead dog on the roadside, poked in hope of revival, and the closing vignettes of faith",
+    "evidence_b": "Red calling hope dangerous while Andy digs with the rock hammer",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Shawshank ends up answering the question in hope's favour, while Nebraska keeps it unresolved, so the question is not kept equally open in both.",
+    "spoiler": false
+  }
+}

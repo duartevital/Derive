@@ -1,0 +1,25 @@
+{
+  "pair": "planescape-torment-1999__shadow-of-the-colossus-2005",
+  "a": "planescape-torment-1999",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a life worth the deaths that pay for it? The Nameless One comes back from death at the cost of others. Wander's quest to revive Mono is paid for by slaying sixteen colossi who never sought him out.",
+    "evidence_a": "The Nameless One, whose resurrections each cost someone else's life",
+    "evidence_b": "Wander slaying the sixteen colossi to revive Mono",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "One work is about buying your own survival and the other about buying a loved one's, and Planescape treats the cost as a mid-story revelation about guilt and memory, not a repeated act of killing.",
+    "spoiler": true
+  }
+}

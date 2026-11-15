@@ -1,0 +1,25 @@
+{
+  "pair": "the-left-hand-of-darkness-1969__the-walking-dead-2012",
+  "a": "the-left-hand-of-darkness-1969",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve bleak endurance and grief, but that is generic survival mood, and nothing concrete ties Genly Ai's trek across the ice to Lee's guardianship of Clementine.",
+    "evidence_a": "The two-person trek across the ice sheet",
+    "evidence_b": "Lee protecting and hardening the girl Clementine",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared hardship and quiet grief fit countless survival stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

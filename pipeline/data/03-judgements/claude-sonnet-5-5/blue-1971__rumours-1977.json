@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__rumours-1977",
+  "a": "blue-1971",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn private heartbreak into public art with drugs in the background, but that fits any confessional 1970s California record, and the sparse solo dulcimer of Blue and the polished three-voice harmony of Rumours share no sound or structure.",
+    "evidence_a": "The title piece listing drugs and drink as ways to cope",
+    "evidence_b": "Ex-partners singing breakups in the studio",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an obvious pairing of two famous confessional breakup albums, and the shared idea is just genre and era.",
+    "spoiler": false
+  }
+}

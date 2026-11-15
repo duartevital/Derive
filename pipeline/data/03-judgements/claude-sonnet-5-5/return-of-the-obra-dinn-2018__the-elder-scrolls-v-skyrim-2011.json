@@ -1,0 +1,25 @@
+{
+  "pair": "return-of-the-obra-dinn-2018__the-elder-scrolls-v-skyrim-2011",
+  "a": "return-of-the-obra-dinn-2018",
+  "b": "the-elder-scrolls-v-skyrim-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "They share only a death-heavy opening and a supernatural threat, while one is a closed deduction puzzle with a dithered look and the other an open-world quest with a cold Nordic look, so no specific idea links them.",
+    "evidence_a": "Obra Dinn's frozen final seconds of death",
+    "evidence_b": "Skyrim's executioner's block opening",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both begin near death and feature magic and monsters, but that is generic and not a shared structural or thematic idea.",
+    "spoiler": false
+  }
+}

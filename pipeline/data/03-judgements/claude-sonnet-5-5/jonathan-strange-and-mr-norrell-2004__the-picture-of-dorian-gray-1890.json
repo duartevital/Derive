@@ -1,0 +1,25 @@
+{
+  "pair": "jonathan-strange-and-mr-norrell-2004__the-picture-of-dorian-gray-1890",
+  "a": "jonathan-strange-and-mr-norrell-2004",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair an older mentor with a younger man amid drawing-room civility and hidden dread, but Norrell's book-hoarding rivalry differs from Lord Henry's corrupting doctrine, so the link is mostly shared setting and tone.",
+    "evidence_a": "Mr Norrell and Strange as teacher and pupil",
+    "evidence_b": "Lord Henry and Dorian Gray",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Norrell does not corrupt Strange with a philosophy, so the mentor parallel is superficial and rests on genre and period.",
+    "spoiler": false
+  }
+}

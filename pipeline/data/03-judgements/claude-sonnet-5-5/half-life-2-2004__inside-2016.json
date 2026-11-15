@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__inside-2016",
+  "a": "half-life-2-2004",
+  "b": "inside-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is responsible when someone is steered by an unseen hand? Gordon Freeman never speaks and is put in stasis by the G-Man. The boy in INSIDE steers slack bodies with a helmet while his own path feels guided.",
+    "evidence_a": "Gordon Freeman, mute, switched on and off by the G-Man's stasis",
+    "evidence_b": "The boy's mind-control helmet, steering bodies while possibly steered himself",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Gordon never controls anyone else, so the layered chain of who steers whom is only truly present in INSIDE, and many silent-protagonist games share the borrowed agency.",
+    "spoiler": false
+  }
+}

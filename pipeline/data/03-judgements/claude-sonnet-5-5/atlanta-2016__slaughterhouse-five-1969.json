@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__slaughterhouse-five-1969",
+  "a": "atlanta-2016",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Absurd events arrive in a flat voice, so the laugh and the dread land together. Atlanta does this with its recluse who has bleached skin. Slaughterhouse-Five does it with the shrug of \"So it goes\" after each death.",
+    "evidence_a": "The recluse with bleached skin, delivered deadpan",
+    "evidence_b": "The \"So it goes\" refrain after each death",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan dark comedy is common, and the refrain is a much more formal device than Atlanta's flat staging of surreal events.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__come-and-see-1985",
+  "a": "a-scanner-darkly-1977",
+  "b": "come-and-see-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both hollow out a protagonist, but through unrelated mechanisms (drug-split self under surveillance versus a boy aged by witnessing massacre), so the link is only general ruin of a person.",
+    "evidence_a": "Arctor, who cannot recognise himself on the holo-scanner recordings",
+    "evidence_b": "Flyora, whose face ages into an old man's",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Disorientation and a hollowed survivor appear in many bleak works, so the pairing does not pass the swap test.",
+    "spoiler": false
+  }
+}

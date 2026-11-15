@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-1999__soma-2015",
+  "a": "silent-hill-1999",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared points are a helpless everyman, corroded industrial textures and a doubt about whether the hero is already dead, which fit many horror games, and the dying-dream link rests on an ending.",
+    "evidence_a": "The protagonist with shaky aim in the rusted alternate town",
+    "evidence_b": "The diving-suited protagonist hiding in flooded corridors",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Underpowered protagonists and rusted, claustrophobic settings are standard survival-horror traits, so the line says little about these two.",
+    "spoiler": false
+  }
+}

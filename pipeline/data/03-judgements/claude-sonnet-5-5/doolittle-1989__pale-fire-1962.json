@@ -1,0 +1,25 @@
+{
+  "pair": "doolittle-1989__pale-fire-1962",
+  "a": "doolittle-1989",
+  "b": "pale-fire-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both lean on artifice and dark comedy, but one is a rock record of shouted biblical fragments and the other a scholarly puzzle novel, so the overlap stays at the level of general tone.",
+    "evidence_a": "Sliced eyeballs as openly artificial surrealism",
+    "evidence_b": "Kinbote's commentary on the poem",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of artifice and gallows humor is too generic and fits many ironic works.",
+    "spoiler": false
+  }
+}

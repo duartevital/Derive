@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__rashomon-1950",
+  "a": "memento-2000",
+  "b": "rashomon-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can any account be trusted when the person judging it wants a particular answer? Leonard relies on tattoos and notes in his own hand. The bandit, wife and dead husband each retell one killing to flatter themselves.",
+    "evidence_a": "Leonard's tattoos and notes in his own handwriting",
+    "evidence_b": "The bandit, wife and dead husband's conflicting accounts of one killing",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pairing Memento with Rashomon is a well-worn comparison, and in Memento the unreliability comes from brain damage and manipulation as much as from vanity.",
+    "spoiler": false
+  }
+}

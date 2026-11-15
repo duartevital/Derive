@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__purple-rain-1984",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "purple-rain-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a deadpan tale of a clerk who refuses everything, the other a glossy showman's album of excess, so they share no concrete idea beyond loose notions of absence and withholding.",
+    "evidence_a": "The refrain 'I would prefer not to'",
+    "evidence_b": "The title piece with its bass line removed",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Removing a bass line and refusing to work are both subtraction, but that is a superficial analogy with no shared handling or mood.",
+    "spoiler": false
+  }
+}

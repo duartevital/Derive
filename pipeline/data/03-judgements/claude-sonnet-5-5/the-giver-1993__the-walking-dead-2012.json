@@ -1,0 +1,25 @@
+{
+  "pair": "the-giver-1993__the-walking-dead-2012",
+  "a": "the-giver-1993",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is an adult passing harsh knowledge to a child, but Jonas's memory transfer is a society's assigned role while Lee hardening Clementine is a protector's survival choice, so the idea is too loose.",
+    "evidence_a": "Jonas receiving painful memories from the Giver",
+    "evidence_b": "Lee teaching Clementine to defend herself",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any mentor and child story in a bleak world fits, and the motives and stakes differ between the two.",
+    "spoiler": false
+  }
+}

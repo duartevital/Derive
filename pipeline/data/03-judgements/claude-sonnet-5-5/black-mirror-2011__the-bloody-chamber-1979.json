@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__the-bloody-chamber-1979",
+  "a": "black-mirror-2011",
+  "b": "the-bloody-chamber-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only shared shape is a set of self-contained tales with a twisted ending, which is just the anthology format, and the themes, moods and looks do not otherwise meet.",
+    "evidence_a": "Self-contained what-if episodes with a sardonic sting",
+    "evidence_b": "Ten reworked folk tales with twisted endings",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any anthology of twisted tales would fit this link equally well, so it names a format and not a shared idea.",
+    "spoiler": false
+  }
+}

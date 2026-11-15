@@ -1,0 +1,25 @@
+{
+  "pair": "the-dispossessed-1974__the-handmaids-tale-1985",
+  "a": "the-dispossessed-1974",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Each society reshapes language to settle who owns what. Anarres children offer to share \"the handkerchief I use\" instead of saying \"my\" handkerchief. In Gilead, Offred's name is her commander's, which marks her as his property.",
+    "evidence_a": "The shared handkerchief and the grammar of non-ownership on Anarres",
+    "evidence_b": "Offred's assigned name marking ownership",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The two uses of language point in opposite directions, one removing possession and one imposing it, so the link may read as contrast more than shared idea.",
+    "spoiler": false
+  }
+}

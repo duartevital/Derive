@@ -1,0 +1,25 @@
+{
+  "pair": "perfect-blue-1997__the-x-files-1993",
+  "a": "perfect-blue-1997",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build paranoia, but Perfect Blue's dread comes from a collapsing self and staged reality while The X-Files' comes from institutional conspiracy, so the shared mood is only generic thriller unease.",
+    "evidence_a": "Mima's double and the fake diary website",
+    "evidence_b": "Mulder and Scully's government conspiracy",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Paranoia is shared by countless thrillers, and the sources of it in these two works are unrelated.",
+    "spoiler": false
+  }
+}

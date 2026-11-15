@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__dracula-1897",
+  "a": "bioshock-2007",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.872,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are generic (creeping dread, decaying Gothic grandeur, fragmentary records), and no concrete shared idea survives the swap test, since Rapture and the Count's England work differently.",
+    "evidence_a": "Ruined, flooded Rapture",
+    "evidence_b": "Dracula's diaries, logs and clippings",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and a gloomy, decayed setting are shared by most horror, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__her-2013",
+  "a": "boyhood-2014",
+  "b": "her-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.873,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a quiet, tender melancholy and an open ending, but that is a common mood in gentle dramas and the profiles show no more specific link between Mason's passing years and Theodore's romance with Samantha.",
+    "evidence_a": "Mason's years of small losses",
+    "evidence_b": "Theodore's grief alongside his romance with Samantha",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared tender melancholy and quiet endings describe many gentle dramas, so the line would not tell anyone something specific.",
+    "spoiler": false
+  }
+}

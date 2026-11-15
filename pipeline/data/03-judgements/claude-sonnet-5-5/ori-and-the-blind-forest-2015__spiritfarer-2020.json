@@ -1,0 +1,25 @@
+{
+  "pair": "ori-and-the-blind-forest-2015__spiritfarer-2020",
+  "a": "ori-and-the-blind-forest-2015",
+  "b": "spiritfarer-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.757,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared pieces (giant owl, hand-painted look, orchestral score, grief and consolation) are genre-level overlap, and the care themes differ: Ori's protective love causes harm, while Spiritfarer questions whether caregiving soothes the giver.",
+    "evidence_a": "Kuro, the giant owl and grieving parent",
+    "evidence_b": "The giant owl questioning Stella's motives",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both turn on love that carries a hidden self-interest, but the profiles frame one as accidental harm and the other as quieting insecurity, so the link is loose.",
+    "spoiler": false
+  }
+}

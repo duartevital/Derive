@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-lighthouse-2019",
+  "a": "taxi-driver-1976",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both show an isolated man's mind fraying in a confined workplace, but that is a broad psychological-descent pattern, and the profiles share no specific structure, question or texture beyond it.",
+    "evidence_a": "Travis's cab and diary voice-over",
+    "evidence_b": "The lighthouse cottage and the locked lantern",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any film about a man cracking under isolation, such as The Shining or Repulsion, would fit the same sentence.",
+    "spoiler": false
+  }
+}

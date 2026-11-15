@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__heart-of-darkness-1899",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "heart-of-darkness-1899",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Dyer recounts his Antarctic expedition in a calm, report-like voice to stop another from leaving. Marlow tells his friends of the river journey from a boat. Their tellings climb in stages toward something left unnamed.",
+    "evidence_a": "Dyer's retrospective warning account of the Antarctic expedition",
+    "evidence_b": "Marlow's story told on the boat at dusk, ascending upriver by stations",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Retrospective frame narration of a journey into the unknown is a common device, and the Lovecraft is a warning to others while Conrad's is a personal reckoning.",
+    "spoiler": false
+  }
+}

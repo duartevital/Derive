@@ -1,0 +1,25 @@
+{
+  "pair": "groundhog-day-1993__the-seventh-seal-1957",
+  "a": "groundhog-day-1993",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can small kindness give a wasted life weight? Phil, the cynical weatherman in his repeating day, and Antonius Block, the knight playing chess with Death, each search for worthwhile acts against a clock they cannot beat.",
+    "evidence_a": "Phil, the cynical weatherman who helps strangers, including the old man who dies each night",
+    "evidence_b": "Antonius Block, the knight playing chess with Death and seeking one meaningful deed",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link rests on a generic redemption-through-kindness idea, and the tones differ sharply, comic loop against solemn plague allegory.",
+    "spoiler": false
+  }
+}

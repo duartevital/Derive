@@ -1,0 +1,25 @@
+{
+  "pair": "currents-2015__the-witcher-3-wild-hunt-2015",
+  "a": "currents-2015",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and guilt, but Currents is a solitary inner argument about change and The Witcher 3 is a sprawling external quest about family and monsters, so no specific shared idea holds.",
+    "evidence_a": "Lush melancholy and guilt of the one who leaves",
+    "evidence_b": "Geralt's weary melancholy and moral unease",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Melancholy and lingering guilt are generic, and the scale and subject of the two works are unrelated.",
+    "spoiler": false
+  }
+}

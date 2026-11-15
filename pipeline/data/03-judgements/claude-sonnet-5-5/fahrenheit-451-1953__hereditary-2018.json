@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__hereditary-2018",
+  "a": "fahrenheit-451-1953",
+  "b": "hereditary-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have cold domestic dread and fire imagery, but one is a social satire about voluntary distraction and the other is occult family fate, so the overlap is only surface mood.",
+    "evidence_a": "Montag's sedated wife and lifeless house",
+    "evidence_b": "The grieving Graham family home",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unsettling domestic interiors and fire appear in countless dystopias and horror films, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__perfect-blue-1997",
+  "a": "memento-2000",
+  "b": "perfect-blue-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Leonard, who cannot form new memories, enters each scene without knowing how he got there. Mima, the idol in Perfect Blue, sees her real life blur with her acted scenes without markers. We are as lost as they are.",
+    "evidence_a": "Leonard, who cannot form new memories, with segments that begin mid-situation",
+    "evidence_b": "Mima, whose real life, drama scenes and hallucinations are cut together unmarked",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Disorienting structure that shares the protagonist's confusion is common to psychological thrillers, and this pairing is a fairly obvious one.",
+    "spoiler": false
+  }
+}

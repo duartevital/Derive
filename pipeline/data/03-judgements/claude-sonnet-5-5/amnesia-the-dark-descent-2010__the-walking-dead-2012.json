@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__the-walking-dead-2012",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both protagonists carry a guilty past, but Daniel erases his by choice and hides it from himself while Lee's is known and redeemed, so the shared idea is only a loose category.",
+    "evidence_a": "Daniel's amnesia potion",
+    "evidence_b": "Lee, the convicted man protecting Clementine",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Guilt and survival ethics in horror games is a generic overlap, and the two handle it in opposite ways.",
+    "spoiler": false
+  }
+}

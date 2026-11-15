@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__thriller-1982",
+  "a": "half-life-2-2004",
+  "b": "thriller-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is zombies and dread, which is shared subject matter, while Half-Life 2's grim occupation and Thriller's camp, glossy pop spectacle feel different.",
+    "evidence_a": "Ravenholm, the zombie-infested abandoned town",
+    "evidence_b": "Zombies dancing in the title piece's horror finale",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Zombies appear in both, but one plays them as real dread and the other as a party, so the mood does not match.",
+    "spoiler": false
+  }
+}

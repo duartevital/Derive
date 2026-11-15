@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__dracula-1897",
+  "a": "black-mirror-2011",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread is the only real overlap, and it is true of most horror, while the technology and record-keeping themes point in opposite directions.",
+    "evidence_a": "Creeping dread of ordinary desires sliding into a trap",
+    "evidence_b": "Threat building through the wrecked ship and wasting illness",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and a late-confirmed threat describe nearly any horror story, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "moby-dick-1851__solaris-1961",
+  "a": "moby-dick-1851",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is an unknowable thing only a mirror of whoever probes it? Ahab's white whale becomes a blank wall shaped by his rage. The black ocean of Solaris answers its investigators by surfacing their own buried minds.",
+    "evidence_a": "The white whale as blank wall or mask, shaped by Ahab's rage",
+    "evidence_b": "The black gelatinous ocean that reveals the investigators' repressed minds",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Moby-Dick is more about obsession and Solaris about contact, so the shared mirror idea may overstate how central it is to the whale.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__the-dark-side-of-the-moon-1973",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "the-dark-side-of-the-moon-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build a calm, hypnotic surface with dread underneath, and both use clocks, but the stopped watches at noon and the ticking alarms mean different things, so the link stays thin and generic.",
+    "evidence_a": "Watches stopped at noon",
+    "evidence_b": "Ticking clocks and alarms",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hypnotic unease under a calm surface fits many works, and the clock motifs point in opposite directions.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hyperion-1989__nausicaa-of-the-valley-of-the-wind-1984",
+  "a": "hyperion-1989",
+  "b": "nausicaa-of-the-valley-of-the-wind-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a feared, spiked or armored creature and a doomed approach to it, but the handling is opposite (dread and betrayal versus tender coexistence), so no shared idea survives the swap test.",
+    "evidence_a": "The spined metallic creature",
+    "evidence_b": "The giant armored insect with glowing eyes",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The only overlap is a feared monster and a resurrection motif, which is surface similarity that the works treat in opposing ways.",
+    "spoiler": false
+  }
+}

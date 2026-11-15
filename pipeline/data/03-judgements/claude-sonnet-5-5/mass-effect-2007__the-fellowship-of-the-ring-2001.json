@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__the-fellowship-of-the-ring-2001",
+  "a": "mass-effect-2007",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlaps are an ancient evil, a hero outside sanctioned authority, a mixed crew and an unresolved first chapter, which fit most epic fantasy and space opera, and the council's denial differs from Saruman's betrayal.",
+    "evidence_a": "The Council dismissing the protagonist's proof",
+    "evidence_b": "Saruman allying with the enemy",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared traits are genre staples, and the institutional failure differs in kind: willful blindness in one, betrayal in the other.",
+    "spoiler": false
+  }
+}

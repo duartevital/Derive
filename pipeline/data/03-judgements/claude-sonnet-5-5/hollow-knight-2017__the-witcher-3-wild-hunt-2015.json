@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__the-witcher-3-wild-hunt-2015",
+  "a": "hollow-knight-2017",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share weary melancholy, ruined lands and multiple endings, but that is genre-level overlap, and Hollow Knight's withheld lore and sealed vessel have no real counterpart in The Witcher 3's daughter hunt.",
+    "evidence_a": "The silent wanderer in the ruins of Hallownest",
+    "evidence_b": "Geralt moving through war-ruined villages",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Ruined worlds, a lone wanderer and branching endings fit many fantasy games, so the line says nothing specific.",
+    "spoiler": false
+  }
+}

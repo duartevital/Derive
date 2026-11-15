@@ -1,0 +1,25 @@
+{
+  "pair": "lateralus-2001__metal-gear-solid-1998",
+  "a": "lateralus-2001",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.742,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Lateralus's cycles of near-silence and roaring surges and Metal Gear Solid's quiet sneaking broken by alerts are loosely alike, but the link is generic tension and release, and the decoy track list is a release stunt, not deception inside the work.",
+    "evidence_a": "near-silent creeping marches and sudden roaring surges",
+    "evidence_b": "quiet sneaking broken by pursuit when Snake is seen",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tension and release is true of most heavy music and most stealth games, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

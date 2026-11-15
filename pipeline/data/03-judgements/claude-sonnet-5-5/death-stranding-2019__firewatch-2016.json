@@ -1,0 +1,25 @@
+{
+  "pair": "death-stranding-2019__firewatch-2016",
+  "a": "death-stranding-2019",
+  "b": "firewatch-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Henry hikes empty wilderness with only Delilah's radio voice for company. Sam crosses empty country and finds strangers' ropes and thankful messages. Each lonely trek is warmed by people never met face to face.",
+    "evidence_a": "Sam finding strangers' ropes and thankful messages",
+    "evidence_b": "Henry and Delilah's walkie-talkie conversations",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many quiet solo-exploration games pair loneliness with a friendly distant voice, and the two kinds of contact (live banter versus anonymous traces) differ a lot.",
+    "spoiler": false
+  }
+}

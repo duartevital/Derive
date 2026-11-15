@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__wuthering-heights-1847",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a mistreated orphan raised as a household servant, but Harry's neglect leads to rescue and protective love while Heathcliff's hardens into revenge, so the shared idea is only the orphan setup.",
+    "evidence_a": "Harry raised as an unwanted servant by the Dursleys",
+    "evidence_b": "Heathcliff, humiliated as a servant at Wuthering Heights",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Orphan-in-a-hostile-household is a common trope, and the two works treat it in opposite ways, with different tone and aesthetic.",
+    "spoiler": false
+  }
+}

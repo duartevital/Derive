@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__moby-dick-1851",
+  "a": "majoras-mask-2000",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread around a foretold doom, but that is common to many works, and the masks and the grievance-driven obsession differ in kind and handling.",
+    "evidence_a": "The grimacing moon and the seventy-two-hour countdown",
+    "evidence_b": "Ahab's pursuit of the white whale, with its prophecies and warnings",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The mask overlap is only a word, since Majora's masks change bodies while the whale is read as a mask only in metaphor.",
+    "spoiler": false
+  }
+}
