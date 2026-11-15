@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__stand-by-me-1986",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Shinji's conscription by his estranged father and Gordie's neglectful, grieving family both involve parental neglect, but that is a common coming-of-age pattern and the works handle it in very different ways.",
+    "evidence_a": "Shinji summoned by his estranged father",
+    "evidence_b": "Gordie's neglectful father and Chris's belief in his talent",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Absent or demanding fathers appear in countless stories about youth, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

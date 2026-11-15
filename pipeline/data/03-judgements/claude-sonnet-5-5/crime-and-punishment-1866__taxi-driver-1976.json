@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__taxi-driver-1976",
+  "a": "crime-and-punishment-1866",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Raskolnikov, shut in his cramped rented room, builds a theory that permits killing. Travis Bickle, shut in his night cab, writes a journal mission to cleanse the city. Isolation hardens into a private justification.",
+    "evidence_a": "Raskolnikov's 'extraordinary man' theory, formed in his cramped rented room",
+    "evidence_b": "Travis Bickle's diary voice-over mission to cleanse the city from his cab",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is a well-known comparison, and the lonely man with a violent mission is a familiar figure in other works.",
+    "spoiler": false
+  }
+}

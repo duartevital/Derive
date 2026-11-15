@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__hotline-miami-2012",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "hotline-miami-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is acting when you follow orders you cannot trace? Daniel obeys a note left by his own erased self. Jacket obeys answering-machine messages from a voice that never shows itself.",
+    "evidence_a": "Daniel's handwritten note from his past self",
+    "evidence_b": "Jacket's answering-machine messages",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two sources of instruction differ in kind, since one is the hero's own hand and the other an outside group, so the link is loose and the pairing is an obvious one between two indie horror-leaning games.",
+    "spoiler": false
+  }
+}

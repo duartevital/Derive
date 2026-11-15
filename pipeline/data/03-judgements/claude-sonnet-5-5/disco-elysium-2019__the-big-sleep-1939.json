@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__the-big-sleep-1939",
+  "a": "disco-elysium-2019",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared drinking, wry detective in a rotten place is detective-noir category, and the works differ in what the case is for (self-discovery versus a lone code of decency).",
+    "evidence_a": "The hungover, amnesiac detective in the Martinaise district",
+    "evidence_b": "Marlowe, the laconic drinking investigator in 1930s Los Angeles",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any noir detective story pairs with these on world-weary tone and a case that exposes social rot.",
+    "spoiler": false
+  }
+}

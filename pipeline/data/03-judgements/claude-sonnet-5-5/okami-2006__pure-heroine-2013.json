@@ -1,0 +1,25 @@
+{
+  "pair": "okami-2006__pure-heroine-2013",
+  "a": "okami-2006",
+  "b": "pure-heroine-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.721,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ōkami is a mythic, communal, ornate quest and Pure Heroine is a sparse, ironic suburban teen portrait, so any shared idea such as wariness of recognition stays too loose to pass the swap test.",
+    "evidence_a": "Amaterasu, the white wolf goddess unrecognised by mortals",
+    "evidence_b": "The detached teenage narrator wary of fame",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The works differ in mood, aesthetic and theme, and the only overlap is a vague notion of unrecognised or wary status.",
+    "spoiler": false
+  }
+}

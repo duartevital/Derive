@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__house-of-leaves-2000",
+  "a": "gone-girl-2012",
+  "b": "house-of-leaves-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use unreliable written accounts, but Gone Girl's forged diary is a manipulator's weapon revealed at the midpoint, while House of Leaves' invented citations are scholarly evasion, so the link is generic unreliable narration.",
+    "evidence_a": "Amy's forged diary",
+    "evidence_b": "Zampanò's invented citations and Johnny Truant's footnotes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unreliable and forged documents appear in countless novels, and the diary's falseness is itself a twist.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "outer-wilds-2019",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Firelight is the refuge and the menace waits just outside. Timber Hearth's campfire and banjo sit against a sun that explodes every 22 minutes. Mr. Tumnus's tea by the fire sits against the White Witch's endless winter.",
+    "evidence_a": "Timber Hearth campfire and banjo against the 22-minute supernova countdown",
+    "evidence_b": "Mr. Tumnus's tea by the fire in the White Witch's endless winter",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Cozy warmth set against looming threat is a common pairing in fantasy and adventure, so the mood link is somewhat generic.",
+    "spoiler": false
+  }
+}

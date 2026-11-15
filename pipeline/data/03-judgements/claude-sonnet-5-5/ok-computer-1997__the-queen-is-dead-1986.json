@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-queen-is-dead-1986",
+  "a": "ok-computer-1997",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared vehicle crash image means opposite things (a survived crash as false safety versus a wished-for death beside a lover), and the rest is shared category: British guitar albums with alienation and national disdain.",
+    "evidence_a": "car crash and airbag",
+    "evidence_b": "A double-decker bus crash",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The crash motif is a coincidence of imagery, and the two albums treat it with opposite meaning and tone.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-long-goodbye-1953",
+  "a": "majoras-mask-2000",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and a bittersweet parting, but that is a generic mood, and the profiles share no concrete setup, since a looping doomsday clock and a drink-soaked loyalty case have nothing in common.",
+    "evidence_a": "Melancholy tenderness of side characters' sorrows",
+    "evidence_b": "Quiet heartbreak of the departing friend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy and a farewell ending appear in countless works, and the link would rest on endings.",
+    "spoiler": false
+  }
+}

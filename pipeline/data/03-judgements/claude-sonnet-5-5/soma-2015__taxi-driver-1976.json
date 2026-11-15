@@ -1,0 +1,25 @@
+{
+  "pair": "soma-2015__taxi-driver-1976",
+  "a": "soma-2015",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.886,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry claustrophobic isolation, but that is a broad mood shared by many works, and SOMA's copied-mind questions and Taxi Driver's curdled loneliness and violence do not connect concretely.",
+    "evidence_a": "Flooded corridors of the undersea stations",
+    "evidence_b": "Travis Bickle's cab windshield view of the city",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared isolation mood is generic, and the two works differ in cause, tone and what the isolation drives.",
+    "spoiler": false
+  }
+}

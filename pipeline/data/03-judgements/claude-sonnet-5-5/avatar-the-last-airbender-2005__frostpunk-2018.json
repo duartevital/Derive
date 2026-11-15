@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__frostpunk-2018",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both weigh moral limits under pressure and both have a looming deadline, but Avatar's mercy question about one tyrant and Frostpunk's survival-versus-cruelty governance are different questions, so the link is only generic.",
+    "evidence_a": "Aang's choice about killing the Fire Lord",
+    "evidence_b": "Child labour and execution laws in the freezing city",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared moral dilemma and countdown dread are too broad and are handled in opposite tones, hopeful versus grim.",
+    "spoiler": false
+  }
+}

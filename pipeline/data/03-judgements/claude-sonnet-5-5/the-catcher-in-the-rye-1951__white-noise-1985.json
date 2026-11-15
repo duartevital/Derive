@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__white-noise-1985",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Holden talks about everything except his dead brother Allie, who surfaces only through a baseball glove covered in poems. Jack Gladney buys things in a spree and trades witty chatter to keep his fear of dying at a distance.",
+    "evidence_a": "Holden and the baseball glove covered in poems",
+    "evidence_b": "Jack Gladney's shopping spree and the supermarket checkout",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Death avoidance through a talkative first-person voice is common, and Holden's grief is personal while Jack's dread is cultural and abstract.",
+    "spoiler": false
+  }
+}

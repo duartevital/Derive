@@ -1,0 +1,25 @@
+{
+  "pair": "lord-of-the-flies-1954__taxi-driver-1976",
+  "a": "lord-of-the-flies-1954",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread toward violence and end on irony, but one is a group's collapse on an island and the other a lone man's isolation in a cab, so the link is generic dread rather than a shared specific idea.",
+    "evidence_a": "Creeping dread of the boys on the island",
+    "evidence_b": "Travis Bickle's insomniac, feverish build in the cab",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dread and an ironic ending are common to many violent tragedies, and the ironic endings depend on late reveals.",
+    "spoiler": false
+  }
+}

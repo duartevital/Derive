@@ -1,0 +1,25 @@
+{
+  "pair": "sorry-to-bother-you-2018__the-queen-is-dead-1986",
+  "a": "sorry-to-bother-you-2018",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix satirical anger with dark comedy, but that is a broad shared tone, and the specifics diverge: Cassius's borrowed white voice and complicity in labor exploitation have no counterpart in the album's performed martyrdom and romantic melancholy.",
+    "evidence_a": "The borrowed white voice",
+    "evidence_b": "The opening anti-monarchist title track",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Satire of institutions with gallows humour fits countless works, so the pairing rests on generic tone.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__dracula-1897",
+  "a": "chinatown-1974",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread as a slowly widening investigation is common to most mysteries and horror, and the works differ in structure, theme and tone otherwise.",
+    "evidence_a": "Jake Gittes's widening investigation of the water conspiracy",
+    "evidence_b": "Dracula's slow-burn English middle where the threat is inferred from symptoms",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread is generic, and one tells a single detective's story while the other pools many voices.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__disco-elysium-2019",
+  "a": "chinatown-1974",
+  "b": "disco-elysium-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are detective stories haunted by the investigator's past, but that is a general noir trait, and the profiles differ in how they handle it (a repeated outward failure against an amnesiac inner reckoning).",
+    "evidence_a": "Jake Gittes and his past failure in Chinatown",
+    "evidence_b": "The amnesiac detective investigating the hanged man",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared detective framing and past-haunted protagonist is genre category, and the tone and structure diverge sharply.",
+    "spoiler": false
+  }
+}

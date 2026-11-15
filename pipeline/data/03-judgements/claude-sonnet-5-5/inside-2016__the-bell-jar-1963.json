@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__the-bell-jar-1963",
+  "a": "inside-2016",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a generic numb, airless dread, and the sources differ: INSIDE's hunted flight and mind-controlled bodies versus the Bell Jar's depression and social roles, so no specific shared idea holds.",
+    "evidence_a": "Rows of slack, mind-controlled bodies",
+    "evidence_b": "The narrator's numbness and the glass jar pressing down",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Numb detachment and claustrophobic dread are shared by many bleak works, and the causes here (external control versus internal depression) are different.",
+    "spoiler": false
+  }
+}

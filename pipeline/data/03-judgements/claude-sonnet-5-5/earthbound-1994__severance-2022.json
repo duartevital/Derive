@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__severance-2022",
+  "a": "earthbound-1994",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Silliness over menace appears in both, but EarthBound's warm, cheery cartoon dread and Severance's cold, sterile unease are different feelings, so the link is too generic.",
+    "evidence_a": "Walking nooses and vomit piles beside the hatred-driven apocalypse",
+    "evidence_b": "Macabre corporate rituals and perks at Lumon",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Humor beside menace is common, and the two works differ completely in warmth, look and tone.",
+    "spoiler": false
+  }
+}

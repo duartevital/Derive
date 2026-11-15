@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__gattaca-1997",
+  "a": "breaking-bad-2008",
+  "b": "gattaca-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.746,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Walter White, handed a terminal diagnosis, hides behind the alias Heisenberg. Vincent, handed a predicted thirty-year lifespan, lives as Jerome with borrowed samples. A numeric limit on life pushes each man into a double identity.",
+    "evidence_a": "Walter White's terminal diagnosis and the Heisenberg alias with hat",
+    "evidence_b": "Vincent's predicted thirty-year lifespan and borrowed identity as Jerome",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two works treat the double life in opposite moral registers, so the shared premise is thin and many stories start from a death sentence.",
+    "spoiler": false
+  }
+}

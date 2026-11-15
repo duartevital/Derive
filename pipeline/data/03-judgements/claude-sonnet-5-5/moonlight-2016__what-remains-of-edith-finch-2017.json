@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__what-remains-of-edith-finch-2017",
+  "a": "moonlight-2016",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both split into discrete chapters and share a hushed tenderness, but Moonlight follows one person across three ages while Edith Finch collects unlike deaths of many relatives, so the structural and emotional overlap stays generic.",
+    "evidence_a": "Moonlight's three titled sections with time gaps",
+    "evidence_b": "Edith Finch's sealed bedrooms, each opening a separate episode",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many chaptered works share fragmented structure and elegiac tenderness, so nothing here ties these two together specifically.",
+    "spoiler": false
+  }
+}

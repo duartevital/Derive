@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__roadside-picnic-1972",
+  "a": "max-payne-2001",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have grim fatalism and institutions behind a private loss, but Max's revenge conspiracy and Redrick's alien-litter zone share no specific idea beyond genre-level bleakness.",
+    "evidence_a": "Max, hunting his family's killers through a drug conspiracy",
+    "evidence_b": "Redrick, the stalker selling artifacts from the Zone",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared bleakness and a family-driven protagonist is too generic to pass the swap test.",
+    "spoiler": false
+  }
+}

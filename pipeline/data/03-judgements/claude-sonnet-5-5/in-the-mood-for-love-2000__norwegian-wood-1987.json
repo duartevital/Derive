@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__norwegian-wood-1987",
+  "a": "in-the-mood-for-love-2000",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a quiet, aching melancholy about love and the past, but this fits many restrained romances, and the causes differ (principled restraint versus grief after a suicide).",
+    "evidence_a": "Aching restraint between Mr. Chow and Mrs. Chan",
+    "evidence_b": "Quiet grief of Toru Watanabe's recollection",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared melancholy and nostalgia is generic to literary romance, and the sources of the ache are unrelated.",
+    "spoiler": false
+  }
+}

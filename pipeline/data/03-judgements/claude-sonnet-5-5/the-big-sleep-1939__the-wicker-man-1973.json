@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-wicker-man-1973",
+  "a": "the-big-sleep-1939",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow a lone investigator who refuses sexual temptation, but Marlowe's refusals mark him as decent while Howie's become the trap, and the moods (oppressive noir pressure versus sunlit cheerful menace) differ, so it is only a shared investigation shape.",
+    "evidence_a": "Marlowe refusing both sisters",
+    "evidence_b": "Sergeant Howie refusing the islanders' seductions",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared chaste-investigator and missing-person setup is common to many detective stories and the two works use it to opposite ends.",
+    "spoiler": false
+  }
+}

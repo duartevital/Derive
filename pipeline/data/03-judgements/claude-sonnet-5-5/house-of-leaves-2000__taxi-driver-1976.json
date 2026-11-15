@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__taxi-driver-1976",
+  "a": "house-of-leaves-2000",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Johnny's footnotes and Travis's diary are both private records of a fraying loner, but that is a common device, and the works differ in what the recording does (evasion versus self-justification).",
+    "evidence_a": "Johnny Truant's deteriorating personal footnotes",
+    "evidence_b": "Travis Bickle's diary voice-over",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any story with a diary or confessional narrator and an isolated protagonist would fit the same line.",
+    "spoiler": false
+  }
+}

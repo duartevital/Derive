@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__nebraska-1982",
+  "a": "max-payne-2001",
+  "b": "nebraska-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are bleak and deal with killing and blame, but Max Payne traces its tragedy to a named corporate conspiracy while Nebraska withholds any enemy, and the adrenalized spectacle clashes with the hushed rawness.",
+    "evidence_a": "Max's vengeance widening to a pharmaceutical firm",
+    "evidence_b": "Nebraska's opening murderer awaiting execution",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared gloom and sympathy for killers is generic to noir and folk crime stories, and the works differ on who is to blame.",
+    "spoiler": false
+  }
+}

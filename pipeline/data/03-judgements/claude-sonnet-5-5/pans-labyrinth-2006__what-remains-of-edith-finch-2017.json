@@ -1,0 +1,25 @@
+{
+  "pair": "pans-labyrinth-2006__what-remains-of-edith-finch-2017",
+  "a": "pans-labyrinth-2006",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a comforting fantasy about suffering true, or only needed? Ofelia's faun trials run beside wartime violence and cannot be checked from outside. Edith Finch's imagined versions of relatives' last moments leave the same doubt.",
+    "evidence_a": "Ofelia's fairy-tale trials and the faun, unseen by the captain",
+    "evidence_b": "Edith Finch's imagined fantasy accounts of the Finch family's deaths",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Pan's Labyrinth asks whether the fantasy is real, while Edith Finch asks whether it honors the dead, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

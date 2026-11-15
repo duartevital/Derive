@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__the-metamorphosis-1915",
+  "a": "hades-2020",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a son and a difficult family home, but Zagreus fleeing his father's palace and Gregor confined and discarded by his family are opposite situations, so the link stays at the category of family conflict.",
+    "evidence_a": "Zagreus's repeated escapes from the palace of Hades",
+    "evidence_b": "Gregor Samsa behind the locked bedroom door",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Family estrangement is shared subject matter, and the tone, structure and treatment of the family differ completely.",
+    "spoiler": false
+  }
+}

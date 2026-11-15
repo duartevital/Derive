@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__roadside-picnic-1972",
+  "a": "double-indemnity-1944",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a fatalistic, dry, unsentimental tone and a protagonist who is ruined by a scheme, but this fits many noir and grim genre works and no specific shared structure or image links Neil's insurance fraud to Redrick's zone scavenging.",
+    "evidence_a": "Walter Neff's dictaphone confession",
+    "evidence_b": "Redrick Schuhart, the stalker",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fatalism and grim cynicism are generic, and the confession frame and the interview opening are not the same device.",
+    "spoiler": false
+  }
+}

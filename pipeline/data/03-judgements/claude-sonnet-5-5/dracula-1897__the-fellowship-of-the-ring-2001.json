@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-fellowship-of-the-ring-2001",
+  "a": "dracula-1897",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a company of allies assembled to fight an ancient dark power, which fits many quest stories, and the profiles show no shared handling beyond that category.",
+    "evidence_a": "The hunters pooling diaries and letters against the Count",
+    "evidence_b": "The Fellowship gathered at the council",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Any pair of works with a band of heroes against an evil lord would fit this line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

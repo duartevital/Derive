@@ -1,0 +1,25 @@
+{
+  "pair": "homogenic-1997__the-breakfast-club-1985",
+  "a": "homogenic-1997",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is raw vulnerability turning to fragile hope, which fits many works, and the concrete elements (volcanic Iceland in sound, a single-day school detention) share no specific idea.",
+    "evidence_a": "Homogenic's screams and chant ending in expansive tenderness",
+    "evidence_b": "The Breakfast Club's confessions and raised fist",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragile hope after raw disclosure is a generic emotional arc, not a shared specific idea.",
+    "spoiler": false
+  }
+}

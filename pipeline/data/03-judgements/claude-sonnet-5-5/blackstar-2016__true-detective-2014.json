@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__true-detective-2014",
+  "a": "blackstar-2016",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are brooding and noir-tinged, but that is a shared genre mood. Blackstar's staged death and withheld confession have no counterpart in True Detective's case-driven, memory-unreliable investigations.",
+    "evidence_a": "The black star and the refrain 'I can't give everything away'",
+    "evidence_b": "The 17-year hunt of the Louisiana detectives",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Brooding menace and withheld answers are generic dark-tone traits that would fit many noir works.",
+    "spoiler": false
+  }
+}

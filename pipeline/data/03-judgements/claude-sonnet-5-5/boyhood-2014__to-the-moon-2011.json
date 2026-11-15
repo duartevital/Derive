@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__to-the-moon-2011",
+  "a": "boyhood-2014",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a quiet domestic melancholy built from small things, but that is a broad tone shared by many intimate dramas, and the forward year-by-year telling and the backward memory-mystery do not share a deeper idea.",
+    "evidence_a": "Small losses such as a moved house and a cut of hair",
+    "evidence_b": "Paper rabbits and mementos linking memories",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Tender melancholy from small objects fits countless quiet dramas, so the link passes no swap test.",
+    "spoiler": false
+  }
+}

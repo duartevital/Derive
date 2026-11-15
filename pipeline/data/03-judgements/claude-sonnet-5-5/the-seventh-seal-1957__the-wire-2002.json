@@ -1,0 +1,25 @@
+{
+  "pair": "the-seventh-seal-1957__the-wire-2002",
+  "a": "the-seventh-seal-1957",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Gallows humor and bleakness appear in both, but this is common to many grim dramas, and the Seventh Seal's metaphysical dread and The Wire's institutional anger are different in kind.",
+    "evidence_a": "The squire's bitter gallows wit",
+    "evidence_b": "Weary professionals' dry sarcasm",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dark humor fails the swap test, since any bleak drama pairs it with sorrow.",
+    "spoiler": false
+  }
+}

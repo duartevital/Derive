@@ -1,0 +1,25 @@
+{
+  "pair": "nevermind-1991__the-master-and-margarita-1967",
+  "a": "nevermind-1991",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is pleasure mixed with unease, which fits any dark comedy or catchy dark pop, and the works otherwise differ in era, medium, target and structure.",
+    "evidence_a": "Catchy, childlike melodies carrying disturbing content",
+    "evidence_b": "Woland's retinue's slapstick pranks over a climate of fear",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Sweet melody over dark lyrics and farce over state terror are different mechanisms, so the shared mood is only a loose analogy.",
+    "spoiler": false
+  }
+}

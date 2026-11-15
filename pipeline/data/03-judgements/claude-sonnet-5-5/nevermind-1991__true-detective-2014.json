@@ -1,0 +1,25 @@
+{
+  "pair": "nevermind-1991__true-detective-2014",
+  "a": "nevermind-1991",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Nevermind's quiet-verse, loud-chorus surges and sweet-and-sour menace have no real counterpart in True Detective's slow, brooding, attritional dread, so the overlap is only general grimness.",
+    "evidence_a": "Quiet verse exploding into loud chorus",
+    "evidence_b": "Brooding menace of the Louisiana investigation",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared darkness and alienation is generic and would fit many albums and crime series.",
+    "spoiler": false
+  }
+}

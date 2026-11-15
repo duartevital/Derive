@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__wild-strawberries-1957",
+  "a": "stand-by-me-1986",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a one-trip frame tied to memory and elegy, but Stand by Me is a linear flashback to a corpse climax while Wild Strawberries blends dreams with an anticlimactic ceremony, so the link stays generic.",
+    "evidence_a": "The boys' walk along the railroad tracks to the corpse",
+    "evidence_b": "The long car ride to the honorary degree ceremony",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many journey-and-memory films share this frame, so the pairing says little that is specific to these two.",
+    "spoiler": false
+  }
+}

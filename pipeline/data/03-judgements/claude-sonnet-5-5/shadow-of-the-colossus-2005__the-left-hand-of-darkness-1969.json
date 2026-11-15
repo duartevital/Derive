@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__the-left-hand-of-darkness-1969",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have restrained grief and lonely travel across empty terrain, but that is a broad category, and the profiles show no shared concrete idea beyond it.",
+    "evidence_a": "The hero's long silent rides across the empty land",
+    "evidence_b": "The two-person trek across the ice sheet",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Quiet melancholy in a bleak landscape fits many works, so the link would pass the swap test for countless others.",
+    "spoiler": false
+  }
+}

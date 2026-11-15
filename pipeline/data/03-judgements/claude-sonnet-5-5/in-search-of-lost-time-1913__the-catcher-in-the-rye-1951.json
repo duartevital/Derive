@@ -1,0 +1,25 @@
+{
+  "pair": "in-search-of-lost-time-1913__the-catcher-in-the-rye-1951",
+  "a": "in-search-of-lost-time-1913",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a digressive first-person retelling that withholds its central wounds, but the tone, scale and purpose differ, and many other memory narratives would fit the same sentence.",
+    "evidence_a": "The narrator's associative retrospective, triggered by the cake dipped in tea",
+    "evidence_b": "Holden's digressive weekend account with the dead brother mentioned obliquely",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Digressive first-person memory narration is shared by many novels, and the two books treat memory and voice in opposite ways.",
+    "spoiler": false
+  }
+}

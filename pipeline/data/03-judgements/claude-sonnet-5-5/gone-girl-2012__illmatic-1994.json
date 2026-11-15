@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__illmatic-1994",
+  "a": "gone-girl-2012",
+  "b": "illmatic-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gone Girl's curated, performed selves in a hollowed marriage have no real counterpart in Illmatic's documentary insistence on one housing development, so the link is only loose talk of authenticity.",
+    "evidence_a": "Amy's forged diary and curated self",
+    "evidence_b": "Nas's named streets and rooftops in the Queensbridge projects",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Authenticity versus performance appears in countless works, and the two treat it in opposite ways with different stakes.",
+    "spoiler": false
+  }
+}

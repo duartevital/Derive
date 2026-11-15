@@ -1,0 +1,25 @@
+{
+  "pair": "the-breakfast-club-1985__the-haunting-of-hill-house-1959",
+  "a": "the-breakfast-club-1985",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both confine a small group in one building, but the library detention bonds its group while Hill House turns its group on Eleanor, so the shared claustrophobia is only a setting category.",
+    "evidence_a": "The school library as a locked room",
+    "evidence_b": "Hill House sealing in four guests",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Confinement of a small group is generic, and the two works use it toward opposite ends, solidarity versus expulsion.",
+    "spoiler": false
+  }
+}

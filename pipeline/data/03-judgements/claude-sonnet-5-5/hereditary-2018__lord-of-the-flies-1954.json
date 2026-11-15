@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__lord-of-the-flies-1954",
+  "a": "hereditary-2018",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread and a severed head are shared, but one is about a hidden plan arranging a family and the other about children's own savagery, so the link rests on genre-level mood.",
+    "evidence_a": "Dread in the family home",
+    "evidence_b": "Pig's head on a stick swarming with flies",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and a rationalist's death are common to many horror and tragedy works, so nothing here is specific to these two.",
+    "spoiler": false
+  }
+}

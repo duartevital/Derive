@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__dracula-1897",
+  "a": "celeste-2018",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Celeste's inner struggle with a dark double and Dracula's external invasion by a predator share only a loose haunted-mirror motif, so no specific idea connects them.",
+    "evidence_a": "Madeline's dark double",
+    "evidence_b": "Dracula's missing mirror reflection",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Mirrors and a haunted setting appear in both, but they serve opposite purposes and do not form a shared idea.",
+    "spoiler": false
+  }
+}

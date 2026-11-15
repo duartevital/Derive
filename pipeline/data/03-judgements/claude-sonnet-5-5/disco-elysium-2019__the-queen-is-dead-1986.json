@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__the-queen-is-dead-1986",
+  "a": "disco-elysium-2019",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared gallows humour beside despair is common to many bleak works, and the concrete elements (amnesiac detective's inner voices, performed martyrdom and anti-monarchy satire) do not meet on one specific idea.",
+    "evidence_a": "Hungover detective arguing with his inner voices",
+    "evidence_b": "Black-comic barbs beside talk of death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Humour undercutting hopelessness describes countless melancholic works, so the link would pass for almost any pairing in that mood.",
+    "spoiler": false
+  }
+}

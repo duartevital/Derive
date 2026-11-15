@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__the-big-sleep-1939",
+  "a": "max-payne-2001",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a wry hard-boiled first-person voice in a corrupt city, which is shared noir genre convention and would hold for many other noir works.",
+    "evidence_a": "Max's metaphor-laden hard-boiled inner voice",
+    "evidence_b": "Marlowe's wisecracking, simile-heavy narration",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any noir pairing shares a laconic narrator and a rotten city, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

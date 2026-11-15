@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__mezzanine-1998",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "mezzanine-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The black monolith and the black beetle on white are a surface echo, and the textures differ: 2001 is airy, silent and immaculate, while Mezzanine is crowded, murky and bass-heavy.",
+    "evidence_a": "black rectangular monolith",
+    "evidence_b": "Black beetle on white",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A single black emblem on white is a thin visual coincidence, and the actual moods (cold awe versus claustrophobic dread) diverge.",
+    "spoiler": false
+  }
+}

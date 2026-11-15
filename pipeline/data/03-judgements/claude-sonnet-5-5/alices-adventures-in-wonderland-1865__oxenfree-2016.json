@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__oxenfree-2016",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "oxenfree-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both disorient, but Alice's playful, comic dizziness from size changes and nonsense rules differs from Oxenfree's wistful dread of time loops and ghosts, so the overlap is generic.",
+    "evidence_a": "Alice's size changes after Drink me and Eat me",
+    "evidence_b": "Oxenfree's time loops and doubled selves",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Disorientation and a shaky sense of self appear in many works, and the tone and cause differ here.",
+    "spoiler": false
+  }
+}

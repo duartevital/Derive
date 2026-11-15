@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__watership-down-1972",
+  "a": "catch-22-1961",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature people fleeing leaders who spend lives carelessly, but that is a broad shared setup. Catch-22's comic circular logic and Watership Down's earnest quest differ, and Yossarian's escape comes only at the end.",
+    "evidence_a": "Yossarian fearing the commanders who raise the mission quota",
+    "evidence_b": "Fiver's warning dismissed by the Threarah",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Plenty of works have outcasts leaving a corrupt authority, so the link says little about these two.",
+    "spoiler": false
+  }
+}

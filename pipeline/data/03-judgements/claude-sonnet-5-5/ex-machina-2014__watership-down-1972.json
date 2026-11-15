@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__watership-down-1972",
+  "a": "ex-machina-2014",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.759,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a closed domain with a hidden cost to guests, but Ex Machina's captive-mind test and Watership Down's snare warren and migrating outcasts are not the same idea, so the link is only loose analogy.",
+    "evidence_a": "Nathan's locked compound with glass rooms",
+    "evidence_b": "The snare warren with plentiful food",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The comfortable-trap parallel is superficial, since Ex Machina is about judging a made mind and the warren is about communal denial.",
+    "spoiler": false
+  }
+}

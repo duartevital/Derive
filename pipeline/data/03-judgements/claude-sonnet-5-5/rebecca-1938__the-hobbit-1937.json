@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__the-hobbit-1937",
+  "a": "rebecca-1938",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Rebecca's Gothic dread, shrine to a dead wife and nameless timid narrator have no real counterpart in The Hobbit's cosy episodic quest, so only the shared 1930s date and English setting connect them.",
+    "evidence_a": "Mrs de Winter, the nameless narrator in Manderley",
+    "evidence_b": "Bilbo Baggins leaving his round-doored burrow",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both feature a timid protagonist who gains confidence, but that is a generic arc and the tone, structure and stakes differ completely.",
+    "spoiler": false
+  }
+}

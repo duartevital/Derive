@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__the-hobbit-1937",
+  "a": "earthbound-1994",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair cosy humour with darker turns, but that is common to many adventures, and the shapes differ: EarthBound swings between jokes and dread throughout, while The Hobbit darkens only late.",
+    "evidence_a": "Cheery, quirky warmth with cosmic menace",
+    "evidence_b": "Bilbo's cosy, teasing narrator",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many light-hearted quest stories pair cosy humour with a darker turn, so the link is generic.",
+    "spoiler": false
+  }
+}

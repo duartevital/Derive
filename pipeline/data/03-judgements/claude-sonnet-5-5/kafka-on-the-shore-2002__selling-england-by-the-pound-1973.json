@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__selling-england-by-the-pound-1973",
+  "a": "kafka-on-the-shore-2002",
+  "b": "selling-england-by-the-pound-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.748,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Kafka on the Shore is about fate, dreams and split souls, while Selling England by the Pound satirizes commerce eating English tradition, so they share only a loose whimsical tone and nothing specific.",
+    "evidence_a": "Entrance stone and the flute made of cat souls",
+    "evidence_b": "A price tag on a nation",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Playful strangeness alongside melancholy is true of countless works and does not make a concrete shared idea.",
+    "spoiler": false
+  }
+}

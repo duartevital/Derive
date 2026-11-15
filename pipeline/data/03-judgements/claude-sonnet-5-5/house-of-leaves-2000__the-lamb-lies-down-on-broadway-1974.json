@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__the-lamb-lies-down-on-broadway-1974",
+  "a": "house-of-leaves-2000",
+  "b": "the-lamb-lies-down-on-broadway-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix claustrophobic dread with dark comedy and underground labyrinths, but that is shared mood and setting, and the works handle it differently, one through scholarly apparatus and the other through a dream-logic quest.",
+    "evidence_a": "The ash-gray labyrinth hallway inside the house",
+    "evidence_b": "Cages of stalactites and stalagmites closing in",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared dread and dark comedy in an underground maze fits many horror and surreal works, so it is a category match rather than a specific idea.",
+    "spoiler": false
+  }
+}

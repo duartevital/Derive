@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-haunting-of-hill-house-1959",
+  "a": "taxi-driver-1976",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Travis's loneliness hardens into a mission against the city, while Eleanor's turns into attachment to the house, so the shared lonely-outsider frame is generic and the two handle it in different ways.",
+    "evidence_a": "Travis Bickle, the insomniac cabbie who keeps a journal",
+    "evidence_b": "Eleanor, who comes to see Hill House as home",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about an isolated protagonist with a distorted view of reality would fit this link equally well.",
+    "spoiler": false
+  }
+}

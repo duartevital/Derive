@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__what-remains-of-edith-finch-2017",
+  "a": "dark-souls-2011",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a past together from fragments found while exploring, but that is common environmental storytelling, and their moods and questions differ (a dying age and hollowing versus a family's disputed curse and grief).",
+    "evidence_a": "Backstory assembled from item descriptions and half-told legends",
+    "evidence_b": "Sealed bedrooms each telling one unreliable death story",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fragmentary lore discovery is shared by many exploration games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

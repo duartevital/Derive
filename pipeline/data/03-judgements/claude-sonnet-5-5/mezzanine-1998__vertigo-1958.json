@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__vertigo-1958",
+  "a": "mezzanine-1998",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry brooding dread and melancholy, but the album's sealed, bass-heavy sampling and the film's sunlit, hypnotic obsession plot share no specific concrete idea.",
+    "evidence_a": "Mezzanine's low, sealed room of bass and fuzz",
+    "evidence_b": "Scottie's circling pursuit of Madeleine",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and melancholy are shared by countless dark works, so the link is generic mood.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__stalker-1979",
+  "a": "norwegian-wood-1987",
+  "b": "stalker-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and melancholic, but Norwegian Wood's quiet grief over a friend's suicide and Stalker's spiritual quest through the Zone share only a general weariness that fits many slow, sad works.",
+    "evidence_a": "Narrator's quiet grief after Kizuki's suicide",
+    "evidence_b": "The guide's tears and weary expedition",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared slowness and melancholy are generic and the concrete elements on each side connect only through a vague tone.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__night-in-the-woods-2017",
+  "a": "american-gods-2001",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a town's survival worth the people quietly sacrificed for it? Lakeside in American Gods prospers under a hidden protector. Possum Springs in Night in the Woods, hollowed by closed mines, hides a god in its mine.",
+    "evidence_a": "Lakeside, the peaceful town sustained by a protector who kills a child each year",
+    "evidence_b": "Possum Springs, the declining mining town feeding the marginal to an entity in the mine",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The shared idea sits in late reveals of both works, and the two towns sit in different moods and contexts: one prosperous, one in decline.",
+    "spoiler": true
+  }
+}

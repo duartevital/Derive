@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__roadside-picnic-1972",
+  "a": "journey-2012",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a journey through a ruined, alien-touched landscape, but Journey's wordless solidarity and hushed awe contrast with Roadside Picnic's grimy, profit-driven fatalism, so no specific shared idea holds.",
+    "evidence_a": "The tiny traveler crossing the desert toward the glowing mountain",
+    "evidence_b": "Stalkers scavenging the Zone",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a goal that cannot be fully understood, but this is too generic to carry a line.",
+    "spoiler": false
+  }
+}

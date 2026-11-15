@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__undertale-2015",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a win still count when the opponent never sought the fight? Wander's sixteen giants in Shadow of the Colossus fall under pillars of light that feel like loss. Undertale puts a Spare option beside every kill.",
+    "evidence_a": "Wander slaying the giants, each marked by a pillar of light",
+    "evidence_b": "The Spare versus kill options in every encounter",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Undertale lets the player refuse violence while Shadow of the Colossus forces every kill, so the two handle the question in opposite ways, and other games also question killing.",
+    "spoiler": false
+  }
+}

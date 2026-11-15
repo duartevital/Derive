@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__the-left-hand-of-darkness-1969",
+  "a": "norwegian-wood-1987",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are restrained, retrospective first-person tellings about grief and slow intimacy, but that quiet tone is common to many literary works and the profiles give no distinctive shared element.",
+    "evidence_a": "The narrator's retrospective, quiet grief",
+    "evidence_b": "Genly Ai's report-like account of slow-building intimacy",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Restrained grief and slow intimacy in a retrospective voice fits countless novels, so it fails the swap test.",
+    "spoiler": false
+  }
+}

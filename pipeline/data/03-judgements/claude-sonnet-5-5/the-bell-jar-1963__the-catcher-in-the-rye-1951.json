@@ -1,0 +1,25 @@
+{
+  "pair": "the-bell-jar-1963__the-catcher-in-the-rye-1951",
+  "a": "the-bell-jar-1963",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Esther's numbness about the father who died when she was nine echoes Holden's flat claims of boredom over his dead brother Allie. In each, a wry confessional voice circles an old loss it never directly mourns.",
+    "evidence_a": "Esther, whose father died when she was nine",
+    "evidence_b": "Holden and his dead brother Allie's baseball glove",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is the most obvious pairing of two canonical first-person coming-of-age novels, and grief displaced into sardonic detachment is common in confessional narration.",
+    "spoiler": false
+  }
+}

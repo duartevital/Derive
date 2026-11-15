@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__majoras-mask-2000",
+  "a": "dark-souls-2011",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Knowledge is the only thing that survives a reset. The Chosen Undead dies at bonfires and learns enemy placements and shortcuts. Link rewinds to the first morning and relearns the townspeople's schedules before the moon falls.",
+    "evidence_a": "Bonfire deaths and memorised enemy placements and shortcuts",
+    "evidence_b": "Link's seventy-two-hour loop and the townspeople's schedules",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many games and loop stories turn failure into learning, and Dark Souls has no true time reset, only respawning, so the structures differ.",
+    "spoiler": false
+  }
+}

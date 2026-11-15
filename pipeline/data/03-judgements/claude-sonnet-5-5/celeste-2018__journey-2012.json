@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__journey-2012",
+  "a": "celeste-2018",
+  "b": "journey-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are linear mountain ascents about perseverance, but Celeste's inner struggle with a dark double and Journey's wordless bond with strangers are different ideas, so the overlap is mostly the shared mountain-climb setup.",
+    "evidence_a": "The mountain summit and Celeste's dark double",
+    "evidence_b": "The distant glowing-peaked mountain",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pilgrimage or climbing story shares persistence toward a peak, and the two handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

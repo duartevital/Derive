@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__the-leftovers-2014",
+  "a": "grim-fandango-1998",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The overlap is only a loose echo of searching versus settling, since Grim Fandango frames it as a corrupt afterlife bureaucracy and The Leftovers as unexplained grief, so the link rests on generic death and loss.",
+    "evidence_a": "Souls who give up the trek and settle into jobs in the in-between place",
+    "evidence_b": "Mourners choosing between searching for the Departed and moving on",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about death or grief would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "selling-england-by-the-pound-1973__the-stanley-parable-2013",
+  "a": "selling-england-by-the-pound-1973",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have dry English irony and a view of empty routine, but the targets and methods differ (cultural commodification versus authored choice), so the overlap is general British wryness that many works share.",
+    "evidence_a": "Snooty irony toward working-class youth going nowhere",
+    "evidence_b": "The narrator's deadpan commentary on employee 427",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared British dryness and pointless-routine satire is generic and does not connect the works' actual ideas.",
+    "spoiler": false
+  }
+}

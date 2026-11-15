@@ -1,0 +1,25 @@
+{
+  "pair": "mrs-dalloway-1925__oxenfree-2016",
+  "a": "mrs-dalloway-1925",
+  "b": "oxenfree-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Septimus sees his dead comrade Evans in the middle of a bright London day. Alex's night on Edwards Island is breached by wartime dead who never found rest. In each, one short span cannot keep the unsettled past out.",
+    "evidence_a": "Septimus, the shell-shocked veteran, and his dead comrade Evans's apparition",
+    "evidence_b": "Alex on Edwards Island, where wartime dead speak as voices through her friends",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Past intruding on a bounded time span is common, and one side is a realist novel while the other is a supernatural time-loop story, so the haunting is literal in one and psychological in the other.",
+    "spoiler": false
+  }
+}

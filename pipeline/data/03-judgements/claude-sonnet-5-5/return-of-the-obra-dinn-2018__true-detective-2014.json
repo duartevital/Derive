@@ -1,0 +1,25 @@
+{
+  "pair": "return-of-the-obra-dinn-2018__true-detective-2014",
+  "a": "return-of-the-obra-dinn-2018",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both reconstruct a past crime out of order, but that is shared detective structure, and Obra Dinn's frozen-moment deduction differs from True Detective's failing memory across timelines.",
+    "evidence_a": "Obra Dinn's out-of-order reconstruction of sixty deaths",
+    "evidence_b": "True Detective's three-timeline case",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any mystery told across time periods fits this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hotline-miami-2012__taxi-driver-1976",
+  "a": "hotline-miami-2012",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Travis Bickle, the insomniac cabbie, draws us into his private logic until his coming violence feels almost reasonable. Hotline Miami's masked killer does it with combo scores and pulsing music, then drops to silence over the bodies.",
+    "evidence_a": "Hotline Miami's combo scores and music that drops to quiet over scattered bodies",
+    "evidence_b": "Travis Bickle's diary voice-over and insomniac build toward violence",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two handle complicity differently, since one seduces through interactive reward and the other through a narrator's closeness, and the pairing is a well-known influence link.",
+    "spoiler": false
+  }
+}

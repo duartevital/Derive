@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__the-seventh-seal-1957",
+  "a": "gone-girl-2012",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is dark wit under dread, which fits many bleak works, and the themes (staged marriage and media trial against divine silence and a chess game with Death) do not meet on any concrete shared idea.",
+    "evidence_a": "Caustic wit under dread in Gone Girl",
+    "evidence_b": "The squire's gallows humour in The Seventh Seal",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dark humour over dread is a generic mood shared by countless works and does not link these two specifically.",
+    "spoiler": false
+  }
+}

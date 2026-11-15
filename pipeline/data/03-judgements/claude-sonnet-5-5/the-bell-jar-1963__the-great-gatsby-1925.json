@@ -1,0 +1,25 @@
+{
+  "pair": "the-bell-jar-1963__the-great-gatsby-1925",
+  "a": "the-bell-jar-1963",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show glossy social surfaces over disillusionment in a single first-person summer, but Esther's suffocating role-narrowing and Gatsby's class barrier and reinvented past are different concerns, so the link stays at era and general tone.",
+    "evidence_a": "Esther's Manhattan internship and the glass jar",
+    "evidence_b": "Gatsby's lavish parties and the green light",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Glamour hiding emptiness and a retrospective narrator fit many American novels, so the pairing rests on category.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__the-wire-2002",
+  "a": "grim-fandango-1998",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared idea of doing right inside a corrupt institution fits many crime and satire stories, and the works differ sharply in tone and resolution, so the link is generic.",
+    "evidence_a": "Manny, a reaper-salesman in a travel agency with forged tickets",
+    "evidence_b": "Baltimore institutions that scapegoat those who commit to them",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Corrupt institutions crushing individuals is true of countless noir and satire works, and Grim Fandango ends in earned grace while The Wire refuses it.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__return-of-the-obra-dinn-2018",
+  "a": "gattaca-1997",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both reduce people to records, but Gattaca's profile sorts the living while the Obra Dinn ledger catalogues the dead, so the handling differs and the link is too loose.",
+    "evidence_a": "Genetic profile scanned at every door",
+    "evidence_b": "Ledger of sketched faces and causes of death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about bureaucratic record-keeping would fit this line equally well.",
+    "spoiler": false
+  }
+}

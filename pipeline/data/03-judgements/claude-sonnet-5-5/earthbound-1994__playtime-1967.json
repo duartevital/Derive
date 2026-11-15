@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__playtime-1967",
+  "a": "earthbound-1994",
+  "b": "playtime-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are comic outsider portraits of a Western place, but EarthBound's warm Americana parody and cosmic prayer quest share no specific idea with Playtime's cold, glassy critique of modernity.",
+    "evidence_a": "Affectionate parody of Americana, such as payphones and hippies",
+    "evidence_b": "Sterile glass Paris with landmarks seen only in reflections",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared outsider's gaze on a foreign culture is mere category, and the tone and purpose of each work are opposite.",
+    "spoiler": false
+  }
+}

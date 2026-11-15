@@ -1,0 +1,25 @@
+{
+  "pair": "pans-labyrinth-2006__spirited-away-2001",
+  "a": "pans-labyrinth-2006",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A laden table in a magic world is a trap for a child. Ofelia is warned off the Pale Man's banquet grapes. Chihiro's parents gorge on food meant for others and become pigs. Appetite is the danger.",
+    "evidence_a": "Forbidden grapes at the Pale Man's laden banquet table",
+    "evidence_b": "Chihiro's parents eating food meant for others and turning into pigs",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The forbidden food trap is a stock fairy-tale motif, and the two works use it for different ends: disobedience as virtue in one, consumer greed in the other.",
+    "spoiler": false
+  }
+}

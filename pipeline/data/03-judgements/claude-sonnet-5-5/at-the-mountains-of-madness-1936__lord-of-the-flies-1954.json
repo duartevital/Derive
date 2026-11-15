@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__lord-of-the-flies-1954",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the monster only a mirror of those who fear it? The explorers' own dissections of the Elder Things echo the violence they condemn, as the boys' imagined beast, born from a dead pilot on a parachute, echoes them.",
+    "evidence_a": "The explorers' dissections of the Elder Things, whose violence mirrors theirs",
+    "evidence_b": "The imagined beast sustained by the dead pilot on a parachute",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many monster stories from Frankenstein onward treat the monster as a mirror, and the beast in Lord of the Flies is imagined while the Elder Things are real.",
+    "spoiler": false
+  }
+}

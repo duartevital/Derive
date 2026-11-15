@@ -1,0 +1,25 @@
+{
+  "pair": "the-lamb-lies-down-on-broadway-1974__the-shining-1980",
+  "a": "the-lamb-lies-down-on-broadway-1974",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Rael chases his numbered brother through closing caves and cages. Jack Torrance moves among mirrors, twin girls and two Gradys in a hotel that traps him. The confining place turns into a study of a self with a double.",
+    "evidence_a": "Rael's numbered brother, stamped on the forehead, in the cages of stalactites",
+    "evidence_b": "Jack Torrance among mirrors, the twin girls and the two Gradys in the Overlook",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Doubles and mirrored selves are a common device, and the full payoff in each work sits in a late reveal, so the link rests on shared motif more than shared handling.",
+    "spoiler": true
+  }
+}

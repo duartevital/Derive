@@ -1,0 +1,25 @@
+{
+  "pair": "the-lion-the-witch-and-the-wardrobe-1950__watership-down-1972",
+  "a": "the-lion-the-witch-and-the-wardrobe-1950",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The closest ties are cozy dread over a gentle surface and a dismissed child's warning, but these fit many animal or portal fantasies and the sweets versus snare-warren parallel is too loose.",
+    "evidence_a": "Tumnus's tea by the fire beside secret police",
+    "evidence_b": "Pleasant warren with a snare",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Edmund's sweets tempt one boy into betrayal while the warren's comforts lull a whole group, so the two traps differ in kind and effect.",
+    "spoiler": false
+  }
+}

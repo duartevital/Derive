@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__shadow-of-the-colossus-2005",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both withhold backstory and end in guilt and loneliness, but Bartleby's passive refusal inside a crowded office has no real counterpart in the active, killing quest of a lone hero in an emptied land.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Wander's cycle of slaying the sixteen giants",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Shared guilt and withheld backstory are generic traits, and the two works handle them in opposite ways, one through passivity and one through action.",
+    "spoiler": false
+  }
+}

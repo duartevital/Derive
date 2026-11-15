@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__the-little-prince-1943",
+  "a": "norwegian-wood-1987",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are retrospective, melancholy memorials to a lost companion, but that is a broad shared tone, and the realist Tokyo student grief and the desert fable differ too much in what drives the ache for a specific line.",
+    "evidence_a": "The narrator recalling his student years after hearing a familiar tune",
+    "evidence_b": "The narrator mourning the little prince in the desert",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many grief memoirs and elegiac novels share a looking-back narrator mourning a lost friend, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

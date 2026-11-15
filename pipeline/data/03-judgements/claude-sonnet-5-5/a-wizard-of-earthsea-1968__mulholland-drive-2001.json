@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__mulholland-drive-2001",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have dreamlike dread and a self-made menace, but Earthsea resolves in reconciliation and Mulholland Drive in despair, and the guilt link rests on late reveals.",
+    "evidence_a": "The nameless shadow pursuing Ged",
+    "evidence_b": "The monstrous figure behind the diner",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared dread is generic to dream-logic stories, and the deeper guilt and projection link only works by leaning on each work's ending.",
+    "spoiler": false
+  }
+}

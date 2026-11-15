@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__the-shining-1980",
+  "a": "stand-by-me-1986",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch on writers and damaged fathers, but one is a warm, elegiac coming-of-age walk and the other a cold, undecidable haunting, so no specific shared idea survives the swap test.",
+    "evidence_a": "The narrator's written memoir",
+    "evidence_b": "Repeated proverb typed on stacked pages",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Writer figures and bad fathers appear in many works, and the moods and structures here are opposed.",
+    "spoiler": false
+  }
+}

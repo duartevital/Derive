@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__the-big-sleep-1939",
+  "a": "animals-1977",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both depict a corrupt society and a glimmer of decency, but that is broad, and the moods differ: the album's sneering allegorical rage against a flock rising has no counterpart in the novel's weary, lone-detective cynicism.",
+    "evidence_a": "Dogs, pigs and sheep as classes",
+    "evidence_b": "Marlowe refusing bribes in corrupt Los Angeles",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared corruption and hypocrisy of the wealthy is generic to social satire and noir, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

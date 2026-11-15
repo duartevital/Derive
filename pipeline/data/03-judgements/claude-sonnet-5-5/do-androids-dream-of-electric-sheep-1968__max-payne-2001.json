@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__max-payne-2001",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both have a killer doubting his moral standing, but that is generic noir, and the books's empathy test and counterfeit animals have no counterpart in Max's vengeance against a drug conspiracy.",
+    "evidence_a": "Deckard hunting androids under the empathy test",
+    "evidence_b": "Max Payne killing hundreds in his vengeance hunt",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared moral question about a killer's claim to justice fits many noir and hunter stories, so it fails the swap test.",
+    "spoiler": false
+  }
+}

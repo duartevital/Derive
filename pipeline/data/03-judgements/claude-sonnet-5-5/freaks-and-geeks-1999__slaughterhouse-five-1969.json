@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__slaughterhouse-five-1969",
+  "a": "freaks-and-geeks-1999",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Can a story stay honest about its subject by refusing to make it glamorous? Freaks and Geeks keeps its burnouts and nerds uncool and humiliated. Slaughterhouse-Five promises that its soldiers will be shown as babies, not heroes.",
+    "evidence_a": "Freaks and Geeks refusing cool characters and celebrity cameos for its burnouts and mathletes",
+    "evidence_b": "The narrator's promise that the soldiers will be shown as babies, not glamorous figures",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Anti-glamour realism is a common stance, and teenage embarrassment and wartime atrocity are tonally far apart, so the link may be too loose.",
+    "spoiler": false
+  }
+}

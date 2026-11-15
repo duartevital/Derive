@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__watership-down-1972",
+  "a": "dracula-1897",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a band of companions pooling talents against a threat, which fits many adventure stories, and the two books treat purity, tyranny and mercy in unrelated ways.",
+    "evidence_a": "The hunters pooling diaries and letters against Count Dracula",
+    "evidence_b": "Hazel's band of outcasts, each with a different skill",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared band-of-allies structure is generic, and the tone and stakes of the two books differ too much for it to hold.",
+    "spoiler": false
+  }
+}

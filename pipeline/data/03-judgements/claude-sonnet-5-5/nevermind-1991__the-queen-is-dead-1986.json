@@ -1,0 +1,25 @@
+{
+  "pair": "nevermind-1991__the-queen-is-dead-1986",
+  "a": "nevermind-1991",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Outsider pain that is aware it doubles as a bid for fame. Nevermind turns loneliness into a mass-market hit that contradicts its stance against the establishment. The Queen Is Dead has a speaker who would rather be famous than righteous.",
+    "evidence_a": "Nevermind's mass-market success contradicting its stance against the establishment",
+    "evidence_b": "The speaker who would rather be famous than righteous",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Nevermind's contradiction comes from its success while the Smiths speaker openly admits craving fame, so the shared handling is looser than it sounds, and this is a predictable alternative rock pairing.",
+    "spoiler": false
+  }
+}

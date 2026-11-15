@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__yume-nikki-2004",
+  "a": "night-in-the-woods-2017",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature aimless wandering with creeping unease, but Night in the Woods is a chatty, social, plot-driven story and Yume Nikki is silent, solitary and plotless, so the shared mood is only generic.",
+    "evidence_a": "Mae wandering Possum Springs",
+    "evidence_b": "Madotsuki exploring the dream hub of doors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wandering with unease and a diary appears in many exploration games, and the two differ sharply in dialogue, community and explanation.",
+    "spoiler": false
+  }
+}

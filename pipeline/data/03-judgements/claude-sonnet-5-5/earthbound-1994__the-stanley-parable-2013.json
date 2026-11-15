@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__the-stanley-parable-2013",
+  "a": "earthbound-1994",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix jokes with unease and break the fourth wall, but EarthBound's cosmic dread and warm Americana differ from The Stanley Parable's sterile office irony, and the shared idea fits many self-aware comic games.",
+    "evidence_a": "Goofy surface over cosmic dread",
+    "evidence_b": "Narrator's deadpan voice and creeping unease",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Self-aware humor over darkness is a common pairing and does not tie to a concrete shared element in each work.",
+    "spoiler": false
+  }
+}

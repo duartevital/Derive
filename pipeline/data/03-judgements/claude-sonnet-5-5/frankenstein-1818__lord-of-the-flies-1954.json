@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__lord-of-the-flies-1954",
+  "a": "frankenstein-1818",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the monster born or made? Frankenstein's creature teaches himself to read and is shunned for his looks alone. The stranded boys fear an imagined beast that the telling places inside themselves.",
+    "evidence_a": "The creature, who educates himself and is rejected for his appearance",
+    "evidence_b": "The boys' imagined beast on the island, suggested to be inside them",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two answer the question in opposite ways, rejection making a monster versus innate savagery, and this is a standard school-syllabus pairing.",
+    "spoiler": false
+  }
+}

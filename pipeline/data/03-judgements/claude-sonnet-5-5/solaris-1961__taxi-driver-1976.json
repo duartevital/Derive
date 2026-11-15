@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1961__taxi-driver-1976",
+  "a": "solaris-1961",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a sealed-off, claustrophobic isolation, but Solaris's cramped station and unreadable alien ocean share no specific idea with Taxi Driver's cab and one man's festering rage.",
+    "evidence_a": "The hovering station where each crew member's visitor stays hidden",
+    "evidence_b": "Travis Bickle's cab and diary voice-over",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic isolation is a generic mood shared by countless works, so it fails the swap test.",
+    "spoiler": false
+  }
+}

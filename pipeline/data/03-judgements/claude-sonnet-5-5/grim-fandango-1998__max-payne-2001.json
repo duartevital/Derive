@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__max-payne-2001",
+  "a": "grim-fandango-1998",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share deadpan hardboiled noir tone and a conspiracy that widens, but that is genre convention, and one is about earning redemption while the other is about hollow vengeance.",
+    "evidence_a": "Manny Calavera's wisecracking reaper-salesman voice",
+    "evidence_b": "Max Payne's gravelly, simile-laden inner narration",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Wry noir narration and a layered conspiracy appear in nearly every noir pastiche, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__grim-fandango-1998",
+  "a": "freaks-and-geeks-1999",
+  "b": "grim-fandango-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comedy with melancholy, but that is generic, and the suburban high school realism and the noir afterlife share no specific idea that survives the swap test.",
+    "evidence_a": "Quiet melancholy beneath comedy in the freaks and geeks strands",
+    "evidence_b": "Wry gallows humor of Manny Calavera's afterlife travel agency",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Humor over sadness and a fixed-year structure are too loose to be a real shared idea.",
+    "spoiler": false
+  }
+}

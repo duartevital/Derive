@@ -1,0 +1,25 @@
+{
+  "pair": "black-sabbath-1970__mezzanine-1998",
+  "a": "black-sabbath-1970",
+  "b": "mezzanine-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The strongest overlap is a slow, murky, low-end-heavy dark sound, which fits many dark albums and rests on no concrete shared choice, since Sabbath's sound comes from injury and Mezzanine's from sampling.",
+    "evidence_a": "Tritone toll and slow, down-weighted guitar sludge",
+    "evidence_b": "Heavy bass and murky textures in a sealed room",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pair of dark, slow, bass-heavy albums would match this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

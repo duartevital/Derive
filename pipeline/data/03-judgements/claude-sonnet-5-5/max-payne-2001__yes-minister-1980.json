@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__yes-minister-1980",
+  "a": "max-payne-2001",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both distrust institutions, but Max Payne's hard-boiled revenge through a corporate-military conspiracy and Yes Minister's comic civil-service obstruction share only a broad cynicism about institutions, not a specific idea.",
+    "evidence_a": "Max Payne's hunt through the pharmaceutical firm and military conspiracy",
+    "evidence_b": "Sir Humphrey's obstruction through committees and circular speeches",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Institutional self-interest hiding behind procedure is common to countless conspiracy and satire works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__the-long-goodbye-1953",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is care any less real when its object may be counterfeit? Deckard tends an electric sheep in a world that prizes real animals. Marlowe's loyalty to Terry Lennox, a gimlet friend who may be hollow, costs him beatings anyway.",
+    "evidence_a": "Deckard's electric sheep, a mechanical copy of a prized real animal",
+    "evidence_b": "Marlowe's unverified gimlet friendship with Terry Lennox",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Pairing a fake animal with a possibly shallow friend stretches the analogy, since Lennox is a real person and the sheep is an object.",
+    "spoiler": false
+  }
+}

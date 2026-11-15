@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-bell-jar-1963",
+  "a": "dracula-1897",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve women's bodies treated by male authorities, but Dracula frames this as a monster-hunt over purity and Esther's story is about social roles and depression, so the link is thematic overlap that fits many works.",
+    "evidence_a": "Lucy's transfusions and staking",
+    "evidence_b": "Esther's shock therapy",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The staking is a late event and a monster's curse is not comparable to clinical psychiatric care.",
+    "spoiler": false
+  }
+}

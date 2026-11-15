@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__double-indemnity-1944",
+  "a": "brazil-1985",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve insiders undone by paperwork systems, but Sam drifts in reluctantly for love in a satirical tyranny while Walter schemes out of vanity in a fatalistic noir, so the shared idea stays too loose.",
+    "evidence_a": "Sam Lowry falsifying records after taking the promotion",
+    "evidence_b": "Walter Neff gaming the double indemnity clause",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two men relate to their systems for opposite reasons, one a reluctant clerk and the other a willing schemer, and the tones are opposed.",
+    "spoiler": false
+  }
+}

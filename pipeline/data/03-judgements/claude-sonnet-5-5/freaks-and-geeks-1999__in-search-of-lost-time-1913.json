@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__in-search-of-lost-time-1913",
+  "a": "freaks-and-geeks-1999",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry bittersweet nostalgia, but that is a broad shared mood, and the works differ sharply in scale, subject and handling (a single school year versus a lifetime recovered through involuntary memory).",
+    "evidence_a": "Period setting of the 1980-81 school year",
+    "evidence_b": "Cake dipped in tea",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Nostalgia plus social hierarchy is true of countless coming-of-age and memory works, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "return-of-the-obra-dinn-2018__spiritfarer-2020",
+  "a": "return-of-the-obra-dinn-2018",
+  "b": "spiritfarer-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does every dead person deserve to be fully known before being let go? The insurance investigator aboard the Obra Dinn names sixty crew one by one. Stella, on her ferry, learns each spirit's story before the farewell.",
+    "evidence_a": "The investigator naming each of the sixty dead aboard the Obra Dinn",
+    "evidence_b": "Stella learning each passenger's story and finishing their last wish before the gateway",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two answer it in opposite ways, forensic ledger against tender caregiving, so the shared idea is partly just the shared subject of ship and dead.",
+    "spoiler": false
+  }
+}

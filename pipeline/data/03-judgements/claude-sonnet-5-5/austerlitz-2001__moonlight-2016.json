@@ -1,0 +1,25 @@
+{
+  "pair": "austerlitz-2001__moonlight-2016",
+  "a": "austerlitz-2001",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a renamed protagonist and a hidden past, but Austerlitz's name is imposed by rescue and erased origin while Moonlight's names mark a self built as armor, and their moods and looks are opposite.",
+    "evidence_a": "Austerlitz, renamed and raised in a Welsh foster home",
+    "evidence_b": "Chiron, Little and Black, three names for one man",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Renaming in one is forced loss and in the other chosen protection, so the shared idea is only surface similarity.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__norwegian-wood-1987",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are melancholy love stories built on memory, but one is a sci-fi erasure puzzle with playful, handmade visuals and the other a plain, linear retrospective about suicide and grief, so the overlap stays at genre-level wistfulness.",
+    "evidence_a": "Clementine's memories collapsing during the erasure",
+    "evidence_b": "The tune heard on an aircraft that opens the narrator's recollection",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many melancholy romances about remembered love would fit this link equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

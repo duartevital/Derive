@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__return-of-the-obra-dinn-2018",
+  "a": "chinatown-1974",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are investigations that widen clue by clue, but that is the detective genre itself, and Chinatown's cynical powerlessness against a tycoon has no counterpart in the Obra Dinn's methodical ledger-keeping.",
+    "evidence_a": "The detective's widening investigation of water and land",
+    "evidence_b": "The insurance investigator's ledger of sixty fates",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared detective structure is generic, and the themes and moods diverge once past it.",
+    "spoiler": false
+  }
+}

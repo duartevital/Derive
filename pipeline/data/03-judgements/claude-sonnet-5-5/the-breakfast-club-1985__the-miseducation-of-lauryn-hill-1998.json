@@ -1,0 +1,25 @@
+{
+  "pair": "the-breakfast-club-1985__the-miseducation-of-lauryn-hill-1998",
+  "a": "the-breakfast-club-1985",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can school tell you who you are? The Breakfast Club's detention essay on who the students think they are meets the labels that sort them. Lauryn Hill's roll call with an absent student opens her case for learning it elsewhere.",
+    "evidence_a": "The detention essay on who you think you are",
+    "evidence_b": "The classroom roll call with an absent student",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The school frame is a loose resemblance, since one work is about peer labels in a single day and the other is about heartbreak and a personal breakup with a band.",
+    "spoiler": false
+  }
+}

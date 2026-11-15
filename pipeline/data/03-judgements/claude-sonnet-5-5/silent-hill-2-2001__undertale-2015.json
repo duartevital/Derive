@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__undertale-2015",
+  "a": "silent-hill-2-2001",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Both make the person steering the hero share his guilt. James searches fog-bound Silent Hill for his wife and drags whoever guides him into his reluctance to look. Undertale's Spare or kill choice makes that person answerable for the tally.",
+    "evidence_a": "James's search through Silent Hill, which draws the person guiding him into his guilt",
+    "evidence_b": "The Spare or kill option in every encounter, with violence counted as execution points",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The tones are opposite, and many games with moral choices implicate the person at the controls, so the shared mechanism is not unique to these two.",
+    "spoiler": false
+  }
+}

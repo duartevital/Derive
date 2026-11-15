@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__hades-2020",
+  "a": "celeste-2018",
+  "b": "hades-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does repeating a climb that keeps defeating you still mean something? Madeline retries Celeste Mountain screen by screen. Zagreus returns to the palace after each death and gains strength and bonds from it.",
+    "evidence_a": "Madeline's repeated retries of Celeste Mountain's single-screen challenges",
+    "evidence_b": "Zagreus returning to the palace after each failed escape",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Retry loops are common to many hard games, so the pairing leans on a shared mechanic more than a shared idea.",
+    "spoiler": false
+  }
+}

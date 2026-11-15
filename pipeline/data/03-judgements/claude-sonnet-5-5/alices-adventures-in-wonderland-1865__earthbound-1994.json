@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__earthbound-1994",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "earthbound-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Silly comedy sits right on top of real menace. The Queen of Hearts barks beheading orders in the middle of a croquet game. EarthBound's sunny, quirky towns are full of walking nooses and hallucinations.",
+    "evidence_a": "The Queen of Hearts ordering beheadings during the croquet game",
+    "evidence_b": "Walking nooses and hallucinations in EarthBound's cheerful towns",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Comic surface over dark menace is a common tonal pairing, and the menace in EarthBound is far larger than the cartoonish threat in Alice.",
+    "spoiler": false
+  }
+}

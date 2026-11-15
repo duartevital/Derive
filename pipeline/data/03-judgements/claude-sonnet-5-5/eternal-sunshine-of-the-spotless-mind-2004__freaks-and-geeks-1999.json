@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__freaks-and-geeks-1999",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "freaks-and-geeks-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend comedy with melancholy, but that is a broad tonal category, and the concrete elements (memory erasure and Lacuna's technicians versus a 1980 high school) share no specific mechanism or structure.",
+    "evidence_a": "Technicians' awkward comedy inside a tragedy",
+    "evidence_b": "Affectionate cringe at the high school",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tender, sad comedy describes countless works, so the line would hold for many other pairs.",
+    "spoiler": false
+  }
+}

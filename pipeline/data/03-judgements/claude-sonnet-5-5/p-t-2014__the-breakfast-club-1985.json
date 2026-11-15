@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__the-breakfast-club-1985",
+  "a": "p-t-2014",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both confine action to one space and touch on damaging parents, but P.T. is looping supernatural dread and The Breakfast Club is a talky comic drama, so the overlap is only confinement and family harm in general.",
+    "evidence_a": "The looping L-shaped corridor",
+    "evidence_b": "The library as a locked room",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Confinement and family trauma are common to many works and are handled in opposite ways here.",
+    "spoiler": false
+  }
+}

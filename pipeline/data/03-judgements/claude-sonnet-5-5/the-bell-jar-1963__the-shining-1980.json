@@ -1,0 +1,25 @@
+{
+  "pair": "the-bell-jar-1963__the-shining-1980",
+  "a": "the-bell-jar-1963",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and use mirrors or doubles, but the bell jar is inner depression and the Overlook is a haunted building, so the link stays at general mood and motif.",
+    "evidence_a": "the glass bell jar pressing down",
+    "evidence_b": "the Overlook Hotel's corridors and mirrors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobia and mirrored doubles appear in many psychological works, and the sources of the dread differ completely.",
+    "spoiler": false
+  }
+}

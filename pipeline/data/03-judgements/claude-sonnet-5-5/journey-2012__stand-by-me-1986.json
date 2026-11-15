@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__stand-by-me-1986",
+  "a": "journey-2012",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are linear walks toward a fixed destination with an elegiac frame, but that is a generic quest shape, and the companionship differs completely (wordless anonymous chimes versus a boys' banter-filled bond).",
+    "evidence_a": "The traveler's pilgrimage toward the split-peaked mountain",
+    "evidence_b": "The boys' walk along the rail line to the corpse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any journey story pairs this way, and the tones of the companionship are opposite.",
+    "spoiler": false
+  }
+}

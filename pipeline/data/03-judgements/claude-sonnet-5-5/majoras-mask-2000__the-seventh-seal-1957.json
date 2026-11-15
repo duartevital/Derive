@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-seventh-seal-1957",
+  "a": "majoras-mask-2000",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What is worth doing when the end cannot be stopped? In Clock Town, helping residents with their small sorrows under the falling moon matters most. Antonius Block, playing chess with Death, finds worth in sharing milk and strawberries with performers.",
+    "evidence_a": "Clock Town residents' timetables of sorrow under the descending moon",
+    "evidence_b": "Antonius Block's chess game with Death and the milk and wild strawberries picnic",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The answer to the question differs in each work, since Majora's Mask loops the catastrophe while Block faces a single unavoidable death, so the shared frame is loose.",
+    "spoiler": false
+  }
+}

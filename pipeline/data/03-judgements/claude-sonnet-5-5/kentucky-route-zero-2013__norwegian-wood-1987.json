@@ -1,0 +1,25 @@
+{
+  "pair": "kentucky-route-zero-2013__norwegian-wood-1987",
+  "a": "kentucky-route-zero-2013",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a quiet, melancholy tone about loss, which fits many works, and the concrete elements share no specific idea.",
+    "evidence_a": "Dreamlike melancholy on the road to the unreachable address",
+    "evidence_b": "Quiet, aching melancholy of the narrator's retrospective",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Quiet melancholy and drifting disorientation are generic, and the two works handle grief and absurdity in very different ways.",
+    "spoiler": false
+  }
+}

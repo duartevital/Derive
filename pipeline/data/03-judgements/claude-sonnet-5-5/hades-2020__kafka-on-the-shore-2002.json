@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__kafka-on-the-shore-2002",
+  "a": "hades-2020",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Zagreus flees his father Hades' palace while his mother's name is forbidden. Kafka Tamura flees his father's curse while longing for his absent mother. Running from the father keeps leading each young man toward the missing mother.",
+    "evidence_a": "Zagreus fleeing Hades' palace, mother's forbidden name",
+    "evidence_b": "Kafka Tamura fleeing his father's curse, absent mother",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Young heroes fleeing a father and seeking a lost mother is a common myth pattern, and both works simply draw on Greek myth.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__max-payne-2001",
+  "a": "deus-ex-2000",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "An engineered threat pulls JC Denton and Max Payne up a ladder of institutions. Denton follows a plague and its rationed vaccine. Payne follows a drug. Every rung hides allies with their own agenda.",
+    "evidence_a": "JC Denton, the plague and the contested vaccine shipment",
+    "evidence_b": "Max Payne, the Valkyrie drug traced to a corporation and military experiment",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are conspiracy thrillers from the same era and medium, so the shared structure of a widening conspiracy with untrustworthy allies is a common genre pattern.",
+    "spoiler": true
+  }
+}

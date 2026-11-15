@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__the-legend-of-zelda-links-awakening-1993",
+  "a": "american-gods-2001",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a world whose existence depends on a hidden condition, but it rests on late reveals and is handled very differently, so it would fit many other pairs of works.",
+    "evidence_a": "Lakeside, the town that depends on a hidden protector",
+    "evidence_b": "Koholint Island, the dream of the Wind Fish",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two sacrifices work in opposite ways: a town's comfort is bought with killing, while an island is a dream whose end is waking, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

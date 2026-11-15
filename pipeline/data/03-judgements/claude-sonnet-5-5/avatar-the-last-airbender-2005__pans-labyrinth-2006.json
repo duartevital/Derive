@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__pans-labyrinth-2006",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "pans-labyrinth-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a child refusing a harmful demand, but in each work that refusal is a late reveal, and the tones, structures and aesthetics differ too much for a specific shared idea.",
+    "evidence_a": "Aang refusing to kill the Fire Lord",
+    "evidence_b": "Ofelia refusing to harm her infant brother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared refusal-of-orders idea fits many coming-of-age stories and depends on endings, so it is too generic and spoiler-bound.",
+    "spoiler": false
+  }
+}

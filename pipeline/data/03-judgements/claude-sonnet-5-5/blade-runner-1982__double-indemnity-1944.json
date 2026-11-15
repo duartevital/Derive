@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__double-indemnity-1944",
+  "a": "blade-runner-1982",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared shadowed Los Angeles look and weary hard-boiled lead are just noir genre lineage, and the stories differ in structure, themes and questions.",
+    "evidence_a": "Deep chiaroscuro and searchlights in rainy night Los Angeles",
+    "evidence_b": "Sharp shadows and drab offices in monochrome, with Walter Neff's hard-boiled voice",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any noir or neo-noir pair would share the same light, shadow and weary-narrator description, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__the-miseducation-of-lauryn-hill-1998",
+  "a": "animals-1977",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both set bitter material against tenderness, but that is common to many albums, and their framing devices (a bookending love song versus a classroom roll call) and targets (class satire versus personal heartbreak) differ.",
+    "evidence_a": "Pigs on the Wing bookending love song",
+    "evidence_b": "classroom roll call with an absent student",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are concept albums with a framing device, but the framing devices do different things and the shared hope-after-anger arc is generic.",
+    "spoiler": false
+  }
+}

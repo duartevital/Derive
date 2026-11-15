@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__parasite-2019",
+  "a": "earthbound-1994",
+  "b": "parasite-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a light comic surface with later dread, but that tonal swing is common, and the profiles give no shared concrete anchor beyond it, since EarthBound's cosmic hatred and Parasite's class violence work very differently.",
+    "evidence_a": "Goofy surface over cosmic dread",
+    "evidence_b": "Comic dread of the Kim family's cons",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many comedies curdle into horror, so this pairing says nothing specific to these two works.",
+    "spoiler": false
+  }
+}

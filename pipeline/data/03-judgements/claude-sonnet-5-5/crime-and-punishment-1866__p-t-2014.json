@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__p-t-2014",
+  "a": "crime-and-punishment-1866",
+  "b": "p-t-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and guilt-laden, but Raskolnikov's feverish conscience in a Petersburg rented room and P.T.'s looping corridor of familicide are different kinds of confinement, so the link stays generic.",
+    "evidence_a": "Raskolnikov's coffin-like rented room",
+    "evidence_b": "P.T.'s looping L-shaped corridor",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread in a cramped space is shared by countless works, and the guilt and domestic tragedy themes do not align in a comparable way.",
+    "spoiler": false
+  }
+}

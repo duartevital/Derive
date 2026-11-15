@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__yume-nikki-2004",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve lonely aimless wandering and withheld pain, but Holden's talkative sardonic voice and Madotsuki's silent dream hub share little beyond a general mood of drift, and the withheld-wound link leans on the ending.",
+    "evidence_a": "Holden's drift through New York",
+    "evidence_b": "Madotsuki's hub of dream doors",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Aimless wandering and unspoken trauma fit many works, and the voices and textures are opposite.",
+    "spoiler": false
+  }
+}

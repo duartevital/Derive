@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__the-breakfast-club-1985",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch adolescent pain and hidden parental damage, but one is a dreamlike, undecoded mythology and the other a plain real-time confession drama, so the link is only a shared coming-of-age category.",
+    "evidence_a": "Childhood wonder laced with horror",
+    "evidence_b": "The detention confessions in the library",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Adolescent vulnerability and troubled homes appear in countless coming-of-age works, and the two handle it in opposite ways.",
+    "spoiler": false
+  }
+}

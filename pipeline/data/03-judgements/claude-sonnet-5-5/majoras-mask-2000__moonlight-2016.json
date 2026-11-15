@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__moonlight-2016",
+  "a": "majoras-mask-2000",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Link Link's transforming masks and Chiron's armored dealer persona both involve a worn identity, but in one it is a game mechanic for access and in the other a psychological defense, so the idea only matches at the level of the word \"mask\".",
+    "evidence_a": "Masks that transform the protagonist into other creatures",
+    "evidence_b": "Gold grill and muscled body as armor",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared idea rests on a metaphor of masking and the moon, not on a comparable treatment of identity or feeling.",
+    "spoiler": false
+  }
+}

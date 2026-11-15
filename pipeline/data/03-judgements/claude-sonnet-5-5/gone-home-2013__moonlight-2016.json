@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__moonlight-2016",
+  "a": "gone-home-2013",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a queer teenage first love and a failing home, but that is shared subject matter, and the parental failures differ (euphemistic denial versus addiction), as do the structures (explored house versus triptych).",
+    "evidence_a": "Parents' closed bedroom door and the camping trip euphemism",
+    "evidence_b": "Chiron's mother's addiction and the beach at night",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Queer coming-of-age with family neglect is a broad category, and the specific mechanisms of rejection and storytelling differ.",
+    "spoiler": false
+  }
+}

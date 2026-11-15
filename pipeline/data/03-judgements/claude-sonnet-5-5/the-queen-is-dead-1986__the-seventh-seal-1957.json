@@ -1,0 +1,25 @@
+{
+  "pair": "the-queen-is-dead-1986__the-seventh-seal-1957",
+  "a": "the-queen-is-dead-1986",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Gallows humour beside tenderness and mortality is real in both, but it is a common mood, and the works differ in what drives it (performed self-image and fame versus doubt about God).",
+    "evidence_a": "Black-comic barbs beside talk of death on The Queen Is Dead",
+    "evidence_b": "The squire's bitter wit in The Seventh Seal",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Gallows humour next to dread and tenderness fits countless works, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

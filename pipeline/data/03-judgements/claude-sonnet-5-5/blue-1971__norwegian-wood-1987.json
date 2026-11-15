@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__norwegian-wood-1987",
+  "a": "blue-1971",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are quiet, intimate, retrospective melancholy with some wry relief, but that describes many confessional memory works and no concrete shared element holds beyond the general tone.",
+    "evidence_a": "The close-miked voice in the lullaby to a daughter given up",
+    "evidence_b": "The narrator's calm retrospective telling after hearing the tune on an aircraft",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared tone of gentle sadness with wry humor is generic and would fit many unrelated memory-driven works.",
+    "spoiler": false
+  }
+}

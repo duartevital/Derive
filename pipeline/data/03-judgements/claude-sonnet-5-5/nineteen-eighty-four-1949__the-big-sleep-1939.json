@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__the-big-sleep-1939",
+  "a": "nineteen-eighty-four-1949",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are bleak and menacing, but one is a totalitarian dystopia of total surveillance and the other a hardboiled detective story, and the shared gloom is generic and does not survive the swap test.",
+    "evidence_a": "Telescreen that watches back",
+    "evidence_b": "Marlowe's weary, laconic cynicism",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Bleak disillusion and layered betrayal appear in both, but the resemblance is shallow and shared by countless dark stories.",
+    "spoiler": false
+  }
+}

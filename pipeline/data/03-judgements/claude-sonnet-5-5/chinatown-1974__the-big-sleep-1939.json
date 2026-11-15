@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__the-big-sleep-1939",
+  "a": "chinatown-1974",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Jake Gittes takes a small surveillance job and Philip Marlowe a small blackmail job. Each widens into a rich family's buried rot. Their decency gives them clear sight but little power over the money behind it.",
+    "evidence_a": "Jake Gittes's small domestic surveillance job that widens into a conspiracy",
+    "evidence_b": "Philip Marlowe's small blackmail job for the dying General Sternwood's household",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is close to the shared noir template of a lone detective in corrupt 1930s Los Angeles, and Chinatown is widely known as a homage to Chandler.",
+    "spoiler": false
+  }
+}

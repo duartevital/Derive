@@ -1,0 +1,25 @@
+{
+  "pair": "the-left-hand-of-darkness-1969__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "the-left-hand-of-darkness-1969",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both set cold, snowy worlds against warm firelit interiors, but that is shared winter setting, and their betrayal themes are handled in opposite ways (loyalty to a wider world versus a debt redeemed by sacrifice).",
+    "evidence_a": "Gethen's ice and cramped warm interiors",
+    "evidence_b": "Narnia's frozen forest and firelit caves",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared cold-versus-warm contrast is just a winter setting and would hold for many wintry fantasy or science fiction works.",
+    "spoiler": false
+  }
+}

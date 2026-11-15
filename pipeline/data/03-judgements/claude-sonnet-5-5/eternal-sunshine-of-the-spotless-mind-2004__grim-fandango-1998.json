@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__grim-fandango-1998",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "grim-fandango-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat a profound service as a mundane business, but that is a shared premise type, and the works handle it toward different ends (a love story about memory versus a noir quest about earned salvation).",
+    "evidence_a": "The suburban clinic that sells memory erasure",
+    "evidence_b": "The Department of Death travel agency selling passage tickets",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any satire that puts a bureaucracy around death or the mind, such as Beetlejuice, would fit the same sentence.",
+    "spoiler": false
+  }
+}

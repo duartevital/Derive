@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__the-breakfast-club-1985",
+  "a": "in-the-mood-for-love-2000",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and intimate, but one is withheld longing in 1962 Hong Kong and the other is confession-driven teenage solidarity, so the shared label is generic and the handling is opposite.",
+    "evidence_a": "Narrow corridors and shared rented room",
+    "evidence_b": "The library as a locked room",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Confined spaces and charged glances describe many works, and the two films resolve that tension in opposite ways, through silence in one and confession in the other.",
+    "spoiler": false
+  }
+}

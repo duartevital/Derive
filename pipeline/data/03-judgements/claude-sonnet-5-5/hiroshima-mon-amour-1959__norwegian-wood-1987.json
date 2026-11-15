@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__norwegian-wood-1987",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is forgetting the dead a betrayal, or the only way to go on? The Frenchwoman in Hiroshima grieves as her first love, an occupation soldier, fades from memory. Watanabe asks if happiness with the living betrays Kizuki, his dead friend.",
+    "evidence_a": "The Frenchwoman anguished that her first love, an occupation soldier, is fading from memory",
+    "evidence_b": "Watanabe, torn between Naoko, who is bound to dead Kizuki, and the living Midori",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Grief and loyalty to the dead is a common concern, and the film frames forgetting as a public question while the novel frames it as a personal romantic choice.",
+    "spoiler": false
+  }
+}

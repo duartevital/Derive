@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__the-metamorphosis-1915",
+  "a": "stand-by-me-1986",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show families failing a member, but Stand by Me answers with friends' borrowed belief and elegy, while The Metamorphosis is about worth tied to income and a family's relief, so the shared idea is too loose.",
+    "evidence_a": "Chris, whose family name labels him a thief",
+    "evidence_b": "Gregor, valued by his family only as earner",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Neglectful family and a label that sticks is a generic overlap, and the tones, structures and stakes are opposite.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__what-remains-of-edith-finch-2017",
+  "a": "stand-by-me-1986",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both frame early death through a written memoir and an elegiac tone, but that is a shared device and mood, and the stories differ in what they do with it (a boyhood friendship versus a family curse).",
+    "evidence_a": "The narrator's written memoir",
+    "evidence_b": "The journal addressed to an unborn child",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Memoir-framed retrospective grief is common, and the invented revenge tale and the imagined death scenes are only loosely alike.",
+    "spoiler": false
+  }
+}

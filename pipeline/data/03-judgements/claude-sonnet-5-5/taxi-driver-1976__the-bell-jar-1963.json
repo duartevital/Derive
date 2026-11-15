@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-bell-jar-1963",
+  "a": "taxi-driver-1976",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Travis, insomniac in his cab, sees New York through a windshield that seals him off from crowds. Esther, in the same city, feels a glass jar pressing down. Sleeplessness turns crowded streets airless in both.",
+    "evidence_a": "Travis's cab windshield and insomniac night shifts",
+    "evidence_b": "Esther's glass bell jar pressing down, with her insomnia",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Claustrophobic isolation in a first-person narrator is common, and the windshield and the jar are different kinds of enclosure, one literal and one metaphorical.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__in-the-court-of-the-crimson-king-1969",
+  "a": "ghost-in-the-shell-1995",
+  "b": "in-the-court-of-the-crimson-king-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The only overlap is a cold, ritual-like archaic tone, but the film's choral score and the album's medieval pageantry serve unrelated ideas (selfhood and merging versus war and corrupt power).",
+    "evidence_a": "archaic ritual choral singing over sparse electronic texture",
+    "evidence_b": "medieval, ceremonial closing movement and the crimson ruler's court",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A shared cold, ceremonial texture is superficial and does not connect the works' actual concerns.",
+    "spoiler": false
+  }
+}

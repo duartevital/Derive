@@ -1,0 +1,25 @@
+{
+  "pair": "undertale-2015__what-remains-of-edith-finch-2017",
+  "a": "undertale-2015",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both games involve family grief and playful tone, but Undertale is about complicity and mercy in violence while Edith Finch is about curse versus coincidence, so no specific shared idea survives the swap test.",
+    "evidence_a": "The fallen child's soul and the Spare/Kill choice",
+    "evidence_b": "Sealed memorial bedrooms of the Finch family",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared grief and fragmentary backstory about dead children is only a loose thematic overlap, not a comparable handling.",
+    "spoiler": false
+  }
+}

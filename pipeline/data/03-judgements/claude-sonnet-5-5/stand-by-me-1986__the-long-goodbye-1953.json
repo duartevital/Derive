@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__the-long-goodbye-1953",
+  "a": "stand-by-me-1986",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both mourn a lost friendship, but Stand by Me treats it as an unrepeatable childhood bond while The Long Goodbye treats it as loyalty to a man who used Marlowe, so the shared idea is only the generic one of friendship and loss.",
+    "evidence_a": "The narrator's memoir of the weekend with his friends",
+    "evidence_b": "Marlowe's gimlets with Terry Lennox",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Retrospective sorrow over a friendship that can't be recovered is shared, but the works handle it in opposite ways, so the link is too loose.",
+    "spoiler": false
+  }
+}

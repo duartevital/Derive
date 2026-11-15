@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__true-detective-2014",
+  "a": "inside-2016",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is grim dread and hidden institutional rot, which is genre-level, and the telling differs completely: a wordless chase with no cause against talky, florid investigation of a case.",
+    "evidence_a": "Masked guards and the mind-control helmet",
+    "evidence_b": "Corrupt institutions behind the crime",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show hidden powerful structures behind a grim surface, but that fits countless dark thrillers and dystopias.",
+    "spoiler": false
+  }
+}

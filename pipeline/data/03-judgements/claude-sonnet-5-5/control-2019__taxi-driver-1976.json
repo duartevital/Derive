@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__taxi-driver-1976",
+  "a": "control-2019",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Control's bureaucratic dread in a shifting concrete tower and Taxi Driver's feverish isolation in a cab share only a saturated red accent and an unsettled ending, which is too thin and generic to link them.",
+    "evidence_a": "The Oldest House, a shifting brutalist tower",
+    "evidence_b": "Travis Bickle's night-shift cab and diary voice-over",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The moods differ in kind: clinical, dreamlike unease against a psychological, intimate dread, and the shared red is only a palette detail.",
+    "spoiler": false
+  }
+}

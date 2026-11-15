@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__majoras-mask-2000",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only real overlap is an ending that resolves by reconciliation instead of conquest, which is a late reveal and too common to pass the swap test, while the premises, moods and looks differ.",
+    "evidence_a": "The nameless shadow named with Ged's own name",
+    "evidence_b": "The lonely masked trickster reconciled at the end",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Reconciliation endings are common in fantasy, and here the link rests entirely on how each story ends.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__max-payne-2001",
+  "a": "double-indemnity-1944",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared hard-boiled, wry first-person narration and fatalism are standard noir traits, so another noir would fit just as well, and the plots and themes (insurance scheme versus revenge conspiracy) diverge.",
+    "evidence_a": "Walter Neff's sardonic dictaphone confession",
+    "evidence_b": "Max Payne's gravelly voice-over narration",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Noir voice-over and fatalism are genre conventions, so this link says nothing particular about these two works.",
+    "spoiler": false
+  }
+}

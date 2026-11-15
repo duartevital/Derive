@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__norwegian-wood-1987",
+  "a": "journey-2012",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and melancholy with tender closeness, but that is a broad mood, and the wordless anonymous pilgrimage in Journey has no real counterpart in Norwegian Wood's talkative grief over a friend's suicide.",
+    "evidence_a": "The solo cello and the lone traveler crossing the desert",
+    "evidence_b": "The narrator's quiet recollection of Naoko and the sanatorium",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Shared elegiac pacing and a nostalgic ache fit countless slow, quiet works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

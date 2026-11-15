@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__hades-2020",
+  "a": "control-2019",
+  "b": "hades-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve family secrets and fragmentary storytelling, but Jesse's unchosen office in the Oldest House and Zagreus fleeing his father's palace are opposite situations, and the shared ideas stay generic.",
+    "evidence_a": "Jesse, appointed director by lifting the service weapon",
+    "evidence_b": "Zagreus, trying to escape the palace of Hades",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragmentary backstory and kinetic combat are common to many action games and do not make a specific link.",
+    "spoiler": false
+  }
+}

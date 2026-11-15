@@ -1,0 +1,25 @@
+{
+  "pair": "oxenfree-2016__silent-hill-2-2001",
+  "a": "oxenfree-2016",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair a grieving protagonist with a haunted, radio-static place, but that is shared genre, and the handling differs: Oxenfree is intimate group banter and loops, Silent Hill 2 is solitary guilt projected onto the town.",
+    "evidence_a": "Handheld radio opening rifts on the island",
+    "evidence_b": "Static from a radio in fog-bound Silent Hill",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any supernatural horror about grief and a haunted place with radio static would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hotline-miami-2012__picnic-at-hanging-rock-1975",
+  "a": "hotline-miami-2012",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a full answer, but Hotline Miami hides it behind puzzle pieces while Picnic at Hanging Rock leaves its vanishing unsolved, and their moods, looks and themes do not meet.",
+    "evidence_a": "Puzzle pieces hiding a password",
+    "evidence_b": "The unsolved vanishing at Hanging Rock",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Withholding an answer is a common device, and the two works use it for opposite purposes and in opposite ways.",
+    "spoiler": false
+  }
+}

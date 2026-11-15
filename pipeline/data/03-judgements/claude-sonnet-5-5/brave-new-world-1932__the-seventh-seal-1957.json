@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__the-seventh-seal-1957",
+  "a": "brave-new-world-1932",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch on faith and meaning, but one satirizes engineered contentment and the other stages a doubter's wait for a silent God, so no specific shared idea survives the swap test.",
+    "evidence_a": "Soma and the World State's worship of stability",
+    "evidence_b": "The knight's chess game with Death",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only bridge is a loose contrast between comfort without suffering and meaning found despite death, which is too general to be a real shared idea.",
+    "spoiler": false
+  }
+}

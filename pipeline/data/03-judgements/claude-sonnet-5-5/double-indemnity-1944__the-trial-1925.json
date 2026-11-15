@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__the-trial-1925",
+  "a": "double-indemnity-1944",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a competent office man entangled with a bureaucratic system, but Walter Neff chooses to game it while Josef K. is trapped by it, so the shared idea stays at the level of category.",
+    "evidence_a": "Walter Neff, the insurance salesman gaming the double indemnity clause",
+    "evidence_b": "Josef K., the bank official prosecuted by the shadow court",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a doomed man and a paperwork-driven system, which fits many noir and Kafkaesque works.",
+    "spoiler": false
+  }
+}

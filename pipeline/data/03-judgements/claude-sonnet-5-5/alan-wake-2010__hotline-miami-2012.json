@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__hotline-miami-2012",
+  "a": "alan-wake-2010",
+  "b": "hotline-miami-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is responsible when your actions follow orders you did not write? Alan Wake finds manuscript pages he cannot remember writing that predict events. Jacket's answering machine messages send him to each massacre.",
+    "evidence_a": "Alan Wake's manuscript pages he cannot remember writing",
+    "evidence_b": "Jacket's answering machine messages directing each massacre",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The orders come from a supernatural force in one and a covert political group in the other, and Hotline Miami's central guilt question is about enjoyed violence, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

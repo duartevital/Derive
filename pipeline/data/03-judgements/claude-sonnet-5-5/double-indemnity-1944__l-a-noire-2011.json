@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__l-a-noire-2011",
+  "a": "double-indemnity-1944",
+  "b": "l-a-noire-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is 1940s Los Angeles noir with insurance fraud and a fatalistic tone, which is shared genre and setting, and the specific mechanics (a confession frame versus case-by-case interrogation) differ.",
+    "evidence_a": "Walter Neff's dictaphone confession",
+    "evidence_b": "Cole Phelps's case-by-case investigations",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Insurance fraud and a doomed competent man in 1940s Los Angeles are just noir conventions, and the game's fraud is a background conspiracy rather than the story's core.",
+    "spoiler": false
+  }
+}

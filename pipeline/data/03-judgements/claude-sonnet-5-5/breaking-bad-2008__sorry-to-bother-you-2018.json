@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__sorry-to-bother-you-2018",
+  "a": "breaking-bad-2008",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow an everyman whose rise costs him morally, but that is a generic rise-and-fall shape, and Walter's ego-driven choice differs from Cassius being absorbed by a system.",
+    "evidence_a": "Walter's alias and hat as a second identity",
+    "evidence_b": "Cassius's borrowed white voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A second identity that pays is shared only on the surface, since one is chosen out of pride and the other is a mask forced on him by the economy.",
+    "spoiler": false
+  }
+}

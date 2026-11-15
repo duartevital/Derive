@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__the-catcher-in-the-rye-1951",
+  "a": "slaughterhouse-five-1969",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Billy Pilgrim meets every death with the shrug \"So it goes.\" Holden Caulfield mentions his dead brother Allie only sideways, through a baseball glove covered in poems. Grief stays at arm's length behind a flat, jokey voice.",
+    "evidence_a": "Billy Pilgrim's \"So it goes\" refrain",
+    "evidence_b": "Holden's baseball glove covered in poems",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Deflective narration of grief is common in postwar American fiction, and the pairing is a fairly obvious one.",
+    "spoiler": false
+  }
+}

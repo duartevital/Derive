@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__double-indemnity-1944",
+  "a": "chinatown-1974",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared fatalistic, wry dread and Los Angeles setting are noir genre traits, and the plots diverge: Chinatown is about a civic conspiracy and a late-arriving clarity, Double Indemnity about a confessed murder plot.",
+    "evidence_a": "Jake Gittes's wisecracking, fatalistic investigation",
+    "evidence_b": "Walter Neff's dictaphone confession",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pair of classic Los Angeles noirs would share this cynical, doomed tone, so the link is only genre.",
+    "spoiler": false
+  }
+}

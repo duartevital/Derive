@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__the-seventh-seal-1957",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Small ordinary moments become precious once loss is near. Joel only values his memories of Clementine while they are being erased. Antonius Block savors the strawberries and milk with the actors while Death waits.",
+    "evidence_a": "Joel valuing his happy memories of Clementine mid-erasure",
+    "evidence_b": "Block's wild strawberries and milk with the travelling actors",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cherishing small joys under threat of loss is a common theme, and the two works frame the threat very differently, one as chosen deletion and the other as mortality.",
+    "spoiler": false
+  }
+}

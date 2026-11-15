@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__dark-souls-2011",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "dark-souls-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a chosen hero and a world-saving task, but Avatar's buoyant, communal, redemptive tone and Dark Souls' solitary, resigned decay share no specific idea beyond generic fantasy quest structure.",
+    "evidence_a": "Aang, the boy frozen in an iceberg for a century",
+    "evidence_b": "The fading First Flame and the binary ending choice",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both turn on whether to sacrifice or end an order, but that overlap is thin and handled in opposite tones.",
+    "spoiler": false
+  }
+}

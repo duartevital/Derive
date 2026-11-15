@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__roadside-picnic-1972",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a morally weighted choice and inherited burden, which is too generic, since Aang's mercy toward a tyrant and Redrick's wish at the sphere do not meet on a shared idea.",
+    "evidence_a": "Aang, raised to hold all life sacred",
+    "evidence_b": "Redrick Schuhart, stalker with a daughter turning into a monkey",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tone, structure and moral stance are opposite, so any link would be forced.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__the-big-sleep-1939",
+  "a": "bleak-house-1853",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a rich household hiding a shameful secret that others trade as leverage, but this is shared genre and subject matter, and the tone, structure and moral focus differ.",
+    "evidence_a": "Lady Dedlock's concealed child and the lawyer who hoards secrets",
+    "evidence_b": "The Sternwood household and its blackmailers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden family shame and menacing weather appear in countless mysteries, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

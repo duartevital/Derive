@@ -1,0 +1,25 @@
+{
+  "pair": "hotline-miami-2012__trout-mask-replica-1969",
+  "a": "hotline-miami-2012",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The links are loose: masks appear in both, and both have a controlling authority, but anonymous phone orders and a band leader's confinement of players are different kinds of control, so the shared idea is mostly surface.",
+    "evidence_a": "Answering machine messages directing each massacre",
+    "evidence_b": "Eight months of confinement and berating in a shared house",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared masks and a controlling figure are coincidental motifs, and the control works in opposite ways: hidden and impersonal in one, physical and personal in the other.",
+    "spoiler": false
+  }
+}

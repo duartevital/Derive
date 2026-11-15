@@ -1,0 +1,25 @@
+{
+  "pair": "the-wicker-man-1973__watership-down-1972",
+  "a": "the-wicker-man-1973",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a safe, abundant life worth having if it depends on not asking what feeds it? Summerisle's sunlit orchards and polite hosts hide a bargain. Cowslip's warren, with plentiful food and no predators, hides a snare for guests.",
+    "evidence_a": "Summerisle's bountiful orchards and courteous hospitality",
+    "evidence_b": "Cowslip's warren with food and no predators, a snare farm",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The Wicker Man's sacrifice is a ritual belief in harvest while Cowslip's warren runs on denial, so the shared idea of comfort built on visitors' deaths glosses over different motives.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__nevermind-1991",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "nevermind-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is withheld meaning and alienation, but Bartleby's silent passive refusal and Nevermind's loud, catchy, commercially successful rage differ in stance and mood, so the link is loose and fits many works.",
+    "evidence_a": "Bartleby's unexplained refrain \"I would prefer not to\"",
+    "evidence_b": "Cut-up, slurred lyrics on Nevermind",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Withheld motive and alienated outsiders appear in countless works, and the two handle them in opposite registers, quiet refusal versus loud release.",
+    "spoiler": false
+  }
+}

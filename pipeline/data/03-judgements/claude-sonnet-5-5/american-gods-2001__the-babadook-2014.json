@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__the-babadook-2014",
+  "a": "american-gods-2001",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a widowed protagonist, but Shadow's numb drift into a divine con and the mother's grief-monster in a claustrophobic house are handled in opposite ways, so only the generic category of grief links them.",
+    "evidence_a": "Shadow, grieving his wife and drifting into the gods' con",
+    "evidence_b": "Amelia, whose grief takes the form of the Babadook",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared grief and an unresolved ending are too generic, and the tone, setting and structure differ completely.",
+    "spoiler": false
+  }
+}

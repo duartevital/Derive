@@ -1,0 +1,25 @@
+{
+  "pair": "hotline-miami-2012__mirror-1975",
+  "a": "hotline-miami-2012",
+  "b": "mirror-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general disorientation and a withheld protagonist, which many fragmentary works share, and the sources of it differ completely (guilt-driven hallucination in a violent loop versus layered memory of a childhood).",
+    "evidence_a": "Talking corpses and contradictory accounts after repeated killings",
+    "evidence_b": "Rooms filling with water and people vanishing across three eras",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both are nonlinear works about guilt, but that is a broad category, and the guilt and the reasons for the fractured reality are unrelated.",
+    "spoiler": false
+  }
+}

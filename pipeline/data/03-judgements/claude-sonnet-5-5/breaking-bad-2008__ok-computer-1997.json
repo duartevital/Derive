@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__ok-computer-1997",
+  "a": "breaking-bad-2008",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry slow-building dread and a cool, sparse sound, but this is a loose mood overlap that fits many serious works, and the themes (pride and family versus consumer numbness) do not meet.",
+    "evidence_a": "Slow-burn dread in Albuquerque desert",
+    "evidence_b": "Paranoid dread under calm passages",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread is too generic a shared quality, and the two works create it through unrelated means.",
+    "spoiler": false
+  }
+}

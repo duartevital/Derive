@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__lord-of-the-flies-1954",
+  "a": "dracula-1897",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.883,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest idea is a group becoming as ruthless as the thing it fears, but it is loose here, since Dracula's threat is real and the hunters are righteous while the beast in Lord of the Flies is imagined, so the shared question does not hold.",
+    "evidence_a": "The hunters' staking of Lucy",
+    "evidence_b": "The boys' hunt for the beast",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Dracula endorses its hunters' violence as righteous while Lord of the Flies condemns the boys' violence, so the question is not kept open in the same way.",
+    "spoiler": false
+  }
+}

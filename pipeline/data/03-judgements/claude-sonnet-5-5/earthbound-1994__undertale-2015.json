@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__undertale-2015",
+  "a": "earthbound-1994",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "EarthBound pairs puns and walking nooses with real loneliness. Undertale pairs its comic monsters and the smiling, lying flower Flowey with grief. In each, the warm jokes make the sad moments land harder.",
+    "evidence_a": "Walking nooses and puns beside loss and loneliness",
+    "evidence_b": "Flowey, the smiling flower that lies, and the comic monsters",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Undertale is openly inspired by EarthBound, so this is an obvious pairing, and the comedy-into-sorrow tone is shared by many quirky RPGs.",
+    "spoiler": false
+  }
+}

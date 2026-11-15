@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__to-the-moon-2011",
+  "a": "breaking-bad-2008",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a dying person and a hidden motive, but Walter White's pride-driven descent into crime and the memory rewriting for Johnny's deathbed wish share only the shadow of mortality, not a comparable idea or mood.",
+    "evidence_a": "Walter White's terminal diagnosis and family-justified crime",
+    "evidence_b": "Johnny's deathbed memory rewrite",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A dying protagonist is shared subject matter, and the tone, structure and moral questions differ completely.",
+    "spoiler": false
+  }
+}

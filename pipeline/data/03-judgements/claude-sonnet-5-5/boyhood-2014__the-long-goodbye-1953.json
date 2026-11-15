@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-long-goodbye-1953",
+  "a": "boyhood-2014",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a melancholy tone and long stretches of talk, but that is generic, and the subjects (a boy growing up versus a detective's loyalty to a false friend) share no concrete idea.",
+    "evidence_a": "Mason's quiet ache over years passing",
+    "evidence_b": "Marlowe's gimlets drunk in memory of Terry Lennox",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy and slow conversational pacing fit countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

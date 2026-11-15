@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-metamorphosis-1915",
+  "a": "boyhood-2014",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show strained families and a quiet, observant protagonist, but Boyhood's slow growth through ordinary years has no real counterpart in Gregor's confined, escalating crises and his family's treatment of him as an earner.",
+    "evidence_a": "Mason's mother and her string of partners",
+    "evidence_b": "Gregor Samsa's family and the locked bedroom door",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap in family dysfunction and flat treatment of crises is generic and does not hold up against how differently the two works are structured and what they feel like.",
+    "spoiler": false
+  }
+}

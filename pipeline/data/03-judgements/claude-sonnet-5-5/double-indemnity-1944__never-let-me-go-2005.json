@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__never-let-me-go-2005",
+  "a": "double-indemnity-1944",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a calm retrospective narrator, but Walter's wry confession of a known crime and Kathy's wistful recollection of a hidden system work differently, and the shared frame fits many retrospective stories.",
+    "evidence_a": "Walter Neff's dictaphone confession",
+    "evidence_b": "Kathy's digressive retrospective as a carer",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A flat-voiced first-person retrospective is a common device, and one narrator is cynical and guilty while the other is tender and passive.",
+    "spoiler": false
+  }
+}

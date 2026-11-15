@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__nevermind-1991",
+  "a": "kafka-on-the-shore-2002",
+  "b": "nevermind-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The best overlap is calm broken by sudden rupture, but that is a common pattern, and the withheld meaning in each work works differently and does not connect them.",
+    "evidence_a": "Hushed library stretches broken by sudden violence",
+    "evidence_b": "Quiet verse snapping into loud chorus",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Quiet-then-sudden-burst describes countless works, so the line would fail the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "okami-2006__princess-mononoke-1997",
+  "a": "okami-2006",
+  "b": "princess-mononoke-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is mostly shared setting (mythic Japan, animal gods, a wolf), and the two handle nature, hatred and divinity in opposite tones, so no specific shared idea survives the swap test.",
+    "evidence_a": "Amaterasu, the sun goddess as a white wolf",
+    "evidence_b": "The Forest Spirit and the wolf-raised San",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both show gods corrupted into demons by human evil, which is a real parallel, but the Okami side depends on a late reveal and the pairing is obvious.",
+    "spoiler": false
+  }
+}

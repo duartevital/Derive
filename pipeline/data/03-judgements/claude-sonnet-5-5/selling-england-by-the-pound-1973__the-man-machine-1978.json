@@ -1,0 +1,25 @@
+{
+  "pair": "selling-england-by-the-pound-1973__the-man-machine-1978",
+  "a": "selling-england-by-the-pound-1973",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch commodification and national identity, but Selling England mourns folk tradition sold off while Die Mensch-Maschine coolly celebrates industrial automation, so the handling and sound are opposed.",
+    "evidence_a": "The title's price tag on a nation",
+    "evidence_b": "The model on display",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The commodification overlap is loose, since one laments lost tradition and the other admires machine production.",
+    "spoiler": false
+  }
+}

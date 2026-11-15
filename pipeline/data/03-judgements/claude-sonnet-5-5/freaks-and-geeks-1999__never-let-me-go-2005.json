@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__never-let-me-go-2005",
+  "a": "freaks-and-geeks-1999",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both recall school years with bittersweet tenderness, but that is a shared coming-of-age tone, and Freaks and Geeks is comic realism while Never Let Me Go is quiet dread about doomed clones.",
+    "evidence_a": "Affectionate cringe of the freaks and geeks storylines",
+    "evidence_b": "Kathy's chatty recollection of school quarrels",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Bittersweet school nostalgia fits many coming-of-age works, and the two differ sharply in what the nostalgia is hiding.",
+    "spoiler": false
+  }
+}

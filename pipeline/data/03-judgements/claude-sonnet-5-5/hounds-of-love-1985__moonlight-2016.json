@@ -1,0 +1,25 @@
+{
+  "pair": "hounds-of-love-1985__moonlight-2016",
+  "a": "hounds-of-love-1985",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.745,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Night water appears in both, but it is a drowning dream in the album and a beach and swimming lesson in the film, so the link stops at shared imagery and has no common idea.",
+    "evidence_a": "Open water at night, the drifting body in the cold sea",
+    "evidence_b": "The beach at night and the swimming lesson",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Night water is only a motif in both, and the emotional and structural handling differs completely.",
+    "spoiler": false
+  }
+}

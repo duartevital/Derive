@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__the-long-goodbye-1953",
+  "a": "american-gods-2001",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a melancholic, laconic loner and sudden violence, but that describes many road stories and noir novels, and the concrete elements (gods and a con versus a friendship debt and a confession) share no specific idea.",
+    "evidence_a": "Shadow, the grieving drifter on a wintry road trip",
+    "evidence_b": "Philip Marlowe, drinking gimlets in memory of Terry Lennox",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Weary melancholy and wry, laconic voice are generic to noir and road fiction, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

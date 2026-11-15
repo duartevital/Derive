@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__double-indemnity-1944",
+  "a": "arrival-2016",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open by showing a doomed outcome, but Double Indemnity's confession frame builds dread toward a known collapse while Arrival hides the meaning of its opening until a reveal, so the structures differ and the link is thin.",
+    "evidence_a": "Opening sequence of the daughter's life and death",
+    "evidence_b": "Dying man's dictaphone confession",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Arrival's opening is a withheld puzzle that later recasts the story, while Double Indemnity's outcome is stated plainly, so the shared foreknowledge is only superficial.",
+    "spoiler": false
+  }
+}

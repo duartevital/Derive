@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__the-fellowship-of-the-ring-2001",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are fantasy quests about the danger of power, but Ged's self-made catastrophe and the Ring's external corruption are handled differently, so the link is mostly genre.",
+    "evidence_a": "Ged raising a dead spirit out of pride",
+    "evidence_b": "The Ring that bends its holders",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is the obvious pairing of two famous fantasies, and the shared idea about power is true of most epic fantasy.",
+    "spoiler": false
+  }
+}

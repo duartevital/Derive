@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__moonlight-2016",
+  "a": "chinatown-1974",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use sun-bleached heat with menace underneath, but Chinatown's detective conspiracy and Moonlight's triptych about armored identity share no specific theme, question or structure beyond that loose texture.",
+    "evidence_a": "Sun-bleached orchards and dry riverbeds in 1937 Los Angeles",
+    "evidence_b": "Humid, blue-violet night light on the beach",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared heat and menace is generic, and the two works differ in theme, structure and sound.",
+    "spoiler": false
+  }
+}
