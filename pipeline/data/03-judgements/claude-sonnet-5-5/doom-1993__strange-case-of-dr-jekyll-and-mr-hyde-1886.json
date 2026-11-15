@@ -1,0 +1,25 @@
+{
+  "pair": "doom-1993__strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "a": "doom-1993",
+  "b": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread, but Doom's loud, gleeful, swarming action and Jekyll and Hyde's buttoned-up, fragmentary restraint feel opposite, so the shared mood is only generic horror.",
+    "evidence_a": "The lone marine in Doom's maze-like corridors",
+    "evidence_b": "Dr Jekyll shut behind his laboratory door",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and isolation are shared by most horror, and the two works handle them in opposite ways.",
+    "spoiler": false
+  }
+}

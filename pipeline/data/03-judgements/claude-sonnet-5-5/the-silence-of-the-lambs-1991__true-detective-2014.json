@@ -1,0 +1,25 @@
+{
+  "pair": "the-silence-of-the-lambs-1991__true-detective-2014",
+  "a": "the-silence-of-the-lambs-1991",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is damaged investigators hunting dark killers, which is genre. Clarice's traded trauma and Hannibal's cell interviews have no counterpart in True Detective's long, widening, corruption-focused cases.",
+    "evidence_a": "Clarice Starling trading her lamb memory to Hannibal Lecter",
+    "evidence_b": "Rust Cohle and Marty Hart's 17-year pursuit",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are grim crime stories about scarred investigators, which is a shared genre rather than a specific shared idea.",
+    "spoiler": false
+  }
+}

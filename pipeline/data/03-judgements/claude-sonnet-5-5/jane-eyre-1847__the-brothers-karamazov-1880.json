@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-brothers-karamazov-1880",
+  "a": "jane-eyre-1847",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch children's suffering and faith, but Jane Eyre exposes hypocritical piety at Lowood while Karamazov's Ivan questions God's order itself, so the handling differs and the link stays thematic category.",
+    "evidence_a": "Brocklehurst's pious cruelty at Lowood school",
+    "evidence_b": "Ivan's returned ticket over children's suffering",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any 19th-century novel that treats religion and suffering children would fit equally well.",
+    "spoiler": false
+  }
+}

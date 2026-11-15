@@ -1,0 +1,25 @@
+{
+  "pair": "the-lighthouse-2019__the-stand-1978",
+  "a": "the-lighthouse-2019",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a broken taboo or supernatural dread, which is too loose, since The Lighthouse is a closed two-man psychological unravelling and The Stand is a sprawling ensemble of rival camps.",
+    "evidence_a": "The locked lantern and the two keepers",
+    "evidence_b": "The dark man and the two camps",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a mythic evil and a punishing divine force, but this is generic and differs in scale, structure and tone.",
+    "spoiler": false
+  }
+}

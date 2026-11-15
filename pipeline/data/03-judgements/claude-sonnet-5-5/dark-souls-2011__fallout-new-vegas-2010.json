@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__fallout-new-vegas-2010",
+  "a": "dark-souls-2011",
+  "b": "fallout-new-vegas-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature lonely travel through ruins and a final choice about the world's future, but Dark Souls is elegiac and cryptic while New Vegas is wry and political, so the overlap is only genre-level.",
+    "evidence_a": "The bonfire as the only refuge",
+    "evidence_b": "The courier's trek across the Mojave",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Solitude in a ruined world and a closing choice are common to many open-world role-playing games and do not tie these two together.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__no-country-for-old-men-2007",
+  "a": "goodfellas-1990",
+  "b": "no-country-for-old-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark humour with sudden killing, but this is common to crime films, and their pacing, style and structure are opposites (giddy rush versus silent, offscreen restraint).",
+    "evidence_a": "Joke turning into a fatal beating",
+    "evidence_b": "Deadpan dread around Anton Chigurh's killings",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Humour that turns to menace fits many crime films, so the line would not tell a reader anything specific to these two.",
+    "spoiler": false
+  }
+}

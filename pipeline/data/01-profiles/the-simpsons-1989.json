@@ -1,0 +1,83 @@
+{
+  "id": "the-simpsons-1989",
+  "qid": "Q886",
+  "title": "The Simpsons",
+  "medium": "tv",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/The_Simpsons",
+    "revision_id": 1384703176
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Satire of middle-class family life",
+        "note": "A dysfunctional but loyal household in a generic town serves as a stand-in for ordinary domestic life, with affection persisting beneath constant incompetence and mockery."
+      },
+      {
+        "label": "Institutions as predatory or inept",
+        "note": "Government, corporations, clergy and police are shown as corrupt, dismissive or bungling, exploiting the common worker, while jokes still land across the political spectrum."
+      },
+      {
+        "label": "Incompetence that never costs a job",
+        "note": "A careless buffoon holds a safety-critical post at a nuclear plant, and the work treats his continued employment as both an environmental jab and a running gag."
+      },
+      {
+        "label": "Rebellion without consequence",
+        "note": "A ten-year-old prankster rejects 'normal' as boring and rarely suffers punishment, set against a precocious sibling who is earnest and activist."
+      },
+      {
+        "label": "Faith in crisis",
+        "note": "The family turns to God when things go wrong, and the work lampoons most major religions while keeping religion a constant presence."
+      },
+      {
+        "label": "Media saturation as self-parody",
+        "note": "A vast array of channels and a huge supporting cast let the work joke about entertainment, the press and its own long run."
+      }
+    ],
+    "questions": [
+      "Can a family be dysfunctional and still be bound by real love?",
+      "If the powerful are corrupt and the ordinary are foolish, where does anyone find a standard for decent conduct?",
+      "Does a story that never lets its characters age or change keep its emotional stakes, or turn them into caricature?"
+    ],
+    "mood": [
+      {
+        "label": "Irreverent",
+        "note": "Nothing, including authority, religion, the audience's attachments and the work itself, is spared mockery."
+      },
+      {
+        "label": "Affectionate cynicism",
+        "note": "Biting satire is softened by moments where the characters are shown to care for one another."
+      },
+      {
+        "label": "Zany and anarchic",
+        "note": "Plots can swerve into absurd antics, with reality bending to whatever the joke requires."
+      },
+      {
+        "label": "Nostalgic-weary",
+        "note": "Decades of repetition give a sense of a familiar world that is always the same age and always slightly worn."
+      }
+    ],
+    "aesthetic": "Flat, bright, saturated cartoon colour dominated by yellow skin, with simple bold outlines and a sunny, suburban palette. Dense with background gags, a very large supporting cast and rapid-fire dialogue, with a warm, brisk, comic tempo and little silence. Each episode opens with a ritual variable sequence that works as a small ornamented signature.",
+    "narrative": "Self-contained episodes start from an ordinary domestic or civic problem and escalate through digression and absurdity, and they usually reset to the same status quo at the end. The timeline floats and the characters never age, even as holidays and birthdays pass, so contradictions are tolerated. Early episodes tend toward character-driven arcs that end in sentiment, and later ones lean toward zany set pieces.",
+    "world": "Springfield, an intentionally unlocated American town whose geography shifts from episode to episode, with coast, desert, farmland or mountains as the joke needs. It works as a complete miniature universe with its own school, nuclear plant, churches, police, politicians and television channels.",
+    "symbols": [
+      "Yellow-skinned cartoon family on a couch",
+      "Nuclear power plant",
+      "Pacifier-sucking baby who rarely speaks",
+      "Elementary school",
+      "Exclamatory grunt",
+      "Television screens and channels"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Each episode opens with a variable ritual sequence (couch gag): the text only mentions couch gags by guest animators, not the opening ritual as such.",
+      "Characters have yellow skin and bold outlines: not stated in the text.",
+      "Pace is brisk with dense background gags and little silence: from general knowledge.",
+      "Family sits on a couch as a recurring image: from general knowledge of the opening sequence.",
+      "Episodes usually reset to a status quo: general knowledge, partly implied by the floating timeline."
+    ]
+  }
+}

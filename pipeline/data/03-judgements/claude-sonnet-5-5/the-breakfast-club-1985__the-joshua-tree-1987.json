@@ -1,0 +1,25 @@
+{
+  "pair": "the-breakfast-club-1985__the-joshua-tree-1987",
+  "a": "the-breakfast-club-1985",
+  "b": "the-joshua-tree-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a loose sense of unresolved hope and earnest vulnerability, which fits many works, while one is a confined comic teen drama and the other a wide-open political and spiritual lament.",
+    "evidence_a": "The Saturday detention in the library",
+    "evidence_b": "The desert imagery and chiming guitar",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unresolved yearning and earnest solemnity are generic, and the two works differ in tone, scale and subject.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "the-sims-2000",
+  "qid": "Q184816",
+  "title": "The Sims",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/The_Sims_(video_game)",
+    "revision_id": 1385828786
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Domestic life as managed system",
+        "note": "Eating, washing, sleeping, earning and paying bills become meters and schedules that must be balanced, so ordinary routine is treated as an engineering problem."
+      },
+      {
+        "label": "Space shapes the people in it",
+        "note": "The work began as a study of how houses affect occupants, and the grid of tiles, walls and furnishings remains the main way of changing a life."
+      },
+      {
+        "label": "Control without full authority",
+        "note": "The person in charge directs small figures who can act on their own and badly prioritize their needs, but who still cannot do certain things, such as paying bills or finding work, until told."
+      },
+      {
+        "label": "Consumption as aspiration",
+        "note": "A fixed starting fund, categories of purchasable objects and promotion ladders make progress mean a bigger house, better furniture and a higher wage."
+      },
+      {
+        "label": "Open-ended play without a goal",
+        "note": "With no winning condition, meaning comes from the goals the person invents, and the only endings are failures such as death, abandonment or removal of a neglected child."
+      },
+      {
+        "label": "Neglect has consequences",
+        "note": "Bad grades, ignored babies and unresolved conflict lead to punishments such as military school, a social worker's visit or someone leaving for good."
+      }
+    ],
+    "questions": [
+      "How much of a life is the arrangement of rooms, objects and money around it?",
+      "If you are responsible for small beings who cannot look after themselves without your instructions, what do you owe them?",
+      "Is a life with no goal or end point freeing, or does it only reproduce routine and accumulation?"
+    ],
+    "mood": [
+      {
+        "label": "Absurdist domestic comedy",
+        "note": "Nonsense speech made of raspberries and blunt, mundane crises give small tragedies a silly, affectionate tone."
+      },
+      {
+        "label": "Tender, slightly cruel godhood",
+        "note": "Caring for tiny dependents sits beside the power to wall them in, neglect them or let them die."
+      },
+      {
+        "label": "Absorbed tinkering",
+        "note": "Time vanishes into rearranging walls, furniture and schedules, with a calm, indefinite pull and no pressure toward a finish."
+      },
+      {
+        "label": "Low-stakes anxiety",
+        "note": "Draining need meters and unpaid bills create a constant mild worry about the next small thing going wrong."
+      }
+    ],
+    "aesthetic": "Clean, bright, crisp suburban interiors seen from above on a square grid, with small chunky figures and a catalogue of furniture in tidy categories. Sound is mostly wordless: new age and jazz piano in the construction mode, plus a babble of nonsense syllables. The overall texture is gentle, domestic and doll-house scaled, with a deliberately toy-like warmth.",
+    "narrative": "There is no plot and no ending. Time runs on daily cycles of need, work and leisure, and the arc comes from whatever the person decides to build, earn and pursue. It can be paused to rebuild the setting, and it only closes through failures such as death, desertion or removal, so it withholds any resolution.",
+    "world": "A neighborhood of suburban lots, each holding one household of simulated people who live in a house the person builds and furnishes, with visitors and unhoused wanderers passing through. Money is counted in a made-up currency and everyone speaks a nonsense language.",
+    "symbols": [
+      "Need meters draining over time",
+      "Square floor tiles and walls",
+      "Urn or tombstone after death",
+      "Furniture and appliance catalogue",
+      "Nonsense-language chatter",
+      "Daily agenda queue of actions"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Colour, brightness and the 'bright suburban interiors seen from above' look are inferred from general knowledge; the text only says 'crisp' graphics.",
+      "The doll-house, toy-like warmth and overhead view are inferred from general knowledge.",
+      "The 'need meters' motif is inferred from the text's description of needs; meters are not named in the source.",
+      "Silly or comedic tone is partly inferred from the nonsense language and general knowledge."
+    ]
+  }
+}

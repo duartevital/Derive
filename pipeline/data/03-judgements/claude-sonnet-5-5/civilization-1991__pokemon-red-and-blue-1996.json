@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__pokemon-red-and-blue-1996",
+  "a": "civilization-1991",
+  "b": "pokemon-red-and-blue-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only shared quality is a compulsive pull to keep playing, which fits many games, and Civilization's one-more-turn drive differs from Pokémon's nagging empty encyclopedia entries.",
+    "evidence_a": "One-more-turn pull of Civilization",
+    "evidence_b": "Encyclopedia with empty entries",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Compulsion is a trait of nearly every long game, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

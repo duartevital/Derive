@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__the-silence-of-the-lambs-1991",
+  "a": "neuromancer-1984",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is constructed identity, but Armitage's AI-steered personality and Buffalo Bill's skin suit are different ideas, and the Armitage link rests on a mid-story reveal.",
+    "evidence_a": "Armitage, the constructed personality overwriting a shattered soldier",
+    "evidence_b": "The killer's suit sewn from women's skin",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Identity built from outside materials is too loose a bridge between a cyberpunk heist and a serial-killer procedural.",
+    "spoiler": false
+  }
+}

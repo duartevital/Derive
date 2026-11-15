@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sematary-1983__the-binding-of-isaac-2011",
+  "a": "pet-sematary-1983",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve parents whose devotion endangers a child in a home with a hidden dark place, but the drivers (grief versus divine command) and the structures differ too much, so the link is only broad domestic horror.",
+    "evidence_a": "Louis Creed, who buries his dead son in the burial ground",
+    "evidence_b": "Isaac's mother, who obeys the voice from above",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Parental love turning dangerous is shared only at a general level, since one parent acts from grief and the other from faith.",
+    "spoiler": false
+  }
+}

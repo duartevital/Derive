@@ -1,0 +1,25 @@
+{
+  "pair": "the-black-parade-2006__the-magic-mountain-1924",
+  "a": "the-black-parade-2006",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both place a sick protagonist near death, but The Black Parade stages a personal afterlife of memory and guilt while The Magic Mountain is a slow ideological education, so the overlap is only the shared subject of illness and mortality.",
+    "evidence_a": "The dying protagonist and the marching band as death",
+    "evidence_b": "Hans Castorp's sanatorium stay and fever thermometer",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any work about illness and death could be linked this way, and the album's turn to living comes only at its end.",
+    "spoiler": false
+  }
+}

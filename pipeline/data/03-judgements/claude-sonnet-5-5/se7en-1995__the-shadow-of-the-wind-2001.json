@@ -1,0 +1,25 @@
+{
+  "pair": "se7en-1995__the-shadow-of-the-wind-2001",
+  "a": "se7en-1995",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are gloomy, shadowed mysteries that end on tempered hope, but this is shared genre mood, and Seven's rain-soaked apathy and Shadow of the Wind's bookish gothic enchantment differ in kind.",
+    "evidence_a": "Seven's perpetual rain and weary detective",
+    "evidence_b": "The labyrinthine library of forgotten books",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dark atmosphere and a thin hopeful ending describe countless noir and gothic mysteries, so the line adds nothing specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "aftersun-2022__heroes-1977",
+  "a": "aftersun-2022",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Can joy be sincere with something unsaid beside it? Calum keeps up holiday cheer over private despair. The title song's lovers kiss at the Berlin Wall while the voice strains past its opaque words.",
+    "evidence_a": "Calum's cheerful holiday front over concealed depression",
+    "evidence_b": "Lovers kissing at the wall, vocal straining past opaque words",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The pairing leans on a general tenderness-with-dread mood, and Heroes' guarded joy is about a city and exile, not a parent's hidden depression.",
+    "spoiler": false
+  }
+}

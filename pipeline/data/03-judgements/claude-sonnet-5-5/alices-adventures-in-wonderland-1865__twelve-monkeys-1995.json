@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__twelve-monkeys-1995",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both disorient their protagonists, but Alice's playful, shifting nonsense and 12 Monkeys' fatalistic, paranoid dread differ in cause and tone, so no specific shared idea survives the swap test.",
+    "evidence_a": "Alice's size changes and the Mad Hatter's tea party",
+    "evidence_b": "James Cole treated as delusional",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Disorientation and a dream frame are common to many works and the tones are opposite.",
+    "spoiler": false
+  }
+}

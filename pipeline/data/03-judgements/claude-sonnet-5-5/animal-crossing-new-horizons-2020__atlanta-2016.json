@@ -1,0 +1,25 @@
+{
+  "pair": "animal-crossing-new-horizons-2020__atlanta-2016",
+  "a": "animal-crossing-new-horizons-2020",
+  "b": "atlanta-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Animal Crossing's sunlit, pressure-free contentment and Atlanta's deadpan unease are near opposites, and the only overlap, a loose episodic structure, is too generic to carry a line.",
+    "evidence_a": "The getaway package and the sunlit island",
+    "evidence_b": "Deadpan unease in Atlanta's surreal everyday scenes",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "One could argue that both hide obligation inside a friendly surface, but Atlanta's tension is about race and fame, not debt.",
+    "spoiler": false
+  }
+}

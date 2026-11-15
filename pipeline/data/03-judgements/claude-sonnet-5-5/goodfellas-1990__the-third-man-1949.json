@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__the-third-man-1949",
+  "a": "goodfellas-1990",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve betraying a friend, but Henry informs on mentors to save himself while Holly Martins turns on Harry Lime out of moral horror, so the handling and eras differ too much for a specific shared idea.",
+    "evidence_a": "Henry Hill informing on his mentors",
+    "evidence_b": "Holly Martins helping to trap Harry Lime",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Friend betrayal in a criminal world fits many crime films, and the motives and moods here are opposite.",
+    "spoiler": false
+  }
+}

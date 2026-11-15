@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-color-purple-1982",
+  "a": "blade-runner-2049-2017",
+  "b": "the-color-purple-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve selfhood and separated family, but K's borrowed memory and Celie's letters to God build identity in different ways, and the tone and structure differ, so the link is too loose.",
+    "evidence_a": "K's planted memory of the wooden toy horse",
+    "evidence_b": "Celie's letters addressed to God",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Building a self despite a damaged origin is a generic theme, and the two works handle it through unrelated means and moods.",
+    "spoiler": false
+  }
+}

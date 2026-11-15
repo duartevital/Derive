@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__doctor-who-1963",
+  "a": "dark-city-1998",
+  "b": "doctor-who-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What carries a self when something is swapped out? Murdoch keeps acting like himself after the nightly memory injections. The Doctor regenerates into a new face and temperament with memories intact. Each tests one half of identity.",
+    "evidence_a": "Murdoch acting like himself despite nightly memory injections",
+    "evidence_b": "The Doctor's regeneration into a new face with memory persisting",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many works about identity swap memory or body, and the two works differ greatly in tone, so the link is a conceptual mirror rather than a shared experience.",
+    "spoiler": false
+  }
+}

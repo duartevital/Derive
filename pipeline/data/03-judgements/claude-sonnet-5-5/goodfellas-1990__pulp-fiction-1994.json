@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__pulp-fiction-1994",
+  "a": "goodfellas-1990",
+  "b": "pulp-fiction-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Laughter can turn to violence in one breath. Tommy's joking at the table shifts into a threat. Jules and Vincent trade foot massage talk on the way to a killing, so no one can relax.",
+    "evidence_a": "Tommy's joke that turns into a fatal beating",
+    "evidence_b": "Jules and Vincent's foot massage small talk beside killings",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is an obvious pairing, and darkly comic menace is common to many crime films, with Pulp Fiction's detachment being more ironic than Goodfellas' real dread.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__stranger-things-2016",
+  "a": "doctor-who-1963",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair childlike wonder with survivable fear, but this is a broad genre trait, and the works differ in how they build it (episodic cosy camp versus serialized nostalgic dread).",
+    "evidence_a": "Cosy menace, hiding behind the sofa",
+    "evidence_b": "Wonder shadowed by dread, the inverted parallel town",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared fear-for-young-viewers mood is generic to family sci-fi and fantasy, and no concrete shared structure or image is present.",
+    "spoiler": false
+  }
+}

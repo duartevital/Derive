@@ -1,0 +1,25 @@
+{
+  "pair": "infinite-jest-1996__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "infinite-jest-1996",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan comedy with sadness and end unresolved, but Infinite Jest's anxious overload and sincerity theme share no specific shape with the Guide's light, accident-driven picaresque.",
+    "evidence_a": "Comic melancholy of Infinite Jest",
+    "evidence_b": "Marvin, the depressed robot",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan humour over despair and open endings are common to many satirical novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

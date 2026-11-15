@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__foundation-1951",
+  "a": "civilization-1991",
+  "b": "foundation-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Can history be reduced to rules that someone reads from above? Civilization's technology tree turns six thousand years into a ladder of discoveries. Hari Seldon's statistical science in Foundation turns an empire's decline into a forecast.",
+    "evidence_a": "The technology tree across 6,000 years",
+    "evidence_b": "Hari Seldon's probabilistic science of history",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Civilization hands the ruler free choice while Foundation says choices are already forecast, so the shared idea is looser than it sounds.",
+    "spoiler": false
+  }
+}

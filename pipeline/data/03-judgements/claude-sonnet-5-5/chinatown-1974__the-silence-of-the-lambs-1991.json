@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__the-silence-of-the-lambs-1991",
+  "a": "chinatown-1974",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared elements are a lone investigator with a past failure and a creeping dread, which fit many detective thrillers, and the two handle them in opposite ways, with Jake's insight coming too late and Clarice's winning out.",
+    "evidence_a": "Jake Gittes and his past failure in Chinatown",
+    "evidence_b": "Clarice Starling and the screaming lambs",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both protagonists are haunted by a failure to protect someone, but that is a common detective trope and the stories treat it very differently.",
+    "spoiler": false
+  }
+}

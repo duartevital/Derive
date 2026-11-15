@@ -1,0 +1,25 @@
+{
+  "pair": "carrie-1974__her-story-2015",
+  "a": "carrie-1974",
+  "b": "her-story-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use official records as a frame, but Carrie's fixed reports foretell a known catastrophe while Her Story's clips are reordered by the player to keep truth open, so the shared structure is only generic.",
+    "evidence_a": "Fabricated reports and memoirs framing the prom",
+    "evidence_b": "271 searchable interview clips",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any epistolary or found-document story matches this, and the two handle the documents in opposite ways.",
+    "spoiler": false
+  }
+}

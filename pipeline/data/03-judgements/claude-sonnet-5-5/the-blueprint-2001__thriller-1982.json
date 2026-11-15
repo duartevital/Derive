@@ -1,0 +1,25 @@
+{
+  "pair": "the-blueprint-2001__thriller-1982",
+  "a": "the-blueprint-2001",
+  "b": "thriller-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are star albums made of self-contained pieces with some unease under the confidence, but the sound (warm sampled soul against glossy synth funk) and the stance (boasting against legal threat versus paranoia of fame) differ too much for a specific shared idea.",
+    "evidence_a": "Swagger while awaiting two trials",
+    "evidence_b": "Paranoia of obsessive admirers and a paternity accusation",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fame-as-threat and the track-by-track structure fit countless star albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

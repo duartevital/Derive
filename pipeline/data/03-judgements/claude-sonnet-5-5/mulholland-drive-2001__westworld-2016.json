@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__westworld-2016",
+  "a": "mulholland-drive-2001",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is there a self beneath the roles others wrote for it? Rita wakes with amnesia after a crash and borrows a name from a poster. Dolores is wiped every night in the Westworld park and loops through her script.",
+    "evidence_a": "Rita, the amnesiac survivor who borrows her name from a poster",
+    "evidence_b": "Dolores and the nightly memory reset loops",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Amnesia and scripted identity are common devices, and the two works treat them differently: one as dream logic and guilt, the other as machine consciousness.",
+    "spoiler": false
+  }
+}

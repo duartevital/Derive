@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__station-to-station-1976",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "station-to-station-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both open with a hypnotic, slow-building dread, but one is a warm hazy trance about an unexplained vanishing and the other is an icy synthetic persona study, so the overlap is only a generic mood label.",
+    "evidence_a": "The drowsy sunlit picnic at Hanging Rock",
+    "evidence_b": "The slow marching opening suite of Station to Station",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hypnotic unease is a common label, and the textures are opposite: soft muslin and sun against glacial, metallic, synthetic sound.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__the-fellowship-of-the-ring-2001",
+  "a": "final-fantasy-vi-1994",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (an assembled company, a cast that splits into strands, a dark power to defeat) are shared fantasy epic conventions, and the works handle power differently: exploitation of captives in one, a corrupting ring in the other.",
+    "evidence_a": "Empire's slave crown and captured magic",
+    "evidence_b": "The ring and the Fellowship",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any high fantasy epic with a ragtag party and a dark lord would fit this same description.",
+    "spoiler": false
+  }
+}

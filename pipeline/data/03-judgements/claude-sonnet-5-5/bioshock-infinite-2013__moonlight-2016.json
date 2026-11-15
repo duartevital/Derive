@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__moonlight-2016",
+  "a": "bioshock-infinite-2013",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Water-as-rebirth appears in both, but Moonlight's swimming lesson and changing names are only loosely baptismal, and the works otherwise differ in theme, mood and structure.",
+    "evidence_a": "Baptismal water and drowning in Columbia",
+    "evidence_b": "Juan's swimming lesson and Chiron's changing names",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The baptism link is a recurring-motif coincidence that the Moonlight profile never frames as rebirth, so it reads as imposed.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "atliens-1996__hellblade-senuas-sacrifice-2017",
+  "a": "atliens-1996",
+  "b": "hellblade-senuas-sacrifice-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve an outsider owning a stigmatized difference, but one is regional pride in hip hop and the other is psychosis and trauma, so the overlap is too generic to hold up.",
+    "evidence_a": "ATLiens title casting Southern artists as outsiders",
+    "evidence_b": "Senua's voices seen as a curse",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Being stigmatized for where you come from and being stigmatized for how your mind works are different ideas, and the link only holds at the level of \"outsider acceptance\".",
+    "spoiler": false
+  }
+}

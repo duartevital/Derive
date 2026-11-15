@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__the-big-sleep-1939",
+  "a": "heroes-1977",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are weary in tone, but Heroes' tired optimism beside the wall and the book's tired cynicism in corrupt Los Angeles point opposite ways, and nothing concrete links them.",
+    "evidence_a": "The wall and a kiss at its foot",
+    "evidence_b": "Marlowe, the laconic investigator",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared weariness is generic, and the emotional direction of each work is opposite.",
+    "spoiler": false
+  }
+}

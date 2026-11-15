@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-1999__system-shock-2-1999",
+  "a": "silent-hill-1999",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both give a fragile, underpowered hero and claustrophobic dread, but that is the survival horror baseline, and the betraying guide link only works through a late reveal in each.",
+    "evidence_a": "Harry, who tires quickly and aims badly",
+    "evidence_b": "The amnesiac soldier guided by a voice impersonating a dead ally",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "A false guide who helps while steering the hero toward her own ends appears in many horror games, so the link is a trope rather than a shared idea.",
+    "spoiler": false
+  }
+}

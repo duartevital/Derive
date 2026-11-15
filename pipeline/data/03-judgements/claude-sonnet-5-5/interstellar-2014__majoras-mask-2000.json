@@ -1,0 +1,25 @@
+{
+  "pair": "interstellar-2014__majoras-mask-2000",
+  "a": "interstellar-2014",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both bend time under a deadline, but Interstellar's time dilation makes loss irreversible while Majora's Mask's 72-hour loop resets it, so the shared idea stays at the level of \"time manipulation\".",
+    "evidence_a": "Time dilation costing decades",
+    "evidence_b": "The 72-hour rewinding loop",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Time manipulation under a deadline is a broad category, and the two works treat time in opposite ways.",
+    "spoiler": false
+  }
+}

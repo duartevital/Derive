@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__lawrence-of-arabia-1962",
+  "a": "flowers-for-algernon-1959",
+  "b": "lawrence-of-arabia-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a figure raised up and then abandoned by institutions that used him, but this is a generic rise-and-fall shape, and the specific engines (engineered intellect versus imperial betrayal and borrowed identity) differ too much.",
+    "evidence_a": "Charlie, whose engineered genius isolates him",
+    "evidence_b": "Lawrence in borrowed robes, betrayed by the empire",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Used and discarded by institutions is a common tragic pattern and does not pass the swap test.",
+    "spoiler": false
+  }
+}

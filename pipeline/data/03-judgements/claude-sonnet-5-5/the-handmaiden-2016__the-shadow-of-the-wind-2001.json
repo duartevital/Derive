@@ -1,0 +1,25 @@
+{
+  "pair": "the-handmaiden-2016__the-shadow-of-the-wind-2001",
+  "a": "the-handmaiden-2016",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is books, libraries and gothic dread under an oppressive regime, which is shared setting and tone, while the books mean opposite things (a tool of abuse and then freedom versus a quest to rescue a lost author).",
+    "evidence_a": "The estate's rare-book collection and the books torn apart",
+    "evidence_b": "The labyrinthine library of forgotten books",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Books and gothic menace in both works are surface similarities that do not amount to a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__the-last-of-us-part-ii-2020",
+  "a": "fallout-new-vegas-2010",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open with a violent act that starts a revenge hunt, but that is a common premise, and the first game widens into factional politics while the second turns inward to mirrored grief, so the arcs and moods differ.",
+    "evidence_a": "The Courier shot in the head and buried",
+    "evidence_b": "The murder that starts Ellie's revenge hunt",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "An opening act of violence leading to a revenge quest is shared by countless post-apocalyptic stories and does not make a distinctive link.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__la-dolce-vita-1960",
+  "a": "bioshock-infinite-2013",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Religious imagery in a worldly setting and water near the ending appear in both, but Columbia's nationalist theocracy and La Dolce Vita's consumer-age Rome use them for different ideas, so the link is only loose category.",
+    "evidence_a": "Columbia's founding-father murals and baptismal water",
+    "evidence_b": "Statue of Christ carried over Rome by helicopter",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared religious iconography is surface decoration, and the works differ in purpose, structure and tone.",
+    "spoiler": false
+  }
+}

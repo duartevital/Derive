@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__it-follows-2014",
+  "a": "dead-space-2008",
+  "b": "it-follows-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is generic horror dread and paranoia, and the concrete elements differ: Dead Space's hallucinated lure in a mining ship versus It Follows' slow walking pursuer passed on through sex.",
+    "evidence_a": "Isaac's hallucinations aboard the derelict mining ship",
+    "evidence_b": "The slow figure that only the afflicted can see",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Paranoid dread and perception no one else shares fit most horror, so the line would pass the swap test for many other pairs.",
+    "spoiler": false
+  }
+}

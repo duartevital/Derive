@@ -1,0 +1,25 @@
+{
+  "pair": "the-silence-of-the-lambs-1991__zodiac-2007",
+  "a": "the-silence-of-the-lambs-1991",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are serial-killer investigations with riddles or ciphers, but that is genre shared, and the works diverge in structure, with a tight deadline duel in one and an open-ended multi-decade chronicle in the other.",
+    "evidence_a": "Anagrams and riddles in Lecter's cell interviews",
+    "evidence_b": "Zodiac's coded letters and ciphers",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Puzzle-driven killer cases are common to the whole serial-killer thriller genre, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

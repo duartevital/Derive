@@ -1,0 +1,25 @@
+{
+  "pair": "the-babadook-2014__the-binding-of-isaac-2011",
+  "a": "the-babadook-2014",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A loving mother becomes the thing her child fears most. Amelia, frayed by grief and sleeplessness, turns dangerous. So does Isaac's mother, who obeys a voice from above. In each house the basement holds the child's monsters.",
+    "evidence_a": "Amelia, the exhausted widow, and the basement door",
+    "evidence_b": "Isaac's mother with the butcher's knife, and the basement dungeon",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mothers turn dangerous for different reasons, grief and resentment against religious obedience, so the shared idea may be only the general trope of the menacing parent.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "lawrence-of-arabia-1962__madame-bovary-1857",
+  "a": "lawrence-of-arabia-1962",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Lawrence's borrowed robes and Emma's novel-fed fantasies both involve an invented self, but the mechanisms, stakes and settings differ too much for a specific shared idea beyond a loose resemblance.",
+    "evidence_a": "Borrowed robes",
+    "evidence_b": "Sentimental novels",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Wearing a costume in a real war and daydreaming from novels in a village are different kinds of self-invention, so the link is only a metaphor.",
+    "spoiler": false
+  }
+}

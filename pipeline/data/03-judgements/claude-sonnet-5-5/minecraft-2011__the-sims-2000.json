@@ -1,0 +1,25 @@
+{
+  "pair": "minecraft-2011__the-sims-2000",
+  "a": "minecraft-2011",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What do you do when nothing demands anything of you? Minecraft leaves only nightfall pushing you to dig in and wall up. The Sims leaves only draining need meters pushing you to build and furnish a house.",
+    "evidence_a": "Night cycle forcing a self-built shelter with no required goal",
+    "evidence_b": "Draining need meters and the self-built, furnished house with no win condition",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Goalless sandbox play with shelter-building is shared by many open-ended games, so the link leans on genre more than on these two.",
+    "spoiler": false
+  }
+}

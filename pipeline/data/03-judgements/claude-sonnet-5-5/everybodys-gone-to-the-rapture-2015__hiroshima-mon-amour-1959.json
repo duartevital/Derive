@@ -1,0 +1,25 @@
+{
+  "pair": "everybodys-gone-to-the-rapture-2015__hiroshima-mon-amour-1959",
+  "a": "everybodys-gone-to-the-rapture-2015",
+  "b": "hiroshima-mon-amour-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A mass loss is told through voices detached from the pictures. Rapture's Shropshire lanes stay empty while crackling phones and radios replay the vanished. Hiroshima's woman narrates what she saw over images that don't match, as a lost lover returns in flashes.",
+    "evidence_a": "Crackling radios and phones replaying the vanished over empty Shropshire lanes",
+    "evidence_b": "The woman's incantatory voice over newsreel images and flashes of her dead lover",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The shared device is loose, since Rapture's voices are diegetic recordings while Hiroshima's voiceover is a stylised commentary that denies what the images show.",
+    "spoiler": false
+  }
+}

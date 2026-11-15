@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "goodfellas-1990",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comedy with dread or disaster and move quickly, but that is a broad tonal overlap, and the profiles show no shared concrete idea: Goodfellas is seductive mob menace, Hitchhiker's is cheerful cosmic absurdity.",
+    "evidence_a": "Henry's darkly comic menace",
+    "evidence_b": "Arthur Dent's deadpan catastrophe",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Fast, funny, violent or catastrophic stories are everywhere, so the pairing rests on a generic tonal resemblance.",
+    "spoiler": false
+  }
+}

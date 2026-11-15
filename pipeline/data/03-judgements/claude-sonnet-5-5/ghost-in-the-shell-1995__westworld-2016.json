@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__westworld-2016",
+  "a": "ghost-in-the-shell-1995",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a person whose memories were written by others tell if a choice is their own? Ghost in the Shell's hacked puppets act on implanted lives. Westworld's hosts, like Dolores, run on scripted backstories and loops.",
+    "evidence_a": "The hacked puppets with implanted memories, such as the garbage collector",
+    "evidence_b": "Dolores and the hosts with scripted backstories and memory loops",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Implanted memory and false autonomy is a stock cyberpunk and android-fiction idea, so this pairing is fairly obvious and the link is only loosely tied to each work's distinct focus.",
+    "spoiler": false
+  }
+}

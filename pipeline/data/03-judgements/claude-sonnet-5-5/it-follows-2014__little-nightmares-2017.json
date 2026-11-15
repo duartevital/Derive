@@ -1,0 +1,25 @@
+{
+  "pair": "it-follows-2014__little-nightmares-2017",
+  "a": "it-follows-2014",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is staying alive worth putting someone else in danger? Jay in It Follows can only escape the walking entity by passing it to another person. Six in Little Nightmares eats a rat and walks past caged children.",
+    "evidence_a": "Jay, who must pass the walking entity on to someone else",
+    "evidence_b": "Six, who eats a live rat and walks past caged children",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The mechanisms differ, since one is a deliberate transfer of a curse and the other is hunger and self-interest, and many survival horror works pose the same question.",
+    "spoiler": false
+  }
+}

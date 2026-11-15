@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__the-silence-of-the-lambs-1991",
+  "a": "american-psycho-1991",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Patrick Bateman fills his empty self with grooming routines and designer labels. Buffalo Bill sews a suit from women's skin to become someone else. Both killers use other people's bodies as material for an identity.",
+    "evidence_a": "Patrick Bateman's grooming regimen and brand names",
+    "evidence_b": "Buffalo Bill's suit sewn from women's skin",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The skin suit is a literal desperate transformation while Bateman's surface is social satire, and the pairing is mostly a same-year serial killer link.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "folklore-2020__pet-sounds-1966",
+  "a": "folklore-2020",
+  "b": "pet-sounds-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a wistful, tender mood about youthful love, but that fits many reflective albums, and their methods differ: Folklore uses invented narrators and unreliable memory, while Pet Sounds is confessional, dense studio layering.",
+    "evidence_a": "Folklore's wistful hush and young love fixed in memory",
+    "evidence_b": "Pet Sounds' tender wistfulness and lost innocence",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Nostalgic, melancholy albums about young love are common, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

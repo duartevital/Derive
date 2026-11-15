@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__thief-the-dark-project-1998",
+  "a": "game-of-thrones-2011",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are cynical and dim-lit, but Game of Thrones builds dread from sudden death in a vast court web while Thief builds it from patient stealth in shadow, so the overlap is only generic grimness.",
+    "evidence_a": "Dread of sudden loss",
+    "evidence_b": "Held-breath suspense in the City's shadows",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared cynicism and darkness are common to most grim fantasy, and the sources of tension differ.",
+    "spoiler": false
+  }
+}

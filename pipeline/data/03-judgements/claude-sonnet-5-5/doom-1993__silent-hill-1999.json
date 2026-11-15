@@ -1,0 +1,25 @@
+{
+  "pair": "doom-1993__silent-hill-1999",
+  "a": "doom-1993",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in an industrial hellish place, but Doom's armed marine is an aggressive power fantasy and Silent Hill's winded everyman is helpless, so the shared label is only genre-level horror.",
+    "evidence_a": "Pistol-armed lone marine in Doom's maze-like bases",
+    "evidence_b": "Silent Hill's fog-bound town and its rusted alternate reality",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both move from an ordinary space into an infernal, rusted version of it, but that is a common horror trope and the experiences of play are opposite.",
+    "spoiler": false
+  }
+}

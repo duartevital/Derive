@@ -1,0 +1,25 @@
+{
+  "pair": "atliens-1996__pornography-1982",
+  "a": "atliens-1996",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both lean on echo, reverb and organ, but ATLiens uses them for spacious, loose dub calm and Pornography for a dense, claustrophobic wall, so the shared texture is only a production technique.",
+    "evidence_a": "Heavy echo and reverb with church organ",
+    "evidence_b": "Echo-laden decelerating voice and minor-mode organ swells",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared reverb and organ is a generic production overlap, and the moods and spatial feel are opposite.",
+    "spoiler": false
+  }
+}

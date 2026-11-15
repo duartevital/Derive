@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__the-simpsons-1989",
+  "a": "bully-2006",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are irreverent cartoonish comedies mocking inept authority, but that is shared genre and tone, and Bully's clique-conquest and betrayal arc has no counterpart in the Simpsons' reset-to-status-quo episodes.",
+    "evidence_a": "Pranks with stink bombs and slingshots",
+    "evidence_b": "Bart, the prankster who rarely suffers punishment",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Irreverent satire of hypocritical adults and school mischief fits many cartoon comedies, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

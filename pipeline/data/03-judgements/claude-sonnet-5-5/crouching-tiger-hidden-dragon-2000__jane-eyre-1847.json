@@ -1,0 +1,25 @@
+{
+  "pair": "crouching-tiger-hidden-dragon-2000__jane-eyre-1847",
+  "a": "crouching-tiger-hidden-dragon-2000",
+  "b": "jane-eyre-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is love worth giving up for principle? Shu Lien keeps her feelings for Li Mu Bai unspoken out of duty to a dead friend. Jane Eyre likewise chooses conscience over Rochester, the man she loves.",
+    "evidence_a": "Shu Lien and Li Mu Bai, kept apart for years by duty to a dead friend",
+    "evidence_b": "Jane's refusal of Rochester's offer despite loving him",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Shu Lien's restraint is passive loyalty to a dead friend, while Jane's refusal is an active moral stand, so the two cases differ in kind.",
+    "spoiler": false
+  }
+}

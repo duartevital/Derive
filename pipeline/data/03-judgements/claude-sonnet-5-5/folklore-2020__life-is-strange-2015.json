@@ -1,0 +1,25 @@
+{
+  "pair": "folklore-2020__life-is-strange-2015",
+  "a": "folklore-2020",
+  "b": "life-is-strange-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both share a muted, damp, indie-folk texture, but that is a general style overlap, and the structures, questions and themes (unreliable love narration versus rewinding a doomed choice) do not connect.",
+    "evidence_a": "Folklore's desaturated woodland tones and hushed piano",
+    "evidence_b": "Life Is Strange's overcast coastal light and sparse indie-folk sound",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any muted indie-folk work and any soft-toned coming-of-age story would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

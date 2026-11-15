@@ -1,0 +1,25 @@
+{
+  "pair": "oryx-and-crake-2003__the-binding-of-isaac-2011",
+  "a": "oryx-and-crake-2003",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Crake's pill plan and Isaac's mother stripping her child both frame destruction as cleansing, but the scale, agent and handling differ, and the link is a loose analogy that fits many works about zealous purification.",
+    "evidence_a": "Crake's sterilising pill",
+    "evidence_b": "Isaac's mother removing his belongings",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A scientist's rationalist extinction plan and a mother's religious obedience are different kinds of harm, so the parallel is forced.",
+    "spoiler": false
+  }
+}

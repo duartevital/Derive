@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__goodfellas-1990",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "goodfellas-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comedy with menace, but that is a broad tonal overlap, and the worlds, structures and questions differ too much for a specific shared idea.",
+    "evidence_a": "Beheading orders under the comedy in Wonderland",
+    "evidence_b": "Henry's jokes turning into fatal beatings",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Darkly comic menace is common to many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

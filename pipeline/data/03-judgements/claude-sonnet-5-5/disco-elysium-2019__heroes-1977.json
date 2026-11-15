@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__heroes-1977",
+  "a": "disco-elysium-2019",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair a ruined man's tentative recovery with a politically divided city, but that is a loose thematic overlap and the handling differs: the game rebuilds identity through investigation, while the album evades confession.",
+    "evidence_a": "The protagonist's hungover collapse in the occupied harbour district",
+    "evidence_b": "Recovery from addiction in the walled city, with the kiss at the wall",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works pair personal recovery with a bleak, politically scarred setting, so the link would hold for plenty of other pairs.",
+    "spoiler": false
+  }
+}

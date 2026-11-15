@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__the-walking-dead-2012",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is loose (surrogate family, grief, hardening someone for a violent world), and Buffy's quippy chosen-one allegory differs from the game's timed moral choices and child guardianship.",
+    "evidence_a": "Giles as surrogate father figure",
+    "evidence_b": "Lee protecting and teaching Clementine",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Found family and protective mentors appear in most survival or supernatural dramas, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

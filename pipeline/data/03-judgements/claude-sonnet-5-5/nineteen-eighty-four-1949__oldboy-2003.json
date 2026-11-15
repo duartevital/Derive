@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__oldboy-2003",
+  "a": "nineteen-eighty-four-1949",
+  "b": "oldboy-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The closest link is a captor-designed trap and a surrender at the end, but that shape fits many thrillers and rests on late reveals, while the works differ in what drives them (state power versus personal revenge).",
+    "evidence_a": "The trusted shopkeeper and resistance leader who are agents",
+    "evidence_b": "The five-day puzzle designed by his captor",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any conspiracy thriller or revenge story with a staged trap shares this structure, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

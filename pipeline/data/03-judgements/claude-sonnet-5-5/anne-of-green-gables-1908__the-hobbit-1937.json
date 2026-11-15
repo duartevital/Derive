@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__the-hobbit-1937",
+  "a": "anne-of-green-gables-1908",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both turn from cosy comic episodes to a sober late stretch, but that shift is common and the late turns rest on different events, so no specific shared idea holds.",
+    "evidence_a": "Anne's comic mishaps like the green-dyed hair",
+    "evidence_b": "Bilbo's cosy burrow and teasing narrator",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many episodic, warm-toned stories darken near the end, so the pairing would fit countless other works.",
+    "spoiler": false
+  }
+}

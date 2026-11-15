@@ -1,0 +1,25 @@
+{
+  "pair": "spec-ops-the-line-2012__the-prestige-2006",
+  "a": "spec-ops-the-line-2012",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does our thrill excuse the cost hidden behind it? Walker's cover-shooting rescue mission turns enjoyment of violence into complicity. The water tank trick in The Prestige makes the crowd's wonder depend on someone's hidden suffering.",
+    "evidence_a": "Walker's cover-and-shoot rescue mission that implicates the enjoyment",
+    "evidence_b": "The water tank trick whose wonder hides suffering",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Spec Ops indicts the act of playing directly while The Prestige only shows performers paying for spectacle, so the shared question is framed differently.",
+    "spoiler": false
+  }
+}

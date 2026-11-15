@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__bleak-house-1853",
+  "a": "anne-of-green-gables-1908",
+  "b": "bleak-house-1853",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an unwanted girl who finds a home with a guardian, but Anne's exuberant imagination and Esther's self-erasing modesty are handled in opposite tones, so the link is a generic orphan-novel trope.",
+    "evidence_a": "Anne, the orphan sent by clerical error to Green Gables",
+    "evidence_b": "Esther Summerson, raised to think her birth a disgrace",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many Victorian and later orphan stories share this setup, and the two books differ sharply in mood and handling.",
+    "spoiler": false
+  }
+}

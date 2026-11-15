@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__fallout-new-vegas-2010",
+  "a": "dishonored-2012",
+  "b": "fallout-new-vegas-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both track player choices as consequences and open with a violent wrong against the hero, but that is a common pattern in choice-driven games, and the moral structures differ (silent chaos tally versus faction reputation among rival regimes).",
+    "evidence_a": "Chaos tally changing the city's infestation and ending",
+    "evidence_b": "Faction reputation with the Courier",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Consequence-tracking and revenge-turned-politics describe many open-ended RPGs, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

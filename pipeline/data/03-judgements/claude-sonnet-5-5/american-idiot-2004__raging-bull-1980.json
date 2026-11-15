@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__raging-bull-1980",
+  "a": "american-idiot-2004",
+  "b": "raging-bull-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Self-destructive rage appears in both, but one is a post-9/11 satire of media and suburbia with a destructive alter ego, the other a blunt biography of jealous violence, so the shared idea stays generic.",
+    "evidence_a": "St. Jimmy, the swaggering destructive alter ego",
+    "evidence_b": "Jake LaMotta's unfounded jealousy toward his wife and brother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Self-destructive rage is a common trope, and the works differ in cause, tone and scale, so the link is only a loose thematic echo.",
+    "spoiler": false
+  }
+}

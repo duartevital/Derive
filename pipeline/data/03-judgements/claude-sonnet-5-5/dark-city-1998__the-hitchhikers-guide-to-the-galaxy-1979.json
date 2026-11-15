@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "dark-city-1998",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Are we only the subjects of someone smarter? In Dark City, the Strangers study people by rewriting their memories each midnight. In The Hitchhiker's Guide, Earth is a lab for hidden experimenters.",
+    "evidence_a": "The Strangers, alien keepers who rewrite the city's memories each midnight",
+    "evidence_b": "Earth as an experiment run by hidden mice",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The tones differ completely, and the experimenter-lab premise is a familiar science fiction trope, so the link may be thinner than it looks.",
+    "spoiler": true
+  }
+}

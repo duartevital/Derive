@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-hound-of-the-baskervilles-1902",
+  "a": "alien-1979",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is creeping dread and isolation with a threat kept mostly unseen, which fits countless horror and gothic works and fails the swap test.",
+    "evidence_a": "The crew hunted in the ducts of the towing ship",
+    "evidence_b": "The baying hound on the foggy moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unseen menace and isolation are generic horror traits, and the two works differ in cause: a real alien versus a staged human scheme.",
+    "spoiler": false
+  }
+}

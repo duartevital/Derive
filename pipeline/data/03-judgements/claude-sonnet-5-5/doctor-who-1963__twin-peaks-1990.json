@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__twin-peaks-1990",
+  "a": "doctor-who-1963",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend camp with menace, but Doctor Who's safe family fear and Twin Peaks' uncanny dread with real grief are different experiences, so the link is too loose.",
+    "evidence_a": "Cosy menace of the Daleks and hiding behind the sofa",
+    "evidence_b": "Campy melodrama beside creeping dread in Twin Peaks",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many cult TV shows mix camp and menace, and the two tones differ in purpose and effect.",
+    "spoiler": false
+  }
+}

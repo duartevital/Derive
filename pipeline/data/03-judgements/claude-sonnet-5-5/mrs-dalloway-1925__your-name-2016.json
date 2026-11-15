@@ -1,0 +1,25 @@
+{
+  "pair": "mrs-dalloway-1925__your-name-2016",
+  "a": "mrs-dalloway-1925",
+  "b": "your-name-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch time and memory, but Mrs Dalloway's memory-intrusion on one London day and Your Name's body-swap romance across a three-year gap are handled so differently that the link is only a general time theme.",
+    "evidence_a": "Big Ben striking the half-hours",
+    "evidence_b": "Twilight hour when timelines meet",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Time and memory are too broad a shared subject, and the tone, structure and stakes of the two works differ completely.",
+    "spoiler": false
+  }
+}

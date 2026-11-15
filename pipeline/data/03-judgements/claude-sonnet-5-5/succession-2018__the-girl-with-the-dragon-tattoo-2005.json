@@ -1,0 +1,25 @@
+{
+  "pair": "succession-2018__the-girl-with-the-dragon-tattoo-2005",
+  "a": "succession-2018",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a rich dynasty with a damaged inheritance, but that is shared subject matter, and one is a satire of emotional neglect while the other is a crime investigation of abuse and murder.",
+    "evidence_a": "Logan Roy's media-empire family",
+    "evidence_b": "The Vanger family on the island estate",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any wealthy-family saga, such as Dallas or Big Little Lies, would fit the same description equally well.",
+    "spoiler": false
+  }
+}

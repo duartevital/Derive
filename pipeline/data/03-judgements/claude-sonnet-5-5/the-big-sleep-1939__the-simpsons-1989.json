@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-simpsons-1989",
+  "a": "the-big-sleep-1939",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show corrupt institutions, but Marlowe's lone decency in a rotten Los Angeles and Springfield's affectionate, zany satire of incompetent institutions differ in tone and handling, so the link is only generic corruption.",
+    "evidence_a": "The investigator, who refuses bribes in 1930s Los Angeles",
+    "evidence_b": "Springfield's inept and predatory institutions",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Corrupt institutions and a wry narrator appear in countless works, so the pairing rests on category and not on a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "tetris-1985__the-disintegration-loops-2002",
+  "a": "tetris-1985",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Tetris stacks falling pieces until the well fills, so every cleared row only delays a certain loss. The Disintegration Loops replay a pretty tape loop until it frays. Its loss speeds up, with no win.",
+    "evidence_a": "a stack creeping toward the top of the well, with rising speed",
+    "evidence_b": "a short tape loop repeating while the tape sheds its coating",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Tetris escalates through the player's failing effort while the Loops decay on their own, so the shared arc of delayed, accelerating loss rests on different causes.",
+    "spoiler": false
+  }
+}

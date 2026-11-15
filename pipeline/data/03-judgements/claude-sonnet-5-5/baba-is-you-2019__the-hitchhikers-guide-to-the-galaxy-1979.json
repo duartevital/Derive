@@ -1,0 +1,25 @@
+{
+  "pair": "baba-is-you-2019__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "baba-is-you-2019",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a deadpan, absurd tone, which many comedies share, and the puzzle mechanics of rewritable rules have no real counterpart in the book's chance-driven satire.",
+    "evidence_a": "Word tiles like \"Baba is You\" as deadpan mechanics",
+    "evidence_b": "Vogon demolition of Earth as routine paperwork",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan absurdity is a generic tone, and the works differ in how it works: one is a rule-based puzzle of cleverness, the other a plot ruled by chance.",
+    "spoiler": false
+  }
+}

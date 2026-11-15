@@ -1,0 +1,25 @@
+{
+  "pair": "ten-1991__thriller-1982",
+  "a": "ten-1991",
+  "b": "thriller-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Dark subject matter under a crowd-pleasing sound is common in popular music, and the works handle it oppositely: Ten stays earnest and hides its story, while Thriller plays dread as camp spectacle.",
+    "evidence_a": "The anthemic chorus over the stepfather story",
+    "evidence_b": "Creaking doors and zombies as party horror",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Paternity themes and anthemic packaging overlap only loosely, and the tone and structure differ sharply.",
+    "spoiler": false
+  }
+}

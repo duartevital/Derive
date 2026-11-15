@@ -1,0 +1,25 @@
+{
+  "pair": "fatal-frame-2001__hollow-knight-2017",
+  "a": "fatal-frame-2001",
+  "b": "hollow-knight-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is it right to make one person the seal that holds a danger back? Fatal Frame's chosen maiden is bound by ropes at the gate. Hollow Knight's hollow child is made the vessel for a plague. Each carries a community's safety.",
+    "evidence_a": "The chosen maiden bound by ropes to seal the gate to the afterlife",
+    "evidence_b": "The hollow child made a vessel to seal the plague",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Sacrificial seals are a common trope, and the two works differ in tone and in how the sealed person is treated, so the shared question may be only a surface match.",
+    "spoiler": false
+  }
+}

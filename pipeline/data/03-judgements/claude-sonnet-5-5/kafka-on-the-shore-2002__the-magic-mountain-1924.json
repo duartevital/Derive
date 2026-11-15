@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-magic-mountain-1924",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A young outsider settles into a sealed place where time loosens and older talkers shape him. Kafka Tamura hides in a Takamatsu library among Oshima and Miss Saeki. Hans Castorp's three-week sanatorium visit stretches under Settembrini's lectures.",
+    "evidence_a": "Kafka Tamura sheltering in the private library, guided by Oshima",
+    "evidence_b": "Hans Castorp's three-week visit to the sanatorium, courted by Settembrini",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The shared pattern of a youth in an enclave with mentors is a broad coming-of-age template, and the tone and purpose of the mentors differ greatly.",
+    "spoiler": false
+  }
+}

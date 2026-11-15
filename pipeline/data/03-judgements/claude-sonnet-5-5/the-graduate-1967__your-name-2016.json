@@ -1,0 +1,25 @@
+{
+  "pair": "the-graduate-1967__your-name-2016",
+  "a": "the-graduate-1967",
+  "b": "your-name-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both turn a comic, idle first half into a race against the clock for a lover, but that shape fits many romances, and the Graduate's aimless drift and ambiguous ending have no counterpart in Your Name's fated bond.",
+    "evidence_a": "Ben's frantic chase to the church",
+    "evidence_b": "Mitsuha and Taki's race to evacuate the town",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared shape of a slow comic start followed by a breathless rush is generic to romantic films and fails the swap test.",
+    "spoiler": false
+  }
+}

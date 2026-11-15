@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__lawrence-of-arabia-1962",
+  "a": "dark-souls-2011",
+  "b": "lawrence-of-arabia-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is legend versus truth, but Dark Souls' fragmentary founding myth and Lawrence's press-made hero differ in kind, and the shared small-figure-in-vast-space mood fits many works.",
+    "evidence_a": "Founding legend of gods contradicted by the ruins",
+    "evidence_b": "Journalist's manufactured myth of Lawrence",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Myth-versus-truth is handled opposite ways: one is an archaeology puzzle, the other a critique of propaganda and identity.",
+    "spoiler": false
+  }
+}

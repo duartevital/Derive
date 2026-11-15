@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__white-noise-1985",
+  "a": "final-fantasy-vi-1994",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix farce with grief, but the shared mood is generic, and the settings, themes and structures (a fantasy ensemble epic against a plotless suburban satire) share no concrete idea.",
+    "evidence_a": "Kefka, the clown-faced tyrant",
+    "evidence_b": "rehearsing a murder while driving",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Absurd comedy edged with terror describes many works, and nothing here ties these two together specifically.",
+    "spoiler": false
+  }
+}

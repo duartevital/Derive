@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__the-haunting-of-hill-house-1959",
+  "a": "half-life-1998",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both withhold explanations and feel claustrophobic, but that is generic genre overlap, and the cover-up of Black Mesa has no counterpart in Hill House's ambiguity between haunting and psyche.",
+    "evidence_a": "Black Mesa's facility corridors and withheld explanation",
+    "evidence_b": "Hill House's unexplained hand in the dark",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared withheld explanation and confinement fit countless horror and science fiction works, so the link would not survive the swap test.",
+    "spoiler": false
+  }
+}

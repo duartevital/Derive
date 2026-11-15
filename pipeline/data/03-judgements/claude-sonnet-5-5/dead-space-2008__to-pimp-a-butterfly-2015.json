@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__to-pimp-a-butterfly-2015",
+  "a": "dead-space-2008",
+  "b": "to-pimp-a-butterfly-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only echo is a dead person's voice returning (Isaac's fabricated partner versus the archival talk with a dead elder), but one is a deceptive lure and the other a tribute, so it is a surface match.",
+    "evidence_a": "Isaac's lost partner fabricated by the monolith",
+    "evidence_b": "Closing conversation with a dead elder artist",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The dead voice appears in both, but it means opposite things, so the link is only a shared motif.",
+    "spoiler": false
+  }
+}

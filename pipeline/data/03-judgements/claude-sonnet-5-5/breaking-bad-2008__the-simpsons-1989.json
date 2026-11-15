@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-simpsons-1989",
+  "a": "breaking-bad-2008",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature families and flawed men at work, but Breaking Bad's irreversible transformation and moral reckoning are the opposite of The Simpsons' status-quo reset, so no shared idea holds.",
+    "evidence_a": "Walter White's descent from teacher to criminal",
+    "evidence_b": "Homer Simpson's job at the nuclear plant",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Family as a motive appears in both, but it is only shared subject matter and is handled in opposite ways.",
+    "spoiler": false
+  }
+}

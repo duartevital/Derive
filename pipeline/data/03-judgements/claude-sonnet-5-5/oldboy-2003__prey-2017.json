@@ -1,0 +1,25 @@
+{
+  "pair": "oldboy-2003__prey-2017",
+  "a": "oldboy-2003",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Must someone pay for a wrong they cannot remember or never knew they committed? Dae-su is locked away for fifteen years without knowing his offence. Morgan Yu in Prey has a wiped memory and must answer for earlier choices.",
+    "evidence_a": "Dae-su, imprisoned fifteen years without knowing his offence",
+    "evidence_b": "Morgan Yu, whose memory is wiped by removable neuromod implants",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Oldboy's guilt rests on ignorance of a casual remark while Prey's rests on erased memory of deliberate choices, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

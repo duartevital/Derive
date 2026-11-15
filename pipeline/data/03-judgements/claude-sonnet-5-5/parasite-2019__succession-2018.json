@@ -1,0 +1,25 @@
+{
+  "pair": "parasite-2019__succession-2018",
+  "a": "parasite-2019",
+  "b": "succession-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are class satires with comic dread, but that is shared genre and subject. Parasite looks up at the rich from below while Succession stays inside a rich family, so no specific idea links them.",
+    "evidence_a": "The Parks' modernist house and the Kim family's cons",
+    "evidence_b": "The Roy family's boardroom fights over the patriarch's empire",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any wealth-satire dark comedy would fit the same comic dread and cold luxury description, so the pairing is generic.",
+    "spoiler": false
+  }
+}

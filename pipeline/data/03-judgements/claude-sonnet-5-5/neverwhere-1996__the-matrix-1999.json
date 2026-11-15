@@ -1,0 +1,25 @@
+{
+  "pair": "neverwhere-1996__the-matrix-1999",
+  "a": "neverwhere-1996",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both follow an ordinary man pulled into a hidden world beneath his own, but that is a common portal-story setup, and the profiles frame the questions differently (Richard is dragged in by kindness, Neo chooses a pill).",
+    "evidence_a": "Richard's dull life as a smaller cage",
+    "evidence_b": "The red or blue pill choice",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared question of whether a comfortable ordinary life can satisfy after seeing the hidden truth is real, and a critic would say it is a sharper link than genre.",
+    "spoiler": false
+  }
+}

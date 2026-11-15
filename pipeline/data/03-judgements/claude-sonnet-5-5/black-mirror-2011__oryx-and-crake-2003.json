@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__oryx-and-crake-2003",
+  "a": "black-mirror-2011",
+  "b": "oryx-and-crake-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are near-future warnings about technology and corporate science, but that is shared genre, and no concrete idea like the pill against a single device's flaw-amplifying effect holds up under the swap test.",
+    "evidence_a": "Devices that amplify users' worst traits",
+    "evidence_b": "Pill promising bliss and delivering sterility",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any near-future dystopia about biotech or digital tech could be swapped in and the line would still read true.",
+    "spoiler": false
+  }
+}

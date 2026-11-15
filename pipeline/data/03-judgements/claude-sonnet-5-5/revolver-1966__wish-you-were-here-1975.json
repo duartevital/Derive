@@ -1,0 +1,25 @@
+{
+  "pair": "revolver-1966__wish-you-were-here-1975",
+  "a": "revolver-1966",
+  "b": "wish-you-were-here-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are sardonic wit, studio experimentation and loneliness, which fit many albums of the era, and Eleanor Rigby's anonymous strangers differ from the mourned, specific absent friend.",
+    "evidence_a": "Eleanor Rigby's lone string octet",
+    "evidence_b": "the tribute to the absent friend",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both albums pair bleak solitude with sardonic wit, but this is a loose resemblance that would hold for many studio-era rock albums.",
+    "spoiler": false
+  }
+}

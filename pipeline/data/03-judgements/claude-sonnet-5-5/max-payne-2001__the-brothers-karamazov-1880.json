@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__the-brothers-karamazov-1880",
+  "a": "max-payne-2001",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Max's vengeance against a corporate-military conspiracy and the Karamazovs' debate over guilt and compassion share only a loose concern with guilt, so the link fails the swap test and has no specific shared idea.",
+    "evidence_a": "Max Payne's hunt for his family's killers",
+    "evidence_b": "The elder's creed that everyone is guilty for everything",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Guilt and unresolved moral questions appear in countless noir and literary works, so nothing here ties these two together specifically.",
+    "spoiler": false
+  }
+}

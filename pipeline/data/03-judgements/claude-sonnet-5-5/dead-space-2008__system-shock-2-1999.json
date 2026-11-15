@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__system-shock-2-1999",
+  "a": "dead-space-2008",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.883,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a voice you follow be trusted when its owner is dead? Isaac in Dead Space hunts for his partner Nicole. System Shock 2's amnesiac soldier obeys Janice Polito's radio calls. Neither voice is what it seems.",
+    "evidence_a": "Isaac searching for Nicole, whose presence is fabricated by the alien monolith",
+    "evidence_b": "The voice posing as dead survivor Janice Polito guiding the amnesiac soldier",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is obvious, since both are derelict-ship horror games with the same lineage, and the link rests entirely on a late reveal in each.",
+    "spoiler": true
+  }
+}

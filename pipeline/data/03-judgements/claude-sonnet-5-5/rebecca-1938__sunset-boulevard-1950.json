@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__sunset-boulevard-1950",
+  "a": "rebecca-1938",
+  "b": "sunset-boulevard-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mrs Danvers keeps Rebecca's bedroom untouched as a shrine to a flawless image. Norma Desmond's butler writes her fan mail to keep her mansion of portraits alive. A servant's devotion sustains the myth in each house.",
+    "evidence_a": "Mrs Danvers and Rebecca's preserved bedroom shrine",
+    "evidence_b": "Norma Desmond's butler forging fan letters in her mansion of portraits",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Rebecca's shrine honors a dead woman while Norma is alive and deluded, and Mrs Danvers is a hostile presence while the butler is protective, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

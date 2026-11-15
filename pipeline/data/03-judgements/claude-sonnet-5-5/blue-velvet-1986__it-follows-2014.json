@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__it-follows-2014",
+  "a": "blue-velvet-1986",
+  "b": "it-follows-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share dreamlike unease in a suburb, but that is a category overlap, and the palettes, threats and structures differ (Blue Velvet's saturated, voyeuristic underworld versus It Follows's muted, relentless pursuit).",
+    "evidence_a": "Blue Velvet's idyllic lawn over the insect nest",
+    "evidence_b": "It Follows's slow figure walking across empty suburban streets",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Suburban nightmare horror with sex tied to danger is shared by many films, so the link would pass for other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "quadrophenia-1973__the-brothers-karamazov-1880",
+  "a": "quadrophenia-1973",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve despair and lost belief, but Quadrophenia's tribal adolescent self-worth crisis and Dostoevsky's theological argument over innocent suffering share only a broad anguish, not a specific idea.",
+    "evidence_a": "The four-way split self of the mod hero",
+    "evidence_b": "Ivan handing back his ticket",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Linking a fractured self to Ivan's doubt, or a fallen idol to a silent prophet, stretches the profiles beyond what they support.",
+    "spoiler": false
+  }
+}

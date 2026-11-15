@@ -1,0 +1,25 @@
+{
+  "pair": "hotline-miami-2012__the-magic-mountain-1924",
+  "a": "hotline-miami-2012",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a repeating routine that blurs reality, but Hotline Miami's is a violent compulsion loop and The Magic Mountain's is slow, ironic sanatorium monotony, so the shared quality is too thin.",
+    "evidence_a": "Hotline Miami's repeated message, ritual and room-clearing loop",
+    "evidence_b": "The sanatorium's meals, rests and temperature readings",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Routine blurring perception is common to many works, and the two feel opposite: frantic and neon against slow and ruminative.",
+    "spoiler": false
+  }
+}

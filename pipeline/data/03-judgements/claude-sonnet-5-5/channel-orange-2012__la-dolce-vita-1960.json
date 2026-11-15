@@ -1,0 +1,25 @@
+{
+  "pair": "channel-orange-2012__la-dolce-vita-1960",
+  "a": "channel-orange-2012",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Glamorous nightlife that leaves everyone numb, with religion hovering over the excess. Channel Orange's wealthy young Californians joke dryly about their ennui. Marcello's nightly rounds of Rome's clubs bring him no lasting love.",
+    "evidence_a": "Wealthy young Californians and the confession versus casual sex conflict",
+    "evidence_b": "Marcello's nightly rounds and the statue of Christ over Rome",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Decadence hiding numbness is a common theme, and the sacred versus profane link is looser in Channel Orange than in the film.",
+    "spoiler": false
+  }
+}

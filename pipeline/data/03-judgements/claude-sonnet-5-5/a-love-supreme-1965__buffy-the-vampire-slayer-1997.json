@@ -1,0 +1,25 @@
+{
+  "pair": "a-love-supreme-1965__buffy-the-vampire-slayer-1997",
+  "a": "a-love-supreme-1965",
+  "b": "buffy-the-vampire-slayer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.728,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A devotional jazz suite and a quippy monster-of-the-week drama share no specific idea. Only loose notions like struggle or destiny overlap, and those fit many works.",
+    "evidence_a": "The four-note motif repeated thirty-six times",
+    "evidence_b": "Buffy, the reluctant chosen one",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both treat a gift or calling as something received from beyond oneself, but this is too generic to hold up and Buffy treats it as a burden, not gratitude.",
+    "spoiler": false
+  }
+}

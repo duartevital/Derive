@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__ulysses-1922",
+  "a": "cats-cradle-1963",
+  "b": "ulysses-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix jokes with grief, but that is common to many comic novels, and their textures differ sharply: Cat's Cradle is sparse and plain while Ulysses is dense and ornate.",
+    "evidence_a": "Bokonon's mock-scriptural verses and tiny chapters",
+    "evidence_b": "Bloom's day with headlined segments and shifting registers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Short fragments with comic grief describe countless satirical novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__groundhog-day-1993",
+  "a": "anne-of-green-gables-1908",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a hardened person softened by warmth, but Anne's thawing of Marilla and Matthew comes from a child's love, while Phil's change is forced by a time loop, so the shared idea is only generic redemption.",
+    "evidence_a": "Marilla and Matthew thawed by Anne",
+    "evidence_b": "Phil Connors changing inside the repeating day",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared change-of-heart arc is generic and the causes, structures and moods of the two works differ completely.",
+    "spoiler": false
+  }
+}

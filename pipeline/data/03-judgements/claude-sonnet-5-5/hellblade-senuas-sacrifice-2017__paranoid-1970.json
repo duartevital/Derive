@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__paranoid-1970",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "paranoid-1970",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is mental distress, Senua's voices against the title piece's depression read as paranoia, but the two handle it differently and the link stays at the level of general dread and mental illness.",
+    "evidence_a": "Senua's voices and visions",
+    "evidence_b": "The title piece on depression mistaken for paranoia",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hellblade is about accepting a perceptual difference as part of the self, while Paranoid is about war, apocalypse and moral panic, so the shared idea is only a broad mood of dread.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__the-binding-of-isaac-2011",
+  "a": "it-2017",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Private childhood terror takes monstrous physical form. In It, Beverly's bleeding sink echoes her abusive father. In The Binding of Isaac, the basement's grotesque creatures grow from Isaac's fear of his mother.",
+    "evidence_a": "Beverly's bleeding sink, the monster shaped to each child's fear",
+    "evidence_b": "Isaac's basement monsters and tears as weapons",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The shared idea of fear made monstrous is common in horror, and the two works differ since It's monster is a single entity while Isaac's dungeon is a symbolic space.",
+    "spoiler": false
+  }
+}

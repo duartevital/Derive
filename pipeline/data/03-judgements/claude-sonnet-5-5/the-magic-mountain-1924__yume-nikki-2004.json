@@ -1,0 +1,25 @@
+{
+  "pair": "the-magic-mountain-1924__yume-nikki-2004",
+  "a": "the-magic-mountain-1924",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does withdrawing into a sealed world deepen a life or just hide it? Hans Castorp's short visit to the Berghof sanatorium stretches into years of routine, while Madotsuki's nightly dreams are the only place she can go.",
+    "evidence_a": "Hans Castorp's stay at the Berghof sanatorium",
+    "evidence_b": "Madotsuki's dream hub reached from her apartment",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hans chooses to linger and argues with ideologies, while Madotsuki cannot leave and has no dialogue, so the retreat is voluntary in one and compelled in the other.",
+    "spoiler": false
+  }
+}

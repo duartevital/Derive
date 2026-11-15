@@ -1,0 +1,25 @@
+{
+  "pair": "baldurs-gate-3-2023__dark-souls-2011",
+  "a": "baldurs-gate-3-2023",
+  "b": "dark-souls-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The warm campfire against cold dark spaces is shared, but it is a common fantasy-game motif, and the moods differ: BG3 is chatty and abundant, Dark Souls is solitary and sparse.",
+    "evidence_a": "Campfire rests with companions",
+    "evidence_b": "Bonfire as the only refuge",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many fantasy games use a fire as a safe resting point, so this link would hold for countless pairs.",
+    "spoiler": false
+  }
+}

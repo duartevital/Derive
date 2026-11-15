@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__subnautica-2018",
+  "a": "mass-effect-2007",
+  "b": "subnautica-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both leave ancient alien ruins to decode, but the Citadel is a deliberate harvest trap and the Quarantine Enforcement Platform is a panicked containment, so the match stays at genre level and leans on late reveals.",
+    "evidence_a": "The Citadel and relay network as harvest machinery",
+    "evidence_b": "The quarantine platform that shoots down rescue ships",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Vanished-civilization ruins that hold a hidden threat appear in countless science fiction works, and the two intents differ.",
+    "spoiler": false
+  }
+}

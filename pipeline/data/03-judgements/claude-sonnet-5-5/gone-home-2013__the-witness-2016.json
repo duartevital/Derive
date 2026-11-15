@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__the-witness-2016",
+  "a": "gone-home-2013",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are silent, empty places explored freely with withheld meaning, but that is shared genre, since Gone Home reads a family from its objects while The Witness teaches puzzle rules by deduction.",
+    "evidence_a": "Journals and notes in the half-unpacked house",
+    "evidence_b": "Grid panels and quoted audio fragments on the island",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link is generic first-person exploration game structure and the actual ideas differ: human story assembly versus abstract rule inference.",
+    "spoiler": false
+  }
+}

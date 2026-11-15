@@ -1,0 +1,25 @@
+{
+  "pair": "carrie-1974__the-metamorphosis-1915",
+  "a": "carrie-1974",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A changed body makes a family shut someone away. Carrie's mother punishes her first period with the prayer closet. Gregor Samsa's family keeps him behind his locked bedroom door after he wakes as an insect.",
+    "evidence_a": "Carrie's mother and the closet used as punishment after her first period",
+    "evidence_b": "Gregor Samsa's locked bedroom door after his transformation",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The family's motives differ, since Carrie's mother acts from religious zeal and Gregor's family from money and disgust, so the link is mostly a shared confinement image.",
+    "spoiler": false
+  }
+}

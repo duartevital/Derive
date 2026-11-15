@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__the-shadow-of-the-wind-2001",
+  "a": "rebecca-1938",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are Gothic stories about a buried past, but Rebecca's dead wife dominates the house and comes out through a confession, while Daniel investigates Carax's erased life, so the shared idea is mostly genre.",
+    "evidence_a": "Rebecca's preserved bedroom shrine",
+    "evidence_b": "Carax's forgotten book in the labyrinthine library",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The absent figure in each is reconstructed after death, but the mechanisms and stakes differ too much for a specific line.",
+    "spoiler": false
+  }
+}

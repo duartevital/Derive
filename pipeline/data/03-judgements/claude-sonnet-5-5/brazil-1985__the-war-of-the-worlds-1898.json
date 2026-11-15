@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__the-war-of-the-worlds-1898",
+  "a": "brazil-1985",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The tiny-agent parallel (a fly in a teleprinter versus microbes) is a surface echo, since one causes a bureaucratic tragedy and the other brings accidental rescue, and the works otherwise differ in satire versus cold invasion.",
+    "evidence_a": "Insect jammed in a teleprinter",
+    "evidence_b": "Microbes that end the invasion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The small-cause, large-consequence echo is loose and the two works use it to opposite ends, so it would fit many other pairs.",
+    "spoiler": false
+  }
+}

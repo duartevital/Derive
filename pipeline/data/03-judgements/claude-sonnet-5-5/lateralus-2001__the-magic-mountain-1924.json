@@ -1,0 +1,25 @@
+{
+  "pair": "lateralus-2001__the-magic-mountain-1924",
+  "a": "lateralus-2001",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.736,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Number patterns quietly shape the telling. Lateralus builds its title piece on the Fibonacci sequence through 9/8, 8/8 and 7/8 meters. The Magic Mountain lets the number seven recur through Hans Castorp's seven-year stay.",
+    "evidence_a": "Fibonacci structure in the title piece's 9/8, 8/8, 7/8 meters",
+    "evidence_b": "The recurring number seven, including Hans Castorp's seven-year stay",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Numerological structure is a common device, and the seven in The Magic Mountain is a motif more than a governing formula like Fibonacci.",
+    "spoiler": false
+  }
+}

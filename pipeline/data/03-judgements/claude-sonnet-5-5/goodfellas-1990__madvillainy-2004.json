@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__madvillainy-2004",
+  "a": "goodfellas-1990",
+  "b": "madvillainy-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.74,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Goodfellas is a glossy, fast-cut crime saga about belonging, while Madvillainy is a lo-fi, fragmentary, opaque collage, so they share only a loose comic-menace tone and no specific idea.",
+    "evidence_a": "Freeze frames and the unbroken nightclub glide",
+    "evidence_b": "Metal mask and dusty vinyl crackle",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Darkly comic menace and play over dark undertow is a generic overlap that many works share.",
+    "spoiler": false
+  }
+}

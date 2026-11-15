@@ -1,0 +1,25 @@
+{
+  "pair": "it-follows-2014__ok-computer-1997",
+  "a": "it-follows-2014",
+  "b": "ok-computer-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry paranoid dread under a calm suburban surface, but that is a broad shared mood, and the concrete elements (a walking pursuer versus car crashes and slogans) do not meet in a specific idea.",
+    "evidence_a": "The slow figure walking toward the protagonist",
+    "evidence_b": "Car crash and airbag imagery",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Paranoid dread over ordinary settings fits many horror films and many 90s rock albums, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

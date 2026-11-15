@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__dishonored-2012",
+  "a": "civilization-1991",
+  "b": "dishonored-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Civilization's research ladder and expansion-versus-conquest rules share no specific idea with Dishonored's plague city and tracked-violence endings beyond both being games with branching outcomes.",
+    "evidence_a": "Civilization's conquest or spaceflight victory paths",
+    "evidence_b": "Dishonored's chaos-dependent endings",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both let player choices shape which ending arrives, but that is true of countless games.",
+    "spoiler": false
+  }
+}

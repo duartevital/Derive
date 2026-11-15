@@ -1,0 +1,25 @@
+{
+  "pair": "kindred-1979__little-nightmares-2017",
+  "a": "kindred-1979",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask what survival costs, but Dana's forced compromises under slavery and Six's hunger-driven eating of others are different moral problems, so the link stays at general survival-under-oppression.",
+    "evidence_a": "Dana keeping her ancestor-abuser alive",
+    "evidence_b": "Six eating the rat and the ruler",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Compromise to survive a predator appears in countless survival stories, and the two works treat complicity as forced versus appetite-driven.",
+    "spoiler": false
+  }
+}

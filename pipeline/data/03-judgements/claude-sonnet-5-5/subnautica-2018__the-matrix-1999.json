@@ -1,0 +1,25 @@
+{
+  "pair": "subnautica-2018__the-matrix-1999",
+  "a": "subnautica-2018",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only broad ideas such as a hidden past and escape, while Subnautica's inherited quarantine and freed captives have no real counterpart in the Matrix's engineered simulation and chosen awakening.",
+    "evidence_a": "The ancient quarantine that traps the survivor",
+    "evidence_b": "The red and blue pill choice",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a hidden truth behind the protagonist's situation, but that is too generic to pass the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-prestige-2006__vertigo-1958",
+  "a": "the-prestige-2006",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve obsession and staged deception, but the shared ground (impersonated identity, hidden truth) is generic and the concrete mechanisms differ, and the strongest link rests on twists.",
+    "evidence_a": "Borden twins sharing one identity",
+    "evidence_b": "Judy remodelled into Madeleine",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many doppelganger and obsession thrillers would fit the same line, so it does not depend on these two works.",
+    "spoiler": false
+  }
+}

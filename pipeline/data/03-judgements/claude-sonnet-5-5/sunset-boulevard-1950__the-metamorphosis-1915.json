@@ -1,0 +1,25 @@
+{
+  "pair": "sunset-boulevard-1950__the-metamorphosis-1915",
+  "a": "sunset-boulevard-1950",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both confine grotesque pity inside one decaying house, but Norma's delusion and Gregor's transformation are different engines, so the link is only a generic claustrophobic-tragicomic tone.",
+    "evidence_a": "Norma Desmond's cluttered mansion",
+    "evidence_b": "Gregor's locked bedroom door",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Confinement and grotesque pity describe many gothic or absurdist works, and the underlying causes (delusion versus family rejection) do not match.",
+    "spoiler": false
+  }
+}

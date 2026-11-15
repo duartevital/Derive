@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__the-time-machine-1895",
+  "a": "outer-wilds-2019",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have curious explorers among ruins and a dying-universe backdrop, but this is shared setting and genre, and the handling differs: Outer Wilds turns the end into acceptance while Wells's Time Traveller meets only desolation.",
+    "evidence_a": "The 22-minute loop and the dead species' wall-writing",
+    "evidence_b": "The Time Traveller's revised theories and the derelict museum",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Reading ruins to reconstruct a lost civilization and facing cosmic ending fits many science fiction works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

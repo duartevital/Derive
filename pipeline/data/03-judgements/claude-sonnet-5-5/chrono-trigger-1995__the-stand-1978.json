@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-trigger-1995__the-stand-1978",
+  "a": "chrono-trigger-1995",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both have a midpoint death that resets the stakes, but that is a common structural beat, and the tones, causal mechanics and handling of fate differ too much for a specific shared idea.",
+    "evidence_a": "The midpoint catastrophe that kills the protagonist",
+    "evidence_b": "The midway bombing that kills a core character",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A mid-story death that resets stakes is common, and Chrono Trigger's is reversible and its tone is buoyant, unlike The Stand's bleak one.",
+    "spoiler": false
+  }
+}

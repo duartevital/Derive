@@ -1,0 +1,25 @@
+{
+  "pair": "the-prestige-2006__the-thing-1982",
+  "a": "the-prestige-2006",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a copy still count as the person if it acts and feels the same? The Thing's imitations may not know they are copies. The Prestige's Angier uses Tesla's machine, which leaves only one self to walk away.",
+    "evidence_a": "Angier and Tesla's duplicating machine",
+    "evidence_b": "The imitations at the Antarctic station that may not know they are copies",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The Prestige's copying is a device for its sacrifice theme and is barely questioned as identity, while The Thing builds its whole dread on it, so the shared question is lopsided.",
+    "spoiler": true
+  }
+}

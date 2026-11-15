@@ -1,0 +1,25 @@
+{
+  "pair": "the-bends-1995__the-velvet-underground-and-nico-1967",
+  "a": "the-bends-1995",
+  "b": "the-velvet-underground-and-nico-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both alternate fragile tenderness with abrasive noise, but that loud-quiet pattern is common to many rock albums, and their subjects (fame sickness versus street addiction) and stance (anguished versus deadpan) differ.",
+    "evidence_a": "Falsetto laments against pitch-shifted guitar squeal",
+    "evidence_b": "Gentle songs against the viola drone and noisy closer",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared loud-quiet alternation and squealing textures describe countless rock albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

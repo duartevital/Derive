@@ -1,0 +1,25 @@
+{
+  "pair": "stranger-things-2016__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "stranger-things-2016",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest idea is a child's act that unwittingly opens the way for the threat, but it rests on late reveals and is too loose, and the other overlaps are generic childhood nostalgia and sincere tone.",
+    "evidence_a": "Eleven, the girl raised in the lab, and the portal",
+    "evidence_b": "Link pulling the sword from the pedestal",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Eleven opens the gate through experimentation, not a heroic choice, so the parallel with Link's sword is forced.",
+    "spoiler": false
+  }
+}

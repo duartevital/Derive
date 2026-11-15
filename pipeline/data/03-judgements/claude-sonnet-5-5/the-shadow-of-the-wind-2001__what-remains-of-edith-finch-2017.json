@@ -1,0 +1,25 @@
+{
+  "pair": "the-shadow-of-the-wind-2001__what-remains-of-edith-finch-2017",
+  "a": "the-shadow-of-the-wind-2001",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Daniel pieces together a vanished author's life from witnesses and notes inside the Cemetery of Forgotten Books. Edith Finch's sealed bedrooms and journals do the same for a family's dead. The past becomes a maze to wander and doubt.",
+    "evidence_a": "Daniel in the labyrinthine Cemetery of Forgotten Books",
+    "evidence_b": "Edith Finch's sealed memorial bedrooms and journal",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link rests on a loose resemblance between an archive and a house of shrines, and the first work's sources are not unreliable in the way the second work's are.",
+    "spoiler": false
+  }
+}

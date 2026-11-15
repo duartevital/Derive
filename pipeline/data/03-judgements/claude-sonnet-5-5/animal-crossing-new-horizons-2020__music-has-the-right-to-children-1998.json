@@ -1,0 +1,25 @@
+{
+  "pair": "animal-crossing-new-horizons-2020__music-has-the-right-to-children-1998",
+  "a": "animal-crossing-new-horizons-2020",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are warm and soothing, but the island is cheerful and pressure-free while the album's calm is built on decay and uncanny unease, so the shared mood is only generic gentleness.",
+    "evidence_a": "The sunlit island and its gentle chores",
+    "evidence_b": "The looped child's voice and wobbling synthesiser",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Warm, unhurried, plotless calm describes countless cozy works, and the album's nostalgia and unease have no counterpart on the island.",
+    "spoiler": false
+  }
+}

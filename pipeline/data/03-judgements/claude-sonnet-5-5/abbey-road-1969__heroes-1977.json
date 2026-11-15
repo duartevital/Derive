@@ -1,0 +1,25 @@
+{
+  "pair": "abbey-road-1969__heroes-1977",
+  "a": "abbey-road-1969",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Abbey Road opens with separate pieces by different hands, then its medley of linked fragments dissolves the boundaries. Heroes opens with conventional pieces, then its wordless second half flows together into one unbroken mood.",
+    "evidence_a": "Side-long medley of fragments after discrete first-half pieces",
+    "evidence_b": "Wordless second half flowing into one mood after conventional first half",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many LPs split into a song-based half and a more blended half, and the two second halves work differently, one a lyrical medley and the other sparse ambient instrumentals.",
+    "spoiler": false
+  }
+}

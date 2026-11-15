@@ -1,0 +1,25 @@
+{
+  "pair": "debut-1993__the-virgin-suicides-1999",
+  "a": "debut-1993",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Debut pairs glossy dance energy with city unease, while The Virgin Suicides pairs hazy nostalgia with dread, so the moods run in different directions and share only a loose contrast of surface and feeling.",
+    "evidence_a": "Glossy four-on-the-floor sound over lyrics of urban alienation",
+    "evidence_b": "Sun-faded suburban glow beside the Lisbon sisters' confinement",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Bright surface over hidden turmoil is a common device, and here the surfaces differ completely: club euphoria versus faded nostalgia.",
+    "spoiler": false
+  }
+}

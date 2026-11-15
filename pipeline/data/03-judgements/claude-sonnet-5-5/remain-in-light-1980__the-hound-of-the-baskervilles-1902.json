@@ -1,0 +1,25 @@
+{
+  "pair": "remain-in-light-1980__the-hound-of-the-baskervilles-1902",
+  "a": "remain-in-light-1980",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.727,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The album's looping, ego-dissolving grooves and self-estrangement have no concrete counterpart in a Victorian detective story about reason against a family curse, so the pair shares only a loose mood of unease.",
+    "evidence_a": "Looping communal grooves of Remain in Light",
+    "evidence_b": "Sherlock Holmes dismissing the curse of the hound",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link, such as rationality's limits versus rational method, is forced and would fit many unrelated works.",
+    "spoiler": false
+  }
+}

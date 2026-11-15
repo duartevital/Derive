@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__the-witcher-3-wild-hunt-2015",
+  "a": "fallout-new-vegas-2010",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "A personal errand that widens into a war, with branching side stories and morally murky choices, fits most open-world role-playing games, so the link is genre rather than a specific shared idea.",
+    "evidence_a": "The courier's hunt for the man who shot them",
+    "evidence_b": "Geralt's search for Ciri",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any open-world RPG with factions and branching endings, such as Skyrim, would fit the same description equally well.",
+    "spoiler": false
+  }
+}

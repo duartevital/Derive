@@ -1,0 +1,25 @@
+{
+  "pair": "lolita-1955__the-brothers-karamazov-1880",
+  "a": "lolita-1955",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a child's suffering and brilliant rhetoric, but Humbert's self-justifying confession and Ivan's rejection of God over children's pain do different moral work, so the link stays loose.",
+    "evidence_a": "Humbert's confession addressed to a jury",
+    "evidence_b": "Ivan returning his ticket over children's suffering",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Eloquent moral argument and harm to children appear in many serious novels, so the pairing rests on category rather than a shared structure.",
+    "spoiler": false
+  }
+}

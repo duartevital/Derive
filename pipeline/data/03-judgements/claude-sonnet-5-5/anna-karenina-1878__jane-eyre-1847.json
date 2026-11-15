@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__jane-eyre-1847",
+  "a": "anna-karenina-1878",
+  "b": "jane-eyre-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can love justify a life built on someone else's pain? Anna leaves her husband and son for her passion. Jane Eyre turns down Rochester's offer despite loving him. Conscience wins there, so the two answer the same question oppositely.",
+    "evidence_a": "Anna, whose affair costs her husband and child",
+    "evidence_b": "Jane refusing Rochester's offer of a life together",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Adultery versus fidelity to conscience is a common pairing, and Jane's refusal depends on the hidden wife reveal at the interrupted wedding.",
+    "spoiler": true
+  }
+}

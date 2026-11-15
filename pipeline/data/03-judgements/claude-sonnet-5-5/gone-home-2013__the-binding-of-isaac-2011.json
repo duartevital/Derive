@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__the-binding-of-isaac-2011",
+  "a": "gone-home-2013",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a child stay herself in a home that won't accept her? Sadie's parents answer with a closed bedroom door and euphemism. Isaac's mother answers by stripping away his toys, drawings and clothes.",
+    "evidence_a": "Sadie's parents' closed bedroom door rule and the counseling trip renamed a camping trip",
+    "evidence_b": "Isaac's mother stripping his toys, drawings and clothes before the trapdoor flight",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The tone and severity differ so much (quiet denial versus a mother reaching for a butcher's knife) that the link may amount to a broad family-rejection theme.",
+    "spoiler": false
+  }
+}

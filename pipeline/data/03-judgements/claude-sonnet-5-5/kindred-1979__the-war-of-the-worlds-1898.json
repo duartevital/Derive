@@ -1,0 +1,25 @@
+{
+  "pair": "kindred-1979__the-war-of-the-worlds-1898",
+  "a": "kindred-1979",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a plain reportorial first-person voice and a numbed aftermath, which are common traits, and the shared subject of domination is too loose, since one is about enduring slavery and the other about an inverted colonial invasion.",
+    "evidence_a": "Dana's plain first-person account of the plantation",
+    "evidence_b": "The narrator's sober account of the Martian invasion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calling the two works linked through domination and oppression is a category match, and their handling differs: personal complicity and survival in one, cosmic helplessness and accidental rescue in the other.",
+    "spoiler": false
+  }
+}

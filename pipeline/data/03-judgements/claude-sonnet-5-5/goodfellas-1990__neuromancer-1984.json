@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__neuromancer-1984",
+  "a": "goodfellas-1990",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Fast pace, drugs and paranoia are shared, but that fits many crime stories, and the works differ in what drives them (mob belonging versus AI-manipulated heist).",
+    "evidence_a": "Henry's drug-fuelled paranoia late in the crew's story",
+    "evidence_b": "Case's crew investigating their patron",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Breathless momentum and paranoia are generic crime-thriller traits, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

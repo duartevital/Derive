@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__the-handmaiden-2016",
+  "a": "anna-karenina-1878",
+  "b": "the-handmaiden-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show women confined by a society that rules them, but Anna's social exclusion over an affair and the Handmaiden's scheme of swapped identities and escape differ in handling, so the link is only a general category.",
+    "evidence_a": "Anna, snubbed by society while her lover moves freely",
+    "evidence_b": "Sook-hee and Hideko, held in the estate and its basement",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Women trapped by patriarchal society is true of countless period stories, so it fails the swap test.",
+    "spoiler": false
+  }
+}

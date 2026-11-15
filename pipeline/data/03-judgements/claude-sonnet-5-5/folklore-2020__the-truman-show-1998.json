@@ -1,0 +1,25 @@
+{
+  "pair": "folklore-2020__the-truman-show-1998",
+  "a": "folklore-2020",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve confinement and a constructed reality, but Folklore invents lives to escape lockdown while The Truman Show imposes a staged world on an unwitting man, so the link is only loose thematic overlap.",
+    "evidence_a": "Invented lives written during lockdown",
+    "evidence_b": "Truman's staged island town",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Self-chosen fiction as escape and imposed fiction as captivity are opposites, so the pairing does not hold.",
+    "spoiler": false
+  }
+}

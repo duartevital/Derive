@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__metroid-prime-2002",
+  "a": "dead-space-2008",
+  "b": "metroid-prime-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece backstory together from recovered fragments and both feature a faction exploiting an alien artifact, but this is common to many sci-fi games and the visor versus diegetic display difference cuts against an aesthetic link.",
+    "evidence_a": "Recovered recordings aboard the derelict mining ship",
+    "evidence_b": "Scanned fragments about the vanished bird-like civilization",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Lore delivered through logs or scans and a corrupting alien substance are staples of the genre, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

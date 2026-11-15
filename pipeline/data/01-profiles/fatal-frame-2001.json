@@ -1,0 +1,81 @@
+{
+  "id": "fatal-frame-2001",
+  "qid": "Q2323933",
+  "title": "Fatal Frame",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Fatal_Frame_(video_game)",
+    "revision_id": 1374454170
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Attachment that blocks a sealing",
+        "note": "A sacrificial maiden's love for a man who was secretly killed keeps her tied to the living world, so her death fails to seal the gate and lets a malevolent force spread."
+      },
+      {
+        "label": "Ritual sacrifice of women's bodies",
+        "note": "A chosen maiden is torn apart by ropes on her limbs and neck, and the blood-soaked ropes become the seal, so a community's safety rests on one person's ritual dismemberment."
+      },
+      {
+        "label": "Siblings pulled into a curse",
+        "note": "A spiritually sensitive sister enters a haunted house to find her missing brother, and her own body starts to show rope burns that mark her as cursed."
+      },
+      {
+        "label": "Seeing as a weapon",
+        "note": "The only way to hurt hostile spirits is to look at them through an antique lens, so the heroine must keep watching what frightens her, and the closer it gets, the more damage she does."
+      },
+      {
+        "label": "Redemption instead of destruction",
+        "note": "The final antagonist is a corrupted fragment of a grieving victim and is cleansed with a mirror, after which she chooses her own sacrifice."
+      },
+      {
+        "label": "Cursed place that records its dead",
+        "note": "Documents and recordings left in the abandoned house reconstruct the earlier deaths and madness piece by piece."
+      }
+    ],
+    "questions": [
+      "Can a love that refuses to let go of life be a corruption, or is it the most human thing about the dead?",
+      "Is a community's protection legitimate when it depends on one person's ritual suffering?",
+      "Is willingly accepting a sacrifice different from being forced into one?"
+    ],
+    "mood": [
+      {
+        "label": "Sustained dread in darkness",
+        "note": "Exploration happens in near-constant dark with only a narrow light, and hostile presences fade in and out of view as they approach."
+      },
+      {
+        "label": "Forced vulnerability",
+        "note": "Attacking requires holding steady and letting the threat come very close before acting, which turns courage into held-breath tension."
+      },
+      {
+        "label": "Tragic tenderness",
+        "note": "Beneath the horror lies a story of lost love and a split spirit, with a child fragment that helps the protagonist."
+      },
+      {
+        "label": "Creeping bodily unease",
+        "note": "Rope burns appearing on the protagonist's wrists and ankles make the curse feel physical and progressive."
+      }
+    ],
+    "aesthetic": "Interiors are dark and enclosed, built from traditional wood-and-paper rooms seen from semi-fixed viewpoints that shift as the protagonist moves, like a watcher's angles. Light is a small cone, and the palette is murky with pale ghostly figures. The soundscape leans on quiet, sudden presences and eerie ambience rather than constant noise, and the look is rendered in real time rather than painted backdrops.",
+    "narrative": "A short prologue sets up the missing sibling, then four parts lead deeper into one house, with scattered documents and recordings slowly revealing the ritual and the last maiden's story. The cause of the curse stays hidden until late, when the protagonist confronts the corrupted spirit at the gate. The ending splits depending on difficulty: the brother either stays with the spirit or escapes, and an extra ending reunites the spirit with her lover.",
+    "world": "A large abandoned Japanese mansion in 1986, home to a family that performed sacrificial rites to seal a gate to the afterlife. The place is infested with a malevolent force and restless dead, and it curses anyone who enters.",
+    "symbols": [
+      "antique camera lens",
+      "ropes on limbs and neck",
+      "rope burns on wrists and ankles",
+      "sealed gate to the afterlife",
+      "mirror that cleanses",
+      "dark corridors lit by a narrow beam"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The palette is murky with pale ghostly figures (general visual impression)",
+      "Traditional wood-and-paper rooms (inferred from 'Japanese mansion')",
+      "Soundscape leaning on quiet and sudden presences (general knowledge of the work)"
+    ]
+  }
+}

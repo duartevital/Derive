@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__silent-hill-1999",
+  "a": "half-life-1998",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Rusted industrial interiors and an underpowered everyman are shared, but they fit many survival games, and the institutional cover-up and the inner nightmare world are different ideas.",
+    "evidence_a": "Rusted facility corridors and the silent Gordon Freeman",
+    "evidence_b": "Rusted grating of the alternate Silent Hill and its fog",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared rust, industrial noise and withheld explanation are generic to 1990s first and third person horror and action games.",
+    "spoiler": false
+  }
+}

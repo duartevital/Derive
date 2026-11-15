@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__the-hound-of-the-baskervilles-1902",
+  "a": "donnie-darko-2001",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread, but Donnie Darko keeps the supernatural open while The Hound of the Baskervilles resolves it into a painted dog and a schemer, so the shared idea is only generic atmosphere.",
+    "evidence_a": "Skull-faced rabbit and the 28-day countdown",
+    "evidence_b": "Spectral black hound on the moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and a menacing apparition are common to many horror and mystery works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

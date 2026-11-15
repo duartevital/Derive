@@ -1,0 +1,25 @@
+{
+  "pair": "the-crying-of-lot-49-1966__twelve-monkeys-1995",
+  "a": "the-crying-of-lot-49-1966",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is seeing a hidden pattern insight or madness? Oedipa Maas follows a muted post horn that keeps turning up. James Cole is held in an asylum for describing what he says is coming.",
+    "evidence_a": "Oedipa Maas and the recurring muted post horn",
+    "evidence_b": "James Cole treated as delusional in the asylum",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The works handle the question differently, since one keeps it permanently open while the other eventually settles whether the protagonist is right.",
+    "spoiler": false
+  }
+}

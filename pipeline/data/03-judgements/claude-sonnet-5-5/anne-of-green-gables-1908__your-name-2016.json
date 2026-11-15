@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__your-name-2016",
+  "a": "anne-of-green-gables-1908",
+  "b": "your-name-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both open with bright comic mishaps before turning sober, but that is a common tonal shape, and the themes, worlds and structures (belonging in a village versus time-displaced romance) share no specific idea.",
+    "evidence_a": "Anne's green-dyed hair and raspberry cordial mishaps",
+    "evidence_b": "Early body-swap routines with rules scrawled on skin",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Comic-then-sobering tone is generic, and the rural-versus-city and longing motifs differ in kind between the two.",
+    "spoiler": false
+  }
+}

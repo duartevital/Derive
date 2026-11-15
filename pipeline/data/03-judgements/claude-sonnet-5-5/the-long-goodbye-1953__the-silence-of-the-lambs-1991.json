@@ -1,0 +1,25 @@
+{
+  "pair": "the-long-goodbye-1953__the-silence-of-the-lambs-1991",
+  "a": "the-long-goodbye-1953",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.737,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The courteous charmer appears in both, but Terry Lennox's hollow charm tests a friendship while Lecter's politeness drives a trade of pain, so the shared idea stays at the level of category.",
+    "evidence_a": "Terry Lennox, the well-mannered friend who used Marlowe",
+    "evidence_b": "Hannibal Lecter, the courteous cannibal in the glass cell",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Politeness masking something hollow or dangerous is a common trope, and the two works treat it to opposite ends: loyalty versus dread.",
+    "spoiler": false
+  }
+}

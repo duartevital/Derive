@@ -1,0 +1,25 @@
+{
+  "pair": "the-matrix-1999__the-war-of-the-worlds-1898",
+  "a": "the-matrix-1999",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature superior machine-using powers that treat humans as a resource, but that is shared genre premise, and the works handle it differently, one as a deception to escape and the other as colonial inversion.",
+    "evidence_a": "Humans farmed in pods for bioelectric energy",
+    "evidence_b": "Tripod invaders viewing humans like microbes under a lens",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is just humans-subjugated-by-superior-intelligence, which fits most invasion and machine-uprising stories.",
+    "spoiler": false
+  }
+}

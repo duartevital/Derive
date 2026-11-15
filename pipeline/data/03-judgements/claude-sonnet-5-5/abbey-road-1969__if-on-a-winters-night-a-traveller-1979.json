@@ -1,0 +1,25 @@
+{
+  "pair": "abbey-road-1969__if-on-a-winters-night-a-traveller-1979",
+  "a": "abbey-road-1969",
+  "b": "if-on-a-winters-night-a-traveller-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Abbey Road's side-long medley turns half-finished song scraps into one sweep through segues alone. Calvino's ten interrupted openings, each broken off early, are likewise sequenced until the fragments read as a single, accumulating design.",
+    "evidence_a": "Side-long medley of stitched song fragments",
+    "evidence_b": "Ten interrupted first pages in a second-person frame",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The fragments differ in kind: the medley's scraps flow into each other to give release, while Calvino's openings are cut off to withhold it.",
+    "spoiler": false
+  }
+}

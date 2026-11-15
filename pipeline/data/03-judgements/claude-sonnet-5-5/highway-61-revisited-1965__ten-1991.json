@@ -1,0 +1,25 @@
+{
+  "pair": "highway-61-revisited-1965__ten-1991",
+  "a": "highway-61-revisited-1965",
+  "b": "ten-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are song sequences that withhold meaning, but that is a loose shared habit, and the sounds, moods and aims differ: Highway 61's sneering electric break from folk against Ten's earnest arena grief.",
+    "evidence_a": "The eleven-minute acoustic closing ballad",
+    "evidence_b": "The fretless bass loop framing the sequence",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Withheld meaning and a distinctive closing piece describe many rock albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

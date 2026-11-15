@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__the-silence-of-the-lambs-1991",
+  "a": "ex-machina-2014",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Clarice Starling interviews the caged Hannibal Lecter through glass. Caleb sits down with Ava in her glass room. The visitor sent to study a captive mind ends up being studied, with private vulnerabilities as the currency.",
+    "evidence_a": "Caleb's scheduled sessions with Ava in her glass room",
+    "evidence_b": "Clarice's interviews with Lecter in his glass-walled cell",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "It is a fairly obvious pairing, and the captive-genius-behind-glass setup is a known thriller trope rather than something unique to these two.",
+    "spoiler": false
+  }
+}

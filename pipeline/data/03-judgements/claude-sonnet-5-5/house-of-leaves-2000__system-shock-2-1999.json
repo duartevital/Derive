@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__system-shock-2-1999",
+  "a": "house-of-leaves-2000",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a horror together from records of absent people, but that is a common horror device, and House of Leaves' endless layers of unreliable authorship differ from System Shock 2's single impostor voice.",
+    "evidence_a": "The dead man's manuscript and its layered footnotes",
+    "evidence_b": "Recorded logs of the dead and the voice impersonating a dead ally",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Recovered recordings and a distrusted guide appear in many horror works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

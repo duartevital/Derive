@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__twelve-monkeys-1995",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is love chosen despite a known outcome, but in 12 Monkeys that fixed outcome is a late reveal and the tones differ, so the shared idea is thin and spoiler-bound.",
+    "evidence_a": "The couple replaying their recorded tapes and choosing to try again",
+    "evidence_b": "Cole and Kathryn spending their remaining time together",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Memory and fragmented time are common to many sci-fi romances, and the doomed-love link rests on the ending of each.",
+    "spoiler": false
+  }
+}

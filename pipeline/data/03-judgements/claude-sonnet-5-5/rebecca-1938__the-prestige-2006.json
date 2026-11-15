@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__the-prestige-2006",
+  "a": "rebecca-1938",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread and hold back a reveal, but that is a generic suspense trait, and the dead-rival house story and the rival-magicians duplication story share no specific concrete idea.",
+    "evidence_a": "Manderley's preserved bedroom shrine",
+    "evidence_b": "The water tank drowning",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Mid-story confession versus closing-minutes twist, and a haunted house versus a rivalry plot, make the shared dread only superficial.",
+    "spoiler": false
+  }
+}

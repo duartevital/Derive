@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__the-magic-mountain-1924",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Watches stopped at noon at Hanging Rock echo the Berghof's temperature readings and rests, where weeks vanish. A routine ruled by the clock lulls everyone into a drowsy trance. Dread then seeps in beneath the calm.",
+    "evidence_a": "Watches stopped at noon, the drowsy sunlit picnic at Hanging Rock",
+    "evidence_b": "The Berghof's rests, meals and temperature readings where weeks blur",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hypnotic unease is common, and the film's stopped watches are a sign of the uncanny while the novel's blurred time comes from monotony, so the mechanisms differ.",
+    "spoiler": false
+  }
+}

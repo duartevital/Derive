@@ -1,0 +1,25 @@
+{
+  "pair": "lawrence-of-arabia-1962__prey-2017",
+  "a": "lawrence-of-arabia-1962",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Lawrence's borrowed robes and legend differ from Morgan Yu's wiped memory in a space station, so the shared idea of unstable identity stays too generic to pass the swap test.",
+    "evidence_a": "Lawrence's borrowed robes",
+    "evidence_b": "Morgan Yu's removable neuromod memories",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Identity loss through a costume and identity loss through memory removal are different mechanisms, and the link would fit many other works.",
+    "spoiler": false
+  }
+}

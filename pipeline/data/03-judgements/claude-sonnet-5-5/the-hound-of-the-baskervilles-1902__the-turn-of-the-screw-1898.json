@@ -1,0 +1,25 @@
+{
+  "pair": "the-hound-of-the-baskervilles-1902__the-turn-of-the-screw-1898",
+  "a": "the-hound-of-the-baskervilles-1902",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both are remote late-Victorian gothic tales of dread, but the Hound's spectral menace is settled by a rational explanation while the governess's apparitions stay unresolved, so the shared idea is only genre.",
+    "evidence_a": "The spectral black hound on the moor",
+    "evidence_b": "The governess's apparitions on the tower",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The two handle the supernatural in opposite ways, so any link rests on shared setting and gothic mood.",
+    "spoiler": false
+  }
+}

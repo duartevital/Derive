@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__the-witness-2016",
+  "a": "celeste-2018",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are games built around a mountain climb with repeated trial, but Celeste is about living with self-doubt and The Witness is about deduction and obsession, so the link is only shared setting and genre.",
+    "evidence_a": "Madeline's climb of Celeste Mountain",
+    "evidence_b": "the central mountain climb on the island",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "A mountain as the final goal and retry-driven challenge are common game conventions and say nothing specific about either work.",
+    "spoiler": false
+  }
+}

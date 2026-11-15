@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.743,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ged's pride unleashes the shadow, while Link's sword-pulling is a necessary act that enables Ganondorf, so the shared \"hero's act opens the way for evil\" is too loose and the moods and structures differ.",
+    "evidence_a": "Ged raising a dead spirit to prove himself",
+    "evidence_b": "Link pulling the sword from the pedestal",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Ged is culpable through arrogance while Link acts out of duty, so the cause and the moral question differ, and many fantasy heroes unleash their enemies.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__oldboy-2003",
+  "a": "catch-22-1961",
+  "b": "oldboy-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel like closed traps and both withhold a key revelation, but Catch-22's deadpan farce about circular rules and Oldboy's operatic revenge puzzle differ in kind, so the overlap is generic.",
+    "evidence_a": "The rule that is quoted but never produced",
+    "evidence_b": "The sealed room with a television",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobia and a withheld late revelation are shared by countless works, and the tones (manic comedy versus operatic brutality) are opposed.",
+    "spoiler": false
+  }
+}

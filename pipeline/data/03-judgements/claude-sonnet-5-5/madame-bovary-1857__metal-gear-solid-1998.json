@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__metal-gear-solid-1998",
+  "a": "madame-bovary-1857",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Emma's fiction-fed longing and debt-driven ruin in Normandy have no real counterpart in Snake's cloned origins and hidden-virus infiltration, so only loose overlaps like deception remain.",
+    "evidence_a": "Emma, whose longings come from sentimental novels",
+    "evidence_b": "Snake, who carries a hidden virus",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any shared idea such as deception or being steered by a script is generic and would fit many other works.",
+    "spoiler": false
+  }
+}

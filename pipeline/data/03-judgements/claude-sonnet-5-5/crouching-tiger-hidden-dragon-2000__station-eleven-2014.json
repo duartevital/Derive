@@ -1,0 +1,25 @@
+{
+  "pair": "crouching-tiger-hidden-dragon-2000__station-eleven-2014",
+  "a": "crouching-tiger-hidden-dragon-2000",
+  "b": "station-eleven-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry restrained, elegiac feeling and an open ending, but that is generic, and the martial romance of Jen and the post-collapse caravan of actors share no specific idea.",
+    "evidence_a": "Jen's leap into mist",
+    "evidence_b": "Electric lights seen from the control tower",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Restraint and elegy appear in countless works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

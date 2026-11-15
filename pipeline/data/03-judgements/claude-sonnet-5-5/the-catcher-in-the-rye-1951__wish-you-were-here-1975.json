@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__wish-you-were-here-1975",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "wish-you-were-here-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Holden's grief for his dead brother Allie surfaces only sideways, through a baseball glove covered in poems. The long wordless opening of \"Shine On You Crazy Diamond\" likewise circles the absent Syd Barrett before any voice enters.",
+    "evidence_a": "Holden's baseball glove covered in poems, tied to his dead brother Allie",
+    "evidence_b": "The long wordless opening of \"Shine On You Crazy Diamond\" for the absent Syd Barrett",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Withholding a central loss and approaching it by indirection is a common device, and the album's tribute is openly declared while Holden's grief is denied.",
+    "spoiler": false
+  }
+}

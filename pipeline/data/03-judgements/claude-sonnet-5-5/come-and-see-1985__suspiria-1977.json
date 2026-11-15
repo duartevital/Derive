@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__suspiria-1977",
+  "a": "come-and-see-1985",
+  "b": "suspiria-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and dreamlike unreality, but one is muted wartime grime and the other saturated supernatural stylisation, so the overlap is only a general horror mood.",
+    "evidence_a": "Flora's hallucinatory deafness and fog in Come and See",
+    "evidence_b": "Suspiria's red and blue lit academy interiors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nightmare dread and sound-driven disorientation are shared by most horror films, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

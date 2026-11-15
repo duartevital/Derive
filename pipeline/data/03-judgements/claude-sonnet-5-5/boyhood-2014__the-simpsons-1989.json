@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-simpsons-1989",
+  "a": "boyhood-2014",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a flawed family, but Boyhood stakes everything on its characters visibly aging while The Simpsons freezes them, so the link is an opposition and the shared family theme is too generic.",
+    "evidence_a": "Mason's family aging across 2002 to 2013",
+    "evidence_b": "The Simpson family that never ages",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The contrast between aging and non-aging families is a real tension, but it is a difference, not a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__the-sound-and-the-fury-1929",
+  "a": "bioshock-infinite-2013",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both draw on American racial hierarchy and a mythologized past, but Columbia's state-enforced founder worship and the Compsons' private family decay are handled too differently for a specific shared idea.",
+    "evidence_a": "Columbia's founder-venerating theocracy",
+    "evidence_b": "The Compson family's clinging to a vanished past",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on shared American history and setting, not on a comparable treatment of an idea.",
+    "spoiler": false
+  }
+}

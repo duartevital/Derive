@@ -1,0 +1,25 @@
+{
+  "pair": "bitches-brew-1970__everybodys-gone-to-the-rapture-2015",
+  "a": "bitches-brew-1970",
+  "b": "everybodys-gone-to-the-rapture-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a feeling of overhearing something private, which is too thin and differs in kind, since studio murmurs and finger-snaps are not like replayed calls about grief.",
+    "evidence_a": "finger-snapped tempo and murmured instructions in quiet passages",
+    "evidence_b": "replayed phone calls and crackling radios",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Overhearing is a generic device, and the emotional registers (turbulent menace versus elegiac tenderness) are otherwise opposed.",
+    "spoiler": false
+  }
+}

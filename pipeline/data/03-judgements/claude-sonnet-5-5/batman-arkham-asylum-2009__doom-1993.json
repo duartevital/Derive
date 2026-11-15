@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__doom-1993",
+  "a": "batman-arkham-asylum-2009",
+  "b": "doom-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread and a lone hero cut off from allies are common to many action horror games, and the two works handle them very differently (stealth and taunts versus swarming gunfights).",
+    "evidence_a": "Batman enclosed on the asylum island",
+    "evidence_b": "Lone marine on the Mars moon bases",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared mood label is generic and fails the swap test, since many games of the genre would fit it equally well.",
+    "spoiler": false
+  }
+}

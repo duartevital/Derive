@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__groundhog-day-1993",
+  "a": "good-omens-1990",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Agnes Nutter's cryptic prophecies and Phil's knowledge of a repeating day both involve foreknowledge, but the works handle it differently and the link is too loose to tell a reader anything specific.",
+    "evidence_a": "Agnes Nutter's accurate but cryptic prophecies",
+    "evidence_b": "Phil, who knows the repeating day but cannot save the old man",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Phil remembers a repeated past and Agnes foresees an unrepeatable future, so the shared foreknowledge idea is a surface match.",
+    "spoiler": false
+  }
+}

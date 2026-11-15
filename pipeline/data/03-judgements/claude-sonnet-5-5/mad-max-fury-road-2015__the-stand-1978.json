@@ -1,0 +1,25 @@
+{
+  "pair": "mad-max-fury-road-2015__the-stand-1978",
+  "a": "mad-max-fury-road-2015",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are post-collapse stories with a tyrant's cult and a hopeful ending, but that is genre overlap, and Fury Road's seizure of the Citadel is not The Stand's rebuilding that repeats old mistakes.",
+    "evidence_a": "The Citadel and the dead green homeland",
+    "evidence_b": "Mother Abagail's camp drifting into committee politics",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea of apocalypse followed by cults and fragile rebuilding fits many post-apocalyptic works and does not tie these two together.",
+    "spoiler": false
+  }
+}

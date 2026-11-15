@@ -1,0 +1,25 @@
+{
+  "pair": "the-silence-of-the-lambs-1991__until-dawn-2015",
+  "a": "the-silence-of-the-lambs-1991",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Clarice's interviews with Dr. Lecter interrupt the deadline hunt, and each one probes her fears. Until Dawn's therapist sessions split its single night the same way, turning the person making the choices into the subject.",
+    "evidence_a": "Clarice's scheduled cell interviews with Dr. Lecter running alongside the hunt for the captive",
+    "evidence_b": "The therapist's direct-address interviews between the ten segments of the night",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Lecter is a patient who probes Clarice for a price, while Until Dawn's therapist is the analyst of the player, so the roles and stakes of the sessions differ.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "debut-1993__discovery-2001",
+  "a": "debut-1993",
+  "b": "discovery-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The best overlap is glossy dance music with looped or processed voices carrying sincere feeling, but that holds for much electronic pop, and the two albums differ in everything else (London club present versus a faked 1975 to 1985 past).",
+    "evidence_a": "Stammering, looped sampled syllable in the euphoric songs",
+    "evidence_b": "Looped diva samples and vocoded voices",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Looped or processed vocals over four-on-the-floor beats are a genre convention, so the link would fit many dance records.",
+    "spoiler": false
+  }
+}

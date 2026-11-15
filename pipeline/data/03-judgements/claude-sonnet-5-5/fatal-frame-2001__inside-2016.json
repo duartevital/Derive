@@ -1,0 +1,25 @@
+{
+  "pair": "fatal-frame-2001__inside-2016",
+  "a": "fatal-frame-2001",
+  "b": "inside-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dim, quiet horror games with a physically vulnerable protagonist, but that is shared genre and tone, and Fatal Frame's ghostly sacrifice story has no real counterpart in INSIDE's mind-control themes.",
+    "evidence_a": "Narrow lantern-like beam in dark corridors",
+    "evidence_b": "Hunted boy with panicked breathing",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Dread, darkness and bodily vulnerability describe most horror games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

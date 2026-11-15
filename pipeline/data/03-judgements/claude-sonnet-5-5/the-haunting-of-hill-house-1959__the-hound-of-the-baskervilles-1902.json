@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__the-hound-of-the-baskervilles-1902",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread from the unseen in a gloomy old house or moor, but Hill House never explains its terrors while Baskervilles resolves everything rationally, so the shared mood is only genre atmosphere.",
+    "evidence_a": "Hill House's unexplained hand held in the dark",
+    "evidence_b": "The baying hound on the foggy moor",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Creeping dread from withheld horror is common to gothic fiction, and the two works treat the supernatural in opposite ways.",
+    "spoiler": false
+  }
+}

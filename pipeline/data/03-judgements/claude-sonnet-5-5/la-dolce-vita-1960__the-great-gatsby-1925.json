@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__the-great-gatsby-1925",
+  "a": "la-dolce-vita-1960",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can an observer of a glamorous, hollow world stay outside it? Marcello makes his living reporting on Rome's nightlife. Nick Carraway narrates Gatsby's lavish parties while attending them.",
+    "evidence_a": "Marcello, the tabloid reporter working Rome's nightclubs",
+    "evidence_b": "Nick Carraway, narrator and guest at Gatsby's parties",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Participant-observer narrators in glamorous settings are a common device, and the two works answer the question in opposite ways.",
+    "spoiler": false
+  }
+}

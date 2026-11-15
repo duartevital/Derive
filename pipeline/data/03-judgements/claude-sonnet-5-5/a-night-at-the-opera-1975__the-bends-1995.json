@@ -1,0 +1,25 @@
+{
+  "pair": "a-night-at-the-opera-1975__the-bends-1995",
+  "a": "a-night-at-the-opera-1975",
+  "b": "the-bends-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use layered guitars and swing between heavy and delicate, but one is gleeful parody and the other is bruised confession, so the shared texture is generic rock grandeur and the moods oppose each other.",
+    "evidence_a": "Stacked voices and guitars mimicking an orchestra",
+    "evidence_b": "Layered ringing multi-guitar textures",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared layered-guitar grandeur and loud-quiet swings are common to many rock albums, and their emotional stances are opposite.",
+    "spoiler": false
+  }
+}

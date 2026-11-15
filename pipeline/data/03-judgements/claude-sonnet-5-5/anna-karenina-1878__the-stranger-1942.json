@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__the-stranger-1942",
+  "a": "anna-karenina-1878",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does society judge the person more than the deed? Anna is snubbed in the salons while Vronsky moves freely. Meursault is condemned at trial for not weeping at his mother's burial more than for the killing.",
+    "evidence_a": "Anna snubbed and barred from society while Vronsky moves freely",
+    "evidence_b": "Meursault's trial using his lack of grief at his mother's burial",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Anna is punished for a real transgression of a code she knew, while Meursault is punished for failing to perform feeling, so the two judgments differ in kind.",
+    "spoiler": false
+  }
+}

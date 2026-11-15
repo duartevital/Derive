@@ -1,0 +1,25 @@
+{
+  "pair": "animal-crossing-new-horizons-2020__the-sims-2000",
+  "a": "animal-crossing-new-horizons-2020",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a life with no goal freeing, or does it just repeat routine? Animal Crossing's island carries on after its early credits. The Sims has no winning condition, so its households only cycle through needs and bills.",
+    "evidence_a": "The island that continues after the early concert and credits",
+    "evidence_b": "The Sims' need meters, bills and absence of a winning condition",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Both are open-ended life sims, so this is an obvious genre neighbour pairing, and the Sims is far more cruel and anxious than the soothing island.",
+    "spoiler": false
+  }
+}

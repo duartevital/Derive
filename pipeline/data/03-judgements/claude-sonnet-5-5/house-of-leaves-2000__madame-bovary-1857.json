@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__madame-bovary-1857",
+  "a": "house-of-leaves-2000",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Emma's longing shaped by sentimental novels and the editor's hiding behind documents both involve mediated life, but the handling differs completely, and the link is too loose to hold up.",
+    "evidence_a": "The editor hiding behind footnotes and manuscripts",
+    "evidence_b": "Emma's sentimental novels from convent school",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Reading fiction as a script for desire and documenting as avoidance are different ideas, so the pairing is forced.",
+    "spoiler": false
+  }
+}

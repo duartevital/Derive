@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__the-silence-of-the-lambs-1991",
+  "a": "crime-and-punishment-1866",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The best candidate is dialogue-as-suspense, with Porfiry's insinuating interrogations against Lecter's cell interviews, but that is common to crime stories, and the works differ in what drives them (guilt and conscience versus a deadline hunt and quid pro quo).",
+    "evidence_a": "Porfiry's insinuating interrogations that never accuse",
+    "evidence_b": "Lecter's scheduled cell interviews through glass",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any crime story with a sparring detective and suspect would fit, so the link does not pass the swap test.",
+    "spoiler": false
+  }
+}

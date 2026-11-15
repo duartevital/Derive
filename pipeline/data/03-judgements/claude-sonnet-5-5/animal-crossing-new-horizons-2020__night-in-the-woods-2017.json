@@ -1,0 +1,25 @@
+{
+  "pair": "animal-crossing-new-horizons-2020__night-in-the-woods-2017",
+  "a": "animal-crossing-new-horizons-2020",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are cozy animal-people towns with unhurried daily rounds, but one is a pressure-free refuge and the other a drifting melancholy over decline, so the shared idea stays at setting and pace.",
+    "evidence_a": "Deserted island village of animal neighbours",
+    "evidence_b": "Possum Springs, former mining town",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared anthropomorphic small-town setting and autumn-like routine are surface category, and the moods (soothing escape versus creeping unease) actually oppose each other.",
+    "spoiler": false
+  }
+}

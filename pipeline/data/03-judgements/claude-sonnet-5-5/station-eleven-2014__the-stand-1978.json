@@ -1,0 +1,25 @@
+{
+  "pair": "station-eleven-2014__the-stand-1978",
+  "a": "station-eleven-2014",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a flu that kills nearly everyone and a charismatic religious leader on the road, but that is shared subgenre, and their central concerns (art as preservation versus good and evil camps) diverge.",
+    "evidence_a": "The Prophet's cult in Station Eleven",
+    "evidence_b": "The dark man in worn cowboy boots",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing rests on the post-pandemic genre and a cult leader trope, which fits many survival stories.",
+    "spoiler": false
+  }
+}

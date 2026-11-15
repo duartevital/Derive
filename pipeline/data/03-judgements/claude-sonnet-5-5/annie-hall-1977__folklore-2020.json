@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__folklore-2020",
+  "a": "annie-hall-1977",
+  "b": "folklore-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a lost love be told honestly? Alvy Singer replays his breakup with Annie hunting for the fault, then softens it into a play. Folklore gives one teenage love triangle three narrators who all shape the story to protect themselves.",
+    "evidence_a": "Alvy Singer replaying his breakup and rewriting it as a play",
+    "evidence_b": "The teenage love triangle told by three self-serving voices",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Unreliable memory of a past romance is common, and Annie Hall has one narrator while Folklore has several, so the structures differ.",
+    "spoiler": false
+  }
+}

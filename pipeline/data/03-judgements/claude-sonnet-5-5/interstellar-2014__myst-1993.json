@@ -1,0 +1,25 @@
+{
+  "pair": "interstellar-2014__myst-1993",
+  "a": "interstellar-2014",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is untrustworthy messages, but Interstellar's lying leaders and Myst's pleading prison-book brothers are different situations, and the link rests on a late reveal.",
+    "evidence_a": "Dr. Mann's falsified data and Professor Brand's hidden plan",
+    "evidence_b": "Sirrus and Achenar's static-filled pleas from the red and blue prison books",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Message-based deception appears in many stories, and the moods and structures of the two works differ completely, one urgent and the other unhurried.",
+    "spoiler": false
+  }
+}

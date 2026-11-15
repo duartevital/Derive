@@ -1,0 +1,25 @@
+{
+  "pair": "foundation-1951__l-a-noire-2011",
+  "a": "foundation-1951",
+  "b": "l-a-noire-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Foundation's predicted history and cool puzzle-solving schemes have no real match in L.A. Noire's 1940s detective corruption and fatalism, so only loose overlap in manipulation and institutions remains.",
+    "evidence_a": "Hari Seldon's vault of recorded messages",
+    "evidence_b": "Cole Phelps reading suspects' faces",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve schemes hidden behind public stories, but that is generic to political and crime fiction.",
+    "spoiler": false
+  }
+}

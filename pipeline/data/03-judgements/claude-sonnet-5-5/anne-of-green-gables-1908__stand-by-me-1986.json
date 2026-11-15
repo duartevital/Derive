@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__stand-by-me-1986",
+  "a": "anne-of-green-gables-1908",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both move from comic youthful episodes to sudden grief, but that is a common coming-of-age shape, and Anne's home-seeking orphan story and the boys' elegiac walk to a corpse share no specific idea.",
+    "evidence_a": "Anne's comic mishaps, then a late death",
+    "evidence_b": "The boys' banter, then raw grief on the walk to the corpse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Comic-then-grief tonal shifts and episodic childhood structure fit countless coming-of-age works.",
+    "spoiler": false
+  }
+}

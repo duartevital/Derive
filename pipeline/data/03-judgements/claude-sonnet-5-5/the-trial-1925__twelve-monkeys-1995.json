@@ -1,0 +1,25 @@
+{
+  "pair": "the-trial-1925__twelve-monkeys-1995",
+  "a": "the-trial-1925",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a general bleak, institutional, darkly comic dread, and the concrete anchors differ in kind: a hidden court's unnamed charge versus a fixed timeline and an unseen plague carrier.",
+    "evidence_a": "The court in the tenement attic",
+    "evidence_b": "Underground corridors and asylum wards",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calling both Kafkaesque is a category label that fits many bureaucratic dystopias.",
+    "spoiler": false
+  }
+}

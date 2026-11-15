@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-great-gatsby-1925",
+  "a": "madame-bovary-1857",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Emma judges her husband and lovers by scripts from the sentimental novels she read at convent school. Gatsby invents a new self to reclaim one remembered romance with Daisy. Each dream is a script no real person can meet.",
+    "evidence_a": "Emma Bovary measuring life against convent-school sentimental novels",
+    "evidence_b": "Gatsby's reinvented self built around recovering his romance with Daisy",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Gatsby's dream comes from a real past moment and not from fiction, so the parallel between borrowed scripts and a personal memory is loose, and the pairing is a familiar one.",
+    "spoiler": false
+  }
+}

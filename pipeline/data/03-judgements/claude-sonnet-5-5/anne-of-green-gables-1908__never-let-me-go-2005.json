@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__never-let-me-go-2005",
+  "a": "anne-of-green-gables-1908",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are institution-raised children and friendship quarrels, which are broad categories, and the works differ sharply in mood, stakes and handling of belonging.",
+    "evidence_a": "Anne's years-long silence toward Gilbert",
+    "evidence_b": "Kathy's quarrels with Ruth and Tommy",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Childhood feuds and a hunger for belonging appear in countless coming-of-age stories, so the link passes no swap test.",
+    "spoiler": false
+  }
+}

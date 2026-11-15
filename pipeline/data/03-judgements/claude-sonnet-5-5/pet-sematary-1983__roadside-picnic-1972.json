@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sematary-1983__roadside-picnic-1972",
+  "a": "pet-sematary-1983",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Louis Creed carries his daughter's dead cat past the pet graveyard into the old burial ground. Redrick Schuhart, a stalker, enters the Zone to provide for his family. In each, a trespass made out of love marks the household.",
+    "evidence_a": "Louis Creed taking the dead cat to the burial ground beyond the pet graveyard",
+    "evidence_b": "Redrick Schuhart, a stalker, scavenging the Zone for his family",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The motives differ: Louis acts from grief and Redrick from money, and the Zone is indifferent while the burial ground is malicious.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "lawrence-of-arabia-1962__metal-gear-solid-1998",
+  "a": "lawrence-of-arabia-1962",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both heroes are lied to by the power directing them, but that is a generic betrayal-by-institution link, and Metal Gear's hidden virus is a late reveal while Lawrence's story is about borrowed identity and myth.",
+    "evidence_a": "The British secret agreement dividing the region",
+    "evidence_b": "Snake's hidden virus and deceptive radio support team",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many war stories feature a soldier deceived by his command, and the two works handle it in very different ways, one as historical irony and the other as a conspiracy thriller twist.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__yes-minister-1980",
+  "a": "portal-2-2011",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both mock institutions that serve their own survival, but Portal 2's hubris and absurd machine overlord and Yes Minister's civil service obstruction share only a loose satirical frame, not a specific idea.",
+    "evidence_a": "Facility run by a spiteful, incompetent controller",
+    "evidence_b": "Sir Humphrey's obstruction disguised as deference",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Institutional satire is a broad category, and the two works treat power, tone and structure in unrelated ways.",
+    "spoiler": false
+  }
+}

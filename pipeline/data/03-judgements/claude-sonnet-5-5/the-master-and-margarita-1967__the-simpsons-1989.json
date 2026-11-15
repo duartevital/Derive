@@ -1,0 +1,25 @@
+{
+  "pair": "the-master-and-margarita-1967__the-simpsons-1989",
+  "a": "the-master-and-margarita-1967",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are anarchic satires of institutions, but that is shared genre, and the handling differs: Woland's pranks punish corrupt officials while Springfield's incompetents never face consequences.",
+    "evidence_a": "Woland's retinue humiliating Moscow officials",
+    "evidence_b": "Homer keeping his job at the nuclear plant",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any satirical farce pairs with any other on anarchic mischief, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__super-metroid-1994",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The overlap is generic biomechanical imagery and a lone armored fighter, while the works differ in what they do with it: Evangelion is about psychological trauma and contact, Super Metroid about solitary exploration and growing competence.",
+    "evidence_a": "Giant biomechanical Evangelion bodies",
+    "evidence_b": "Mechanical-organic Zebes interiors",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Biomechanical sci-fi look and a pilot or suit wearer are shared by many works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

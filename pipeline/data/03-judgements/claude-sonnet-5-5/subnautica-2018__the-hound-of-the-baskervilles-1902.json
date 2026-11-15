@@ -1,0 +1,25 @@
+{
+  "pair": "subnautica-2018__the-hound-of-the-baskervilles-1902",
+  "a": "subnautica-2018",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build isolated dread, but one is deep ocean survival and the other a moor mystery, and nothing specific beyond generic isolation and unseen threat ties them.",
+    "evidence_a": "Dread of depth and dwindling oxygen",
+    "evidence_b": "Creeping dread on the moor with baying sounds and fog",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Isolation and unseen menace is true of most horror and survival works, so the swap test fails.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__thief-the-dark-project-1998",
+  "a": "dishonored-2012",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The strongest overlap is predatory patience and mission-based stealth, which is shared genre, and the betrayal-by-patron link depends on late reveals and is common to many stories.",
+    "evidence_a": "Corvo hiding and eavesdropping before striking",
+    "evidence_b": "Garrett waiting and watching patrols in shadow",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any two stealth games share this patient, watchful tension, so the line would be true of the whole genre.",
+    "spoiler": false
+  }
+}

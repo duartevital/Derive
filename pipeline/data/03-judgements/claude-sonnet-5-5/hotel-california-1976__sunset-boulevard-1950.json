@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__sunset-boulevard-1950",
+  "a": "hotel-california-1976",
+  "b": "sunset-boulevard-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A traveller drifts into a luxurious place and finds comfort turning into confinement. The hotel in \"Hotel California\" will not let him leave. Joe Gillis settles into Norma Desmond's mansion and loses the chance to go.",
+    "evidence_a": "The luxurious hotel you cannot leave in the title song",
+    "evidence_b": "Joe Gillis pulled into Norma Desmond's mansion",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The trapped-in-a-glamorous-place setup is a common trope, and the album covers much more than its title song.",
+    "spoiler": false
+  }
+}

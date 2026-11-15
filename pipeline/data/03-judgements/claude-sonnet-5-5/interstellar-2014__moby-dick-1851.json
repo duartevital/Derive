@@ -1,0 +1,25 @@
+{
+  "pair": "interstellar-2014__moby-dick-1851",
+  "a": "interstellar-2014",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a leader steering a crew on a doomed errand, but Brand's lie serves humanity while Ahab's vengeance serves himself, so the link is mostly shared voyage-story structure.",
+    "evidence_a": "Professor Brand sending the crew out knowing they would not return",
+    "evidence_b": "Ahab's private vengeance against the white whale",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any crewed expedition story has a commander who misleads or misuses the crew, so the pairing rests on genre.",
+    "spoiler": false
+  }
+}

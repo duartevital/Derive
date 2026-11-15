@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__the-handmaiden-2016",
+  "a": "great-expectations-1861",
+  "b": "the-handmaiden-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a girl raised as someone else's instrument learn to feel for herself? Miss Havisham in Satis House trains Estella to break hearts. Lady Hideko's uncle trains her from age five to voice sadistic texts for paying men.",
+    "evidence_a": "Miss Havisham raising Estella to break hearts in the stopped-clock mansion",
+    "evidence_b": "Lady Hideko trained from age five to recite sadistic texts for men",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The purposes differ: Estella is made a weapon of revenge, while Hideko is made a commodity for male pleasure, and Hideko's story is more about solidarity than restored feeling.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "seven-samurai-1954__the-last-of-us-part-ii-2020",
+  "a": "seven-samurai-1954",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end quietly after costly violence, but this is a general anti-glory stance shared by many war stories, and the specific premises (hired defenders protecting a village versus a revenge cycle told from two sides) do not connect.",
+    "evidence_a": "The unscored, muddy final battle",
+    "evidence_b": "Ellie's quiet, empty farmhouse ending",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any gritty war or revenge story withholds triumph and shows exhausting violence, so the link is generic.",
+    "spoiler": false
+  }
+}

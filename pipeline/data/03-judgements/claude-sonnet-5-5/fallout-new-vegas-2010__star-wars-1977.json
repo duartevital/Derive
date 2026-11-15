@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__star-wars-1977",
+  "a": "fallout-new-vegas-2010",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open in a desert and hinge on a small carried object, but the moods and moral framing are opposite, morally gray and cynical against clear-cut and buoyant, so the overlap is only setting and genre.",
+    "evidence_a": "The courier and the platinum data chip",
+    "evidence_b": "Stolen plans hidden in a droid",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A small personal errand growing into a war is a common structure and the desert settings are only surface similarity.",
+    "spoiler": false
+  }
+}

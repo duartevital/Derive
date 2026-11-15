@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__oryx-and-crake-2003",
+  "a": "alien-1979",
+  "b": "oryx-and-crake-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Corporate indifference to people is the only overlap, and it is a broad genre trope: Alien's crew are expendable to their employer while Oryx and Crake's pill is a designed extinction, so the handling differs and the link fails the swap test.",
+    "evidence_a": "The company's hidden directive and the ship's computer Mother",
+    "evidence_b": "The bliss pill that delivers sterility",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Corporate malice appears across countless science fiction works, and here the betrayal of workers and a scientist's idealistic plan are different ideas.",
+    "spoiler": false
+  }
+}

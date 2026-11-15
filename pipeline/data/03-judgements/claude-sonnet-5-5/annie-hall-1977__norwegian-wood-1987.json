@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__norwegian-wood-1987",
+  "a": "annie-hall-1977",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are retrospective first-person accounts of a past love that end unresolved, but that is a common frame, and their tones and concerns (neurotic comic over-analysis versus grief after suicide) diverge.",
+    "evidence_a": "Alvy Singer's non-linear memory essay about Annie",
+    "evidence_b": "Toru's retrospective after hearing the tune on an aircraft",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any memory-framed romance with an open ending would fit, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

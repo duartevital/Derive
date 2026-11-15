@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__the-brothers-karamazov-1880",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Feverish tenderness and grief for a lost child appear in both, but the album's dreamlike, unexplained absurdity and the novel's argued moral torment are different experiences, so the link stays generic.",
+    "evidence_a": "Feverish tenderness, funeral-march slowness with circus brass",
+    "evidence_b": "A child's funeral and the elder's calm teachings",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Children's suffering in the novel is an argument about God, while the album's childhood horror is private memory and dream, so the overlap is only surface.",
+    "spoiler": false
+  }
+}

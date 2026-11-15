@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__lemonade-2016",
+  "a": "anna-karenina-1878",
+  "b": "lemonade-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve marital infidelity, but that is shared subject matter, and the works treat it from opposite positions (the adulteress's ruin versus the betrayed wife's generational reckoning) with no comparable handling.",
+    "evidence_a": "Anna's affair and social exclusion",
+    "evidence_b": "the husband's betrayal traced to the father",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared infidelity plot is only a category, and the forgiveness and unsparing compassion link is too loose to be specific.",
+    "spoiler": false
+  }
+}

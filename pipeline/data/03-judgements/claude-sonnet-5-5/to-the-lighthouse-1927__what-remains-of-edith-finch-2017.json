@@ -1,0 +1,25 @@
+{
+  "pair": "to-the-lighthouse-1927__what-remains-of-edith-finch-2017",
+  "a": "to-the-lighthouse-1927",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use a family house as a container for grief and shifting viewpoints, but the Ramsays' decaying empty house and the Finch family's sealed shrine rooms pose different questions, so the link stays at the level of elegiac house stories.",
+    "evidence_a": "The empty summer house decaying",
+    "evidence_b": "Sealed memorial bedrooms",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many elegiac family-house stories share a house, death and shifting perspective, so the pairing would hold for plenty of other works.",
+    "spoiler": false
+  }
+}

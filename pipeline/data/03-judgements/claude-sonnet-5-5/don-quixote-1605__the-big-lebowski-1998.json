@@ -1,0 +1,25 @@
+{
+  "pair": "don-quixote-1605__the-big-lebowski-1998",
+  "a": "don-quixote-1605",
+  "b": "the-big-lebowski-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Why stay loyal to someone whose certainty keeps making things worse? Sancho follows Don Quixote though his rescues backfire on the servant he frees. The Dude keeps bowling with Walter, who smashes the wrong car.",
+    "evidence_a": "Don Quixote's failed rescue of the flogged servant, with Sancho still at his side",
+    "evidence_b": "Walter wrecking the wrong car while the Dude stays his bowling friend",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Loyalty to a destructive friend is a common buddy-comedy pattern, and Sancho's reasons for staying differ from the Dude's passive tolerance.",
+    "spoiler": false
+  }
+}

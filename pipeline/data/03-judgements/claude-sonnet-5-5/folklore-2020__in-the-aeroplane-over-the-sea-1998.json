@@ -1,0 +1,25 @@
+{
+  "pair": "folklore-2020__in-the-aeroplane-over-the-sea-1998",
+  "a": "folklore-2020",
+  "b": "in-the-aeroplane-over-the-sea-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both imagine other people's lives, but Folklore does it as lockdown escape through separate narrators while Aeroplane does it as one grief-driven dream of reaching Anne Frank, and their sound and structure differ too much for a specific shared idea.",
+    "evidence_a": "Folklore's invented lives, such as the ghost at its own funeral",
+    "evidence_b": "Aeroplane's dream of rescuing Anne Frank",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Imagining other lives is common to many story albums, and the confinement link applies only loosely to Aeroplane's grief-driven dream.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-1999__the-time-machine-1895",
+  "a": "silent-hill-1999",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is an ordinary man with a weak light facing unseen threats in the dark, which fits many horror and adventure works and does not tie these two together.",
+    "evidence_a": "The narrow flashlight beam in the fog",
+    "evidence_b": "Matches and fire as a fragile weapon",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Light against darkness and an underpowered everyman are generic horror and adventure devices, and the two works use them for different ends.",
+    "spoiler": false
+  }
+}

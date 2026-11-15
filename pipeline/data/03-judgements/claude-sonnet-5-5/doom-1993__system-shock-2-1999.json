@@ -1,0 +1,25 @@
+{
+  "pair": "doom-1993__system-shock-2-1999",
+  "a": "doom-1993",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share claustrophobic dread in industrial bases overrun by monsters, but that is genre overlap, and Doom's swarming adrenaline differs from System Shock 2's scarcity and paranoia.",
+    "evidence_a": "Doom's labyrinthine moon base corridors",
+    "evidence_b": "System Shock 2's derelict ship decks",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pair of first-person horror shooters in dark industrial settings would fit this line equally well.",
+    "spoiler": false
+  }
+}

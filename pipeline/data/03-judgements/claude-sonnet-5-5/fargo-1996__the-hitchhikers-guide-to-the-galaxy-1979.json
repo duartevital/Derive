@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "fargo-1996",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Disaster told in the voice of minor irritation. Fargo's killers quarrel over a car while bodies pile up. Earth is demolished in The Hitchhiker's Guide as routine paperwork for a bypass. Arthur Dent frets about his house.",
+    "evidence_a": "The quarrel over a car amid the killings, and the woodchipper",
+    "evidence_b": "Earth demolished as routine paperwork, Arthur Dent's house in the bulldozer's path",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan treatment of catastrophe is a common comic register, and Fargo is grim and warm while Hitchhiker's is breezy and weightless.",
+    "spoiler": false
+  }
+}

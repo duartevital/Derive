@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__the-hound-of-the-baskervilles-1902",
+  "a": "dummy-1994",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread and cold isolation are the only overlap, and that fits many gloomy works, while Dummy's slow, plotless melancholy and Hound's plotted suspense resolving in relief differ.",
+    "evidence_a": "Dummy's spy-film textures and wide silence",
+    "evidence_b": "Baying sounds and fog on the Devon moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared creeping dread is generic atmosphere, and the endings and structures contrast rather than connect.",
+    "spoiler": false
+  }
+}

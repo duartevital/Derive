@@ -1,0 +1,25 @@
+{
+  "pair": "dune-1965__foundation-1951",
+  "a": "dune-1965",
+  "b": "foundation-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can faith be manufactured to steer a people? The Bene Gesserit seed a savior legend generations before Paul arrives, while Foundation's Terminus wraps nuclear power in priesthood to rule its neighbors.",
+    "evidence_a": "The Bene Gesserit's seeded savior legend on Arrakis",
+    "evidence_b": "Nuclear power cloaked in priesthood by Terminus",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is an obvious classic science fiction comparison, and Dune frames engineered faith as a trap while Foundation treats it as a clever tool, so the question is not kept equally open in both.",
+    "spoiler": false
+  }
+}

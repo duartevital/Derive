@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__suspiria-1977",
+  "a": "batman-arkham-asylum-2009",
+  "b": "suspiria-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are gothic institutions with a tainted founder and claustrophobic dread, but that is shared setting and genre, and Arkham's hero-versus-villains siege differs from Suspiria's coven preying on students.",
+    "evidence_a": "Arkham Asylum and its founder's sinister records",
+    "evidence_b": "The dance academy founded in 1895 by an alleged witch",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any gothic horror set in an asylum, school or mansion with a dark founder would fit the same line.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__it-follows-2014",
+  "a": "inside-2016",
+  "b": "it-follows-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both give unexplained pursuit dread with muted palettes and synth drones, but that is generic horror texture, and the pacing differs (INSIDE's breathless sprint against It Follows' slow walking figure).",
+    "evidence_a": "Dogs, searchlights and masked guards hunting the boy",
+    "evidence_b": "The slow figure walking toward the protagonist",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unexplained pursuit with muted look and synth drones fits many horror works, so the swap test fails.",
+    "spoiler": false
+  }
+}

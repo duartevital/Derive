@@ -1,0 +1,25 @@
+{
+  "pair": "highway-61-revisited-1965__hotel-california-1976",
+  "a": "highway-61-revisited-1965",
+  "b": "hotel-california-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use an American road or place as national myth, but that is shared subject matter, and the tones differ: Dylan's sneering electric break with folk against the Eagles' polished, weary warning about a hotel trap.",
+    "evidence_a": "The highway running north to south",
+    "evidence_b": "The luxurious hotel you cannot leave",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many American rock albums use roads and places as stand-ins for the country, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

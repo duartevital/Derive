@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__dune-1965",
+  "a": "anna-karenina-1878",
+  "b": "dune-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Anna Karenina's omen of a worker killed by a train and Dune's prophetic visions both foreshadow doom, but one is a social realist tragedy of adultery and the other a messiah story, so the shared dread is only generic foreshadowing.",
+    "evidence_a": "the worker killed by a train as omen",
+    "evidence_b": "the protagonist's visions of holy war",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Foreshadowing and doom are common in tragic fiction, and the two works build dread by very different means.",
+    "spoiler": false
+  }
+}

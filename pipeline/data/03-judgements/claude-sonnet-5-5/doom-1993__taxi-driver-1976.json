@@ -1,0 +1,25 @@
+{
+  "pair": "doom-1993__taxi-driver-1976",
+  "a": "doom-1993",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature an isolated armed ex-soldier and claustrophobic dread, but Doom's marine is a blank, wordless action avatar while Taxi Driver is about a diseased inner life, so the link is only a loose category match.",
+    "evidence_a": "Pistol-armed lone marine",
+    "evidence_b": "Travis's diary voice-over",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Lone armed soldier plus isolation fits many action and horror works, and the two treat violence in opposite ways, one as gleeful play and the other as pathology.",
+    "spoiler": false
+  }
+}

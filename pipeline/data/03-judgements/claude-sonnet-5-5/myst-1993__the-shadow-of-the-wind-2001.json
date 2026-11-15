@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__the-shadow-of-the-wind-2001",
+  "a": "myst-1993",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on books and a library and piece together a vanished family's past from fragments, but that is shared motif and mystery structure, while the tone, stakes and questions differ.",
+    "evidence_a": "The island library with linking books",
+    "evidence_b": "The labyrinthine library of forgotten books",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Books and fragmentary backstory are common mystery motifs, and Myst's moral choice about captives has no counterpart in the novel.",
+    "spoiler": false
+  }
+}

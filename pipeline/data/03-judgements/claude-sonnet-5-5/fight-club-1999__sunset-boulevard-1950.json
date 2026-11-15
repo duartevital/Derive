@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__sunset-boulevard-1950",
+  "a": "fight-club-1999",
+  "b": "sunset-boulevard-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use wry retrospective voiceover and a decaying house, but that is shared noir-style technique and setting, and the house in one is a trap while in the other it is a hangout, so no specific idea holds on both sides.",
+    "evidence_a": "The narrator's voiceover and Tyler's derelict house",
+    "evidence_b": "Joe Gillis's voiceover and Norma Desmond's mansion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many films with voiceover and a gloomy house would fit the same sentence, and the two stories' central concerns (consumerism and rebellion versus faded fame) differ.",
+    "spoiler": false
+  }
+}

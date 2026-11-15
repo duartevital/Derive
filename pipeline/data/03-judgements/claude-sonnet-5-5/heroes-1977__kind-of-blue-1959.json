@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__kind-of-blue-1959",
+  "a": "heroes-1977",
+  "b": "kind-of-blue-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Heroes has lyrics invented at the microphone. Kind of Blue has scales handed out hours before recording instead of chord charts. Each trusts a first encounter with thin material to give the music its spontaneity.",
+    "evidence_a": "Heroes' words made up at the microphone in the studio",
+    "evidence_b": "Kind of Blue's scales handed out instead of chords, sketches hours old",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Studio improvisation is common in albums, and the two differ in purpose, since Heroes uses it to evade confession while Kind of Blue uses it to widen melodic freedom.",
+    "spoiler": false
+  }
+}

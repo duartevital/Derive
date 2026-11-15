@@ -1,0 +1,25 @@
+{
+  "pair": "the-simpsons-1989__the-wire-2002",
+  "a": "the-simpsons-1989",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show failing institutions, but one plays them as gags that reset each week and the other as grinding machines that consume people, so the shared idea stays at the level of general subject matter.",
+    "evidence_a": "Homer's safety-critical job at the Springfield nuclear plant",
+    "evidence_b": "Baltimore's police, city hall and schools as comparable machines",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Corrupt institutions are common to many satires and dramas, and the tone and handling here are opposite.",
+    "spoiler": false
+  }
+}

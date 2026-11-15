@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__under-the-skin-2013",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "under-the-skin-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both withhold explanations and build dread, but that is common to the genre, and Eleanor's longing for a home differs from the alien woman's growing empathy.",
+    "evidence_a": "Eleanor's longing for Hill House",
+    "evidence_b": "the alien woman's mirror inspection of her body",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any link rests on both heroines' doomed yearning to belong, which needs their endings and is too loose to hold.",
+    "spoiler": false
+  }
+}

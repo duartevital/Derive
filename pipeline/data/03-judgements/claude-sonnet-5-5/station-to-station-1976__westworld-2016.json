@@ -1,0 +1,25 @@
+{
+  "pair": "station-to-station-1976__westworld-2016",
+  "a": "station-to-station-1976",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap of manufactured feeling and cold polish over dread is broad, and Westworld's questions centre on memory and free will, not on whether a hollow persona can feel.",
+    "evidence_a": "The Thin White Duke singing love songs without love",
+    "evidence_b": "Androids mourning invented loves",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about androids or personas with fabricated emotion would fit this link equally well.",
+    "spoiler": false
+  }
+}

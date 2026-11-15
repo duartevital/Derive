@@ -1,0 +1,25 @@
+{
+  "pair": "akira-1988__super-metroid-1994",
+  "a": "akira-1988",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is institutional research on a living being that backfires, but Akira treats it as bodily horror and cyclical ruin while Super Metroid centers on solitude, exploration and a creature's tenderness, so the link stays generic.",
+    "evidence_a": "Secret research turning children into psychic weapons",
+    "evidence_b": "Scientists studying the larva in a glass capsule",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many science fiction works share the idea of research on a being that ends in disaster, so it fails the swap test.",
+    "spoiler": false
+  }
+}

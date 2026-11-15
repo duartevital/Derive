@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__the-color-purple-1982",
+  "a": "flowers-for-algernon-1959",
+  "b": "the-color-purple-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Charlie Gordon's progress reports begin in halting, misspelled sentences. Celie's letters to God start with the same broken grammar. In each, the spelling itself shows how far the writer's mind and confidence have come.",
+    "evidence_a": "Charlie's misspelled progress reports",
+    "evidence_b": "Celie's misspelled letters to God",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The cause differs, since Charlie's prose tracks an engineered change in intellect while Celie's loosens with confidence, so the shared device may be only a surface resemblance.",
+    "spoiler": false
+  }
+}

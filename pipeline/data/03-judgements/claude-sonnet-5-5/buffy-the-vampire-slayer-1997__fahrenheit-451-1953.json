@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__fahrenheit-451-1953",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Buffy's reluctant chosen-one burden and found family have no real counterpart in Fahrenheit 451's critique of a public that gave up reading, so only loose overlaps like hopeful endings remain.",
+    "evidence_a": "Buffy, the reluctant Slayer",
+    "evidence_b": "Montag, a fireman who burns books",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link here, such as a fragile hopeful ending after devastation, would fit many works and fails the swap test.",
+    "spoiler": false
+  }
+}

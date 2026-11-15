@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__final-fantasy-vi-1994",
+  "a": "civilization-1991",
+  "b": "final-fantasy-vi-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve technological progress and empires, but Civilization treats it as a neutral research ladder while Final Fantasy VI is an intimate ensemble tragedy, so only genre-level overlap remains.",
+    "evidence_a": "technology tree",
+    "evidence_b": "empire fusing captured magic with machinery",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The empire's progress in Final Fantasy VI is a moral critique, while Civilization's is an abstract mechanic, so no comparable handling exists.",
+    "spoiler": false
+  }
+}

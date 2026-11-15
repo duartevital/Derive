@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__taxi-driver-1976",
+  "a": "half-life-1998",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.877,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both keep a single point of view and feel claustrophobic, but Gordon's silent survival against a cover-up and Travis's narrated, self-justifying spiral are different in kind, so the link is only generic isolation.",
+    "evidence_a": "Gordon Freeman's unbroken first-person descent",
+    "evidence_b": "Travis Bickle's diary voice-over from the cab",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Single-viewpoint claustrophobia is shared by many works, and the two handle interiority in opposite ways.",
+    "spoiler": false
+  }
+}

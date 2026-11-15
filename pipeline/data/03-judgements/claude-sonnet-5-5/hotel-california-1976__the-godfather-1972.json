@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__the-godfather-1972",
+  "a": "hotel-california-1976",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a polite surface hiding menace and an elegiac tone, which fits many works about corrupted dreams, and the album's California myth and the film's crime dynasty share no specific idea.",
+    "evidence_a": "The luxurious hotel you cannot leave",
+    "evidence_b": "Hushed menace beneath courtesy at the wedding",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A welcoming surface that turns into entrapment is a common trope, and the two works use it for different ends: national critique versus personal moral corruption.",
+    "spoiler": false
+  }
+}

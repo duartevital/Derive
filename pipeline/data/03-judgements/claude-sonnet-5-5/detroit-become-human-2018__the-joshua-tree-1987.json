@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__the-joshua-tree-1987",
+  "a": "detroit-become-human-2018",
+  "b": "the-joshua-tree-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is earnest solemnity and sympathy for the marginalised, which is too general, and the android-servitude story and the desert-faith album share no specific idea.",
+    "evidence_a": "Kara, the housekeeper android carrying a girl toward Canada",
+    "evidence_b": "The Joshua Tree's desert imagery and songs of the marginalised",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both treat the oppressed with earnest pathos, but that fits countless protest works and names no shared concrete idea.",
+    "spoiler": false
+  }
+}

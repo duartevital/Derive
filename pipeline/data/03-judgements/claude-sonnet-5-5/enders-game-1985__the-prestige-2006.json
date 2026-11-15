@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__the-prestige-2006",
+  "a": "enders-game-1985",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a central secret until a late reveal that recasts a victory as hollow, but that is a common twist structure and the works differ in subject, rivalry versus institutional deception.",
+    "evidence_a": "Ender's final test that turns out to be real war",
+    "evidence_b": "Rows of tanks holding the duplicates",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any twist-driven story with a hollow ending would fit, so the link fails the swap test and depends on late reveals.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "foundation-1951__the-simpsons-1989",
+  "a": "foundation-1951",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Foundation's century-spanning, predicted collapse of an empire shares no specific idea with The Simpsons' static, resetting family satire. The only overlap is nuclear power, which is just subject matter.",
+    "evidence_a": "Hidden vault of recorded messages from the founder",
+    "evidence_b": "Homer's job at the Springfield nuclear plant",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both treat institutions as flawed and nuclear power as a prop, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

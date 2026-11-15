@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__the-little-prince-1943",
+  "a": "la-dolce-vita-1960",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both episodic encounters with empty-lived people and unresolved endings are common, and the tones differ (seductive glamour versus deadpan fable), so no specific shared idea holds up.",
+    "evidence_a": "Marcello's nightly rounds of clubs and parties",
+    "evidence_b": "The six planets with six isolated adults",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Calling the hollow adults a shared theme ignores that one work seduces with them and the other mocks them, and it fits many satires.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__donnie-darko-2001",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "donnie-darko-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Teenage dread made literal, so the apocalypse matches how big it feels. Buffy's high school sits on a Hellmouth. Donnie's calm suburb hides a 28-day countdown to the world's end, announced by a skull-faced rabbit.",
+    "evidence_a": "Buffy's school built over a hellmouth",
+    "evidence_b": "Donnie's 28-day countdown and the skull-faced rabbit",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Teen alienation turned into supernatural doom is a common trope, and the two works handle it in very different tones, quippy versus dreamy.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "persona-1966__the-silence-of-the-lambs-1991",
+  "a": "persona-1966",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is being listened to an act of care or a form of consumption? Alma pours out her shame to the silent Elisabet. Clarice must hand Hannibal Lecter her lamb memory to get his help.",
+    "evidence_a": "Alma confessing her shameful secret to the silent Elisabet Vogler",
+    "evidence_b": "Clarice Starling trading her lamb memory to Hannibal Lecter for information",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Clarice knowingly bargains while Alma confides freely, so the exchange in Persona is not as transactional as in the other work at the start.",
+    "spoiler": false
+  }
+}

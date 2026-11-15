@@ -1,0 +1,25 @@
+{
+  "pair": "master-of-puppets-1986__the-downward-spiral-1994",
+  "a": "master-of-puppets-1986",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is holding the strings when a life comes apart? The title piece of Master of Puppets casts cocaine dependence as a master pulling its user. The Downward Spiral's protagonist steers his own ruin and treats it as control.",
+    "evidence_a": "The title piece casting cocaine dependence as a master holding the user on strings",
+    "evidence_b": "The Downward Spiral's protagonist, whose self-abuse is tangled with attempts at mastery",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Master of Puppets is mostly about institutions and outside forces, while The Downward Spiral is a closed inner world, so the addiction overlap is narrow and the two answer the question in opposite ways.",
+    "spoiler": false
+  }
+}

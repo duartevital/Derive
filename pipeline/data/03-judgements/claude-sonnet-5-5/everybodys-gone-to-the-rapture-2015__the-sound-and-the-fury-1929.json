@@ -1,0 +1,25 @@
+{
+  "pair": "everybodys-gone-to-the-rapture-2015__the-sound-and-the-fury-1929",
+  "a": "everybodys-gone-to-the-rapture-2015",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell events in fragments from several residents' viewpoints, but this is a common structure, and the tone (serene awe against bitter despair) and the aim (cosmic mystery against family decay) differ too much.",
+    "evidence_a": "Five areas, each centred on a different resident, pieced from replayed calls",
+    "evidence_b": "Four sections told out of order by three first-person voices",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any multi-perspective fragmentary story would fit this line equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

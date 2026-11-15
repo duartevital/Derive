@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__black-mirror-2011",
+  "a": "anna-karenina-1878",
+  "b": "black-mirror-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a generic creeping dread and a critique of social falseness, which fit many works, and the concrete elements (trains and the 1870s salons versus rating scores and devices) share no specific idea.",
+    "evidence_a": "Anna's isolation by society's double standard",
+    "evidence_b": "social-rating suburbs and rating scores",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Society's judgment of Anna and the rating-driven judgment in Black Mirror are only loosely alike, and the comparison is forced.",
+    "spoiler": false
+  }
+}

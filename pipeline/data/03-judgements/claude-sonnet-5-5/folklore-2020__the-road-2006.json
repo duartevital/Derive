@@ -1,0 +1,25 @@
+{
+  "pair": "folklore-2020__the-road-2006",
+  "a": "folklore-2020",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are subdued and grieving, but Folklore's rueful, unreliable memory vignettes and The Road's relentless survival dread share no specific idea beyond a general sadness.",
+    "evidence_a": "Folklore's wistful hush and cold isolation",
+    "evidence_b": "The Road's ash-grey walk with the father and boy",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Muted, cold, grieving tones are a loose overlap that fits many sombre works and ignores how different the two are.",
+    "spoiler": false
+  }
+}

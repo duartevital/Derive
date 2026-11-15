@@ -1,0 +1,25 @@
+{
+  "pair": "the-downward-spiral-1994__the-hound-of-the-baskervilles-1902",
+  "a": "the-downward-spiral-1994",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Only the generic overlap of dread and isolation links them, since one is a closed psychic descent and the other a detective puzzle that resolves into relief.",
+    "evidence_a": "Claustrophobic dread of the closed mind",
+    "evidence_b": "Creeping dread on the Dartmoor moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and isolation are shared by countless works, and the endings of each work point to opposite emotional resolutions.",
+    "spoiler": false
+  }
+}

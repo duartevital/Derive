@@ -1,0 +1,25 @@
+{
+  "pair": "the-brothers-karamazov-1880__the-stranger-1942",
+  "a": "the-brothers-karamazov-1880",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have trials and a rejection of religious consolation, but Ivan refuses God out of compassion and Meursault out of indifference, and the courtroom link rests on late events, so the shared idea is too general.",
+    "evidence_a": "Ivan Karamazov returning his ticket",
+    "evidence_b": "Meursault refusing the chaplain's consolation",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many existentialist and trial-centred novels pair a doubter with a courtroom, and the two works' moods and aesthetics are opposites.",
+    "spoiler": false
+  }
+}

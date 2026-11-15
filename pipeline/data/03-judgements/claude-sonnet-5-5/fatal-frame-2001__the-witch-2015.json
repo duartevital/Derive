@@ -1,0 +1,25 @@
+{
+  "pair": "fatal-frame-2001__the-witch-2015",
+  "a": "fatal-frame-2001",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a young woman bearing a faith community's fear, but the sacrificial maiden's ritual and Thomasin's household scapegoating differ in kind, so the link is generic folk-horror territory.",
+    "evidence_a": "The sacrificial maiden torn apart by ropes",
+    "evidence_b": "Thomasin blamed for the vanished infant",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any folk-horror work about a persecuted woman, such as The Wicker Man or Midsommar, would fit the same sentence.",
+    "spoiler": false
+  }
+}

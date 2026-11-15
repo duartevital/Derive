@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__grim-fandango-1998",
+  "a": "dead-space-2008",
+  "b": "grim-fandango-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve institutions exploiting belief about death, but Dead Space treats it as horror about a hidden cover-up while Grim Fandango satirizes salvation as a sales product, so the shared idea is only loose subject matter.",
+    "evidence_a": "Unitology-style religious movement and government cover-up",
+    "evidence_b": "Land of the Dead travel agency selling premium passes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The institutional corruption around death is handled in opposite registers, so the line would mislead more than it would reveal.",
+    "spoiler": false
+  }
+}

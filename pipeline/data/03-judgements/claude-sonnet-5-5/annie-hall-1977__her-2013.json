@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__her-2013",
+  "a": "annie-hall-1977",
+  "b": "her-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend wry humor with the sadness of a ending romance told by a neurotic male lead, but that fits many romantic dramedies, and the profiles show different mechanics (Alvy's autopsy of the past versus Theodore's forward courtship of a voice).",
+    "evidence_a": "Alvy's wry, joke-laced breakup memory essay",
+    "evidence_b": "Theodore's tender melancholy while falling for Samantha",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared wry melancholy about a breakup is generic to romantic dramedies and fails the swap test.",
+    "spoiler": false
+  }
+}

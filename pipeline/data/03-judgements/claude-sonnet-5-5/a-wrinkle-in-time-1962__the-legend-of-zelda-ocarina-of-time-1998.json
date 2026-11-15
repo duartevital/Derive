@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are sincere child-hero quests against cosmic evil that end with a return to the start, but the returns differ in kind and the link rests on endings and shared genre.",
+    "evidence_a": "Meg's return to the moment of departure",
+    "evidence_b": "Link sent back to childhood with a warning",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Returning to the beginning is a common fantasy device, and here it means different things: no time passed versus time deliberately rewound.",
+    "spoiler": false
+  }
+}

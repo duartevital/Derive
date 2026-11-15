@@ -1,0 +1,25 @@
+{
+  "pair": "lawrence-of-arabia-1962__the-miseducation-of-lauryn-hill-1998",
+  "a": "lawrence-of-arabia-1962",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.741,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Lawrence's borrowed robes and manufactured legend are about identity swallowed by a myth, while Hill's break from her group is about claiming a voice of her own, so the shared idea is only a loose notion of selfhood.",
+    "evidence_a": "Lawrence's borrowed robes",
+    "evidence_b": "The classroom roll call with an absent student",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both open by framing the central figure through absence, but that is a surface structural echo with no shared meaning.",
+    "spoiler": false
+  }
+}

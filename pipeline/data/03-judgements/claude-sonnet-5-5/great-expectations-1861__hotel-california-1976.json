@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__hotel-california-1976",
+  "a": "great-expectations-1861",
+  "b": "hotel-california-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Satis House is a frozen ruin Pip can walk out of, while the hotel is a seductive trap about national myth, so the shared \"glamour hides decay\" idea is too general to hold.",
+    "evidence_a": "Satis House, the stopped-clock mansion",
+    "evidence_b": "the luxurious hotel you cannot leave",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A glamorous place that conceals rot is a common trope, and the two works use it for different ends (personal snobbery versus national myth).",
+    "spoiler": false
+  }
+}

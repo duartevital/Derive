@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__super-metroid-1994",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both pair a lone figure in a vast empty land with silence broken by swelling music, but that fits many solitary adventure games, and their structures (boss-only cycle versus nonlinear ability-gated exploration) differ.",
+    "evidence_a": "Near-silence of wind and water broken by orchestral music during giant fights",
+    "evidence_b": "Sparse echoing ambience alternating with surging themes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The silence-versus-swell contrast is common to atmospheric games and does not tie these two together specifically.",
+    "spoiler": false
+  }
+}

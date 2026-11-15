@@ -1,0 +1,25 @@
+{
+  "pair": "rez-2001__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "rez-2001",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Rez's rescue of a sleeping machine mind and Breath of the Wild's amnesiac waking after a century share only a loose waking motif, while their forms, moods and aesthetics differ completely.",
+    "evidence_a": "The sleeping artificial intelligence",
+    "evidence_b": "Link waking in a closed chamber after a hundred years",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Waking from sleep and sparse exposition are common to many games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

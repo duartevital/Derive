@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__tokyo-story-1953",
+  "a": "moonlight-2016",
+  "b": "tokyo-story-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Restrained, unspoken pain and off-screen elisions are shared, but this fits many quiet art-house dramas, and the stories, structures and looks differ (Chiron's triptych versus the parents' journey).",
+    "evidence_a": "Chiron's silences and withheld answers",
+    "evidence_b": "Parents' polite understatement and long pauses",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unspoken feeling is a common trait of art cinema and does not link these two works specifically.",
+    "spoiler": false
+  }
+}

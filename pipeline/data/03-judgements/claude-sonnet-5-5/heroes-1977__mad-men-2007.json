@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__mad-men-2007",
+  "a": "heroes-1977",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a guarded, evasive self (oblique improvised lyrics versus Don Draper's invented past), but the album's evasion is artistic and its mood is weary hope, while the series is about manufactured identity and a hollow, glamorous unease.",
+    "evidence_a": "Oblique, improvised lyrics on \"Heroes\"",
+    "evidence_b": "Don Draper's stolen name and invented past",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hiding behind oblique words and hiding behind a fake identity are different things, and the link would fit many works about guarded people.",
+    "spoiler": false
+  }
+}

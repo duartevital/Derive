@@ -1,0 +1,25 @@
+{
+  "pair": "if-on-a-winters-night-a-traveller-1979__la-dolce-vita-1960",
+  "a": "if-on-a-winters-night-a-traveller-1979",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic and end without resolution, but Calvino's cut-off openings driven by a playful second-person quest have little in common with Fellini's drifting, disillusioned night-to-dawn episodes, so the link is only loose structure.",
+    "evidence_a": "Ten interrupted fragments framed by the second-person quest",
+    "evidence_b": "Seven evening-to-dawn episodes of the reporter Marcello",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Episodic structure and an open ending are common, and the tones are opposite: teasing play versus weary disillusion.",
+    "spoiler": false
+  }
+}

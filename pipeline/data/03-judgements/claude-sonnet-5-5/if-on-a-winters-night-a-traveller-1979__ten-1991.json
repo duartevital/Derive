@@ -1,0 +1,25 @@
+{
+  "pair": "if-on-a-winters-night-a-traveller-1979__ten-1991",
+  "a": "if-on-a-winters-night-a-traveller-1979",
+  "b": "ten-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both hide a pattern across separate pieces, but the moods and purposes differ completely, and a hidden song cycle is common among concept albums.",
+    "evidence_a": "Ten fragment titles forming a single sentence",
+    "evidence_b": "Three-song cycle from a father's death to execution",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A playful metafictional game and a grief-driven rock cycle share only the loose idea of hidden structure, which many works have.",
+    "spoiler": false
+  }
+}

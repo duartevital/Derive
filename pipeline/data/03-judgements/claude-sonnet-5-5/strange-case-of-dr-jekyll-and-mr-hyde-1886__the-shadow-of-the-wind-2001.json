@@ -1,0 +1,25 @@
+{
+  "pair": "strange-case-of-dr-jekyll-and-mr-hyde-1886__the-shadow-of-the-wind-2001",
+  "a": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a hidden past together from fragments and witnesses in a fog-bound gothic city, but that is common to gothic mysteries, and the central ideas (split self versus buried author and forbidden love) differ.",
+    "evidence_a": "Utterson gathering rumours, a will and a broken cane",
+    "evidence_b": "the boy Daniel investigating Carax's erased life",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared investigation structure fits countless gothic mysteries, so it fails the swap test.",
+    "spoiler": false
+  }
+}

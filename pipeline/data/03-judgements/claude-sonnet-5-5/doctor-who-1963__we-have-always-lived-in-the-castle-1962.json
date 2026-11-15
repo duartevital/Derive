@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__we-have-always-lived-in-the-castle-1962",
+  "a": "doctor-who-1963",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared \"cosy menace\" label hides opposite effects: Doctor Who's survivable, camp peril for children versus the book's calm domestic narration that chills because of a hidden poisoning, so no specific shared idea holds.",
+    "evidence_a": "Hiding behind the sofa, everyday objects turned menacing",
+    "evidence_b": "Tea and gardening narrated calmly over the poisoned sugar bowl",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both pair domestic comfort with menace, but one is reassuring fun and the other is genuinely disturbing, so the match is only in the label.",
+    "spoiler": false
+  }
+}

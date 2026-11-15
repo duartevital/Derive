@@ -1,0 +1,25 @@
+{
+  "pair": "lord-of-the-flies-1954__oryx-and-crake-2003",
+  "a": "lord-of-the-flies-1954",
+  "b": "oryx-and-crake-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared question of innate human destructiveness is broad, and the Oryx and Crake side depends on the late reveal of the pill's purpose, so the link is generic or spoiler-bound.",
+    "evidence_a": "The beast that is inside the boys",
+    "evidence_b": "The pill promising bliss and delivering sterility",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Nearly any post-collapse or dystopian story asks whether human nature is the root of destruction, so the line adds nothing specific.",
+    "spoiler": false
+  }
+}

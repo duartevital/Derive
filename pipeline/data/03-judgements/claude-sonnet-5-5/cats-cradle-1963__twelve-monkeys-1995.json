@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__twelve-monkeys-1995",
+  "a": "cats-cradle-1963",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix gallows humor with apocalypse, but that is a common trait of dark apocalyptic satire, and their handling of fate differs (Cat's Cradle keeps coincidence open, 12 Monkeys closes the loop).",
+    "evidence_a": "The narrator's deadpan jokes as ice-nine ends the world",
+    "evidence_b": "Cole's raving and the bureaucratic scientists",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Dark humor over an apocalypse is shared by many works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

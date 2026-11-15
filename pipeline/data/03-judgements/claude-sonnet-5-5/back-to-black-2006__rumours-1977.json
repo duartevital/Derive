@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-black-2006__rumours-1977",
+  "a": "back-to-black-2006",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is staying upbeat after a breakup strength or a way of not looking at the damage? Amy Winehouse's \"Tears Dry on Their Own\" insists on dry eyes. Fleetwood Mac's \"Don't Stop\" makes cheerfulness an instruction.",
+    "evidence_a": "\"Tears Dry on Their Own\", narrator keeping her head up and tears dry",
+    "evidence_b": "\"Don't Stop\", optimism as a chosen stance",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many breakup albums pair brave faces with pain, so the shared question is fairly common, and the pairing is an obvious one.",
+    "spoiler": false
+  }
+}

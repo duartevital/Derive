@@ -1,0 +1,25 @@
+{
+  "pair": "the-count-of-monte-cristo-1844__the-last-of-us-part-ii-2020",
+  "a": "the-count-of-monte-cristo-1844",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does vengeance stay just once it reaches people who never did the wrong? Edmond Dantès plans ruin for three betrayers. Ellie hunts a parent figure's killer. Each finds the cost spreading to bystanders and loved ones.",
+    "evidence_a": "Edmond Dantès' engineered ruin of three betrayers, with bystander cost",
+    "evidence_b": "Ellie's hunt for the killer of a parent figure",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Revenge that harms innocents is a common trope, so the link may fit many revenge stories.",
+    "spoiler": false
+  }
+}

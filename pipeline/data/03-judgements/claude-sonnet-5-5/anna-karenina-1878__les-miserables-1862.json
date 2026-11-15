@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__les-miserables-1862",
+  "a": "anna-karenina-1878",
+  "b": "les-miserables-1862",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are dense nineteenth-century moral novels about judgment and mercy, but Anna's social exclusion and Valjean's pursuit by the law are different ideas, and the profiles support no specific shared element beyond era and scale.",
+    "evidence_a": "Anna's social exclusion",
+    "evidence_b": "Valjean hunted by Javert",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is just a pairing of two famous nineteenth-century novels about sin, judgment and compassion, with no concrete shared structure or situation.",
+    "spoiler": false
+  }
+}

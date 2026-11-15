@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__the-brothers-karamazov-1880",
+  "a": "fahrenheit-451-1953",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is freedom too heavy a burden to leave in people's hands? Ivan's parable of the Grand Inquisitor and the silent returned prophet argues yes. Montag's world of parlor wall screens shows a public that gave it up for comfort.",
+    "evidence_a": "Montag's society of parlor wall screens that gave up thinking for comfort",
+    "evidence_b": "Ivan's parable of the Grand Inquisitor and the returned prophet",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Fahrenheit 451 shows a public that chose comfort and does not debate whether removing freedom is kind, so the question is only half-open there, and other dystopias fit the same pairing.",
+    "spoiler": false
+  }
+}

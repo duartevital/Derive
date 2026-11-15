@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__papers-please-2013",
+  "a": "madame-bovary-1857",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.759,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build airless tedium and creeping dread from money pressure, but Emma's romantic boredom and the checkpoint's moral complicity are different ideas, so the link is only a loose shared mood.",
+    "evidence_a": "Emma's credit-funded shopping and provincial ennui",
+    "evidence_b": "The checkpoint booth and daily budget ledger",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Tedium and money worry appear in many works, and the sources of dread here (self-made debt versus imposed state rules) differ.",
+    "spoiler": false
+  }
+}

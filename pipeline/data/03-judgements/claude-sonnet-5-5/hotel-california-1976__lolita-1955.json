@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__lolita-1955",
+  "a": "hotel-california-1976",
+  "b": "lolita-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "A glossy surface that turns into a trap is common to many works, and the link between the hotel you cannot leave and Humbert's seductive confession is only loose, since one is a place and the other is a voice.",
+    "evidence_a": "the luxurious hotel you cannot leave",
+    "evidence_b": "Humbert's eloquent confession to a jury",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared roads, motels and American critique are setting, and the seduction-then-entrapment mood works through different mechanisms in each, so the link is forced.",
+    "spoiler": false
+  }
+}

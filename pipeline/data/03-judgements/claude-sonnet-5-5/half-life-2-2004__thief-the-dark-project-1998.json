@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__thief-the-dark-project-1998",
+  "a": "half-life-2-2004",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The hidden patron steering the hero is a common device, and the two differ: Freeman is a silent instrument of the G-Man, while Garrett is a self-serving, sardonic mercenary who picks his own routes.",
+    "evidence_a": "The G-Man placing Gordon Freeman in stasis",
+    "evidence_b": "Garrett's jobs for a hidden client",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many games manipulate their hero through an unseen patron, and the Thief link only works through a late reveal.",
+    "spoiler": false
+  }
+}

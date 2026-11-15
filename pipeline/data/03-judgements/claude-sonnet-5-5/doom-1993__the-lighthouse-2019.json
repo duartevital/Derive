@@ -1,0 +1,25 @@
+{
+  "pair": "doom-1993__the-lighthouse-2019",
+  "a": "doom-1993",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread is the only overlap, and it is too generic, since Doom's hemmed-in action horror and The Lighthouse's psychological unravelling in isolation feel and function very differently.",
+    "evidence_a": "Labyrinthine corridors and swarming enemies for the lone marine",
+    "evidence_b": "Two keepers in a cramped cottage under a relentless storm",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread is shared by countless horror works, and these two produce it in opposite ways, through external swarming threat and through internal psychological collapse.",
+    "spoiler": false
+  }
+}

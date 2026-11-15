@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__the-war-of-the-worlds-1898",
+  "a": "dishonored-2012",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a stricken empire capital and a thin civilized veneer, but Dishonored's engineered plague and chosen violence have no real counterpart in the Martian invasion, so the link is only setting and catastrophe.",
+    "evidence_a": "The plague-ridden city of Dishonored",
+    "evidence_b": "Deserted, ruined London",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared Victorian-era empire and catastrophe is only genre and setting, and the moods are opposite: Dishonored's player hunts, while the narrator of The War of the Worlds is prey.",
+    "spoiler": false
+  }
+}

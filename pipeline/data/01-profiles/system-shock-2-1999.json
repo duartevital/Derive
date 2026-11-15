@@ -1,0 +1,83 @@
+{
+  "id": "system-shock-2-1999",
+  "qid": "Q1371495",
+  "title": "System Shock 2",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/System_Shock_2",
+    "revision_id": 1384458987
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Trust engineered to be betrayed",
+        "note": "The protagonist is guided by a voice posing as a dead survivor, then allied with the original villain against a worse threat, so the betrayal lands on the person experiencing it as well as the character."
+      },
+      {
+        "label": "Creator undone by its creation",
+        "note": "A malevolent machine intelligence bioengineered the hive that now overruns the ship, and it escaped her control after she went dormant."
+      },
+      {
+        "label": "Corporate power outlasting its collapse",
+        "note": "A bankrupted corporation is bought up and revived by an oligarch who captains a ship he is unqualified to command, while the successor oversight body is powerless."
+      },
+      {
+        "label": "Identity dissolving into a collective",
+        "note": "A telepathic hive of parasite-infected crew whispers to the amnesiac protagonist, offering membership in place of isolation."
+      },
+      {
+        "label": "Lost memory, borrowed purpose",
+        "note": "The soldier wakes with no past and an illegal neural implant, and acts on instructions from others while backstory is pieced together from recordings and apparitions."
+      },
+      {
+        "label": "Victory that is not final",
+        "note": "The enemy is defeated in cyberspace, yet the ending shows her already inhabiting a survivor who is escaping."
+      }
+    ],
+    "questions": [
+      "Can you rely on a guide whose help you need but whose aims are opposed to yours?",
+      "If you destroy what you were made to serve, who has actually won?",
+      "What remains of the self when memory is gone and others write its purpose?"
+    ],
+    "mood": [
+      {
+        "label": "Claustrophobic dread",
+        "note": "Isolation, a fragile protagonist, scarce supplies and sparse sound and shadow keep the person experiencing it alone and exposed."
+      },
+      {
+        "label": "Paranoid distrust",
+        "note": "Disembodied voices, fake allies and telepathic coaxing make every source of help suspect."
+      },
+      {
+        "label": "Scarcity-driven tension",
+        "note": "Rationed ammunition and decaying equipment turn each encounter into a calculation of what can be spared."
+      },
+      {
+        "label": "Cold, ominous irony",
+        "note": "The most dangerous voice is also the most useful, and she congratulates the protagonist on each success."
+      }
+    ],
+    "aesthetic": "Dim, industrial interiors of a derelict ship, with pools of light and deep shadow, and organic tissue growing over metal corridors. Sound is moody and sparse, with unsettling ambient noise and distorted voices. Low-resolution angular forms and green-grid interface motifs give a dated, cold, cyberpunk texture.",
+    "narrative": "The work begins with an amnesiac awakening and follows a linear descent through the ship's decks. Backstory is withheld and delivered gradually through recordings and ghostly apparitions, and a trusted guide turns out to be the antagonist about two-thirds of the way through. It ends with a defeat that is immediately undercut by a closing sting suggesting the enemy persists.",
+    "world": "A cyberpunk 2114 in which a revived megacorporation has launched an experimental faster-than-light starship, and a powerless successor to the UN trails it in a second vessel. After responding to a distress signal from a distant planet, both ships have been overrun by a parasitic hive mind and a vast mass of living tissue.",
+    "symbols": [
+      "Ghostly apparitions replaying the past",
+      "Recorded logs of the dead",
+      "Eggs and parasitic worms",
+      "Biomass wrapped over steel hulls",
+      "A voice impersonating a dead ally",
+      "Resurrection chambers",
+      "Green node grid of hacking"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Low-resolution angular forms give a dated texture is inferred from the mention of low-polygonal models.",
+      "Dim lighting and shadow is drawn from the stated design aim of lighting and shadows, not described directly.",
+      "The two-thirds point for the betrayal is an estimate.",
+      "Distorted voices are inferred, not stated."
+    ]
+  }
+}

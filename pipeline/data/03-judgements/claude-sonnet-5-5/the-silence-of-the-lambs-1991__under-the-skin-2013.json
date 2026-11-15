@@ -1,0 +1,25 @@
+{
+  "pair": "the-silence-of-the-lambs-1991__under-the-skin-2013",
+  "a": "the-silence-of-the-lambs-1991",
+  "b": "under-the-skin-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Buffalo Bill sews a garment from women's skin to become someone else. The alien in Scotland inspects her borrowed body in mirrors like a costume she is learning to wear. Skin becomes an identity put on.",
+    "evidence_a": "Buffalo Bill's suit sewn from women's skin",
+    "evidence_b": "The alien woman's mirror inspection of her borrowed body",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two treat skin very differently, as a killer's obsession in one and an alien's disguise in the other, so the shared image may be only surface resemblance.",
+    "spoiler": false
+  }
+}

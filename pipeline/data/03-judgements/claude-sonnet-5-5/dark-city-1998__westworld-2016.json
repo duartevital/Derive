@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__westworld-2016",
+  "a": "dark-city-1998",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a self survive when its memories are wiped each night? Murdoch in Dark City keeps acting like himself after the midnight injections. Westworld's Dolores, wiped each night, still carries traces of what was erased.",
+    "evidence_a": "Murdoch, who acts like himself despite the nightly memory injections at midnight",
+    "evidence_b": "Dolores and the nightly memory reset loops whose erased traces remain",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious, and the two answer the question differently: Dark City locates the self outside memory while Westworld builds the self from memory.",
+    "spoiler": false
+  }
+}

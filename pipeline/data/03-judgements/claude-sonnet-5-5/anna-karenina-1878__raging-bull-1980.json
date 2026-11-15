@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__raging-bull-1980",
+  "a": "anna-karenina-1878",
+  "b": "raging-bull-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Jealousy wrecking close relationships appears in both, but it is a broad theme, and Anna's jealousy grows from social exclusion while Jake's is unfounded paranoia, so the handling differs.",
+    "evidence_a": "Anna's jealousy born of social isolation",
+    "evidence_b": "Jake LaMotta's unfounded suspicion of his wife and brother",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Jealousy destroying a relationship is common to many dramas, and the two works treat its cause and sympathy very differently.",
+    "spoiler": false
+  }
+}

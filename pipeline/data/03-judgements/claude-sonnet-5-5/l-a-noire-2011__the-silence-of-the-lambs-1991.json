@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__the-silence-of-the-lambs-1991",
+  "a": "l-a-noire-2011",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Cole Phelps decides guilt by reading a suspect's face against the evidence. Clarice Starling works the same way in her cell interviews with Hannibal Lecter, where every unblinking close-up tests what he is hiding.",
+    "evidence_a": "Cole Phelps judging suspects by their facial expressions",
+    "evidence_b": "Clarice Starling's glass-walled interviews with Hannibal Lecter",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many crime stories hinge on interrogation, and in the film the face-reading is one tool among riddles and deduction, not its central mechanic as in the game.",
+    "spoiler": false
+  }
+}

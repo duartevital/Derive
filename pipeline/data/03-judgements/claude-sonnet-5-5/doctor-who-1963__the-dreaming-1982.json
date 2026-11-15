@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__the-dreaming-1982",
+  "a": "doctor-who-1963",
+  "b": "the-dreaming-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Doctor Who's cosy, serial, improvised adventure and The Dreaming's crowded, angry studio character studies share no specific idea beyond loose notions of eccentricity and identity.",
+    "evidence_a": "Regeneration into a new face",
+    "evidence_b": "Escape artist breaking free of restraints",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a vague link between identity and the dark or other self, which fits many works.",
+    "spoiler": false
+  }
+}

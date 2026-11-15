@@ -1,0 +1,25 @@
+{
+  "pair": "don-quixote-1605__the-master-and-margarita-1967",
+  "a": "don-quixote-1605",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Nested stories blur who authors whom. Don Quixote's narration claims to translate an Arabic historian, and later characters have read his earlier adventures. The Master and Margarita weaves Pilate's tale through its Moscow story.",
+    "evidence_a": "Narration claimed as translated from an Arabic historian, with characters who have read the earlier part",
+    "evidence_b": "Pilate's ancient-city story interleaved with the Moscow storyline",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Nested fiction is a common device, and the two nestings work differently: one is a playful authorship frame, the other a character's manuscript bleeding into reality.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rain-dogs-1985__seven-samurai-1954",
+  "a": "rain-dogs-1985",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are drifting outcasts and rain, which are shared subject matter and imagery, and the works differ in structure, mood and purpose.",
+    "evidence_a": "Rain dogs, the drifters of lower Manhattan",
+    "evidence_b": "Masterless warriors and the rain-soaked final battle",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Rain and outcast figures appear in countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

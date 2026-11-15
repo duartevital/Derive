@@ -1,0 +1,25 @@
+{
+  "pair": "okami-2006__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "okami-2006",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is a small expressive tool (brush strokes, ocarina melodies) that works magic, but that is a shared genre mechanic, and the tone, look and arcs differ.",
+    "evidence_a": "Celestial Brush strokes that mend, cut and bloom",
+    "evidence_b": "Ocarina melodies that open doors and move across time",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Many action-adventure games give the hero a magical tool, so this is genre convention and the works otherwise diverge.",
+    "spoiler": false
+  }
+}

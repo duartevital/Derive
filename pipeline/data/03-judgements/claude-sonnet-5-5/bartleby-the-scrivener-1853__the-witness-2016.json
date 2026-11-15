@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-witness-2016",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's refusal and blank brick wall have no real counterpart in The Witness, whose island of solitary puzzle-solving shares only a loose mood of isolation.",
+    "evidence_a": "Bartleby facing the blank brick wall",
+    "evidence_b": "The island's grid panels",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a solitary figure absorbed in a repetitive task, but this is too generic to hold up.",
+    "spoiler": false
+  }
+}

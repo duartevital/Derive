@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__madame-bovary-1857",
+  "a": "double-indemnity-1944",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show desire and money ending in ruin with a cool, ironic narration, but this fits many adultery and downfall stories, and the commercial paperwork works in opposite directions (a weapon in one, a trap in the other).",
+    "evidence_a": "Double indemnity clause",
+    "evidence_b": "Lheureux's credit and power of attorney",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared adultery, debt and doom is generic, and the structures and agency differ completely.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-black-2006__good-omens-1990",
+  "a": "back-to-black-2006",
+  "b": "good-omens-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a defiant tone, but Back to Black's rueful, painful self-recrimination over a ruined relationship has little in common with Good Omens' cozy, farcical affection, so the link rests on a loose label.",
+    "evidence_a": "The refusal at the clinic door in \"Rehab\"",
+    "evidence_b": "Aziraphale and Crowley sabotaging the Apocalypse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Defiance is too generic a shared quality, and the two works differ in tone, subject and stakes.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "seven-samurai-1954__the-road-2006",
+  "a": "seven-samurai-1954",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a moral code under pressure and a bleak, bittersweet ending, but the codes differ in kind (communal honor versus a father's creed of not eating people), so the link rests on generic survival and morality.",
+    "evidence_a": "The seven samurai defending the farmers",
+    "evidence_b": "The father and son who carry \"the fire\"",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any survival story tests a moral code under hardship, so this pairing would fit countless works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-dark-side-of-the-moon-1973__the-hound-of-the-baskervilles-1902",
+  "a": "the-dark-side-of-the-moon-1973",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry creeping unease, but that is generic, and the album's pressure-driven madness and the novel's rational debunking of a curse do not meet on any shared concrete idea.",
+    "evidence_a": "Heartbeats and ticking clocks under calm surfaces",
+    "evidence_b": "Baying hound and fog on the moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread is true of countless works, and the greed theme is treated in entirely different ways.",
+    "spoiler": false
+  }
+}

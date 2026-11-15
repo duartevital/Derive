@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__half-life-1998",
+  "a": "dead-space-2008",
+  "b": "half-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is expendable when an institution's disaster threatens its secrecy? Half-Life sends soldiers to silence the Black Mesa survivors. Dead Space's government hides the monolith that doomed the Ishimura and its crew.",
+    "evidence_a": "Government hiding and copying the monolith that doomed the mining ship Ishimura",
+    "evidence_b": "Soldiers sent to kill the surviving Black Mesa staff and erase the incident",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Institutional cover-up after a disaster is a common trope, and the two handle it differently: one sends soldiers to kill, the other quietly conceals evidence and pursues faith-driven retrieval.",
+    "spoiler": false
+  }
+}

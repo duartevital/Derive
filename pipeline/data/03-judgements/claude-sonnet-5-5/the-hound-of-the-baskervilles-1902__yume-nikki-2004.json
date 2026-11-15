@@ -1,0 +1,25 @@
+{
+  "pair": "the-hound-of-the-baskervilles-1902__yume-nikki-2004",
+  "a": "the-hound-of-the-baskervilles-1902",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are lonely and uneasy, but a rational detective story resolved by a calm explanation shares no specific idea with a plotless dream-wandering game that withholds all meaning.",
+    "evidence_a": "Baskerville moor with fog and distant howls",
+    "evidence_b": "Madotsuki's dream hub of doors",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Shared unease and isolation is generic, and the works treat explanation in opposite ways.",
+    "spoiler": false
+  }
+}

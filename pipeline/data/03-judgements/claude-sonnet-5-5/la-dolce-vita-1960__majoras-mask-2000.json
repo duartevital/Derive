@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__majoras-mask-2000",
+  "a": "la-dolce-vita-1960",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show people distracted by festivity, but La Dolce Vita's numbing pleasure is a moral drift with no looming deadline, while Majora's Mask centres on literal doom and time loops, so the link is only loose.",
+    "evidence_a": "Marcello's nightly rounds of clubs and parties",
+    "evidence_b": "Clock Town preparing a festival under the descending moon",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Festival-as-distraction is a general trope, and the two works treat it with opposite structures, an aimless drift versus a rigid countdown.",
+    "spoiler": false
+  }
+}

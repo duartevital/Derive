@@ -1,0 +1,25 @@
+{
+  "pair": "se7en-1995__seven-samurai-1954",
+  "a": "se7en-1995",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared countdown calendar, the rain and the bleak endings are common to many thrillers and war stories, and the link mostly rests on the number in the titles and on ending reveals.",
+    "evidence_a": "Week-long countdown with a new victim each day",
+    "evidence_b": "Ripening barley harvest calendar before the raiders return",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A deadline structure and rain-soaked bleakness describe countless works, and the two pursue opposite ideas, a killer's sermon against a village's defense.",
+    "spoiler": false
+  }
+}

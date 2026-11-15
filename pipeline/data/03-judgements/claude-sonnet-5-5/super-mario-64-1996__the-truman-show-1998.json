@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-64-1996__the-truman-show-1998",
+  "a": "super-mario-64-1996",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared cheerful surface with a faint strangeness underneath is common to many bright works, and Mario's endless staircase unease is incidental while Truman's surveillance dread is central.",
+    "evidence_a": "The endless staircase with its rising looping music",
+    "evidence_b": "Seahaven's too-perfect picket-fence suburb",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Mario 64's uncanny note is a minor flourish, so equating it with Truman's engineered unease overstates the match.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__fatal-frame-2001",
+  "a": "bloodborne-2015",
+  "b": "fatal-frame-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlaps are fragmentary lore and dark gothic horror, which are common to the genre, and the ideas about perception and sacrifice are handled differently in each.",
+    "evidence_a": "Scattered item descriptions and insight that alters perception",
+    "evidence_b": "Antique camera lens and recovered documents in the mansion",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Insight in Bloodborne and the camera lens in Fatal Frame both tie seeing to danger, but one is a curse of knowledge and the other is a combat tool, so the link is forced.",
+    "spoiler": false
+  }
+}

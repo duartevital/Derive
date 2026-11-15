@@ -1,0 +1,25 @@
+{
+  "pair": "igor-2019__la-dolce-vita-1960",
+  "a": "igor-2019",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Igor's love-triangle ache and its henchman persona have no real counterpart in Marcello's numbing nights in Rome, so the overlap in detachment and wistful endings is generic.",
+    "evidence_a": "The servile henchman persona turning cold",
+    "evidence_b": "Marcello's weary detachment amid Rome's nightlife",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Detachment after disillusion and an unresolved ending are shared by countless works, and the two sources of that detachment differ.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__the-war-of-the-worlds-1898",
+  "a": "mass-effect-2007",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a superior alien force treating humans as lesser, but that is shared invasion genre, and the tone, structure and handling differ (command and agency versus helpless flight and accidental rescue).",
+    "evidence_a": "The Reapers' cyclical harvest of civilizations",
+    "evidence_b": "Martians viewing humans like microbes under a lens",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any alien invasion story pairs this way, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

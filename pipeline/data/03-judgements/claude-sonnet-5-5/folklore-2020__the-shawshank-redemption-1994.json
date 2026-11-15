@@ -1,0 +1,25 @@
+{
+  "pair": "folklore-2020__the-shawshank-redemption-1994",
+  "a": "folklore-2020",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Art as escape from confinement links the lockdown-made invented lives of Folklore to the opera over the loudspeaker in Shawshank, but this is a loose thematic echo and the tone, structure and stakes differ.",
+    "evidence_a": "Invented lives written during lockdown",
+    "evidence_b": "Opera recording over the prison loudspeaker",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Confinement and art as escape is a generic overlap, and the two works treat it in unrelated ways, one as creative invention and the other as a brief moment of beauty.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "debut-1993__good-omens-1990",
+  "a": "debut-1993",
+  "b": "good-omens-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The outsider's view of humans (the animal narrator of Debut, the angel and demon of Good Omens) is a loose overlap, and the tone, form and aims of the two works differ too much for a specific shared idea.",
+    "evidence_a": "Opening voice observing humans like an animal",
+    "evidence_b": "Aziraphale and Crowley, who prefer humanity to their own sides",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works use an outsider's view of humans, and the album's alienation is personal and musical while the book's is comic and cosmic.",
+    "spoiler": false
+  }
+}

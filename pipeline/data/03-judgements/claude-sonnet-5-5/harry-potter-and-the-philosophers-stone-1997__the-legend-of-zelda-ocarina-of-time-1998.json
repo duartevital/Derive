@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a child hero in a fantasy world with a quest and a returning ending, but that is genre shape, and the specific ideas (love as protection, time split ages and a pulled sword) do not match.",
+    "evidence_a": "Harry's mirror showing desire",
+    "evidence_b": "The Master Sword and the seven-year sleep",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "The only overlap is a young chosen hero and a hidden guide, which is common to most fantasy.",
+    "spoiler": false
+  }
+}

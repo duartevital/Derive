@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__freaks-and-geeks-1999",
+  "a": "cats-cradle-1963",
+  "b": "freaks-and-geeks-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair jokes with sadness, but Cat's Cradle's apocalyptic farce and Freaks and Geeks' naturalistic teenage cringe are different moods, so any wry comedy with a sad edge would fit the same line.",
+    "evidence_a": "Deadpan narrator reporting disaster",
+    "evidence_b": "Affectionate cringe of the freaks and geeks",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Humor tinged with melancholy is too generic to link a satirical doomsday novel and a high school dramedy.",
+    "spoiler": false
+  }
+}

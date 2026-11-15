@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__kentucky-route-zero-2013",
+  "a": "annie-hall-1977",
+  "b": "kentucky-route-zero-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend wry humor with melancholy, but Annie Hall's anxious, talkative self-scrutiny and Kentucky Route Zero's deadpan, dreamlike courtesy are different textures, so no specific shared idea holds.",
+    "evidence_a": "Alvy's wry, self-interrupting narration",
+    "evidence_b": "Deadpan courtesy amid debt and decline on the Zero",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Humor against sadness is true of countless works, and the two handle it in opposite ways.",
+    "spoiler": false
+  }
+}

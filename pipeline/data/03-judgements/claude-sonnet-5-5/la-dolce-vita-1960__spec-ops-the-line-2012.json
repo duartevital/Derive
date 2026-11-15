@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__spec-ops-the-line-2012",
+  "a": "la-dolce-vita-1960",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does watching a spectacle ever stay innocent? Marcello, a tabloid reporter, lives off observing Rome's excess. Walker's cover-shooting rescue mission is fun to take part in, until hostile loading-screen text turns on whoever enjoys it.",
+    "evidence_a": "Marcello, the tabloid reporter who observes Rome's night life and press swarms",
+    "evidence_b": "Walker's rescue mission and the hostile loading-screen text",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link stretches a reporter's professional observation and a game's address to its audience into one question, though the two forms of complicity work quite differently.",
+    "spoiler": false
+  }
+}

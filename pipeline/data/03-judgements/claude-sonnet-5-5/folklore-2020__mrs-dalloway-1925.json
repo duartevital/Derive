@@ -1,0 +1,25 @@
+{
+  "pair": "folklore-2020__mrs-dalloway-1925",
+  "a": "folklore-2020",
+  "b": "mrs-dalloway-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both revisit a cherished young love through memory, but that nostalgia is common to many works, and their structures differ: Folklore stages competing self-serving narrators, while Dalloway flows through minds in a single day.",
+    "evidence_a": "The teenage love triangle told by three voices",
+    "evidence_b": "Clarissa's decades-old kiss likened to a diamond",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nostalgia for a lost youthful love and multiple viewpoints are too generic to distinguish this pair from many others.",
+    "spoiler": false
+  }
+}
