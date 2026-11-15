@@ -360,3 +360,105 @@ works:
   - { id: american-idiot-2004, title: American Idiot, medium: album, year: 2004, hoods: [youth, systems], qid: Q151714, why: "Green Day; a suburban punk opera of a lost generation" }
   - { id: is-this-it-2001, title: Is This It, medium: album, year: 2001, hoods: [youth, memory], qid: Q779275, why: "The Strokes; New York nights, boredom and cool" }
   - { id: doolittle-1989, title: Doolittle, medium: album, year: 1989, hoods: [youth, uncanny], qid: Q909006, why: "Pixies; surreal violence and loud-quiet-loud songs" }
+
+  # More works, batch 4 (more-works-4.md D2): 100 works deepening all eight neighbourhoods, each in two
+  - { id: akira-1988, title: Akira, medium: film, year: 1988, hoods: [sf, youth], qid: Q1905968, why: "Otomo; biker teens and a psychic boy who levels Neo-Tokyo" }
+  - { id: alien-1979, title: Alien, medium: film, year: 1979, hoods: [sf, uncanny], qid: Q103569, why: "Scott; a crew, a derelict ship and a perfect organism" }
+  - { id: apocalypse-now-1979, title: Apocalypse Now, medium: film, year: 1979, hoods: [myth, noir], qid: Q182692, why: "Coppola; a journey upriver into war's heart of darkness" }
+  - { id: rashomon-1950, title: Rashomon, medium: film, year: 1950, hoods: [memory, noir], qid: Q135465, why: "Kurosawa; one killing told four contradictory ways" }
+  - { id: persona-1966, title: Persona, medium: film, year: 1966, hoods: [dream, memory], qid: Q695255, why: "Bergman; a nurse and a silent actress merge on an island" }
+  - { id: the-thing-1982, title: The Thing, medium: film, year: 1982, hoods: [uncanny, sf], qid: Q210756, why: "Carpenter; an Antarctic crew cannot tell who is still human" }
+  - { id: the-shawshank-redemption-1994, title: The Shawshank Redemption, medium: film, year: 1994, hoods: [noir, systems], qid: Q172241, why: "Darabont; hope kept alive through decades in prison" }
+  - { id: pulp-fiction-1994, title: Pulp Fiction, medium: film, year: 1994, hoods: [noir, dream], qid: Q104123, why: "Tarantino; crime stories told out of order" }
+  - { id: the-big-lebowski-1998, title: The Big Lebowski, medium: film, year: 1998, hoods: [noir, dream], qid: Q337078, why: "Coens; a stoner bowler drifts through a kidnapping plot" }
+  - { id: groundhog-day-1993, title: Groundhog Day, medium: film, year: 1993, hoods: [dream, memory], qid: Q488655, why: "A cynic relives one day until he becomes a better man" }
+  - { id: fight-club-1999, title: Fight Club, medium: film, year: 1999, hoods: [noir, systems], qid: Q190050, why: "Fincher; an office worker's alter ego starts an underground war" }
+  - { id: the-lighthouse-2019, title: The Lighthouse, medium: film, year: 2019, hoods: [uncanny, myth], qid: Q55402791, why: "Eggers; two keepers descend into madness and sea myth" }
+  - { id: get-out-2017, title: Get Out, medium: film, year: 2017, hoods: [uncanny, systems], qid: Q25136235, why: "Peele; a visit to a girlfriend's family hides a horror" }
+  - { id: her-2013, title: Her, medium: film, year: 2013, hoods: [sf, memory], qid: Q788822, why: "Jonze; a lonely man falls in love with an operating system" }
+  - { id: children-of-men-2006, title: Children of Men, medium: film, year: 2006, hoods: [sf, systems], qid: Q221090, why: "Cuaron; a world without births and the first pregnancy in years" }
+  - { id: howls-moving-castle-2004, title: "Howl's Moving Castle", medium: film, year: 2004, hoods: [myth, dream], qid: Q29011, why: "Miyazaki; a cursed girl and a wizard's walking castle" }
+  - { id: perfect-blue-1997, title: Perfect Blue, medium: film, year: 1997, hoods: [uncanny, dream], qid: Q1205051, why: "Kon; a pop idol loses the line between self and role" }
+  - { id: come-and-see-1985, title: Come and See, medium: film, year: 1985, hoods: [youth, uncanny], qid: Q1130395, why: "Klimov; a boy's eyes as war burns Belarus" }
+  - { id: the-exorcist-1973, title: The Exorcist, medium: film, year: 1973, hoods: [uncanny, myth], qid: Q274167, why: "Friedkin; a girl possessed and priests who doubt" }
+  - { id: the-sopranos-1999, title: The Sopranos, medium: tv, year: 1999, hoods: [noir, systems], qid: Q23628, why: "A mob boss in therapy" }
+  - { id: black-mirror-2011, title: Black Mirror, medium: tv, year: 2011, hoods: [sf, systems], qid: Q558112, why: "Stand-alone stories of technology turning on its users" }
+  - { id: dark-2017, title: Dark, medium: tv, year: 2017, hoods: [sf, memory], qid: Q28443710, why: "Four families and a time loop in a German town" }
+  - { id: atlanta-2016, title: Atlanta, medium: tv, year: 2016, hoods: [dream, systems], qid: Q23016639, why: "Glover; a rapper's manager in a surreal Atlanta" }
+  - { id: mad-men-2007, title: Mad Men, medium: tv, year: 2007, hoods: [memory, systems], qid: Q223977, why: "An ad man with a stolen identity sells 1960s America" }
+  - { id: fleabag-2016, title: Fleabag, medium: tv, year: 2016, hoods: [memory, youth], qid: Q16868648, why: "A woman hides grief behind jokes told to camera" }
+  - { id: beloved-1987, title: Beloved, medium: book, year: 1987, hoods: [memory, uncanny], qid: Q971767, why: "Morrison; a former slave haunted by the daughter she killed" }
+  - { id: the-handmaids-tale-1985, title: "The Handmaid's Tale", medium: book, year: 1985, hoods: [systems, sf], qid: Q1541914, why: "Atwood; a theocracy that turns women into vessels" }
+  - { id: fahrenheit-451-1953, title: Fahrenheit 451, medium: book, year: 1953, hoods: [sf, systems], qid: Q202009, why: "Bradbury; a fireman who burns books starts to read them" }
+  - { id: blood-meridian-1985, title: Blood Meridian, medium: book, year: 1985, hoods: [noir, myth], qid: Q581426, why: "McCarthy; scalp hunters and a judge who embodies war" }
+  - { id: the-unbearable-lightness-of-being-1984, title: The Unbearable Lightness of Being, medium: book, year: 1984, hoods: [memory, systems], qid: Q917055, why: "Kundera; love and weight under the Prague Spring and after" }
+  - { id: pale-fire-1962, title: Pale Fire, medium: book, year: 1962, hoods: [memory, dream], qid: Q1229792, why: "Nabokov; a poem and a mad commentary that hijacks it" }
+  - { id: the-castle-1926, title: The Castle, medium: book, year: 1926, hoods: [systems, dream], qid: Q682733, why: "Kafka; a land surveyor who never reaches the authorities" }
+  - { id: moby-dick-1851, title: Moby-Dick, medium: book, year: 1851, hoods: [myth, systems], qid: Q174596, why: "Melville; a captain's hunt for the white whale" }
+  - { id: wuthering-heights-1847, title: Wuthering Heights, medium: book, year: 1847, hoods: [memory, uncanny], qid: Q202975, why: "Bronte; a love that haunts two generations on the moors" }
+  - { id: the-dispossessed-1974, title: The Dispossessed, medium: book, year: 1974, hoods: [sf, systems], qid: Q467720, why: "Le Guin; a physicist between an anarchist moon and a rich planet" }
+  - { id: hyperion-1989, title: Hyperion, medium: book, year: 1989, hoods: [sf, myth], qid: Q1798059, why: "Simmons; pilgrims tell their tales on the way to the Shrike" }
+  - { id: a-wrinkle-in-time-1962, title: A Wrinkle in Time, medium: book, year: 1962, hoods: [youth, sf], qid: Q2268391, why: "L'Engle; a girl crosses space to rescue her father" }
+  - { id: the-sound-and-the-fury-1929, title: The Sound and the Fury, medium: book, year: 1929, hoods: [memory, youth], qid: Q135515, why: "Faulkner; a family's fall told through broken minds" }
+  - { id: heart-of-darkness-1899, title: Heart of Darkness, medium: book, year: 1899, hoods: [myth, noir], qid: Q129778, why: "Conrad; a voyage up the Congo to a man gone mad with power" }
+  - { id: the-picture-of-dorian-gray-1890, title: The Picture of Dorian Gray, medium: book, year: 1890, hoods: [uncanny, noir], qid: Q82464, why: "Wilde; a portrait ages with its owner's sins" }
+  - { id: invisible-man-1952, title: Invisible Man, medium: book, year: 1952, hoods: [systems, youth], qid: Q1784288, why: "Ellison; a Black man unseen by every system he joins" }
+  - { id: something-wicked-this-way-comes-1962, title: Something Wicked This Way Comes, medium: book, year: 1962, hoods: [youth, uncanny], qid: Q1167442, why: "Bradbury; two boys and a carnival that grants wishes" }
+  - { id: the-bloody-chamber-1979, title: The Bloody Chamber, medium: book, year: 1979, hoods: [myth, uncanny], qid: Q882388, why: "Carter; fairy tales retold with teeth" }
+  - { id: station-eleven-2014, title: Station Eleven, medium: book, year: 2014, hoods: [memory, sf], qid: Q20645702, why: "Mandel; a travelling theatre after a pandemic" }
+  - { id: klara-and-the-sun-2021, title: Klara and the Sun, medium: book, year: 2021, hoods: [sf, youth], qid: Q105704813, why: "Ishiguro; a robot companion watches a sick girl" }
+  - { id: the-crying-of-lot-49-1966, title: The Crying of Lot 49, medium: book, year: 1966, hoods: [systems, noir], qid: Q2344707, why: "Pynchon; a woman uncovers a secret postal conspiracy" }
+  - { id: the-wonderful-wizard-of-oz-1900, title: The Wonderful Wizard of Oz, medium: book, year: 1900, hoods: [myth, youth], qid: Q130295, why: "Baum; a Kansas girl, a yellow road and a humbug wizard" }
+  - { id: infinite-jest-1996, title: Infinite Jest, medium: book, year: 1996, hoods: [systems, memory], qid: Q1077445, why: "Wallace; addiction, tennis and a film too entertaining to stop" }
+  - { id: les-miserables-1862, title: Les Miserables, medium: book, year: 1862, hoods: [systems, memory], qid: Q180736, why: "Hugo; a convict's redemption and the law that hunts him" }
+  - { id: the-count-of-monte-cristo-1844, title: The Count of Monte Cristo, medium: book, year: 1844, hoods: [noir, memory], qid: Q191838, why: "Dumas; a wronged man's long, patient revenge" }
+  - { id: half-life-2-2004, title: Half-Life 2, medium: game, year: 2004, hoods: [sf, systems], qid: Q193581, why: "A silent physicist against an alien occupation" }
+  - { id: bioshock-2007, title: BioShock, medium: game, year: 2007, hoods: [systems, uncanny], qid: Q57270, why: "An undersea utopia ruined by its own philosophy" }
+  - { id: metal-gear-solid-1998, title: Metal Gear Solid, medium: game, year: 1998, hoods: [sf, systems], qid: Q6582527, why: "A soldier, genetic destiny and nuclear deterrence" }
+  - { id: resident-evil-1996, title: Resident Evil, medium: game, year: 1996, hoods: [uncanny, systems], qid: Q1248594, why: "A mansion of zombies and a corporation's experiments" }
+  - { id: fallout-3-2008, title: Fallout 3, medium: game, year: 2008, hoods: [sf, memory], qid: Q221164, why: "A vault dweller walks out into a ruined, retro Washington" }
+  - { id: the-witcher-3-wild-hunt-2015, title: "The Witcher 3: Wild Hunt", medium: game, year: 2015, hoods: [myth, noir], qid: Q4267401, why: "A monster hunter searches war-torn lands for his adopted daughter" }
+  - { id: mass-effect-2007, title: Mass Effect, medium: game, year: 2007, hoods: [sf, myth], qid: Q275960, why: "A commander uncovers a cycle of galactic extinction" }
+  - { id: planescape-torment-1999, title: "Planescape: Torment", medium: game, year: 1999, hoods: [myth, memory], qid: Q847638, why: "An immortal man asks what can change the nature of a man" }
+  - { id: braid-2008, title: Braid, medium: game, year: 2008, hoods: [memory, dream], qid: Q897376, why: "A time-rewinding puzzle about a lost princess" }
+  - { id: limbo-2010, title: Limbo, medium: game, year: 2010, hoods: [uncanny, youth], qid: Q1339030, why: "A boy crosses a grey world of traps to find his sister" }
+  - { id: the-elder-scrolls-v-skyrim-2011, title: "The Elder Scrolls V: Skyrim", medium: game, year: 2011, hoods: [myth, systems], qid: Q323862, why: "A dragon-born hero in a land at civil war" }
+  - { id: metroid-prime-2002, title: Metroid Prime, medium: game, year: 2002, hoods: [sf, uncanny], qid: Q1765733, why: "A bounty hunter alone on a planet's ruins" }
+  - { id: fez-2012, title: Fez, medium: game, year: 2012, hoods: [dream, systems], qid: Q2581523, why: "A 2D creature discovers a third dimension and hidden codes" }
+  - { id: spec-ops-the-line-2012, title: "Spec Ops: The Line", medium: game, year: 2012, hoods: [noir, systems], qid: Q962443, why: "A shooter that indicts its player for the war crimes" }
+  - { id: the-last-guardian-2016, title: The Last Guardian, medium: game, year: 2016, hoods: [myth, youth], qid: Q2701341, why: "A boy and a giant beast escape a ruined valley" }
+  - { id: ori-and-the-blind-forest-2015, title: Ori and the Blind Forest, medium: game, year: 2015, hoods: [myth, memory], qid: Q17513672, why: "A forest spirit restores a dying wood, and a loss" }
+  - { id: stardew-valley-2016, title: Stardew Valley, medium: game, year: 2016, hoods: [memory, systems], qid: Q23013817, why: "Leaving a corporate job for a grandfather's farm" }
+  - { id: baba-is-you-2019, title: Baba Is You, medium: game, year: 2019, hoods: [systems, dream], qid: Q62061666, why: "Pushing the words of the rules to rewrite them" }
+  - { id: death-stranding-2019, title: Death Stranding, medium: game, year: 2019, hoods: [sf, myth], qid: Q24666782, why: "A courier reconnects a broken America" }
+  - { id: silent-hill-1999, title: Silent Hill, medium: game, year: 1999, hoods: [uncanny, memory], qid: Q753164, why: "A father searches a fog-bound town for his daughter" }
+  - { id: until-dawn-2015, title: Until Dawn, medium: game, year: 2015, hoods: [uncanny, youth], qid: Q7897632, why: "Eight teenagers on a mountain where choices kill" }
+  - { id: final-fantasy-x-2001, title: Final Fantasy X, medium: game, year: 2001, hoods: [myth, memory], qid: Q223381, why: "A pilgrimage to defeat a monster fed by faith" }
+  - { id: the-walking-dead-2012, title: The Walking Dead, medium: game, year: 2012, hoods: [youth, noir], qid: Q939588, why: "A convicted man protects a girl among zombies" }
+  - { id: katamari-damacy-2004, title: Katamari Damacy, medium: game, year: 2004, hoods: [dream, systems], qid: Q1206519, why: "Rolling up the world to rebuild the stars" }
+  - { id: dishonored-2012, title: Dishonored, medium: game, year: 2012, hoods: [noir, systems], qid: Q323264, why: "A framed bodyguard in a plague-ridden city" }
+  - { id: the-dark-side-of-the-moon-1973, title: The Dark Side of the Moon, medium: album, year: 1973, hoods: [systems, memory], qid: Q150901, why: "Pink Floyd; time, money and madness in one continuous piece" }
+  - { id: rumours-1977, title: Rumours, medium: album, year: 1977, hoods: [memory, youth], qid: Q695405, why: "Fleetwood Mac; a band's breakups sung to each other" }
+  - { id: abbey-road-1969, title: Abbey Road, medium: album, year: 1969, hoods: [memory, dream], qid: Q173643, why: "The Beatles; a farewell and a long medley" }
+  - { id: sgt-peppers-lonely-hearts-club-band-1967, title: "Sgt. Pepper's Lonely Hearts Club Band", medium: album, year: 1967, hoods: [dream, memory], qid: Q169226, why: "The Beatles; a fictional band and a psychedelic music hall" }
+  - { id: kind-of-blue-1959, title: Kind of Blue, medium: album, year: 1959, hoods: [dream, noir], qid: Q283221, why: "Miles Davis; modal jazz as cool, open space" }
+  - { id: purple-rain-1984, title: Purple Rain, medium: album, year: 1984, hoods: [youth, myth], qid: Q253004, why: "Prince; desire, salvation and spectacle" }
+  - { id: london-calling-1979, title: London Calling, medium: album, year: 1979, hoods: [systems, youth], qid: Q19003, why: "The Clash; punk widened into a whole city" }
+  - { id: in-rainbows-2007, title: In Rainbows, medium: album, year: 2007, hoods: [memory, dream], qid: Q223295, why: "Radiohead; warm songs of love and dread" }
+  - { id: selected-ambient-works-85-92-1992, title: Selected Ambient Works 85-92, medium: album, year: 1992, hoods: [dream, sf], qid: Q970352, why: "Aphex Twin; teenage bedroom techno" }
+  - { id: endtroducing-1996, title: "Endtroducing.....", medium: album, year: 1996, hoods: [memory, dream], qid: Q614739, why: "DJ Shadow; an album built entirely from samples" }
+  - { id: madvillainy-2004, title: Madvillainy, medium: album, year: 2004, hoods: [noir, dream], qid: Q2333298, why: "Madvillain; a masked villain over dusty loops" }
+  - { id: songs-in-the-key-of-life-1976, title: Songs in the Key of Life, medium: album, year: 1976, hoods: [youth, memory], qid: Q845040, why: "Stevie Wonder; childhood, love and faith in a double album" }
+  - { id: thriller-1982, title: Thriller, medium: album, year: 1982, hoods: [uncanny, youth], qid: Q44320, why: "Michael Jackson; pop with monsters, paranoia and dance" }
+  - { id: horses-1975, title: Horses, medium: album, year: 1975, hoods: [myth, youth], qid: Q774927, why: "Patti Smith; poetry and punk as a rite" }
+  - { id: astral-weeks-1968, title: Astral Weeks, medium: album, year: 1968, hoods: [memory, myth], qid: Q750452, why: "Van Morrison; streams of memory over jazz-folk" }
+  - { id: lift-your-skinny-fists-like-antennas-to-heaven-2000, title: Lift Your Skinny Fists Like Antennas to Heaven, medium: album, year: 2000, hoods: [systems, myth], qid: Q920503, why: "Godspeed You! Black Emperor; post-rock apocalypse" }
+  - { id: random-access-memories-2013, title: Random Access Memories, medium: album, year: 2013, hoods: [memory, sf], qid: Q8119033, why: "Daft Punk; robots return to live 1970s studio sound" }
+  - { id: currents-2015, title: Currents, medium: album, year: 2015, hoods: [memory, youth], qid: Q19824616, why: "Tame Impala; change, breakup and becoming someone else" }
+  - { id: melodrama-2017, title: Melodrama, medium: album, year: 2017, hoods: [youth, memory], qid: Q28864303, why: "Lorde; one house party after a breakup" }
+  - { id: my-beautiful-dark-twisted-fantasy-2010, title: My Beautiful Dark Twisted Fantasy, medium: album, year: 2010, hoods: [myth, noir], qid: Q547624, why: "Kanye West; fame and excess as maximalist myth" }
+  - { id: the-chronic-1992, title: The Chronic, medium: album, year: 1992, hoods: [noir, systems], qid: Q749154, why: "Dr. Dre; G-funk and gang life in South Central" }
+  - { id: graceland-1986, title: Graceland, medium: album, year: 1986, hoods: [myth, memory], qid: Q1027822, why: "Paul Simon; a midlife pilgrimage with South African musicians" }
+  - { id: bitches-brew-1970, title: Bitches Brew, medium: album, year: 1970, hoods: [dream, myth], qid: Q804096, why: "Miles Davis; electric jazz as a swirling ritual" }
+  - { id: violator-1990, title: Violator, medium: album, year: 1990, hoods: [noir, dream], qid: Q683079, why: "Depeche Mode; dark synth-pop of desire and faith" }
+  - { id: discovery-2001, title: Discovery, medium: album, year: 2001, hoods: [sf, youth], qid: Q1901313, why: "Daft Punk; robots remember childhood cartoons" }
