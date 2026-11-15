@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-perks-of-being-a-wallflower-1999",
+  "a": "boyhood-2014",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a quiet, observant boy who finds himself through art and a mentor, but that is standard coming-of-age ground, and Boyhood's plotless years differ from the withheld secret that drives Perks.",
+    "evidence_a": "Mason, who finds a vocation through a camera",
+    "evidence_b": "Charlie, who reads the books his teacher lends him",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any coming-of-age story about a shy teenager and a supportive teacher would fit this line equally well.",
+    "spoiler": false
+  }
+}

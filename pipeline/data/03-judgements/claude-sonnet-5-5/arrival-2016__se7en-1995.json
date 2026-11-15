@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__se7en-1995",
+  "a": "arrival-2016",
+  "b": "se7en-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry quiet melancholy and end on qualified hope, but that is a broad shared tone, and the sources of it (foreseen grief for a daughter, a rotting city and a killer's design) are unrelated.",
+    "evidence_a": "Louise's hushed grief for her daughter",
+    "evidence_b": "Somerset's weary resignation in the rain-soaked city",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Melancholy and a bittersweet ending describe many serious dramas, and the link would lean on both endings.",
+    "spoiler": false
+  }
+}

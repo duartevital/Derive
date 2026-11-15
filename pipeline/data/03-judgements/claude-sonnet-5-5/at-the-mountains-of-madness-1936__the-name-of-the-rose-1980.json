@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__the-name-of-the-rose-1980",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Should dangerous knowledge be hidden or shared? Dyer's account of Antarctica's black city is told to stop a new expedition, while the abbey's forbidden library keeps its book on comedy sealed from nearly everyone.",
+    "evidence_a": "Dyer's retrospective warning about the buried city in Antarctica",
+    "evidence_b": "the forbidden labyrinthine library and its lost book on comedy",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Forbidden knowledge is a common motif, and the two works answer the question in opposite ways, so the link may be loose.",
+    "spoiler": false
+  }
+}

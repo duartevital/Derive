@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__hollow-knight-2017",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "hollow-knight-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both descend into a dead buried civilization and decode its fall from ruins, but that holds for many lost-world stories, and the maker-undone-by-creation link relies on late reveals.",
+    "evidence_a": "Carved murals recording the Old Ones' history",
+    "evidence_b": "Hallownest's history pieced from scattered text and ruins",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any ruin-exploring story with environmental lore, such as Dark Souls or Journey to the Center of the Earth, fits the same sentence.",
+    "spoiler": false
+  }
+}

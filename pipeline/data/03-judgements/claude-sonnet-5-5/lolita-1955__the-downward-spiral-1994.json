@@ -1,0 +1,25 @@
+{
+  "pair": "lolita-1955__the-downward-spiral-1994",
+  "a": "lolita-1955",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Humbert Humbert renames Dolores as Lolita and overwrites her with his fantasy. The Downward Spiral's protagonist likewise lives in a sealed mind where society and sex are only his distorted projections. Other people surface only in glimpses.",
+    "evidence_a": "Humbert renaming Dolores as \"Lolita\" and replacing her history with his own",
+    "evidence_b": "The protagonist's closed inner world where society and sex are distorted projections",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The album's solipsism is the protagonist's own collapse, while Lolita's is the erasure of a specific victim, so the shared idea is looser than it sounds.",
+    "spoiler": false
+  }
+}

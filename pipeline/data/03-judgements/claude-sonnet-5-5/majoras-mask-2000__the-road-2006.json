@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-road-2006",
+  "a": "majoras-mask-2000",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and fragile relief, but that is generic to doom stories, and the concrete elements differ: a looping festival town under a moon versus a linear walk through ash with a father and son.",
+    "evidence_a": "The grimacing moon over Clock Town",
+    "evidence_b": "The father and son on the ash-covered road",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and small tenderness against extinction fits countless apocalyptic works, so the line tells the reader nothing specific.",
+    "spoiler": false
+  }
+}

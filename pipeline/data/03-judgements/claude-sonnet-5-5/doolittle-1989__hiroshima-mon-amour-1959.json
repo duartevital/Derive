@@ -1,0 +1,25 @@
+{
+  "pair": "doolittle-1989__hiroshima-mon-amour-1959",
+  "a": "doolittle-1989",
+  "b": "hiroshima-mon-amour-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.759,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Doolittle's gleeful, ironic shouting about catastrophe has no real match in Hiroshima mon amour's elegiac, whispered grief, so only a loose shared detachment remains.",
+    "evidence_a": "Quiet-to-loud arcs with a deadpan croon",
+    "evidence_b": "Incantatory voice over unrelated images",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The detachment in each is different in kind, ironic play in one and mournful trance in the other, so the link is forced.",
+    "spoiler": false
+  }
+}

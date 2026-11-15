@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__psychonauts-2005",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "psychonauts-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Senua's pursuing darkness and the final antagonist of Psychonauts are both rooted in a father's cruelty. Each story treats its enemy as an old wound inside a mind, so facing it means understanding it.",
+    "evidence_a": "Senua's pursuing dark entity, the darkness that follows behind",
+    "evidence_b": "Psychonauts' final antagonist, shaped by childhood terror of his father",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link rests on late reveals in both works, and the tones differ sharply: one is a grim study of her own trauma, the other a comic tour of other people's minds.",
+    "spoiler": true
+  }
+}

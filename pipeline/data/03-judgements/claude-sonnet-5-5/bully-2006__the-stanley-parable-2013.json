@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__the-stanley-parable-2013",
+  "a": "bully-2006",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have playful defiance of authority, but Jimmy's pranks on a school and Stanley's contradicting of a narrator are different kinds of mischief, and the link would hold for many rebellious comedies.",
+    "evidence_a": "Jimmy's stink bombs and slingshot pranks",
+    "evidence_b": "Contradicting the narrator's voice",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Defying a scripted narrator is about authorship and free will, while defying school staff is about social hierarchy, so the shared mischief is only surface mood.",
+    "spoiler": false
+  }
+}

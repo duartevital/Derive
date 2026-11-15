@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__the-silmarillion-1977",
+  "a": "prey-2017",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose \"power corrupts\" idea, which fits countless works, and the two handle it in unrelated ways (a stalking hunter and station defenses versus a fallen being and cursed jewels).",
+    "evidence_a": "Alien abilities that make the station's defenses hostile",
+    "evidence_b": "The adversary who falls by wanting the world for himself",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea is generic corruption by power and fails the swap test.",
+    "spoiler": false
+  }
+}

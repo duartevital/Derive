@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__lolita-1955",
+  "a": "gone-girl-2012",
+  "b": "lolita-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does the more compelling story deserve to be believed? Humbert addresses a jury with dazzling prose to win sympathy. Amy's smooth, flattering diary competes with Nick's flat, evasive account for the same trust.",
+    "evidence_a": "Amy's smooth diary set against Nick's flat, evasive account",
+    "evidence_b": "Humbert's confession addressed to a jury",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Unreliable first person narrators who charm the audience are common, and the pairing leans on a generic persuasive narrator idea.",
+    "spoiler": false
+  }
+}

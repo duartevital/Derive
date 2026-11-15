@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__the-outsiders-1967",
+  "a": "cowboy-bebop-1998",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas of a makeshift family of misfits and a tough surface hiding hurt are common to many outsider stories, and nothing specific ties Spike's crew to Ponyboy's gang.",
+    "evidence_a": "The Bebop crew of drifters",
+    "evidence_b": "Ponyboy and the greasers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Chosen family and cool exteriors covering loneliness fit countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

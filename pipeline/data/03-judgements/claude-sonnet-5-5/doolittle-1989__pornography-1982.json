@@ -1,0 +1,25 @@
+{
+  "pair": "doolittle-1989__pornography-1982",
+  "a": "doolittle-1989",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Doolittle's gleeful, ironic, quiet-to-loud menace is the opposite of Pornography's unrelieved, sincere, wall-of-sound self-hatred, so only the shared darkness and a lone pop moment remain, which is too generic.",
+    "evidence_a": "Doolittle's quiet-to-loud eruptions and gleeful perversity",
+    "evidence_b": "Pornography's dense, echo-laden claustrophobic wall of sound",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both are dark, abrasive albums with a single pop-leaning moment, but that is only shared genre-level bleakness.",
+    "spoiler": false
+  }
+}

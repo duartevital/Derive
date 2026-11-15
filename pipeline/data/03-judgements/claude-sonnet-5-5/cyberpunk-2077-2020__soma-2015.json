@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__soma-2015",
+  "a": "cyberpunk-2077-2020",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a mind that runs somewhere new still the same person? V carries Johnny Silverhand's engram in a biochip and fights for ownership of one head. Simon wakes in a new body from a brain scan and doubts he is himself.",
+    "evidence_a": "Johnny Silverhand's engram on a biochip in V's skull",
+    "evidence_b": "Simon waking in a new body from a brain scan",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious since mind copying is a stock sci-fi idea, and the games frame it differently: one is a mind overwriting a host, the other a duplicate leaving an original behind.",
+    "spoiler": false
+  }
+}

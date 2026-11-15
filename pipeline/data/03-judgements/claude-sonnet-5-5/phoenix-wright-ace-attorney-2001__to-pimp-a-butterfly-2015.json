@@ -1,0 +1,25 @@
+{
+  "pair": "phoenix-wright-ace-attorney-2001__to-pimp-a-butterfly-2015",
+  "a": "phoenix-wright-ace-attorney-2001",
+  "b": "to-pimp-a-butterfly-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a dead mentor guiding the living, but Ace Attorney uses spirit channeling as a plot device and the album's archival talk with a dead elder is a closing reflection on power, so the handling differs and the link is thin.",
+    "evidence_a": "Mia, the murdered mentor channeled through a spirit medium",
+    "evidence_b": "The closing conversation with a dead elder artist",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dead mentors speaking to the living is a common motif, and the two uses share nothing in tone or purpose.",
+    "spoiler": false
+  }
+}

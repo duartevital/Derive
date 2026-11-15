@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__the-wolf-among-us-2013",
+  "a": "batman-arkham-asylum-2009",
+  "b": "the-wolf-among-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a hero who works through fear stay different from the monsters he hunts? Batman stalks terrified guards from gargoyles in Arkham Asylum. Bigby, the reformed Big Bad Wolf, knows each beating confirms his reputation.",
+    "evidence_a": "Batman stalking frightened guards from gargoyle perches",
+    "evidence_b": "Bigby, the reformed Big Bad Wolf, whose violence confirms his reputation",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many dark vigilante or reformed-brute stories pose the same question about a hero's own violence, so the link is looser than a shared structure.",
+    "spoiler": false
+  }
+}

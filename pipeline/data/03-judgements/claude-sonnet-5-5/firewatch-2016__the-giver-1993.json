@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-giver-1993",
+  "a": "firewatch-2016",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping unease and withhold a late reveal, but Firewatch's unease resolves into a mundane anticlimax while The Giver's hides a horror, so the shared idea is only generic.",
+    "evidence_a": "Ransacked watchtower and cut radio lines",
+    "evidence_b": "The word 'released' in a calm community",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many mystery and dystopian stories pair polite surfaces with creeping dread, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

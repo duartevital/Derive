@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__crime-and-punishment-1866",
+  "a": "batman-arkham-asylum-2009",
+  "b": "crime-and-punishment-1866",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Fear-toxin hallucinations in Arkham and Raskolnikov's fevered nightmares are both disorienting, but the shared idea is only generic psychological torment, since Batman's ordeal is imposed from outside and Raskolnikov's grows from his own theory.",
+    "evidence_a": "Scarecrow's fear toxin hallucinations",
+    "evidence_b": "Raskolnikov's fever and nightmares",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Nightmares and claustrophobia appear in countless works, and the moral stakes differ: Batman resists becoming a monster while Raskolnikov has already crossed the line.",
+    "spoiler": false
+  }
+}

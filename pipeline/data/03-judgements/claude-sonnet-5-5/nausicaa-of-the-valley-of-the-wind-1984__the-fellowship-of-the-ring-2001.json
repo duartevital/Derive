@@ -1,0 +1,25 @@
+{
+  "pair": "nausicaa-of-the-valley-of-the-wind-1984__the-fellowship-of-the-ring-2001",
+  "a": "nausicaa-of-the-valley-of-the-wind-1984",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a peaceful home broken by invasion and a small figure bearing a great task, which fit most epic fantasy, and the central ideas differ (understanding nature versus refusing corrupting power).",
+    "evidence_a": "Nausicaä studying the toxic jungle",
+    "evidence_b": "The ring that corrupts its holders",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Both turn on refusing to use a destructive power, but that is too loose to hold for the concrete elements.",
+    "spoiler": false
+  }
+}

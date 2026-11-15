@@ -1,0 +1,25 @@
+{
+  "pair": "jonathan-strange-and-mr-norrell-2004__yes-minister-1980",
+  "a": "jonathan-strange-and-mr-norrell-2004",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared dry British wit over quiet unease is a genre trait, and the concrete elements (Norrell's hoarded books, the civil service's stalling) serve different ideas.",
+    "evidence_a": "Norrell buying up every book of magic",
+    "evidence_b": "Sir Humphrey's circular, jargon-laden speeches",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any British comedy of manners with a prim, arch register would fit the same description.",
+    "spoiler": false
+  }
+}

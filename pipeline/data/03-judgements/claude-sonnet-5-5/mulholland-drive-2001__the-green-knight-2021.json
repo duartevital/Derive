@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-green-knight-2021",
+  "a": "mulholland-drive-2001",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both contain a dreamlike imagined sequence, but Mulholland Drive's fantasy soothes guilt while The Green Knight's vision shows the cost of fleeing, so the shared structure is too loose and mostly rests on late reveals.",
+    "evidence_a": "Betty's fantasy of an amnesiac lover",
+    "evidence_b": "Gawain's vision of a hollow reign",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dreamlike unease and a vision-within-a-story fit many art-house films, and the two visions serve opposite purposes.",
+    "spoiler": false
+  }
+}

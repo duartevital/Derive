@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__the-name-of-the-rose-1980",
+  "a": "p-t-2014",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are claustrophobic and cryptic, but P.T.'s looping L-shaped corridor and the abbey's maze-like library produce different kinds of dread (domestic repetition versus scholarly deduction), so the link is only generic enclosed dread.",
+    "evidence_a": "Looping L-shaped corridor",
+    "evidence_b": "labyrinthine library",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unexplained mysteries and enclosed spaces describe many horror and mystery works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

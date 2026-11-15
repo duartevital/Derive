@@ -1,0 +1,25 @@
+{
+  "pair": "the-dreaming-1982__the-graduate-1967",
+  "a": "the-dreaming-1982",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.757,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose sense of escape and entrapment, which fits many works, and the two differ in tone, form and subject (a crowded studio album of obsessive character studies versus a deadpan suburban drift story).",
+    "evidence_a": "Escape artist breaking free of restraints",
+    "evidence_b": "Benjamin floating in the family swimming pool",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Escape from confinement is generic, and the album's artistic-control anxiety has no real counterpart in the film's aimless drift.",
+    "spoiler": false
+  }
+}

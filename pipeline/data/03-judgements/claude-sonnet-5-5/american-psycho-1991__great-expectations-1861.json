@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__great-expectations-1861",
+  "a": "american-psycho-1991",
+  "b": "great-expectations-1861",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Polish masking moral emptiness is the only overlap, and it fits many satires of status, since Pip's snobbery is a lapse of gratitude while Bateman's grooming covers a total void.",
+    "evidence_a": "Bateman's grooming regimen and brand names",
+    "evidence_b": "Pip's gentility as costume",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The link is generic social satire, and the two protagonists' moral situations and tones differ too much to share one idea.",
+    "spoiler": false
+  }
+}

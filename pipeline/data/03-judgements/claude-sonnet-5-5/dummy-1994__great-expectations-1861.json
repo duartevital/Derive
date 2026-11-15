@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__great-expectations-1861",
+  "a": "dummy-1994",
+  "b": "great-expectations-1861",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and dread, but Dummy's scuffed, silent, spy-noir coldness and Pip's retrospective shame and Gothic comedy are different experiences, so the link is only generic gloom.",
+    "evidence_a": "Scuffed vinyl and the wounded sparrow voice",
+    "evidence_b": "Satis House with its stopped clocks",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Decay and dread appear in countless works, and the two use them for different ends.",
+    "spoiler": false
+  }
+}

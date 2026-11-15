@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__silent-hill-2-2001",
+  "a": "heavy-rain-2010",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a grieving father or widower and a late reveal, but Ethan's blackouts and James's repressed crime work differently, and the shared idea reduces to guilt plus a twist, which fits many dark dramas.",
+    "evidence_a": "Ethan, whose blackouts follow his son's death",
+    "evidence_b": "James, following a letter from his dead wife",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is generic grief, guilt and a hidden-truth twist, and the weather and fog settings are different, not shared.",
+    "spoiler": false
+  }
+}

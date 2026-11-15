@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__nevermind-1991",
+  "a": "american-idiot-2004",
+  "b": "nevermind-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Catchy melodies over bleak content fit most punk and alt-rock albums, and the works differ sharply in structure (a loose rock-opera story against self-contained songs with withheld meaning).",
+    "evidence_a": "Buoyant bitterness of bright melodies over national despair",
+    "evidence_b": "Sweet-and-sour menace of childlike melodies with disturbing content",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Sweet hooks over dark content is a genre convention of punk and grunge, so it does not tie these two albums together specifically.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__roadside-picnic-1972",
+  "a": "cowboy-bebop-1998",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature broke freelancers working a legal gray market in a damaged world, but that is shared setting and fatalism, not a specific shared idea, since Bebop's staged-death karma and Roadside Picnic's inherited trespass cost differ.",
+    "evidence_a": "Spike and the Bebop crew's bounty hunting",
+    "evidence_b": "Redrick Schuhart, a stalker selling zone artifacts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve outlaws of a licensed or illicit trade living in the wake of a world-altering catastrophe, but that is only setting overlap.",
+    "spoiler": false
+  }
+}

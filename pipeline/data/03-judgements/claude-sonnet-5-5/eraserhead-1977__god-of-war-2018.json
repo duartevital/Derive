@@ -1,0 +1,25 @@
+{
+  "pair": "eraserhead-1977__god-of-war-2018",
+  "a": "eraserhead-1977",
+  "b": "god-of-war-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a father and child, but Eraserhead treats parenthood as unchosen bodily horror while God of War treats it as guarded, inherited responsibility, so the link is only shared subject matter.",
+    "evidence_a": "Henry's skinless wailing infant",
+    "evidence_b": "Kratos hiding his past from his son Atreus",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fatherhood anxiety is a broad subject, and the two handle it with opposite tones, moods and aesthetics.",
+    "spoiler": false
+  }
+}

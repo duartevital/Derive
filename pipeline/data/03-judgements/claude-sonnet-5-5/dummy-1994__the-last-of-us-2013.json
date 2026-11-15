@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__the-last-of-us-2013",
+  "a": "dummy-1994",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are sparse and melancholy with guarded tenderness, but this is a general mood overlap with no concrete shared structure or image, so many other bleak, quiet works would fit.",
+    "evidence_a": "Wide silence and the wounded sparrow voice",
+    "evidence_b": "Hushed scavenging stretches and the delicate stringed score",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Quiet dread and guarded warmth describe countless melancholy works, and nothing ties Dummy's trip-hop collage to the game's survival story.",
+    "spoiler": false
+  }
+}

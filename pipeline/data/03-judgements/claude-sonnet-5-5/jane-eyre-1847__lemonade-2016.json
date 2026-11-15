@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__lemonade-2016",
+  "a": "jane-eyre-1847",
+  "b": "lemonade-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow a woman through staged ordeal from a partner's concealed betrayal to reconciliation, but that arc fits many confessional stories and the profiles give no shared concrete handle beyond it.",
+    "evidence_a": "Jane's five-stage account and the interrupted wedding",
+    "evidence_b": "Lemonade's eleven named movements of grief",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The staged structures differ in kind, one a life in households and the other a ritual grief cycle, and the betrayal link leans on a late reveal in Jane Eyre.",
+    "spoiler": false
+  }
+}

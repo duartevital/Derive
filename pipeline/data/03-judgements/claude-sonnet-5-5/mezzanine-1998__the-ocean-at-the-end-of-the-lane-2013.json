@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "mezzanine-1998",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and melancholy, but Mezzanine's sealed, bass-heavy sonic dread and the book's childhood fear of a hidden menace in a warm home share only a general mood.",
+    "evidence_a": "Mezzanine's claustrophobic bass-heavy textures",
+    "evidence_b": "The boy's creeping domestic dread in the farm lane story",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and melancholy are too generic, and the two works differ in source, texture and warmth.",
+    "spoiler": false
+  }
+}

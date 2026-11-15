@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__detroit-become-human-2018",
+  "a": "cyberpunk-2077-2020",
+  "b": "detroit-become-human-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is artificial minds and personhood plus a branching, countdown-driven structure, which fits many near-future sci-fi games, and the concrete cores differ (Johnny Silverhand's engram overwriting V versus androids breaking programming).",
+    "evidence_a": "Johnny Silverhand's engram in V's head",
+    "evidence_b": "Connor, Kara and Markus waking into deviancy",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is an obvious same-medium, same-genre pairing resting on generic AI-and-identity themes.",
+    "spoiler": false
+  }
+}

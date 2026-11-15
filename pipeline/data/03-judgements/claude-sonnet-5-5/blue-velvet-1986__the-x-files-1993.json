@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__the-x-files-1993",
+  "a": "blue-velvet-1986",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hidden menace under ordinary towns is shared, but Blue Velvet locates the rot in the curious watcher's own desire while The X-Files locates it in government conspiracy, so the link is only a broad genre overlap.",
+    "evidence_a": "Insects beneath the lawn",
+    "evidence_b": "Secret cabals behind ordinary towns",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden evil under a normal surface describes much of mystery, thriller and Gothic work, so it does not tie these two together.",
+    "spoiler": false
+  }
+}

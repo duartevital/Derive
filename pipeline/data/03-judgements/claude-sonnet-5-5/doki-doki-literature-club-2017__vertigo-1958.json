@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__vertigo-1958",
+  "a": "doki-doki-literature-club-2017",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both replay their first half after a death, and both touch on loving an image, but each link rests on a midpoint or late reveal and is too loose to name a specific shared idea without spoiling.",
+    "evidence_a": "The restart that replays events with a character missing",
+    "evidence_b": "Scottie remaking Judy into Madeleine",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works with loops or restarts match this structure, and the image-versus-person link depends on spoilers in both.",
+    "spoiler": false
+  }
+}

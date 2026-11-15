@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__star-wars-1977",
+  "a": "final-fantasy-vii-1997",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The paid fighter who warms to a mismatched band (Cloud, Han Solo) is a stock archetype, and the other overlaps, such as a planet-killing power, are genre-level.",
+    "evidence_a": "Cloud, the hired mercenary",
+    "evidence_b": "Han Solo, the smuggler working for money",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Countless adventure stories feature a mercenary who becomes a committed ally, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

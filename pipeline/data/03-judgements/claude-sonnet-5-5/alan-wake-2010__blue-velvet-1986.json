@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__blue-velvet-1986",
+  "a": "alan-wake-2010",
+  "b": "blue-velvet-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea is an idyllic small town hiding darkness with deadpan humour, which fits many small-town horror works, and the cores differ (authorship and light versus voyeurism and complicity).",
+    "evidence_a": "Bright Falls' crater lake over a trapped entity",
+    "evidence_b": "Insects swarming under the suburban lawn",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "This is the generic Twin Peaks-style small-town-secrets pairing and fails the swap test.",
+    "spoiler": false
+  }
+}

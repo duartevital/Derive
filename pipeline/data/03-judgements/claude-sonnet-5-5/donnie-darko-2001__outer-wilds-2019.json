@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__outer-wilds-2019",
+  "a": "donnie-darko-2001",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Cozy warmth sits over an exact countdown to the end. Donnie's suburb, lit by amber porch light, has 28 days left. The Outer Wilds campfire glows while the sun explodes every 22 minutes.",
+    "evidence_a": "Donnie's 28-day countdown under amber porch light",
+    "evidence_b": "campfire warmth against the 22-minute supernova loop",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Both are time-loop stories with doomsday clocks, so this is a fairly obvious pairing, and the cozy-versus-dread contrast is a common mood in apocalypse fiction.",
+    "spoiler": false
+  }
+}

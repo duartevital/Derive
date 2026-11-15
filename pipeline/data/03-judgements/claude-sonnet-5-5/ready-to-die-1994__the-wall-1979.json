@@ -1,0 +1,25 @@
+{
+  "pair": "ready-to-die-1994__the-wall-1979",
+  "a": "ready-to-die-1994",
+  "b": "the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell one life as a sequence of episodes with dialogue and sound effects, but that is a concept-album convention, and their moods and concerns (hustling bravado versus walled-in isolation) differ.",
+    "evidence_a": "Birth-to-death sequence with acted dialogue",
+    "evidence_b": "Wall built brick by brick through flashbacks",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any concept album following one life through cinematic episodes would fit this line equally well.",
+    "spoiler": false
+  }
+}

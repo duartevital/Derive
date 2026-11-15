@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__jonathan-strange-and-mr-norrell-2004",
+  "a": "game-of-thrones-2011",
+  "b": "jonathan-strange-and-mr-norrell-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show the powerful sacrificing others for ambition and share a cold northern palette, but that is generic fantasy territory and the tones, structures and central ideas differ.",
+    "evidence_a": "The Iron Throne and rulers who disregard common people",
+    "evidence_b": "Mr Norrell hoarding every book of magic",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Power costing the innocent is true of nearly any political fantasy, so the line fails the swap test.",
+    "spoiler": false
+  }
+}

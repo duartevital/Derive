@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__the-stranger-1942",
+  "a": "stand-by-me-1986",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Chris's family-name label and Meursault's trial portrait both involve being judged by an assigned character, but one is a minor thread in a nostalgic coming-of-age elegy and the other is the book's core, so the handling is not comparable.",
+    "evidence_a": "Chris, treated as a thief because of his family name",
+    "evidence_b": "Meursault's trial portrait as a soulless monster",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared idea of being judged by reputation rather than deeds is common, and the works differ sharply in tone and weight on it.",
+    "spoiler": false
+  }
+}

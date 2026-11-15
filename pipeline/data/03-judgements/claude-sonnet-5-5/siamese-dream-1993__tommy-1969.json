@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__tommy-1969",
+  "a": "siamese-dream-1993",
+  "b": "tommy-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are loud, grand rock albums about damaged people, but Siamese Dream is a confessional record about a frontman's own breakdown and Tommy is a fictional rock opera about a cult figure, so the overlap stays at genre and general grandeur.",
+    "evidence_a": "Walls of layered guitars",
+    "evidence_b": "Tommy's continuous suite with 'see me, feel me'",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Grandeur and trauma are shared by many rock albums, and the two handle them in opposite ways, one as personal confession and the other as staged parable.",
+    "spoiler": false
+  }
+}

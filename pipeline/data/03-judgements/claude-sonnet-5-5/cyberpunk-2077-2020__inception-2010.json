@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__inception-2010",
+  "a": "cyberpunk-2077-2020",
+  "b": "inception-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Johnny Silverhand, a dead rocker's engram in V's skull, pushes toward erasing V. Cobb carries a projection of his late wife Mal who sabotages his jobs. Each lead must work with a dead person living inside their head.",
+    "evidence_a": "Johnny Silverhand's engram in V's skull",
+    "evidence_b": "Cobb's projection of his late wife Mal",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Johnny is a technological intruder who threatens to overwrite V, while Mal is a guilt-born projection, so the shared image of a dead person in the head may be only superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__game-of-thrones-2011",
+  "a": "chinatown-1974",
+  "b": "game-of-thrones-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Rulers and tycoons who exploit the common people for private gain is a broad political theme, and the two works handle it in different ways, as a tight detective puzzle and as a sprawling dynastic war.",
+    "evidence_a": "The water cabal that manufactures a drought",
+    "evidence_b": "The fight over the Iron Throne",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Corrupt power is a common subject in crime and fantasy drama, so the line would fit many other pairings.",
+    "spoiler": false
+  }
+}

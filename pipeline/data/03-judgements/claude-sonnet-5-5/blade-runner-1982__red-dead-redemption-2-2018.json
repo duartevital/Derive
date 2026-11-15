@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__red-dead-redemption-2-2018",
+  "a": "blade-runner-1982",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is a dying man's late act of mercy, which sits in each ending and is too thin and spoiler-bound, while the settings, looks and questions differ completely.",
+    "evidence_a": "Roy Batty, the dying leader of the manufactured beings",
+    "evidence_b": "Arthur Morgan, the enforcer with a fatal illness",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A dying violent man choosing mercy over revenge is a common arc, and it only appears through late events in both works.",
+    "spoiler": false
+  }
+}

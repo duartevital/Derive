@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__the-silmarillion-1977",
+  "a": "hollow-knight-2017",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are elegiac tales of a fallen realm, but that fits many fantasy works, and the specific mechanisms (a sealed vessel for a plague versus oath-cursed jewels) do not line up.",
+    "evidence_a": "Hallownest's ruins and the sealed vessel",
+    "evidence_b": "The Silmarils and the drowned kingdoms",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any ruined-kingdom fantasy with lost glory would fit the same line.",
+    "spoiler": false
+  }
+}

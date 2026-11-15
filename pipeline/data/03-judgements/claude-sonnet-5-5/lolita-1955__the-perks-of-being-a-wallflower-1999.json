@@ -1,0 +1,25 @@
+{
+  "pair": "lolita-1955__the-perks-of-being-a-wallflower-1999",
+  "a": "lolita-1955",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve child sexual abuse, but that is shared subject matter, and the handling is opposite: Humbert's ornate self-justifying confession versus Charlie's plain, guileless letters with a late-surfacing memory.",
+    "evidence_a": "Humbert Humbert's self-justifying confession to a jury",
+    "evidence_b": "Charlie's letters to an unknown friend",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both are first-person confessional books built around abuse, but one narrator is the abuser and the other the victim, so the shared structure is superficial.",
+    "spoiler": false
+  }
+}

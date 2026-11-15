@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__the-graduate-1967",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Alice's shifting size and dissolving self is a nonsense-world identity crisis, while Benjamin's drift is suburban inertia, so the overlap is only a vague young protagonist facing absurd adult rituals.",
+    "evidence_a": "Alice changing size after Drink me and Eat me",
+    "evidence_b": "Benjamin floating in the family pool",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of a young person unsettled by adult social rules fits many coming-of-age works and the two handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

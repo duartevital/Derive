@@ -1,0 +1,25 @@
+{
+  "pair": "mr-robot-2015__neuromancer-1984",
+  "a": "mr-robot-2015",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are hacker protagonists, drug dependence and paranoia, which are cyberpunk genre staples, and the specific ideas (inner delusion versus corporate co-option of rebels) do not truly match.",
+    "evidence_a": "Elliot, a hacker who connects with people only by intruding",
+    "evidence_b": "Case, addicted to the data-space high",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any cyberpunk or hacker story with a damaged, addicted loner would fit the same line.",
+    "spoiler": false
+  }
+}

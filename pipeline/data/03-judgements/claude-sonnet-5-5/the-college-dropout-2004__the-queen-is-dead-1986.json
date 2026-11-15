@@ -1,0 +1,25 @@
+{
+  "pair": "the-college-dropout-2004__the-queen-is-dead-1986",
+  "a": "the-college-dropout-2004",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Can you attack what you openly want? The College Dropout's voice mocks status spending while admitting his own vain splurging. The Queen Is Dead's voice sneers at fame yet says he would rather be famous than holy.",
+    "evidence_a": "The voice that attacks materialism yet admits big-spending vanity",
+    "evidence_b": "The speaker who would rather be famous than righteous or holy",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Materialism and fame are different targets, and the two voices differ in tone (swagger versus gloom), so the link may be looser than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "music-has-the-right-to-children-1998__the-last-of-us-2013",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "One is a hazy, plotless album of looped child voices and faded synths, the other a plot-driven survival story of violence and moral choice, so only a vague melancholy and childhood subject matter overlap.",
+    "evidence_a": "Looped child's voice and wobbling vintage synthesiser",
+    "evidence_b": "Joel's grief for his daughter and his bond with Ellie",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared melancholy and a child motif is generic, and the moods differ in kind: wistful nostalgia versus dread and moral discomfort.",
+    "spoiler": false
+  }
+}

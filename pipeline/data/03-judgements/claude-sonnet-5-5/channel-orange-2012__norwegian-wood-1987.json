@@ -1,0 +1,25 @@
+{
+  "pair": "channel-orange-2012__norwegian-wood-1987",
+  "a": "channel-orange-2012",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a drifting, half-numb melancholy with some wry humour, but this is a broad mood that fits many works, and their worlds, themes and forms differ (luxury and addiction in California versus grief and suicide in 1960s Tokyo).",
+    "evidence_a": "Hazy languor and deadpan humour over hurt",
+    "evidence_b": "Quiet melancholy of the narrator, who is half-numb",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared mood of melancholy with wry lightness is generic and would fit many other albums and novels.",
+    "spoiler": false
+  }
+}

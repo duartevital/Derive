@@ -1,0 +1,25 @@
+{
+  "pair": "jonathan-strange-and-mr-norrell-2004__piranesi-2020",
+  "a": "jonathan-strange-and-mr-norrell-2004",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mr Norrell buys up every book of magic so no rival can learn from them. The Other keeps Piranesi ignorant while he chases the Great and Secret Knowledge. Both men treat knowledge as property to guard.",
+    "evidence_a": "Mr Norrell buying up every book of magic",
+    "evidence_b": "The Other's hunt for the Great and Secret Knowledge",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Knowledge as power is a common trope, and the pairing leans on the shared author and a similar tone.",
+    "spoiler": false
+  }
+}

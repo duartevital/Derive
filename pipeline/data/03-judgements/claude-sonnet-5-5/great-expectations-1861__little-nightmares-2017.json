@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__little-nightmares-2017",
+  "a": "great-expectations-1861",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest idea is the wronged becoming the wronger, but it rests on Little Nightmares' ending and is handled differently, as Miss Havisham's deliberate revenge versus Six's starving appetite.",
+    "evidence_a": "Miss Havisham raising Estella to break hearts",
+    "evidence_b": "Six absorbing the ruler's power",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Victim-becomes-predator is a common arc, and here the mechanisms (calculated revenge versus hunger) and tones differ too much to share one specific idea.",
+    "spoiler": false
+  }
+}

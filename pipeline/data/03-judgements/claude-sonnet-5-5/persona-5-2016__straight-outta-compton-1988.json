@@ -1,0 +1,25 @@
+{
+  "pair": "persona-5-2016__straight-outta-compton-1988",
+  "a": "persona-5-2016",
+  "b": "straight-outta-compton-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Defiant swagger toward authority is shared, but it is a generic rebel trait, and the works differ in how they treat it (a scripted heist fantasy against a reportage of real streets).",
+    "evidence_a": "The Phantom Thieves' calling cards and masks",
+    "evidence_b": "The FBI warning letter worn as a badge of honour",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any pair of anti-authority works could be joined by swagger and unease, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

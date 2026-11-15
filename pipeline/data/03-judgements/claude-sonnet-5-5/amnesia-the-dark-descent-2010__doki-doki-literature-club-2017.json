@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__doki-doki-literature-club-2017",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "doki-doki-literature-club-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Helplessness is the closest overlap, but it is a different kind in each (no way to fight monsters versus choices that change nothing), and the stronger link through player complicity only works through late reveals.",
+    "evidence_a": "Daniel, who can only hide from pursuers",
+    "evidence_b": "Choices that change nothing in the literature club",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Helpless dread is common to horror games, and the two sources of helplessness are mechanically and emotionally unlike.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__rosemarys-baby-1968",
+  "a": "blue-velvet-1986",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both hide evil behind a respectable surface, but that is a shared category, and the handling differs: Jeffrey seeks out the rot by watching, while Rosemary is pulled into it by kindly neighbors.",
+    "evidence_a": "The insect nest under the lawn",
+    "evidence_b": "The hidden door behind the linen closet",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any suburban or domestic horror pair would fit \"menace beneath a pleasant surface\", so the line fails the swap test.",
+    "spoiler": false
+  }
+}

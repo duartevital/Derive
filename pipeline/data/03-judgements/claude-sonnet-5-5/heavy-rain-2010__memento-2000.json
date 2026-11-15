@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__memento-2000",
+  "a": "heavy-rain-2010",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Ethan's blackouts are a side detail in Heavy Rain, while Leonard's memory loss is Memento's whole premise, and the shared burning-evidence twist can't be stated without spoilers.",
+    "evidence_a": "Ethan, whose blackouts make others doubt him",
+    "evidence_b": "Leonard, who cannot form new memories",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The match rests on a minor trait of one protagonist and on twists that both hinge on burning evidence, which would spoil both.",
+    "spoiler": false
+  }
+}

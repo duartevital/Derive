@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__pokemon-red-and-blue-1996",
+  "a": "inscryption-2021",
+  "b": "pokemon-red-and-blue-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Capturing creatures as collectibles is shared subject matter, but Inscryption's captivity and sacrifice and Pokémon's gentle completionist collecting differ in tone and meaning, so no specific shared idea holds.",
+    "evidence_a": "The camera that turns souls into cards",
+    "evidence_b": "Thrown capture spheres and the encyclopedia with empty entries",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is only that both games involve collecting creatures, which is genre-level subject matter.",
+    "spoiler": false
+  }
+}

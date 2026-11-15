@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__good-kid-maad-city-2012",
+  "a": "double-indemnity-1944",
+  "b": "good-kid-maad-city-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are retrospective first-person tellings of a life going wrong, but Double Indemnity's dictaphone confession of a planned crime and Good Kid's episodic adolescence with voicemail interludes share no specific idea beyond a recalled past.",
+    "evidence_a": "Dictaphone confession frame",
+    "evidence_b": "Parental voicemail interludes",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Retrospective narration and recorded voices are superficially similar devices, but they serve opposite purposes: self-justifying guilt versus communal memory and moral formation.",
+    "spoiler": false
+  }
+}

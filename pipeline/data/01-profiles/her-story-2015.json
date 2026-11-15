@@ -1,0 +1,80 @@
+{
+  "id": "her-story-2015",
+  "qid": "Q20538669",
+  "title": "Her Story",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Her_Story_(video_game)",
+    "revision_id": 1375576708
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Identity split between two women",
+        "note": "A suspect who may be identical twins sharing one persona under written rules, or one person with dissociation, or a liar, and the work never settles which."
+      },
+      {
+        "label": "Ambiguity over solved truth",
+        "note": "The account stays open to rival readings, each backed by evidence, and the end hands the person experiencing it a choice about whether they understand."
+      },
+      {
+        "label": "Testimony without the questions",
+        "note": "Only one side of an interrogation is shown, so the meaning of every answer must be reconstructed from guesses about what was asked."
+      },
+      {
+        "label": "How women suspects get typed",
+        "note": "The central woman is examined as a suspect others turn into archetypes, while the absent interrogator's feigned friendship is treated as a betrayal."
+      },
+      {
+        "label": "Jealousy and possession in a shared life",
+        "note": "A pact to share everything equally, including a husband, breaks down into pregnancy, secret affairs, and a fatal fight over a mirror."
+      },
+      {
+        "label": "Truth as self-assembled",
+        "note": "Understanding comes from one's own search terms and order of discovery, so each person's version of events reflects their own biases."
+      }
+    ],
+    "questions": [
+      "Can you hold someone to account when she may be two people, one person, or a storyteller?",
+      "How much of what we conclude about a guilty-seeming woman comes from the evidence, and how much from our own assumptions?",
+      "Is a story told under pressure a confession, a defence, or a performance?"
+    ],
+    "mood": [
+      {
+        "label": "Voyeuristic unease",
+        "note": "The person is left alone with fragments of a woman's private admissions, watching her with no one else present."
+      },
+      {
+        "label": "Obsessive curiosity",
+        "note": "Each new clue prompts another search term, which pulls toward a compulsive hunt for the next fragment."
+      },
+      {
+        "label": "Quiet, slow tension",
+        "note": "A deliberately long, unhurried opening and gaps between fragments let the strain build without any spectacle."
+      },
+      {
+        "label": "Destabilised complicity",
+        "note": "The last reveal recasts the investigator as someone personally tied to the case, and unsettles the sense of detachment."
+      }
+    ],
+    "aesthetic": "Muted, flat institutional light in plain council-style rooms, seen through the grain, softness and tracking wobble of degraded 1990s tape. The look is a cluttered, outdated computer desktop of grey panes, text files, red and green status boxes, and a plain search bar. Sound is sparse: one voice, long pauses, no score, and a single actor's small shifts of expression carrying the weight.",
+    "narrative": "The story is a pile of 271 short clips that can be retrieved in any order by searching spoken words, so the sequence is built by the person experiencing it. Major revelations can arrive early or late, and the account is coherent however it is reordered, withholding only the questions asked and the final truth. It ends on a defiant claim that she is 'just telling stories', then a chat prompt that reveals the investigator's identity as the daughter and asks to meet outside.",
+    "world": "A mid-1990s British police investigation into a husband's disappearance and murder, seen only through seven recorded interviews of his wife, watched on an old computer terminal in a later time.",
+    "symbols": [
+      "Handmade mirror shattered",
+      "A shared diary and rules for being one person",
+      "A wig worn by the twin",
+      "Searchable keywords and user tags",
+      "Red boxes turning green",
+      "Off-screen interrogator",
+      "Reversi-style mirror minigame"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The final reveal framing: chat asking to meet outside is described as the investigator's identity as the daughter (supported by text); no outside claims otherwise beyond reading 'mirror' motifs as themes of doubling."
+    ]
+  }
+}

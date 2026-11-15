@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__the-babadook-2014",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the threat real, or a mind coming apart? Senua's whispering voices warn and lie about dangers she cannot verify. Amelia's storybook that rewrites itself brings a figure in a top hat who may be only her grief and exhaustion.",
+    "evidence_a": "Senua's voices that warn, mock and lie",
+    "evidence_b": "Amelia's self rewriting storybook and the Babadook",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Ambiguity between haunting and madness is a common device in psychological horror, so the pairing is fairly obvious.",
+    "spoiler": false
+  }
+}

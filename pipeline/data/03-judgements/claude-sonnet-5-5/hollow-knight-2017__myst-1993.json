@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__myst-1993",
+  "a": "hollow-knight-2017",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold backstory in scattered fragments and have a lone silent wanderer with multiple endings, but that is a common pattern in exploration games and the concrete premises (a plague vessel versus imprisoned brothers) do not truly mirror each other.",
+    "evidence_a": "Hallownest's lore assembled from fragmentary text and ruins",
+    "evidence_b": "Myst's torn journal pages and the island library",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared lore-from-fragments structure describes many exploration games, so it would hold if either work were swapped for a similar one.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "lady-bird-2017__the-marshall-mathers-lp-2000",
+  "a": "lady-bird-2017",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Lady Bird's self-chosen name is a teenage reinvention that gets resolved, while the album's Slim Shady mask is a fame persona kept deliberately unresolved, so the shared idea of an invented self is only surface deep.",
+    "evidence_a": "Lady Bird, the self-chosen name replaced by Christine",
+    "evidence_b": "The Slim Shady alter ego versus Marshall Mathers",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The two handle identity in opposite ways, one as a humbling arc and the other as an open question about fame, and the name return is a late reveal.",
+    "spoiler": false
+  }
+}

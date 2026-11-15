@@ -1,0 +1,25 @@
+{
+  "pair": "good-kid-maad-city-2012__nebraska-1982",
+  "a": "good-kid-maad-city-2012",
+  "b": "nebraska-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Violence told in a hushed, tender voice that never raises itself. Kendrick Lamar's Compton teenager is held back only by parental voicemails and prayers. Springsteen's murderer awaiting execution gets the same plain, sympathetic detail.",
+    "evidence_a": "Parental voicemails and prayers restraining the teenage narrator",
+    "evidence_b": "The opening murderer awaiting execution, told in plain human detail",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The sonic textures differ sharply, dreamy polished hip-hop against raw solo acoustic folk, so the shared mood rests on tone of voice alone.",
+    "spoiler": false
+  }
+}

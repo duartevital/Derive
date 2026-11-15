@@ -1,0 +1,25 @@
+{
+  "pair": "heaven-or-las-vegas-1990__the-perks-of-being-a-wallflower-1999",
+  "a": "heaven-or-las-vegas-1990",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair euphoria with undertow, but the album's lush, blurred glow and the novel's plain, flat diary voice differ, and the novel's hidden-pain link relies on a late reveal.",
+    "evidence_a": "Ecstatic warmth with an undertow of unease",
+    "evidence_b": "Euphoric belonging shadowed by loss",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Joy shadowed by loss describes countless albums and coming-of-age novels, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

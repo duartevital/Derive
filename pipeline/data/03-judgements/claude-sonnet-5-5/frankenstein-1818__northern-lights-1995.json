@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__northern-lights-1995",
+  "a": "frankenstein-1818",
+  "b": "northern-lights-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does chasing forbidden knowledge justify harm to those who never agreed to it? Victor Frankenstein assembles life from grave-stolen parts. The Oblation Board at Bolvangar cuts children from their daemons to study Dust.",
+    "evidence_a": "Victor Frankenstein assembling a being from grave-stolen parts",
+    "evidence_b": "The Oblation Board at Bolvangar severing children from their daemons",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The cost of reckless research on the unconsenting is a stock Faustian theme, and the Oblation Board is an institution while Victor is a lone obsessive.",
+    "spoiler": false
+  }
+}

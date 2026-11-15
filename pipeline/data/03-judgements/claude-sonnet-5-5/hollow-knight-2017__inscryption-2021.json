@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__inscryption-2021",
+  "a": "hollow-knight-2017",
+  "b": "inscryption-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold backstory and make the player assemble it from fragments, but that is a common trait of cryptic games, and the tone, structure and stakes differ too much for a specific shared idea.",
+    "evidence_a": "Hallownest's history pieced together from scattered text and ruins",
+    "evidence_b": "Story assembled from clues in a buried floppy disk",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fragmentary, withheld lore is shared by many cryptic games, so the link would hold for countless other pairings.",
+    "spoiler": false
+  }
+}

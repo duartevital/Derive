@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__the-haunting-of-hill-house-1959",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the threat out in the world or inside the one who perceives it? Senua's voices might be spirits or her own mind. Hill House's disturbances single out Eleanor and may feed on her suppressed resentment.",
+    "evidence_a": "Senua's voices and visions, ambiguous between spirit, memory and deception",
+    "evidence_b": "Eleanor, singled out by Hill House's disturbances",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Ambiguity between the supernatural and the psychological is a common device in psychological horror, so the link is less distinctive than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__lost-2004",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "lost-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve explorers meeting a hidden past in a remote place, but that is shared setting and mystery, and the profiles show different concerns: cosmic insignificance versus fate, redemption and character backstory.",
+    "evidence_a": "Carved murals recording history",
+    "evidence_b": "Orientation films from abandoned research stations",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Decoding a lost history from murals and from orientation films is a generic remote-mystery trope, and the moods and structures differ.",
+    "spoiler": false
+  }
+}

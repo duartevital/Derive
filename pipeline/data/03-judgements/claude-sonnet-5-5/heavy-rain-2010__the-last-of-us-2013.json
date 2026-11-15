@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__the-last-of-us-2013",
+  "a": "heavy-rain-2010",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a father's love after losing one child justify any price? Ethan, guilty over his first son's death, maims himself to save the second. Joel, who lost Sarah, lets violence accumulate on him to protect Ellie.",
+    "evidence_a": "Ethan, guilty over one son's death, enduring ordeals like the severed finger for his second son",
+    "evidence_b": "Joel, who lost his daughter Sarah, protecting Ellie as a substitute daughter",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both games are same-medium, same-era dramas about fathers protecting children, so the pairing is fairly obvious and the dead-child-then-second-child setup is a common trope.",
+    "spoiler": false
+  }
+}

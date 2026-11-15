@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__taxi-driver-1976",
+  "a": "batman-arkham-asylum-2009",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lone nocturnal vigilante, but Batman's isolation is imposed by bombs and he stays a clear hero, while Travis Bickle's isolation is psychological and his heroism is accidental, so the link is mostly the vigilante category.",
+    "evidence_a": "Batman, alone on Arkham Island",
+    "evidence_b": "Travis Bickle's diary and night cab",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any vigilante story pairs with Taxi Driver this way, and the hero-versus-monster question only works in Taxi Driver through its ending.",
+    "spoiler": false
+  }
+}

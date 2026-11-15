@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__the-graduate-1967",
+  "a": "hades-2020",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve fleeing a stifling family, but Zagreus escapes a literal father and realm while Benjamin drifts from suburban expectation, so the link is generic escape-from-home and fails the swap test.",
+    "evidence_a": "Zagreus fleeing his father Hades' palace",
+    "evidence_b": "Benjamin floating in the family pool",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Escaping family is a broad coming-of-age trope, and the works treat it with opposite tones and structures.",
+    "spoiler": false
+  }
+}

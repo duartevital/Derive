@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__piranesi-2020",
+  "a": "moonlight-2016",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both protagonists carry several names, but Chiron's names mark a self hardened by choice for protection while Piranesi's mark memory erased by a place and a captor, so the shared idea stays at the level of fragmented identity.",
+    "evidence_a": "Changing names: Little, Chiron, Black",
+    "evidence_b": "Piranesi's new name given mockingly",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Multiple names and a rebuilt identity are common devices, and the causes and tones differ, so the link is only a loose resemblance.",
+    "spoiler": false
+  }
+}

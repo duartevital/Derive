@@ -1,0 +1,25 @@
+{
+  "pair": "ready-to-die-1994__tommy-1969",
+  "a": "ready-to-die-1994",
+  "b": "tommy-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open a life story with a birth as a concept album, but that is shared format, and the crime memoir and the spiritual parable differ in tone, theme and what drives each arc.",
+    "evidence_a": "The baby on the cover and the birth that opens the sequence",
+    "evidence_b": "The birth and the deaf, dumb and blind child",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any concept album that follows a life from birth would fit this line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

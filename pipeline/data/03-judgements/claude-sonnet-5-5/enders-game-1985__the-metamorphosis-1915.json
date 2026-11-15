@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__the-metamorphosis-1915",
+  "a": "enders-game-1985",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a person valued for usefulness and a claustrophobic confinement, but Ender is exploited by commanders for military talent while Gregor is a family breadwinner, so the overlap is only general mood and category.",
+    "evidence_a": "Ender, isolated at the training station",
+    "evidence_b": "Gregor Samsa, behind his locked bedroom door",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Being used as an instrument by an institution is not the same as being valued for earning power by a family, and claustrophobia is generic.",
+    "spoiler": false
+  }
+}

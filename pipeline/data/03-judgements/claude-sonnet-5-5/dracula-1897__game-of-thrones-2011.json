@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__game-of-thrones-2011",
+  "a": "dracula-1897",
+  "b": "game-of-thrones-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is mostly a gothic or medieval-flavoured setting and a looming ancient threat, which fits many works, and the profiles show no shared handling beyond that.",
+    "evidence_a": "Count Dracula's invasion of London",
+    "evidence_b": "The Wall and the threat beyond the northern border",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dracula's pooled letters and diaries and Game of Thrones' many plotlines are different structural choices, and the ancient-threat overlap is only genre.",
+    "spoiler": false
+  }
+}

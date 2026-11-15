@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__bully-2006",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "bully-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic (redemption of an outcast, a midway collapse, a hidden betrayer), and the central moral stances run opposite: Aang seeks a nonviolent third path while Jimmy Hopkins out-bullies bullies.",
+    "evidence_a": "Aang's refusal to kill the Fire Lord",
+    "evidence_b": "Jimmy Hopkins conquering the cliques by fighting",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are about young people confronting abusive hierarchies, but that is too broad and the handling differs.",
+    "spoiler": false
+  }
+}

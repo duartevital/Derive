@@ -1,0 +1,25 @@
+{
+  "pair": "se7en-1995__true-detective-2014",
+  "a": "se7en-1995",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared weary melancholy of a tired veteran detective in a grim crime story fits most serious detective noir, and the profiles give no concrete image or structure that ties these two together.",
+    "evidence_a": "The veteran detective's tired, literate resignation",
+    "evidence_b": "Middle-aged, scarred detectives carrying cases across years",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Weary detectives in a grim, rain-soaked or remote setting describe countless crime stories, so the line tells a reader nothing they would not already assume.",
+    "spoiler": false
+  }
+}

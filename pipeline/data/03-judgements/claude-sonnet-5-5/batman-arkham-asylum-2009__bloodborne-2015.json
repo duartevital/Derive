@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__bloodborne-2015",
+  "a": "batman-arkham-asylum-2009",
+  "b": "bloodborne-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Medicine that makes monsters. Arkham Asylum's Titan syringes mutate inmates into brutes. Bloodborne's blood transfusions cure illness yet turn people into beasts. The hero in each must hunt what a medical program created.",
+    "evidence_a": "Syringes of Titan and the secret drug project in Arkham Asylum",
+    "evidence_b": "Blood transfusion medicine that spreads the beast plague in Bloodborne",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Titan is a weapon-grade drug in a comic-book scheme, while Bloodborne's blood is a cosmic cure, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

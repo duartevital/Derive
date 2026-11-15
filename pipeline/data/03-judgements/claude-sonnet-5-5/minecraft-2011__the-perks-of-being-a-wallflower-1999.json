@@ -1,0 +1,25 @@
+{
+  "pair": "minecraft-2011__the-perks-of-being-a-wallflower-1999",
+  "a": "minecraft-2011",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Minecraft's self-directed building and night shelter have no real counterpart in the Wallflower's confessional letters about abuse and belonging, so any link would be forced and would fail the swap test.",
+    "evidence_a": "Dusk shelter dug into the ground",
+    "evidence_b": "Letters to an unknown friend",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Watching versus participating might loosely echo self-assigned purpose, but the match is too vague and rests on opposite emotional registers.",
+    "spoiler": false
+  }
+}

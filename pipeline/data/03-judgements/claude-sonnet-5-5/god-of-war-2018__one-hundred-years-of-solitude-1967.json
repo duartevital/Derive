@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__one-hundred-years-of-solitude-1967",
+  "a": "god-of-war-2018",
+  "b": "one-hundred-years-of-solitude-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a family break its pattern when the past goes unspoken? Kratos hides his violent past to keep his son Atreus from following it. In Macondo the Buendías reuse the same names and repeat the same fates.",
+    "evidence_a": "Kratos hiding his violent past from his son Atreus",
+    "evidence_b": "The Buendías' recurring names and temperaments in Macondo",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Inherited cycles of fate are common to many family sagas, and the game treats the cycle as breakable while the book treats it as sealed.",
+    "spoiler": false
+  }
+}

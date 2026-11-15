@@ -1,0 +1,25 @@
+{
+  "pair": "her-story-2015__memento-2000",
+  "a": "her-story-2015",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Evidence arrives stripped of context, and you must rebuild the cause yourself. Leonard's Polaroids and tattoos carry captions from a past self. The wife's interview clips come without the interrogator's questions.",
+    "evidence_a": "The 271 searchable interview clips with the interrogator's questions missing",
+    "evidence_b": "Leonard's captioned Polaroids and tattoos, with causes revealed after effects",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Her Story is reordered by the player's searches, while Memento's fragmented order is fixed by the filmmaker, so the shared structure is looser than it sounds.",
+    "spoiler": false
+  }
+}

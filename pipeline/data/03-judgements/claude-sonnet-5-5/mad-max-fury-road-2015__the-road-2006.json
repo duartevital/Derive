@@ -1,0 +1,25 @@
+{
+  "pair": "mad-max-fury-road-2015__the-road-2006",
+  "a": "mad-max-fury-road-2015",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are post-apocalyptic road journeys about keeping humanity alive, but that is the genre's default, and their tones, aesthetics and journey shapes differ sharply.",
+    "evidence_a": "Max, haunted loner who regains care by helping Furiosa",
+    "evidence_b": "The father and boy, who carry \"the fire\"",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared idea of staying human while surviving a wasteland fits most post-apocalyptic stories, so it fails the swap test.",
+    "spoiler": false
+  }
+}

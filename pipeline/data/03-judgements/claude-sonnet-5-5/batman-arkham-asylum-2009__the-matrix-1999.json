@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__the-matrix-1999",
+  "a": "batman-arkham-asylum-2009",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are claustrophobic dread, a remote guiding voice and a stylised dark look, which fit many action thrillers, and the hallucination sequences differ from a simulated world in kind.",
+    "evidence_a": "Scarecrow's hallucination sequences",
+    "evidence_b": "The simulated city and the pod",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Doubting what is on screen in Arkham is a brief fear effect, while the Matrix builds its whole world on deception, so the link is superficial.",
+    "spoiler": false
+  }
+}

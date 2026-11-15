@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__the-green-knight-2021",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A proud young man's episodic quest ends in facing what he fled, not beating it. Ged is hunted by a nameless shadow. Gawain owes the Green Knight an axe blow. Each journey resolves by acceptance.",
+    "evidence_a": "Ged's nameless pursuing shadow",
+    "evidence_b": "Gawain's agreed axe blow from the Green Knight",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many coming-of-age quests end in acceptance, and the mechanisms differ: Ged merges with his shadow while Gawain submits to a blow.",
+    "spoiler": true
+  }
+}

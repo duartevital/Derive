@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-1977__the-gunslinger-1982",
+  "a": "star-wars-1977",
+  "b": "the-gunslinger-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use a desert and a fallen order of warriors, but that is shared setting, and the buoyant, triumphant adventure of Luke's war sits against the Gunslager's numb, obsessive pursuit, so no specific idea connects them.",
+    "evidence_a": "Tatooine's twin suns and scavenged machines",
+    "evidence_b": "The Gunslinger's bleached desert and rusted railway",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The desert, lost warrior order and mentor figures are only shared genre and setting, and the two works handle them with opposite moods and morals.",
+    "spoiler": false
+  }
+}

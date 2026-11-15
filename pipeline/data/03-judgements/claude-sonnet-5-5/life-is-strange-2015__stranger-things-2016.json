@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__stranger-things-2016",
+  "a": "life-is-strange-2015",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Warm small-town teenage life shadowed by dread fits many supernatural coming-of-age stories, and the works otherwise differ in structure, theme and sound.",
+    "evidence_a": "Arcadia Bay's wistful dread under an approaching storm",
+    "evidence_b": "Hawkins's bike rides shadowed by the inverted town",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared tone is a genre trait of teen supernatural mysteries, and the concrete elements do not connect to each other.",
+    "spoiler": false
+  }
+}

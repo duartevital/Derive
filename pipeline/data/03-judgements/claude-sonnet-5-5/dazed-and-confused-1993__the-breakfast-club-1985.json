@@ -1,0 +1,25 @@
+{
+  "pair": "dazed-and-confused-1993__the-breakfast-club-1985",
+  "a": "dazed-and-confused-1993",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are single-day teen films about cliques, but one sprawls across a night of cruising and the other is confined to a detention library, so the overlap is genre and structure category rather than a specific shared idea.",
+    "evidence_a": "The star athlete who won't sign the pledge",
+    "evidence_b": "The essay on who you think you are",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any American high school ensemble film about cliques over one day would fit this link equally well.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "hollow-knight-2017",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a ruined kingdom's backstory and let players recover it in optional fragments while exploring alone, but that is a common exploration-game pattern and the tone and structure otherwise differ.",
+    "evidence_a": "Hallownest's history pieced from scattered text and ruins",
+    "evidence_b": "Link's optional recovered memories",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared fragmentary-lore structure holds equally for Dark Souls, Outer Wilds or Metroid Prime, so the pair is only genre-level similarity.",
+    "spoiler": false
+  }
+}

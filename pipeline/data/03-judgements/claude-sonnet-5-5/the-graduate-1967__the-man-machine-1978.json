@@ -1,0 +1,25 @@
+{
+  "pair": "the-graduate-1967__the-man-machine-1978",
+  "a": "the-graduate-1967",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan detachment appears in both, but Benjamin's suburban ennui is human and awkward while Kraftwerk's impersonal calm is deliberate machine-like precision, so the shared mood is only superficial.",
+    "evidence_a": "Benjamin floating in the pool",
+    "evidence_b": "the robots and the model on display",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Numbness in one comes from a person's aimlessness and in the other from stylized mechanization, so the mood match is only loosely similar.",
+    "spoiler": false
+  }
+}

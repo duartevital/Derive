@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__lady-bird-2017",
+  "a": "gone-home-2013",
+  "b": "lady-bird-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a teenager leaving a home that strains to accept her, but that is a generic coming-of-age pattern, and the handling differs: Gone Home reconstructs a hidden story from objects, while Lady Bird is a comic episodic school-year tale.",
+    "evidence_a": "Sam's journal entries and the closed bedroom door",
+    "evidence_b": "Lady Bird's unsent letters from her mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any coming-of-age story about a teenager fleeing a family that misunderstands her would fit the same sentence.",
+    "spoiler": false
+  }
+}

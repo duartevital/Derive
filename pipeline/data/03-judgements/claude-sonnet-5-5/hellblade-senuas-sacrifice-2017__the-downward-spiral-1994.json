@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__the-downward-spiral-1994",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Senua's voices whisper around her head and sharpen as danger nears. The whisper-to-scream voice on The Downward Spiral sits inside one mind that keeps tightening. Each seals you inside a psyche you cannot trust.",
+    "evidence_a": "Senua's circling, murmuring voices that sharpen near danger",
+    "evidence_b": "The whisper-to-scream voice sealed inside one tightening mind",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Claustrophobic dread is a common mood, and the two works differ in cause: Senua's voices are external and doubting, while the album's voice is the self-destroying protagonist's own.",
+    "spoiler": false
+  }
+}

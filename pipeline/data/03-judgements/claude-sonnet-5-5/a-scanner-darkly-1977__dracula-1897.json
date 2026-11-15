@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__dracula-1897",
+  "a": "a-scanner-darkly-1977",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The nearest overlap is addiction or infection as self-erasure and records kept on an enemy, but Arctor's split self under surveillance and Dracula's pooled documents against an outside predator are different ideas.",
+    "evidence_a": "Arctor watching his own recordings without recognising himself",
+    "evidence_b": "Dracula assembled from diaries, logs and clippings",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve surveillance-like record keeping and contagion, but these are loose parallels that serve opposite purposes.",
+    "spoiler": false
+  }
+}

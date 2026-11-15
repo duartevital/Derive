@@ -1,0 +1,25 @@
+{
+  "pair": "the-college-dropout-2004__the-marshall-mathers-lp-2000",
+  "a": "the-college-dropout-2004",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Who gets to judge what music is acceptable? Kanye West points out that media embraces songs about violence, sex and drugs but shuns his faith songs. Eminem aims the same hypocrisy charge at critics blaming him for corrupting youth.",
+    "evidence_a": "Kanye West noting media embraces songs about violence, sex and drugs but avoids songs about faith",
+    "evidence_b": "Eminem arguing the mainstream that blames him for corrupting youth sells sex and violence elsewhere",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The hypocrisy charge is a minor thread on the first album and a central one on the second, and many rap albums make the same complaint.",
+    "spoiler": false
+  }
+}

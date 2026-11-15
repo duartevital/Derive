@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__the-miseducation-of-lauryn-hill-1998",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both end in hard-won self-acceptance, but Senua's psychosis and grief in a mythic underworld and Lauryn Hill's classroom-framed heartbreak and self-definition share only a generic healing arc.",
+    "evidence_a": "Senua carrying her lover's head to the underworld",
+    "evidence_b": "The classroom roll call with an absent student",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared arc toward self-acceptance fits countless works, and the voices and the classroom frame do different jobs.",
+    "spoiler": false
+  }
+}

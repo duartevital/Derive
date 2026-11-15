@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__moonlight-2016",
+  "a": "lost-2004",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is damaged-parent backstories and a hint of lush, threatening heat, which fits many dramas, and the structures differ since Lost fills gaps with flashbacks while Moonlight skips them.",
+    "evidence_a": "Flashbacks to damaged father relationships",
+    "evidence_b": "Neglectful mother and the father figure Juan",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Damaged family histories and humid, menacing beauty are too common to justify a line between these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-lines-1991__mezzanine-1998",
+  "a": "blue-lines-1991",
+  "b": "mezzanine-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared sampling-ownership question and the guest-voice structure mostly come from the same group's method, and the moods differ (languor against dread), so little exists beyond the documented link.",
+    "evidence_a": "Blue Lines' blend of dub, soul and breakbeats",
+    "evidence_b": "Mezzanine's renamed song with the sample removed",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both albums by the same group sample heavily and use guest singers, so the link restates shared authorship.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "strange-case-of-dr-jekyll-and-mr-hyde-1886__the-murder-of-roger-ackroyd-1926",
+  "a": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "b": "the-murder-of-roger-ackroyd-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Utterson investigates Dr Jekyll through rumours and sealed letters. Dr Sheppard narrates the inquiry into Roger Ackroyd's death. Each mystery turns on a respected doctor's written confession that recasts the earlier clues.",
+    "evidence_a": "Dr Jekyll's sealed confession letter, opened after Utterson's investigation",
+    "evidence_b": "Dr Sheppard's narrated account that is itself his confession",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The link rests entirely on both endings, and a final confession that reframes a mystery is a fairly common device.",
+    "spoiler": true
+  }
+}

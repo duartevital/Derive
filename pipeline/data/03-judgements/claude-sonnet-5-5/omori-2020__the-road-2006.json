@@ -1,0 +1,25 @@
+{
+  "pair": "omori-2020__the-road-2006",
+  "a": "omori-2020",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Tenderness against dread and a death-haunted tone are shared, but Omori's repressed guilt and dream world have no concrete counterpart in The Road's journey of a father and son.",
+    "evidence_a": "Omori's dream realm hiding the guilt over his sister",
+    "evidence_b": "The father and boy carrying \"the fire\" along the road",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared tenderness and dread fit many bleak works, and the suicide motif is handled completely differently in each.",
+    "spoiler": false
+  }
+}

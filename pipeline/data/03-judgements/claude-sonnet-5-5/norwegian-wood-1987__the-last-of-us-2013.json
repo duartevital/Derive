@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__the-last-of-us-2013",
+  "a": "norwegian-wood-1987",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.897,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are grief-soaked and tender, but the shared quiet melancholy fits many loss stories, and the concrete elements (suicide survivors in 1960s Tokyo, a surrogate father in a fungal apocalypse) share no specific idea.",
+    "evidence_a": "Narrator and Naoko's shared grief after Kizuki's death",
+    "evidence_b": "Joel's grief for his daughter redirected onto Ellie",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hushed melancholy and tenderness between damaged people is generic to grief-centred stories and does not make a distinctive link.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2-2018__the-godfather-1972",
+  "a": "red-dead-redemption-2-2018",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a criminal family as surrogate order with elegiac fatalism, but this fits most outlaw and mob epics, and the protagonists' arcs differ (loyal enforcer versus reluctant heir).",
+    "evidence_a": "Dutch's gang camp as makeshift home",
+    "evidence_b": "The Corleone family wedding",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any crime saga about a loyal family under pressure, such as The Sopranos or Once Upon a Time in America, would fit the same line.",
+    "spoiler": false
+  }
+}

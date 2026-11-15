@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-silmarillion-1977",
+  "a": "game-of-thrones-2011",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Iron Throne's succession war and the Silmarils' oath-driven ruin both show a prize destroying its seekers, but that holds for most epic fantasy, and the two works differ in mood and moral frame.",
+    "evidence_a": "The Iron Throne and the succession war",
+    "evidence_b": "The Silmarils and the oath to recover them",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is a generic epic-fantasy resemblance, and the profiles pull apart: one rejects good versus evil, the other centres on a fallen good power.",
+    "spoiler": false
+  }
+}

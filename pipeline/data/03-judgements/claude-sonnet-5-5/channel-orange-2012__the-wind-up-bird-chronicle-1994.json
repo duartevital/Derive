@@ -1,0 +1,25 @@
+{
+  "pair": "channel-orange-2012__the-wind-up-bird-chronicle-1994",
+  "a": "channel-orange-2012",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared deadpan surface over hidden hurt and drifting melancholy fits many works, and the settings, themes and concrete images (sunlit luxury versus a suburban well) do not connect.",
+    "evidence_a": "Wry detachment with deadpan humor over deep hurt",
+    "evidence_b": "Deadpan unease in the domestic calm around the dry well",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Deadpan tone over pain is generic, and nothing concrete ties the two beyond a loose feeling of drift.",
+    "spoiler": false
+  }
+}

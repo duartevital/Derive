@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__the-master-and-margarita-1967",
+  "a": "bully-2006",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix prankish comedy with a paranoid undertone and mock hypocritical authority, but this is a broad satirical mood, and the school-clique conquest and the devil's Moscow share no specific structure or idea.",
+    "evidence_a": "Stink bombs and slingshots against cruel cliques",
+    "evidence_b": "Woland's retinue humiliating Moscow officials",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Mischief over a dark undertone fits many satires, so the link would hold for almost any comic work about corrupt institutions.",
+    "spoiler": false
+  }
+}

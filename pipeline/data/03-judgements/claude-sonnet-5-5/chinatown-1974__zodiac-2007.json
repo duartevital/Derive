@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__zodiac-2007",
+  "a": "chinatown-1974",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are period investigations where truth brings no justice, but that fits many paranoid detective stories, and Chinatown's powerlessness comes from a solved conspiracy while Zodiac's comes from an unsolved case.",
+    "evidence_a": "Gittes, whose clear sight comes too late",
+    "evidence_b": "Graysmith, the cartoonist obsessed with the Zodiac case",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap is the generic 1970s-style investigation that ends in futility, and the underlying mechanisms differ (blocked by power versus lack of proof).",
+    "spoiler": false
+  }
+}

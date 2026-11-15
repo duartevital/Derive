@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__labyrinth-1986",
+  "a": "kingdom-hearts-2002",
+  "b": "labyrinth-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared whimsical menace and companion-driven quest are generic to family fantasy, and the themes diverge: Kingdom Hearts is about friendship as power, Labyrinth about growing up and a wish's cost.",
+    "evidence_a": "Heartless shadow creatures beside cartoon sidekicks",
+    "evidence_b": "Goblins and Hoggle beside the predatory Jareth",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many family fantasies mix comic sidekicks with a real threat, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

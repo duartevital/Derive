@@ -1,0 +1,25 @@
+{
+  "pair": "the-girl-with-the-dragon-tattoo-2005__the-shining-1980",
+  "a": "the-girl-with-the-dragon-tattoo-2005",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The inherited-violence question links them, but in the Dragon Tattoo profile it rests on a late reveal about the killer, and the cold, isolated, creeping-dread setting is generic to the genre.",
+    "evidence_a": "The Vanger family's inherited abuse",
+    "evidence_b": "Jack Torrance's rage drawn out by the Overlook Hotel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories about abuse cycles ask whether violence is chosen or inherited, and the Dragon Tattoo side depends on a spoiler.",
+    "spoiler": false
+  }
+}

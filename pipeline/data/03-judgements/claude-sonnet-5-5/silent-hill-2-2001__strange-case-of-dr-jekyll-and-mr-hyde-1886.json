@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "a": "silent-hill-2-2001",
+  "b": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does hiding what you are ashamed of create the monster that follows you? James's executioner who drags a blade through the fog and Dr Jekyll's Hyde both take form from one man's own concealment.",
+    "evidence_a": "The pyramid-helmeted executioner dragging a blade, born of James's buried guilt",
+    "evidence_b": "Hyde, the caged self Dr Jekyll splits off to keep his public respectability",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "It is the familiar double or repressed-self trope of psychological horror, and the link depends on each monster's late-revealed origin.",
+    "spoiler": true
+  }
+}

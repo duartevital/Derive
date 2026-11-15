@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__the-gunslinger-1982",
+  "a": "hades-2020",
+  "b": "the-gunslinger-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether relentless pursuit means anything, but Hades answers through repeated runs that build love and family, while the Gunslinger's linear chase is obsession that destroys the innocent, so the shared idea is only loose.",
+    "evidence_a": "Zagreus's repeated escape attempts from the palace",
+    "evidence_b": "Roland's pursuit of the man in black across the desert",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two treat persistence in opposite ways, warm and redemptive versus cold and ruinous, so the link flattens a real difference.",
+    "spoiler": false
+  }
+}

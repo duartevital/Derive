@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__undertale-2015",
+  "a": "elden-ring-2022",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Branching endings and fragmentary backstory are common in games, and the moral focus differs: Elden Ring weighs repairing against burning an order, while Undertale weighs sparing against killing each enemy.",
+    "evidence_a": "Six endings after the Tarnished reach the burning tree",
+    "evidence_b": "Spare or kill options in every encounter",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many games offer branching routes and piecemeal lore, so the shared structure does not pass the swap test.",
+    "spoiler": false
+  }
+}

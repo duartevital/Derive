@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__majoras-mask-2000",
+  "a": "great-expectations-1861",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are loose ones, such as Miss Havisham's stopped clocks against Majora's Mask's countdown clock, or a wounded figure harming others, and they do different things in each work.",
+    "evidence_a": "Miss Havisham's stopped clocks and rotting wedding dress",
+    "evidence_b": "The grimacing moon and the seventy-two-hour countdown",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Clocks and abandoned, resentful figures appear in many works, so the link would fail the swap test.",
+    "spoiler": false
+  }
+}

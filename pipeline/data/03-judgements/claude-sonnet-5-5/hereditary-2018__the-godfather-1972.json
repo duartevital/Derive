@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-godfather-1972",
+  "a": "hereditary-2018",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The inheritance parallel breaks down because Michael chooses his path after an act of violence, while Peter is a vessel chosen without consent, and the rest is shared family-drama and slow-burn tone.",
+    "evidence_a": "Peter, the son made heir to the dead matriarch's plan",
+    "evidence_b": "Michael, the reluctant youngest son",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Succession stories about families with a hidden power structure are common, and the ending-based link would need a spoiler.",
+    "spoiler": false
+  }
+}

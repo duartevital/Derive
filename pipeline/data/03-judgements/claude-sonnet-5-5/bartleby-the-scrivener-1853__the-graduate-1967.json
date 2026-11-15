@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-graduate-1967",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's refusal is a deliberate, escalating withdrawal seen from outside, while Benjamin's drift in the pool is aimless inertia that gets steered by others, so the passivity looks similar but works differently.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Benjamin floating in the family pool",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Passive, deadpan young men who resist a productive career path is a loose resemblance, and the two characters' passivity has opposite causes and effects.",
+    "spoiler": false
+  }
+}

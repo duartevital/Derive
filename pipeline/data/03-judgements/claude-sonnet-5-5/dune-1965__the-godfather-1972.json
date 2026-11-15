@@ -1,0 +1,25 @@
+{
+  "pair": "dune-1965__the-godfather-1972",
+  "a": "dune-1965",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Paul Atreides loses his house to betrayal, then hardens among the Fremen in exile. Michael Corleone follows the same arc after the attack on his family, with exile in Sicily and a return as a ruthless leader.",
+    "evidence_a": "Paul Atreides, betrayed and exiled among the Fremen",
+    "evidence_b": "Michael Corleone, exiled in Sicily after the attack",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Betrayal, exile and return is a common heir-revenge template shared by Hamlet and The Lion King, so the line is not unique to these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__the-wicker-man-1973",
+  "a": "fargo-1996",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Friendly manners sit on top of something savage. Fargo's Minnesota courtesy and flat politeness cover panic and sudden brutality. Sergeant Howie meets the same smiling surface in Summerisle's hospitality and folk songs, with menace growing underneath.",
+    "evidence_a": "Midwestern courtesy and understatement covering panic and brutality",
+    "evidence_b": "Summerisle's polite hospitality and folk singing over growing menace",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Friendly surfaces hiding violence is common to many thrillers, and the tones differ: Fargo's is deadpan comedy about incompetence, while The Wicker Man's is orchestrated menace.",
+    "spoiler": false
+  }
+}

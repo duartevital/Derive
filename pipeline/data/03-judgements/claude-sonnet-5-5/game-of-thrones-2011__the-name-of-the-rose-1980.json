@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-name-of-the-rose-1980",
+  "a": "game-of-thrones-2011",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve medieval power struggles and cynical authority, but that is shared setting and subject matter, and the works handle it in very different ways (sprawling dynastic war versus a closed-abbey detective puzzle).",
+    "evidence_a": "The Iron Throne dynastic war",
+    "evidence_b": "The abbey's labyrinthine library",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The link rests on a shared medieval backdrop and generic distrust of rulers, which fits many works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__the-last-of-us-2013",
+  "a": "bleak-house-1853",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a damaged guardian-ward bond and secrets, but Bleak House is about an impersonal institution and hidden parentage while The Last of Us is about love justifying violence, so no shared specific idea emerges.",
+    "evidence_a": "Esther Summerson, raised to see herself as a disgrace",
+    "evidence_b": "Joel and Ellie's surrogate parent bond",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The surrogate parent and ward overlap is generic and handled in opposite ways, with no shared treatment.",
+    "spoiler": false
+  }
+}

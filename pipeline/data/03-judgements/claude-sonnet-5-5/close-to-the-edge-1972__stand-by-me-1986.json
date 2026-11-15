@@ -1,0 +1,25 @@
+{
+  "pair": "close-to-the-edge-1972__stand-by-me-1986",
+  "a": "close-to-the-edge-1972",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.733,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is that both touch on death, but one is a serene dream-verse in a mystical progressive suite and the other is a boys' walk to a corpse, so no shared idea is handled in a comparable way.",
+    "evidence_a": "The closing verse about a dream of passing on",
+    "evidence_b": "The boys' walk to the corpse in the woods",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Death appears in both, but the tone, framing and purpose are unrelated, so the link is only subject matter.",
+    "spoiler": false
+  }
+}

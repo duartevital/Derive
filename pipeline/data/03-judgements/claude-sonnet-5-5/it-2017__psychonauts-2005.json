@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__psychonauts-2005",
+  "a": "it-2017",
+  "b": "psychonauts-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Fear takes a shape unique to each person. Pennywise shows each child a private terror, such as a rotting leper or a bleeding sink. Raz walks into minds where each person's buried fear becomes its own place.",
+    "evidence_a": "Pennywise appearing as each child's private terror (leper, blood-filled sink)",
+    "evidence_b": "Raz entering minds whose buried fears become inner landscapes",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The works treat fear oppositely, as a predator's weapon in one and something to be healed with empathy in the other, so the resemblance is only in how fear gets personalized.",
+    "spoiler": false
+  }
+}

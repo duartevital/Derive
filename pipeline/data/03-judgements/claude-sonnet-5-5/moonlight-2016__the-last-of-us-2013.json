@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__the-last-of-us-2013",
+  "a": "moonlight-2016",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Juan, a dealer who feeds Chiron and teaches him to swim, and Joel, a smuggler hired to deliver Ellie, are hard men whose fatherly care sits beside their violent trade. Neither story lets the care excuse the harm.",
+    "evidence_a": "Juan, the dealer who feeds and teaches Chiron",
+    "evidence_b": "Joel, the smuggler paid to deliver Ellie",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hardened men turned surrogate fathers is a common trope, and Joel's harm is mostly his violence in general while Juan's is the harm his trade does to Chiron's mother.",
+    "spoiler": false
+  }
+}

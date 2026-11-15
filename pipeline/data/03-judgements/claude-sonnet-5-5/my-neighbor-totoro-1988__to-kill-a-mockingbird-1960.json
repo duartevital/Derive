@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__to-kill-a-mockingbird-1960",
+  "a": "my-neighbor-totoro-1988",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Children learn that the unseen presence nearby is gentle, and it answers with small gifts. Totoro repays a lent umbrella with a bundle of seeds. Boo Radley, the feared recluse, leaves carved figures in a tree knothole.",
+    "evidence_a": "Totoro repaying the lent umbrella with a bundle of seeds",
+    "evidence_b": "Boo Radley's carved gifts in the knothole",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The tones differ sharply, since the Radley house is a Gothic threat for most of the book while Totoro is benign from the start, and the gift motif is only a small part of the book.",
+    "spoiler": false
+  }
+}

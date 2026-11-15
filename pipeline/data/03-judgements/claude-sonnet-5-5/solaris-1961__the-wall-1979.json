@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1961__the-wall-1979",
+  "a": "solaris-1961",
+  "b": "the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve private trauma and isolation, but Solaris is about an unknowable alien mind mirroring its observers while The Wall is about self-built walls turning victim into tyrant, so the overlap is only generic.",
+    "evidence_a": "Kelvin's dead lover rebuilt from memory",
+    "evidence_b": "The wall built brick by brick from grievances",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Trauma made tangible and isolation in a confined space is too broad a shared idea, and the works treat cause and agency oppositely.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__phoenix-wright-ace-attorney-2001",
+  "a": "memento-2000",
+  "b": "phoenix-wright-ace-attorney-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use physical evidence to test claims, but Memento's notes and photos are unreliable fragments while Phoenix Wright's evidence reliably breaks lies, so the handling is opposite and the link is only shared crime-and-evidence subject matter.",
+    "evidence_a": "Leonard's instant photos and tattoos as notes",
+    "evidence_b": "Phoenix Wright presenting evidence to contradict testimony",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Evidence versus testimony is generic to crime stories, and the two works treat evidence in opposite ways.",
+    "spoiler": false
+  }
+}

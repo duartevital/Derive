@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__taxi-driver-1976",
+  "a": "enders-game-1985",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an isolated young man whose violence is framed as protective, but Ender is manipulated by commanders into guilt while Travis drives his own rage and stays unchanged, so the shared idea stays generic.",
+    "evidence_a": "Ender, isolated and deceived into killing",
+    "evidence_b": "Travis Bickle's journal-driven mission to cleanse the city",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap in claustrophobic isolation and violence justified as protection is broad, and the works diverge on agency, guilt and tone.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__fargo-1996",
+  "a": "crime-and-punishment-1866",
+  "b": "fargo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A planned crime that unravels through the culprit's own nervous evasions is common to most crime stories, and the motives differ: Raskolnikov's theory of the exceptional man versus Jerry's plain greed.",
+    "evidence_a": "Raskolnikov's insinuating interrogations by Porfiry",
+    "evidence_b": "Jerry's repeated denials that any cars are missing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared pattern of a culprit undone by his own evasions and a patient investigator fits countless crime stories, so it fails the swap test.",
+    "spoiler": false
+  }
+}

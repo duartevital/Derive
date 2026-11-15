@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__heavy-rain-2010",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "heavy-rain-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve guilt and a hidden truth, but Ged's pride and the shadow he must name differ from Ethan Mars's grief and a child-abduction thriller, so no specific shared idea survives the swap test.",
+    "evidence_a": "Ged's nameless shadow",
+    "evidence_b": "Ethan Mars's guilt over his son's death",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Guilt and a withheld pursuer are generic and the endings and tones differ completely.",
+    "spoiler": false
+  }
+}

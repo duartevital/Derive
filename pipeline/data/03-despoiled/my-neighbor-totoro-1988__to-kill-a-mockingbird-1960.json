@@ -1,0 +1,12 @@
+{
+  "pair": "my-neighbor-totoro-1988__to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "despoil.v3",
+  "before": "Children learn that the unseen presence nearby is gentle, and it answers with small gifts. Totoro repays a lent umbrella with a bundle of seeds. Boo Radley, the feared recluse, leaves carved figures in a tree knothole.",
+  "fixed": [
+    "style: , and"
+  ],
+  "explanation": "Children learn that the unseen presence nearby is gentle because it answers with small gifts. Totoro repays a lent umbrella with a bundle of seeds. Boo Radley, the feared recluse, leaves carved figures in a tree knothole.",
+  "spoiler": false,
+  "changed": "Removed \", and\" clause join by merging into one sentence with \"because\""
+}

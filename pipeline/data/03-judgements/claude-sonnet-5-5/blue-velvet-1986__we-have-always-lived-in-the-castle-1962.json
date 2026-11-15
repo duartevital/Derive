@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__we-have-always-lived-in-the-castle-1962",
+  "a": "blue-velvet-1986",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Innocent forms carry the cruelty. Frank weeping at a lip-synced 1950s ballad before he turns violent matches the village children's chanted nursery rhymes and the calm tea routines Merricat narrates.",
+    "evidence_a": "Frank weeping at a lip-synced 1950s ballad before violence",
+    "evidence_b": "Nursery-rhyme taunts and Merricat's calm domestic narration",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The menace sits in different places: Blue Velvet's sweetness cloaks a criminal's violence, while the novel's rhymes belong to a cruel mob and its tea routines to the narrator, so the parallel is loose.",
+    "spoiler": false
+  }
+}

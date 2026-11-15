@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__kingdom-hearts-2002",
+  "a": "dark-souls-2011",
+  "b": "kingdom-hearts-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a hero's sacrifice, but Dark Souls frames it as prolonging a dying age amid solitude, while Kingdom Hearts frames it as friendship restoring a loved one, so the handling and mood are opposite.",
+    "evidence_a": "The fading First Flame and the choice to prolong the age",
+    "evidence_b": "The hero releasing his heart to restore a friend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Sacrifice for a greater good appears in countless games, and these two treat it in unrelated tones and with unrelated stakes.",
+    "spoiler": false
+  }
+}

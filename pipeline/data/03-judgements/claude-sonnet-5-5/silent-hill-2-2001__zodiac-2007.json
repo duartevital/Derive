@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__zodiac-2007",
+  "a": "silent-hill-2-2001",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both feature a pursuit that serves the pursuer's inner need, but James's self-deceived quest and Graysmith's open-ended obsession differ in kind, and the link fits any obsessive-quest story.",
+    "evidence_a": "James's search for the letter from his dead wife",
+    "evidence_b": "Graysmith's obsession with the Zodiac case",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared creeping dread and a hunter's need for closure are generic to many thrillers and horror stories, and the two works resolve their central mystery in opposite ways.",
+    "spoiler": false
+  }
+}

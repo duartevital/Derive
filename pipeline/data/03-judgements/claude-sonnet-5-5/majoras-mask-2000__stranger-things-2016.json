@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__stranger-things-2016",
+  "a": "majoras-mask-2000",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a darkened mirror world and a villain with a wounded past, which are common genre devices, and the profiles show different handling (a time loop of small lives versus a nostalgic ensemble mystery).",
+    "evidence_a": "Termina, the warped mirror of a familiar kingdom",
+    "evidence_b": "The inverted parallel town of Hawkins",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many fantasy and horror works pair a familiar place with a twisted double and give the villain a tragic origin, so the link would fit countless other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__pans-labyrinth-2006",
+  "a": "jane-eyre-1847",
+  "b": "pans-labyrinth-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a girl defying cruel authority, but Jane's refusal rests on conscience and equal worth in love, while Ofelia's rests on refusing to harm an infant, so the shared idea stays at the generic level of defiant young heroines.",
+    "evidence_a": "Jane, who defies Brocklehurst and refuses Rochester",
+    "evidence_b": "Ofelia, who refuses the Captain's order",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many coming-of-age stories about defiant girls under harsh guardians would fit the same sentence.",
+    "spoiler": false
+  }
+}

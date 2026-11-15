@@ -1,0 +1,25 @@
+{
+  "pair": "the-third-man-1949__true-detective-2014",
+  "a": "the-third-man-1949",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared weary, cynical crime-investigation mood is genre-level, and the works differ in look, sound, structure and central question, so no specific idea survives the swap test.",
+    "evidence_a": "Holly Martins, a naive writer in occupied Vienna",
+    "evidence_b": "Mismatched detectives in the 17-year Louisiana case",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Weary melancholy and corrupt-city mystery fit many noir and crime works, so the link says little about these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "lord-of-the-flies-1954__the-last-of-us-2013",
+  "a": "lord-of-the-flies-1954",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show people turning violent once order collapses, but that is shared genre. Lord of the Flies is about a mob and diffused guilt, while The Last of Us is about one man's love justifying a choice.",
+    "evidence_a": "Jack's hunters with painted faces",
+    "evidence_b": "Joel's choice to save Ellie",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap, humans as the real threat after collapse, fits many post-collapse stories and the moral structures differ.",
+    "spoiler": false
+  }
+}

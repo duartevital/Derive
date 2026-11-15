@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__illinois-2005",
+  "a": "american-gods-2001",
+  "b": "illinois-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Shadow's road trip in American Gods treats motels and roadside attractions as seams where old gods show through. Illinois scores ghost towns and a small-town UFO sighting with the same epic weight, so local oddities become myth.",
+    "evidence_a": "Roadside attractions and motels as seams where the mythic shows through",
+    "evidence_b": "Ghost towns and the small-town UFO sighting scored as epic",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Mythologising American places is a common move in Americana, and the two works do it differently, with literal gods in one and orchestral grandeur in the other.",
+    "spoiler": false
+  }
+}

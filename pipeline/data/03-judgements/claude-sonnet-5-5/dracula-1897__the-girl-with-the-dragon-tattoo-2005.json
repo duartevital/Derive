@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-girl-with-the-dragon-tattoo-2005",
+  "a": "dracula-1897",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The best overlap is a threat pieced together from documents, but Dracula's pooled diaries and logs and Blomkvist's forty years of case files are the ordinary method of most investigative stories, and the themes pull in opposite directions.",
+    "evidence_a": "Letters, diaries and ship's log pooled against the Count",
+    "evidence_b": "Forty years of obsessive case files",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any mystery built on archives or found documents would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

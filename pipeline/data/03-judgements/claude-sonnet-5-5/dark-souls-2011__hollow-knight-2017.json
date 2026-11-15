@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__hollow-knight-2017",
+  "a": "dark-souls-2011",
+  "b": "hollow-knight-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Death costs everything carried until it is reclaimed. Dark Souls leaves a bloodstain where the lost wealth waits. Hollow Knight leaves a shade holding what was lost. In both, a second death before recovery erases it for good.",
+    "evidence_a": "The bloodstain marking a death, holding dropped wealth",
+    "evidence_b": "The shade left where you died, holding what was lost",
+    "specificity": 4,
+    "surprise": 1,
+    "critic_objection": "This is a shared game mechanic that Hollow Knight openly borrowed, so it is an obvious pairing and shared by many other games in the same lineage.",
+    "spoiler": false
+  }
+}

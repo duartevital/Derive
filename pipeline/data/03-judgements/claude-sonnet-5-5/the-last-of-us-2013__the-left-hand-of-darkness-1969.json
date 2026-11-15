@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-of-us-2013__the-left-hand-of-darkness-1969",
+  "a": "the-last-of-us-2013",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Wary trust between two guarded travellers who bond through a hard journey fits many road stories, and the two works differ in setting, stakes and what drives the bond.",
+    "evidence_a": "Joel and Ellie's tender wariness on the cross-country journey",
+    "evidence_b": "Genly Ai and Estraven's slow trust on the ice trek",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Guarded companions who learn to trust each other during a survival trek is a common pattern, so the line would not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

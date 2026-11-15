@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__do-androids-dream-of-electric-sheep-1968",
+  "a": "blue-velvet-1986",
+  "b": "do-androids-dream-of-electric-sheep-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a deadpan, noir-tinged unease, but Blue Velvet's hidden rot under a bright suburb and voyeurism have no real counterpart in the book's empathy test and counterfeit animals.",
+    "evidence_a": "Blue Velvet's deadpan small-town kitsch beside atrocity",
+    "evidence_b": "The mutilated spider in a cool hard-boiled register",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan unease and noir texture are shared by many works, so the line fails the swap test.",
+    "spoiler": false
+  }
+}

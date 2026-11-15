@@ -1,0 +1,25 @@
+{
+  "pair": "good-kid-maad-city-2012__the-left-hand-of-darkness-1969",
+  "a": "good-kid-maad-city-2012",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Kendrick's pull between loving and leaving his neighbourhood and Genly Ai's rootless outsider status on Gethen share only a loose idea of belonging, with no specific shared structure, tone or question.",
+    "evidence_a": "Neighbourhood streets as a pull back",
+    "evidence_b": "Genly Ai, the lone envoy on a wintry planet",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve divided loyalty, but this is generic and the handling, mood and form differ completely.",
+    "spoiler": false
+  }
+}

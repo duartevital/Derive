@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__the-virgin-suicides-1999",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Joel hides Clementine inside unrelated memories so she won't be erased. The neighborhood boys hoard relics of the Lisbon sisters to keep them present. Each treats memory as a fragile shrine that bends the person it tries to keep.",
+    "evidence_a": "Joel hiding Clementine in unrelated memories during the erasure",
+    "evidence_b": "The boys' relics and rumors about the Lisbon sisters",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "One work is about deleting memory and the other about preserving it, so the shared idea of memory as a fragile shrine is loose and fits many memory-driven stories.",
+    "spoiler": false
+  }
+}

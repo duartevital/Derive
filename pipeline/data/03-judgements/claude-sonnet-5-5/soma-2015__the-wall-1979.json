@@ -1,0 +1,25 @@
+{
+  "pair": "soma-2015__the-wall-1979",
+  "a": "soma-2015",
+  "b": "the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry claustrophobic dissociation, but SOMA's comes from copied minds and a drowned facility while The Wall's comes from self-built emotional isolation, so the overlap is only a general mood.",
+    "evidence_a": "Dissociative dread of waking in new bodies",
+    "evidence_b": "The wall built brick by brick",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared feeling of isolation and detachment is generic and arises from unrelated causes in each work.",
+    "spoiler": false
+  }
+}

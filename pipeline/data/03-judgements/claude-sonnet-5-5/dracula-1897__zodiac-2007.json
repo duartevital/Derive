@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__zodiac-2007",
+  "a": "dracula-1897",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Dracula builds its hunt from Jonathan Harker's diaries and a ship's log. The Count can only be traced by pooling them. Zodiac's detectives and newsrooms hold their own pieces of the case and fail to share them.",
+    "evidence_a": "Harker's diaries and the ship's log pooled against the Count",
+    "evidence_b": "Separate police jurisdictions and newsrooms holding pieces of the Zodiac case",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Documentary, record-based structure is common to many procedural and epistolary works, and the two works treat pooling in opposite ways, so the link is more contrast than shared idea.",
+    "spoiler": false
+  }
+}

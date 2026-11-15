@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__ico-2001",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "ico-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an unwanted child singled out by a mark (Harry's scar, Ico's horns), but this is a common trope, and the tone, structure and focus differ too much for a specific shared idea.",
+    "evidence_a": "Harry, the neglected boy with the lightning-bolt scar",
+    "evidence_b": "Ico, the horned boy sealed in a stone coffin",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The outcast child is a stock trope, and the works differ in mood, pacing and the role of dialogue.",
+    "spoiler": false
+  }
+}

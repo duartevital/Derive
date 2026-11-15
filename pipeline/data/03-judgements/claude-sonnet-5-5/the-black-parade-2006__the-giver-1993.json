@@ -1,0 +1,25 @@
+{
+  "pair": "the-black-parade-2006__the-giver-1993",
+  "a": "the-black-parade-2006",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only link is death wearing a gentle face, but the marching band is a chosen comfort in a dying man's mind while \"released\" is a state euphemism revealed late, so the shared idea is thin and spoiler-bound.",
+    "evidence_a": "The marching band as the form death takes",
+    "evidence_b": "The word \"released\"",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The two softenings of death work in opposite ways, one personal and consoling, the other imposed and deceptive, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

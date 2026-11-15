@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "cowboy-bebop-1998",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a clean break from a lover ever hold? Spike faked his death to leave his past behind. Joel pays to have Clementine erased from memory. Each bets that removal means freedom.",
+    "evidence_a": "Spike, who faked his death to leave the syndicate and his lover",
+    "evidence_b": "Joel, who has Clementine erased by the memory clinic",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many stories about a past that returns share this idea, and the two works differ sharply in tone, with cool fatalism against tender hope.",
+    "spoiler": false
+  }
+}

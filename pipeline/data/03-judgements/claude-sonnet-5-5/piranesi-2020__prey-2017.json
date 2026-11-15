@@ -1,0 +1,25 @@
+{
+  "pair": "piranesi-2020__prey-2017",
+  "a": "piranesi-2020",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Who were you before you forgot? Piranesi pieces together journal entries he has no memory of writing. Morgan Yu rebuilds a wiped self from recordings and notes left behind. Each must judge a past self through its traces.",
+    "evidence_a": "Piranesi's journal entries he does not remember writing",
+    "evidence_b": "Morgan Yu's recordings and notes from the wiped self",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Rebuilding identity from records after memory loss is a common trope, and the two settings and purposes differ a lot.",
+    "spoiler": false
+  }
+}

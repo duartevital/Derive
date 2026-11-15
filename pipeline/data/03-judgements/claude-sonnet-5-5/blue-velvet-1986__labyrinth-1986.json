@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__labyrinth-1986",
+  "a": "blue-velvet-1986",
+  "b": "labyrinth-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both send a young person from a suburban home into a hidden world with a seductive menace, but that is a generic coming-of-age descent, and Blue Velvet's voyeurism and rot differ from Labyrinth's whimsical wish-fulfilment quest.",
+    "evidence_a": "Jeffrey's trespasses into Frank's underworld",
+    "evidence_b": "Sarah and the Goblin King's dream ball",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared arc of a youth tempted by a charismatic dark figure and then returned home fits many portal fantasies and coming-of-age stories.",
+    "spoiler": false
+  }
+}

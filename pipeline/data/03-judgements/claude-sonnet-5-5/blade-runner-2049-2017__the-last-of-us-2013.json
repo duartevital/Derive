@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-last-of-us-2013",
+  "a": "blade-runner-2049-2017",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Shared quiet, grieving post-collapse mood and a protector bond are too generic, and the strongest link (a child who holds the secret to the future) relies on a late reveal in Blade Runner 2049.",
+    "evidence_a": "K's planted memory and the toy horse",
+    "evidence_b": "Joel's surrogate bond with Ellie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Chosen family versus biological origin is handled very differently, since one work is about identity and the other about parental love and violence.",
+    "spoiler": false
+  }
+}

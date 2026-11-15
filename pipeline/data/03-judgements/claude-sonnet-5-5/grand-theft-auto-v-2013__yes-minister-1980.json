@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__yes-minister-1980",
+  "a": "grand-theft-auto-v-2013",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a cynical view of government, but Yes Minister's quiet procedural obstruction and Grand Theft Auto V's violent federal agencies and heist crews share neither handling nor mood.",
+    "evidence_a": "Federal agencies using the protagonists as disposable tools",
+    "evidence_b": "Sir Humphrey's circular, obstructive speeches",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Corrupt institutions are a common satirical subject, and the two works treat them in opposite registers, one through spectacle and violence and the other through talk in closed rooms.",
+    "spoiler": false
+  }
+}

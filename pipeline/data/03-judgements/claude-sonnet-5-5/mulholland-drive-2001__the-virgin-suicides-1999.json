@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-virgin-suicides-1999",
+  "a": "mulholland-drive-2001",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Mulholland Drive's glossy, sparkling Los Angeles hums with low rumbles of menace under the glamour. The Virgin Suicides' pastel, sun-faded suburb, with its flashlight signals, feels just as lovely and just as foreboding.",
+    "evidence_a": "Luminous first-half Los Angeles with constant low rumbles",
+    "evidence_b": "Sun-faded Detroit suburb and the flashlight signals across the street",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Pairing a beautiful surface with creeping dread is common, and the two works produce it with very different looks and sounds.",
+    "spoiler": false
+  }
+}

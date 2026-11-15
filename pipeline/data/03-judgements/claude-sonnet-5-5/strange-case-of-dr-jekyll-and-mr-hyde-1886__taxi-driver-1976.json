@@ -1,0 +1,25 @@
+{
+  "pair": "strange-case-of-dr-jekyll-and-mr-hyde-1886__taxi-driver-1976",
+  "a": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and isolation around a man who is sealed off, but Jekyll's hidden self born of repression and Travis's loneliness turning into a mission are different mechanisms, so the link rests on generic mood.",
+    "evidence_a": "Jekyll shut behind his laboratory door",
+    "evidence_b": "Travis's diary voice-over from the cab",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic isolation and creeping dread fit many psychological horror and thriller works, and the two stories differ in cause and structure.",
+    "spoiler": false
+  }
+}

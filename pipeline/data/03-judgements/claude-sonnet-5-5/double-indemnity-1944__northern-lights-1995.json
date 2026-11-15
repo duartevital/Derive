@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__northern-lights-1995",
+  "a": "double-indemnity-1944",
+  "b": "northern-lights-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.743,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Betrayal by a trusted figure appears in both, but it is a generic link between a noir confession and a children's fantasy quest with no shared structure, tone or idea.",
+    "evidence_a": "Walter Neff's recorded confession on the dictaphone",
+    "evidence_b": "Lyra's quest north with the golden instrument",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Betrayal and doomed schemes are too common across genres to justify a line between these two works.",
+    "spoiler": false
+  }
+}

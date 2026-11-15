@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__majoras-mask-2000",
+  "a": "final-fantasy-vii-1997",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The closest overlap is dread under a looming sky object, but the meteor arrives as a late plot device and the other themes (false memory, borrowed masks) only match loosely, so it stays shared genre.",
+    "evidence_a": "The falling meteor and the countdown to planetary catastrophe",
+    "evidence_b": "The grimacing moon and the seventy-two-hour clock",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many apocalypse stories pair a looming celestial threat with dread, and the false-persona and mask links are only metaphorical.",
+    "spoiler": false
+  }
+}

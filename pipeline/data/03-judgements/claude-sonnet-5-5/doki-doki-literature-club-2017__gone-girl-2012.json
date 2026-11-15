@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__gone-girl-2012",
+  "a": "doki-doki-literature-club-2017",
+  "b": "gone-girl-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Sayori's bubbly best-friend cheer hides depression, and courting a partner exposes the damage. Amy's diary and her \"Cool Girl\" act in Gone Girl work the same way, a curated ideal woman whose courtship turns harmful.",
+    "evidence_a": "Sayori's cheerful surface hiding depression",
+    "evidence_b": "Amy's curated diary and \"Cool Girl\" performance",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Sayori's cheer is an unconscious mask of illness while Amy's act is a deliberate weapon, so the two performances differ in kind.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mr-robot-2015__the-haunting-of-hill-house-1959",
+  "a": "mr-robot-2015",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a mind damaged by a parent tell you what is real? Elliot's paranoid voice-over and Eleanor's lonely, narrowing view inside Hill House leave open which events happen outside and which come from inner wounds.",
+    "evidence_a": "Elliot's dissociative, paranoid voice-over addressed to an imagined friend",
+    "evidence_b": "Eleanor, worn down by caring for her mother, the only one who sees most of Hill House's events",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Unreliable perception shaped by family trauma is a common device, and Mr. Robot resolves its ambiguity while Hill House keeps it open.",
+    "spoiler": false
+  }
+}

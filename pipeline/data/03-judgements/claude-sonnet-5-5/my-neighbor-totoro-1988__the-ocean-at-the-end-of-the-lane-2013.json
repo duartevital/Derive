@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "my-neighbor-totoro-1988",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place hidden spirits in a rural landscape that children perceive, but Totoro's spirits comfort while the lane's entities threaten, so the shared idea is only genre and setting.",
+    "evidence_a": "Totoro and the camphor tree hollow",
+    "evidence_b": "the pond that is an ocean",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Children seeing unseen rural spirits is shared by many fantasies, and the moods and handling of adults are opposite.",
+    "spoiler": false
+  }
+}

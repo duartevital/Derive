@@ -1,0 +1,25 @@
+{
+  "pair": "minecraft-2011__silent-hill-2-2001",
+  "a": "minecraft-2011",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Dread of things approaching in the dark appears in both, but it is generic to survival and horror games, and Minecraft's dread is comic and self-directed while Silent Hill 2's is psychological guilt.",
+    "evidence_a": "Exploding creature at dusk",
+    "evidence_b": "Fog and darkness hiding threats",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Darkness-as-threat is a genre commonplace, and the tone and purpose differ completely between the two.",
+    "spoiler": false
+  }
+}

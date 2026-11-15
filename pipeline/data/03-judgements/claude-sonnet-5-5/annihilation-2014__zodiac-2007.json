@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__zodiac-2007",
+  "a": "annihilation-2014",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a final explanation, but that is a common mystery habit, and one is cosmic horror while the other is a procedural about a real case, so no specific shared structure holds.",
+    "evidence_a": "Area X expedition's unexplained zone",
+    "evidence_b": "Zodiac case ending on an unconfirmed suspect",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unresolved endings and creeping dread are shared by many mysteries, so the link would pass for most works of this kind.",
+    "spoiler": false
+  }
+}

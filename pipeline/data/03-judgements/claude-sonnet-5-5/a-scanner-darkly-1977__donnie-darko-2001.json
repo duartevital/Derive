@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__donnie-darko-2001",
+  "a": "a-scanner-darkly-1977",
+  "b": "donnie-darko-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan humour with creeping dread in a suburb and end tenderly, but this is a broad tonal overlap, and the self-split and mental-illness ideas differ in kind (surveillance and drugs versus prophecy and time loops).",
+    "evidence_a": "Arctor's bantering housemates under the scramble suit",
+    "evidence_b": "Donnie's visions of the skull-faced rabbit",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Comic dread in a suburb with an elegiac ending fits many paranoid suburban stories, so the link would survive swapping either work.",
+    "spoiler": false
+  }
+}

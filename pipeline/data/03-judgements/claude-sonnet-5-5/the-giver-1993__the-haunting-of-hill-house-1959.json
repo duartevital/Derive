@@ -1,0 +1,25 @@
+{
+  "pair": "the-giver-1993__the-haunting-of-hill-house-1959",
+  "a": "the-giver-1993",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping unease and end ambiguously, but that is generic for unsettling fiction, and the themes differ: enforced sameness versus a lonely woman's belonging in a haunted house.",
+    "evidence_a": "The word 'released' and the calm routines of the community",
+    "evidence_b": "Eleanor's hand held in the dark",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Creeping disquiet and an unresolved ending are shared by countless unsettling stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

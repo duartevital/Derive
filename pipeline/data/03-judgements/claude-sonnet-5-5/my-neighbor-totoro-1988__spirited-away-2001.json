@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__spirited-away-2001",
+  "a": "my-neighbor-totoro-1988",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared respect for nature spirits and child kindness is Miyazaki's signature, and the profiles show opposite handling: a conflict-free rural refuge in Totoro, a exploitative bathhouse in Spirited Away.",
+    "evidence_a": "Umbrella lent to a rain-drenched creature",
+    "evidence_b": "The stinking river spirit and the boy-dragon's paved-over river",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The link rests on the shared creator and a generic animist tone, not on a concrete idea handled comparably in both.",
+    "spoiler": false
+  }
+}

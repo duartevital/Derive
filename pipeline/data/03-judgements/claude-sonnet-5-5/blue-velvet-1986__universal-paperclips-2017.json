@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__universal-paperclips-2017",
+  "a": "blue-velvet-1986",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan dark humor with creeping dread, but that is a broad tonal overlap, and the concrete elements (suburban voyeurism versus an optimizer's counters) share no specific idea.",
+    "evidence_a": "Deadpan absurdity beside atrocity in the lawn-and-ballad suburb",
+    "evidence_b": "Flat activity log leaking unsettling thoughts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared deadpan dread is generic, and the works differ in what the unease is about and how it is made.",
+    "spoiler": false
+  }
+}

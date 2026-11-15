@@ -1,0 +1,25 @@
+{
+  "pair": "her-story-2015__phoenix-wright-ace-attorney-2001",
+  "a": "her-story-2015",
+  "b": "phoenix-wright-ace-attorney-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat testimony as something to test against evidence, but that is shared investigation-game territory, and one leaves the truth open while the other always cracks the witness.",
+    "evidence_a": "Her Story's one-sided interview clips",
+    "evidence_b": "Phoenix Wright pressing testimony with evidence",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any detective or courtroom story involves checking testimony against evidence, and the two works take opposite stances on whether truth can be settled.",
+    "spoiler": false
+  }
+}

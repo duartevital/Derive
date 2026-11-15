@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__blue-velvet-1986",
+  "a": "blackstar-2016",
+  "b": "blue-velvet-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry noir-tinged menace and cryptic unease, but that is shared genre mood, since Blackstar is about staging one's own death and Blue Velvet about rot under a suburban surface.",
+    "evidence_a": "Blackstar's brooding noir underworld stories",
+    "evidence_b": "Blue Velvet's criminal underworld beneath the lawn",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap is only generic noir dread, and the two works' central ideas (authored dying versus hidden suburban evil) do not meet.",
+    "spoiler": false
+  }
+}

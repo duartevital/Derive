@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__music-has-the-right-to-children-1998",
+  "a": "dummy-1994",
+  "b": "music-has-the-right-to-children-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a feeling be truer when rebuilt from worn fragments? Dummy scuffs its own songs on scratched vinyl and a broken amplifier. Music Has the Right to Children warps tape and old public-television voices into false memory.",
+    "evidence_a": "Original material pressed to vinyl, scuffed and run through a broken amplifier",
+    "evidence_b": "Warped tape and looped 1970s public-television voice fragments",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Artificial analogue aging is a common trait of 1990s trip-hop and downtempo, and the two albums use it toward different feelings, dread in one and nostalgia in the other.",
+    "spoiler": false
+  }
+}

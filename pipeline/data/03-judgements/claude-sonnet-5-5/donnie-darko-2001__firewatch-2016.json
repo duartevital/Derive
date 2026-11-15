@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__firewatch-2016",
+  "a": "donnie-darko-2001",
+  "b": "firewatch-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest overlap is fixed outcomes versus meaningful choice, but Donnie's loop resolves through a chosen sacrifice while Firewatch's small choices only shade a mundane outcome, and the shared 1980s setting and unease are only category.",
+    "evidence_a": "Donnie's countdown and closed time loop",
+    "evidence_b": "Firewatch's radio choices that cannot change the outcome",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The fate-versus-choice link in Donnie Darko depends on its ending, and Firewatch's deflated mystery is the opposite of Donnie's cosmic stakes.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__piranesi-2020",
+  "a": "gone-home-2013",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a story together from journals in an empty building, but that is a common device, and Gone Home reads someone else's family secrets while Piranesi recovers the narrator's own erased self.",
+    "evidence_a": "Journal entries read aloud in the empty house",
+    "evidence_b": "Piranesi's journals with missing pages",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any environmental or epistolary mystery set in a deserted place would fit the same sentence.",
+    "spoiler": false
+  }
+}

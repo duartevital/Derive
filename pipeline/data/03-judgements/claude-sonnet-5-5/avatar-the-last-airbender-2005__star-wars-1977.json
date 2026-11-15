@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__star-wars-1977",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Aang's joke-filled road trip with his friends carries on after he learns his Air Nomad people were massacred. Luke's brisk escapes and dogfights keep their cheer after his aunt and uncle are murdered and his home burned.",
+    "evidence_a": "Aang finding the Air Nomads massacred amid comic travelling-party banter",
+    "evidence_b": "Luke's family killed, yet escapes and dogfights stay brisk and cheerful",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "This is an obvious pairing, and many young-hero adventures pair light tone with early loss, so the mood match is not unique.",
+    "spoiler": false
+  }
+}

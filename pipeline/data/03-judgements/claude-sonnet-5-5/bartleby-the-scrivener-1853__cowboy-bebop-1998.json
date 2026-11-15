@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__cowboy-bebop-1998",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "cowboy-bebop-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's active refusal in a commercial order and Spike's listless drifting under his past are different kinds of withdrawal, so the link rests on loose alienation shared by many works.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Spike's listlessness, living as if half dead",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Bartleby's withheld, unexplained refusal has no counterpart in Spike, whose past is gradually revealed and who acts constantly.",
+    "spoiler": false
+  }
+}

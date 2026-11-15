@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__oxenfree-2016",
+  "a": "batman-arkham-asylum-2009",
+  "b": "oxenfree-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both unfold over one night on an island with disorienting sequences, but that is shared setting and structure, and the tone, aesthetic and central ideas differ.",
+    "evidence_a": "Arkham Asylum island and the Scarecrow hallucinations",
+    "evidence_b": "Oxenfree island and its time loops",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A single-night island setting with unreliable reality is a common pairing and says nothing specific about how either work feels or works.",
+    "spoiler": false
+  }
+}

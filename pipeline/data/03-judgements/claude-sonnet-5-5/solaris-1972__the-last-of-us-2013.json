@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1972__the-last-of-us-2013",
+  "a": "solaris-1972",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Kelvin in Solaris faces a replica of his dead wife Hari. Joel in The Last of Us redirects grief for his daughter Sarah onto Ellie. Each man's loss becomes a living person he cannot let go.",
+    "evidence_a": "Kelvin and the replica of his dead wife Hari",
+    "evidence_b": "Joel's grief for Sarah redirected onto Ellie",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hari is a literal copy of the dead while Ellie is a separate person, so the substitution works very differently and the link is loose.",
+    "spoiler": false
+  }
+}

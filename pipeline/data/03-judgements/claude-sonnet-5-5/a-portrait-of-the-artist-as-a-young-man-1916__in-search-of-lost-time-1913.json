@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__in-search-of-lost-time-1913",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Stephen Dedalus, struck by the girl wading at the shore, comes to see the artist as a priest who turns daily experience into lasting form. Proust's narrator, jolted by cake dipped in tea, reaches the same faith.",
+    "evidence_a": "Stephen Dedalus and the girl wading at the shore, art as priesthood",
+    "evidence_b": "Narrator's cake dipped in tea and his resolve to turn lived experience into art",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Art as salvation of lived experience is the standard theme of any artist-formation novel, and Proust's version is about time and memory while Joyce's is about defiance and exile.",
+    "spoiler": true
+  }
+}

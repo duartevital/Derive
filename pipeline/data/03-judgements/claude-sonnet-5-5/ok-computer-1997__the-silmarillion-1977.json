@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-silmarillion-1977",
+  "a": "ok-computer-1997",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both lack a single protagonist and end quietly, but one is a critique of 1990s consumer media and the other a mythic chronicle of fallen glory, so no concrete shared idea survives the swap test.",
+    "evidence_a": "sequence of different characters seen by a neutral observer, closing on a small bell",
+    "evidence_b": "interlocking tales with no single protagonist, ending on a brisk summary of later ages",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared structural traits are generic to episodic or anthology works and do not say anything specific about either.",
+    "spoiler": false
+  }
+}

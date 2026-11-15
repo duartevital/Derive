@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__mulholland-drive-2001",
+  "a": "jane-eyre-1847",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a double figure, but Jane Eyre uses it as a mirror of suppressed rage inside a moral drama, while Mulholland Drive uses doubles to dissolve identity, so the handling differs and the link is loose.",
+    "evidence_a": "The hidden woman in the locked attic",
+    "evidence_b": "Wigs, mirrors and doubled faces",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Doubles and gothic dread are common across many works, and the attic woman's role depends on a late reveal.",
+    "spoiler": false
+  }
+}

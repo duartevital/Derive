@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__memento-2000",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a fragmented, subjective telling, but Stephen's escape from church and nation shares no specific idea with Leonard's self-made clues, so the link is only a loose formal similarity.",
+    "evidence_a": "Stephen Dedalus's episodic, filtered consciousness",
+    "evidence_b": "Leonard's tattoos and notes",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragmented subjective narration is common to many modernist and puzzle works, so it does not justify a line.",
+    "spoiler": false
+  }
+}

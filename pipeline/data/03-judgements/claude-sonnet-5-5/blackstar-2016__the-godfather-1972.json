@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-godfather-1972",
+  "a": "blackstar-2016",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry menace and elegy, but Blackstar's staged dying and withheld confession has no counterpart in The Godfather's reluctant heir and ritual violence, so only genre-level noir mood overlaps.",
+    "evidence_a": "Brooding menace with elegiac threnody",
+    "evidence_b": "Hushed menace with elegiac Italian theme",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared menace and elegy are generic crime-noir traits that many works would match equally well.",
+    "spoiler": false
+  }
+}

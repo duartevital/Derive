@@ -1,0 +1,82 @@
+{
+  "id": "star-wars-1977",
+  "qid": "Q17738",
+  "title": "Star Wars: Episode IV – A New Hope",
+  "medium": "film",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Star_Wars_(film)",
+    "revision_id": 1385623776
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Farm boy conscripted into destiny",
+        "note": "A bored youth on a remote desert homestead has his family killed and home destroyed, which pushes him into a larger war and an inherited mystical calling."
+      },
+      {
+        "label": "Small rebels versus planet-killing empire",
+        "note": "A scrappy resistance with stolen schematics confronts a tyranny whose ultimate weapon can obliterate a whole world, and wins by exploiting one tiny flaw."
+      },
+      {
+        "label": "Faith over instruments",
+        "note": "The decisive shot is made by trusting an energy field and a dead mentor's voice, not the targeting technology."
+      },
+      {
+        "label": "Mentor's sacrifice and inheritance",
+        "note": "An old hermit hands over a dead father's weapon, begins training, then allows himself to be killed by his former pupil so others can escape."
+      },
+      {
+        "label": "Mercenary turned committed ally",
+        "note": "A smuggler motivated by money and debt leaves, then unexpectedly returns at the critical moment to save the hero."
+      },
+      {
+        "label": "Old genres recycled as myth",
+        "note": "Serial adventure, swashbuckling rescue and archetypal roles (princess, rogue, wizard, dark lord) are rebuilt in a lived-in, worn technological setting."
+      }
+    ],
+    "questions": [
+      "Is trusting an intangible force wiser than trusting precise calculation when everything is at stake?",
+      "Can a person who acts only for payment be redeemed by a single unprompted act of loyalty?",
+      "What does a fallen mentor's death owe to the pupil who survives him?"
+    ],
+    "mood": [
+      {
+        "label": "Buoyant adventure",
+        "note": "Escapes, rescues and dogfights keep a brisk, cheerful momentum despite genocide and murder in the background."
+      },
+      {
+        "label": "Wide-eyed initiation",
+        "note": "Discoveries of a hidden mystical order and a larger galaxy are experienced through a newcomer's growing belief."
+      },
+      {
+        "label": "Clear-cut triumph",
+        "note": "Good and evil are sharply drawn, so the finale delivers uncomplicated release and a medal ceremony."
+      },
+      {
+        "label": "Menace with a ticking clock",
+        "note": "A looming superweapon and a masked, breathing enforcer create countdown tension toward the final run."
+      }
+    ],
+    "aesthetic": "Contrasts a sun-bleached desert of dust, twin-sunned light and scavenged machines with sterile white-and-grey corridors and the black void of space. Technology looks dented, dirty and second-hand, while the villain's gear is glossy black and angular. A full, swelling orchestral sound and mechanical beeps and hums carry big-scale spectacle at a fast tempo.",
+    "narrative": "Opens mid-conflict with a chase, then slows into a small domestic story before widening into a quest with a rescue and a mentor's death. Information about the hidden power and the past is delivered in measured pieces, and the villain's connection to the hero's father is only sketched. It ends in a long, escalating assault that resolves cleanly and is capped by a public celebration.",
+    "world": "A fictional galaxy in civil war, where a tyrannical empire has destroyed an old republic and its order of mystic peacekeepers. Settings range from a poor desert moon of moisture farms and smugglers' ports to a moon-sized battle station and a hidden jungle rebel base.",
+    "symbols": [
+      "Twin suns over desert",
+      "Laser sword passed down from father",
+      "Moon-sized planet-killing station",
+      "Small exhaust port flaw",
+      "Mentor's voice in the cockpit",
+      "Stolen plans hidden in a droid"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Twin suns over the desert setting is from general knowledge, not the text.",
+      "Glossy black angular villain gear, dented used look, and orchestral score with mechanical beeps are from general knowledge (text only mentions 'used future' in passing and black garb).",
+      "Jungle rebel base and white-grey corridors come from general knowledge.",
+      "Opening with a chase and the pacing details are partly from general knowledge."
+    ]
+  }
+}

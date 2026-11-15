@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-outsiders-1967",
+  "a": "dracula-1897",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Dracula's pooled letters and logs against an unseen monster and The Outsiders' single teenage essay share only the idea of a written account, which is too generic to link them.",
+    "evidence_a": "Dracula's assembled diaries, letters and ship's log",
+    "evidence_b": "Ponyboy's school essay that loops to its opening line",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both are told as written documents, but the documents work in opposite ways, many voices piecing together an enemy versus one voice processing trauma.",
+    "spoiler": false
+  }
+}

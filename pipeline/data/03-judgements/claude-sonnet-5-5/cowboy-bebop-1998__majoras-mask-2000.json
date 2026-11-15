@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__majoras-mask-2000",
+  "a": "cowboy-bebop-1998",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and some loneliness, but Bebop's cool fatalism about a past that returns differs from Majora's deadline dread and looping time, so no specific shared idea survives the swap test.",
+    "evidence_a": "Spike's listless drifting aboard the Bebop",
+    "evidence_b": "The grimacing moon and seventy-two-hour loop",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared loneliness and melancholy are generic and the structures and moods otherwise diverge.",
+    "spoiler": false
+  }
+}

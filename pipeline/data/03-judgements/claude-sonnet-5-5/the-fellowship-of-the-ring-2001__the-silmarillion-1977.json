@@ -1,0 +1,25 @@
+{
+  "pair": "the-fellowship-of-the-ring-2001__the-silmarillion-1977",
+  "a": "the-fellowship-of-the-ring-2001",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The Ring bends everyone who takes it up, so the quest is to destroy it. The Silmarils, jewels of captured light, drive a vow to recover them that ruins whole kingdoms.",
+    "evidence_a": "The One Ring, which bends everyone who takes it up",
+    "evidence_b": "The Silmarils and the vow to recover them",
+    "specificity": 4,
+    "surprise": 1,
+    "critic_objection": "Both come from Tolkien's same legendarium, so the shared idea is close to a creator and setting link and is an obvious pairing.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__to-kill-a-mockingbird-1960",
+  "a": "it-2017",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Nostalgic small-town childhood warmth cut by dread fits many coming-of-age stories, and the monster-horror of Derry and the courtroom drama of Maycomb handle it too differently for a specific shared idea.",
+    "evidence_a": "Derry summer of bike rides turning to dread",
+    "evidence_b": "Scout's wry, nostalgic memories of Maycomb",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any nostalgic coming-of-age story with dark undertones, like Stand By Me, would fit this line equally well.",
+    "spoiler": false
+  }
+}

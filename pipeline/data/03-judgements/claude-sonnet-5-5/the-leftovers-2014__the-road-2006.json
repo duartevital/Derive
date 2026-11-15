@@ -1,0 +1,25 @@
+{
+  "pair": "the-leftovers-2014__the-road-2006",
+  "a": "the-leftovers-2014",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can people live without a cause for their loss if they invent a creed to hold? The Guilty Remnant takes a silent, white-clad vow. The father and boy in The Road tell each other they carry \"the fire\".",
+    "evidence_a": "The Guilty Remnant's silent white-clad vow after the unexplained disappearance",
+    "evidence_b": "The father and boy's creed of being 'good guys' carrying 'the fire'",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The Guilty Remnant denies meaning while the fire is an affirmation of it, so the two creeds point in opposite directions and the shared question is fairly broad.",
+    "spoiler": false
+  }
+}

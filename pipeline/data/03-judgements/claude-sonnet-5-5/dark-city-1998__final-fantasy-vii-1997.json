@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__final-fantasy-vii-1997",
+  "a": "dark-city-1998",
+  "b": "final-fantasy-vii-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who are you when your memories are not yours? Murdoch in Dark City wakes with a stranger's injected past and still acts like himself. Cloud in Final Fantasy VII carries a hero's story stitched from borrowed memories.",
+    "evidence_a": "Murdoch, amnesiac given injected memories, who still acts like himself",
+    "evidence_b": "Cloud's false hero persona stitched from a dead friend's stories",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Implanted or false memory is a common science fiction trope, and the two answer the question differently, with Dark City locating the self beyond memory and Final Fantasy VII rebuilding it from truth.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__crime-and-punishment-1866",
+  "a": "american-psycho-1991",
+  "b": "crime-and-punishment-1866",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a killer's logic his own madness or his society's common sense? Raskolnikov weighs one old woman's death as a gain for many. Patrick Bateman, in a Manhattan that prices everything, calls his victims \"meat\".",
+    "evidence_a": "Patrick Bateman reducing victims to \"meat\" in 1989 Wall Street Manhattan",
+    "evidence_b": "Raskolnikov's utilitarian arithmetic of killing the old woman",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The pairing of Dostoevsky and Ellis is a well-known comparison, and the two books answer the question in opposite ways, with guilt and confession mattering in one and not in the other.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-name-of-the-rose-1980",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic, but one traps a pilot inside a machine and family while the other traps a monk-detective in an abbey maze, so the link stays at generic dread and fails the swap test.",
+    "evidence_a": "Shinji trapped in the Eva and his family",
+    "evidence_b": "the labyrinthine abbey library",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread is shared by countless works and the sources of that dread differ completely.",
+    "spoiler": false
+  }
+}

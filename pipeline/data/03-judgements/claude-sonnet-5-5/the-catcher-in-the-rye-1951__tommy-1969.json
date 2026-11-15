@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__tommy-1969",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "tommy-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve trauma that surfaces as symptom, but that is a broad category, and the handling differs: Holden's endless talk against Tommy's total shutdown, with Tommy's story turning on a cult.",
+    "evidence_a": "Holden's baseball glove covered in poems",
+    "evidence_b": "Tommy, the deaf, dumb and blind child",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Trauma expressed through avoidance fits many coming-of-age and rock-opera works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

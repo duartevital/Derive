@@ -1,0 +1,25 @@
+{
+  "pair": "omori-2020__the-legend-of-zelda-links-awakening-1993",
+  "a": "omori-2020",
+  "b": "the-legend-of-zelda-links-awakening-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Omori's pastel dreamscape, with its picnic blanket warmth, keeps breaking into gruesome red imagery. Koholint Island's sunny seaside hides nightmare creatures among its quirky residents. Comfort never feels safe in either place.",
+    "evidence_a": "Omori's picnic-blanket dreamscape with sudden gruesome intrusions",
+    "evidence_b": "Koholint Island's sunny seaside with nightmare creatures",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Cozy-yet-creepy tone is common in games with dream settings, and Omori's dread is far heavier than Link's Awakening's dry whimsy.",
+    "spoiler": false
+  }
+}

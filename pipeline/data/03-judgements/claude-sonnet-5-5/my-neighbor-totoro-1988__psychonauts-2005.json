@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__psychonauts-2005",
+  "a": "my-neighbor-totoro-1988",
+  "b": "psychonauts-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve children and unseen worlds, but Totoro soothes a child's fear of a parent's illness through gentle spirits, while Psychonauts enters minds to resolve trauma in a satirical, grotesque register, so no specific shared idea holds.",
+    "evidence_a": "Mei and Satsuki meeting forest spirits near the camphor tree",
+    "evidence_b": "Raz entering minds to resolve buried fears",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Childhood fear and fantastical worlds are broad categories that fit many children's stories.",
+    "spoiler": false
+  }
+}

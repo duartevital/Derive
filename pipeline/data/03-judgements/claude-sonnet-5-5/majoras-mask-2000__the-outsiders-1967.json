@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-outsiders-1967",
+  "a": "majoras-mask-2000",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a sad, tender tone about small lives and abandonment, which fits many works, and the loop structures differ in kind (a time loop versus an essay that restarts its opening line).",
+    "evidence_a": "Skull Kid, the lonely masked figure left behind by his friends",
+    "evidence_b": "Ponyboy, who writes the account as a school essay",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Loneliness and grief turning destructive appear in both, but the handling and context are too different to call a shared idea.",
+    "spoiler": false
+  }
+}

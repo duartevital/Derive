@@ -1,0 +1,25 @@
+{
+  "pair": "stranger-things-2016__the-outsiders-1967",
+  "a": "stranger-things-2016",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Chosen family after loss and sincere protective tenderness appear in both, but this is common to many coming-of-age stories, and the settings, plots and structures differ.",
+    "evidence_a": "Hopper adopting Eleven after his daughter's death",
+    "evidence_b": "Orphaned brothers Ponyboy, Sodapop and Darry caring for each other",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any teen story with absent parents and a found family would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

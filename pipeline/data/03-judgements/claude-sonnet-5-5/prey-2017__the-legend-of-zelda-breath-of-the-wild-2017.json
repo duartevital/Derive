@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "prey-2017",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Morgan Yu wakes with a wiped mind and pieces together past choices from optional notes and recordings. Link wakes after a hundred years and recovers his past through optional memories found while exploring. Both tell their backstory in fragments.",
+    "evidence_a": "Morgan Yu rebuilding identity from recordings and notes after memory wipe",
+    "evidence_b": "Link recovering optional memories after waking from a century",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Amnesiac protagonists who recover their past through optional fragments are common, and the two differ in tone and in why the memory is gone.",
+    "spoiler": false
+  }
+}

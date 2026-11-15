@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__se7en-1995",
+  "a": "no-country-for-old-men-2007",
+  "b": "se7en-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is stepping away from a place you cannot fix wisdom or surrender? Sheriff Bell, baffled by Anton Chigurh's killing, edges toward retirement. Detective Somerset, a week from retirement, faces a city where leaving looks like apathy.",
+    "evidence_a": "Sheriff Bell, an aging lawman who retreats from Chigurh's motiveless violence",
+    "evidence_b": "Detective Somerset, the weary veteran whose resignation reads as complicity",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The weary veteran cop facing incomprehensible evil is a common crime-thriller type, and No Country does not frame Bell's retreat as apathy the way Seven does.",
+    "spoiler": false
+  }
+}

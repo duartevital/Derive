@@ -1,0 +1,25 @@
+{
+  "pair": "the-silmarillion-1977__what-remains-of-edith-finch-2017",
+  "a": "the-silmarillion-1977",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tell of doomed lines and elegiac loss, but the curse is real and certain in The Silmarillion and deliberately ambiguous in Edith Finch, so the shared idea is only a generic doom and mourning category.",
+    "evidence_a": "The curse that drives Túrin to ruin",
+    "evidence_b": "The Finch family curse and sealed bedrooms",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fate that closes around a family appears in countless tragedies, and the two works treat the curse's reality in opposite ways.",
+    "spoiler": false
+  }
+}

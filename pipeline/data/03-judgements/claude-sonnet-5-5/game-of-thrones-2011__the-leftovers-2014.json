@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-leftovers-2014",
+  "a": "game-of-thrones-2011",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are grim, muted prestige dramas about loss, but the dread comes from different sources (sudden killing of major characters versus an unexplained disappearance), so no specific shared idea survives the swap test.",
+    "evidence_a": "Dread of sudden loss when major characters can die",
+    "evidence_b": "The unexplained Departure and its aftermath",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Loss and unease are shared only at a generic level, and the causes and handling of loss differ completely.",
+    "spoiler": false
+  }
+}

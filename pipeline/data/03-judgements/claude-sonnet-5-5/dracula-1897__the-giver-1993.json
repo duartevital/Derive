@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-giver-1993",
+  "a": "dracula-1897",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Dracula's hunters defend a community against an outside predator, while the Giver's community of Sameness hides its own killing behind the word \"released\", so the shared ideas of purity and withheld horror are too loose and differently handled.",
+    "evidence_a": "Count Dracula's invasion of England",
+    "evidence_b": "The word \"released\" in the community of Sameness",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Slow reveal of a hidden horror and a community policing itself describe many works, and the two stories point in opposite directions, with an external threat in one and an internal one in the other.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__the-perks-of-being-a-wallflower-1999",
+  "a": "story-of-your-life-1998",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair tender, confiding address with joy shadowed by loss, but this is true of many elegiac first-person stories, and the stakes differ: foreknown fate versus teenage nostalgia and a late-revealed trauma.",
+    "evidence_a": "The narrator's address to her unborn daughter",
+    "evidence_b": "Charlie's letters to an unknown friend",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared confessional address and bittersweet tone are generic, and the withheld-fact structure only works through Perks' late reveal.",
+    "spoiler": false
+  }
+}

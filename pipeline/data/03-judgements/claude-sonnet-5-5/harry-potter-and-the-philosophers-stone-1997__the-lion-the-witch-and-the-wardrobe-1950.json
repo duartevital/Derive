@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can love given freely protect someone, and what does it cost the giver? Harry's scar marks a mother's sacrifice that still shields him. Aslan's willing death in place of the traitor Edmund answers the same question.",
+    "evidence_a": "Harry's scar and his mother's protective sacrifice",
+    "evidence_b": "Aslan dying in place of the traitor Edmund at the stone table",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both reveals come late and the pairing is an obvious one, and Aslan's sacrifice is a substitution for a traitor while Harry's mother's is a protective act for her child.",
+    "spoiler": true
+  }
+}

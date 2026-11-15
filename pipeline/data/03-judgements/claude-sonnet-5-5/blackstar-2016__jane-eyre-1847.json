@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__jane-eyre-1847",
+  "a": "blackstar-2016",
+  "b": "jane-eyre-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blackstar's staged, withheld farewell and Jane Eyre's earnest first-person confession of conscience and equality share only a loose gothic shadow, with no specific idea that survives the swap test.",
+    "evidence_a": "The refrain \"I can't give everything away\"",
+    "evidence_b": "Jane's first-person address to the audience",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve secrets and dread, but Blackstar withholds on purpose while Jane Eyre confesses openly, so the link runs the opposite way.",
+    "spoiler": false
+  }
+}

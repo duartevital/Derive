@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "a": "annihilation-2014",
+  "b": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The calm observer voice and withheld truth appear in both, but this is a common horror device and the works differ in what the calm masks, so the link is too generic.",
+    "evidence_a": "The biologist's cool field-report voice",
+    "evidence_b": "Utterson's reserved, buttoned-up observation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Restrained narration heightening horror is true of countless gothic and weird fiction works, so it would hold with many substitutes.",
+    "spoiler": false
+  }
+}

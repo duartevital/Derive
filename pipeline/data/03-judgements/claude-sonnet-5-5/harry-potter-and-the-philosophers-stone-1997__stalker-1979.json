@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__stalker-1979",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "stalker-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does what you most want reveal who you are? Harry's Mirror of Erised shows him his dead family. The Room in the Zone grants the secret wish, not the spoken one. Wanting becomes a test of character.",
+    "evidence_a": "Mirror of Erised showing Harry his dead family",
+    "evidence_b": "The Room in the Zone that grants the deepest, unstated wish",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The book resolves its question fairly cleanly, while the film leaves it deeply open, so the shared question is kept open only in one.",
+    "spoiler": false
+  }
+}

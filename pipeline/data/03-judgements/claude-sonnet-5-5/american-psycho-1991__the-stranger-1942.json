@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__the-stranger-1942",
+  "a": "american-psycho-1991",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Patrick Bateman lists grooming routines and brand names in the same even voice he uses for torture. Meursault reports his mother's funeral and a killing in that same level tone. Calm narration makes every act eerie.",
+    "evidence_a": "Bateman's flat present-tense inventory of grooming and brands beside gore",
+    "evidence_b": "Meursault's level report of the vigil, funeral and the beach killing",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Flat first-person narration of violence is a recognizable mode shared by many works, and the two books differ in motive, since Bateman's voice is saturated with surface detail while Meursault's is spare.",
+    "spoiler": false
+  }
+}

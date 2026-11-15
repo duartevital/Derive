@@ -1,0 +1,25 @@
+{
+  "pair": "synecdoche-new-york-2008__the-black-parade-2006",
+  "a": "synecdoche-new-york-2008",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a dying man's life staged and reviewed, but the handling differs: Synecdoche's endless replica of a life versus The Black Parade's marching-band afterlife, so the link is mostly shared subject matter (mortality).",
+    "evidence_a": "the warehouse replica of the city",
+    "evidence_b": "the marching band as death",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Mortality and a life review are shared subject matter, while the tones (deadpan resignation versus anthemic defiance) and the mechanisms (copying a life versus a death vision) are unrelated.",
+    "spoiler": false
+  }
+}

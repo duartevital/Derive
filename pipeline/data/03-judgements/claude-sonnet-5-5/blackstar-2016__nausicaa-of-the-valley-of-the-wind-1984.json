@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__nausicaa-of-the-valley-of-the-wind-1984",
+  "a": "blackstar-2016",
+  "b": "nausicaa-of-the-valley-of-the-wind-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blackstar's staged, ambiguous farewell and Nausicaä's ecological fable of fear and coexistence share only a loose elegiac register, with no shared concrete idea.",
+    "evidence_a": "The large black star and the refrain \"I can't give everything away\"",
+    "evidence_b": "Nausicaä's sacrifice and the purifying toxic jungle",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Death and transformation across a threshold appear in both, but that is too generic and the tones and purposes differ completely.",
+    "spoiler": false
+  }
+}

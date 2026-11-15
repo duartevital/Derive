@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__the-left-hand-of-darkness-1969",
+  "a": "god-of-war-2018",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a wintry setting with guarded people growing close, but the closeness differs in kind (father and son versus wary allies), so the link rests on cold-climate setting and generic reserve.",
+    "evidence_a": "Kratos and Atreus carrying ashes to the peak",
+    "evidence_b": "Genly Ai and Estraven's trek across the ice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any cold-climate journey story with reserved characters would fit the same description.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "dark-city-1998",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both open with an amnesiac hero, but that is a shared premise, and the works answer it oppositely: Dark City says the self is not memory, while Breath of the Wild rebuilds the self by recovering memories.",
+    "evidence_a": "Murphy, who wakes with no past",
+    "evidence_b": "Link, who wakes after a hundred years",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Amnesia as a starting point is a common trope, and the tones, structures and answers differ.",
+    "spoiler": false
+  }
+}

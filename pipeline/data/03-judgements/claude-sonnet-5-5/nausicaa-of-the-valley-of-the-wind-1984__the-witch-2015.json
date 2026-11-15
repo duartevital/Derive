@@ -1,0 +1,25 @@
+{
+  "pair": "nausicaa-of-the-valley-of-the-wind-1984__the-witch-2015",
+  "a": "nausicaa-of-the-valley-of-the-wind-1984",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Fear of a forest drives both stories, but Nausicaä's jungle proves benign while The Witch's woods are truly evil, so the shared idea collapses into a generic fear-of-the-wild link.",
+    "evidence_a": "The toxic jungle that purifies soil",
+    "evidence_b": "The dark forest edge beside the Puritan farm",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Fear of the forest in one is vindicated and in the other misplaced, so the comparison misleads, and mood and aesthetic are opposite.",
+    "spoiler": false
+  }
+}

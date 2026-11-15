@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__never-let-me-go-2005",
+  "a": "doki-doki-literature-club-2017",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only shared idea is what is owed to beings made for others' use, which fits any story about artificial beings, and the club's constructed girls and the clone students are handled in opposite ways, with one a sudden collapse and the other a calm resignation.",
+    "evidence_a": "The club members who exist only to be played",
+    "evidence_b": "Kathy and the donor students raised to give organs",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both ask what is owed to made beings, but that is true of many works about artificial or constructed people, and reaching it in the first work depends on a mid-story reveal.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__persona-5-2016",
+  "a": "cyberpunk-2077-2020",
+  "b": "persona-5-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is heists and a deadline, which is genre-level, while the self-erasure and corporate city of Cyberpunk 2077 have no real counterpart in Persona 5's school-year palaces and heart-changing.",
+    "evidence_a": "The opening heist that goes wrong",
+    "evidence_b": "The Phantom Thieves' palace heists",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Heists and countdowns appear in many games, so the link would pass for any pair of crime stories.",
+    "spoiler": false
+  }
+}

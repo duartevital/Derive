@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__lolita-1955",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "lolita-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both have a self-justifying retrospective narrator and a withheld inner life, but that is generic unreliable narration, and the lawyer's helpless pity differs sharply from Humbert's predatory erasure of Lolita.",
+    "evidence_a": "The lawyer narrator and Bartleby's unexplained refusals",
+    "evidence_b": "Humbert's confession and the renaming of Dolores as Lolita",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared self-justifying first-person narration about an unknowable other is true of many confessional works, and the moral stakes here are opposite.",
+    "spoiler": false
+  }
+}

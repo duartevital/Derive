@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-outsiders-1967",
+  "a": "blackstar-2016",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blackstar's staged, ambiguous farewell and a mask-versus-self persona share only a loose link to The Outsiders' tough-as-cover teens and staged ending, and the two differ in tone, subject and stance.",
+    "evidence_a": "The album's refrain \"I can't give everything away\"",
+    "evidence_b": "Dally's hardness covering devotion to Johnny",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Performed toughness in teenage gang members is not the same as a veteran artist's authored death and shifting personas, so the link is forced.",
+    "spoiler": false
+  }
+}

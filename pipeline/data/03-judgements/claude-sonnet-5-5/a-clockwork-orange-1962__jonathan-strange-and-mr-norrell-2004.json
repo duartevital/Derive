@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__jonathan-strange-and-mr-norrell-2004",
+  "a": "a-clockwork-orange-1962",
+  "b": "jonathan-strange-and-mr-norrell-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair dark material with wry wit, but Alex's seductive first-person voice and Strange's prim, arch narration of drawing-room gossip differ in kind, and the themes diverge, so the link fails the swap test.",
+    "evidence_a": "Alex's charming direct-address narration",
+    "evidence_b": "The prim narrator reporting curses like gossip",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Black comedy over cruelty is common to many satirical novels, and these two use it for opposite ends.",
+    "spoiler": false
+  }
+}

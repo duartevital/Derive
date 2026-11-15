@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__the-giver-1993",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does forgetting a wrong dissolve the guilt? Daniel drinks a potion to wipe his own memory. Jonas's community hands all memory to a single Receiver, so everyone else cannot judge their own acts.",
+    "evidence_a": "Daniel's amnesia potion and self-written notes",
+    "evidence_b": "Jonas's community, where one Receiver holds all memory",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "One is forgetting chosen by an individual and the other is a collective policy, so the shared question may be framed more neatly than either work frames it.",
+    "spoiler": false
+  }
+}

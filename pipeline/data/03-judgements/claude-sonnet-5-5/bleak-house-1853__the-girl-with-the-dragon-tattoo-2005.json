@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__the-girl-with-the-dragon-tattoo-2005",
+  "a": "bleak-house-1853",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both expose institutional failure and hidden family secrets, but the shared idea stays at the level of genre and subject, and the concrete elements (Chancery's endless suit versus Vanger family abuse) work in different ways.",
+    "evidence_a": "The Chancery suit and Tulkinghorn's secret-gathering",
+    "evidence_b": "The Vanger family's island estate and Harriet's disappearance",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden secrets behind respectable surfaces and failing institutions describe a large share of crime and social novels.",
+    "spoiler": false
+  }
+}

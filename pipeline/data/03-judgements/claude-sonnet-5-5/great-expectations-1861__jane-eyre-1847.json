@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__jane-eyre-1847",
+  "a": "great-expectations-1861",
+  "b": "jane-eyre-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Miss Havisham's Satis House has stopped clocks and a rotting wedding dress. Thornfield has a torn bridal veil and fire. Each uses decaying bridal white inside a grand house as the Gothic image of a marriage that went wrong.",
+    "evidence_a": "Satis House, stopped clocks and rotting wedding dress",
+    "evidence_b": "Thornfield's torn wedding veil and fire",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing of two famous Victorian novels, and the ruined bride is a stock Gothic trope that other works also use.",
+    "spoiler": false
+  }
+}

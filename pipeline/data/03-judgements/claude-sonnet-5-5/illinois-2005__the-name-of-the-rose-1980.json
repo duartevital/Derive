@@ -1,0 +1,25 @@
+{
+  "pair": "illinois-2005__the-name-of-the-rose-1980",
+  "a": "illinois-2005",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.726,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both lean on archives and texts, but Illinois builds a mythic state from records and legends in warm, festive portraits, while The Name of the Rose is a closed, dread-filled murder mystery, so no specific shared idea holds.",
+    "evidence_a": "A state assembled from immigration records, crime files and folklore",
+    "evidence_b": "The labyrinthine library and the lost book on comedy",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The archive link is loose, since one celebrates records as myth and the other guards and burns them.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mrs-dalloway-1925__piranesi-2020",
+  "a": "mrs-dalloway-1925",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both sit unease under a polite surface, but Clarissa's flickering memory-laden London day and Piranesi's calm captive journal differ in cause, structure and texture, so the link is only a loose shared mood.",
+    "evidence_a": "Big Ben's half-hour strikes over a June day",
+    "evidence_b": "Piranesi's journal in the endless halls",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Polite surface over dread describes countless novels, and the two books handle memory and time in opposite ways.",
+    "spoiler": false
+  }
+}

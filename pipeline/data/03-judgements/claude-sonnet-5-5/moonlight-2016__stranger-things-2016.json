@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__stranger-things-2016",
+  "a": "moonlight-2016",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is a harmful father figure, but Juan's care is entangled with the drug trade while Papa's lab abuses a child, and the tone, structure and look differ, so the overlap is too thin.",
+    "evidence_a": "Juan, the dealer who feeds and teaches the boy",
+    "evidence_b": "Papa, the lab director who trains Eleven",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Juan is a genuinely tender protector and Papa is an abuser, so pairing them as the same idea about complicit care is a stretch.",
+    "spoiler": false
+  }
+}

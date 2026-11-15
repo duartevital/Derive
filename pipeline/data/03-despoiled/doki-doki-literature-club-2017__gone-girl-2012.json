@@ -1,0 +1,12 @@
+{
+  "pair": "doki-doki-literature-club-2017__gone-girl-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "despoil.v3",
+  "before": "Sayori's bubbly best-friend cheer hides depression, and courting a partner exposes the damage. Amy's diary and her \"Cool Girl\" act in Gone Girl work the same way, a curated ideal woman whose courtship turns harmful.",
+  "fixed": [
+    "style: , and"
+  ],
+  "explanation": "Sayori's bubbly best-friend cheer hides depression. Amy's diary and her \"Cool Girl\" act work the same way, a curated ideal woman whose courtship turns harmful.",
+  "spoiler": false,
+  "changed": "Split the \", and\" clause into two sentences; dropped the redundant title."
+}

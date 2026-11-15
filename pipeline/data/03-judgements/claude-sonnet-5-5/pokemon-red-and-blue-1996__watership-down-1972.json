@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-red-and-blue-1996__watership-down-1972",
+  "a": "pokemon-red-and-blue-1996",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a small-creature protagonist group, a journey, and a rival or enemy, which are generic, and the tones and themes otherwise diverge.",
+    "evidence_a": "Rival who picks the type-advantaged starter",
+    "evidence_b": "General Woundwort's police-state warren",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve animals and a journey across a landscape, but that is only shared subject matter.",
+    "spoiler": false
+  }
+}

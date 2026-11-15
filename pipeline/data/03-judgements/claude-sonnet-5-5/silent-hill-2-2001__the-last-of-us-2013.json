@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__the-last-of-us-2013",
+  "a": "silent-hill-2-2001",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "James searches Silent Hill for his dead wife. Joel escorts Ellie across a ruined country after losing his daughter. Grief-driven love hides a harm in both, so you end up carrying the guilt yourself.",
+    "evidence_a": "James, following the letter from his dead wife through Silent Hill",
+    "evidence_b": "Joel, escorting Ellie after losing his daughter",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The shared complicity is reached only through each ending, and the two harms are very different, a repressed mercy killing versus a knowing rescue and lie.",
+    "spoiler": true
+  }
+}

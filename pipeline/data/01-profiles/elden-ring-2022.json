@@ -1,0 +1,81 @@
+{
+  "id": "elden-ring-2022",
+  "qid": "Q64826862",
+  "title": "Elden Ring",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Elden_Ring",
+    "revision_id": 1384558951
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Power that corrupts its holders",
+        "note": "Each ruling demigod carries a shard of a shattered force of order, and that shard corrupts them, so the quest to restore order means defeating those it has warped."
+      },
+      {
+        "label": "Restoration versus burning it down",
+        "note": "The goal of repairing the broken order is blocked by a wall of thorns, and getting past it requires setting the sacred tree on fire and destroying what was meant to be mended."
+      },
+      {
+        "label": "Exile and conditional belonging",
+        "note": "The protagonist is one of the Tarnished, exiles summoned back after a catastrophe, and is helped only by figures who attach their own conditions to that help."
+      },
+      {
+        "label": "Many endings, no clean victory",
+        "note": "After the final fights, the protagonist chooses among six outcomes, from ruling alone or with allies to letting the order be dissolved or destroying the whole realm with a frenzied flame."
+      },
+      {
+        "label": "Self-directed mastery through failure",
+        "note": "Death costs the accumulated currency of growth unless it is recovered, and threats can be avoided, outleveled or approached by stealth, so progress is measured by the player's own choices."
+      },
+      {
+        "label": "Fragmentary inherited history",
+        "note": "The backstory of a vanished queen, her warring children and a hidden consort is told sparsely and cryptically, with side-stories carrying more weight than any grand plot."
+      }
+    ],
+    "questions": [
+      "Is it better to repair a corrupted order or to let it be destroyed?",
+      "Can help freely offered ever be separated from the debts and conditions attached to it?",
+      "What does it mean to claim rule over a world whose previous ruler abandoned it?"
+    ],
+    "mood": [
+      {
+        "label": "Lonely awe",
+        "note": "Vast landscapes of plains, ruins and wasteland are crossed mostly alone on horseback, with few people to meet along the way."
+      },
+      {
+        "label": "Punishing tension",
+        "note": "Dying loses hard-won resources, and the threat of permanent loss hangs over every encounter with a powerful boss."
+      },
+      {
+        "label": "Curious freedom",
+        "note": "The person experiencing it can leave a blocked path, wander elsewhere and return stronger, so discovery feels self-directed."
+      },
+      {
+        "label": "Melancholy decay",
+        "note": "Ruined cities, a scorched sacred tree and a shattered corpse give the ending a sense of grandeur already lost."
+      }
+    ],
+    "aesthetic": "By the text's account, the look moves from grassy plains and ancient ruins to a wasteland of undead monsters, then to a ruined city and a burning giant tree. The scale is very large, with huge structures built across the landscape, and a dark-fantasy density of ornament and decay. Warm points of golden grace and fire stand out against the ruin, and the pace alternates between quiet travel and sudden, violent combat.",
+    "narrative": "The work is a wide, open structure. The protagonist can roam freely and in almost any order, while a spine of defeating demigods, collecting shards of power and reaching a central tree runs through it. It withholds explanation: the history comes in fragments, the central goal turns out to be blocked, and the only way forward is a destructive one. It ends in a choice among six different fates, which depend on the protagonist's earlier actions.",
+    "world": "The Lands Between is a fantasy landmass once held in order by an immortal queen. It is now divided among her demigod children, each ruling a region, beneath a colossal sacred tree.",
+    "symbols": [
+      "a giant sacred tree that is later burned",
+      "a wall of thorns",
+      "shattered shards of a ring of order",
+      "golden checkpoints of grace",
+      "a steed carrying the protagonist across open land",
+      "flames of ruin and frenzy"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Golden light of the checkpoints and the warm-versus-ruin colour contrast is inferred from general knowledge.",
+      "The 'dark-fantasy density of ornament' and 'huge structures' tone are partly general impressions beyond the text.",
+      "The six endings include a 'frenzied flame' destroying the realm, which is in the text; the idea that figures offer help with conditions is drawn from the Melina example only."
+    ]
+  }
+}

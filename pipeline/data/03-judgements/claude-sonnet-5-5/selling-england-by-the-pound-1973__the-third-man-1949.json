@@ -1,0 +1,25 @@
+{
+  "pair": "selling-england-by-the-pound-1973__the-third-man-1949",
+  "a": "selling-england-by-the-pound-1973",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a wry, playful tone over pessimistic material, which fits many works, and the concrete elements (England's folk loss versus a divided postwar Vienna) share no specific idea.",
+    "evidence_a": "Whimsical, snooty irony over gloomy national loss",
+    "evidence_b": "Jangling plucked folk-like score against grim events",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dark humour over dread is a generic tonal pairing, and the two works differ in setting, subject and sound.",
+    "spoiler": false
+  }
+}

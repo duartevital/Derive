@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__the-stranger-1942",
+  "a": "crime-and-punishment-1866",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both follow a killer's guilt, but Raskolnikov's feverish, theory-driven conscience and Meursault's flat, unrepentant detachment are opposites in mood, aesthetic and stance, so the overlap is mostly the shared category of the murderer's story.",
+    "evidence_a": "Raskolnikov's fever and guilt after the axe murder",
+    "evidence_b": "Meursault's flat, unrepentant narration",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The contrast between guilt that overwhelms and guilt that is absent is a pairing anyone would make, and it rests on opposite treatments rather than a shared idea.",
+    "spoiler": false
+  }
+}

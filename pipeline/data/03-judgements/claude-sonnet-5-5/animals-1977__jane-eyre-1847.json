@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__jane-eyre-1847",
+  "a": "animals-1977",
+  "b": "jane-eyre-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mary Whitehouse, the house-proud moral campaigner mocked in \"Pigs (Three Different Ones)\", has a double in Mr Brocklehurst, who starves Lowood's children in God's name while his family lives in comfort. Piety is the target of the anger.",
+    "evidence_a": "Mary Whitehouse, the smug moral campaigner in \"Pigs\"",
+    "evidence_b": "Mr Brocklehurst at Lowood school",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hypocritical pious authority is a common target in satire and Victorian fiction, and it is a minor strand in each work rather than its core.",
+    "spoiler": false
+  }
+}

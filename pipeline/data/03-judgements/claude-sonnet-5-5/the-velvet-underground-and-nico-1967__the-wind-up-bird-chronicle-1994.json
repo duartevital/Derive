@@ -1,0 +1,25 @@
+{
+  "pair": "the-velvet-underground-and-nico-1967__the-wind-up-bird-chronicle-1994",
+  "a": "the-velvet-underground-and-nico-1967",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Extremes are told without raising the temperature, which makes them colder. The chanted voice of the narrator hunting a dealer matches the calm wartime testimony of a man skinned alive, told into Toru Okada's quiet suburb.",
+    "evidence_a": "Deadpan chanted voice of the narrator waiting for the dealer",
+    "evidence_b": "Calm testimony of a man skinned alive, heard by Toru Okada",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan delivery of horror is a common device, and the two works use it for different ends, one for voyeuristic detachment and the other for inherited history.",
+    "spoiler": false
+  }
+}

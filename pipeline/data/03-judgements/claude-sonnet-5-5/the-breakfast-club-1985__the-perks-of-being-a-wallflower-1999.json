@@ -1,0 +1,25 @@
+{
+  "pair": "the-breakfast-club-1985__the-perks-of-being-a-wallflower-1999",
+  "a": "the-breakfast-club-1985",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas (teens bonding through confession, hidden family pain, doubt that the belonging will last) fit most coming-of-age stories about high school, and the strongest specific link in the book depends on a late reveal.",
+    "evidence_a": "The Saturday detention confessions in the library",
+    "evidence_b": "Charlie's letters about his older friend group",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an obvious genre pairing, and the swap test fails because any teen drama about outsiders finding a group would fit the same sentence.",
+    "spoiler": false
+  }
+}

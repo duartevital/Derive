@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__the-matrix-1999",
+  "a": "deus-ex-2000",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared paranoia and a hidden controlling power are cyberpunk conspiracy staples, and the specifics diverge: Deus Ex's betrayal by an employer and its world-ruling choice have no counterpart in the Matrix's simulation and prophecy.",
+    "evidence_a": "JC Denton's kill switch and betrayal by his own agency",
+    "evidence_b": "Neo's body in a pod and the red or blue pill",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any cyberpunk conspiracy story from around 1999 would fit this paranoia link equally well.",
+    "spoiler": false
+  }
+}

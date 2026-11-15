@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__grim-fandango-1998",
+  "a": "fargo-1996",
+  "b": "grim-fandango-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan dark humor with menace and a warm ending, but that tonal blend is common to many dark comedies, and the settings, themes and looks are otherwise unrelated.",
+    "evidence_a": "Deadpan tone around the woodchipper and the argument over a car",
+    "evidence_b": "Wry gallows humor about paperwork and sales quotas",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy over violence with a warm close fits countless works, so the pairing rests on a generic tone.",
+    "spoiler": false
+  }
+}

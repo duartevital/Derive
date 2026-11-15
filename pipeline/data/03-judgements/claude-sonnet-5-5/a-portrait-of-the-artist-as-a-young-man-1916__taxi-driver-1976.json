@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__taxi-driver-1976",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Stephen Dedalus refuses church, school and family and recasts his isolation as a priestly calling, vowed in his diary. Travis Bickle turns his sleepless loneliness into a mission to cleanse the city, voiced through his journal.",
+    "evidence_a": "Stephen Dedalus, the artist as priest, and his diary entries",
+    "evidence_b": "Travis Bickle's cleansing mission and diary voice-over",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Stephen's calling is aesthetic and Travis's is violent, so pairing them risks flattening a huge moral difference into a shared diary device.",
+    "spoiler": false
+  }
+}

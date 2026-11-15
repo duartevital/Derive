@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__red-dead-redemption-2-2018",
+  "a": "dracula-1897",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow dread and end with a solemn sacrificial close, but the shared mood is generic and their concrete elements (a vampire hunt versus an outlaw gang's decline) share no specific idea.",
+    "evidence_a": "Creeping dread from a wrecked ship and wasting illness",
+    "evidence_b": "Slow-burning dread from Arthur's cough and Dutch's paranoia",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and an ending of sacrifice appear in countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__zodiac-2007",
+  "a": "lost-2004",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a pile of coincidences add up to meaning or proof? Lost's recurring six numbers make chance look like design. Zodiac's suspect fits by birthday and watch logo, yet no fingerprint or DNA ever confirms him.",
+    "evidence_a": "The recurring sequence of six numbers and the survivors' intertwined pasts",
+    "evidence_b": "The prime suspect who fits by birthday and watch logo but never matches fingerprints or DNA",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Lost treats coincidence as possible cosmic destiny while Zodiac treats it as a forensic problem of guilt, so the shared question is framed in quite different registers.",
+    "spoiler": false
+  }
+}

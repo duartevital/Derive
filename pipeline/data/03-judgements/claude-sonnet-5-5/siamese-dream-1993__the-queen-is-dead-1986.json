@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-queen-is-dead-1986",
+  "a": "siamese-dream-1993",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair despair with dense layered guitars and an opening attack on an institution, but the shared ground is generic alt-rock confessional gloom, while the humour, satire and performed martyrdom of one have no match in the other.",
+    "evidence_a": "Opening attack on the industry, walls of layered guitars",
+    "evidence_b": "Opening anti-monarchist broadside, interlaced jangling guitars",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The fame and pressure theme is real on both sides, but one album treats it as sincere collapse and the other as wry performance, so the idea is not truly shared.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__portal-2007",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you trust the voice that guides you through the trials? Senua's whispering voices warn, mock and sometimes lie. GLaDOS promises cake through the tests while her cheer hides the danger.",
+    "evidence_a": "Senua's conflicting voices that warn, mock and sometimes lie",
+    "evidence_b": "GLaDOS promising cake over increasingly lethal tests",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Senua's voices are inside her mind and GLaDOS is an external captor, so the shared untrustworthy guide is a loose match, and many games use unreliable narrators.",
+    "spoiler": false
+  }
+}

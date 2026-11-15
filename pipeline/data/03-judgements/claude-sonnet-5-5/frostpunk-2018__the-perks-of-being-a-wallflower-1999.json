@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__the-perks-of-being-a-wallflower-1999",
+  "a": "frostpunk-2018",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Frostpunk's ruling-over-a-freezing-city dread and moral burden has no real counterpart in the diary-like teenage confessions of Charlie in the Pittsburgh suburb, and the shared snow and fragile warmth is only surface overlap.",
+    "evidence_a": "Hope and discontent gauges in the frozen city",
+    "evidence_b": "Charlie's dated letters to an unknown friend",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both mix dread with fragile moments of warmth, but that mood combination is common and the sources of it are unrelated.",
+    "spoiler": false
+  }
+}

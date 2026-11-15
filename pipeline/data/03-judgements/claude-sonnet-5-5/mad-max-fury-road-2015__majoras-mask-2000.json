@@ -1,0 +1,25 @@
+{
+  "pair": "mad-max-fury-road-2015__majoras-mask-2000",
+  "a": "mad-max-fury-road-2015",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a loose sense of a looping structure and constant pressure, which fits many chase and deadline stories, and the tones and themes otherwise diverge.",
+    "evidence_a": "The outbound-and-return journey of the rig",
+    "evidence_b": "The seventy-two-hour loop under the grimacing moon",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A route that returns to its start and a time loop that resets are different structural ideas, so linking them is a stretch.",
+    "spoiler": false
+  }
+}

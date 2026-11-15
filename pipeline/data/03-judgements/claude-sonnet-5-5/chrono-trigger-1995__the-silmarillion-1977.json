@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-trigger-1995__the-silmarillion-1977",
+  "a": "chrono-trigger-1995",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is a proud kingdom drowned by its grasp for power (Zeal, Númenor), but that is a generic hubris-and-Atlantis motif, and the moods differ sharply (brisk and warm against austere and distant).",
+    "evidence_a": "Zeal, the floating ice-age kingdom powered by the sleeping creature",
+    "evidence_b": "the sea-kings' island that sinks after grasping for deathlessness",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story with a hubristic sunken kingdom would fit the same sentence, and the sinking is a mid-story or late event.",
+    "spoiler": false
+  }
+}

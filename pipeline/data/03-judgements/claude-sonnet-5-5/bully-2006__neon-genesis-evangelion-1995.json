@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__neon-genesis-evangelion-1995",
+  "a": "bully-2006",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bully's cartoonish school-clique conquest and Evangelion's trauma-laden giant-robot piloting share only loose overlaps like a teenage protagonist and a late kiss, with opposite tones and no shared specific idea.",
+    "evidence_a": "Jimmy conquering school cliques",
+    "evidence_b": "Shinji piloting Eva for his father",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap is just teenage protagonists and a betrayal or kiss motif, which fits countless coming-of-age works.",
+    "spoiler": false
+  }
+}

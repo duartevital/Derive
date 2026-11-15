@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__roadside-picnic-1972",
+  "a": "doki-doki-literature-club-2017",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a general sense of dread and moral compromise, but one is a meta-fictional dating story and the other a scavenger tale about indifferent aliens, so no specific shared idea holds.",
+    "evidence_a": "The pastel literature club collapsing into glitches",
+    "evidence_b": "Redrick Schuhart, the stalker, in the Zone",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve beings or forces that do not care about the people dealing with them, but that is too vague to carry a line.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__double-indemnity-1944",
+  "a": "doki-doki-literature-club-2017",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both address a confession or plea to a specific listener, but Doki Doki's direct address to the player is a meta-fictional break while Double Indemnity's dictaphone is a framing device, so the shared idea is too thin.",
+    "evidence_a": "A closing song sung to the real person",
+    "evidence_b": "Recorded confession on a dictaphone",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only overlap is addressing someone directly, which does not describe a shared structure, mood or theme in any meaningful way.",
+    "spoiler": false
+  }
+}

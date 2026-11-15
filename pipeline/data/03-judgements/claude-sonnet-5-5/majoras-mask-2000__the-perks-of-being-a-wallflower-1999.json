@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-perks-of-being-a-wallflower-1999",
+  "a": "majoras-mask-2000",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry bittersweet tenderness about small personal sorrows, but this is a broad mood that many works share, and the concrete elements (the looping moon countdown, the diary letters) do not connect.",
+    "evidence_a": "Side characters' scheduled sorrows in Clock Town",
+    "evidence_b": "Charlie's letters about a school year ending",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared melancholy is generic and holds for countless coming-of-age or elegiac works.",
+    "spoiler": false
+  }
+}

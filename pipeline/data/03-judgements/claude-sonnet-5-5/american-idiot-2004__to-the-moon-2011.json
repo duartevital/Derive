@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__to-the-moon-2011",
+  "a": "american-idiot-2004",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is forgetting a loved one's name or origin, which sits in each ending, while the loud, theatrical post-9/11 punk rage and the quiet, tender memory-editing story share no mood, look or structure.",
+    "evidence_a": "The protagonist forgetting the name of the person he lost",
+    "evidence_b": "A spouse leaving clues about a first meeting the partner cannot recall",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Memory loss as dissolution of identity is a thin, ending-dependent link that applies to many works.",
+    "spoiler": false
+  }
+}

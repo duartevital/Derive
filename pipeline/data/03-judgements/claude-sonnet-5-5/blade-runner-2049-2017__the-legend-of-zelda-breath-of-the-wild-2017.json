@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "blade-runner-2049-2017",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a protagonist reconstructing identity from traces of a past, but one follows a planted memory through a linear investigation and the other recovers lost memories through open exploration, so the shared idea stays too generic.",
+    "evidence_a": "K's planted memory and the toy horse",
+    "evidence_b": "Link's optional recovered memories",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Memory and identity recovery is a common trope, and the two handle it in opposite ways: false memory versus lost memory.",
+    "spoiler": false
+  }
+}

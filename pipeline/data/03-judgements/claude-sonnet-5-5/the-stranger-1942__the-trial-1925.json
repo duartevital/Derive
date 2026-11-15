@@ -1,0 +1,25 @@
+{
+  "pair": "the-stranger-1942__the-trial-1925",
+  "a": "the-stranger-1942",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Meursault is judged by a court that cares less about his killing than about his dry eyes at his mother's burial. Josef K. is prosecuted for an offence never named. Each trial punishes who the man seems to be.",
+    "evidence_a": "Meursault's trial built on his failure to mourn at his mother's burial",
+    "evidence_b": "Josef K.'s prosecution for an offence never named",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is the most obvious pairing of two canonical absurdist trial novels, and the Kafka court has no charge at all while Meursault really did kill someone.",
+    "spoiler": false
+  }
+}

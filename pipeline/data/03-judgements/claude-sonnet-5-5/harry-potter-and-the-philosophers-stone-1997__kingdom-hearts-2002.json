@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__kingdom-hearts-2002",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "kingdom-hearts-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is that love or friendship beats raw power in a young hero's story, which fits many youth fantasies and gives no specific link between Harry's mirror or scar and Sora's keyblade or keyholes.",
+    "evidence_a": "Harry's protection from his mother's sacrifice",
+    "evidence_b": "Sora's keyblade regained through friendship",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Love-as-power is a generic youth fantasy trope, and the two works handle it with different mechanics and tones.",
+    "spoiler": false
+  }
+}

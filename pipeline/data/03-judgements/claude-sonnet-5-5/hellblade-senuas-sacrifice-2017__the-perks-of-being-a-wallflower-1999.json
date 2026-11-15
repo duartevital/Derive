@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__the-perks-of-being-a-wallflower-1999",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Senua's hallucinations deliver her past out of order until she faces its centre. Charlie's flat letters and numb spells hide a childhood wound until late. In each, earlier behaviour reads differently once it is named.",
+    "evidence_a": "Senua's hallucinations surfacing backstory out of order",
+    "evidence_b": "Charlie's letters and numb dissociative spells",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Withholding a central trauma until late is a common device in many trauma stories, so the link is only moderately specific.",
+    "spoiler": true
+  }
+}

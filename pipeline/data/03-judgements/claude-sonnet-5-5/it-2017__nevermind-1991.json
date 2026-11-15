@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__nevermind-1991",
+  "a": "it-2017",
+  "b": "nevermind-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Pennywise's whispered nursery tune and jerky, comic menace make laughter and dread arrive together. Nevermind's kid-simple sweet hooks over ugly distortion do the same. Its quiet verses snap loud like It's sudden lunges.",
+    "evidence_a": "Pennywise's whispered nursery tune and sudden lunges after quiet build-ups",
+    "evidence_b": "Childlike melodies under distortion, quiet verse exploding into loud chorus",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Quiet-loud dynamics and childlike sweetness over menace are common in horror films and rock albums, so the match leans on a general device.",
+    "spoiler": false
+  }
+}

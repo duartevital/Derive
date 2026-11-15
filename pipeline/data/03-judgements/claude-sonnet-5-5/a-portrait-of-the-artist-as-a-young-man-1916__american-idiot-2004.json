@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__american-idiot-2004",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "american-idiot-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a young man fleeing home with an open ending, but that is a generic coming-of-age pattern, and the institutions, tone and form differ too much for a specific shared idea.",
+    "evidence_a": "Stephen's exile from Ireland",
+    "evidence_b": "The suburban teen who flees to the city",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Leaving home to find oneself fits countless coming-of-age works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

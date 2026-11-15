@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-downward-spiral-1994",
+  "a": "siamese-dream-1993",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dense, loud-versus-quiet 90s rock albums about a mind in crisis, but the surfaces are opposite (glossy layered guitars versus cold industrial grime), so the overlap stays at genre and era.",
+    "evidence_a": "Walls of layered guitars",
+    "evidence_b": "Whisper-to-scream voice and industrial roar",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Claustrophobic density and despair describe many 90s alternative albums, so the line adds nothing the pairing does not already suggest.",
+    "spoiler": false
+  }
+}

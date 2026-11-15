@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__outer-wilds-2019",
+  "a": "lost-2004",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both layer mysteries and reconstruct a vanished group's project from recorded fragments, but that is a general mystery-box pattern, and the tone, structure and answers differ.",
+    "evidence_a": "Orientation films from abandoned research stations",
+    "evidence_b": "Branching spiral wall-writing of the dead",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any puzzle-driven mystery with ruins and found documents would fit the same line, and Outer Wilds resolves its mystery while Lost leaves it open.",
+    "spoiler": false
+  }
+}

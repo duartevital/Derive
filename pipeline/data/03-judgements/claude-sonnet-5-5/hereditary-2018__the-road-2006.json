@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-road-2006",
+  "a": "hereditary-2018",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve what parents pass to children, but Hereditary's coerced, sinister inheritance and The Road's loving, protective one differ in handling, and the link is too loose to hold up.",
+    "evidence_a": "Annie's dead mother's plan for the family",
+    "evidence_b": "The father teaching the boy to use the revolver's two rounds",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Inheritance means opposite things here: a parent using a child as a vessel versus a parent trying to save a child, so the shared idea is only a surface keyword.",
+    "spoiler": false
+  }
+}

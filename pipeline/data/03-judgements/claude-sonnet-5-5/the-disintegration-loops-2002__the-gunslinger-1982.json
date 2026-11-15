@@ -1,0 +1,25 @@
+{
+  "pair": "the-disintegration-loops-2002__the-gunslinger-1982",
+  "a": "the-disintegration-loops-2002",
+  "b": "the-gunslinger-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a slow, bleak, hypnotic quality, but that is a loose shared tone, and the concrete elements (tape loops shedding oxide versus a desert chase and a child's fall) share no specific idea.",
+    "evidence_a": "Tape loops shedding their coating",
+    "evidence_b": "The gunslinger's desert pursuit",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Slow, austere, desolate tone is shared by countless works, so the link would not survive the swap test.",
+    "spoiler": false
+  }
+}

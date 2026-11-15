@@ -1,0 +1,25 @@
+{
+  "pair": "ready-to-die-1994__the-marshall-mathers-lp-2000",
+  "a": "ready-to-die-1994",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair humorous swagger with violence and unease, but this is common to many confessional rap albums, and the aims differ: Ready to Die shows costs of a dealing life, while the Marshall Mathers LP stages persona and provocation.",
+    "evidence_a": "Charming swagger over homicide stories",
+    "evidence_b": "Gleeful menace and horror-comic violence",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is an obvious same-genre pairing, and the shared humor-plus-menace mood fits many rap albums.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__in-the-aeroplane-over-the-sea-1998",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "in-the-aeroplane-over-the-sea-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Stephen Dedalus's childhood begins as raw sensations of warmth, wet and smell, then meets the hell sermon. Aeroplane's memories of skin against grass sit beside sexual awakening and religious fanaticism, so innocence never stays clean.",
+    "evidence_a": "Stephen Dedalus's sensory infancy and the hell sermon",
+    "evidence_b": "Skin against grass memories beside religious fanaticism and sexual awakening",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Aeroplane is centered on love, grief and Anne Frank, and is not a developmental arc, so the coming-of-age overlap is only one strand of it.",
+    "spoiler": false
+  }
+}

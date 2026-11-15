@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__the-last-of-us-2013",
+  "a": "enders-game-1985",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a child be spent for humanity's survival without being asked? Ender is shaped by his commanders into a weapon and kept ignorant. Ellie, whose body may hold a cure, is never consulted.",
+    "evidence_a": "Ender, a gifted child manipulated by his commanders at the orbiting training station",
+    "evidence_b": "Ellie, the fourteen-year-old whose body holds the cure and who is never asked",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Ender is trained and deceived while Ellie is escorted and protected, so the adults' roles differ and the parallel is loose.",
+    "spoiler": false
+  }
+}

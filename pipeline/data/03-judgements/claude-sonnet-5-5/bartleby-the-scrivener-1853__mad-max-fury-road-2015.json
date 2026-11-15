@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__mad-max-fury-road-2015",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "mad-max-fury-road-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's passive refusal and a clerk's isolation in a cramped office have no real counterpart in Fury Road's relentless, kinetic escape, so any link rests on loose ideas like compassion versus survival.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Max's rescue partnership with Furiosa",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only overlap is a generic theme of charity under a harsh social order, and the two works treat it in opposite registers.",
+    "spoiler": false
+  }
+}

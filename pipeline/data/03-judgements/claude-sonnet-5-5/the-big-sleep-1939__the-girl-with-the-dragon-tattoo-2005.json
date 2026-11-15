@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-girl-with-the-dragon-tattoo-2005",
+  "a": "the-big-sleep-1939",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Old General Sternwood hires Marlowe over a small blackmail matter. Old Henrik Vanger hires Blomkvist over a disappearance from decades ago. Each rich patriarch's errand leads an outsider into his own family's hidden depravity.",
+    "evidence_a": "General Sternwood hiring Marlowe over a blackmail job",
+    "evidence_b": "Henrik Vanger hiring Blomkvist to investigate the disappearance on the island estate",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "A rich patriarch hiring a detective to expose his family's secrets is a common mystery setup, and the books differ sharply in tone, politics and how central plot is.",
+    "spoiler": false
+  }
+}

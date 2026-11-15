@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-godfather-1972",
+  "a": "the-big-sleep-1939",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both show polite menace in a corrupt world, but that is shared crime-genre texture, and their protagonists and arcs pull in opposite directions (a decent outsider versus a heir who becomes the rot).",
+    "evidence_a": "Seedy menace under polite conversations",
+    "evidence_b": "Hushed menace of the favor request",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing rests on generic crime-genre menace, and the two stories treat corruption and the protagonist's fate in opposite ways.",
+    "spoiler": false
+  }
+}

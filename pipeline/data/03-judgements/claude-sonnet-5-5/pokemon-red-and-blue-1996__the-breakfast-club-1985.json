@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-red-and-blue-1996__the-breakfast-club-1985",
+  "a": "pokemon-red-and-blue-1996",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.71,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose links such as rivalry, youth and a social ladder, and nothing specific ties Pokémon's collecting and badges to The Breakfast Club's labels and confessions.",
+    "evidence_a": "The eight badges and the rival",
+    "evidence_b": "The essay on who you think you are",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve young people sorted into categories, but that is too generic to hold up, since Pokémon sorts creatures and not people.",
+    "spoiler": false
+  }
+}

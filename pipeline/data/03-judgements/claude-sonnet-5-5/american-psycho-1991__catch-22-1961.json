@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__catch-22-1961",
+  "a": "american-psycho-1991",
+  "b": "catch-22-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Commerce breeds violence with no hatred behind it. Milo's syndicate in Catch-22 chases profit until its planes bomb its own camp. Patrick Bateman in American Psycho ranks and consumes people like goods.",
+    "evidence_a": "Patrick Bateman reducing victims to \"meat\" and status-ranked goods",
+    "evidence_b": "Milo's syndicate hiring enemy pilots to bomb its own base",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Capitalism as a source of violence is a broad satirical theme, and Bateman's violence is personal and pathological while Milo's is incidental greed.",
+    "spoiler": false
+  }
+}

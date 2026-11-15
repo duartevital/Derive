@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__neuromancer-1984",
+  "a": "cowboy-bebop-1998",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature drifting outlaw leads and neon port-city grit, but that is shared genre texture, and the leads' despair differs (lost lover versus lost ability to work).",
+    "evidence_a": "Spike's listlessness after losing the woman he loved",
+    "evidence_b": "Case, damaged so he can no longer work",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "An obvious cyberpunk pairing whose shared traits (burned-out outlaw, neon cities, crew of misfits) hold for many works in the genre.",
+    "spoiler": false
+  }
+}

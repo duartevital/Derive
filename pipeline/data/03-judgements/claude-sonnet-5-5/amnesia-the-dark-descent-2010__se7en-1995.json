@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__se7en-1995",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "se7en-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve complicity and oppressive dread, but Daniel's chosen amnesia and the detective's weary resignation are different kinds of guilt, and the dread is generic to horror and thrillers.",
+    "evidence_a": "Amnesia potion that wipes the protagonist's memory",
+    "evidence_b": "The veteran detective's resignation as complicity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Forgetting your own crime and passively tolerating others' crimes are different ideas, and any link between them is stretched, with the strongest parallels depending on late reveals.",
+    "spoiler": false
+  }
+}

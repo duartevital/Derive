@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__majoras-mask-2000",
+  "a": "game-of-thrones-2011",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Houses fight over the Iron Throne while winter gathers beyond the Wall. Clock Town's residents bicker over a festival while the moon falls. In both, a known doom approaches and people stay absorbed in private concerns.",
+    "evidence_a": "Houses fighting over the Iron Throne while winter gathers beyond the Wall",
+    "evidence_b": "Clock Town arguing over the festival as the grimacing moon descends",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "In Game of Thrones the northern threat is a background strand, while in Majora's Mask the doom is the central clock, so the weight of the idea differs.",
+    "spoiler": false
+  }
+}

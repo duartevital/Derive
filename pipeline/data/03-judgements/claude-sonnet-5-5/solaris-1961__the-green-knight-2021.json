@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1961__the-green-knight-2021",
+  "a": "solaris-1961",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Solaris is about an incomprehensible alien mind mirroring its observers, while The Green Knight is about honour and courage in Arthurian myth, so only a loose shared sense of facing a personal reckoning links them.",
+    "evidence_a": "Kelvin's dead lover rebuilt from memory",
+    "evidence_b": "Gawain's beheading bargain and vision of a hollow reign",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve confronting a personal reckoning, but that is true of many works and the mechanisms and questions differ entirely.",
+    "spoiler": false
+  }
+}

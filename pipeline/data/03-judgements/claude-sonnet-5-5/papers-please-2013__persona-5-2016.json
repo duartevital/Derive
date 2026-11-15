@@ -1,0 +1,25 @@
+{
+  "pair": "papers-please-2013__persona-5-2016",
+  "a": "papers-please-2013",
+  "b": "persona-5-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve unjust institutions and daily time pressure, but Papers, Please is about a cog's complicity in the booth while Persona 5 is about rebels attacking abusers, so the shared idea stays at the level of category.",
+    "evidence_a": "The checkpoint booth and its approve and deny stamps",
+    "evidence_b": "Palaces of corrupt adults and calendar deadlines",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calling both works about unjust authority is generic, and their moods and moral stances (grim complicity versus defiant swagger) are opposed.",
+    "spoiler": false
+  }
+}

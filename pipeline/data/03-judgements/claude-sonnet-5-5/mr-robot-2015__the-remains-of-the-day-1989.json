@@ -1,0 +1,25 @@
+{
+  "pair": "mr-robot-2015__the-remains-of-the-day-1989",
+  "a": "mr-robot-2015",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A lonely man tells his own story and cannot face it. Elliot's voice-over to an imagined friend and Stevens's formal recollections on his drive west both let the truth leak past what the narrator admits.",
+    "evidence_a": "Elliot's confessional voice-over addressed to an imagined friend",
+    "evidence_b": "Stevens's recollections on his motoring journey west",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Unreliable first-person narration is common, and Elliot's unreliability comes from illness while Stevens's comes from self-justification.",
+    "spoiler": false
+  }
+}

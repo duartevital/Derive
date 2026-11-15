@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__the-girl-with-the-dragon-tattoo-2005",
+  "a": "dummy-1994",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread is the only overlap, and it is a broad label. Dummy's spare, silent, nocturnal texture is nothing like the book's documentary, informational procedural tone.",
+    "evidence_a": "Spy-film tension under a wounded, fragile voice",
+    "evidence_b": "Pressed flowers and a hidden torture chamber",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are cold and nocturnal, but that holds for countless noir works and the dread comes from entirely different sources.",
+    "spoiler": false
+  }
+}

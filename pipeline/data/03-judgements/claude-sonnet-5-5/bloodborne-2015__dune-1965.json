@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__dune-1965",
+  "a": "bloodborne-2015",
+  "b": "dune-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a precious substance (blood, spice) that powers an empire, but the profiles show it corrupting in Bloodborne and only extending life in Dune, so the shared idea is thin and generic.",
+    "evidence_a": "Blood transfusion medicine",
+    "evidence_b": "The spice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on a commodity-as-power trope, and the profiles do not show the spice breeding monstrosity the way blood does.",
+    "spoiler": false
+  }
+}

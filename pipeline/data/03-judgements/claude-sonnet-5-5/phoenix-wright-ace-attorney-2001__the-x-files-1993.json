@@ -1,0 +1,25 @@
+{
+  "pair": "phoenix-wright-ace-attorney-2001__the-x-files-1993",
+  "a": "phoenix-wright-ace-attorney-2001",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve truth hidden by corrupt institutions and a believer against the odds, but that is a broad investigation-genre overlap, and the tones, methods and structures differ too much to give a specific link.",
+    "evidence_a": "Phoenix, who believes in each accused client",
+    "evidence_b": "Mulder, who believes in his abducted sister's story",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Truth buried by corrupt officials and a lone believer fits countless mystery and legal dramas, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

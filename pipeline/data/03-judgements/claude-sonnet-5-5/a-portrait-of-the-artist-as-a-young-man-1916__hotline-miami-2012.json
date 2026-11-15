@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__hotline-miami-2012",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "hotline-miami-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have feverish surges that cool into dryness or guilt, but this is a loose mood overlap between a modernist coming-of-age novel and a neon violence game, and the concrete elements do not share a specific idea.",
+    "evidence_a": "Stephen's feverish repentance after the hell sermon",
+    "evidence_b": "Jacket's pulsing music dropping to ambience over the bodies",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Exaltation followed by guilt is common to many works, and the two works handle it in unrelated ways, one through religion and one through game-driven complicity.",
+    "spoiler": false
+  }
+}

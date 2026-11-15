@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__fargo-1996",
+  "a": "brave-new-world-1932",
+  "b": "fargo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use a deadpan, cheerful surface over horror, but in Brave New World the pleasantness is the horror, while in Fargo politeness only masks violence, so the link is loose.",
+    "evidence_a": "Cheerful slogans and smiling citizens in the World State",
+    "evidence_b": "Midwestern courtesy covering the killings",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy over dread is common to many satires, and the two works use the cheerful surface for different purposes.",
+    "spoiler": false
+  }
+}

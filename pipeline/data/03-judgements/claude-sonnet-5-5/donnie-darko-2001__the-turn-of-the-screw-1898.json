@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__the-turn-of-the-screw-1898",
+  "a": "donnie-darko-2001",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is someone who alone sees the unseen sick or chosen? Donnie's therapist reads his visions of the rabbit Frank as schizophrenia. The governess at Bly alone sees figures on the tower, and nobody can confirm them.",
+    "evidence_a": "Donnie, whose therapist diagnoses his visions of Frank the rabbit",
+    "evidence_b": "The governess at Bly, who alone sees the figure on the tower",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Donnie's visions are largely confirmed by events, while the governess's stay contestable, so the ambiguity is not equally open in both.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__night-in-the-woods-2017",
+  "a": "blue-velvet-1986",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A hidden evil beneath a pleasant small town is a common setup, and the works differ in mood and purpose: Blue Velvet is voyeuristic erotic menace, Night in the Woods is wry melancholy about economic decline.",
+    "evidence_a": "Insects beneath the lawn in Blue Velvet's suburb",
+    "evidence_b": "The cult and entity beneath Possum Springs' mine",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many small-town mysteries share the idyllic-surface-over-rot premise, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

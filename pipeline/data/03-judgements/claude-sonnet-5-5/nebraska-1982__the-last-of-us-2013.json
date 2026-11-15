@@ -1,0 +1,25 @@
+{
+  "pair": "nebraska-1982__the-last-of-us-2013",
+  "a": "nebraska-1982",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.88,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What do we owe the people we love when loyalty means failing everyone else? The officer in \"Highway Patrolman\" must choose between arresting his brother and letting him go. Joel is paid to deliver Ellie, whose body may hold a cure.",
+    "evidence_a": "\"Highway Patrolman\": the honest officer choosing between turning in his brother and letting him go",
+    "evidence_b": "Joel, hired to deliver Ellie, whose body holds a possible cure",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Family loyalty versus the greater good is a common dilemma, and the scale differs hugely between one brother's crime and a cure for humanity.",
+    "spoiler": false
+  }
+}

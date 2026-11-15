@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__tommy-1969",
+  "a": "a-scanner-darkly-1977",
+  "b": "tommy-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are loose (drugs, exploitative institutions, a self seen in recordings or a mirror) and do not make one specific shared idea, since Tommy's trauma and mirror differ from Arctor's surveillance-split identity.",
+    "evidence_a": "Arctor watching himself on holo-scanner recordings",
+    "evidence_b": "Tommy staring at the mirror",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A mirror and a surveillance recording are both reflections, but Tommy's mirror is a symbol of withdrawal, not a failure to recognise himself.",
+    "spoiler": false
+  }
+}

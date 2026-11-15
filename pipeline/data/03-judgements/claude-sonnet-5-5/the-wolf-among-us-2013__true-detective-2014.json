@@ -1,0 +1,25 @@
+{
+  "pair": "the-wolf-among-us-2013__true-detective-2014",
+  "a": "the-wolf-among-us-2013",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a weary investigator moving through a murder case that exposes corrupt officials, which is shared noir and crime genre convention and fails the swap test.",
+    "evidence_a": "Bigby Wolf, tired investigator tracing a corrupt interim leader",
+    "evidence_b": "Pairs of mismatched detectives facing corrupt institutions",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any noir mystery with a weary detective and institutional rot would fit this line equally well.",
+    "spoiler": false
+  }
+}
