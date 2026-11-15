@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__red-dead-redemption-2-2018",
+  "a": "flowers-for-algernon-1959",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread of a foretold decline, but that is a broad tragic mood, and Charlie's fading mind and Arthur's collapsing gang share no specific structure or texture.",
+    "evidence_a": "The mouse Algernon's decline foretelling Charlie's fate",
+    "evidence_b": "Arthur's cough and diagnosis",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Foreshadowed tragedy and dignity in the face of death appear in countless works, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

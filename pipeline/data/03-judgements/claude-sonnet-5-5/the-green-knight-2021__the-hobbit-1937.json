@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__the-hobbit-1937",
+  "a": "the-green-knight-2021",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest overlap is a hero leaning on a magic aid (the green girdle, the ring of invisibility), but The Hobbit asks about courage versus cunning and greed, so the shared question is too loose to hold.",
+    "evidence_a": "The green girdle protective charm",
+    "evidence_b": "Bilbo's ring of invisibility",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Bilbo's ring is a tool of cunning, not a test of whether borrowed courage counts, so the link is only a shared quest-fantasy trope.",
+    "spoiler": false
+  }
+}

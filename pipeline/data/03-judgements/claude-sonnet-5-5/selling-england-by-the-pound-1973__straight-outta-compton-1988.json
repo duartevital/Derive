@@ -1,0 +1,25 @@
+{
+  "pair": "selling-england-by-the-pound-1973__straight-outta-compton-1988",
+  "a": "selling-england-by-the-pound-1973",
+  "b": "straight-outta-compton-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are albums of vignettes about a place under social pressure, but Genesis mocks commercial erosion of English tradition from above while N.W.A reports Compton street life from within, so the shared idea stays at the level of category.",
+    "evidence_a": "The price tag on a nation",
+    "evidence_b": "Compton claimed as a threat",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is that both are local-identity albums made as vignette sequences, which is true of many albums and gives no specific shared idea.",
+    "spoiler": false
+  }
+}

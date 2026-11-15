@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__jonathan-strange-and-mr-norrell-2004",
+  "a": "ex-machina-2014",
+  "b": "jonathan-strange-and-mr-norrell-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a powerful man who hoards control and captive others, which is generic, and the tones and structures differ too much to name one specific shared idea.",
+    "evidence_a": "Nathan, the inventor who keeps made minds in glass rooms",
+    "evidence_b": "Mr Norrell, who buys up every book of magic",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hoarding power and silencing others appears in countless works, so it fails the swap test.",
+    "spoiler": false
+  }
+}

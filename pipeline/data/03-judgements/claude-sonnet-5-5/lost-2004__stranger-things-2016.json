@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__stranger-things-2016",
+  "a": "lost-2004",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have secretive research facilities and a menacing unseen presence, but that is shared genre trappings, and the tone, structure and central concerns differ too much to support one specific shared idea.",
+    "evidence_a": "Abandoned research stations and orientation films",
+    "evidence_b": "Hawkins laboratory and Eleven",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap in sinister research programs and dread beneath a pleasant surface is common to many mystery-box science fiction series.",
+    "spoiler": false
+  }
+}

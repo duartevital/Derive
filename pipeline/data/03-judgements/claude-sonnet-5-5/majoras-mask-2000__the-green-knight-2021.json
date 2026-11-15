@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-green-knight-2021",
+  "a": "majoras-mask-2000",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What does a chosen hero owe the small lives he passes on the way to his quest? Link earns his power by helping Clock Town's separated couple and sick soldier. Gawain leaves his commoner lover and the women who ask him for help.",
+    "evidence_a": "Link helping Clock Town residents like the separated couple and sick soldier",
+    "evidence_b": "Gawain abandoning his commoner lover and forgetting the women who ask for help",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Majora's Mask treats side lives as the core of the game, while The Green Knight treats them as one failing among several, so the shared question is handled from opposite ends.",
+    "spoiler": false
+  }
+}

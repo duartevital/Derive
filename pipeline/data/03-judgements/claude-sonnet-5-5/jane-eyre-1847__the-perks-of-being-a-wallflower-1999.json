@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-perks-of-being-a-wallflower-1999",
+  "a": "jane-eyre-1847",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a confiding first-person voice and a late-revealed secret, but that is a common device, and the voices, secrets and moods differ too much for a specific shared idea.",
+    "evidence_a": "Jane's first-person account, with the hidden spouse revealed at the interrupted wedding",
+    "evidence_b": "Charlie's dated letters to an unnamed friend, with the abuse withheld until the end",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any confessional narrator with a withheld secret fits, and Jane's heated formal voice and Charlie's plain diary voice are opposites.",
+    "spoiler": false
+  }
+}

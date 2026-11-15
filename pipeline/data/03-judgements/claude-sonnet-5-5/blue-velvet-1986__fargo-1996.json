@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__fargo-1996",
+  "a": "blue-velvet-1986",
+  "b": "fargo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Stilted small-town manners sit right beside atrocity, so laughter and dread arrive together. Frank Booth weeps at a lip-synced ballad before violence. Jerry Lundegaard keeps up polite Midwestern evasions while his scheme turns savage.",
+    "evidence_a": "Frank Booth weeping at a lip-synced ballad before committing violence",
+    "evidence_b": "Jerry Lundegaard's polite, nervous evasions about the dealership cars",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pairing a surreal, erotic nightmare with a flat crime comedy is an easy suburban-noir comparison, and the deadpan tone is far more comic in Fargo than in Blue Velvet.",
+    "spoiler": false
+  }
+}

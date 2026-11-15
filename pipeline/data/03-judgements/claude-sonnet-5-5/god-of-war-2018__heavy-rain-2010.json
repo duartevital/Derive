@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__heavy-rain-2010",
+  "a": "god-of-war-2018",
+  "b": "heavy-rain-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a father protecting a son and on trauma repeating across generations, but this holds for many parent-child stories, and the Heavy Rain side rests on a late reveal about the killer.",
+    "evidence_a": "Kratos hiding his past from his son Atreus",
+    "evidence_b": "Ethan Mars enduring ordeals to save his son Shaun",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Father-and-son protection with guilt is common to many games, so the link does not distinguish these two.",
+    "spoiler": false
+  }
+}

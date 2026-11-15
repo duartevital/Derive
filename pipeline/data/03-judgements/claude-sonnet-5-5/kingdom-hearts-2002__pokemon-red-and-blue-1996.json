@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__pokemon-red-and-blue-1996",
+  "a": "kingdom-hearts-2002",
+  "b": "pokemon-red-and-blue-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a young hero leaving home and valuing friends, but Kingdom Hearts treats friendship as emotional strength while Pokémon Red and Blue uses trading as a collection mechanic, so the link is generic.",
+    "evidence_a": "Sora's heart drawing strength from companions",
+    "evidence_b": "Trading between two versions to complete the 151",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Friends-as-necessity is a common game trope, and the two works use it for very different ends, one emotional and one mechanical.",
+    "spoiler": false
+  }
+}

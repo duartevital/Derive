@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's withheld past and Breath of the Wild's recovered memories point in opposite directions, and nothing else in the two profiles lines up beyond a loose elegiac tone.",
+    "evidence_a": "Bartleby's refrain 'I would prefer not to'",
+    "evidence_b": "Link's optional recovered memories",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both have a protagonist with an undisclosed past and an elegiac undertone, but this is too generic and the two handle the past in opposite ways.",
+    "spoiler": false
+  }
+}

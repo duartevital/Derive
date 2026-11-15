@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__jonathan-strange-and-mr-norrell-2004",
+  "a": "great-expectations-1861",
+  "b": "jonathan-strange-and-mr-norrell-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Fog, Gothic dread and comic caricature link them, but that is mostly shared era and English setting, and any Victorian-flavoured Gothic comedy would fit equally well.",
+    "evidence_a": "Gothic dread with comic relief in fog and decay (Satis House)",
+    "evidence_b": "Dry wit over wintry unease in Strange & Norrell",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is period atmosphere and pastiche, not a shared specific idea about either work's story or concerns.",
+    "spoiler": false
+  }
+}

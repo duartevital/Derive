@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__labyrinth-1986",
+  "a": "kafka-on-the-shore-2002",
+  "b": "labyrinth-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send an adolescent through a dreamlike other realm and back to ordinary life, but that is a generic portal-fantasy coming-of-age shape, and the specifics (a fate-prophecy and dream guilt versus a wish and a countdown) do not match.",
+    "evidence_a": "The boy passing through the entrance stone",
+    "evidence_b": "Sarah's thirteen-hour maze quest",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared arc of a teenager crossing into another world and returning changed fits countless fantasy works, so it fails the swap test.",
+    "spoiler": false
+  }
+}

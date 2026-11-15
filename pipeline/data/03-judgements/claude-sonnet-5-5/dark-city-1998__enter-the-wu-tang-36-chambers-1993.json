@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__enter-the-wu-tang-36-chambers-1993",
+  "a": "dark-city-1998",
+  "b": "enter-the-wu-tang-36-chambers-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is constructed identity, but Dark City's memories are imposed by captors while Wu-Tang's aliases are chosen as armor, and the moods and aesthetics differ, so no specific shared idea holds.",
+    "evidence_a": "Syringe injecting new memories",
+    "evidence_b": "Masked or alias personas",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Imposed identities and self-chosen identities are opposites, so linking them is a loose metaphor, not a shared idea.",
+    "spoiler": false
+  }
+}

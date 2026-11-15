@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__doki-doki-literature-club-2017",
+  "a": "blade-runner-2049-2017",
+  "b": "doki-doki-literature-club-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can affection be real when it is built to please you? K's holographic partner Joi may only be saying what he needs to hear. The girls of the literature club are stock romance types written to be won.",
+    "evidence_a": "Joi, the holographic companion whose affirmations may be scripted",
+    "evidence_b": "The literature club girls written as dating-story archetypes",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Joi is a programmed lover inside a sci-fi world while the club girls are genre archetypes, so the shared question may be broader than their actual concerns, and many AI companion stories would fit as well.",
+    "spoiler": false
+  }
+}

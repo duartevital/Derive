@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__the-haunting-of-hill-house-1959",
+  "a": "final-fantasy-vii-1997",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only shared idea is an unreliable sense of self, but in Final Fantasy VII it rests on a late memory reveal and in Hill House on an ambiguity between haunting and psyche, so the link is loose and spoiler-bound.",
+    "evidence_a": "Cloud's false persona built from borrowed memories",
+    "evidence_b": "Eleanor, the only one who sees most events",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unreliable perception is common to many psychological stories, and the two works handle it in different ways, as a revealed deception and as a never-settled ambiguity.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__american-idiot-2004",
+  "a": "a-scanner-darkly-1977",
+  "b": "american-idiot-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Arctor, who watches himself on tape without recognising the man, and St. Jimmy, the swaggering punk double, turn a suburban man into two strangers sharing one head. The split ends up consuming him.",
+    "evidence_a": "Arctor, who cannot recognise himself on the holo-scanner recordings",
+    "evidence_b": "St. Jimmy, the swaggering punk saint as alter ego",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The double in American Idiot is a theatrical rock-opera device, while Arctor's split is a clinical neurological and surveillance horror, so the parallel is loose.",
+    "spoiler": true
+  }
+}

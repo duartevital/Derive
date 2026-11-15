@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__mr-robot-2015",
+  "a": "deus-ex-2000",
+  "b": "mr-robot-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are conspiracy thrillers about hidden power, but the vaccine shipment and the debt records are different levers used differently, so the link stays at genre level.",
+    "evidence_a": "The contested vaccine shipment",
+    "evidence_b": "Encrypting the conglomerate's debt records",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any cyberpunk conspiracy story has hidden elites and a resource used as leverage, so the pairing says little.",
+    "spoiler": false
+  }
+}

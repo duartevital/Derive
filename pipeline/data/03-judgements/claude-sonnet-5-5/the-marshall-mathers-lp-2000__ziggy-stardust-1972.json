@@ -1,0 +1,25 @@
+{
+  "pair": "the-marshall-mathers-lp-2000__ziggy-stardust-1972",
+  "a": "the-marshall-mathers-lp-2000",
+  "b": "ziggy-stardust-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "When fame turns a performer into a product, which self is real? Slim Shady blurs into the named man Marshall Mathers, while Ziggy Stardust is an openly stitched together costume that the story treats as the truth.",
+    "evidence_a": "Slim Shady alter ego blurring into Marshall Mathers",
+    "evidence_b": "Ziggy Stardust as a costume stitched from other performers",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many albums about fame and personas could fit, and these two answer the question in opposite ways, one leaving it unresolved and the other embracing artifice.",
+    "spoiler": false
+  }
+}

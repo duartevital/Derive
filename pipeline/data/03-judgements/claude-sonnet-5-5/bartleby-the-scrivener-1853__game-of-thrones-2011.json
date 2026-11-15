@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__game-of-thrones-2011",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "game-of-thrones-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's quiet refusal in a Wall Street law office and Game of Thrones' dynastic war share only a loose concern with power and indifference, which fits many works.",
+    "evidence_a": "Bartleby's refrain 'I would prefer not to'",
+    "evidence_b": "The Iron Throne",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as a wall as a symbol or institutions failing the powerless, is generic and carries opposite meanings in the two works.",
+    "spoiler": false
+  }
+}

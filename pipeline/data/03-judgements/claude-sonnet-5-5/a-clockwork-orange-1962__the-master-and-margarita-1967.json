@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__the-master-and-margarita-1967",
+  "a": "a-clockwork-orange-1962",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show state institutions mistreating individuals, but one conditions a criminal and the other diagnoses witnesses as mad, so the link is only a general authoritarian-state and dark-comedy overlap.",
+    "evidence_a": "The Ludovico conditioning of Alex",
+    "evidence_b": "Witnesses of the devil sent to the psychiatric clinic",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Conditioning a violent criminal and committing people who report the supernatural are different kinds of state action, so the parallel is forced.",
+    "spoiler": false
+  }
+}

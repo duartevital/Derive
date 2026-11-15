@@ -1,0 +1,25 @@
+{
+  "pair": "lolita-1955__the-man-machine-1978",
+  "a": "lolita-1955",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Lolita's ornate, allusive confession and Die Mensch-Maschine's cold, synthetic repetition share no specific idea, and any overlap in detached or elegiac mood is too generic to hold.",
+    "evidence_a": "Humbert Humbert's ornate, self-justifying confession",
+    "evidence_b": "The model on display and the robot-like performers",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both turn a person into a displayed object, but this is a loose thematic echo and the tone and treatment are opposite.",
+    "spoiler": false
+  }
+}

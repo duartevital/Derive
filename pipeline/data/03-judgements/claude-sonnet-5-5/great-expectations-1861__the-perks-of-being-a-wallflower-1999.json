@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__the-perks-of-being-a-wallflower-1999",
+  "a": "great-expectations-1861",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve low self-worth and a retrospective narrator, but Pip's worthlessness turns into snobbery while Charlie's turns into passivity, and the structural echo of a late reveal is generic and spoilery.",
+    "evidence_a": "Pip, made to feel guilty as a child",
+    "evidence_b": "Charlie, who accepts the love he thinks he deserves",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many coming-of-age narrators carry low self-worth, and the two works handle it in opposite ways with opposite tones.",
+    "spoiler": false
+  }
+}

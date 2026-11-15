@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__donnie-darko-2001",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "donnie-darko-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic (creeping dread, a protagonist guided by an unreliable voice, memory traces after erasure), and the link would rest on late reveals.",
+    "evidence_a": "Amnesia potion and the self-written note",
+    "evidence_b": "Frank, the skull-faced rabbit",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Erased memory in one and a time reset in the other are different mechanisms, and the shared idea would be forced.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__quadrophenia-1973",
+  "a": "life-is-strange-2015",
+  "b": "quadrophenia-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair adolescent pain with wet coastal weather and a wistful tone, but that is shared setting and mood category, and the core ideas (rewind consequences and a sacrifice versus a fractured self and fallen idol) do not match.",
+    "evidence_a": "Arcadia Bay's approaching storm over the lighthouse",
+    "evidence_b": "The rock in the sea in the rain",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Rainy coastal adolescent melancholy fits many coming-of-age works, so the link would not survive the swap test.",
+    "spoiler": false
+  }
+}

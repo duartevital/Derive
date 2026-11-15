@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__god-of-war-2018",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "god-of-war-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's withheld inner life and Kratos's concealed past are different things, since one is never explained and the other is revealed in turn, so only a loose theme of secrecy and guilt connects them.",
+    "evidence_a": "Bartleby's refrain 'I would prefer not to'",
+    "evidence_b": "Kratos hiding his past from his son Atreus",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of withholding the past is generic, and the two works handle it in opposite ways.",
+    "spoiler": false
+  }
+}

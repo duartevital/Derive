@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__the-gunslinger-1982",
+  "a": "inside-2016",
+  "b": "the-gunslinger-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a bleak, relentless pursuit with numb flatness, but that fits many grim journeys, and the one distinctive overlap, an ending at a shore, is a spoiler.",
+    "evidence_a": "Slack mind-controlled bodies and the hunted boy",
+    "evidence_b": "The gunslider's flat, unprotesting chase across the desert",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared dread and numbness is generic to bleak survival stories, and the strongest concrete parallel is a late reveal.",
+    "spoiler": false
+  }
+}

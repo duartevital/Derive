@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__yes-minister-1980",
+  "a": "american-psycho-1991",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both satirize elite institutions with cold humor, but Bateman's status-obsessed void and Hacker's bureaucratic obstruction are different subjects, so the link stays at the level of category.",
+    "evidence_a": "Colleagues mishear Patrick Bateman's confession as \"mergers and acquisitions\"",
+    "evidence_b": "Sir Humphrey's circular, jargon-laden speeches",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Talk that hides meaning is a loose parallel, since one is calculated concealment and the other is nobody listening.",
+    "spoiler": false
+  }
+}

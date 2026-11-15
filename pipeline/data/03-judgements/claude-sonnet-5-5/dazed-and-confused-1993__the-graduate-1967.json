@@ -1,0 +1,25 @@
+{
+  "pair": "dazed-and-confused-1993__the-graduate-1967",
+  "a": "dazed-and-confused-1993",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is refusing what is expected of you integrity or just drifting? Pink won't sign the clean-living pledge. Benjamin floats in his family pool, unable to name a want, and his rebellion stays unproven.",
+    "evidence_a": "Pink, the athlete who refuses to sign the pledge paper",
+    "evidence_b": "Benjamin floating idle in the family swimming pool",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Pink's refusal is a minor, principled stand in an ensemble comedy, while Benjamin's drift is the whole premise, so the two questions are weighted very differently.",
+    "spoiler": false
+  }
+}

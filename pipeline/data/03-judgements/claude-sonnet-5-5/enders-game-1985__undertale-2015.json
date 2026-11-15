@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__undertale-2015",
+  "a": "enders-game-1985",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a killing still belong to you if a system rewards it? Ender is drilled in the Battle Room by commanders who prize winning. Undertale turns every fight into a spare-or-kill choice scored as violence points.",
+    "evidence_a": "Ender drilled in the Battle Room by commanders who prize winning",
+    "evidence_b": "Undertale's spare-or-kill encounters scored as violence points (EXP)",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Ender is deceived into violence while Undertale's player chooses it knowingly, so the responsibility question is not handled in a comparable way.",
+    "spoiler": false
+  }
+}

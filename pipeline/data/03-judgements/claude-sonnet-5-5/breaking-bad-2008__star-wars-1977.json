@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__star-wars-1977",
+  "a": "breaking-bad-2008",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use sun-bleached desert settings, but that is shared setting, and their moods, themes and sounds differ sharply, so no specific idea links them.",
+    "evidence_a": "Sun-bleached New Mexico desert and blue product",
+    "evidence_b": "Twin suns over Tatooine desert",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The desert Western framing is shared, but it is only setting and genre texture, and it does not carry the same idea in each work.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__doki-doki-literature-club-2017",
+  "a": "cyberpunk-2077-2020",
+  "b": "doki-doki-literature-club-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Johnny Silverhand's engram overwriting V is a literal mind takeover, while the Literature Club's code-editing character acts on the player and cast, so the shared \"invaded mind\" idea is only loose and not handled comparably.",
+    "evidence_a": "Johnny Silverhand's engram in V's head",
+    "evidence_b": "The note reading 'get out of my head'",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap rests on a loose echo of intrusion into a mind, which is a metaphor in one work and a literal mechanic in the other.",
+    "spoiler": false
+  }
+}

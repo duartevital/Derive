@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__blue-velvet-1986",
+  "a": "batman-arkham-asylum-2009",
+  "b": "blue-velvet-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a hero confronting darkness, but Arkham Asylum is a gothic action siege about refusing to become a monster, while Blue Velvet is a voyeuristic suburban nightmare about latent complicity, so the shared idea is only generic.",
+    "evidence_a": "Batman resisting the Titan mutation",
+    "evidence_b": "Jeffrey watching from the closet",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap in hallucinatory unease and hidden evil is shared by many dark thrillers and the two works handle it very differently.",
+    "spoiler": false
+  }
+}

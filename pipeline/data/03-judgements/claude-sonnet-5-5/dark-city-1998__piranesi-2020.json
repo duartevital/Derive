@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__piranesi-2020",
+  "a": "dark-city-1998",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a self survive when a place has taken its memories? John Murdoch wakes with no past in a city whose nights are rewritten. Piranesi cheerfully catalogues the halls and tides of a house that holds him captive.",
+    "evidence_a": "John Murdoch waking amnesiac in a city rewritten every midnight",
+    "evidence_b": "Piranesi's cheerful journals of the halls and tides",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Memory-erasure and unnoticed captivity are common in speculative fiction, and the two handle the question in different tones.",
+    "spoiler": false
+  }
+}

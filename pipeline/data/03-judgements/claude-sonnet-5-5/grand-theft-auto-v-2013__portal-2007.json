@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__portal-2007",
+  "a": "grand-theft-auto-v-2013",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comedy with menace, but GTA V's raucous farce and Portal's deadpan clinical dread are different qualities, and the shared tone is generic dark comedy.",
+    "evidence_a": "Raucous menace of the three leads' jobs",
+    "evidence_b": "GLaDOS's chirpy deadpan menace",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dark comedy alongside violence is common to many games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

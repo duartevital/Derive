@@ -1,0 +1,25 @@
+{
+  "pair": "dazed-and-confused-1993__the-stanley-parable-2013",
+  "a": "dazed-and-confused-1993",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The athlete's refusal to sign the pledge is a personal stand against team conformity, while Stanley's defiance of the narrator is about scripted choice, so the shared \"is refusal freedom\" question is only a surface match.",
+    "evidence_a": "The pledge paper the star athlete won't sign",
+    "evidence_b": "Stanley defying the narrator's voice",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dazed and Confused never suggests refusal is pre-scripted, so the two questions differ and the link would be forced.",
+    "spoiler": false
+  }
+}

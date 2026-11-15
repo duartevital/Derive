@@ -1,0 +1,25 @@
+{
+  "pair": "the-ocean-at-the-end-of-the-lane-2013__to-kill-a-mockingbird-1960",
+  "a": "the-ocean-at-the-end-of-the-lane-2013",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are adult recollections of a childhood episode with dread and elegy, but that is a common retrospective coming-of-age shape, and the menace differs (a supernatural predator versus communal injustice).",
+    "evidence_a": "The adult returning for a funeral and remembering the farm",
+    "evidence_b": "Scout's adult retelling of Maycomb childhood",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many retrospective childhood novels share the adult-frame and nostalgic dread, so the link would hold for plenty of other pairs.",
+    "spoiler": false
+  }
+}

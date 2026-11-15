@@ -1,0 +1,25 @@
+{
+  "pair": "phoenix-wright-ace-attorney-2001__zodiac-2007",
+  "a": "phoenix-wright-ace-attorney-2001",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn on evidence and guilt, but Phoenix Wright rewards matching evidence to a lie with a confession while Zodiac withholds any such payoff, so the link is a contrast in tone and structure, not a shared idea.",
+    "evidence_a": "Phoenix pressing testimony until it contradicts evidence",
+    "evidence_b": "Zodiac's suspect whose handwriting and fingerprints never match",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The pairing rests on opposition, and the shared subject of crime and evidence is only category.",
+    "spoiler": false
+  }
+}

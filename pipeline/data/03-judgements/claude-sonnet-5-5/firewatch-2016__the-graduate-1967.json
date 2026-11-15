@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-graduate-1967",
+  "a": "firewatch-2016",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both protagonists flee an unwanted life, but Henry's retreat from his wife's dementia and Benjamin's aimless drift after graduation are different situations, and the shared deflated ending is a reveal that fits many works.",
+    "evidence_a": "Henry's watchtower retreat",
+    "evidence_b": "Benjamin floating in the pool",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Escape as avoidance and ambivalent endings are common, and the two works treat the motive and tone very differently.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "northern-lights-1995__watership-down-1972",
+  "a": "northern-lights-1995",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature outcast bands on a quest against a sinister order that harms the vulnerable, but this is shared adventure and animal-fantasy ground, and the profiles show no comparable concrete mechanism, since Bolvangar's severing is not a comfortable bargain like the snare warren.",
+    "evidence_a": "Bolvangar severing children from their companions",
+    "evidence_b": "The snare warren sustained by sacrificing guests",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The warren's hidden price is accepted by its residents through denial, while the church's cruelty is imposed on children, so the parallel is loose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "persona-5-2016__the-marshall-mathers-lp-2000",
+  "a": "persona-5-2016",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use masks and double identities, but Persona 5's masks release a rebellious inner self while Slim Shady leaves open which face is real, so the shared idea stays at the level of a motif.",
+    "evidence_a": "The Phantom Thieves' masks",
+    "evidence_b": "Slim Shady alter ego versus Marshall Mathers",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A mask motif is shared by many works, and the two treat it to opposite ends: one as liberation, the other as an unresolved identity question.",
+    "spoiler": false
+  }
+}

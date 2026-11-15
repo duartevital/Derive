@@ -1,0 +1,25 @@
+{
+  "pair": "se7en-1995__the-name-of-the-rose-1980",
+  "a": "se7en-1995",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Somerset, the weary veteran detective, decodes each day's victim as a step in a sins scheme drawn from literature. William of Baskerville reads the abbey's deaths against the seven trumpets of Revelation. Scholarship becomes the detective's weapon.",
+    "evidence_a": "Somerset reading the seven deadly sins murders through literature, day by day",
+    "evidence_b": "William of Baskerville reading the abbey deaths through the seven trumpets of Revelation",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many learned-detective stories with scripture-based killings fit, and the Rose's apocalyptic pattern is a misreading while Seven's scheme is real.",
+    "spoiler": false
+  }
+}

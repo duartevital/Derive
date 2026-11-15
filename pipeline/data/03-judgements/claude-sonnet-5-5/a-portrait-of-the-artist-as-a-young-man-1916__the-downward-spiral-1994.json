@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__the-downward-spiral-1994",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both protagonists shed religion and institutions inside a closed mind, but Stephen builds a self by refusing them and the album's figure dissolves one, so the overlap is generic rebellion and claustrophobia.",
+    "evidence_a": "Stephen Dedalus refusing church, school, family and nation",
+    "evidence_b": "The protagonist shedding career, religion and relationships",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shedding religion and institutions in a single interior consciousness fits many coming-of-age and confessional works, and the two arcs point in opposite directions.",
+    "spoiler": false
+  }
+}

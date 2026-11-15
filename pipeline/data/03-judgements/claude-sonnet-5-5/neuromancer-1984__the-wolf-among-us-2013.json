@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__the-wolf-among-us-2013",
+  "a": "neuromancer-1984",
+  "b": "the-wolf-among-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared neon-lit, grimy noir look and weary investigator tone are genre markers of cyberpunk and neo-noir, and the concrete elements (neural jack, glamour, ribbon) do not connect to one specific shared idea.",
+    "evidence_a": "Neon-lit street grit around Case",
+    "evidence_b": "Neon-lit strip club and bar in Fabletown",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any neo-noir pair would satisfy this link, so it fails the swap test.",
+    "spoiler": false
+  }
+}

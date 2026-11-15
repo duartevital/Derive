@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-green-knight-2021",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have dreamlike unease and talking animals, but the fate question differs: Kafka flees a spoken prophecy while Gawain faces a self-made bargain, so the link rests on shared fantasy tone.",
+    "evidence_a": "Nakata, who talks to cats",
+    "evidence_b": "the talking fox companion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Talking animals and dreamlike unease are common to much magical-realist and mythic fiction.",
+    "spoiler": false
+  }
+}

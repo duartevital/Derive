@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__the-stranger-1942",
+  "a": "a-clockwork-orange-1962",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have unrepentant first-person killers judged by institutions, but the voices are opposite (charming and florid versus flat and literal), and the shared institutional angle is too broad to pass the swap test.",
+    "evidence_a": "Alex's conditioning by the state",
+    "evidence_b": "Meursault's trial for his character",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link rests on the chaplain figure and institutional judgment, which appear in many stories of crime and punishment, and the Stranger chaplain scene comes near the ending.",
+    "spoiler": false
+  }
+}

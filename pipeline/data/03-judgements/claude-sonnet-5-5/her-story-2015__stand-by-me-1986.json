@@ -1,0 +1,25 @@
+{
+  "pair": "her-story-2015__stand-by-me-1986",
+  "a": "her-story-2015",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.731,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve storytelling, but Hilary's interview testimony under suspicion and Gordie's campfire tale as bonding share no real idea in how they use it, so the link is only a loose category.",
+    "evidence_a": "Her Story's interview clips of the suspect",
+    "evidence_b": "Gordie's campfire revenge story and memoir",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Storytelling appears in both, but for opposite purposes and with nothing structurally or emotionally in common.",
+    "spoiler": false
+  }
+}

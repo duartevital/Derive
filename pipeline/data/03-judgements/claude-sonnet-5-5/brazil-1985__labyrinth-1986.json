@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__labyrinth-1986",
+  "a": "brazil-1985",
+  "b": "labyrinth-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix whimsy with menace, but that tone is common in fantasy and satire, and the works differ in how they use their fantasy: Brazil's dreams are a doomed refuge, while Labyrinth's maze is a growing-up quest.",
+    "evidence_a": "Jaunty dread of slapstick over torture",
+    "evidence_b": "Whimsical menace of the goblin king's maze",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Comic tone over darkness is shared by many fantasies, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

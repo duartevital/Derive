@@ -1,0 +1,25 @@
+{
+  "pair": "never-let-me-go-2005__se7en-1995",
+  "a": "never-let-me-go-2005",
+  "b": "se7en-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Resignation appears in both, but Kathy's calm acceptance of donation and the detective's weary apathy serve different ideas, and the shared dread is generic.",
+    "evidence_a": "Kathy's calm carer narration",
+    "evidence_b": "Detective Somerset's weary resignation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link between passive acceptance and complicity is loose, since one is a victim's fatalism and the other a bystander's cynicism.",
+    "spoiler": false
+  }
+}

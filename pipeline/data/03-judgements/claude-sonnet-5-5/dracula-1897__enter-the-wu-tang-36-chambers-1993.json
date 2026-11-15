@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__enter-the-wu-tang-36-chambers-1993",
+  "a": "dracula-1897",
+  "b": "enter-the-wu-tang-36-chambers-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is many voices taking turns, but Dracula's diaries and logs pool into one case against a silent enemy, while the Wu-Tang posse cuts trade rival verses with no shared plot, so the link is thin.",
+    "evidence_a": "Diaries, letters and ship's log pooled against the Count",
+    "evidence_b": "Nine rappers trading verses on posse cuts",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any epistolary novel and any posse album share multiple voices, so the connection is generic and the two works differ in purpose and effect.",
+    "spoiler": false
+  }
+}

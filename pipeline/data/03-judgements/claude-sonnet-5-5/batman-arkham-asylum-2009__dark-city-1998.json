@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__dark-city-1998",
+  "a": "batman-arkham-asylum-2009",
+  "b": "dark-city-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared sickly green gothic night and claustrophobic dread is a noir and gothic genre trait, and the themes (hero's fear and guilt versus erased memory and identity) point in different directions.",
+    "evidence_a": "Arkham Island's sickly green gothic interiors",
+    "evidence_b": "The perpetual night city in murky greens and ambers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both are dark, green-lit gothic cities, but that look is shared by many noir and comic-book works and tells a newcomer nothing specific.",
+    "spoiler": false
+  }
+}

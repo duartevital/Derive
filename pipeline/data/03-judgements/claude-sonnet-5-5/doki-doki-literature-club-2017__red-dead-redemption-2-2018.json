@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__red-dead-redemption-2-2018",
+  "a": "doki-doki-literature-club-2017",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build warmth so later losses sting, but that is common to many stories, and the pastel meta-horror of the literature club shares little else with the elegiac western of Dutch's gang.",
+    "evidence_a": "The cheerful literature club that collapses into a death",
+    "evidence_b": "Camp life with the gang",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Warm setup followed by loss is generic, and the two works differ in tone, aesthetic and theme.",
+    "spoiler": false
+  }
+}

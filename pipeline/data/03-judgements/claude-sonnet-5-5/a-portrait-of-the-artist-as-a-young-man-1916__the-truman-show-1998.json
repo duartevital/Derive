@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__the-truman-show-1998",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Stephen's terror at the Jesuit hell sermon and Truman's phobia of water after a staged drowning show fear planted early to hold a person in place. Dread does the work of walls.",
+    "evidence_a": "Stephen Dedalus and the hell sermon",
+    "evidence_b": "Truman's water phobia from the staged drowning",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Stephen's fear comes from sincere belief, while Truman's is cynically engineered by a producer, so the control is not comparable.",
+    "spoiler": false
+  }
+}

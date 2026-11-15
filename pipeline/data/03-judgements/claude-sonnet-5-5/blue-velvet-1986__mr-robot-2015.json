@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__mr-robot-2015",
+  "a": "blue-velvet-1986",
+  "b": "mr-robot-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Watching someone in secret turns into entanglement with them. Jeffrey hides in Dorothy's closet and is drawn into her life. Elliot hacks the people around him, so intimacy and surveillance become the same act.",
+    "evidence_a": "Jeffrey watching Dorothy from her closet",
+    "evidence_b": "Elliot hacking into people's lives to relate to them",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Voyeurism as a path to intimacy is a common trope, and Blue Velvet frames it as erotic transgression while Mr. Robot frames it as social incapacity.",
+    "spoiler": false
+  }
+}

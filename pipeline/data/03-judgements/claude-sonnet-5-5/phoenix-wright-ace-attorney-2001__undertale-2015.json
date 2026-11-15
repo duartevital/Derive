@@ -1,0 +1,25 @@
+{
+  "pair": "phoenix-wright-ace-attorney-2001__undertale-2015",
+  "a": "phoenix-wright-ace-attorney-2001",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a comic, quirky tone with grave subject matter, but that is a broad shared trait, and their core mechanics (contradicting testimony versus sparing or killing) express unrelated ideas.",
+    "evidence_a": "Comic courtroom absurdity around murders",
+    "evidence_b": "Absurd, warm comedy of the monsters",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Playful tone over dark events is common in games, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

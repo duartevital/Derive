@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__the-bell-jar-1963",
+  "a": "a-scanner-darkly-1977",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Jokes carry the early pages while something airless builds underneath. Arctor's stoned housemates banter as Substance D erodes his mind. Esther's awkward dates and mass food poisoning play dry as the bell jar presses in.",
+    "evidence_a": "Arctor's bantering stoned housemates beside the creeping horror of Substance D",
+    "evidence_b": "Esther's awkward dates and mass food poisoning against the descending bell jar",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Comic surface over mental dread is a common mode for novels about breakdown, so the link is looser than it sounds.",
+    "spoiler": false
+  }
+}

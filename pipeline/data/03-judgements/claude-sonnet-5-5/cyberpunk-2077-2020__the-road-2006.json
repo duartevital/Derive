@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__the-road-2006",
+  "a": "cyberpunk-2077-2020",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on survival under a looming end and a loved bond, but V's shared head with Johnny Silverhand and the father's care for the boy are handled too differently to make a specific shared idea.",
+    "evidence_a": "Johnny Silverhand's engram in V's head",
+    "evidence_b": "The father and boy carrying \"the fire\"",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Survival under a countdown and fatalistic mood fit many bleak works, and the neon excess and ash-grey emptiness are opposites.",
+    "spoiler": false
+  }
+}

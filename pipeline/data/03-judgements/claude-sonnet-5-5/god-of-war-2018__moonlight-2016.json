@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__moonlight-2016",
+  "a": "god-of-war-2018",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Kratos's terse tenderness with Atreus and Chiron's restrained silences with Juan are both guarded affection, but that is common to many stories with a gruff guardian and a boy.",
+    "evidence_a": "Kratos's terse corrections to Atreus",
+    "evidence_b": "Juan teaching Chiron to swim",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any gruff-mentor-and-child story would fit this line equally well, and the works differ in what the restraint hides.",
+    "spoiler": false
+  }
+}

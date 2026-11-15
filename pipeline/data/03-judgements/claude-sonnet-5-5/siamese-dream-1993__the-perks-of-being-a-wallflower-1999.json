@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-perks-of-being-a-wallflower-1999",
+  "a": "siamese-dream-1993",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry tender, confessional vulnerability over despair, but one is a lush wall of layered guitars and the other a plain diary voice, so the shared mood is generic adolescent-pain territory.",
+    "evidence_a": "Siamese Dream's layered guitar walls over suicidal depression",
+    "evidence_b": "Charlie's plain confessional letters",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any sensitive coming-of-age work or confessional rock album shares this tender-but-despairing mood, and the textures are opposite.",
+    "spoiler": false
+  }
+}

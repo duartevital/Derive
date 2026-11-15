@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__the-haunting-of-hill-house-1959",
+  "a": "donnie-darko-2001",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the thing only you perceive an illness or a real force? Donnie's therapist reads his visions of the skull-faced rabbit as sickness. Eleanor's disturbances at Hill House may come from her own unconscious. Neither story settles it.",
+    "evidence_a": "Donnie's visions of the skull-faced rabbit, read by his therapist as schizophrenia",
+    "evidence_b": "Eleanor, the only one who perceives most of Hill House's disturbances",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Ambiguity between madness and the supernatural is a common device, and Donnie Darko leans toward confirming its visions are real while Hill House stays murkier.",
+    "spoiler": false
+  }
+}

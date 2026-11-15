@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__the-road-2006",
+  "a": "heavy-rain-2010",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ethan Mars is forced into self-harming ordeals to win back his kidnapped son. The father in The Road robs strangers to keep his boy alive. In both, a parent's love is judged by the harm it makes him do.",
+    "evidence_a": "Ethan Mars crawling through glass and severing his finger for news of his son",
+    "evidence_b": "The father who robs strangers while his son is distressed by it",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The shared idea of a father doing anything for his child is common, and the harm is imposed by a kidnapper in one work and chosen for survival in the other.",
+    "spoiler": false
+  }
+}

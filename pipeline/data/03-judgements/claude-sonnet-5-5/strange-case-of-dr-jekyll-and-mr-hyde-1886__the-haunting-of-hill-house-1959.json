@@ -1,0 +1,25 @@
+{
+  "pair": "strange-case-of-dr-jekyll-and-mr-hyde-1886__the-haunting-of-hill-house-1959",
+  "a": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Does buried shame become its own danger? Dr Jekyll's walled-off private self grows stronger for being hidden. Eleanor's unspoken anger at nursing her mother seems to feed the disturbances that single her out.",
+    "evidence_a": "Dr Jekyll's concealed, separated-off self",
+    "evidence_b": "Eleanor's suppressed resentment toward her invalid mother",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Repression feeding horror is a common gothic motif, and Jekyll settles the question while Hill House keeps it ambiguous.",
+    "spoiler": true
+  }
+}

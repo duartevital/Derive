@@ -1,0 +1,25 @@
+{
+  "pair": "dazed-and-confused-1993__night-in-the-woods-2017",
+  "a": "dazed-and-confused-1993",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is clinging to the best years freedom or being stuck? Wooderson is a man in his twenties still cruising with teenagers. Mae is a dropout wandering Possum Springs with old friends, keeping that question open.",
+    "evidence_a": "Wooderson, a man in his twenties who still hangs around teenagers",
+    "evidence_b": "Mae, a college dropout wandering Possum Springs with old friends",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Coming-of-age hangout stories commonly pose the question of lingering in youth, and Mae's situation is a dropout's return rather than a peak she is clinging to.",
+    "spoiler": false
+  }
+}

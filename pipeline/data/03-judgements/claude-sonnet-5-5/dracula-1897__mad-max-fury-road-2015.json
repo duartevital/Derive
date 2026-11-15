@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__mad-max-fury-road-2015",
+  "a": "dracula-1897",
+  "b": "mad-max-fury-road-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The blood transfusion appears in both, but it means different things (a failed medical rescue in Dracula, a living supply line in Fury Road), so the link is a shared object and not a shared idea.",
+    "evidence_a": "Lucy's blood transfusions",
+    "evidence_b": "Max as Nux's blood bag",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Matching a transfusion image across two very different stories is a coincidence of props and does not show a shared way of handling bodies or blood.",
+    "spoiler": false
+  }
+}

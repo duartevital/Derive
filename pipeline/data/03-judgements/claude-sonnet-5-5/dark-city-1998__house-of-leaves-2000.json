@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__house-of-leaves-2000",
+  "a": "dark-city-1998",
+  "b": "house-of-leaves-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature architecture that shifts and unstable reality, but Dark City is about identity and captivity under keepers, while House of Leaves is about obsessive documentation and layered authorship, so the overlap is only a generic shifting-space setting.",
+    "evidence_a": "Buildings rearranged every midnight",
+    "evidence_b": "The shifting labyrinth inside the house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shifting architecture and doubt about reality are shared by many works, and the two works handle them for different ends.",
+    "spoiler": false
+  }
+}

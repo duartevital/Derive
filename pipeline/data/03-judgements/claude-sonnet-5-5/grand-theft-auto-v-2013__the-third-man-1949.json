@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__the-third-man-1949",
+  "a": "grand-theft-auto-v-2013",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only real overlap is a friend's faked death and tested loyalty, which is a mid-story reveal in both and differs in kind (self-interested escape versus profiteering atrocity), so the rest is genre-level corruption and cynicism.",
+    "evidence_a": "Michael's staged death and buried grave",
+    "evidence_b": "Harry Lime's supposed death and the third man",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Naming the faked death as the link depends on a reveal in both works, and the moral stakes of each betrayal are too different to share one open question.",
+    "spoiler": false
+  }
+}

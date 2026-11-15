@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__minecraft-2011",
+  "a": "hollow-knight-2017",
+  "b": "minecraft-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both have sparse music and dark underground spaces, but Hollow Knight's hand-drawn insect kingdom and Minecraft's crude cube terrain differ in every concrete way, and the overlap is only shared genre-level texture.",
+    "evidence_a": "Hallownest's dim hand-drawn caverns",
+    "evidence_b": "Minecraft's cube caves lit by torches",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Withheld instruction and withheld lore are different things, and sparse ambient sound is common to many games.",
+    "spoiler": false
+  }
+}

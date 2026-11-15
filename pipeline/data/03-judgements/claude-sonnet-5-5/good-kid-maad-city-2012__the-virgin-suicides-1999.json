@@ -1,0 +1,25 @@
+{
+  "pair": "good-kid-maad-city-2012__the-virgin-suicides-1999",
+  "a": "good-kid-maad-city-2012",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a dreamy, nostalgic glow with dread over a suburban or urban adolescence, but one is an insider's memoir of escaping and the other an outsiders' unsolved mystery, so the overlap stays at general coming-of-age texture.",
+    "evidence_a": "Dusky, dreamy beats under rough subject matter",
+    "evidence_b": "Hazy, sun-faded 1970s suburb",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hazy nostalgia over grim adolescent events fits many coming-of-age works, and the two differ in vantage point and stakes.",
+    "spoiler": false
+  }
+}

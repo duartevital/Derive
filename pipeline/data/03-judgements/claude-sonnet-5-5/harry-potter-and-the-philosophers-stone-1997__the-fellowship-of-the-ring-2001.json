@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__the-fellowship-of-the-ring-2001",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest idea is a coveted power object that is safest with someone who does not want to use it. That reading of the stone rests on the ending, and the humble-hero-with-a-burden shape is common to most fantasy.",
+    "evidence_a": "The Mirror of Erised and the sought-after stone",
+    "evidence_b": "The One Ring that must be destroyed, not used",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any fantasy with a dark lord, a coveted object and a humble young hero fits this, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__the-perks-of-being-a-wallflower-1999",
+  "a": "celeste-2018",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both speak earnestly about fragile mental health and end on qualified hope, but that is a broad shared category of sincere coming-of-age recovery stories, not a specific idea tying these two.",
+    "evidence_a": "Madeline's panic and her dark double",
+    "evidence_b": "Charlie's confessional letters",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Earnest vulnerability and recovery without a cure describe many sincere mental-health stories, so the swap test fails.",
+    "spoiler": false
+  }
+}

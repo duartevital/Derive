@@ -1,0 +1,82 @@
+{
+  "id": "final-fantasy-vii-1997",
+  "qid": "Q214232",
+  "title": "Final Fantasy VII",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+    "revision_id": 1384600092
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Planet's life drained as fuel",
+        "note": "A world-dominating corporation turns the planet's spiritual lifeforce into electric power, and the resistance fighting it is itself willing to cause civilian deaths."
+      },
+      {
+        "label": "Identity built on borrowed memories",
+        "note": "The protagonist's claimed heroic past turns out to be a false persona stitched from a dead friend's stories and his own fantasies, rebuilt only by revisiting trauma."
+      },
+      {
+        "label": "Engineered origins and monstrous inheritance",
+        "note": "The antagonist is a lab-made human infused with alien cells who goes mad on learning what he is, while the scientist behind it turns out to be his father."
+      },
+      {
+        "label": "Death of the gentle guide",
+        "note": "A seemingly central, hopeful party member is killed mid-prayer, and the work refuses to undo it or let the group simply move on."
+      },
+      {
+        "label": "Wounding the world to become a god",
+        "note": "The villain plans to summon catastrophe so the planet's healing flow will pour into him, while the planet itself mounts defenses and a countermeasure."
+      },
+      {
+        "label": "Mercenaries drawn into a cause",
+        "note": "A self-interested hired fighter gradually bonds with a mismatched band and takes on stakes beyond payment."
+      }
+    ],
+    "questions": [
+      "Who are you when the story you tell about yourself is false, and can a self rebuilt from truth be trusted more?",
+      "Is it justified to cause collateral deaths in order to stop a system that is killing the entire world?",
+      "Can a person's memory and trust be manipulated so completely that they become the instrument of what they oppose?"
+    ],
+    "mood": [
+      {
+        "label": "Escalating dread",
+        "note": "A pursuit of a presumed-dead figure grows into a countdown to planetary catastrophe."
+      },
+      {
+        "label": "Disorienting unreliability",
+        "note": "Memories shown early are later exposed as substituted, so earlier certainty curdles."
+      },
+      {
+        "label": "Understated grief",
+        "note": "The central loss is scored as sad but beautiful rather than overtly emotional, leaving a quiet ache."
+      },
+      {
+        "label": "Earnest melodrama with moments of tenderness",
+        "note": "Big operatic stakes sit beside small gestures of bodily and personal warmth among the companions."
+      }
+    ],
+    "aesthetic": "Industrial, post-industrial grime: a smoggy tiered metropolis of steel and glowing green-blue reactor energy, set against overgrown ruins, deserts and spiritual flows of light. Figures with blocky, stylised bodies move across lush painted-looking static backdrops, interrupted by lavish rendered set pieces. The sound uses synthesised, sequenced instrumental timbres, restrained and cinematic in its underscoring, with one explosive choral-orchestral outburst near the end.",
+    "narrative": "A sabotage mission opens in a walled city, then widens into a long chase across the globe after a man thought dead. The middle withholds the truth of the protagonist's past and the villain's origin, revealing in a long flashback that the earlier recollections were false. It climaxes in a descent to the planet's core and closes with a coda centuries later showing greenery over the ruins, leaving some threads unresolved.",
+    "world": "A planet whose spirit-energy flows beneath the surface and gives life to everything, dominated by an electric-power megacorporation headquartered in a vertically stratified city of slums beneath a plate. It is an industrial science-fiction setting mixed with ancient lost tribes, fantastical beasts and an imprisoned extraterrestrial.",
+    "symbols": [
+      "glowing green life-energy",
+      "orbs socketed into gear",
+      "a flower seller",
+      "a falling meteor",
+      "a city grown over with plants",
+      "a mask of false memory"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Reactor energy described as green-blue and the city as smoggy/tiered with a plate is from general knowledge.",
+      "Aerith killed mid-prayer with the work not undoing it is partly general knowledge; text says she prays and is killed.",
+      "Choral-orchestral outburst: text says digitized vocals in the final battle piece; 'choral' is general knowledge.",
+      "Blocky stylised bodies: text says 3D models over pre-rendered backgrounds; blocky is general knowledge."
+    ]
+  }
+}

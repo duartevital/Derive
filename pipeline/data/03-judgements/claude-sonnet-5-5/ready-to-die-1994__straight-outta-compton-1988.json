@@ -1,0 +1,25 @@
+{
+  "pair": "ready-to-die-1994__straight-outta-compton-1988",
+  "a": "ready-to-die-1994",
+  "b": "straight-outta-compton-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are swaggering street-crime rap, but Ready to Die frames boasts under a known ending and shows costs, while Straight Outta Compton refuses reflection, so the overlap is mostly genre and setting.",
+    "evidence_a": "Charming swagger over a birth-to-death arc",
+    "evidence_b": "Confrontational swagger with no reflection or resolution",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Shared swagger and street-crime subject matter is category overlap, and the albums handle consequence in opposite ways.",
+    "spoiler": false
+  }
+}

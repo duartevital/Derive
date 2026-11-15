@@ -1,0 +1,25 @@
+{
+  "pair": "ico-2001__myst-1993",
+  "a": "ico-2001",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both offer hushed, wordless exploration of an abandoned place, but that is a broad shared texture, and Ico's bond with Yorda has no counterpart in Myst's solitary, deduction-driven island.",
+    "evidence_a": "Ico's empty castle halls and sparse sound",
+    "evidence_b": "Myst's deserted island and crossfading still frames",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Silent abandoned-world atmosphere is shared by many games, so the line would pass for other pairs too.",
+    "spoiler": false
+  }
+}

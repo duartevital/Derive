@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__red-dead-redemption-2-2018",
+  "a": "l-a-noire-2011",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are period games with episodic missions and a doomed protagonist, but that is genre and structure shared by many story games, and the deeper ideas (wartime guilt versus outlaw loyalty) differ.",
+    "evidence_a": "Cole Phelps's case-by-case rise",
+    "evidence_b": "Arthur Morgan's string of promised last jobs",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared fatalism and episodic structure fit many story-driven period games, and the strongest overlap relies on how each ends.",
+    "spoiler": false
+  }
+}

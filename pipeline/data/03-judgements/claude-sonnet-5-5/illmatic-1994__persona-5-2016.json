@@ -1,0 +1,25 @@
+{
+  "pair": "illmatic-1994__persona-5-2016",
+  "a": "illmatic-1994",
+  "b": "persona-5-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared wistful intimacy and defiant attitude are generic youth-rebellion moods, and the works differ sharply in texture, structure and setting, so no specific shared idea survives the swap test.",
+    "evidence_a": "Park bench memories and braggadocio",
+    "evidence_b": "Defiant swagger and bittersweet farewells",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Many works about young outsiders share defiance and wistfulness, so the pairing says nothing particular about these two.",
+    "spoiler": false
+  }
+}

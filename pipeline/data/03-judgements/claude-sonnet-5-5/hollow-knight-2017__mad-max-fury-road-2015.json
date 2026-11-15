@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__mad-max-fury-road-2015",
+  "a": "hollow-knight-2017",
+  "b": "mad-max-fury-road-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature collapsed societies and bodies used as vessels, but Hollow Knight's sealed-plague tragedy and quiet melancholy differ from Fury Road's relentless, exuberant pursuit, so the overlap is only post-collapse setting.",
+    "evidence_a": "The hollow vessel sealing the plague",
+    "evidence_b": "Furiosa's flight from Immortan Joe's fortress",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link drawn would rest on generic ruined-kingdom and exploited-body motifs shared by many post-collapse works.",
+    "spoiler": false
+  }
+}

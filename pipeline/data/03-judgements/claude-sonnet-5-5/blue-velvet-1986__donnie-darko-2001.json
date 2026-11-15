@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__donnie-darko-2001",
+  "a": "blue-velvet-1986",
+  "b": "donnie-darko-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Dread and deadpan jokes arrive together in a polite suburb. Blue Velvet's bug nest under a clean lawn and its sobbing gangster match Donnie Darko's skull-faced rabbit and exact countdown over a calm Virginia town.",
+    "evidence_a": "Insect nest under the lawn and the gangster who swings between sobbing and rage",
+    "evidence_b": "Frank, the skull-faced rabbit, and the countdown over a calm suburb",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Suburban unease with dark humor is a well-worn shared mode, and Donnie Darko's tone leans on time-loop melancholy that Blue Velvet lacks.",
+    "spoiler": false
+  }
+}

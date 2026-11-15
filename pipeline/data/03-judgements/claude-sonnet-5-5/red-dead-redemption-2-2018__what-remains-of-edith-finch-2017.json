@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2-2018__what-remains-of-edith-finch-2017",
+  "a": "red-dead-redemption-2-2018",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry elegiac dread toward a foreseen death, but that is a broad mood shared by many tragedies, and the settings, structures and questions differ too much for a specific link.",
+    "evidence_a": "Arthur's cough and diagnosis",
+    "evidence_b": "Sealed memorial bedrooms",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Foreseen death with elegiac tone fits countless tragic stories, and the handing-down link depends on late reveals.",
+    "spoiler": false
+  }
+}

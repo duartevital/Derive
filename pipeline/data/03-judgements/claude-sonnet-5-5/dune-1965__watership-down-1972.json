@@ -1,0 +1,25 @@
+{
+  "pair": "dune-1965__watership-down-1972",
+  "a": "dune-1965",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature seers and invented folklore, but Dune treats foresight as a trap that narrows choice and Watership Down treats Fiver's vision as a warning that frees the rabbits to leave, so the shared idea is only a genre-level motif.",
+    "evidence_a": "Paul's prescient visions",
+    "evidence_b": "Fiver's visions of destruction",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The seer motif and invented vocabulary appear in many fantasy and epic works, and the two books use them toward opposite ends.",
+    "spoiler": false
+  }
+}

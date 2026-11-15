@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__the-metamorphosis-1915",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a household that treats one member as a burden, but Harry is rescued into a magical world while Gregor is confined and discarded, so the shared idea is only a broad family-neglect category.",
+    "evidence_a": "The Dursleys' treatment of Harry in the cupboard",
+    "evidence_b": "Gregor's family and his locked bedroom door",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The two works treat unwanted family members in opposite ways, with rescue in one and abandonment in the other, so the pairing is a contrast and not a shared idea.",
+    "spoiler": false
+  }
+}

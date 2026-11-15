@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__the-virgin-suicides-1999",
+  "a": "the-green-knight-2021",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and dreamlike melancholy, but the Green Knight's ritual quest about honour and the Virgin Suicides' hazy suburban memory of five sisters share no specific idea beyond a generic mood.",
+    "evidence_a": "The year-long countdown to the axe blow",
+    "evidence_b": "The boys' retrospective collage of relics",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dreamy dread is common to many slow, art-house films, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

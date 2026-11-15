@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__mr-robot-2015",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "mr-robot-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Rick Deckard hunts androids with an empathy test, then starts to doubt his own nature. Elliot narrates to an imaginary friend and cannot trust which events are real. Dread in each is laced with quiet tenderness.",
+    "evidence_a": "Rick Deckard, the bounty hunter whose own nature is put in doubt",
+    "evidence_b": "Elliot's voice-over to an unseen friend",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Paranoia with a tender undertone and a doubted self is common to many unreliable-narrator and noir science fiction works, so the link is close to a genre trait.",
+    "spoiler": false
+  }
+}

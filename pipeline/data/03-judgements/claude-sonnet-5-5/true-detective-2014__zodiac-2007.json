@@ -1,0 +1,25 @@
+{
+  "pair": "true-detective-2014__zodiac-2007",
+  "a": "true-detective-2014",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Rust Cohle and Marty Hart chase one case for 17 years until it shapes their lives more than it resolves. Cartoonist Robert Graysmith pays the same price in family and career. The pursuit becomes the subject.",
+    "evidence_a": "Rust Cohle and Marty Hart's 17-year pursuit in the first cycle",
+    "evidence_b": "Robert Graysmith, the cartoonist who gives up family and career to the case",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Decades-long obsession with a case is a common trope in detective fiction, and this pairing is the obvious one to make.",
+    "spoiler": false
+  }
+}

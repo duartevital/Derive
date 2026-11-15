@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__mulholland-drive-2001",
+  "a": "american-psycho-1991",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Can a polished surface hide a crime so well that it can't be proved? Patrick Bateman's scrubbed apartment leaves his murders unverifiable. The blue box in Mulholland Drive splits its glossy mystery into a replay that never settles.",
+    "evidence_a": "Patrick Bateman's scrubbed, flower-filled apartment and the lawyer's alibi",
+    "evidence_b": "The blue box that fractures the mystery into a harsher replay",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Mulholland Drive's ambiguity is about dream versus reality and guilt, while American Psycho's is about whether murders occurred, so the link is looser than it sounds and unreliable reality is common.",
+    "spoiler": false
+  }
+}

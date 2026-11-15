@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__the-girl-with-the-dragon-tattoo-2005",
+  "a": "ghost-in-the-shell-1995",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow an investigation that uncovers a hidden establishment secret with a hacker involved, but that is shared genre, and the works differ in theme, setting and mood.",
+    "evidence_a": "Investigation of a hacker leading to the government's hidden project",
+    "evidence_b": "Mikael's cold case on Hedeby island, aided by Lisbeth's hacking",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap of investigation, hacking and a concealed institutional secret describes many thrillers and does not tie these two together.",
+    "spoiler": false
+  }
+}

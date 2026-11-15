@@ -1,0 +1,25 @@
+{
+  "pair": "lady-bird-2017__the-breakfast-club-1985",
+  "a": "lady-bird-2017",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is teenagers performing roles over private pain with parents behind it, which fits most high school films, and the structures (one school year versus one detention day) and aims differ.",
+    "evidence_a": "Lady Bird renaming herself and lying about her family's wealth",
+    "evidence_b": "The essay on who you think you are",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is an obvious teen-movie pairing, and the shared idea of identity and parental pressure is generic to the genre.",
+    "spoiler": false
+  }
+}

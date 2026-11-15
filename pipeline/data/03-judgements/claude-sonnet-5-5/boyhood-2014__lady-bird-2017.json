@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__lady-bird-2017",
+  "a": "boyhood-2014",
+  "b": "lady-bird-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a parent's sacrifice only become visible when the child leaves? Olivia gives her years to school and work for her children. Marion's love for Lady Bird hides in fights and unsent letters until college.",
+    "evidence_a": "Olivia, the mother who trades her time for education and a better job",
+    "evidence_b": "Marion's unsent letters and fights with Lady Bird",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is obvious, and the link leans on the departure ending, with Olivia's sacrifice visible to her children while Marion's is hidden.",
+    "spoiler": true
+  }
+}

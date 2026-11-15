@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__the-fellowship-of-the-ring-2001",
+  "a": "kingdom-hearts-2002",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a young hero from a sheltered home who leans on loyal companions, but that is generic quest-fantasy, and the profiles differ: Kingdom Hearts makes friendship a source of power, while the Fellowship's ring corrupts and its company fractures.",
+    "evidence_a": "Sora's heart drawing strength from his companions",
+    "evidence_b": "Sam refusing to let Frodo go on alone",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Loyal friendship in a youthful quest is shared by countless fantasy works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

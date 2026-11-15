@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__yume-nikki-2004",
+  "a": "hollow-knight-2017",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold explanation and use a silent wanderer, but Hollow Knight's lore can be pieced together while Yume Nikki offers none, so the link is generic cryptic-game design.",
+    "evidence_a": "Hallownest's backstory revealed through scattered text",
+    "evidence_b": "Yume Nikki's unexplained dream doors and abrupt ending",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared withheld meaning is true of many exploration games, and the two handle it in opposite ways.",
+    "spoiler": false
+  }
+}

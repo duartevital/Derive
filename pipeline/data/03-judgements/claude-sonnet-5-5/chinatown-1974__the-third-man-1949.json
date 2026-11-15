@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__the-third-man-1949",
+  "a": "chinatown-1974",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A detective pulls one thread and finds a man who profits from a city's shortage. Jake Gittes follows a drought in 1937 Los Angeles. Holly Martins follows diluted medicine in a ruined, occupied city.",
+    "evidence_a": "Jake Gittes tracing the drought and water scheme in Los Angeles",
+    "evidence_b": "Holly Martins tracing the diluted medicine in occupied Vienna",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The shared idea of profiting from public need is common in noir, and both profit schemes are mid-to-late reveals, so the link leans on spoilers.",
+    "spoiler": true
+  }
+}

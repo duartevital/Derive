@@ -1,0 +1,25 @@
+{
+  "pair": "omori-2020__the-virgin-suicides-1999",
+  "a": "omori-2020",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Nostalgic softness that never feels safe. Omori's pastel picnic-blanket dreamscape and the sun-faded 1970s suburb of the Lisbon sisters wrap youth in warm light while a quiet dread tightens underneath.",
+    "evidence_a": "Omori's pastel dreamscape and picnic blanket beside sudden gruesome intrusions",
+    "evidence_b": "The Lisbon sisters' hazy, sun-faded 1970s Detroit suburb with tightening confinement",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Omori's dread comes from a buried guilt it eventually reveals, while the film's dread comes from an explanation that never arrives, so the shared mood is only a surface resemblance.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__silent-hill-2-2001",
+  "a": "hollow-knight-2017",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a silent wanderer, creeping dread and withheld backstory, which fits many dark games, and the stronger link about a well-meant act causing ruin only appears through Silent Hill 2's late reveal.",
+    "evidence_a": "The silent wanderer in ruined Hallownest",
+    "evidence_b": "James in fog-bound Silent Hill",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any melancholy horror-leaning game with sparse storytelling and multiple endings would match this description equally well.",
+    "spoiler": false
+  }
+}

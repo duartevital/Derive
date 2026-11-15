@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__the-big-sleep-1939",
+  "a": "fargo-1996",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A decent investigator among corrupt people is a crime-genre staple, and the handling differs: Marge's decency solves the case with warmth and bewilderment, while Marlowe's code changes nothing amid weary cynicism.",
+    "evidence_a": "Marge, the polite pregnant investigator",
+    "evidence_b": "Philip Marlowe, the laconic investigator refusing bribes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both start with a small criminal job that multiplies into killings, but that is true of many crime stories.",
+    "spoiler": false
+  }
+}

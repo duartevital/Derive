@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__in-the-court-of-the-crimson-king-1969",
+  "a": "game-of-thrones-2011",
+  "b": "in-the-court-of-the-crimson-king-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a medieval court setting with corrupt rulers, which is shared category and setting, since the Crimson King's court is allegory and Game of Thrones is realist dynastic war.",
+    "evidence_a": "The Iron Throne and rival noble houses",
+    "evidence_b": "The court and its crimson ruler",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any medieval-flavoured work about tyranny would match this pairing equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

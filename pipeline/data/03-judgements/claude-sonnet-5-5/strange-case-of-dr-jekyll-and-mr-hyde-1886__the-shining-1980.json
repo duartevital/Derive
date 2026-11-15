@@ -1,0 +1,25 @@
+{
+  "pair": "strange-case-of-dr-jekyll-and-mr-hyde-1886__the-shining-1980",
+  "a": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask where a man's violence comes from, but Jekyll's answer is a self he split off, while Jack's is a building acting on him. The shared link stays at the level of horror about doubles and dread.",
+    "evidence_a": "Dr Jekyll's serum and the separated Hyde",
+    "evidence_b": "Jack Torrance, drawn into violence by the Overlook Hotel",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Doubles, creeping dread and isolation are common to many horror works, and the sources of violence differ (self-experiment versus haunted place).",
+    "spoiler": false
+  }
+}

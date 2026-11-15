@@ -1,0 +1,25 @@
+{
+  "pair": "mother-3-2006__omori-2020",
+  "a": "mother-3-2006",
+  "b": "omori-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Mother 3 sets puns and costumed frogs beside a mother's death. Omori sets a pastel picnic blanket dreamscape beside sudden red grotesque imagery. In both, childlike warmth is never safe and the humor keeps being cut by grief.",
+    "evidence_a": "Costumed frogs and puns beside a mother's death",
+    "evidence_b": "Picnic blanket dreamscape against the throne of red hands",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Omori is openly modeled on the Mother series, so the shared whimsical-sorrow tone is the obvious pairing, and many cute-but-dark games do the same.",
+    "spoiler": false
+  }
+}

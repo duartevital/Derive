@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__the-virgin-suicides-1999",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can outsiders ever explain why girls were lost? The Hanging Rock community searches for the vanished schoolgirls and gets no cause. The neighborhood boys hoard relics of the Lisbon sisters and get none either.",
+    "evidence_a": "The schoolgirls and teacher who vanish at Hanging Rock, and the failed searches",
+    "evidence_b": "The neighborhood boys' collected relics of the Lisbon sisters",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious, since both are hazy, dreamy films about unknowable girls, and the Lisbon deaths are a known fact while the Hanging Rock vanishing is a true mystery.",
+    "spoiler": false
+  }
+}

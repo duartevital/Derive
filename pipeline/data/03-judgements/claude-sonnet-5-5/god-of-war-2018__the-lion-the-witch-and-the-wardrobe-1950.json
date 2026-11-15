@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "god-of-war-2018",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a frozen mythic northern setting with prophecy, while the central ideas differ: Kratos's inherited violence and concealed fatherhood versus Narnia's substitutionary sacrifice and law over deeper law.",
+    "evidence_a": "Kratos hiding his past from his son Atreus",
+    "evidence_b": "Edmund's betrayal and Aslan's sacrifice at the Stone Table",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared winter, prophecy and mythic creatures are setting and genre, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

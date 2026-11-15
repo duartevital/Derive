@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__minecraft-2011",
+  "a": "dark-souls-2011",
+  "b": "minecraft-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared firelight against darkness and sparse sound is common to many games, and the moods differ: Dark Souls is oppressive and doomed, Minecraft is calm, self-directed and comic.",
+    "evidence_a": "Bonfire glow in vast cold ruins",
+    "evidence_b": "Torch lit against dark caves",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A lit refuge in the dark with sparse sound is a generic survival-game trait, not a specific shared idea.",
+    "spoiler": false
+  }
+}

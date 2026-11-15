@@ -1,0 +1,25 @@
+{
+  "pair": "se7en-1995__the-stranger-1942",
+  "a": "se7en-1995",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch indifference, but Seven treats it as a sin that enables the killer while The Stranger treats it as honesty and eventual freedom, so the link is a loose shared subject rather than a shared handling.",
+    "evidence_a": "The city's indifference to screams and Somerset's resignation",
+    "evidence_b": "Meursault's failure to mourn at his mother's burial",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Indifference runs through many noir and existentialist works, and the two works judge it in opposite ways.",
+    "spoiler": false
+  }
+}

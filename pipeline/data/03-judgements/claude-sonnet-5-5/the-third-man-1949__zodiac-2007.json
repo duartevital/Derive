@@ -1,0 +1,25 @@
+{
+  "pair": "the-third-man-1949__zodiac-2007",
+  "a": "the-third-man-1949",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Holly Martins the pulp writer and Graysmith the cartoonist are both amateur sleuths, but one is out of his depth and the other outdoes the professionals, and the moods and endings differ, so it is a generic amateur-detective overlap.",
+    "evidence_a": "Holly Martins, pulp writer playing detective",
+    "evidence_b": "Graysmith, the cartoonist turned investigator",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Amateur outsiders and fragmented authorities appear in many mystery films, so the link would fit nearly any pair of them.",
+    "spoiler": false
+  }
+}

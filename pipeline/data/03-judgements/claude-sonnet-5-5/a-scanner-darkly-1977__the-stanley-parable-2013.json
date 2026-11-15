@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__the-stanley-parable-2013",
+  "a": "a-scanner-darkly-1977",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Arctor's self split by surveillance and Stanley's scripted choices both involve loss of agency, but the mechanisms and questions differ, so the link stays at a loose shared category.",
+    "evidence_a": "Arctor watching himself on the holo-scanner recordings",
+    "evidence_b": "Employee 427 following the narrator's voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Being watched by an institution and being narrated by an author are different ideas, and joining them stretches both.",
+    "spoiler": false
+  }
+}

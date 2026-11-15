@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__dark-city-1998",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "dark-city-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared idea is an amnesiac hero in a dark Gothic setting learning the world in fragments, which fits many amnesia stories, and Daniel's self-erased guilt has no real counterpart in Murdoch's imposed memory loss.",
+    "evidence_a": "Daniel, who drinks the amnesia potion",
+    "evidence_b": "John Murdoch, who wakes with a corpse and a knife",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any amnesia thriller with a gloomy setting would fit the same line, so it is only a category match.",
+    "spoiler": false
+  }
+}

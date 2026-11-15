@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__nebraska-1982",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "nebraska-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both carry Catholic residue and distance from home, but Stephen's chosen exile as an artist-priest differs from Nebraska's stranded working people, so the link rests on loose category.",
+    "evidence_a": "Stephen's vow of exile",
+    "evidence_b": "Nebraska's retreat into childhood detail",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared Catholic background and estrangement from roots are too generic, and the works handle them in opposite ways.",
+    "spoiler": false
+  }
+}

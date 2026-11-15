@@ -1,0 +1,25 @@
+{
+  "pair": "mr-robot-2015__rosemarys-baby-1968",
+  "a": "mr-robot-2015",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Paranoid unease and an isolated protagonist fit many paranoid thrillers, and the cause differs: Elliot's own dissociation versus Rosemary being gaslit by neighbors.",
+    "evidence_a": "Elliot, unsure which events are real",
+    "evidence_b": "Rosemary, whose fears are explained away",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Paranoia about reality is a generic thriller trait, and here one doubt is internal illness while the other is external manipulation.",
+    "spoiler": false
+  }
+}

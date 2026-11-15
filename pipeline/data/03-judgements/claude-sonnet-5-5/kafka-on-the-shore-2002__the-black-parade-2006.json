@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-black-parade-2006",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a mother's forgiveness in an afterlife-like realm, but the direction is reversed (a son forgiving versus begging), and the rest is shared category of surreal otherworld.",
+    "evidence_a": "The boy forgiving his absent mother beyond the entrance stone",
+    "evidence_b": "The protagonist begging his mother for forgiveness on the way to the afterlife",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Forgiveness runs in opposite directions and the Kafka side relies on a late turn, so the shared idea is too thin.",
+    "spoiler": false
+  }
+}

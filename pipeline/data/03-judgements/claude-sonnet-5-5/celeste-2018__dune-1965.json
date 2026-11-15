@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__dune-1965",
+  "a": "celeste-2018",
+  "b": "dune-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Celeste is an earnest story of living with self-doubt, while Dune is an ominous tale of a messiah trapped by prophecy, so no concrete shared idea survives the swap test beyond a journey through a harsh landscape.",
+    "evidence_a": "The dark double who sabotages the climber",
+    "evidence_b": "Paul's visions of the coming holy war",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve an ascent that does not bring the relief the hero expected, but this is too loose and Dune's hollow triumph would be a spoiler.",
+    "spoiler": false
+  }
+}

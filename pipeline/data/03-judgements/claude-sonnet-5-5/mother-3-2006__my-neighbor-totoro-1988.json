@@ -1,0 +1,25 @@
+{
+  "pair": "mother-3-2006__my-neighbor-totoro-1988",
+  "a": "mother-3-2006",
+  "b": "my-neighbor-totoro-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Warm, childlike tenderness can crack into real fear. In Totoro, one discarded shoe by the lake turns a sunny countryside into dread for a missing child. Mother 3 sets puns and slapstick right beside a mother's death.",
+    "evidence_a": "Mother 3's puns and slapstick beside the mother's death in the opening",
+    "evidence_b": "The discarded shoe by the lake in Totoro",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two handle the dread very differently, since Totoro's fear is brief and resolved while Mother 3's grief is lasting and drives the whole story.",
+    "spoiler": false
+  }
+}

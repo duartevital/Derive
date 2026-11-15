@@ -1,0 +1,25 @@
+{
+  "pair": "nausicaa-of-the-valley-of-the-wind-1984__the-matrix-1999",
+  "a": "nausicaa-of-the-valley-of-the-wind-1984",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The best overlap is a savior prophecy fulfilled through a death and revival, which is a common chosen-one pattern and can only be stated by revealing the ending.",
+    "evidence_a": "Nausicaä's blue robe on a golden field prophecy",
+    "evidence_b": "Neo and the Oracle's ambiguous prophecy",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many chosen-one stories share a prophecy and a sacrificial rebirth, and the two handle it differently, with one literal and the other doubted.",
+    "spoiler": false
+  }
+}

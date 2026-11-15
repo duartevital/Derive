@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-red-and-blue-1996__shadow-of-the-colossus-2005",
+  "a": "pokemon-red-and-blue-1996",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.748,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both repeat a boss-by-boss cycle across a region, but that structure is common to many games, and the tones are opposite: playful collecting against guilt-laden killing.",
+    "evidence_a": "Eight gym bosses and badges",
+    "evidence_b": "Sixteen colossi hunted in a repeating cycle",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared checklist-of-bosses structure is generic to the medium and does not say anything specific about these two.",
+    "spoiler": false
+  }
+}

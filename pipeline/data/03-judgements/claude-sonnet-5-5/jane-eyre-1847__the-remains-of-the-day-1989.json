@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-remains-of-the-day-1989",
+  "a": "jane-eyre-1847",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Where does principled restraint turn into hiding from one's own life? Jane, a governess who loves her employer Rochester, sets conscience against desire. Stevens, a butler, buries his feeling for Miss Kenton under professional dignity.",
+    "evidence_a": "Jane, a dependent governess who loves Rochester and holds to conscience",
+    "evidence_b": "Stevens, the butler who suppresses feeling for Miss Kenton in the name of dignity",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Jane's restraint is presented as largely vindicated while Stevens's is a self-deceiving failure, so the works answer the question oppositely and the link is closer to a contrast.",
+    "spoiler": false
+  }
+}

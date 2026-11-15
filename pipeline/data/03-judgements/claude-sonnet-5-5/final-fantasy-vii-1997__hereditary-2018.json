@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__hereditary-2018",
+  "a": "final-fantasy-vii-1997",
+  "b": "hereditary-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only shared turn is a sudden mid-story death that reshapes the work, which is common across genres and would also need a spoiler, while the tone, setting and themes otherwise diverge.",
+    "evidence_a": "Aerith killed mid-prayer",
+    "evidence_b": "Charlie's sudden mid-story death",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A shocking mid-story death and a hidden hereditary origin appear in many unrelated stories, so the link is generic and relies on spoilers.",
+    "spoiler": false
+  }
+}

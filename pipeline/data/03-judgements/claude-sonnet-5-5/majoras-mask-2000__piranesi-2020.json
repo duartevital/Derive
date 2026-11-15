@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__piranesi-2020",
+  "a": "majoras-mask-2000",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Majora's Mask turns on a looping countdown and townspeople ignoring doom, while Piranesi turns on lost memory and a captivity the narrator cannot see, so the shared ground of tracking a place's cycles is too thin and loose.",
+    "evidence_a": "The 72-hour loop under the grimacing moon",
+    "evidence_b": "Piranesi's journals and the tides",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Recording tides and learning character schedules are different acts serving different ends, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dazed-and-confused-1993__the-master-and-margarita-1967",
+  "a": "dazed-and-confused-1993",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Menace under comedy appears in both, but it is a generic tonal overlap, and the paddlings of a Texas last day of school have little in common with Soviet informers and a devil's pranks.",
+    "evidence_a": "The paddling of freshmen",
+    "evidence_b": "Woland's retinue humiliating officials",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Comedy with an undertone of danger fits countless works, so the link would not survive swapping either one.",
+    "spoiler": false
+  }
+}

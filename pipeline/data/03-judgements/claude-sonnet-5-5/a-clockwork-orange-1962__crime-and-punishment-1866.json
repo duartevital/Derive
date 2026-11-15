@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__crime-and-punishment-1866",
+  "a": "a-clockwork-orange-1962",
+  "b": "crime-and-punishment-1866",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a violent young man and a tentative closing section, but the link rests on the endings and the treatments differ: Alex is conditioned by the state, while Raskolnikov's conscience arises on its own.",
+    "evidence_a": "Alex, conditioned to be unable to choose violence",
+    "evidence_b": "Raskolnikov's theory of the extraordinary man",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both are moral novels about crime with brief hopeful epilogues, which is too generic a link and depends on the endings.",
+    "spoiler": false
+  }
+}

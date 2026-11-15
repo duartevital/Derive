@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__shadow-of-the-colossus-2005",
+  "a": "final-fantasy-vii-1997",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The overlaps are a manipulated protagonist, restrained grief and a green coda, but the works handle them differently (Cloud's false identity versus Wander's hidden bargain), and the strongest parallels rely on late reveals.",
+    "evidence_a": "Cloud's false persona built from borrowed memories",
+    "evidence_b": "The voice's hidden bargain and Wander's paling skin",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Being manipulated by a hidden party is common to many stories, and here the two cases differ in kind, one a lost self and the other a concealed price.",
+    "spoiler": false
+  }
+}

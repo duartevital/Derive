@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__the-stanley-parable-2013",
+  "a": "blue-velvet-1986",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan absurdity with creeping unease, but that is a broad tonal overlap, and the sources of the unease (hidden suburban rot versus scripted choice) are unrelated.",
+    "evidence_a": "Jeffrey's descent from the lawn's insect nest into Frank's underworld",
+    "evidence_b": "The narrator's voice and Employee 427's empty office",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan irony with underlying dread describes many works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

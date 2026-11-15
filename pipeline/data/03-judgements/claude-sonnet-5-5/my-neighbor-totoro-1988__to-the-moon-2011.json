@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__to-the-moon-2011",
+  "a": "my-neighbor-totoro-1988",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are gentle and domestic with small symbolic objects, but Totoro's unhurried wonder and reassurance differs from To the Moon's backward-running memory mystery and melancholy, so the link is only a general tenderness.",
+    "evidence_a": "Umbrella lent in the rain",
+    "evidence_b": "Paper rabbits",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tender tone and keepsake objects are shared by many quiet, sentimental works, and the emotional registers actually differ.",
+    "spoiler": false
+  }
+}

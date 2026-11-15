@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__parasite-2019",
+  "a": "grand-theft-auto-v-2013",
+  "b": "parasite-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The comic-to-violent tonal swing is shared, but it is common to crime comedies, and the works differ in theme, structure and setting, so no specific idea holds on both sides.",
+    "evidence_a": "Raucous menace of the heist jobs",
+    "evidence_b": "The party that erupts into stabbing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many crime satires mix farce and brutality, so the link would hold for dozens of other pairings.",
+    "spoiler": false
+  }
+}

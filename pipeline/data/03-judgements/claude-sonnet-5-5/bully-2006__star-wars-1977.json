@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__star-wars-1977",
+  "a": "bully-2006",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.742,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow an underdog who gains allies and beats a bigger power, but that is a generic arc, and no concrete shared idea holds beyond it.",
+    "evidence_a": "Jimmy Hopkins conquering each clique",
+    "evidence_b": "Luke Skywalker and the exhaust port flaw",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Underdog-versus-power arcs with a later-returning ally fit countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

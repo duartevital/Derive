@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-dreaming-1982",
+  "a": "mulholland-drive-2001",
+  "b": "the-dreaming-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can the dark side of the self be locked away? \"Leave It Open\" insists the door must stay open. Mulholland Drive's glossy Hollywood fantasy keeps leaking clues of something it was built to shut out.",
+    "evidence_a": "Betty's glossy fantasy with leaking clues, the blue key and box",
+    "evidence_b": "\"Leave It Open\", the open door that must stay open",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The album states its answer outright while the film leaves the question to inference, and the link leans on the film's late-revealed reason for the fantasy.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-girl-with-the-dragon-tattoo-2005__the-wire-2002",
+  "a": "the-girl-with-the-dragon-tattoo-2005",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "How much blame falls on people shaped by the harm done to them? Lisbeth Salander grows up under an abusive state guardian and still chooses her own path. The Wire's schoolboys are raised by corner dealers toward crime.",
+    "evidence_a": "Lisbeth Salander, abused by her state-appointed guardian",
+    "evidence_b": "The schoolboys of the Baltimore storylines, schooled by street dealers",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The question of upbringing versus responsibility is common in crime fiction, and the Wire's treatment is systemic while the novel's is about one family.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-last-of-us-2013",
+  "a": "taxi-driver-1976",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only strong overlap is a damaged man committing violence to save a girl, which depends on each ending and fits many other works, while Travis's isolation and need to be seen differs from Joel's grief-driven parental love.",
+    "evidence_a": "Travis Bickle's rescue of a young girl he is fixated on",
+    "evidence_b": "Joel's surrogate bond with Ellie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works pair a hardened man with a girl he protects violently, so the link is a familiar trope rather than a shared idea.",
+    "spoiler": false
+  }
+}

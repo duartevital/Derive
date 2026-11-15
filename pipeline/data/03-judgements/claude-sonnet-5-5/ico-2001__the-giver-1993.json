@@ -1,0 +1,25 @@
+{
+  "pair": "ico-2001__the-giver-1993",
+  "a": "ico-2001",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is a young person escaping a closed place that sacrifices others, and the Giver side of it depends on the late reveal of what release means, so it is too general and too spoilery.",
+    "evidence_a": "The queen who plans to take the girl's body",
+    "evidence_b": "The word 'released'",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many dystopian or fairy-tale escapes share a young hero fleeing a society that feeds on the young, so the link would hold for other pairs.",
+    "spoiler": false
+  }
+}

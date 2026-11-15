@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__bartleby-the-scrivener-1853",
+  "a": "a-clockwork-orange-1962",
+  "b": "bartleby-the-scrivener-1853",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Alex has his choice removed by the Ludovico treatment and Bartleby uses refusal as his only choice, but they pose opposite questions in different tones, so the link is a loose contrast rather than a shared idea.",
+    "evidence_a": "Alex conditioned so he cannot choose violence",
+    "evidence_b": "Bartleby's refrain \"I would prefer not to\"",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The pairing only holds as an inverted mirror of free will, and it applies to many stories about nonconformists and institutions.",
+    "spoiler": false
+  }
+}

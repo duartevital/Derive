@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__neon-genesis-evangelion-1995",
+  "a": "god-of-war-2018",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a distant father and a son, but Kratos shields his boy while Gendo uses Shinji as a tool, so the handling is opposite and the link stays at the generic father-son level.",
+    "evidence_a": "Kratos hiding his past from Atreus",
+    "evidence_b": "Gendo summoning Shinji to pilot the Eva",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Estranged fathers and sons who need approval appear in countless stories, and here the fathers act from opposite motives.",
+    "spoiler": false
+  }
+}

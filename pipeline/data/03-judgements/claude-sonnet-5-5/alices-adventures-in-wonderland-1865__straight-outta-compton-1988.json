@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__straight-outta-compton-1988",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "straight-outta-compton-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both distrust authority, but Alice's absurd Queen of Hearts court and N.W.A's contempt for police differ in kind and tone, so the link is only a generic anti-authority category.",
+    "evidence_a": "The Queen of Hearts' beheading orders and trial",
+    "evidence_b": "The federal warning letter as a badge of honour",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Defying arbitrary power is shared by countless works, and the comic dream-logic of Alice has nothing in common with the grievance-driven realism of the album.",
+    "spoiler": false
+  }
+}

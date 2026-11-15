@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__star-wars-1977",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a young hero pulled into war by a parent's legacy, but that is a generic hero's-journey setup, and the handling is opposite: Shinji's conscription is trauma and self-erasure, Luke's is buoyant initiation and triumph.",
+    "evidence_a": "Shinji summoned by his estranged father to pilot the Eva",
+    "evidence_b": "Luke, the farm boy given his father's laser sword",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shinji and Luke both answer a call from an absent father's world, so a critic could say the link is real, but it is too generic to survive the swap test.",
+    "spoiler": false
+  }
+}

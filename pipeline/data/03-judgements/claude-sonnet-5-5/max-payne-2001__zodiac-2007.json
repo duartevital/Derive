@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__zodiac-2007",
+  "a": "max-payne-2001",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Max's vengeance against a widening conspiracy and the Zodiac hunters' obsession with an unprovable suspect both cost the hunter everything, but this is a generic obsessive-pursuit link and the works differ in tone, structure and whether answers arrive.",
+    "evidence_a": "Max Payne's hunt for his family's killers",
+    "evidence_b": "The cartoonist's obsession with the Zodiac case",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any revenge story and any detective story share an obsessive pursuit that costs the hunter, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

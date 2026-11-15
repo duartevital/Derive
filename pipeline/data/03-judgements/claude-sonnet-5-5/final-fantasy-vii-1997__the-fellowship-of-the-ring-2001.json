@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__the-fellowship-of-the-ring-2001",
+  "a": "final-fantasy-vii-1997",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlaps are generic epic-quest traits (a mismatched band, a pursuit, a fallen guide, a world-ending villain), and any large fantasy or science-fiction quest would fit just as well.",
+    "evidence_a": "Cloud's mismatched band pursuing Sephiroth",
+    "evidence_b": "The Fellowship pursued by hooded black riders",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared band-on-a-quest structure is genre convention, and the two works treat corruption, identity and power very differently.",
+    "spoiler": false
+  }
+}

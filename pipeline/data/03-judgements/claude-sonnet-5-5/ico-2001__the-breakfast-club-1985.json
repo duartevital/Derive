@@ -1,0 +1,25 @@
+{
+  "pair": "ico-2001__the-breakfast-club-1985",
+  "a": "ico-2001",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end on fragile hope, but Ico's wordless protection in a vast empty castle and The Breakfast Club's talky, confined detention day share no concrete idea beyond that generic mood.",
+    "evidence_a": "Ico leading the girl by the hand",
+    "evidence_b": "The signed essay in the library",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragile hope is a common ending mood, and the works differ in setting, pacing and how they use dialogue.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared idea is an amnesiac hero who recovers a withheld past in fragments, which fits many amnesia stories, and the two differ in tone, cause of memory loss and purpose of the fragments.",
+    "evidence_a": "Daniel's self-written note and flashbacks",
+    "evidence_b": "Link's optional recovered memories",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Amnesia plus fragmentary flashbacks is a stock device, so the link is only a shared genre trope.",
+    "spoiler": false
+  }
+}

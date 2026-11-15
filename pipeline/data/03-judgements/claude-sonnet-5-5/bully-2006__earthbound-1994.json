@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__earthbound-1994",
+  "a": "bully-2006",
+  "b": "earthbound-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The best overlap is a close friend who betrays the hero, but that reveals a late twist in both and is a common trope, while the cartoonish tone and affectionate view of American life differ in kind and purpose.",
+    "evidence_a": "Jimmy's paranoid best friend who sabotages him",
+    "evidence_b": "The childhood companion who sides with the villain",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Betrayal by a friend is a stock device, and the shared cartoon look and humor are only surface similarities.",
+    "spoiler": false
+  }
+}

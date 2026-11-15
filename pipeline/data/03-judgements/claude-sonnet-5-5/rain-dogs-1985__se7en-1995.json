@@ -1,0 +1,25 @@
+{
+  "pair": "rain-dogs-1985__se7en-1995",
+  "a": "rain-dogs-1985",
+  "b": "se7en-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both give a grimy, rainy, nocturnal city with street noise, but that is shared setting and texture, and the album's tender, carnivalesque warmth against the film's dread means no specific idea links them.",
+    "evidence_a": "Rain dogs and street noise backdrop",
+    "evidence_b": "Perpetual rain and sirens",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any rain-soaked urban noir would match this link equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

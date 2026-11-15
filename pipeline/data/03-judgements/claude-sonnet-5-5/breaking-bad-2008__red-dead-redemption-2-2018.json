@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__red-dead-redemption-2-2018",
+  "a": "breaking-bad-2008",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "When does a noble reason turn into cover for ego? Walter White cites his family to justify cooking meth. Dutch van der Linde cites freedom while promising his gang one last job.",
+    "evidence_a": "Walter White citing family and the stash of money as his motive",
+    "evidence_b": "Dutch van der Linde's freedom ideals and promised last heist",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Walter's excuse is private family provision while Dutch's is a public ideal of freedom, so the two justifications differ in kind.",
+    "spoiler": false
+  }
+}

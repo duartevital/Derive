@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__mad-max-fury-road-2015",
+  "a": "bloodborne-2015",
+  "b": "mad-max-fury-road-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blood transfusion appears in both, but one uses it as a cure that breeds beasts and the other as a captive's blood drawn for a sick soldier, so the shared motif is surface imagery without a common idea.",
+    "evidence_a": "Blood transfusion medicine that turns people into beasts",
+    "evidence_b": "Max used as a blood bag for Nux",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Transfusion is a shared motif, but it serves opposite purposes, and the moods, aesthetics and structures differ sharply.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__the-perks-of-being-a-wallflower-1999",
+  "a": "life-is-strange-2015",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair gentle teenage warmth with creeping dread, but that is a common coming-of-age pattern, and the rewind-power dilemma and the letter-writing observer share no specific mechanism.",
+    "evidence_a": "Max's small-town week under a looming storm",
+    "evidence_b": "Charlie's confessional letters over a school year",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any teen coming-of-age story with a dark secret would fit this link equally well.",
+    "spoiler": false
+  }
+}

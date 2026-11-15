@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__the-haunting-of-hill-house-1959",
+  "a": "kingdom-hearts-2002",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Kingdom Hearts is earnest friendship-powered adventure and Hill House is ambiguous, toxic-group horror, so the only overlap is a loose idea of belonging and a friend group, which fits many works.",
+    "evidence_a": "Sora's heart drawing strength from friends",
+    "evidence_b": "Eleanor's belonging in Hill House",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The works treat friendship and home in opposite ways, so any shared idea is only a vague category.",
+    "spoiler": false
+  }
+}

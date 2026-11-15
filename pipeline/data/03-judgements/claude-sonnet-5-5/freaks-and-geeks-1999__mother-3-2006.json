@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__mother-3-2006",
+  "a": "freaks-and-geeks-1999",
+  "b": "mother-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Comedy sitting beside real sadness is the only shared quality, and it is true of many works, so the pairing fails the swap test.",
+    "evidence_a": "Affectionate cringe beside loneliness in the freaks and geeks strands",
+    "evidence_b": "Puns and slapstick beside death and loss in Mother 3",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Humor mixed with grief describes countless comedies and dramas, and the tones differ: gentle realist cringe versus storybook whimsy with apocalyptic stakes.",
+    "spoiler": false
+  }
+}

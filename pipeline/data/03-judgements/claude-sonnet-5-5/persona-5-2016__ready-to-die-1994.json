@@ -1,0 +1,25 @@
+{
+  "pair": "persona-5-2016__ready-to-die-1994",
+  "a": "persona-5-2016",
+  "b": "ready-to-die-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair outlaw swagger with underlying paranoia, but that is a broad crime-story trait and the concrete elements (Phantom Thieves' heists, a dealer's life arc) do not meet on a specific shared idea.",
+    "evidence_a": "The Phantom Thieves' stylish heists",
+    "evidence_b": "The narrator's charming boasts over menacing tension",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Swagger undercut by dread describes countless outlaw stories, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

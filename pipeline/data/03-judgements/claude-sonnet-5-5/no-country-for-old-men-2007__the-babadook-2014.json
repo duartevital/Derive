@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__the-babadook-2014",
+  "a": "no-country-for-old-men-2007",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread through quiet and end without victory, but that is generic for dread-driven films, and the sources differ: Chigurh's motiveless killing versus the Babadook as a figure of a widow's grief.",
+    "evidence_a": "Chigurh's coin toss and the near-silent soundscape",
+    "evidence_b": "The Babadook in the basement, fed worms",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared restraint in sound and an unresolved ending are common to many slow, dread-driven thrillers and horror films.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "omori-2020__stand-by-me-1986",
+  "a": "omori-2020",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn on childhood friends and a death, but Omori is about concealed guilt and repression in a dream world, while Stand by Me is about nostalgia and open grief, so the handling differs.",
+    "evidence_a": "Omori's dream realm built to bury guilt over his sister's death",
+    "evidence_b": "Gordie's walk to the corpse in the woods",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared childhood friendship and death is a broad category, and the real link would depend on Omori's late reveal.",
+    "spoiler": false
+  }
+}

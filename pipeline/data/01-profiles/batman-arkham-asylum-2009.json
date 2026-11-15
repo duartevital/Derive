@@ -1,0 +1,85 @@
+{
+  "id": "batman-arkham-asylum-2009",
+  "qid": "Q746228",
+  "title": "Batman: Arkham Asylum",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Batman:_Arkham_Asylum",
+    "revision_id": 1385634740
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Hero trapped in enemy's institution",
+        "note": "The protagonist willingly walks into a prison-turned-trap where every inmate he ever jailed is loose, so his own past achievements become the hazard."
+      },
+      {
+        "label": "Fear as a weapon",
+        "note": "A hallucinogenic toxin turns the protagonist's guilt and childhood loss into nightmare sequences that attack his composure and even the apparent rules of the work itself."
+      },
+      {
+        "label": "Refusing to become the monster",
+        "note": "The antagonist's scheme is to turn the hero into a mutated brute like his own creations, and the climax hinges on the hero declining that transformation."
+      },
+      {
+        "label": "Madness and sanity as thin line",
+        "note": "The setting is a facility for the criminally insane whose cryptic records of its founder's sinister history suggest the institution itself is tainted."
+      },
+      {
+        "label": "Isolation and working alone",
+        "note": "Hidden bombs in the city forbid outside help, so the protagonist has only a remote voice of intelligence and his own gear against an island full of enemies."
+      },
+      {
+        "label": "Predator who is also hunted",
+        "note": "The hero stalks guards from perches and grates, while the foes react with rising fear and changed behavior, inverting who is the intimidator."
+      }
+    ],
+    "questions": [
+      "What separates a man who fights monsters from the monsters he creates or becomes?",
+      "Can an institution built to contain madness avoid being corrupted by it?",
+      "How much of a hero's strength is performed fear that he inflicts on others, and what happens when fear is turned back on him?"
+    ],
+    "mood": [
+      {
+        "label": "Claustrophobic dread",
+        "note": "A single island of corridors, sewers, morgues and gardens keeps the protagonist enclosed with threats that grow more grotesque."
+      },
+      {
+        "label": "Empowered menace",
+        "note": "Moving unseen, dropping on enemies and chaining fluid strikes gives a feeling of lethal competence, tempered by the vulnerability to firearms."
+      },
+      {
+        "label": "Gallows humour",
+        "note": "A cackling, theatrical antagonist taunts over the intercom and treats the siege as a party being prepared."
+      },
+      {
+        "label": "Disorienting unease",
+        "note": "Hallucination sequences break expectations and make the person experiencing the work distrust what is on screen."
+      }
+    ],
+    "aesthetic": "Gothic and institutional: cold stone, rusted metal, gargoyles, and dark interiors lit in sickly greens and pulsing neon, with detective-mode scenes washed in x-ray blue. Dense with ornament and grime, the protagonist's suit visibly tearing as the night goes on. Sound alternates between hushed stalking and brutal, rhythmic impact, with a gleefully theatrical voice cutting through.",
+    "narrative": "One continuous night unfolds as a chain of escalating crises, each rescue or pursuit uncovering the antagonist's deeper plan, with the first stretch linear and the later island opened up for optional exploration. The plot withholds the full scheme, revealing it in stages through a secret drug project, and a misleading hallucination midway disrupts the sense of progress. It ends in a monstrous showdown in front of news cameras, then a quiet sting hinting the threat is not over.",
+    "world": "A fortified asylum island off the coast of a corrupt city, housing the city's most infamous costumed criminals in medical wings, a penitentiary, botanical gardens, sewers and a hidden cave.",
+    "symbols": [
+      "Chattering wind-up teeth",
+      "Gargoyles as perches",
+      "Blue x-ray investigative vision",
+      "Riddle trophies and green question marks",
+      "Mutating plants and syringes of Titan",
+      "Hallucinated parents and a crossed-out world"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Detective-mode scenes washed in x-ray blue is partly from text (blue tint); 'x-ray' phrasing is loose",
+      "Sickly green and neon lighting, gothic stone and rust textures come from general knowledge",
+      "Suit visibly tearing is supported only by a reception mention of gradual damage",
+      "Hallucinated parents appearing in nightmare sequences and 'crossed-out world' imagery come from general knowledge",
+      "Sound design (hushed stalking, rhythmic impact) is inferred",
+      "Antagonist taunting over the intercom is from general knowledge",
+      "Riddle question-mark trophies being green is general knowledge"
+    ]
+  }
+}

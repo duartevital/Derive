@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__ziggy-stardust-1972",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "ziggy-stardust-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Stephen Dedalus drops Catholicism yet keeps its priesthood, recasting the artist as a priest. Ziggy Stardust, an alien saviour in costume and makeup, wears the same borrowed sacred role as a self-made persona.",
+    "evidence_a": "Stephen Dedalus recasting the maker as a priest after leaving the faith",
+    "evidence_b": "Ziggy Stardust, the alien saviour built from costume and makeup",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Stephen's priesthood of art is an inward aesthetic creed, while Ziggy's saviour role is a theatrical costume, so the shared idea may be a loose analogy.",
+    "spoiler": false
+  }
+}

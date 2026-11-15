@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__persona-5-2016",
+  "a": "grand-theft-auto-v-2013",
+  "b": "persona-5-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature outlaw crews facing corrupt authority, but that is shared genre, and the handling differs: GTA V is cynical crime farce, while Persona 5 is a earnest teen rebellion about coerced change.",
+    "evidence_a": "Federal agencies treating the three leads as disposable tools",
+    "evidence_b": "The Phantom Thieves targeting corrupt adults",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any crime story with corrupt institutions would fit this link, so it fails the swap test.",
+    "spoiler": false
+  }
+}

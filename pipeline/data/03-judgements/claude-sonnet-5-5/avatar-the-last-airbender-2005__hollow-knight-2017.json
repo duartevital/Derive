@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__hollow-knight-2017",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "hollow-knight-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a chosen figure burdened with a role, but that is a common trope, and the tone, structure and handling of the question differ completely.",
+    "evidence_a": "Aang, the Avatar expected to save the world",
+    "evidence_b": "The hollow vessel chosen to contain the plague",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many chosen-one stories fit this same description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

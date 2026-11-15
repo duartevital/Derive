@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__nebraska-1982",
+  "a": "cyberpunk-2077-2020",
+  "b": "nebraska-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is desperate poor people pushed toward violence, which fits many crime or dystopian works, and Cyberpunk 2077's borrowed mind and Nebraska's hushed solo confessions share no specific idea.",
+    "evidence_a": "Body modification as class trap",
+    "evidence_b": "Laid-off workers and petty criminals refused at every turn",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show the poor driven to violence by a system, but this is generic social realism and not a shared specific idea.",
+    "spoiler": false
+  }
+}

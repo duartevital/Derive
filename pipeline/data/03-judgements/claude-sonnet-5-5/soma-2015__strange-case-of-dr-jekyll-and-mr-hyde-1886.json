@@ -1,0 +1,25 @@
+{
+  "pair": "soma-2015__strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "a": "soma-2015",
+  "b": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a self made double, but SOMA's copy asks which continuity survives while Jekyll's split asks about repressed vice, so the link is only a broad doppelganger category.",
+    "evidence_a": "Simon's brain scan run in a new body",
+    "evidence_b": "Jekyll's serum separating off Hyde",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Splitting a self in two is shared only at the level of premise, and the questions each work asks about it are different.",
+    "spoiler": false
+  }
+}

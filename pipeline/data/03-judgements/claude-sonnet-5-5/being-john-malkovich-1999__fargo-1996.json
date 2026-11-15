@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__fargo-1996",
+  "a": "being-john-malkovich-1999",
+  "b": "fargo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use flat deadpan humor over grim events, but that is a general dark-comedy trait, and the surreal portal story and the Minnesota crime story share no more specific idea.",
+    "evidence_a": "The half-height office floor and ticketed portal",
+    "evidence_b": "The woodchipper and the argument over a car",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan tone over absurd or grisly events fits countless dark comedies, so the line tells a newcomer nothing specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__my-neighbor-totoro-1988",
+  "a": "kafka-on-the-shore-2002",
+  "b": "my-neighbor-totoro-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is Japanese rural settings, spirits and talking or cat-like beings, which is shared category, while Kafka's erotic, dread-laden prophecy and Totoro's benign, conflict-free wonder pull in opposite directions.",
+    "evidence_a": "the entrance stone and the forest village",
+    "evidence_b": "the camphor tree hollow",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both use a hidden threshold into a spirit realm, but the tones and purposes are too different for the link to tell a reader anything true.",
+    "spoiler": false
+  }
+}

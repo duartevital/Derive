@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__dune-1965",
+  "a": "dracula-1897",
+  "b": "dune-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The in-world documents are the whole telling in Dracula but only chapter epigraphs in Dune, and the themes and moods otherwise diverge, so no strong shared idea holds.",
+    "evidence_a": "Dracula's diaries, ship's log and press cuttings",
+    "evidence_b": "Dune's epigraphs from a later historian",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dracula is built from documents while Dune only frames chapters with them, so the structural parallel is superficial.",
+    "spoiler": false
+  }
+}

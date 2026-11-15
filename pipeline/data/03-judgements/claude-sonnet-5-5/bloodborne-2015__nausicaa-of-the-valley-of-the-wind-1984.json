@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__nausicaa-of-the-valley-of-the-wind-1984",
+  "a": "bloodborne-2015",
+  "b": "nausicaa-of-the-valley-of-the-wind-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The feared poison and the cure are one substance. Bloodborne's transfused blood heals the sick while turning them into beasts. Nausicaä's toxic jungle, grown in her secret garden, is what cleanses the polluted soil.",
+    "evidence_a": "Blood transfusion medicine that cures illness and breeds beasts",
+    "evidence_b": "Nausicaä's secret garden of toxic jungle plants that purify soil",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two run in opposite directions, since one cure turns out to be the plague and one plague turns out to be the cure, and the jungle's purifying role is a mid-story discovery.",
+    "spoiler": true
+  }
+}

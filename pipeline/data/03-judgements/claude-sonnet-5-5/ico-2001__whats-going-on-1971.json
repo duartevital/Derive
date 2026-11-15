@@ -1,0 +1,25 @@
+{
+  "pair": "ico-2001__whats-going-on-1971",
+  "a": "ico-2001",
+  "b": "whats-going-on-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a fragile hope against loss, but Ico's wordless protection of a girl and Marvin Gaye's suite of social protest share no concrete idea beyond that general mood.",
+    "evidence_a": "Ico leading the girl by the hand",
+    "evidence_b": "The repeated question 'what's going on'",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fragile hope and quiet tenderness are shared labels, but they describe many works and the concrete elements do not connect.",
+    "spoiler": false
+  }
+}

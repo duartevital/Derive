@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__to-kill-a-mockingbird-1960",
+  "a": "donnie-darko-2001",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a respectable community hiding rot behind small-town virtue, but that is a common suburban and small-town trope, and the works handle it in different ways, so the link fails the swap test.",
+    "evidence_a": "Jim Cunningham, the admired motivational speaker",
+    "evidence_b": "Maycomb's jury convicting Tom Robinson",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hypocrisy in small-town America is a generic trope, and a time-loop sacrifice story shares little with a courtroom coming-of-age novel.",
+    "spoiler": false
+  }
+}

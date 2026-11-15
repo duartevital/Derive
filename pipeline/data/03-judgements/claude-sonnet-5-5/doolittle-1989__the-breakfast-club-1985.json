@@ -1,0 +1,25 @@
+{
+  "pair": "doolittle-1989__the-breakfast-club-1985",
+  "a": "doolittle-1989",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.712,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Doolittle's surreal, gleeful, menacing songs and The Breakfast Club's earnest, confined detention drama share no specific idea beyond a loose mix of comedy and darkness.",
+    "evidence_a": "Quiet-to-loud arc of Doolittle's short songs",
+    "evidence_b": "The Breakfast Club's one-day detention in the library",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both mix humor with dark material, but that is true of countless works and the tone and subject matter differ completely.",
+    "spoiler": false
+  }
+}

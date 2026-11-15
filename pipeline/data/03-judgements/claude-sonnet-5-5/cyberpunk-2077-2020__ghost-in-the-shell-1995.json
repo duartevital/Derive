@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__ghost-in-the-shell-1995",
+  "a": "cyberpunk-2077-2020",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared question of what remains of a self when minds can be copied or merged is standard cyberpunk, and the film's merger with the Puppet Master is a late reveal, so the match needs the ending.",
+    "evidence_a": "Johnny Silverhand's engram overwriting V",
+    "evidence_b": "The Puppet Master merging with Major Kusanagi",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Altered Carbon, Neuromancer or Blade Runner would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-wolf-among-us-2013",
+  "a": "boyhood-2014",
+  "b": "the-wolf-among-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Boyhood is a plotless, naturalistic chronicle of ordinary years, while The Wolf Among Us is a noir murder mystery about a hidden fairy-tale enclave, so only loose overlaps like domestic violence or unstable authority figures remain.",
+    "evidence_a": "The year-by-year episodes with no climaxes",
+    "evidence_b": "Bigby investigating murders in the Fabletown enclave",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as sudden violence inside calm scenes, would be a generic mood overlap that many dramas share.",
+    "spoiler": false
+  }
+}

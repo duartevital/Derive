@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__lolita-1955",
+  "a": "gattaca-1997",
+  "b": "lolita-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.719,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gattaca's borrowed identity is a survival tactic against a genetic registry, while Lolita's renaming is an abuser's erasure of a child, so the link stays at the loose idea of a replaced identity.",
+    "evidence_a": "Vincent's borrowed identity and daily sample swapping",
+    "evidence_b": "Humbert's private pet name replacing the girl's real name",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The two works treat identity replacement in opposite moral terms, so the shared idea would mislead more than it would help a reader.",
+    "spoiler": false
+  }
+}

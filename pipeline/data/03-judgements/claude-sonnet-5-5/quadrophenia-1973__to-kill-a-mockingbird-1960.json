@@ -1,0 +1,25 @@
+{
+  "pair": "quadrophenia-1973__to-kill-a-mockingbird-1960",
+  "a": "quadrophenia-1973",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a nostalgic look back at a specific youth where trust in a community breaks, which fits many coming-of-age works and differs in tone, scale and cause.",
+    "evidence_a": "Quadrophenia's wistful look back at the 1965 mod scene",
+    "evidence_b": "Scout's adult recollection of Maycomb childhood",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nostalgia and lost faith in a community are generic coming-of-age traits and fail the swap test.",
+    "spoiler": false
+  }
+}

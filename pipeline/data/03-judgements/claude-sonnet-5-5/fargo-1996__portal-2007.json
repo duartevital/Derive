@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__portal-2007",
+  "a": "fargo-1996",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Cheerful courtesy sits on top of lethal events, so laughter and dread arrive together. Fargo's polite Minnesotans stay flat while a scheme turns savage. Portal's GLaDOS chirps reassurance over increasingly deadly tests.",
+    "evidence_a": "Midwestern politeness and understatement over a scheme that turns savage",
+    "evidence_b": "GLaDOS's chirpy, deadpan voice supervising lethal tests",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Polite menace and deadpan dark comedy is a common tone, and the two settings (snowbound small town, sterile lab) produce it in quite different ways.",
+    "spoiler": false
+  }
+}

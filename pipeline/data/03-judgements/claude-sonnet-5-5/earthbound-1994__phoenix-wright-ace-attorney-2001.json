@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__phoenix-wright-ace-attorney-2001",
+  "a": "earthbound-1994",
+  "b": "phoenix-wright-ace-attorney-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a bright cartoon surface with a sudden loss early on, but that comic-then-grief swing is common in quirky Japanese games and the two stories otherwise differ in method and stakes.",
+    "evidence_a": "Cheery quirky tone with sudden poignancy after the guide's early death",
+    "evidence_b": "Comic courtroom absurdity darkened by the mentor's early murder",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The tonal swing and flat bright look are generic to the genre, and the swap test fails for many other quirky games.",
+    "spoiler": false
+  }
+}

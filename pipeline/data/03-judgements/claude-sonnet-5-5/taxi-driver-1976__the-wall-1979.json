@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-wall-1979",
+  "a": "taxi-driver-1976",
+  "b": "the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Loneliness hardens into grievance. Travis Bickle, the sleepless cabbie, turns his isolation into a mission to cleanse the city. Pink counts each wound as a brick until his wall breeds hostility.",
+    "evidence_a": "Travis Bickle, the insomniac cabbie with a diary and a mission to cleanse the city",
+    "evidence_b": "Pink, who adds each grievance as a brick in the wall",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Isolation turning into aggression is a common arc, and the two works differ in how the isolation arises, since Travis is simply unconnected while Pink builds his wall from specific traumas.",
+    "spoiler": false
+  }
+}

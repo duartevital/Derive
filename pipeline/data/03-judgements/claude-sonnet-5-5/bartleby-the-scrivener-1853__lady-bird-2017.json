@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__lady-bird-2017",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "lady-bird-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's total refusal and an unknowable inner life have no real counterpart in Lady Bird's talkative teenage self-invention, so only loose shared notes of guilt and tenderness remain.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Lady Bird's unsent letters from her mother",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared note of love that fails to reach its object is too generic and the two works handle it in opposite ways.",
+    "spoiler": false
+  }
+}

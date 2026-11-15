@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__playtime-1967",
+  "a": "fargo-1996",
+  "b": "playtime-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan humor is the only shared quality, and it sits on opposite foundations: Fargo's flat comedy rides on murder and dread, while Playtime's comes from buried visual gags in cool, plotless alienation.",
+    "evidence_a": "Woodchipper and the car argument told in flat understatement",
+    "evidence_b": "Small gags buried in the wide frame, like the broom with headlights",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy is a broad category, and the two works use it for unrelated ends.",
+    "spoiler": false
+  }
+}

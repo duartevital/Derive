@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__the-marshall-mathers-lp-2000",
+  "a": "earthbound-1994",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a cartoonish surface with something darker, but EarthBound's warm, gentle quirk and Eminem's defensive rage and moral discomfort feel opposite, so the shared idea is too loose.",
+    "evidence_a": "Goofy surface over cosmic dread",
+    "evidence_b": "Gleeful menace in cartoonish grotesque imagery",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Humor beside darkness is common to many works, and the emotional quality of the two is very different.",
+    "spoiler": false
+  }
+}

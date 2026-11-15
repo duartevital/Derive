@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__no-country-for-old-men-2007",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "no-country-for-old-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Evangelion's conscripted teenage pilot and its loud, scored, psychoanalytic inner collapse share no specific idea with the Coen film's coin-toss fatalism and silent, offscreen violence, so only broad despair connects them.",
+    "evidence_a": "Shinji, the teenage pilot summoned by his father",
+    "evidence_b": "Anton Chigurh's coin toss",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both end on a withdrawn, unresolved note, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

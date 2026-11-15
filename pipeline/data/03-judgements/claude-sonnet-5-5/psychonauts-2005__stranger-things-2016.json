@@ -1,0 +1,25 @@
+{
+  "pair": "psychonauts-2005__stranger-things-2016",
+  "a": "psychonauts-2005",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Government psychic programs for children and villains with childhood wounds are shared genre tropes, and the tone and structure differ (healing minds in comic episodes versus an ensemble hunt for a monster).",
+    "evidence_a": "The psychic training camp disguised as a summer camp",
+    "evidence_b": "The government lab that trains Eleven as a psychic instrument",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any story about psychic children and a secret government program would fit the same sentence, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

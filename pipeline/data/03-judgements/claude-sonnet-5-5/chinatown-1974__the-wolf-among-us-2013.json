@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__the-wolf-among-us-2013",
+  "a": "chinatown-1974",
+  "b": "the-wolf-among-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is mostly shared noir conventions of a weary investigator and corrupt officials, and the glamour market is not comparable to a manufactured drought.",
+    "evidence_a": "The drought-engineered water scheme",
+    "evidence_b": "Glamour enchantments that residents must buy",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any noir with a tired detective and a compromised official would fit the same description.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__the-trial-1925",
+  "a": "batman-arkham-asylum-2009",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share claustrophobic dread, but Arkham's gothic island of a hero hunting enemies has little in common with Josef K.'s helpless, unnamed accusation, so the link is generic mood only.",
+    "evidence_a": "Arkham Asylum's enclosed island of corridors and sewers",
+    "evidence_b": "The court in the tenement attic",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread appears in countless works, and the protagonists' situations (empowered hunter versus powerless accused) are opposites.",
+    "spoiler": false
+  }
+}

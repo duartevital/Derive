@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__portal-2007",
+  "a": "no-country-for-old-men-2007",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The deadpan menace overlaps, but Chigurh's silent, fatalistic killing and GLaDOS's chirpy euphemistic cruelty differ in source and effect, so the link rests on a genre-wide dark-comedy tone.",
+    "evidence_a": "Chigurh's calm killing beside dry humor",
+    "evidence_b": "GLaDOS's cheerful voice over lethal tests",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan dread is shared by many dark comedies and thrillers, so the pairing is only a loose tonal resemblance.",
+    "spoiler": false
+  }
+}

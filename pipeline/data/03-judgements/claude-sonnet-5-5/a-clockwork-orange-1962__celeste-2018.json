@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__celeste-2018",
+  "a": "a-clockwork-orange-1962",
+  "b": "celeste-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose idea that change must come from within, which is too generic, and the two works differ in tone, subject and structure.",
+    "evidence_a": "Alex conditioned so he cannot choose violence",
+    "evidence_b": "Madeline's dark double, Badeline",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The link treats imposed cure and self-acceptance as the same question, but one is about state coercion and the other about personal mental health.",
+    "spoiler": false
+  }
+}

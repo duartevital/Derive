@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__neuromancer-1984",
+  "a": "american-psycho-1991",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both call bodies \"meat\" and show a market-driven world, but Bateman's flat, numbing voice and Case's breathless, paranoid heist drive opposite experiences, so the overlap stays at shared vocabulary and genre-level capitalism critique.",
+    "evidence_a": "Bateman reducing victims to \"meat\"",
+    "evidence_b": "Case treating the body as \"meat\"",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared \"meat\" word and consumer-capitalist critique are surface similarities that do not reflect a comparable treatment.",
+    "spoiler": false
+  }
+}

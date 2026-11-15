@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__return-of-the-obra-dinn-2018",
+  "a": "elden-ring-2022",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both let the player piece a story together out of order from fragments, but that is common to many open or investigative games, and the tone, theme and look differ.",
+    "evidence_a": "Fragmentary history of the vanished queen",
+    "evidence_b": "Out-of-order reconstruction of sixty deaths",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fragmentary, player-assembled storytelling describes many games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

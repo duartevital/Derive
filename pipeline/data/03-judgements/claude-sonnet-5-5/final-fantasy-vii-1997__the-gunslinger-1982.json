@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__the-gunslinger-1982",
+  "a": "final-fantasy-vii-1997",
+  "b": "the-gunslinger-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both chase an adversary while the hero's past surfaces in flashback, but the flashbacks do opposite work (exposing false memories versus fragmenting a true past), so the link stays generic.",
+    "evidence_a": "Cloud's long flashback exposing false memories",
+    "evidence_b": "Roland's fragmentary recollections of the Mejis massacre",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many quest stories interleave flashbacks with a pursuit, and the two works use the past for opposite purposes.",
+    "spoiler": false
+  }
+}

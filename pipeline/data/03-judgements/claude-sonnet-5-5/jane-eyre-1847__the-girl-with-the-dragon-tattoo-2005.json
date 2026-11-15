@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-girl-with-the-dragon-tattoo-2005",
+  "a": "jane-eyre-1847",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The hidden woman in Thornfield's attic and the hidden torture chamber on Hedeby island share only a secret-in-the-house motif, while Jane Eyre's moral centre is conscience and equality and Dragon Tattoo's is systemic violence and corruption.",
+    "evidence_a": "the locked attic and hidden first wife",
+    "evidence_b": "the hidden torture chamber on the island estate",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both show respectable households hiding a confined, abused person, but the handling and purpose differ too much for a real shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__zodiac-2007",
+  "a": "majoras-mask-2000",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread under a clock, but Majora's Mask's looping countdown and reconciliation ending share no specific idea with Zodiac's unsolved, obsession-driven chronicle, so the link is only generic dread.",
+    "evidence_a": "The grimacing moon and seventy-two-hour countdown",
+    "evidence_b": "The killer's coded letters and the unsolved case",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Dread under a deadline is shared by countless thrillers and horror works, and the two works differ in structure and resolution.",
+    "spoiler": false
+  }
+}

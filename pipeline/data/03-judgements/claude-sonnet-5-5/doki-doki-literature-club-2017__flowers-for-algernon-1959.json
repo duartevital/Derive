@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__flowers-for-algernon-1959",
+  "a": "doki-doki-literature-club-2017",
+  "b": "flowers-for-algernon-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat a being as a means to others' ends, but in Doki Doki it is a dating-sim device and in Algernon a lab experiment, so the shared idea stays too loose to hold up.",
+    "evidence_a": "Characters who exist only to be played",
+    "evidence_b": "Charlie treated as a specimen by the scientists",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The link equates fictional characters in a game with a real disabled man used in an experiment, which trivialises the book and forces a match.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ico-2001__kingdom-hearts-2002",
+  "a": "ico-2001",
+  "b": "kingdom-hearts-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a boy rescuing a girl and end on a separation, but that is shared premise only, and Ico's silent, hushed protection differs sharply from Kingdom Hearts' cheerful, talkative crossover quest.",
+    "evidence_a": "Ico leading the girl by the hand",
+    "evidence_b": "Sora's keyblade and friendship-powered quest",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Rescue-the-girl plots with a parting ending are common, so the link is generic and ignores the opposite tone and style.",
+    "spoiler": false
+  }
+}

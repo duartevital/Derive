@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__the-velvet-underground-and-nico-1967",
+  "a": "kid-a-2000",
+  "b": "the-velvet-underground-and-nico-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a cold, affectless surface with pockets of tenderness and end in dissolution, but the sources of that coldness differ (processed, scrambled voice versus deadpan plain description), so the link stays at a loose family resemblance.",
+    "evidence_a": "Vocoded voice and the line 'the best you can is good enough'",
+    "evidence_b": "Deadpan chanted voice beside the gentle, tender pieces",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Cold-but-tender detachment and a fading or noisy close describe many experimental rock albums, and the two works reach that mood by opposite means.",
+    "spoiler": false
+  }
+}

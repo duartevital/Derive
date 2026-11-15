@@ -1,0 +1,25 @@
+{
+  "pair": "lord-of-the-flies-1954__the-giver-1993",
+  "a": "lord-of-the-flies-1954",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link, a device that lets a group kill without owning it (painted faces, the word \"released\"), rests on mid-book reveals and works in opposite ways, so it stays a loose thematic echo.",
+    "evidence_a": "Painted faces that shed individual guilt",
+    "evidence_b": "The word \"released\" hiding lethal injection",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "One society collapses into disorder and the other is smothered by order, so the shared idea about disowned killing is too loose and relies on late reveals.",
+    "spoiler": false
+  }
+}

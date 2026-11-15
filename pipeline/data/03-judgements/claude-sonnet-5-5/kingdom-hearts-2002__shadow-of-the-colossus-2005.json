@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__shadow-of-the-colossus-2005",
+  "a": "kingdom-hearts-2002",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both heroes act out of love for a lost girl, but Kingdom Hearts handles it with cheerful friendship and Shadow of the Colossus with guilt and solitude, so the shared idea stays at the level of a generic rescue quest.",
+    "evidence_a": "Sora's quest to find his missing friends",
+    "evidence_b": "Wander's quest to revive the sacrificed girl",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The moods, pacing and moral stance are opposite, so the rescue-driven hero link is just a common game trope.",
+    "spoiler": false
+  }
+}

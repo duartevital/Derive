@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__grand-theft-auto-v-2013",
+  "a": "cyberpunk-2077-2020",
+  "b": "grand-theft-auto-v-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared opening heist gone wrong and three-way final choice are genre-level open-world structure, and the themes diverge (self-erasure by an installed mind versus crime as appetite).",
+    "evidence_a": "The opening heist that goes wrong",
+    "evidence_b": "The prologue robbery that goes wrong",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Many open-world crime stories open with a botched job and end on a branching choice, so the link is category rather than a shared idea.",
+    "spoiler": false
+  }
+}

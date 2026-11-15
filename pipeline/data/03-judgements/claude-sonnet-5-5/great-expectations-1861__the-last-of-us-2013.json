@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__the-last-of-us-2013",
+  "a": "great-expectations-1861",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The surrogate-parent and lie motifs only loosely echo across them, since Miss Havisham shaping Estella to wound others differs from Joel's protective love for Ellie, so the link is too thin.",
+    "evidence_a": "Miss Havisham raising Estella to break hearts",
+    "evidence_b": "Joel's grief redirected onto Ellie",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Havisham weaponizes a girl for revenge while Joel protects one out of love, so the parallel confuses opposite motives.",
+    "spoiler": false
+  }
+}

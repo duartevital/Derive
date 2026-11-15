@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-last-of-us-2013",
+  "a": "breaking-bad-2008",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does doing wrong for the people you love make it right? Walter White keeps pointing to the stash of money for his family. Joel, who lost his daughter, kills again and again to keep Ellie safe.",
+    "evidence_a": "Walter White citing the stash of money for his family",
+    "evidence_b": "Joel, grieving his daughter, killing to protect Ellie",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Protective violence for family is a common trope, and the two works answer it differently since one exposes the motive as ego while the other leaves love as the motive.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__taxi-driver-1976",
+  "a": "a-scanner-darkly-1977",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a fracturing lone man in the mid-1970s, but Arctor's self lost to surveillance and drugs differs from Travis's loneliness turning into a violent mission, so the link stays at general alienation.",
+    "evidence_a": "Arctor watching himself on the holo-scanner recordings",
+    "evidence_b": "Travis Bickle's mirror confrontation with an imaginary rival",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The mirror scene and the self-surveillance scenes are different kinds of self-splitting, so the link overstates a resemblance.",
+    "spoiler": false
+  }
+}

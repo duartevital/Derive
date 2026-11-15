@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__oxenfree-2016",
+  "a": "donnie-darko-2001",
+  "b": "oxenfree-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you trust a voice that steers you? Donnie obeys Frank, the rabbit with a skull face, into deeds he can't explain. Alex tunes her handheld radio and takes counsel from ghostly voices and a reflection that speaks back.",
+    "evidence_a": "Frank, the rabbit with a skull face, who prompts Donnie's deeds",
+    "evidence_b": "Alex's handheld radio, ghostly voices and speaking reflection",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Oxenfree frames its voices more as trapped ghosts and a self-advisor than as a prompt to doubtful action, so the shared question is looser than in Donnie Darko.",
+    "spoiler": false
+  }
+}

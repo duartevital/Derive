@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__sorry-to-bother-you-2018",
+  "a": "grand-theft-auto-v-2013",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature corrupt institutions and greed, but GTA V's crime-as-appetite and failed retirement have no real counterpart in the film's code-switching and complicity satire, so the overlap is only broad cynicism about power.",
+    "evidence_a": "Institutions as rival gangs",
+    "evidence_b": "Cassius's WorryFree megacorporation",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any satire of capitalism and corrupt institutions would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

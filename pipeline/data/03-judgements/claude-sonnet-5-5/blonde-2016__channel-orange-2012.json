@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__channel-orange-2012",
+  "a": "blonde-2016",
+  "b": "channel-orange-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.886,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Intimacy keeps slipping when ordinary life cuts in. Channel Orange interrupts its languid drift with channel surfing and car doors. Blonde does it with a child's recorded interview and spoken conversation fragments.",
+    "evidence_a": "Blonde's recorded interview with a young sibling and spoken fragments",
+    "evidence_b": "Channel Orange's channel surfing, car doors and console booting interludes",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Same artist with a continuous style, so this is an expected resemblance, and many hazy R&B records use interludes.",
+    "spoiler": false
+  }
+}

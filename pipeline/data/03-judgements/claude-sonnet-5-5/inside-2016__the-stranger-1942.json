@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__the-stranger-1942",
+  "a": "inside-2016",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a detached, unexplained protagonist, but INSIDE's hunted dread in dim fog and The Stranger's sun-struck, judged indifference share only a general flatness, which many bleak works have.",
+    "evidence_a": "The boy's silent flight past masked guards",
+    "evidence_b": "Meursault's flat narration at the vigil",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Detachment in INSIDE is a mechanism of control and dread, while in The Stranger it is the narrator's own honest temperament, so the moods differ.",
+    "spoiler": false
+  }
+}

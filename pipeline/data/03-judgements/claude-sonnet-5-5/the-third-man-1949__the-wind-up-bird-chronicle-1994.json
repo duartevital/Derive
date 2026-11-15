@@ -1,0 +1,25 @@
+{
+  "pair": "the-third-man-1949__the-wind-up-bird-chronicle-1994",
+  "a": "the-third-man-1949",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair grim wartime legacies with wry humour and an amateur searcher, but this is a loose resemblance. The Third Man's noir cynicism and Murakami's deadpan domestic surrealism are different in kind, so the link would not hold up.",
+    "evidence_a": "Holly Martins, the pulp writer playing detective",
+    "evidence_b": "Toru Okada searching for his missing cat and wife",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many mysteries have an ordinary man searching for a missing person amid dark humour, so the pairing is generic.",
+    "spoiler": false
+  }
+}

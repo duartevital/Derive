@@ -1,0 +1,25 @@
+{
+  "pair": "dune-1965__elden-ring-2022",
+  "a": "dune-1965",
+  "b": "elden-ring-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic (corrupting power, hollow victory, vast ruined landscapes), and the specific handling differs: Dune's trap is followers' belief in a messiah, while Elden Ring's is a choice among endings.",
+    "evidence_a": "Paul's messiah role and the holy war",
+    "evidence_b": "The burning of the sacred tree and the six endings",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many epic fantasy and science fiction works pair a corrupting order with a hollow victory, so the link would hold for other pairs.",
+    "spoiler": false
+  }
+}

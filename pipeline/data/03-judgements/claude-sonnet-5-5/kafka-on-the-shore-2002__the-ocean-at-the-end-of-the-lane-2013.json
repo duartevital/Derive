@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send a boy into a hidden realm beside ordinary life and back out again, but that is a generic portal-fantasy shape, and the tones and the reasons for the return differ.",
+    "evidence_a": "The boy passing the entrance stone into the forest village",
+    "evidence_b": "The boy at the Hempstocks' pond that is an ocean",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared shape of crossing into a parallel realm and returning changed fits many magical realist and fantasy works.",
+    "spoiler": false
+  }
+}

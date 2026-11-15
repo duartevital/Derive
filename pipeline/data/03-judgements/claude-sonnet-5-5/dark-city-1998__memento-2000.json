@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__memento-2000",
+  "a": "dark-city-1998",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "If your memories are erased or replaced, what is left of you? Murdoch wakes with no past beside a corpse and still acts like himself. Leonard, who cannot form new memories, stays himself through habit and tattooed notes.",
+    "evidence_a": "Murdoch, who wakes amnesiac beside a corpse and keeps acting like himself",
+    "evidence_b": "Leonard, who cannot form new memories and relies on habit, tattoos and notes",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "An amnesiac protagonist asking what remains of the self is a well-worn pairing, and Dark City's mass memory injection differs from Memento's personal self-made records.",
+    "spoiler": false
+  }
+}

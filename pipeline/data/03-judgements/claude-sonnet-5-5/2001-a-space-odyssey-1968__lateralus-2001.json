@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__lateralus-2001",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "lateralus-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Trance-like stillness built from breath and near-silence. In 2001, Dave's helmet breathing and the machine hum fill the long quiet. In Lateralus, self-sampled breath imitates chanting monks and holds the pressure before it breaks.",
+    "evidence_a": "Breathing and machine hum in the long silences of the Jupiter mission",
+    "evidence_b": "Self-sampled chanting breath between near-silent passages",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The shared use of breath is a surface sound detail, and the film's silence is dread while the album's is ritual, so the moods differ.",
+    "spoiler": false
+  }
+}

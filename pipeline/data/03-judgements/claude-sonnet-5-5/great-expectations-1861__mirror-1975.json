@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__mirror-1975",
+  "a": "great-expectations-1861",
+  "b": "mirror-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Pip looks back with embarrassed candour on his snobbery toward Joe, the blacksmith who loved him first. The Mirror's unseen narrator likewise paints himself as selfish toward his mother and ex-wife. Each memoir indicts its own author.",
+    "evidence_a": "Pip's retrospective confession of snobbery and ingratitude toward Joe",
+    "evidence_b": "The unseen autobiographical narrator, selfish toward his mother and ex-wife",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Unflattering first-person retrospection is common in confessional works, and the two differ hugely in form, so the link may be thin.",
+    "spoiler": false
+  }
+}

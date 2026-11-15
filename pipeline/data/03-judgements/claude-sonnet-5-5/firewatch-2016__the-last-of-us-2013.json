@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-last-of-us-2013",
+  "a": "firewatch-2016",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both lean on grief and optional-dialogue companionship, but Henry's flight from his wife's illness and Joel's grief-fuelled guardianship of Ellie are handled in opposite ways, so the overlap is mostly shared genre habit.",
+    "evidence_a": "Henry's radio talks with Delilah",
+    "evidence_b": "Joel's optional conversations with Ellie",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many narrative games build a bond through optional dialogue and grief, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

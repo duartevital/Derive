@@ -1,0 +1,25 @@
+{
+  "pair": "piranesi-2020__the-metamorphosis-1915",
+  "a": "piranesi-2020",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Piranesi logs his halls and tides with cheerful rigor while a benefactor keeps him captive. Gregor Samsa fusses over his missed train while shut in his room. Their mild, practical calm makes the confinement feel more unsettling.",
+    "evidence_a": "Piranesi's cheerful journal entries about the halls and tides",
+    "evidence_b": "Gregor Samsa worrying about his missed train behind the locked bedroom door",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Piranesi's calm is sincere contentment in a wonder-filled place, while Gregor's is deadpan absurdist panic, so the shared mood is only loosely matched.",
+    "spoiler": false
+  }
+}

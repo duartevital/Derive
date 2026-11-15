@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__the-matrix-1999",
+  "a": "blue-velvet-1986",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of an ordinary surface hiding a darker layer that a curious newcomer enters is a broad pattern, and the works treat it oppositely, with real rot under a true lawn versus a fake world over a true one.",
+    "evidence_a": "Insects beneath the lawn",
+    "evidence_b": "Red and blue pills",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many mystery and conspiracy stories have an ordinary-world hero pulled into a hidden layer, so the link would fit countless pairs.",
+    "spoiler": false
+  }
+}

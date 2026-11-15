@@ -1,0 +1,25 @@
+{
+  "pair": "the-murder-of-roger-ackroyd-1926__the-sense-of-an-ending-2011",
+  "a": "the-murder-of-roger-ackroyd-1926",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a narrator who tells no lies still be honest if he leaves out the decisive fact? Dr. Sheppard's tidy case record and Tony Webster's calm memoir of his youth each hide a gap that rewrites what came before.",
+    "evidence_a": "Dr. Sheppard's account that withholds the decisive facts, such as 'I did what little had to be done'",
+    "evidence_b": "Tony Webster's memory of his youth that omits his own bitter letter",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Sheppard withholds deliberately to hide a crime, while Tony's omission is self-deception through memory, so the honesty question differs in kind.",
+    "spoiler": true
+  }
+}

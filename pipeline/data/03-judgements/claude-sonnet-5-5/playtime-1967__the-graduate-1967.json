@@ -1,0 +1,25 @@
+{
+  "pair": "playtime-1967__the-graduate-1967",
+  "a": "playtime-1967",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are 1967 deadpan comedies about affluent modern life feeling hollow, but Playtime targets glass-and-steel design erasing place while The Graduate targets a drifting individual and parental expectation, so the shared idea stays at the level of general critique.",
+    "evidence_a": "Tourists lined up and counted in glass offices",
+    "evidence_b": "Benjamin floating in the family pool",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link rests on era and a vague critique of comfortable modernity, which fits many 1960s satires.",
+    "spoiler": false
+  }
+}

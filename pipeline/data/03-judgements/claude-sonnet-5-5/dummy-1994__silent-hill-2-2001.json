@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__silent-hill-2-2001",
+  "a": "dummy-1994",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Unease grows out of empty space. Dummy's sparse breakbeats leave wide silence around one wounded voice. In Silent Hill 2, James moves numbly through fog, static and bare, unfurnished rooms.",
+    "evidence_a": "Sparse breakbeats and wide silence around the wounded voice",
+    "evidence_b": "James in bare, unfurnished rooms with fog and radio static",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Cold, spare, nocturnal dread is a common mood shared by much trip-hop and much survival horror, so the link rests on a general atmosphere.",
+    "spoiler": false
+  }
+}

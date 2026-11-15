@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__stranger-things-2016",
+  "a": "it-2017",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Kids on bikes go looking for a missing boy when adults will not. Bill's group of misfits searches for his little brother Georgie. Mike, Dustin and Lucas search for their friend Will.",
+    "evidence_a": "Bill searching for his missing little brother Georgie with the Losers",
+    "evidence_b": "Mike, Dustin and Lucas searching for missing Will",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is the most obvious pairing possible, and the shared setup of 1980s kids on bikes against a monster is largely genre and era.",
+    "spoiler": false
+  }
+}

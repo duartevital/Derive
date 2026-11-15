@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__true-detective-2014",
+  "a": "dummy-1994",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are grim and melancholy, but that is broad noir-adjacent gloom, and Dummy's spy-film textures and silence have no concrete counterpart in True Detective's regional crime anthology.",
+    "evidence_a": "Dummy's spy-film soundtrack textures and wounded voice",
+    "evidence_b": "True Detective's weary, scarred detectives",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared brooding melancholy would fit almost any noir album and any crime drama, so the link adds nothing specific.",
+    "spoiler": false
+  }
+}

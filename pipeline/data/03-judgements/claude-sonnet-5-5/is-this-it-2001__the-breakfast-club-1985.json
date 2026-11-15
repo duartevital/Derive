@@ -1,0 +1,25 @@
+{
+  "pair": "is-this-it-2001__the-breakfast-club-1985",
+  "a": "is-this-it-2001",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.737,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only a loose youth-culture setting and social-rank concerns, but the album's cool detachment and the film's confessional vulnerability pull in opposite directions, so no specific shared idea holds.",
+    "evidence_a": "The Strokes' pacifying-drug song about fitting in with the cool crowd",
+    "evidence_b": "The five detention students and their single-word labels",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both concern young people performing a social role such as cool or tough, but that is a generic youth-culture link and the treatments differ sharply.",
+    "spoiler": false
+  }
+}

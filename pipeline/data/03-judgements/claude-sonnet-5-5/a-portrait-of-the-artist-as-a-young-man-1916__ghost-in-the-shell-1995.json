@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__ghost-in-the-shell-1995",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is an open ending of departure, which many works share, and the profiles show no comparable handling of selfhood, mood or form.",
+    "evidence_a": "Stephen's diary vow and exile",
+    "evidence_b": "Motoko's open-ended look over the city",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "An open-ended departure is a generic ending, and the works differ in what the departure means and how it is told.",
+    "spoiler": false
+  }
+}

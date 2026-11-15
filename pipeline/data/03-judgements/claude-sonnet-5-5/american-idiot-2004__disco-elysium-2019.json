@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__disco-elysium-2019",
+  "a": "american-idiot-2004",
+  "b": "disco-elysium-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A hero's ruin is given a voice of its own. St. Jimmy, the swaggering punk saint, talks the suburban hero into self-destruction. In Disco Elysium, inner voices like Electrochemistry push the detective toward drink and drugs.",
+    "evidence_a": "St. Jimmy, the swaggering punk saint alter ego",
+    "evidence_b": "Electrochemistry and the other inner voices urging drink and drugs",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "St. Jimmy is a character and Electrochemistry is a facet of one mind, and the tonal gap between a punk rock opera and a bleak detective RPG is large.",
+    "spoiler": false
+  }
+}

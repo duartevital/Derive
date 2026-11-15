@@ -1,0 +1,25 @@
+{
+  "pair": "her-story-2015__prey-2017",
+  "a": "her-story-2015",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both let the player piece a story together from recordings, but that is common to many games, and the late reveals about the investigator differ in kind and would need a spoiler.",
+    "evidence_a": "The 271 searchable interview clips",
+    "evidence_b": "Recorded voices of the dead crew",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any audio-log game shares the reconstruct-from-recordings structure, and the identity themes differ (a split self versus wiped memory).",
+    "spoiler": false
+  }
+}

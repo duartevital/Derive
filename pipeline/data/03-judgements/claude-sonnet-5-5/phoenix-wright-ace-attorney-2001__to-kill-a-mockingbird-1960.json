@@ -1,0 +1,25 @@
+{
+  "pair": "phoenix-wright-ace-attorney-2001__to-kill-a-mockingbird-1960",
+  "a": "phoenix-wright-ace-attorney-2001",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A lawyer defending someone presumed guilty is shared courtroom-drama subject matter, and the works treat it oppositely (truth cracks out of lies versus a doomed case and a failed court), so no specific shared idea holds.",
+    "evidence_a": "Phoenix defending presumed-guilty clients",
+    "evidence_b": "Atticus defending Tom Robinson",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any courtroom drama with a defense lawyer would fit this link equally well.",
+    "spoiler": false
+  }
+}

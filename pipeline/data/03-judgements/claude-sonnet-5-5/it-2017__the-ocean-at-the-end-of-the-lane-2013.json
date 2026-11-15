@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "it-2017",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ursula Monkton charms a boy's whole family while only he sees what she is. In Derry, Pennywise shows each child a private terror that adults never notice. Danger sits in plain sight and grown-ups cannot help.",
+    "evidence_a": "Pennywise appearing as each child's private terror, unseen by adults",
+    "evidence_b": "Ursula Monkton charming the boy's family while he alone sees her",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Adults failing to see the monster is a common trope in child-centred horror, and the two differ in tone and in whether the adults are indifferent or actively enthralled.",
+    "spoiler": false
+  }
+}

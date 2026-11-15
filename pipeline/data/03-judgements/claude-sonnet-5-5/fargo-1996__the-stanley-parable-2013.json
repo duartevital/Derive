@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__the-stanley-parable-2013",
+  "a": "fargo-1996",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are deadpan and carry flat fluorescent-lit offices, but Fargo's understated dark comedy about greed and decency has no real link to The Stanley Parable's argument about authored choice and a controlling narrator.",
+    "evidence_a": "Midwestern politeness masking violence",
+    "evidence_b": "The Narrator's dry commentary on Stanley",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Deadpan tone and drab office settings are shared by many comedies, so the link is only surface tone.",
+    "spoiler": false
+  }
+}

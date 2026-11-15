@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__majoras-mask-2000",
+  "a": "lost-2004",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Lost reorders what we know through flashbacks and layered mysteries, while Majora's Mask repeats a seventy-two-hour loop, so their time structures differ and the other overlaps (dread, redemption) are generic.",
+    "evidence_a": "Flashbacks recasting the present on the island",
+    "evidence_b": "The repeating seventy-two-hour loop under the moon",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both play with time and mystery, but in unrelated ways that do not support a specific shared idea.",
+    "spoiler": false
+  }
+}

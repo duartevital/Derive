@@ -1,0 +1,25 @@
+{
+  "pair": "lady-bird-2017__the-graduate-1967",
+  "a": "lady-bird-2017",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are Californian coming-of-age stories with a false name and parental pressure, but Lady Bird's flight from home and mother love differ from Benjamin's aimless drift, so the link stays at genre and setting.",
+    "evidence_a": "Lady Bird's self-chosen name and lies about her house",
+    "evidence_b": "Benjamin's hotel alias",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The false identities serve opposite purposes, social climbing in one and hiding an affair in the other, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

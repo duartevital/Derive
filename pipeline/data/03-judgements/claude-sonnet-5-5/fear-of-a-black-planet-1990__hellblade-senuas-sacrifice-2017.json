@@ -1,0 +1,25 @@
+{
+  "pair": "fear-of-a-black-planet-1990__hellblade-senuas-sacrifice-2017",
+  "a": "fear-of-a-black-planet-1990",
+  "b": "hellblade-senuas-sacrifice-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Fear of a Black Planet stacks sirens and radio static until no silence remains, so its booming voice fights to stay audible. Senua's whispering voices circle her head and sharpen as danger nears.",
+    "evidence_a": "Dense stacked sirens and radio static around a booming baritone voice",
+    "evidence_b": "Senua's whispering voices circling her head and sharpening near danger",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The sources of pressure differ: political media noise versus psychosis, so the shared claustrophobia may be only a surface similarity in sound design.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__the-stranger-1942",
+  "a": "double-indemnity-1944",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a detached first-person voice narrating its own killing, but Neff's wry hard-boiled quips and Meursault's literal indifference are different qualities, and the link is mostly shared genre-level narration.",
+    "evidence_a": "Neff's dictaphone confession",
+    "evidence_b": "Meursault's flat account of the killing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared detachment is superficial because one voice is performed cynicism and the other is genuine emotional absence.",
+    "spoiler": false
+  }
+}

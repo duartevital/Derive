@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__dracula-1897",
+  "a": "doki-doki-literature-club-2017",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is creeping dread and erotic or uneasy intimacy, which is generic horror texture, and the concrete elements (a glitching club, a Victorian vampire hunt) share no specific structure or idea.",
+    "evidence_a": "Glitching pastel school club",
+    "evidence_b": "Count Dracula's slow-burn invasion of England",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any horror pair could claim dread and unease, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

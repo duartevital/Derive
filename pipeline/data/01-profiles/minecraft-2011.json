@@ -1,0 +1,81 @@
+{
+  "id": "minecraft-2011",
+  "qid": "Q49740",
+  "title": "Minecraft",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Minecraft",
+    "revision_id": 1385292666
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Self-assigned purpose",
+        "note": "No required goal exists, so the person experiencing it must invent every objective, from a shelter to a working computer, with only an optional achievement list as nudge."
+      },
+      {
+        "label": "Building as ownership",
+        "note": "Mining and placing uniform cubes turns raw terrain into personal property, so a hand-made door or hut carries meaning that ready-made houses cannot."
+      },
+      {
+        "label": "Night forcing shelter",
+        "note": "A twenty-minute cycle of light and dark makes safety something constructed: darkness spawns hostile creatures, and the response is to dig in, wall up and wait for dawn."
+      },
+      {
+        "label": "Endless generated terrain",
+        "note": "Terrain is produced from a seed as one explores, effectively infinite yet bounded by a bedrock floor, a sky limit and a far impassable barrier."
+      },
+      {
+        "label": "Collective making and governance",
+        "note": "Shared worlds, user-made modifications and servers extend the work into a platform, while owner rules, payment limits and moderation provoke recurring protest from the community."
+      },
+      {
+        "label": "Late, almost optional story",
+        "note": "The only narrative text arrives after an optional final boss, as a long poem at the credits, and then the world simply resumes."
+      }
+    ],
+    "questions": [
+      "What do you do with total freedom when nothing demands anything of you?",
+      "Does something you build with your own hands, from the ground up, belong to you more than something handed over?",
+      "Who decides the rules of a shared world once it has been made by many hands?"
+    ],
+    "mood": [
+      {
+        "label": "Calm, repetitive absorption",
+        "note": "Looping ambient music and unhurried digging and placing encourage relaxation or concentration, with each moment feeling quietly made for the individual."
+      },
+      {
+        "label": "Exposed dread at dusk",
+        "note": "The first nights are remembered for fleeing or burrowing underground from things that sneak up and explode."
+      },
+      {
+        "label": "Quiet, self-directed pride",
+        "note": "Satisfaction comes from small constructions the person chose to make, rather than from rewards the work hands out."
+      },
+      {
+        "label": "Comic menace",
+        "note": "Some threats are deliberately funny, with sounds built from matchsticks and silly zombie groans, so danger never turns grim."
+      }
+    ],
+    "aesthetic": "Everything is made of coarse, low-resolution cubes in flat earthy colours: dirt browns, stone greys, leaf greens, with the glow of lava and torches against dark caves. Light follows a gentle day and night rhythm, and the look is angular and deliberately crude rather than polished. Sound is sparse and tactile, with improvised sound effects over slow, repetitive synthesizer pieces that surface at random intervals amid long silence.",
+    "narrative": "There is no plot or fixed sequence: the work unfolds as an accumulating loop of gathering, crafting, building and surviving, with the person choosing what to pursue. It withholds instruction entirely, so recipes and rules must be discovered or learned elsewhere. An optional journey through a fiery underworld to a floating void and a dragon leads to credits and a long poem, after which the person is returned to the same world to carry on indefinitely.",
+    "world": "A persistent, procedurally generated world of cube-built biomes: plains, forests, deserts, oceans and caves. It is bordered by a bedrock floor and linked by portals to a lava-filled hellish underworld and a dark void of floating islands.",
+    "symbols": [
+      "Cubes of earth, stone and wood",
+      "Torch lit against darkness",
+      "Exploding creature that sneaks up",
+      "Obsidian portal to a fiery underworld",
+      "Floating islands in a dark void",
+      "Door or shelter dug into the ground"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The characterization of the look as flat earthy colours with low-resolution cubes and the specific colour palette is inferred from general knowledge of its appearance.",
+      "Lava and torch glow as visual effect is general knowledge/inference.",
+      "The End Poem being a meditation delivered after the final boss is stated; its content is not described."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "lady-bird-2017__the-perks-of-being-a-wallflower-1999",
+  "a": "lady-bird-2017",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow one school year in episodic pieces with late-withheld truths, but that is generic coming-of-age structure, and the tones and stakes differ (a mother-daughter comedy versus a trauma-driven confessional).",
+    "evidence_a": "Lady Bird's school-year vignettes",
+    "evidence_b": "Charlie's dated letters",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any high-school coming-of-age story would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

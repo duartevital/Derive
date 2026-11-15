@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__labyrinth-1986",
+  "a": "control-2019",
+  "b": "labyrinth-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only real overlap is a shifting, disorienting space, which is true of many maze or haunted-building stories, and the tones (cold bureaucratic dread against whimsical puppet fantasy) are opposed.",
+    "evidence_a": "The Oldest House, a tower that rearranges itself",
+    "evidence_b": "The Escher-like staircase chamber",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shifting impossible architecture is a shared genre trope and does not tell a reader anything specific about either work.",
+    "spoiler": false
+  }
+}

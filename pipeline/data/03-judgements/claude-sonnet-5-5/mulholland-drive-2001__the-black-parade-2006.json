@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-black-parade-2006",
+  "a": "mulholland-drive-2001",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve a mind-made fantasy around guilt, but in Mulholland Drive that idea rests on a late reveal, and the two works treat it differently (self-deception versus a staged deathbed review), so the link is loose and spoiler-dependent.",
+    "evidence_a": "Betty's idealized fantasy built to escape guilt",
+    "evidence_b": "The marching band as death in the protagonist's memory",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any dream or afterlife story pairs this way, and the Mulholland Drive side only works by revealing the fantasy's nature.",
+    "spoiler": false
+  }
+}

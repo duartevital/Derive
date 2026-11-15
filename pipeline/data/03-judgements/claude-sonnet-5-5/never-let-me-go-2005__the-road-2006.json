@@ -1,0 +1,25 @@
+{
+  "pair": "never-let-me-go-2005__the-road-2006",
+  "a": "never-let-me-go-2005",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared tenderness inside doom is real but generic, and the works diverge sharply: Kathy's calm acceptance and euphemism against the father's relentless, violent survival on the road.",
+    "evidence_a": "Kathy's calm, chatty recollection",
+    "evidence_b": "the father and boy carrying the fire",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Tenderness against a doomed future fits many bleak dystopian works, and the moods (quiet resignation vs. relentless dread) actually differ.",
+    "spoiler": false
+  }
+}

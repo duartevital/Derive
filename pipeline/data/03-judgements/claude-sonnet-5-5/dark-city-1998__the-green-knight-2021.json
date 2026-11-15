@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__the-green-knight-2021",
+  "a": "dark-city-1998",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and dreamlike unease, but Dark City's amnesiac identity puzzle and Green Knight's honour and courage quest share no specific idea beyond genre-level atmosphere.",
+    "evidence_a": "Pale men in long dark coats",
+    "evidence_b": "The year-long countdown to the axe blow",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and dreamlike unease describe countless dark fantasy and sci-fi films, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

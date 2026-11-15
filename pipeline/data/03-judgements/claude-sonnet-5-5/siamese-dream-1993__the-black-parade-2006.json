@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-black-parade-2006",
+  "a": "siamese-dream-1993",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Siamese Dream opens with \"Cherub Rock\", an attack on the industry that named the band the next big thing. The Black Parade answers the same pressure to repeat a hit with a grand, sarcastic deathbed story.",
+    "evidence_a": "\"Cherub Rock\" opening attack on the industry after the 'next big thing' label",
+    "evidence_b": "The heart monitor deathbed story shaped by pressure to repeat an earlier success",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many second albums answer expectation with defiance, and the two works differ greatly in how they channel it, one confessional and one conceptual.",
+    "spoiler": false
+  }
+}

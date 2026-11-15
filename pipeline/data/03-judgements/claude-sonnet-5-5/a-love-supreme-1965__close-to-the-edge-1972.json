@@ -1,0 +1,25 @@
+{
+  "pair": "a-love-supreme-1965__close-to-the-edge-1972",
+  "a": "a-love-supreme-1965",
+  "b": "close-to-the-edge-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A Love Supreme opens on a gong and withholds spoken words until its last cry of thanks. Close to the Edge opens on water and birdsong and withholds its main theme until late. Devotion arrives as delayed payoff.",
+    "evidence_a": "gong opening, spoken text withheld until the final 'Amen'",
+    "evidence_b": "water and birdsong opening, main theme arriving late after a long build",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Withholding a payoff is a common long-form device, and the two withheld things (words versus a melody) are not really the same.",
+    "spoiler": false
+  }
+}

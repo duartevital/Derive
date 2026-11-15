@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__the-talos-principle-2014",
+  "a": "dummy-1994",
+  "b": "the-talos-principle-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are solitary and quietly uneasy, but Dummy's cold noir dread and The Talos Principle's sunlit philosophical puzzle-solving share only a generic loneliness.",
+    "evidence_a": "Dummy's wounded voice in wide silence",
+    "evidence_b": "The protagonist alone in sunlit ruins",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Loneliness and unease are too generic, and the textures, tone and structure differ completely.",
+    "spoiler": false
+  }
+}

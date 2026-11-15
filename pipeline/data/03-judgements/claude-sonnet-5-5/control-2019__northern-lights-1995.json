@@ -1,0 +1,25 @@
+{
+  "pair": "control-2019__northern-lights-1995",
+  "a": "control-2019",
+  "b": "northern-lights-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic (a hidden institution, a rift to another world, a loved one turned adversary), and the concrete elements, the Federal Bureau of Control's bureaucracy and Lyra's soul-companions, do not meet on a shared specific idea.",
+    "evidence_a": "The Oldest House, a brutalist tower run as a bureaucracy",
+    "evidence_b": "The Magisterium's severing of children from their daemons",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve institutions that cause harm while claiming to contain it, but this is too broad to be specific, and the tone, structure and setting differ.",
+    "spoiler": false
+  }
+}

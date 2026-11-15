@@ -1,0 +1,25 @@
+{
+  "pair": "nausicaa-of-the-valley-of-the-wind-1984__northern-lights-1995",
+  "a": "nausicaa-of-the-valley-of-the-wind-1984",
+  "b": "northern-lights-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (a young heroine, a prophecy, authority fearing a mysterious substance) are generic, and the jungle's purifying role and Dust's meaning are handled in different ways, so no specific shared idea holds.",
+    "evidence_a": "Nausicaä's toxic jungle",
+    "evidence_b": "Dust and the church's fear of it",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many young-heroine fantasy quests with a feared force and an unknowing prophecy would fit the same description.",
+    "spoiler": false
+  }
+}

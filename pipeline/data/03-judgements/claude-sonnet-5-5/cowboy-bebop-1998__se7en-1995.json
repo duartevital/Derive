@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__se7en-1995",
+  "a": "cowboy-bebop-1998",
+  "b": "se7en-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The tired, resigned lead appears in both, but it is a common noir trait, and the works differ sharply in tone, form and concerns (stylish episodic drift against a rain-soaked serial-killer countdown).",
+    "evidence_a": "Spike, drifting in listlessness",
+    "evidence_b": "Somerset, the weary veteran detective",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Weary melancholy in a world-weary protagonist is generic noir and would fit many other pairs.",
+    "spoiler": false
+  }
+}

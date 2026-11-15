@@ -1,0 +1,25 @@
+{
+  "pair": "nebraska-1982__the-virgin-suicides-1999",
+  "a": "nebraska-1982",
+  "b": "the-virgin-suicides-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask who is responsible for a tragedy, but the causes differ (economic collapse versus parental confinement) and the looks and sounds contrast (raw and grey versus hazy and golden), so the link stays generic.",
+    "evidence_a": "The opening murderer awaiting execution",
+    "evidence_b": "Parents tightening confinement after a suicide attempt",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Responsibility after a collapse is asked by many tragedies, and the two works frame it in unrelated ways.",
+    "spoiler": false
+  }
+}

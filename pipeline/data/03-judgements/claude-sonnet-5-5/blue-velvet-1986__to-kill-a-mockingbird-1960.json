@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__to-kill-a-mockingbird-1960",
+  "a": "blue-velvet-1986",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show cruelty under a small-town surface, but Blue Velvet treats it as latent corruption in the watcher, while Mockingbird treats it as communal prejudice met with empathy and warmth, so the link stays at category level.",
+    "evidence_a": "Jeffrey finding the severed ear beneath the lawn",
+    "evidence_b": "The Radley house and Maycomb's verdict",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden evil in an idyllic small town is a common trope, and the two works handle it in opposite tones and with different moral aims.",
+    "spoiler": false
+  }
+}

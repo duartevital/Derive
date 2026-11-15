@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-third-man-1949",
+  "a": "the-big-sleep-1939",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.892,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap of weary cynicism, a lone investigator and a corrupt city is shared noir genre, and the leads differ: Marlowe is seasoned and incorruptible while Holly Martins is a naive outsider.",
+    "evidence_a": "Marlowe's wry, laconic narration",
+    "evidence_b": "The plucked zither score against grim events",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair of noir works would pass this same swap test, so it is category rather than a specific shared idea.",
+    "spoiler": false
+  }
+}

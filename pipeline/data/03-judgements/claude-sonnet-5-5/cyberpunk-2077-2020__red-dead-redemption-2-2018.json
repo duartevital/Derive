@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__red-dead-redemption-2-2018",
+  "a": "cyberpunk-2077-2020",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "V carries a biochip that is slowly killing them. Arthur Morgan carries a cough that proves to be a diagnosis. Each takes jobs and favours under a fatal clock, so every reprieve feels like borrowed time.",
+    "evidence_a": "V's biochip and the terminal countdown over every job",
+    "evidence_b": "Arthur Morgan's cough and diagnosis amid the promised last heist",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "A terminal clock is a common device, and the two settings and tones differ greatly, so the shared mood rests on one plot mechanism.",
+    "spoiler": false
+  }
+}

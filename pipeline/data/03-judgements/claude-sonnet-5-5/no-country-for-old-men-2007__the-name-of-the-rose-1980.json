@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__the-name-of-the-rose-1980",
+  "a": "no-country-for-old-men-2007",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do deaths follow a pattern, or do we impose meaning on accident? Chigurh stakes lives on a coin toss and calls it destiny. William of Baskerville reads the abbey deaths as signs, and accident keeps undercutting his logic.",
+    "evidence_a": "Chigurh's coin toss that decides victims' lives",
+    "evidence_b": "William of Baskerville deducing a pattern behind the abbey deaths",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two sides differ, since Chigurh imposes fate on chance while William hunts for pattern, and the book's answer on patternlessness comes late.",
+    "spoiler": false
+  }
+}

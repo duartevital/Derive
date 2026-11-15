@@ -1,0 +1,25 @@
+{
+  "pair": "the-little-prince-1943__the-road-2006",
+  "a": "the-little-prince-1943",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a child whose simple moral sense outshines weary adults and a sparse empty landscape, but this is loose and the tone, stakes and handling differ too much for a specific shared idea.",
+    "evidence_a": "The little prince among the isolated adults",
+    "evidence_b": "The boy insisting on sharing food with strangers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A child as moral compass and a barren landscape fit many works, and the satirical fable and the survival horror treat them in opposite ways.",
+    "spoiler": false
+  }
+}

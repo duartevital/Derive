@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__quadrophenia-1973",
+  "a": "neuromancer-1984",
+  "b": "quadrophenia-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both heroes are cast adrift by lost work and turn to drugs, but Case's cyberpunk heist and Jimmy's split-self mod spiral handle it too differently to share a specific idea.",
+    "evidence_a": "Case, whose damaged nervous system ends his work",
+    "evidence_b": "Jimmy, split into four selves, in dead-end jobs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Alienation from work plus drug use is a generic overlap, and the split identity in one is a literal device while in the other it is imposed by an AI.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__the-bell-jar-1963",
+  "a": "no-country-for-old-men-2007",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair dry humor with dread, but this is a broad tonal overlap and the settings, causes of dread and concerns (random violence versus a woman's stifled self) share no specific idea.",
+    "evidence_a": "Deadpan humor beside matter-of-fact killing",
+    "evidence_b": "Esther's black comedy and the glass jar of depression",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Dry humor over bleak material is shared by countless works, so the link would not survive swapping either work.",
+    "spoiler": false
+  }
+}

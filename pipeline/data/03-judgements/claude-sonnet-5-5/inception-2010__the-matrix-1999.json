@@ -1,0 +1,25 @@
+{
+  "pair": "inception-2010__the-matrix-1999",
+  "a": "inception-2010",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Can a world that feels real be bent once you know its rules? Ariadne folds Paris over itself in a shared dream. Morpheus trains Neo to leap between rooftops inside the simulation.",
+    "evidence_a": "Ariadne folding Paris in the shared dream",
+    "evidence_b": "Morpheus training Neo to bend the simulation's rules",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is the most obvious pairing for these two works, and rule-bending inside a constructed world is common to many simulation stories.",
+    "spoiler": false
+  }
+}

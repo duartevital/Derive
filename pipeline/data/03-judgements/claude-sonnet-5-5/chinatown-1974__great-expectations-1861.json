@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__great-expectations-1861",
+  "a": "chinatown-1974",
+  "b": "great-expectations-1861",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a young woman's parentage until late, but that link rests on a reveal, and the works differ in theme and mood: Chinatown is about civic greed and futility, Great Expectations about snobbery and personal redemption.",
+    "evidence_a": "Evelyn Mulwray's hidden daughter",
+    "evidence_b": "Estella's concealed parentage",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared hidden-parentage twist is a common plot device and can only be stated by relying on late reveals.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__the-matrix-1999",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Earthsea's naming magic and restraint share only a loose \"mastery of hidden rules\" idea with The Matrix's code-bending, and their moods, aesthetics and arcs differ too much for a specific link.",
+    "evidence_a": "True names giving power over things",
+    "evidence_b": "Rebels bending the simulation's rules",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Rules-based power and a gifted young hero appear in countless fantasy and science fiction works, so the link is generic.",
+    "spoiler": false
+  }
+}

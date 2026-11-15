@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__the-stanley-parable-2013",
+  "a": "a-clockwork-orange-1962",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a choice still yours when someone else has fixed what you can choose? Alex is conditioned to sicken at violence. Stanley's defiance of the narrator was written in advance. Each seems free but only on paper.",
+    "evidence_a": "Alex, conditioned so he cannot choose violence",
+    "evidence_b": "Stanley disobeying the narrator's pre-written paths",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Alex's freedom is removed by physical conditioning while Stanley's is undermined by design, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

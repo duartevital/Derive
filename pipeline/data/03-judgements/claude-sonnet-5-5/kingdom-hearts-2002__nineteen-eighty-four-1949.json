@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__nineteen-eighty-four-1949",
+  "a": "kingdom-hearts-2002",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.739,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Kingdom Hearts is earnest, friendship-driven fantasy and Nineteen Eighty-Four is a bleak surveillance dystopia, so no concrete shared idea survives the swap test.",
+    "evidence_a": "Keyholes that seal worlds",
+    "evidence_b": "Telescreen that watches back",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a manipulated betrayal between friends, but that is a generic plot device and the handling and tone are opposite.",
+    "spoiler": false
+  }
+}

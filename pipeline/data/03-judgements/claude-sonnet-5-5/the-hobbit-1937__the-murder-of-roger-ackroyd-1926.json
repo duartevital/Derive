@@ -1,0 +1,25 @@
+{
+  "pair": "the-hobbit-1937__the-murder-of-roger-ackroyd-1926",
+  "a": "the-hobbit-1937",
+  "b": "the-murder-of-roger-ackroyd-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a chatty, cosy narrator, but The Hobbit's intrusive narrator comments openly while Ackroyd's Dr. Sheppard conceals, so the shared idea does not hold.",
+    "evidence_a": "The Hobbit's intrusive, friendly narrator",
+    "evidence_b": "Dr. Sheppard's withholding first-person account",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A chatty narrator and a cosy tone are shared by many English books of the period and do not make a specific link.",
+    "spoiler": false
+  }
+}

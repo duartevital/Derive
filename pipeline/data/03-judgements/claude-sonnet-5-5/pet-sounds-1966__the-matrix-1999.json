@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sounds-1966__the-matrix-1999",
+  "a": "pet-sounds-1966",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Pet Sounds' bright surfaces over sadness and The Matrix's simulated comfort over a bleak reality only loosely echo each other, and the link does not hold up beyond a vague contrast of surface and truth.",
+    "evidence_a": "Upbeat sweet sound over longing",
+    "evidence_b": "The simulated city hiding the farmed world",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Musical cheerfulness masking sorrow is not the same as a machine-made illusion masking captivity, so the parallel is only a metaphor.",
+    "spoiler": false
+  }
+}

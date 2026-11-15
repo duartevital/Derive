@@ -1,0 +1,25 @@
+{
+  "pair": "never-let-me-go-2005__red-dead-redemption-2-2018",
+  "a": "never-let-me-go-2005",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a hoped-for reprieve and borrowed time, but the outlaws of RDR2 are armed rebels who can flee, while the clones never think of resisting, so the shared idea is too loose to hold.",
+    "evidence_a": "Rumours of deferral for the students",
+    "evidence_b": "Dutch's promised last heist",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Stretching a rumour of deferral and a promised last job into one idea ignores that one group is passive and the other is violently defiant.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "synecdoche-new-york-2008__the-college-dropout-2004",
+  "a": "synecdoche-new-york-2008",
+  "b": "the-college-dropout-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn an artist's own life into material, but that is a broad category, and the tones and treatments (Caden's ever-expanding replica versus Kanye's mock graduation) share no specific structure or question.",
+    "evidence_a": "Caden's full-scale replica of his life in the warehouse",
+    "evidence_b": "The mock graduation speech and the wired-shut jaw",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Many autobiographical works use life as material, so the link would hold for countless pairs.",
+    "spoiler": false
+  }
+}

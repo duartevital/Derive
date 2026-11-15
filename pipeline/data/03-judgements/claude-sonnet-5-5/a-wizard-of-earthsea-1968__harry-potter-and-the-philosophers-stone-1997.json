@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__harry-potter-and-the-philosophers-stone-1997",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "harry-potter-and-the-philosophers-stone-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The link is a gifted boy at a school of wizardry, which is shared genre and setting, and the two handle power, tone and structure in different ways.",
+    "evidence_a": "Ged at the school of wizardry",
+    "evidence_b": "Harry at Hogwarts",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is the obvious wizard-school comparison and says nothing beyond shared genre.",
+    "spoiler": false
+  }
+}

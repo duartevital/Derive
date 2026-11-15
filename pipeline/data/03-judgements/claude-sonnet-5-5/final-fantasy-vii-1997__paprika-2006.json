@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__paprika-2006",
+  "a": "final-fantasy-vii-1997",
+  "b": "paprika-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Cloud's heroic past is a story that hides his bond with a lost friend. Konakawa's recurring nightmare hides guilt over a dying friend. Each man is freed only by facing what memory buried.",
+    "evidence_a": "Cloud's false persona built from a dead friend's stories",
+    "evidence_b": "Konakawa's recurring nightmare hiding guilt over his dying friend",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Cloud's memory is substituted and fabricated while Konakawa's is simply repressed, so the parallel blurs two different mechanisms, and trauma recovery is a common trope.",
+    "spoiler": true
+  }
+}

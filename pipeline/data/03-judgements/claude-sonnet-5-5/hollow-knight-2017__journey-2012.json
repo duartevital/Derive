@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__journey-2012",
+  "a": "hollow-knight-2017",
+  "b": "journey-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both have a silent small traveler piecing a ruined civilization's past from imagery, but that holds for many exploration games, and their moods differ (solitary dread versus anonymous companionship).",
+    "evidence_a": "Hallownest's history told through scattered text and ruins",
+    "evidence_b": "Journey's wall art showing the fallen cloth civilization",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea of environmental storytelling in a ruined world is a genre commonplace and fails the swap test.",
+    "spoiler": false
+  }
+}

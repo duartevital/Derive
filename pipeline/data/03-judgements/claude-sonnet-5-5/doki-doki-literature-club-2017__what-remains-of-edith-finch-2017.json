@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__what-remains-of-edith-finch-2017",
+  "a": "doki-doki-literature-club-2017",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a gentle surface with death, but Doki Doki's sudden betrayal of cosiness and Edith Finch's foreseen, elegiac sorrow are different experiences, so the link rests on a broad category.",
+    "evidence_a": "Bouncy club warmth collapsing into a death",
+    "evidence_b": "Whimsical episodes leading toward foreseen deaths",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works contrast a cheerful tone with death, and these two handle it in opposite ways, as shock versus anticipation.",
+    "spoiler": false
+  }
+}

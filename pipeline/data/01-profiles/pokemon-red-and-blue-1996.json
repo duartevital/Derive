@@ -1,0 +1,80 @@
+{
+  "id": "pokemon-red-and-blue-1996",
+  "qid": "Q637137",
+  "title": "Pokémon Red and Blue",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Red,_Blue,_and_Yellow",
+    "revision_id": 1385609417
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Collecting as a lifelong completionist drive",
+        "note": "The central goal is to obtain all 151 creatures, and the work makes this impossible alone by splitting exclusives across two versions."
+      },
+      {
+        "label": "Mastery through apprenticeship and ranked trials",
+        "note": "A child leaves home to defeat eight regional champions in sequence, then an elite four, earning permission to advance through badges."
+      },
+      {
+        "label": "Cooperation forced by scarcity",
+        "note": "Some creatures evolve only when traded and each version holds exclusives, so full completion requires meeting and exchanging with another person."
+      },
+      {
+        "label": "Rivalry with a mirrored peer",
+        "note": "A rival from the same home picks the type-advantaged starter against the protagonist, recurs along the route, and is the final opponent as champion."
+      },
+      {
+        "label": "Taming wild nature through capture and battle",
+        "note": "Wild creatures live in grass, caves and water, and are weakened in fights, caught, owned, trained and evolved, while a criminal gang exploits them for theft."
+      },
+      {
+        "label": "Systems that leak and break",
+        "note": "A large volume of bugs lets the protagonist meet a glitch creature made of a 'missing number' and manipulate integers to max out levels."
+      }
+    ],
+    "questions": [
+      "Is owning and training every creature a form of care or a form of collection?",
+      "Can a complete set be reached by one person alone, or only through exchange with others?",
+      "What does a child owe a rival who is chosen to counter their own first choice?"
+    ],
+    "mood": [
+      {
+        "label": "Compulsive completionism",
+        "note": "The unfilled entries in the encyclopedia keep nagging even after the main quest ends."
+      },
+      {
+        "label": "Small-scale childlike adventure",
+        "note": "A modest hometown start, a warning from an elder about tall grass, and cute creatures give a gentle, low-stakes tone."
+      },
+      {
+        "label": "Competitive tension",
+        "note": "Turn-based duels with no option to flee from trainers create repeated small confrontations."
+      },
+      {
+        "label": "Social warmth",
+        "note": "Linking with a friend to swap and fight makes the experience communal."
+      }
+    ],
+    "aesthetic": "Tiny monochrome-era pixel sprites in an overhead view, with a separate side-on duel screen and plain menus. Sound is built from four channels, with chiptune melodies, noise-based snare marches and short synthetic creature cries. Texture is spare, bright and toy-like, with simplicity that leaves room for imagination.",
+    "narrative": "Open-ended roaming structured as a linear checklist: leave home, pick a starter, beat eight gym bosses in towns, foil a criminal gang along the way, then face the elite four and the rival as champion. The story is thin and repeats the same beat of challenge, win, badge, while a second goal of completing the catalogue continues past the ending. Some areas are gated by abilities or items, and the ending does not close out the work because full collection remains undone.",
+    "world": "A single region of eleven settlements joined by numbered routes, with caves, seas and grass habitats each holding distinct creature species. It is a loose, fictional echo of a real Japanese region, where children can become trainers and healing centres revive fainted creatures.",
+    "symbols": [
+      "Tall grass hiding wild creatures",
+      "Thrown capture spheres",
+      "Eight badges",
+      "Encyclopedia with empty entries",
+      "Cable linking two handhelds",
+      "Glitch creature of a missing number"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Aesthetic description of monochrome-era pixel sprites is partly from general knowledge (text only says 8-bit graphics and four sound channels).",
+      "Unspecific claim that the ending leaves collection undone is inferred from the text's note that completing the encyclopedia continues after the quest."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__slaughterhouse-five-1969",
+  "a": "fargo-1996",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Grisly deaths get the same flat, shrugging report as small talk. Billy Pilgrim's \"So it goes\" and the polite Minnesota understatement around Marge Gunderson make laughter feel guilty, with small tenderness sitting beside the carnage.",
+    "evidence_a": "Marge Gunderson's polite understatement and marriage amid the killings",
+    "evidence_b": "Billy Pilgrim's \"So it goes\" refrain",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan dark comedy with tenderness is common, and the refrain's fatalism differs from Fargo's politeness, which masks panic.",
+    "spoiler": false
+  }
+}

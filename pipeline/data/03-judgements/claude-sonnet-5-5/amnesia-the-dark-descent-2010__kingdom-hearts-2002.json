@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__kingdom-hearts-2002",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "kingdom-hearts-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a central secret about the hero until late, but the secrets, tones and stakes are unrelated, so the link is only a generic structural habit.",
+    "evidence_a": "Daniel's self-written note and withheld complicity",
+    "evidence_b": "The rescued girl's heart hidden inside Sora",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A withheld secret revealed midway or late is common to countless stories and does not tie these two together.",
+    "spoiler": false
+  }
+}

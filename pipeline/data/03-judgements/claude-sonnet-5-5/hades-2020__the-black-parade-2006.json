@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__the-black-parade-2006",
+  "a": "hades-2020",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Death turns homely. Zagreus's underworld palace fills with familiar faces who chat with him between escape attempts. The Black Parade's dying patient meets death as the marching band his father once took him to see.",
+    "evidence_a": "Zagreus's palace in the underworld, full of recurring residents",
+    "evidence_b": "The marching band his father took him to see, as the form of death",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The warmth in Hades comes from the setting's inhabitants, while The Black Parade's comfort is a single memory image, so the shared idea is loose.",
+    "spoiler": false
+  }
+}

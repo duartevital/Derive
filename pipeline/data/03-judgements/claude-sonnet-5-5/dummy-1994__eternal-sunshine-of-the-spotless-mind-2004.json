@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "dummy-1994",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are melancholy with some dread, but Dummy's cold, wry-free, unresolved frost differs from the film's playful tenderness and hope, and the worn-fragment idea only loosely matches memory erasure.",
+    "evidence_a": "Scuffed vinyl and the wounded sparrow voice",
+    "evidence_b": "Clementine's hair and the collapsing memories",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on generic sadness and loose analogy between aged sound and fading memory.",
+    "spoiler": false
+  }
+}

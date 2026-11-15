@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__the-green-knight-2021",
+  "a": "my-neighbor-totoro-1988",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use saturated greens and unexplained nature spirits, but Totoro's tender wonder and The Green Knight's dread over a ritual beheading differ in theme, mood and structure, so only genre-level overlap remains.",
+    "evidence_a": "camphor tree guardian spirit",
+    "evidence_b": "tree-like green figure",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Green palettes and unexplained nature figures are shared surface features, while the emotional and thematic handling is opposite.",
+    "spoiler": false
+  }
+}

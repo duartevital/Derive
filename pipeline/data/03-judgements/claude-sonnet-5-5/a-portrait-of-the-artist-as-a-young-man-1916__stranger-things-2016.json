@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__stranger-things-2016",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Joyce's ironic, institution-rejecting portrait of one artist's mind and Stranger Things' sincere ensemble horror about chosen family share no specific idea beyond generic coming-of-age and outsider themes.",
+    "evidence_a": "Stephen's refusal of church, school and nation",
+    "evidence_b": "The misfit friend group in Hawkins",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve young people shaped by oppressive institutions, but this is generic and their tones and structures are opposite.",
+    "spoiler": false
+  }
+}

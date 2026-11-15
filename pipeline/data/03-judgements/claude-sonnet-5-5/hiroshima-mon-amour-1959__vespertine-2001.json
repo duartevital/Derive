@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__vespertine-2001",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "vespertine-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have whispered, close-up intimacy between lovers, but in Hiroshima mon amour it is tangled with atrocity and memory, while Vespertine shelters from the world, so the shared mood is only generic hushed eroticism.",
+    "evidence_a": "The lovers' whispered confessional exchanges in Hiroshima",
+    "evidence_b": "Vespertine's close-microphone whispered voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hushed lovers' intimacy is common to many romantic works, and the two works differ in purpose, since one confronts catastrophe and the other retreats from the outside world.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__vespertine-2001",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "vespertine-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and quiet, but 2001 is cold, distant awe in vast space while Vespertine is warm, close, domestic intimacy, so the shared calm is only surface.",
+    "evidence_a": "Slow, silent spacecraft glide to orchestral music",
+    "evidence_b": "Hushed close-mic vocals and music boxes in a winter bedroom",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Low dynamics and sparse sound are common to many slow works, and the emotional qualities are opposites, cold distance versus warm closeness.",
+    "spoiler": false
+  }
+}

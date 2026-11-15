@@ -1,0 +1,25 @@
+{
+  "pair": "the-fellowship-of-the-ring-2001__the-green-knight-2021",
+  "a": "the-fellowship-of-the-ring-2001",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are quests through a mythic landscape, but the Ring's corrupting power and the fellowship differ from Gawain's deferred courage and honour, so only genre and the quest shape overlap.",
+    "evidence_a": "The ring and Frodo's burden",
+    "evidence_b": "Gawain's beheading bargain and green girdle",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Any pair of fantasy quest stories would fit this line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

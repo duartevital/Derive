@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__the-wolf-among-us-2013",
+  "a": "inscryption-2021",
+  "b": "the-wolf-among-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Inscryption's captive card-game rooms and obsessed investigator share only a general dark, controlling-authority tone with The Wolf Among Us's noir murder case, with no specific shared idea.",
+    "evidence_a": "The gamemaster host who captures losers as cards",
+    "evidence_b": "Bigby, the wolf turned law officer",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Coercion and control appear in both, but at that level of generality it fits countless dark stories.",
+    "spoiler": false
+  }
+}

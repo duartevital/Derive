@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__the-road-2006",
+  "a": "god-of-war-2018",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair a hard father with a son on a long journey, but Kratos hides his past while the Road father teaches his boy to survive and die, so the shared father-son-journey frame is a category that many other works would fit equally well.",
+    "evidence_a": "Kratos hiding his past from Atreus",
+    "evidence_b": "The father teaching the boy to use the revolver's last rounds",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The pairing is an obvious father-son-journey match, and the two handle violence and protection in different ways: concealment versus explicit teaching.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "jonathan-strange-and-mr-norrell-2004__the-hobbit-1937",
+  "a": "jonathan-strange-and-mr-norrell-2004",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared amused narrator who treats marvels casually is a common fantasy trait, and the cosy Hobbit and the wintry, indignant Strange differ in tone and themes.",
+    "evidence_a": "Prim narrator reporting curses like drawing-room gossip",
+    "evidence_b": "Chatty narrator treating dragons like a pantry",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Many comic fantasies share a teasing narrator, so the link would hold for other pairs and does not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

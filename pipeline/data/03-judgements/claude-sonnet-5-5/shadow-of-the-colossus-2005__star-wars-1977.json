@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__star-wars-1977",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a lone young hero in a desert world guided by a voice, which is generic quest structure, while the tone (melancholic guilt versus buoyant triumph) and the handling of killing pull them apart.",
+    "evidence_a": "The hidden voice that sets the quest",
+    "evidence_b": "The dead mentor's voice in the cockpit",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "A guiding voice and a lone youth against vast odds appear in countless adventure stories, and here the voice's role and the moral weight are opposite.",
+    "spoiler": false
+  }
+}

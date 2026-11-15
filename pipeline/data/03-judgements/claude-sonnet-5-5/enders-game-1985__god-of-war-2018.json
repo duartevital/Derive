@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__god-of-war-2018",
+  "a": "enders-game-1985",
+  "b": "god-of-war-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve adults withholding truth from a boy, but Ender's commanders deceive him to exploit him while Kratos conceals things to protect Atreus, so the handling is not comparable.",
+    "evidence_a": "Ender's commanders hiding that the simulations are real",
+    "evidence_b": "Kratos hiding his past and Atreus's divine nature",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Exploitative deception and protective concealment are opposite motives, so the shared idea is only a loose category of adults keeping secrets from children.",
+    "spoiler": false
+  }
+}

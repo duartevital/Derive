@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__prey-2017",
+  "a": "dark-city-1998",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use an amnesiac hero in a staged world, but that is a common memory-wipe science fiction setup, and Dark City asks where the self lives while Prey asks about responsibility and empathy.",
+    "evidence_a": "John Murdoch, who wakes with no memory and keeps acting like himself",
+    "evidence_b": "The protagonist rebuilding themselves after memory removal, in the fake apartment",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any amnesia thriller with a deceptive setting would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

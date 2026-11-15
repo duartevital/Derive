@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-miseducation-of-lauryn-hill-1998",
+  "a": "siamese-dream-1993",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are confessional albums made amid a breakup and a strained band, but that fits many such albums, and the sound (glossy wall of guitars versus rough, organic soul) and structure (a school-day frame versus loose song sequence) pull apart.",
+    "evidence_a": "Siamese Dream's band strained by an ended romance and heroin addiction",
+    "evidence_b": "Lauryn Hill's break from her former band and partner",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any confessional album after a breakup and a band split would fit the same sentence.",
+    "spoiler": false
+  }
+}

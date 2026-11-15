@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__the-black-parade-2006",
+  "a": "max-payne-2001",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both stage grief and death with swagger, but that is a loose tonal resemblance, and Max Payne's noir conspiracy and revenge have no real counterpart in the Black Parade's deathbed memory tour.",
+    "evidence_a": "Max Payne's drugged replays of the murder night",
+    "evidence_b": "The dying protagonist's hallucinated afterlife parade",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Hallucinated trauma and stylised death are common to many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

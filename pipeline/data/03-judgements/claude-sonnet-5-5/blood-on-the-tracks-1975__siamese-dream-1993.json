@@ -1,0 +1,25 @@
+{
+  "pair": "blood-on-the-tracks-1975__siamese-dream-1993",
+  "a": "blood-on-the-tracks-1975",
+  "b": "siamese-dream-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn personal collapse into songs, but that is a common confessional-album trait, and their sound is opposite (bare acoustic versus wall of layered guitars), so no specific shared idea survives the swap test.",
+    "evidence_a": "Blood on the Tracks: songs about a failing marriage",
+    "evidence_b": "Siamese Dream: songs about a girlfriend and a breakdown",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any breakup or breakdown album would fit the same sentence, and the two differ sharply in texture and in how openly they confess.",
+    "spoiler": false
+  }
+}

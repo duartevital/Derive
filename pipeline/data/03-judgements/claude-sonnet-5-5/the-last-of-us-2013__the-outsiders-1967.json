@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-of-us-2013__the-outsiders-1967",
+  "a": "the-last-of-us-2013",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature improvised family after parental loss with a hard guardian, but this is a common trope, and the works differ in how they treat violence, class and the ending.",
+    "evidence_a": "Joel's grief redirected onto Ellie",
+    "evidence_b": "Darry's harshness toward Ponyboy",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Surrogate family and a gruff protector are shared by countless stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

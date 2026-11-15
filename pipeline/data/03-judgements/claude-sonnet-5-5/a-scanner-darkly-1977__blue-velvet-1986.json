@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__blue-velvet-1986",
+  "a": "a-scanner-darkly-1977",
+  "b": "blue-velvet-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Watching from hiding turns the watcher into a participant. Jeffrey peers from a closet at Dorothy Vallens and is pulled into her world. Arctor monitors his own housemates on holo-scanner recordings while he harms them.",
+    "evidence_a": "Arctor spying on his housemates through holo-scanner recordings",
+    "evidence_b": "Jeffrey watching Dorothy Vallens from the closet",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Voyeurism implicating the watcher is a common surveillance theme, and the two works differ in tone and in what the watching does to identity.",
+    "spoiler": false
+  }
+}

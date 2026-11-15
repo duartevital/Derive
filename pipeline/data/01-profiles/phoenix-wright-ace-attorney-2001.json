@@ -1,0 +1,83 @@
+{
+  "id": "phoenix-wright-ace-attorney-2001",
+  "qid": "Q1322480",
+  "title": "Phoenix Wright: Ace Attorney",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Phoenix_Wright:_Ace_Attorney",
+    "revision_id": 1372837365
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Truth extracted through contradiction",
+        "note": "Innocence is won by pressing testimony until a lie collides with a physical piece of evidence, so truth is treated as something that breaks out of a false account under pressure."
+      },
+      {
+        "label": "Undefeated records as obsession",
+        "note": "A prosecutor and his mentor define themselves by never losing, and the mentor's need to protect a spotless record leads to murder and the manipulation of a child."
+      },
+      {
+        "label": "Defending the presumed guilty",
+        "note": "The protagonist, a novice, believes in each accused person against the odds, and even ends up on trial himself after exposing a powerful blackmailer."
+      },
+      {
+        "label": "Blackmail and institutional corruption",
+        "note": "Culprits include blackmailers, a producer, and a police chief who tamper with evidence and pull strings at the prosecution's office to keep control over others."
+      },
+      {
+        "label": "Childhood debts and misremembered guilt",
+        "note": "A false theft accusation, a father's murder, and a boy led to believe he was responsible shape adult careers, with the real culprits admitted years later."
+      },
+      {
+        "label": "Mentorship and the dead who speak",
+        "note": "A murdered mentor continues to guide the protagonist through a spirit medium, so the dead help win the cases."
+      }
+    ],
+    "questions": [
+      "Is a verdict of not guilty the same thing as the truth?",
+      "What does a person owe someone everyone else presumes guilty?",
+      "Can a life built on hatred of wrongdoers, or on never losing, still be redirected?"
+    ],
+    "mood": [
+      {
+        "label": "Comic exuberance",
+        "note": "Over-the-top, quirky characters and escalating courtroom absurdity keep the tone playful even around murders."
+      },
+      {
+        "label": "Cornered tension",
+        "note": "A limited number of mistakes before a client is lost makes each confrontation feel like a duel with real stakes."
+      },
+      {
+        "label": "Triumphant vindication",
+        "note": "The reward comes in a witness cracking, breaking down, or confessing after a long build-up."
+      },
+      {
+        "label": "Sudden grief",
+        "note": "A beloved mentor is killed early, and the tone darkens before the work finds footing again."
+      }
+    ],
+    "aesthetic": "Flat, bright, hand-drawn character portraits with limited animation, set against static backdrops and exaggerated poses that signal mood and personality. Dense with text, punctuated by sharp, loud exclamations and a sword-drawing sting at moments of confrontation. The sound is bright, synthetic and tinny, with a mix of jazz-fusion chords, techno rhythm and pop styles, and a cue for nearly every situation. Music is kept light so as not to crowd the thinking.",
+    "narrative": "Five self-contained cases run in fixed order, each opening with a murder and the arrest of a suspect, then alternating between gathering evidence and a courtroom showdown. Early cases are short and teach the method, while later ones link into a larger story about a mentor's death, a rival's past and a decades-old killing. The truth is withheld until a reversal near each trial's end, and the final case closes with a quiet hint that a key figure has vanished.",
+    "world": "A near-future legal system in which a trial is the only chance to prove innocence, and the courtroom works as a dueling arena. Offices, detention rooms, a TV studio and crime scenes are connected by quirky officials and a spirit-channeling tradition.",
+    "symbols": [
+      "Pointing finger and shouted objection",
+      "Exclamation marks as a dwindling life gauge",
+      "Evidence presented to contradict testimony",
+      "Spirit channeling of the dead",
+      "Spotless win record",
+      "Blood-written note",
+      "Luminol revealing hidden stains"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Shouted objection and pointing finger as the central imagery come from general knowledge of the series.",
+      "Hand-drawn portraits and static backdrops described from general knowledge; the text only says graphics are simple and show character mood.",
+      "The courtroom is described as a dueling arena, partly from the text's fighting-game comparison.",
+      "'Near-future' setting is inferred from the plot's 2016 date, with a 2001 release."
+    ]
+  }
+}

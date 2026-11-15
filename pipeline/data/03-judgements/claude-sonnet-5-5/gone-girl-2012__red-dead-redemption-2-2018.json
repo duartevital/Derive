@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__red-dead-redemption-2-2018",
+  "a": "gone-girl-2012",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gone Girl's staged marriage and forged diary have no real counterpart in Red Dead Redemption 2's fading outlaw gang, so the overlap stays at general moral unease and dread.",
+    "evidence_a": "Forged diary and the staged disappearance",
+    "evidence_b": "Dutch's gang and the promised last heist",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show a trusted figure whose performance hides rot, but this is too loose to hold up once the details are named.",
+    "spoiler": false
+  }
+}

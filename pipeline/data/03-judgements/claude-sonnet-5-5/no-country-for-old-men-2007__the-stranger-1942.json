@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__the-stranger-1942",
+  "a": "no-country-for-old-men-2007",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Chigurh's killing is told in flat daylight and silence, with attention on objects like a boot sole checked for blood. Meursault reports a funeral and a killing in the same even tone under white glare.",
+    "evidence_a": "Chigurh and the boot soles checked for blood in sun-bleached, near-silent West Texas",
+    "evidence_b": "Meursault's level, literal narration under the blinding sun on the beach",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Spare style and sunlit settings are common to many minimalist works, and the two differ in that one withholds sound while the other withholds interior commentary.",
+    "spoiler": false
+  }
+}

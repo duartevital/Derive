@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-road-2006",
+  "a": "siamese-dream-1993",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair tenderness with despair, but that is generic, and the lush, layered sound of Siamese Dream is the opposite of the spare, ash-grey world of The Road.",
+    "evidence_a": "Fragile tenderness beside harshness, the tribute to a half-brother",
+    "evidence_b": "The father and son sharing food on the road",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tenderness set against despair appears in countless works, and the two differ sharply in texture and cause of suffering.",
+    "spoiler": false
+  }
+}

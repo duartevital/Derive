@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__majoras-mask-2000",
+  "a": "heavy-rain-2010",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does being abandoned or helpless as a child excuse the harm done later? The Skull Kid, left behind by his friends, and the Origami Killer, marked by childhood loss, make that question hard to settle.",
+    "evidence_a": "The Origami Killer, whose drownings trace back to childhood helplessness",
+    "evidence_b": "The Skull Kid, abandoned by friends and driven by a corrupting mask",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Sympathetic villains shaped by past wounds are common, and Majora's Mask resolves the question through reconciliation while Heavy Rain leaves it open.",
+    "spoiler": true
+  }
+}

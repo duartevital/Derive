@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "disco-elysium-2019",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both protagonists wake with amnesia and recover themselves in pieces, but that is a common setup, and the tone, the means of recovery and the questions asked (guilt versus rebuilding) differ too much.",
+    "evidence_a": "The amnesiac detective who wakes in a wrecked hotel room",
+    "evidence_b": "Link, who wakes after a hundred years in a closed chamber",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Amnesia is a stock trope, so the shared idea would hold for many other games with an amnesiac hero.",
+    "spoiler": false
+  }
+}

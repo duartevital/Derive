@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__blackstar-2016",
+  "a": "batman-arkham-asylum-2009",
+  "b": "blackstar-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are a dark nocturnal tone and an x-ray motif, which are surface matches, while one is a hero's siege story and the other a staged farewell about death and personas.",
+    "evidence_a": "Blue x-ray detective vision",
+    "evidence_b": "X-rays symbol and the large black star",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The x-ray link is a coincidence of imagery and the shared dread is generic to dark works.",
+    "spoiler": false
+  }
+}
