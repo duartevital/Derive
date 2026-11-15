@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-handmaiden-2016",
+  "a": "blackstar-2016",
+  "b": "the-handmaiden-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both touch on masks versus sincerity, but Blackstar's staged death and withheld confession have little in common with The Handmaiden's swapped identities and double-cross plot, so the link is too loose.",
+    "evidence_a": "Refrain \"I can't give everything away\"",
+    "evidence_b": "The maid passed off as a countess",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Persona versus sincerity appears in many works about performance, and the two handle it in unrelated ways, one about authoring a death and the other about love between conspirators.",
+    "spoiler": false
+  }
+}

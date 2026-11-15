@@ -1,0 +1,25 @@
+{
+  "pair": "screamadelica-1991__the-big-sleep-1939",
+  "a": "screamadelica-1991",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Screamadelica's remixer-as-author collage and euphoric rave night share no specific idea with The Big Sleep's weary, cynical detective story of a corrupt family, and any overlap is only loose structure or atmosphere.",
+    "evidence_a": "Andrew Weatherall's remixing of the band's recordings",
+    "evidence_b": "Marlowe's investigation of the Sternwood family",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both are plotless-feeling, mood-driven works that prize atmosphere over resolution, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

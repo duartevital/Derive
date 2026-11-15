@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-black-2006__folklore-2020",
+  "a": "back-to-black-2006",
+  "b": "folklore-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature rueful confessions of infidelity and fault, but Back to Black owns its damage without excuses while Folklore wraps apology in excuses, and their sounds and structures (one voice versus many speakers) differ.",
+    "evidence_a": "Narrator who cheats and narrates the damage without excusing it",
+    "evidence_b": "The cheating boy's half-apology in the love triangle",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Heartbreak and admitted fault run through countless confessional pop albums, so the link is category rather than a shared idea.",
+    "spoiler": false
+  }
+}

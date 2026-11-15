@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__the-sims-2000",
+  "a": "civilization-1991",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The overlap is mostly the shared genre of top-down tiled management games with no scripted plot, while the moods and endings differ (Civilization's dry conquest and spaceflight versus The Sims' tender, goalless domestic comedy).",
+    "evidence_a": "Top-down tiled map with menus and numeric tables",
+    "evidence_b": "Square floor tiles and need meters in suburban lots",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pair of top-down management simulations would share this grid view and absence of scripted plot, so the line says nothing specific to these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "everybodys-gone-to-the-rapture-2015__to-the-lighthouse-1927",
+  "a": "everybodys-gone-to-the-rapture-2015",
+  "b": "to-the-lighthouse-1927",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share an elegiac feel of empty rural British rooms, but Rapture's emptiness is a sci-fi mystery pieced from recordings, while the Lighthouse's decaying house is one interlude, so the link is generic.",
+    "evidence_a": "Empty lanes and abandoned rooms of the Shropshire village",
+    "evidence_b": "The empty summer house decaying in the middle interlude",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many elegiac works about abandoned places would fit this line equally well, and the book's emptiness covers only a short section.",
+    "spoiler": false
+  }
+}

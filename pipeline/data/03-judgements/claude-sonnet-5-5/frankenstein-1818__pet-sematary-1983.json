@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__pet-sematary-1983",
+  "a": "frankenstein-1818",
+  "b": "pet-sematary-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does raising the dead cost people who never agreed to it? Victor's creature, stitched from stolen graveyard parts, lives wrong. So does Louis Creed's stinking cat Church. In each case the maker's private act closes in on his family.",
+    "evidence_a": "Victor Frankenstein's creature stitched from grave-stolen parts",
+    "evidence_b": "Louis Creed's reanimated, stinking cat Church",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The motives differ, since Victor acts from ambition and then abandons his creation, while Louis acts from grief and warned knowledge, so the link is mostly the obvious reanimation premise.",
+    "spoiler": false
+  }
+}

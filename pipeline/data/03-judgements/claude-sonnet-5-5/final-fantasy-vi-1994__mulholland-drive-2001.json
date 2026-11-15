@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__mulholland-drive-2001",
+  "a": "final-fantasy-vi-1994",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose overlaps like a midpoint turn into despair and a staged performance scene, with no specific idea that survives swapping either for another work.",
+    "evidence_a": "Opera performance and the world shattered at the midpoint",
+    "evidence_b": "Theatre of pre-recorded performance and the second half replaying the first",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A midpoint collapse in one and an identity-fracturing second half in the other are different structural moves, and the opera and theatre scenes serve unrelated purposes.",
+    "spoiler": false
+  }
+}

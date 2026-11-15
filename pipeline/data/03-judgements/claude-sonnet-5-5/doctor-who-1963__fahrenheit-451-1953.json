@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__fahrenheit-451-1953",
+  "a": "doctor-who-1963",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The pair shares only loose overlaps such as a conscience-awakening companion or a wanderer's survival, and no specific idea ties the Doctor's regenerating identity to Montag's awakening in a numbed society.",
+    "evidence_a": "Regeneration into a new face",
+    "evidence_b": "Montag's nightly walks with Clarisse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both feature an ordinary person who prompts a protagonist's moral awakening, but that pattern is common to many stories.",
+    "spoiler": false
+  }
+}

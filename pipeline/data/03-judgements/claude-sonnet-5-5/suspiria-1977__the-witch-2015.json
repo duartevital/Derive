@@ -1,0 +1,25 @@
+{
+  "pair": "suspiria-1977__the-witch-2015",
+  "a": "suspiria-1977",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve witches and a young woman, but that is shared subject matter, and the handling differs: Suspiria is saturated nightmare spectacle about an academy, The Witch is austere Puritan family collapse.",
+    "evidence_a": "The dance academy run by a coven",
+    "evidence_b": "The Puritan family's farm at the forest edge",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The link is only that both are witch horror films, which is genre, and their mood, look and structure are opposed.",
+    "spoiler": false
+  }
+}

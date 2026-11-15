@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__princess-mononoke-1997",
+  "a": "fallout-new-vegas-2010",
+  "b": "princess-mononoke-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who has the right to decide between rival claims when no side is innocent? The Courier weighs Caesar's Legion, the Republic and Mr. House over a dam. Ashitaka, a cursed outsider, stands between Irontown and the forest gods.",
+    "evidence_a": "The Courier choosing among the Republic, Caesar's Legion and Mr. House over the dam",
+    "evidence_b": "Ashitaka, the cursed outsider caught between Irontown and the forest gods",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Morally gray rival factions with an outsider caught between them is a common setup, and Ashitaka mediates while the Courier chooses sides.",
+    "spoiler": false
+  }
+}

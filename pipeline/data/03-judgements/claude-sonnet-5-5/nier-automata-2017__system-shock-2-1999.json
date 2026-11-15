@@ -1,0 +1,25 @@
+{
+  "pair": "nier-automata-2017__system-shock-2-1999",
+  "a": "nier-automata-2017",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest link is a soldier acting on a remote voice's orders that hide its true aims, but that rests on late reveals and fits many handler-betrayal stories, while the loop structure and linear descent differ.",
+    "evidence_a": "The orbiting bunker's commander and her withheld lie",
+    "evidence_b": "The voice guiding the amnesiac soldier",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Guide-who-lies is a common game trope and the shared idea only exists through twists in both works.",
+    "spoiler": false
+  }
+}

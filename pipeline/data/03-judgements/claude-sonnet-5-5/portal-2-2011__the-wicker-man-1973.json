@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__the-wicker-man-1973",
+  "a": "portal-2-2011",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only real overlap is dread wrapped in jokes or cheer, which fits many dark comedies and horrors, and the sources of that cheer (GLaDOS's deadpan versus island folk song) differ.",
+    "evidence_a": "GLaDOS's deadpan banter amid lethal test chambers",
+    "evidence_b": "Summerisle's folk songs and polite hospitality",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Cheerful menace is a generic tonal label that would fit countless dark comedies, so it tells a reader nothing specific about these two.",
+    "spoiler": false
+  }
+}

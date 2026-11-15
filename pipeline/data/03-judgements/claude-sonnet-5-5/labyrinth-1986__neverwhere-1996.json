@@ -1,0 +1,25 @@
+{
+  "pair": "labyrinth-1986__neverwhere-1996",
+  "a": "labyrinth-1986",
+  "b": "neverwhere-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.898,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Comic grotesques sit beside real danger, and the menace smiles. Labyrinth pairs bickering bog creatures with the charming Goblin King. Neverwhere pairs rat-worshippers and a junk bazaar with cheerfully cruel killers.",
+    "evidence_a": "The Goblin King and the bickering, flatulent bog creatures",
+    "evidence_b": "Rat-worshippers and the floating junk market alongside cheerful cruelty",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Whimsical menace is a common tone in dark fantasy, so the link leans on a broad mood label more than a distinctive shared idea.",
+    "spoiler": false
+  }
+}

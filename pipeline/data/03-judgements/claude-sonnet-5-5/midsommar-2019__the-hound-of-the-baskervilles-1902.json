@@ -1,0 +1,25 @@
+{
+  "pair": "midsommar-2019__the-hound-of-the-baskervilles-1902",
+  "a": "midsommar-2019",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve outsiders in an isolated place with an old tradition, but that is shared setting, and the moods and aesthetics oppose each other (sunlit ritual against foggy rational detection).",
+    "evidence_a": "The Hårga commune's midsummer rites",
+    "evidence_b": "The Baskerville family curse on the moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Isolated settings with ancestral legends and outsiders are common to many folk horror and gothic works, so the link is only category.",
+    "spoiler": false
+  }
+}

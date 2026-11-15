@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__hades-2020",
+  "a": "good-omens-1990",
+  "b": "hades-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Teasing, warm treatment of petty divine figures is shared, but it is a common trait of comic myth and religion retellings, and the plots and structures differ.",
+    "evidence_a": "Heaven and Hell run as muddled rival organisations",
+    "evidence_b": "Petty, fussy gods in the palace of Hades",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any irreverent mythological comedy, such as Percy Jackson, would fit this line equally well.",
+    "spoiler": false
+  }
+}

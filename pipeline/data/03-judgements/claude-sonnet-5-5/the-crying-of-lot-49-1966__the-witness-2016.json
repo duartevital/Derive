@@ -1,0 +1,25 @@
+{
+  "pair": "the-crying-of-lot-49-1966__the-witness-2016",
+  "a": "the-crying-of-lot-49-1966",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "When every sign can be read as a pattern, is seeing it insight or obsession? Oedipa keeps finding the muted post horn in graffiti and watermarks. The island's trees and cables turn out to be solvable puzzles.",
+    "evidence_a": "Oedipa and the recurring muted post horn",
+    "evidence_b": "Trees and cables on the island that turn out to be solvable puzzles",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Witness mostly answers its question by rewarding the player's pattern-finding, while Pynchon refuses any answer, so the two keep the question open in different ways.",
+    "spoiler": false
+  }
+}

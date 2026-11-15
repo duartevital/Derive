@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__super-metroid-1994",
+  "a": "resident-evil-1996",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "One interlocking space is learned by returning with something new. The Spencer Mansion opens through keys and crests, Zebes through new suit abilities. Both finales then shift their escape according to who you saved along the way.",
+    "evidence_a": "Mansion's keys and locked doors, with the escape varying by who survived",
+    "evidence_b": "Zebes' barriers awaiting key abilities, with the closing image varying by creatures saved",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Lock-and-key backtracking is a staple of the whole genre, so only the ending variation is distinctive, and that rests on a late reveal.",
+    "spoiler": true
+  }
+}

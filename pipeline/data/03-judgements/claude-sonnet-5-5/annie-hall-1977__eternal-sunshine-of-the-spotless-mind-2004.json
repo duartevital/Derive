@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "annie-hall-1977",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can replaying a breakup explain why it ended? Alvy Singer retraces his romance with Annie from childhood on. Joel relives his with Clementine as a procedure erases it. Memory becomes visible, shifting scenes in both.",
+    "evidence_a": "Alvy Singer replaying his relationship with Annie, with subtitles and cartoons showing thoughts",
+    "evidence_b": "Joel reliving memories of Clementine as they collapse during erasure",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many films frame a failed romance through memory, so the shared idea is close to a genre habit and the pairing is fairly obvious.",
+    "spoiler": false
+  }
+}

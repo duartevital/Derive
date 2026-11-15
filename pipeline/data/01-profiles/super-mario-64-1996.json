@@ -1,0 +1,82 @@
+{
+  "id": "super-mario-64-1996",
+  "qid": "Q216995",
+  "title": "Super Mario 64",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Super_Mario_64",
+    "revision_id": 1385516498
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Freedom as the reward structure",
+        "note": "Progress is gated by collecting a fixed count of tokens, but the order and route are the person's own, with hints that sometimes over-guide."
+      },
+      {
+        "label": "Movement as expressive vocabulary",
+        "note": "A single body gains a dozen linked moves (chained jumps, crawls, swims, flips) so that traversal itself becomes the pleasure and the puzzle."
+      },
+      {
+        "label": "Entering pictures to reach worlds",
+        "note": "A hub building holds paintings that act as portals, so each self-contained miniature world is a framed image the protagonist leaps into."
+      },
+      {
+        "label": "Impossible architecture as a lock",
+        "note": "An endless staircase that resembles an impossible figure, with music that seems to rise forever, blocks the final confrontation until enough tokens are earned."
+      },
+      {
+        "label": "Gentle stakes, domestic reward",
+        "note": "A kidnapping and a villain's invasion resolve in a nose kiss and a promised cake, keeping the menace light and the payoff homely."
+      },
+      {
+        "label": "Mastery beyond intention",
+        "note": "Glitches, rumors, and unused resources invite obsessive study of the work's internals long after the intended goals are done."
+      }
+    ],
+    "questions": [
+      "What does it mean to be free in a space when every route still leads to the same fixed number of rewards?",
+      "If a world can be entered and left at will, what makes a place feel like somewhere you have been?",
+      "When the body is the only tool, how far can learning its movements substitute for story?"
+    ],
+    "mood": [
+      {
+        "label": "Buoyant curiosity",
+        "note": "Each new area invites poking at it, with low-pressure failure and a safe home base to return to."
+      },
+      {
+        "label": "Playful physical delight",
+        "note": "Leaping, flying, sliding and swimming are rewarding in themselves, independent of any goal."
+      },
+      {
+        "label": "Mild uncanny unease",
+        "note": "The endless stairs, the blurred cryptic message and hidden secrets add a faint strangeness under the cheerful surface."
+      },
+      {
+        "label": "Occasional frustration",
+        "note": "A shifting viewpoint sometimes fails to find a good angle, interrupting otherwise fluid control."
+      }
+    ],
+    "aesthetic": "Bright, saturated, toy-like colour on clean, simple, smoothly rounded shapes, lit evenly with little shadow or grime, and warm cheerful temperature across snow, lava, water and meadow alike. Spaces are large, open and sparse enough to see across, set inside a stately castle with stained glass. Sound is bouncy and melodic with small chirpy effects for each action, shifting to an eerie looping rise for the impossible staircase.",
+    "narrative": "A thin premise (an invitation, an invasion, a captive) sets up a hub from which the protagonist enters self-contained worlds in any order, returning each time with a token that opens more of the hub. Structure is repeating and modular, with the final confrontation gated by a minimum count and the villain escaping rather than being destroyed. The ending is a brief domestic payoff, followed by an optional full-completion coda delivering a message from the makers and a bounty of spare chances.",
+    "world": "A castle that serves as a hub, containing paintings that open onto fifteen miniature realms (mountains, water, lava, snow, haunted spaces) guarded by the villain's minions. Friendly creatures offer help and ask favors, and hidden mini-areas and secrets fill the rooms.",
+    "symbols": [
+      "paintings used as portals",
+      "collectible stars",
+      "endless staircase",
+      "winged, metal and vanishing caps",
+      "a floating camera operator",
+      "castle with stained-glass window"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Bright, saturated, toy-like colour and even lighting come from general knowledge of the look, not the supplied text beyond 'clean yet simple' graphics.",
+      "Bouncy melodic music and chirpy effects are general knowledge; text only names the sound designer and composer and the Shepard-scale-like stair music.",
+      "The fifteen realms' themes (snow, lava, haunted spaces, mountains) are partly from general knowledge; the text names only water, lava, quicksand and wind.",
+      "The stained glass, which holds the princess, is in the text, but the 'stately' castle description is general knowledge."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__westworld-2016",
+  "a": "black-mirror-2011",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "What do people do when cruelty costs nothing? Westworld's paying guests abuse android hosts in the park without consequence. Black Mirror's space-crew simulation lets someone torment copied minds the same way.",
+    "evidence_a": "Black Mirror's space-crew simulation with trapped copied minds",
+    "evidence_b": "Westworld's paying guests indulging violence on android hosts",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Black Mirror is an anthology, so the link rests on one or two episodes rather than the whole work.",
+    "spoiler": false
+  }
+}

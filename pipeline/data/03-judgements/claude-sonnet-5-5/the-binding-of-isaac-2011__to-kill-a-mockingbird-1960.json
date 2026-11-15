@@ -1,0 +1,25 @@
+{
+  "pair": "the-binding-of-isaac-2011__to-kill-a-mockingbird-1960",
+  "a": "the-binding-of-isaac-2011",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both filter adult moral failure through a child's eyes, but one is a mother's lethal religious obedience and the other is a town's racial injustice, so the shared idea stays at the level of childhood perspective.",
+    "evidence_a": "Isaac's mother obeying the voice from above",
+    "evidence_b": "Scout watching the jury convict Tom Robinson",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A child narrator witnessing adult cruelty fits countless works, and the tone, structure and moral question differ completely.",
+    "spoiler": false
+  }
+}

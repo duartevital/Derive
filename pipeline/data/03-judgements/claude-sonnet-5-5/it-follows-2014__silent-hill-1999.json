@@ -1,0 +1,25 @@
+{
+  "pair": "it-follows-2014__silent-hill-1999",
+  "a": "it-follows-2014",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dreamlike dread in emptied lakeside towns, but this is shared genre and setting, and the dread works in opposite ways: the slow figure in open daylight versus fog that hides everything.",
+    "evidence_a": "The slow figure walking across open suburban space",
+    "evidence_b": "Fog-bound Silent Hill and its rusted alternate reality",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any horror story set in a deserted town with unsettling synth or industrial sound would fit the same description.",
+    "spoiler": false
+  }
+}

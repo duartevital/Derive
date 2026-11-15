@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__succession-2018",
+  "a": "a-scanner-darkly-1977",
+  "b": "succession-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve betrayal among intimates and a bleak, complicit mood, but that is generic, and the self-split by surveillance in Arctor's scramble suit has no counterpart in the Roy family's boardroom power struggle.",
+    "evidence_a": "Arctor, who spies on his own household",
+    "evidence_b": "The Roy siblings' shifting alliances over the media empire",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Betrayal by intimates and bleak complicity appear in countless works, so the link would pass the swap test for almost any paranoid drama.",
+    "spoiler": false
+  }
+}

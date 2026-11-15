@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__the-outsiders-1967",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature teens building found families and feeling everything intensely, but that is a broad youth-fiction category, and Buffy's supernatural chosen-one burden has no real counterpart in the realist gang feud.",
+    "evidence_a": "Buffy's circle of friends and surrogate father figure",
+    "evidence_b": "Orphaned brothers and gang friends improvising care",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Found family among teenagers and heightened adolescent emotion fit countless young-adult works, so the link would survive swapping either side.",
+    "spoiler": false
+  }
+}

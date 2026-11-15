@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__sunset-boulevard-1950",
+  "a": "fahrenheit-451-1953",
+  "b": "sunset-boulevard-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only concrete overlap is comfort or illusion numbing people, and the strongest echo, a real event staged for cameras, rests on both endings and is too loose to earn a line.",
+    "evidence_a": "Mildred and her wall-sized screens",
+    "evidence_b": "Norma Desmond's shrine mansion and forged fan letters",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Mildred's numbness from mass media and Norma's delusion sustained by servants are different phenomena, so the link merges two unlike ideas.",
+    "spoiler": false
+  }
+}

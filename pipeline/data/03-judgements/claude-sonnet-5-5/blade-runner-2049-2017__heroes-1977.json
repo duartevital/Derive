@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__heroes-1977",
+  "a": "blade-runner-2049-2017",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have cold, sparse, bleak atmospheres with a thread of hope, but this is a broad shared tone and the concrete elements (memory and manufactured identity versus a wall and a one-day heroism) do not meet on one idea.",
+    "evidence_a": "Droning synthesizer score with near-silence",
+    "evidence_b": "Sparse four-note motif over empty synths",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cold, barren, synth-driven atmosphere is true of many science fiction scores and ambient albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

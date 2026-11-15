@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__the-castle-1926",
+  "a": "half-life-1998",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a faceless institution and withheld explanation, but Half-Life's soldiers erase a disaster by force while The Castle's clerks stall through contradictory testimony, so the shared idea stays generic.",
+    "evidence_a": "Soldiers sent to kill the surviving staff",
+    "evidence_b": "The unseen castle administration and its misdirected paperwork",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared opaque-authority idea is true of many works about institutions, and the two handle it in opposite ways, as violent erasure versus endless deferral.",
+    "spoiler": false
+  }
+}

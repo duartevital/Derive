@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "good-omens-1990",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The end of the world runs on clerical routine. In Good Omens a fumbling satanic nun's hospital baby swap derails the Apocalypse. In Hitchhiker's, Earth is demolished as paperwork, like a council bypass over Arthur Dent's house.",
+    "evidence_a": "The fumbling satanic nun's hospital baby swap that derails the Apocalypse",
+    "evidence_b": "Earth demolished as routine paperwork, like a bypass over Arthur Dent's house",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is the most obvious pairing of two British comic apocalypse novels, and bureaucratic incompetence is a common satirical device.",
+    "spoiler": false
+  }
+}

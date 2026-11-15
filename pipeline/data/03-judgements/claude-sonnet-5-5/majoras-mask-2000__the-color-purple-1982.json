@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-color-purple-1982",
+  "a": "majoras-mask-2000",
+  "b": "the-color-purple-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is forgiveness and reconciliation near the close, which is an ending-based link between a lonely masked villain and an abusive husband, too different in kind and too reliant on late reveals.",
+    "evidence_a": "The lonely masked trickster, Skull Kid",
+    "evidence_b": "Celie's husband, shown in decline",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Forgiving a grieving, abandoned figure and weighing forgiveness for sustained cruelty are different questions, and the link rests on endings.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__madame-bovary-1857",
+  "a": "la-dolce-vita-1960",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Marcello's nightly rounds of clubs and seductions leave him emptier each dawn. Emma Bovary's affairs and credit-funded shopping go stale the same way, each escape costing more. Glamour keeps promising what boredom then takes back.",
+    "evidence_a": "Marcello's nightly rounds of clubs, parties and seductions",
+    "evidence_b": "Emma Bovary's affairs and credit-funded shopping",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The hedonic treadmill of a bored seeker is a common theme, and Marcello is a jaded observer while Emma is a fantasist shaped by fiction.",
+    "spoiler": false
+  }
+}

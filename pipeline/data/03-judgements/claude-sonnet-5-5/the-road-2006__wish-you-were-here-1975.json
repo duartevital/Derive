@@ -1,0 +1,25 @@
+{
+  "pair": "the-road-2006__wish-you-were-here-1975",
+  "a": "the-road-2006",
+  "b": "wish-you-were-here-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The Road's father-and-son survival under dread has no real counterpart in the album's elegy for an absent friend and its satire of the music industry, so only a generic sense of loss and bleakness links them.",
+    "evidence_a": "The father and boy carrying \"the fire\"",
+    "evidence_b": "The tribute addressed to the absent friend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are sorrowful and spare, but that describes countless works, and the textures differ: ash and dread against polished, cool ambient sound.",
+    "spoiler": false
+  }
+}

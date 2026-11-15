@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__succession-2018",
+  "a": "american-psycho-1991",
+  "b": "succession-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The overlap is cold, polished luxury in a wealthy New York setting, which is shared setting and satirical genre, and the works differ in what drives them (Bateman's hollow self and violence versus a family fight over inheritance).",
+    "evidence_a": "Bateman's grooming routines and designer labels in 1989 Manhattan",
+    "evidence_b": "The Roy family's boardrooms, private jets and yachts",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any satire of the ultrawealthy, such as The Wolf of Wall Street, would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

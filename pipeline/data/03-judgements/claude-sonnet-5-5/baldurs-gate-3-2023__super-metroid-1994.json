@@ -1,0 +1,25 @@
+{
+  "pair": "baldurs-gate-3-2023__super-metroid-1994",
+  "a": "baldurs-gate-3-2023",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a larval creature and a controlling brain, which are surface motifs, since the tadpole enslaves its hosts while the Metroid larva imprints on Samus as a parent, and the tone, structure and questions differ.",
+    "evidence_a": "Tadpole parasite in the brain",
+    "evidence_b": "Larva in a glass capsule",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both involve a power-granting creature and a hive-mind brain, but the handling is opposite, so the link is only motif-level.",
+    "spoiler": false
+  }
+}

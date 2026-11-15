@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__twelve-monkeys-1995",
+  "a": "house-of-leaves-2000",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both unsettle by making truth unverifiable, but House of Leaves does it through nested, forged authorship and 12 Monkeys through time travel and misread clues, so the shared idea stays at the level of generic paranoia.",
+    "evidence_a": "Johnny Truant editing Zampanò's manuscript",
+    "evidence_b": "James Cole labeled delusional",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Disorientation and doubted sanity appear in many paranoid thrillers, and the mechanisms here differ.",
+    "spoiler": false
+  }
+}

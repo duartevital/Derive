@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__yes-minister-1980",
+  "a": "good-omens-1990",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both satirise institutions in dry British comedy, but Good Omens shows muddled hierarchies undone by a baby mix-up while Yes Minister shows a ruthlessly effective bureaucracy, so the shared idea is only genre and tone.",
+    "evidence_a": "Heaven and Hell run like muddled organisations",
+    "evidence_b": "Sir Humphrey's obstruction through committees",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Bureaucracy satire and wry British humour is a broad category, and the two works treat institutional power in opposite ways.",
+    "spoiler": false
+  }
+}

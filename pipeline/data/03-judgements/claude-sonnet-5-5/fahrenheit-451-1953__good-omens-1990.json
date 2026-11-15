@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__good-omens-1990",
+  "a": "fahrenheit-451-1953",
+  "b": "good-omens-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve an apocalypse and a servant of an institution defecting, but that is shared genre and setup, and the tones, targets and handling of books differ completely.",
+    "evidence_a": "Montag, the fireman who burns books",
+    "evidence_b": "Aziraphale and Crowley sabotaging the end of the world",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Defecting insiders and a looming end of the world appear in many apocalyptic stories, so the link is only category.",
+    "spoiler": false
+  }
+}

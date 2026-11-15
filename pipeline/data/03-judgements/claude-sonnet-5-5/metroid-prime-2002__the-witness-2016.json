@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__the-witness-2016",
+  "a": "metroid-prime-2002",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are solitary, patient exploration games with withheld meaning, but that fits many such games, and Metroid Prime's hostile, combat-tinged ruins and tool-gated progress differ from The Witness's pure deduction.",
+    "evidence_a": "Scanning ruins in Metroid Prime",
+    "evidence_b": "Unexplained grid panels on the island in The Witness",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Myst, Outer Wilds or Subnautica would fit the same line equally well.",
+    "spoiler": false
+  }
+}

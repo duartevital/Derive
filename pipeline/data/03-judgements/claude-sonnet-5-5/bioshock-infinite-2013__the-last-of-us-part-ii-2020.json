@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__the-last-of-us-part-ii-2020",
+  "a": "bioshock-infinite-2013",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat violence as a cycle that consumes its perpetrators, but this fits many violent, morally self-aware games, and the concrete handling differs (Columbia's factions and a hidden-identity twist versus a replayed three days from the enemy's side).",
+    "evidence_a": "Booker's brutality and the Vox Populi mirroring the Founders",
+    "evidence_b": "The same three days replayed from the enemy's side",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Cycle of violence is a generic theme, and the two works reach it by different structures, so the line adds little a reader would not already guess.",
+    "spoiler": false
+  }
+}

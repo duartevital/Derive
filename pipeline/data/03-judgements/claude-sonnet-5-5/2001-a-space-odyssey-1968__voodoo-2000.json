@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__voodoo-2000",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "voodoo-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both induce a hypnotic drift and end without resolution, but 2001's cold, clinical awe and Voodoo's warm, sensual, swampy groove are opposite in feeling, so the link is too thin.",
+    "evidence_a": "Long wordless stretches set to continuous orchestral music",
+    "evidence_b": "Mid-tempo grooves and the backwards-fragment coda",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Hypnotic slowness and an unresolved ending are shared by many works, and the textures and emotional temperatures here are opposed.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mother-3-2006__neverwhere-1996",
+  "a": "mother-3-2006",
+  "b": "neverwhere-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both set whimsical comedy beside death and cruelty, but that tonal mix is common in fantasy, and the worlds, themes and structures otherwise diverge.",
+    "evidence_a": "Puns and silly costumes beside loss",
+    "evidence_b": "Rat-worshippers and junk bazaar beside cheerful cruelty",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Whimsy beside darkness describes many fantasy works, so the link would hold for plenty of other pairs.",
+    "spoiler": false
+  }
+}

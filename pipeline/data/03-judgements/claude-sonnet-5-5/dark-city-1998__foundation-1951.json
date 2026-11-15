@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__foundation-1951",
+  "a": "dark-city-1998",
+  "b": "foundation-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hidden keepers steering a population is the only overlap, and it stays generic because Dark City is about memory and selfhood while Foundation is about statistical history and political maneuvering.",
+    "evidence_a": "Alien keepers rewriting memories every midnight",
+    "evidence_b": "Seldon's vault of recorded messages",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unseen control over a society is shared by many dystopian and science fiction works, and the two works treat it in opposite moods and with different questions.",
+    "spoiler": false
+  }
+}

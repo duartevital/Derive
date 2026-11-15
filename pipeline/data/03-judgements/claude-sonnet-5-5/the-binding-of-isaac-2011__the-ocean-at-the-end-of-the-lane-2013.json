@@ -1,0 +1,25 @@
+{
+  "pair": "the-binding-of-isaac-2011__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "the-binding-of-isaac-2011",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A parent becomes the tool of a hidden will, so home turns lethal. Isaac's mother reaches for a butcher's knife on a voice's command. The boy's father nearly drowns him in the bath under Ursula's sway.",
+    "evidence_a": "Isaac's mother obeying the voice from above with a butcher's knife",
+    "evidence_b": "The father nearly drowning the boy in the bath under Ursula's control",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The parent-as-threat idea is common in horror, and Isaac's mother is a sincere believer while the father is a possessed victim, so the agency differs.",
+    "spoiler": false
+  }
+}

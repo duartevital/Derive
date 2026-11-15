@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__the-third-man-1949",
+  "a": "fallout-new-vegas-2010",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark humour with moral weariness, but that is a common tone, and the Courier's errand across competing factions has little in common with Holly Martins' loyalty to a friend.",
+    "evidence_a": "Neon casino signs beside slavery",
+    "evidence_b": "Jaunty plucked zither against grim events",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared wry cynicism is generic to noir and post-war settings and would hold for many other pairs.",
+    "spoiler": false
+  }
+}

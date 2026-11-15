@@ -1,0 +1,82 @@
+{
+  "id": "tetris-1985",
+  "qid": "Q71910",
+  "title": "Tetris",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Tetris",
+    "revision_id": 1384839779
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Inevitable accumulation outpacing effort",
+        "note": "Every cleared line only buys time, and the text notes analyses showing an endless run is impossible, so the work is built around a loss that is certain and only delayed."
+      },
+      {
+        "label": "Order imposed on falling chaos",
+        "note": "Randomly arriving four-part shapes must be fitted into gapless rows, and the reward for a perfect fit is that the evidence of it disappears."
+      },
+      {
+        "label": "Ownership of a freely shared creation",
+        "note": "A thing made in spare time under a system with no individual intellectual rights is copied by hand, licensed by a chain of go-betweens, and fought over for decades."
+      },
+      {
+        "label": "Compulsion that crowds out work",
+        "note": "Copies spread so compulsively that a psychologist destroyed them because colleagues kept playing instead of working, and later found the pattern lingering in dreams and mental images."
+      },
+      {
+        "label": "Simplification as the source of reach",
+        "note": "Cutting twelve shapes down to seven and omitting score and levels in the first version left a minimal rule set that crossed borders, ages and hardware, while more complicated follow-ups did not repeat that reach."
+      },
+      {
+        "label": "Cold-war origin packaged as exotic",
+        "note": "Its Soviet provenance was turned into a selling point through folk music, red packaging and onion-dome imagery, while the actual deals were improvised through telexes, faxes and bluffing."
+      }
+    ],
+    "questions": [
+      "If every success only postpones an unavoidable collapse, what makes the effort of continuing worth it?",
+      "Who owns something that was made for no pay, copied freely, and carried abroad by people who saw its value before its maker did?",
+      "When an activity absorbs the mind so completely that it reshapes dreams and perception, is it a refuge, a tool, or a drug?"
+    ],
+    "mood": [
+      {
+        "label": "Mounting tension",
+        "note": "Speed rises as rows are cleared, so calm competence gradually turns into near-panic."
+      },
+      {
+        "label": "Trance-like absorption",
+        "note": "Repetition of the same small task pulls attention in until hours vanish and the pattern persists after stopping."
+      },
+      {
+        "label": "Dry bureaucratic comedy",
+        "note": "The tale of its spread is a run of misread telexes, uninvited arrivals, rival claimants and a briefcase of leverage, told with absurd stakes around a trivial-looking object."
+      },
+      {
+        "label": "Quiet satisfaction",
+        "note": "Each filled row vanishes and frees space, giving a brief, clean relief before pressure resumes."
+      }
+    ],
+    "aesthetic": "Spare geometry: seven flat, single-coloured shapes made of four squares each, falling one at a time down a narrow vertical shaft against an empty dark ground. Early forms were bare bracket characters, with colour added later. Tempo starts slow and steady and tightens, with a repeating folk melody as the best-known sonic texture and silence broken only by small mechanical clicks.",
+    "narrative": "There is no story inside the work. Each session is one arc of steady escalation: an empty field, rising speed, a growing stack, and an end when the pieces reach the top, with no final victory. Around it, the history unfolds as a chain of handoffs from a lab to Budapest to London to Tokyo to Moscow, withholding clear ownership until a settlement leaves the question never fully decided.",
+    "world": "A rectangular well viewed from the side, with an endless supply of tetromino pieces arriving from the top centre. Its backdrop is a Soviet research institute with a scarce supply of computers, and later a tangle of international licensing.",
+    "symbols": [
+      "falling four-block shapes",
+      "a row that vanishes when complete",
+      "a stack creeping toward the top",
+      "a single-column gap waiting for a long piece",
+      "hand-copied floppy disks",
+      "a folk tune on repeat"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Described as 'dark ground' and 'small mechanical clicks' in the sound/look texture is general knowledge, not in the text.",
+      "Single-coloured flat shapes against an empty dark background is general knowledge.",
+      "The melody is described as repeating; the text only says the folk song is widely associated with it.",
+      "The briefcase of leverage in the mood note is loosely invented imagery; the text mentions a cheque and a cartridge."
+    ]
+  }
+}

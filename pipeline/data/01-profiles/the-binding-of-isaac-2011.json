@@ -1,0 +1,81 @@
+{
+  "id": "the-binding-of-isaac-2011",
+  "qid": "Q1041427",
+  "title": "The Binding of Isaac",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/The_Binding_of_Isaac_(video_game)",
+    "revision_id": 1385742159
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Parental faith turned lethal",
+        "note": "A mother's obedience to a voice from above makes her strip her child of toys, drawings, clothes and company, then reach for a butcher's knife, so devotion becomes the threat."
+      },
+      {
+        "label": "Religion's harm and comfort",
+        "note": "The work was built to show both the positive and negative sides of faith, drawn from clashes between Catholic and born-again relatives, and the horror is filtered through a child's understanding of sin."
+      },
+      {
+        "label": "Childhood fear as monster-filled underworld",
+        "note": "The home's basement fills with grotesque enemies, and the child's own tears are his weapon, so rejection, humiliation and fantasies of his own death become physical hazards."
+      },
+      {
+        "label": "Purification as deprivation",
+        "note": "Removing 'all evil' means removing everything that makes the child himself, so being saved and being erased become indistinguishable."
+      },
+      {
+        "label": "Descent toward the maternal body",
+        "note": "The route ends with the child crawling into his mother's womb and fighting her heart, with an optional further descent to the devil, so escape from the parent is also a return to her."
+      },
+      {
+        "label": "Fragmentary, withheld meaning",
+        "note": "The story has no consistent account past the flight, and the endings mostly introduce mechanics, with only the last few hinting at a conclusion that stays unresolved."
+      }
+    ],
+    "questions": [
+      "If a loving parent believes she is obeying a divine voice, who is responsible for the harm done to the child?",
+      "Can a person be saved by having everything that makes them human taken away?",
+      "Is fleeing a parent's faith an escape, or only a descent into the same body and the same fears?"
+    ],
+    "mood": [
+      {
+        "label": "Grotesque dread",
+        "note": "Bodily imagery sits next to a child's genuine terror of being killed by his own mother."
+      },
+      {
+        "label": "Punishing compulsion",
+        "note": "Permanent loss on death and unpredictable odds make each attempt tense, and they push the person to try again."
+      },
+      {
+        "label": "Bleak dark humour",
+        "note": "Crude, shocking material is delivered with a sick grin that is sometimes oddly tender."
+      },
+      {
+        "label": "Lonely sorrow",
+        "note": "Quiet moments show the child curled up crying while his thoughts run through rejection and humiliation."
+      }
+    ],
+    "aesthetic": "Flat two-dimensional sprites in cramped, grimy rooms, with crude, deliberately repulsive creature designs and a dark comic edge. The sound is a dark score blending several genres, and it avoids long repetition. Action is dense, fast and cluttered with projectiles.",
+    "narrative": "A short prologue of three divine commands ends in a trapdoor flight, and then the work loops: brief runs through descending floors, each ending in death or a boss. Every run is freshly randomised and comes with a different accumulation of items. Story is parceled out through many endings and sparse glimpses of the child's thoughts, so the meaning is withheld, assembled over many repetitions, and still left incomplete.",
+    "world": "A small house on a hill whose hidden basement opens into a procedurally generated, monster-filled dungeon of eight floors, plus an optional ninth floor ruled by Satan. The environment is a child's domestic life distorted by religious fear.",
+    "symbols": [
+      "trapdoor under a rug",
+      "tears as weapons",
+      "butcher's knife",
+      "voice from above",
+      "womb and heart of the mother",
+      "hearts as health",
+      "child curled up crying"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Creature designs being grimy and repulsive is only lightly supported by the text (crudeness, dark comedy)",
+      "The sound described as fast, cluttered action density is inferred from the twin-stick format"
+    ]
+  }
+}

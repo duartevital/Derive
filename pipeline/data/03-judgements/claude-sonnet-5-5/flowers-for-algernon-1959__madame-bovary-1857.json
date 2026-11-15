@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__madame-bovary-1857",
+  "a": "flowers-for-algernon-1959",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread toward a visible ruin, but that is generic tragedy, and the voice, premise and concerns (engineered mind versus bourgeois ennui and debt) share no specific idea.",
+    "evidence_a": "Charlie's progress reports and the mouse Algernon",
+    "evidence_b": "Emma's mounting debts to the merchant Lheureux",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared dread of a foreseen downfall is true of most tragedies and does not tie these two together.",
+    "spoiler": false
+  }
+}

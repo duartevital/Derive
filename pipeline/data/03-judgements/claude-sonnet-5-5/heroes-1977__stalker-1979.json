@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__stalker-1979",
+  "a": "heroes-1977",
+  "b": "stalker-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Weary tenderness survives beside a guarded barrier. The lovers kissing at the foot of the wall in \"Heroes\" echo the Stalker's wife, whose stubborn loyalty is the one wonder in a fenced, policed world.",
+    "evidence_a": "Lovers kissing at the foot of the wall",
+    "evidence_b": "The Stalker's wife and her stubborn loyalty",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Weary hope amid bleakness and a barrier is a common mood, and the album's tenderness is only a glimpse while the film's is a major monologue.",
+    "spoiler": false
+  }
+}

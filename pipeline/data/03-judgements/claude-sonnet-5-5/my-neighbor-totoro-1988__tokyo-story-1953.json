@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__tokyo-story-1953",
+  "a": "my-neighbor-totoro-1988",
+  "b": "tokyo-story-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow, quiet, domestic Japanese stories with a mother's illness in the background, but that is shared setting and pace, and the handling differs: Totoro answers fear with spirit wonder and reassurance, Tokyo Story with resignation and loss.",
+    "evidence_a": "The mother's illness in the background, and the girls' encounters with Totoro",
+    "evidence_b": "The mother's illness beginning out of sight",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any slow-paced postwar Japanese family drama would fit the same description, so the link is genre and era rather than a specific shared idea.",
+    "spoiler": false
+  }
+}

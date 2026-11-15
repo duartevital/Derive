@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__carrie-1974",
+  "a": "anna-karenina-1878",
+  "b": "carrie-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Social shunning of a woman appears in both, but Anna's snubbing by society is a side effect of an adultery plot while Carrie's is the engine of a revenge horror story, so the shared idea stays too general.",
+    "evidence_a": "Anna snubbed and isolated by society",
+    "evidence_b": "Carrie shunned and humiliated by classmates",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Isolation of a woman by a judging community is a very common literary motif and the two works handle its consequences in completely different ways.",
+    "spoiler": false
+  }
+}

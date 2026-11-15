@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__atliens-1996",
+  "a": "atlanta-2016",
+  "b": "atliens-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Earn drifts through Atlanta parking lots and studios where ordinary errands turn uncanny. ATLiens casts two Atlanta rappers as extraterrestrials over church organs and Cadillacs. Each makes Southern Black life feel alien while staying in real Atlanta.",
+    "evidence_a": "Earn's uncanny errands in a strange, otherworldly Atlanta",
+    "evidence_b": "The alien persona of the duo over real Atlanta, with church organ and Cadillacs",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The alienness differs in kind: Atlanta's comes from racial surrealism, while ATLiens' comes from regional outsider status, and the shared Atlanta setting does much of the work.",
+    "spoiler": false
+  }
+}

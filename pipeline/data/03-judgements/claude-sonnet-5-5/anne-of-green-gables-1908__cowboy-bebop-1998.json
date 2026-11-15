@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__cowboy-bebop-1998",
+  "a": "anne-of-green-gables-1908",
+  "b": "cowboy-bebop-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is found family, where Anne's unwanted orphan thaws Marilla and Matthew and the Bebop crew drift together, but this is a common trope and the tone, handling and stakes differ completely.",
+    "evidence_a": "Anne, the orphan sent by mistake to Green Gables",
+    "evidence_b": "The Bebop crew of misfits on the spaceship",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Found family appears in countless works, and here one treats it with warm comedy while the other treats it with fatalistic loneliness, so the shared idea is only a category.",
+    "spoiler": false
+  }
+}

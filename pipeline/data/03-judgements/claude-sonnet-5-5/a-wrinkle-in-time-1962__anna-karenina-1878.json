@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__anna-karenina-1878",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "anna-karenina-1878",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic (creeping dread, tender consolation, faith beside ordinary life), and the works differ in kind: a cosmic children's quest against enforced sameness versus a realist study of adultery and social judgment.",
+    "evidence_a": "Camazotz's identical houses and synchronised bouncing balls",
+    "evidence_b": "Anna's affair and the double standard of exclusion",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both treat sincere faith and love as answers to despair, but that holds for many moral novels and does not tie these two together.",
+    "spoiler": false
+  }
+}

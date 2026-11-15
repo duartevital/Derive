@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__piranesi-2020",
+  "a": "heroes-1977",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both are grey, sparse and quiet, but Heroes' feedback and ambient synths and Piranesi's marble halls and tides share only a general coldness, and their moods and structures differ.",
+    "evidence_a": "Sparse four-note motif over empty synths",
+    "evidence_b": "Endless marble halls with statues",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cool grey emptiness is a loose resemblance across media and does not hold up as a shared idea.",
+    "spoiler": false
+  }
+}

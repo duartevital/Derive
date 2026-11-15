@@ -1,0 +1,25 @@
+{
+  "pair": "mr-robot-2015__the-hound-of-the-baskervilles-1902",
+  "a": "mr-robot-2015",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Elliot's unreliable mind and hacktivist plot share no specific idea with Holmes debunking a family curse, so the pairing rests only on loose conspiracy and hidden-identity overlap.",
+    "evidence_a": "Elliot's dissociative, unreliable voice-over",
+    "evidence_b": "Holmes debunking the hound curse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hidden figures and concealed power exist in nearly every thriller, so this link would fit countless pairs.",
+    "spoiler": false
+  }
+}

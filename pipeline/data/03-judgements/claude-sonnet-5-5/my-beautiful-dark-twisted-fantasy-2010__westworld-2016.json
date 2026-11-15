@@ -1,0 +1,25 @@
+{
+  "pair": "my-beautiful-dark-twisted-fantasy-2010__westworld-2016",
+  "a": "my-beautiful-dark-twisted-fantasy-2010",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The glitter-over-despair match between the album's opulent excess and the show's polished park is loose, and the two differ in what the polish hides, so the link would hold for many works about decadence.",
+    "evidence_a": "Gilded opulence over fatigued despair",
+    "evidence_b": "Polished park hiding casual brutality",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Surface glamour hiding rot is a generic trope, and the album's insecurity has little to do with the show's managed-control dread.",
+    "spoiler": false
+  }
+}

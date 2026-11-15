@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__game-of-thrones-2011",
+  "a": "final-fantasy-vi-1994",
+  "b": "game-of-thrones-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Shared ground is generic fantasy: power-hungry rulers, large casts, per-character musical themes. Final Fantasy VI's hopeful ensemble redemption and exploited magic contrast with Game of Thrones' cynical realism and sparse magic.",
+    "evidence_a": "The empire draining magical beings for machinery",
+    "evidence_b": "Noble houses fighting over the Iron Throne",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both show rulers exploiting the powerless, but that is true of most epic fantasy and the works treat it in opposite tones.",
+    "spoiler": false
+  }
+}

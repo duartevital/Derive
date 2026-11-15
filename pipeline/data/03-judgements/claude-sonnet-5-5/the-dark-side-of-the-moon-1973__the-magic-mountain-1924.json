@@ -1,0 +1,25 @@
+{
+  "pair": "the-dark-side-of-the-moon-1973__the-magic-mountain-1924",
+  "a": "the-dark-side-of-the-moon-1973",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Time is shown eating a routine life. The ticking clocks and alarms on The Dark Side of the Moon warn people absorbed in daily pursuits. Hans Castorp's meals, rests and temperature readings in the sanatorium make weeks vanish.",
+    "evidence_a": "Ticking clocks and alarms warning of time passing",
+    "evidence_b": "Hans Castorp's sanatorium routine of meals, rests and temperature readings",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many works about routine and time could fit, and the album's warning is didactic while the novel's blur of time is ironic and observational.",
+    "spoiler": false
+  }
+}

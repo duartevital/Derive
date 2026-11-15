@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__la-dolce-vita-1960",
+  "a": "fight-club-1999",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a man chasing sensation through nightly rounds in a consumer boom, but that is the general ennui story, and the works handle it oppositely: one by violent rebellion, the other by passive absorption.",
+    "evidence_a": "The narrator's insomniac nights of support groups and fights",
+    "evidence_b": "Marcello's nightly rounds of clubs and parties in Rome",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Swapping in any other film about hollow affluence, such as American Psycho or La Notte, leaves the explanation just as true.",
+    "spoiler": false
+  }
+}

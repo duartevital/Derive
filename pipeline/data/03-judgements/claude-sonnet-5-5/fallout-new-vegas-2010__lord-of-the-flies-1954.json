@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__lord-of-the-flies-1954",
+  "a": "fallout-new-vegas-2010",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve rival forms of order after a collapse, but New Vegas offers four costly governments to choose between while Lord of the Flies shows order decaying into savagery, so the shared idea stays at the level of category.",
+    "evidence_a": "The four rival factions contesting the dam",
+    "evidence_b": "The conch and the rival camps on the island",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The works handle order in opposite ways, one as a weighing of workable options and the other as an inevitable collapse, so a line between them would mislead.",
+    "spoiler": false
+  }
+}

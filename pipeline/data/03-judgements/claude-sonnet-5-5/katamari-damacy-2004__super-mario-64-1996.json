@@ -1,0 +1,25 @@
+{
+  "pair": "katamari-damacy-2004__super-mario-64-1996",
+  "a": "katamari-damacy-2004",
+  "b": "super-mario-64-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both share bright toy-like colour and a cheerful tone, but that is a broad genre trait, and Katamari's indiscriminate rolling accumulation differs from Mario 64's gated star-collecting with free routes.",
+    "evidence_a": "the adhesive rolling ball and toy-box colours",
+    "evidence_b": "the paintings as portals and collectible stars",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Saturated toy-like visuals and playful tone fit many family-friendly 3D games, so the swap test fails.",
+    "spoiler": false
+  }
+}

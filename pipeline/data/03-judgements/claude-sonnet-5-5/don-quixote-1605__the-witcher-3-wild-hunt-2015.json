@@ -1,0 +1,25 @@
+{
+  "pair": "don-quixote-1605__the-witcher-3-wild-hunt-2015",
+  "a": "don-quixote-1605",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is good intentions producing bad outcomes, but Don Quixote's failures come from delusion while the Witcher's come from real moral dilemmas, so the shared idea is too loose to hold.",
+    "evidence_a": "The beaten servant flogged harder after Don Quixote's rescue",
+    "evidence_b": "Geralt's contracts that end with no clean choice",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works pair a well-meaning wanderer with outcomes that go wrong, and the cause differs completely here, delusion versus real dilemma.",
+    "spoiler": false
+  }
+}

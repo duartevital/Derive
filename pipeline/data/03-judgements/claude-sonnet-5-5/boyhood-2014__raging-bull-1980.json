@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__raging-bull-1980",
+  "a": "boyhood-2014",
+  "b": "raging-bull-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both show sudden domestic violence and a changing body across years, but Boyhood treats it as a passing event seen by a quiet child, while Raging Bull makes it the whole story, so the shared idea is only surface overlap.",
+    "evidence_a": "The drunken stepfather's outbursts",
+    "evidence_b": "Jake's rages at home",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Domestic violence and aging across decades are common in biographical dramas, and the two films treat them in opposite ways.",
+    "spoiler": false
+  }
+}

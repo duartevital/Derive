@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__grand-theft-auto-v-2013",
+  "a": "goodfellas-1990",
+  "b": "grand-theft-auto-v-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a criminal ever stomach an ordinary life? Henry Hill, who sneers at ordinary men as schnooks, and Michael, the retired robber under an alias in a quiet suburb, both weigh safety against the thrill of crime.",
+    "evidence_a": "Henry Hill and the label 'schnook' for an ordinary man",
+    "evidence_b": "Michael, retired bank robber hiding under an alias in a suburb",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Goodfellas' deflated protected life comes at the end, and the pairing is an obvious crime-to-crime match where Michael's name is not in the profile.",
+    "spoiler": true
+  }
+}

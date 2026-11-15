@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__tetris-1985",
+  "a": "blue-velvet-1986",
+  "b": "tetris-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.74,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share no specific idea. Blue Velvet's hidden rot beneath a suburb has no real counterpart in Tetris's endless falling pieces and delayed loss, and any overlap is only loose absorption or unease.",
+    "evidence_a": "Insects beneath the lawn",
+    "evidence_b": "Stack creeping toward the top",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link, such as tension building toward a fall, would be generic and forced across such different works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-hound-of-the-baskervilles-1902",
+  "a": "firewatch-2016",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both build dread that resolves into an ordinary human explanation, but this is a common mystery pattern, and the resolutions differ (a grieving recluse versus a murderous heir), so the shared idea is too generic.",
+    "evidence_a": "Ransacked watchtower and apparent conspiracy",
+    "evidence_b": "Spectral black hound explained as a painted dog",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any mystery with a debunked supernatural or conspiratorial threat shares this shape, and the tone of the two resolutions is opposite.",
+    "spoiler": false
+  }
+}

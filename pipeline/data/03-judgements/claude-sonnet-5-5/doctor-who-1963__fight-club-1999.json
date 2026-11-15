@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__fight-club-1999",
+  "a": "doctor-who-1963",
+  "b": "fight-club-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a self that takes on a second persona, but regeneration is a planned succession of bodies and Tyler is a hidden projection, so the shared idea is too loose to hold.",
+    "evidence_a": "regeneration into a new face",
+    "evidence_b": "Tyler, the narrator's projected double",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Regeneration and a split personality both trouble the idea of a single self, but they work in opposite ways and tones.",
+    "spoiler": false
+  }
+}

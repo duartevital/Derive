@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__the-witness-2016",
+  "a": "outer-wilds-2019",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Understanding is the only progress, and nobody explains anything. Outer Wilds resets its 22-minute loop so only what the traveler has learned survives. The Witness's island panels teach their rules silently through simpler puzzles.",
+    "evidence_a": "The 22-minute loop where only learned knowledge and clue log carry over",
+    "evidence_b": "Island puzzle panels whose rules are inferred from earlier, simpler panels",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is a well-known pairing, and the mechanisms differ: one is a time loop with a narrative mystery, the other a puzzle curriculum with almost no story.",
+    "spoiler": false
+  }
+}

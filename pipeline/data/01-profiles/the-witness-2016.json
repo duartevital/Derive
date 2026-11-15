@@ -1,0 +1,81 @@
+{
+  "id": "the-witness-2016",
+  "qid": "Q1711359",
+  "title": "The Witness",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/The_Witness_(2016_video_game)",
+    "revision_id": 1382907538
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Learning rules by observation alone",
+        "note": "No instruction is ever given, so the rules of each puzzle type must be inferred from how earlier, simpler puzzles are arranged, and every success rewards the person's own deduction."
+      },
+      {
+        "label": "Epiphany as the unit of knowledge",
+        "note": "Understanding arrives as sudden recognition, and the work is built so that the end of the journey is hidden inside its first puzzle, making beginning and end a loop."
+      },
+      {
+        "label": "Puzzles hidden in the world itself",
+        "note": "Trees, shadows, cables and vantage points turn out to be solvable paths, training the person to see the whole environment as a structure that may contain a answer."
+      },
+      {
+        "label": "Perspective determines what is real",
+        "note": "Disconnected fragments and separated figures join into a continuous path or a held hand only from one exact standpoint."
+      },
+      {
+        "label": "Obsession blurring game and reality",
+        "note": "An alternate ending reveals the protagonist as someone who has been absorbed for days and still searches the ordinary world for puzzles."
+      },
+      {
+        "label": "Quoted voices on knowing and mind",
+        "note": "Scattered recordings and clips from religious, scientific and artistic sources comment obliquely on belief, behaviour and evidence without explaining the puzzles."
+      }
+    ],
+    "questions": [
+      "Is understanding something you are told or something you can only reach by seeing it yourself?",
+      "When every part of the world can be read as a puzzle, where does insight end and obsession begin?",
+      "Does a changed vantage point reveal the truth of a thing or merely construct a new pattern?"
+    ],
+    "mood": [
+      {
+        "label": "Solitary contemplative",
+        "note": "A silent, unpopulated island and a nameless protagonist leave the person alone with their own thinking."
+      },
+      {
+        "label": "Patient curiosity",
+        "note": "Progress is slow and unforced, with many routes open when one stalls."
+      },
+      {
+        "label": "Frustration breaking into elation",
+        "note": "Opaque difficulty gives way abruptly to clarity, with the sense of having earned it."
+      },
+      {
+        "label": "Uneasy self-awareness",
+        "note": "The alternate ending turns the pursuit back on the person, implying the search has leaked into daily life."
+      }
+    ],
+    "aesthetic": "Saturated, clean, sunlit landscapes where each region has its own dominant vegetation and colour, with crisp built structures set against natural forms. Geometric grids and cables stand out as bright, precise marks on weathered surfaces, and the soundscape is mostly ambient and quiet, broken by feedback tones and occasional spoken fragments. The interior of the mountain turns sterile and clinical in contrast.",
+    "narrative": "There is no plot in the usual sense: a figure leaves an underground chamber and is free to tackle eleven regions in any order, while puzzles inside each region escalate in a fixed sequence. Meaning is withheld, delivered only through scattered quotations, clips and illusions, and the main goal is reached by a climb through a central mountain. The ending carries the person back to the starting chamber, and a hidden early puzzle opens an alternate ending that steps outside the fiction altogether.",
+    "world": "An open, uninhabited island of varied natural formations and human-made structures, divided into eleven regions of differing vegetation around a central mountain. Panels with grids are linked by power cables across the landscape.",
+    "symbols": [
+      "Grid panels with a path to trace",
+      "Glowing power cables",
+      "Beams of light from turrets toward the mountain",
+      "Trees mimicking puzzle diagrams",
+      "Figures joining hands from one viewpoint",
+      "Bunker departure and return"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The island is described as uninhabited and silent; the text does not state this explicitly.",
+      "Saturated, sunlit colour palette and quiet ambient soundscape come from general knowledge.",
+      "The interior of the mountain being sterile is paraphrased from a reception remark about a clinical environment."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__the-color-purple-1982",
+  "a": "anna-karenina-1878",
+  "b": "the-color-purple-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is only broad (women punished under patriarchal norms, questions of forgiveness), and the handling, a panoramic omniscient 1870s aristocratic novel versus first-person letters of a poor Black woman, differs too much for a specific shared idea.",
+    "evidence_a": "Anna's social exclusion while her lover moves freely",
+    "evidence_b": "Celie's letters to God and to Nettie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any novel about women under patriarchy would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

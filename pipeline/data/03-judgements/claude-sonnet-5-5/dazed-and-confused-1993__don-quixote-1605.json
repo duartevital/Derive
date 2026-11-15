@@ -1,0 +1,25 @@
+{
+  "pair": "dazed-and-confused-1993__don-quixote-1605",
+  "a": "dazed-and-confused-1993",
+  "b": "don-quixote-1605",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Affectionate comedy with an edge of cruelty appears in both, but it is too generic to pass the swap test, and the structures differ (ensemble night versus one hero's sorties).",
+    "evidence_a": "The paddlings and affectionate teasing on the last day of school",
+    "evidence_b": "Don Quixote's beatings and the banter with Sancho",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared comic-with-menace tone fits countless comedies and does not tie these two works together specifically.",
+    "spoiler": false
+  }
+}

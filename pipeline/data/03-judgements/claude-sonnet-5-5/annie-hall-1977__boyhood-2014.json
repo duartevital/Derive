@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__boyhood-2014",
+  "a": "annie-hall-1977",
+  "b": "boyhood-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are talky, melancholy and unresolved, but Annie Hall's anxious, joke-driven memory essay about a breakup and Boyhood's year-by-year drift through childhood share only a loose wistfulness that many character dramas have.",
+    "evidence_a": "Alvy's memory-essay replay of his breakup",
+    "evidence_b": "Mason's year-by-year growing up in Texas",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry, neurotic self-scrutiny and quiet, unforced observation are opposite emotional experiences, so the shared melancholy is too generic.",
+    "spoiler": false
+  }
+}

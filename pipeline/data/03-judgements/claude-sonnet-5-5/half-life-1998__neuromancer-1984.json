@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__neuromancer-1984",
+  "a": "half-life-1998",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only real overlap is a coerced choice from hidden masters, but in Half-Life it sits in the ending and in Neuromancer it is one thread among many, so the link is too thin and spoiler-dependent.",
+    "evidence_a": "The recruiter's offer of stasis or death",
+    "evidence_b": "Case's poison and cure from a hidden patron",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Paranoia about hidden employers is common across sci-fi thrillers, and the Half-Life side rests on its ending.",
+    "spoiler": false
+  }
+}

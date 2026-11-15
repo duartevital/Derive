@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__it-follows-2014",
+  "a": "deus-ex-2000",
+  "b": "it-follows-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build paranoia, but Deus Ex's comes from a compromised institution and investigation, while It Follows' comes from one slow, unseen stalker, so the shared mood is only generic dread.",
+    "evidence_a": "Creeping paranoia about compromised employers",
+    "evidence_b": "The slow figure only the afflicted can see",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Paranoia is shared by countless thrillers and horror works, and the sources of it here are unrelated.",
+    "spoiler": false
+  }
+}

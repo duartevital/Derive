@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__hotel-california-1976",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "hotel-california-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only link is a loose overlap of unease and elegy, and the inability to leave the hotel is a trap imposed on a guest, while Bartleby's refusal to leave the office is his own choice, so no specific shared idea holds.",
+    "evidence_a": "Bartleby's refrain 'I would prefer not to'",
+    "evidence_b": "the hotel you cannot leave",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Bartleby's refusal to leave the office and the guest's inability to leave the hotel are opposite situations, one chosen and one imposed.",
+    "spoiler": false
+  }
+}

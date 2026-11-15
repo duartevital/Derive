@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__flowers-for-algernon-1959",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "flowers-for-algernon-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a protagonist whose gift isolates them from loved ones, but this is generic and the tone, structure and handling differ completely.",
+    "evidence_a": "Buffy, the reluctant chosen one",
+    "evidence_b": "Charlie Gordon, whose intelligence isolates him",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Isolation through exceptional ability is a common trope, and Buffy's power is a burden of destiny while Charlie's is an engineered experiment.",
+    "spoiler": false
+  }
+}

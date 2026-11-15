@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "atlanta-2016",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both deliver absurd events deadpan, but that is a common comic register, and Atlanta's souring dread and racial surrealism differ from the Guide's jaunty cosmic nihilism.",
+    "evidence_a": "Deadpan unease in Atlanta's flat delivery of absurd events",
+    "evidence_b": "The Guide's dry tone about Earth's destruction",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan absurdism is shared by countless comedies, so the line would fail the swap test.",
+    "spoiler": false
+  }
+}

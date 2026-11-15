@@ -1,0 +1,25 @@
+{
+  "pair": "the-joshua-tree-1987__the-perks-of-being-a-wallflower-1999",
+  "a": "the-joshua-tree-1987",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are earnest and end in grief, but one is a political, spiritual album about America and the other a private confessional about abuse and adolescence, so the overlap stays at general sincerity.",
+    "evidence_a": "Earnest solemnity of the album's pilgrim-like tone",
+    "evidence_b": "Charlie's guileless, ironyless letters",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Earnestness and borrowed culture as identity are shared by many works, and the two handle them to very different ends.",
+    "spoiler": false
+  }
+}

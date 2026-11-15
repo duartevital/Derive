@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__the-time-machine-1895",
+  "a": "mezzanine-1998",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and melancholy, but that is generic mood overlap, and nothing concrete ties the sealed bass-heavy room of Mezzanine to the Morlock tunnels of The Time Machine.",
+    "evidence_a": "Mezzanine's low, sealed room of heavy bass",
+    "evidence_b": "The underground tunnels and empty wells",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dark, claustrophobic atmosphere is shared by countless works, so the pairing would hold for almost any brooding album and any Gothic or science fiction novel.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-black-2006__the-miseducation-of-lauryn-hill-1998",
+  "a": "back-to-black-2006",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared vintage soul and reggae sound with harp and strings is a genre and era link, and the two albums differ in feel (dense wall of sound against a deliberately rough, domestic mix).",
+    "evidence_a": "Spring-reverbed wall of sound with soul, ska and reggae grooves",
+    "evidence_b": "Organic late-1960s and 1970s soul and roots reggae textures",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any retro-soul album by a woman would match this, so the link only restates shared genre and era.",
+    "spoiler": false
+  }
+}

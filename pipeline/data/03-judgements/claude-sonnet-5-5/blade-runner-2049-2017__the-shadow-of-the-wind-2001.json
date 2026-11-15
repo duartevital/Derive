@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-shadow-of-the-wind-2001",
+  "a": "blade-runner-2049-2017",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a past that belongs to someone else shape your own life? Officer K follows a buried box and a carved date that seem to match his memory. Daniel Sempere's search for the author Julián Carax slowly mirrors his own life.",
+    "evidence_a": "Officer K tracing the buried box, carved date and toy horse",
+    "evidence_b": "Daniel Sempere investigating the erased life of Julián Carax",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "K's link to another's past is about implanted memory and identity, while Daniel's is voluntary obsession with a book, so the two questions are only loosely the same.",
+    "spoiler": false
+  }
+}

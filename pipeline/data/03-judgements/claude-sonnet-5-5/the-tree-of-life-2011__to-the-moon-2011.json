@@ -1,0 +1,25 @@
+{
+  "pair": "the-tree-of-life-2011__to-the-moon-2011",
+  "a": "the-tree-of-life-2011",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell a life through memory and withhold a childhood loss, but that is a broad shared structure, and the more specific links (a mother's grief, a reunion in memory) depend on late reveals or endings.",
+    "evidence_a": "Memory-linked jumps between the grieving architect and the 1950s childhood",
+    "evidence_b": "The backward journey through Johnny's memories via linking objects",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many memory-driven stories about grief share this structure, so the link would hold for far too many other pairs.",
+    "spoiler": false
+  }
+}

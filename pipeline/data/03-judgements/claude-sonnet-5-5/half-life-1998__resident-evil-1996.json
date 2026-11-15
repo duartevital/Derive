@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__resident-evil-1996",
+  "a": "half-life-1998",
+  "b": "resident-evil-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a facility's secret research going wrong and a hidden lab below, but that is shared genre and setting, while their handling differs sharply (continuous first-person momentum versus rationed, fixed-camera dread).",
+    "evidence_a": "Black Mesa research complex and the soldiers sent to erase the incident",
+    "evidence_b": "Spencer Mansion hiding Umbrella's underground bioweapons laboratory",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Corporate or state science disaster in an underground lab is a stock premise shared by many horror and science fiction games.",
+    "spoiler": false
+  }
+}

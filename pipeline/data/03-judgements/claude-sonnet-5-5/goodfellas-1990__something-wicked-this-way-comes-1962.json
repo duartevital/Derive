@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__something-wicked-this-way-comes-1962",
+  "a": "goodfellas-1990",
+  "b": "something-wicked-this-way-comes-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.757,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Henry's lifelong bargain with the mob and the carnival's age-swapping temptations both involve seduction, but the ideas, tones and structures differ too much to share a specific idea beyond generic temptation.",
+    "evidence_a": "Henry Hill drawn to the neighbourhood gangsters",
+    "evidence_b": "The carnival offering changed ages",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Temptation by a glamorous outsider world is true of countless stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

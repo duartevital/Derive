@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__hotel-california-1976",
+  "a": "blackstar-2016",
+  "b": "hotel-california-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry elegiac unease under a polished surface, but Blackstar's staged death and withheld confession have no real counterpart in Hotel California's critique of the Californian dream, so the link is only generic mood.",
+    "evidence_a": "Blackstar's elegiac threnody and cryptic unease",
+    "evidence_b": "Hotel California's creeping unease and elegiac regret",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Elegy and dread under a glossy or dark surface describe countless albums, and the two works differ in subject and handling.",
+    "spoiler": false
+  }
+}

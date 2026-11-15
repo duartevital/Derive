@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__memento-2000",
+  "a": "half-life-1998",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Paranoid unease and an unresolved ending are shared, but they are generic thriller traits, and the structures are opposites: Half-Life is one unbroken point of view, Memento is fragmented and reversed.",
+    "evidence_a": "Hostile soldiers sent to erase the incident",
+    "evidence_b": "Leonard's untrustworthy notes and manipulators",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any pairing of paranoid thrillers with ambiguous endings would produce the same line.",
+    "spoiler": false
+  }
+}

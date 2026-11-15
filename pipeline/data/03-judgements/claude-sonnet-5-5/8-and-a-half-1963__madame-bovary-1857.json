@@ -1,0 +1,25 @@
+{
+  "pair": "8-and-a-half-1963__madame-bovary-1857",
+  "a": "8-and-a-half-1963",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Guido's Ideal Woman and Emma's sentimental novels both set an imagined script against real partners, but that is a broad pattern, and the works differ in cause, tone and resolution.",
+    "evidence_a": "Guido's Ideal Woman in white",
+    "evidence_b": "Emma's sentimental novels from convent school",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Idealized fantasy set against disappointing reality is true of countless works, and one is inner self-portrait while the other is cultural scripting.",
+    "spoiler": false
+  }
+}

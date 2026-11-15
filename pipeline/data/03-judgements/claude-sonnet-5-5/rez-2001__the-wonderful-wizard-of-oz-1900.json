@@ -1,0 +1,25 @@
+{
+  "pair": "rez-2001__the-wonderful-wizard-of-oz-1900",
+  "a": "rez-2001",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both move through a fixed sequence of distinct zones, but that is generic quest structure, and the tone, themes and look (cold wireframe trance versus bright storybook comedy) share no specific idea.",
+    "evidence_a": "Rez's five zones, each ending in a guardian",
+    "evidence_b": "Oz's yellow brick road through colour-coded regions",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Linear zone-by-zone progression is true of countless quests and games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__the-stand-1978",
+  "a": "dr-strangelove-1964",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Military systems that escape control and cause catastrophe link them only in The Stand's opening, which then turns to good versus evil and faith, while Strangelove stays a deadpan farce about deterrence.",
+    "evidence_a": "The doomsday device nobody was told about",
+    "evidence_b": "The weaponized flu escaping a secret military lab",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Institutional error causing apocalypse is a common trope, and The Stand's story is mostly about something else.",
+    "spoiler": false
+  }
+}

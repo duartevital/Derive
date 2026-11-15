@@ -1,0 +1,25 @@
+{
+  "pair": "omori-2020__the-war-of-the-worlds-1898",
+  "a": "omori-2020",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are only generic ones, such as claustrophobic dread, red imagery and a low point, and Omori's private guilt and dream-repression have no real counterpart in Wells's invasion of the world.",
+    "evidence_a": "Omori's white void and cozy dread",
+    "evidence_b": "Wells's creeping red weed and hiding in ruins",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared red imagery and claustrophobia are incidental and do not point to the same underlying idea.",
+    "spoiler": false
+  }
+}

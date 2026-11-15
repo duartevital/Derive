@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__heroes-1977",
+  "a": "braid-2008",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Braid's regret over an undone wrong and its rewinding time rules have no concrete counterpart in Heroes' day of defiance beside the wall, so only a loose shared wistfulness remains.",
+    "evidence_a": "The narrating voice and acoustic music",
+    "evidence_b": "The wall and a kiss at its foot",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy and oblique, withheld expression are common to many works and do not tie these two together specifically.",
+    "spoiler": false
+  }
+}

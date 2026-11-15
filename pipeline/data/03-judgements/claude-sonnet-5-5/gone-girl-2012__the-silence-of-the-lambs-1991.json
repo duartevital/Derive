@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__the-silence-of-the-lambs-1991",
+  "a": "gone-girl-2012",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Amy's curated \"cool girl\" act and Buffalo Bill's literal skin suit both involve building a false self, but one is a social performance for a spouse and the other a murderous bodily transformation, so the shared idea is too loose.",
+    "evidence_a": "Amy's \"cool girl\" diary persona",
+    "evidence_b": "Buffalo Bill's skin suit",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Performed identity is a common thematic label, and a garment sewn from skin is not the same thing as a persona put on to please a partner.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__twelve-monkeys-1995",
+  "a": "brave-new-world-1932",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a time-displaced outsider and borrowed cultural material (Shakespeare, a suspense-classic wig), which are loosely similar and don't amount to one shared idea.",
+    "evidence_a": "John the Savage's Shakespeare volume",
+    "evidence_b": "the blonde wig and coat borrowed from a suspense classic",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shakespeare as John's only emotional language is a character's inner life, while the borrowed wig is a plot disguise, so the two don't do the same thing.",
+    "spoiler": false
+  }
+}

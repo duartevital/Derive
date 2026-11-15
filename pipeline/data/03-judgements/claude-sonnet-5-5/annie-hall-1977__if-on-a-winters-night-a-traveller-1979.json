@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__if-on-a-winters-night-a-traveller-1979",
+  "a": "annie-hall-1977",
+  "b": "if-on-a-winters-night-a-traveller-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Direct address to the audience and playful disorientation are a shared technique, but Alvy's breakup memoir and Calvino's interrupted openings do different things with it, so the link is mostly a category of self-aware 1970s metafiction.",
+    "evidence_a": "Alvy Singer stopping the action to address the audience",
+    "evidence_b": "The second-person 'you' opening on preparing to read",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any work that breaks the fourth wall would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

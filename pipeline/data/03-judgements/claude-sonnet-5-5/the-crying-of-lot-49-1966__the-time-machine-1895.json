@@ -1,0 +1,25 @@
+{
+  "pair": "the-crying-of-lot-49-1966__the-time-machine-1895",
+  "a": "the-crying-of-lot-49-1966",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end on an unanswered wait, but Oedipa's theories never resolve while the Time Traveller's hypotheses are corrected into answers, so the shared ending is thin and spoiler-dependent.",
+    "evidence_a": "Oedipa waiting at the auction for the lot to be called",
+    "evidence_b": "The narrator waiting years for the Time Traveller's return",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works end in open suspense, and the two differ in how they treat theories and evidence.",
+    "spoiler": false
+  }
+}

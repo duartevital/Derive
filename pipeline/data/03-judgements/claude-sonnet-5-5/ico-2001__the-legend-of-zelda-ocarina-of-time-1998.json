@@ -1,0 +1,25 @@
+{
+  "pair": "ico-2001__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "ico-2001",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a young hero and a tower or castle quest, but Ico's wordless, lonely escort bond and Ocarina's earnest, music-driven time-travel quest share no specific idea beyond genre.",
+    "evidence_a": "Ico leading the girl by the hand",
+    "evidence_b": "Link playing the ocarina",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Both involve a boy sealed away and a closing reversal that sends him back, but that rests on endings and is too loose.",
+    "spoiler": false
+  }
+}

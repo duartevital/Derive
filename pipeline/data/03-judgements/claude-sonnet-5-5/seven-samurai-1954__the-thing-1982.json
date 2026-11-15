@@ -1,0 +1,25 @@
+{
+  "pair": "seven-samurai-1954__the-thing-1982",
+  "a": "seven-samurai-1954",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a besieged group thinned out and a bleak, triumphless ending, which fits many siege and survival stories, while the central ideas (class debt and honor versus infiltration and lost trust) do not meet.",
+    "evidence_a": "Survivors by the burial mounds",
+    "evidence_b": "Two exhausted survivors at the burning station",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Swapping in almost any siege or survival story with a bleak ending would make the same claim equally true.",
+    "spoiler": false
+  }
+}

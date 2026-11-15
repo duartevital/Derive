@@ -1,0 +1,25 @@
+{
+  "pair": "everybodys-gone-to-the-rapture-2015__it-follows-2014",
+  "a": "everybodys-gone-to-the-rapture-2015",
+  "b": "it-follows-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use emptied, daylit settings and an unexplained threat, but one resolves into tender awe and the other into relentless dread, so the shared idea is only setting and genre.",
+    "evidence_a": "The emptied Shropshire village in golden light",
+    "evidence_b": "The slow walking figure in washed-out suburbs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Empty daylit places and absent adults are common to many quiet horror and mystery works, and the emotional registers are opposite.",
+    "spoiler": false
+  }
+}

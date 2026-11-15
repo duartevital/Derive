@@ -1,0 +1,25 @@
+{
+  "pair": "kindred-1979__mad-max-fury-road-2015",
+  "a": "kindred-1979",
+  "b": "mad-max-fury-road-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (women's bodies used to produce heirs, a lost or prosthetic arm) are shared subject matter, and the works handle them differently: Kindred is quiet, complicit survival under a master, Fury Road is a loud escape and overthrow.",
+    "evidence_a": "The lost arm fused to a wall",
+    "evidence_b": "Prosthetic arm and captive breeding of women",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story of enslaved or captive women, such as The Handmaid's Tale, would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

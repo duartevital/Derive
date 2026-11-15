@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-bends-1995",
+  "a": "siamese-dream-1993",
+  "b": "the-bends-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does making despair beautiful make it bearable, or only disguise it? Siamese Dream wraps a day of suicidal depression in a glossy wall of layered guitars. The Bends sets illness and disgust inside soaring, anthemic arrangements.",
+    "evidence_a": "The song built around a day of suicidal depression, inside the wall of layered guitars",
+    "evidence_b": "The Bends' catalogues of illness and disgust (iron lung and doctors) in anthemic arrangements",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are 1990s alternative-rock albums, so the pairing is expected, and lush sad rock is a common move across the era.",
+    "spoiler": false
+  }
+}

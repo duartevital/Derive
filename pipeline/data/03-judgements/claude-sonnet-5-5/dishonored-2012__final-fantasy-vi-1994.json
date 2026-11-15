@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__final-fantasy-vi-1994",
+  "a": "dishonored-2012",
+  "b": "final-fantasy-vi-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Dunwall's wealth and weapons run on whale oil drawn from living creatures. The Gestahlian Empire in Final Fantasy VI fuses machines with power stripped from enslaved magical beings. Each industrial age is literally fed by exploiting life.",
+    "evidence_a": "Whale oil fueling Dunwall's wealth and weapons",
+    "evidence_b": "The Empire's machinery powered by enslaved magical beings",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Whales are a harvested resource while the magical beings are enslaved and sentient, and industry fed by the supernatural is a common steampunk trope.",
+    "spoiler": false
+  }
+}

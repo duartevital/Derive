@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__twelve-monkeys-1995",
+  "a": "kafka-on-the-shore-2002",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone escape a fate spoken over them, or does running only feed it? Kafka Tamura flees his father's curse. James Cole is sent back in time to stop a plague.",
+    "evidence_a": "Kafka Tamura running from his father's prophecy",
+    "evidence_b": "James Cole sent back in time to prevent the plague",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Kafka on the Shore keeps the question ambiguous and dreamlike, while 12 Monkeys answers it firmly, so the shared question is held open differently.",
+    "spoiler": false
+  }
+}

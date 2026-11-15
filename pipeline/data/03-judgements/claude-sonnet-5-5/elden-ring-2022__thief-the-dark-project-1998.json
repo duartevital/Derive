@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__thief-the-dark-project-1998",
+  "a": "elden-ring-2022",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are open-ended exploration and a fantasy order-versus-chaos conflict, which are shared genre and medium traits, while the one sharper link (help with hidden strings) depends on Thief's late patron reveal.",
+    "evidence_a": "The Tarnished's conditional helpers",
+    "evidence_b": "The patron who hires the thief",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Elden Ring's helpers state their conditions openly, while Thief's patron conceals his purpose, so the two kinds of manipulation differ.",
+    "spoiler": false
+  }
+}

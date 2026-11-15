@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__madame-bovary-1857",
+  "a": "cowboy-bebop-1998",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Spike's drifting lethargy and Emma's boredom both involve dissatisfaction, but one is a past that cannot be escaped and the other is fantasies learned from fiction, so no specific shared idea holds.",
+    "evidence_a": "Spike, who faked his death to leave the syndicate",
+    "evidence_b": "Emma, shaped by sentimental novels from convent school",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is generic disillusionment and a bleak ending, which fits many unrelated works.",
+    "spoiler": false
+  }
+}

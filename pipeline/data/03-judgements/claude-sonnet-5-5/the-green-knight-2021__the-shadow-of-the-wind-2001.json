@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__the-shadow-of-the-wind-2001",
+  "a": "the-green-knight-2021",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Green Knight's beheading bargain and deferred courage have no real counterpart in the boy Daniel's investigation of a vanished author, and the shared dread and quiet ending are too generic to carry a line.",
+    "evidence_a": "The beheading bargain and year-long wait",
+    "evidence_b": "The labyrinthine library of forgotten books",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are quests with dread and a consoling close, but that is true of countless quest stories.",
+    "spoiler": false
+  }
+}

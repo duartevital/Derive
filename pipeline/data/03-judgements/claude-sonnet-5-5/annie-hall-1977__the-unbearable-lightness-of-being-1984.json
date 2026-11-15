@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__the-unbearable-lightness-of-being-1984",
+  "a": "annie-hall-1977",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Alvy Singer halts the action to address the camera and dissect his failed romance. Kundera's narrator interrupts Tomas's story with essayistic definitions of lightness and weight. The love story becomes wry, digressive thinking in both.",
+    "evidence_a": "Alvy Singer stopping the action to address the audience directly",
+    "evidence_b": "Narrator's essayistic definitions interleaved with Tomas's story",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Direct address and authorial essayism are different devices, and many non-linear, talky love stories would fit the same description.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__portal-2007",
+  "a": "portal-2-2011",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared deadpan menace and sterile-over-rusted look are just the sequel carrying forward the original, so they add nothing beyond the documented link.",
+    "evidence_a": "GLaDOS's cheerful menace in Portal 2",
+    "evidence_b": "GLaDOS's chirpy threats in Portal",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an obvious sequel pairing, and every overlap comes from the documented link rather than a separate idea.",
+    "spoiler": false
+  }
+}

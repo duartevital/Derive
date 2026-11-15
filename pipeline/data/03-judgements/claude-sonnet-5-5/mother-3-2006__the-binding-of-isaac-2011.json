@@ -1,0 +1,25 @@
+{
+  "pair": "mother-3-2006__the-binding-of-isaac-2011",
+  "a": "mother-3-2006",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Childlike silliness sits right beside grief, seen through a small boy. Lucas faces his mother's death among puns and costumed frogs. Isaac, curled up crying in his basement, gets the same pairing of tenderness, jokes and loss.",
+    "evidence_a": "Lucas, a small boy whose mother dies in the opening, amid puns and costumed frogs",
+    "evidence_b": "Isaac, the child curled up crying, whose tears are his weapon",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Isaac's humour is grotesque and sick while Mother 3's is gentle and whimsical, so the shared mood is loose and the mother-child tie runs in opposite directions.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__the-magic-mountain-1924",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Routine can numb wonder into trance. The Discovery crew's bland procedure on the way to Jupiter and Hans Castorp's meals, rests and temperature readings at the Berghof both make time slip away in a sealed, ordered world.",
+    "evidence_a": "Discovery crew's mundane procedure on the Jupiter mission",
+    "evidence_b": "Hans Castorp's meals, rests and temperature readings at the Berghof",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The hypnotic slowness in 2001 comes from wordless music and visuals, while in the novel it comes from dense talk and narrated routine, so the felt quality may differ.",
+    "spoiler": false
+  }
+}

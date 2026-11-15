@@ -1,0 +1,25 @@
+{
+  "pair": "subnautica-2018__the-war-of-the-worlds-1898",
+  "a": "subnautica-2018",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Microbes matter in both, but Subnautica's bacterium is a threat cured by freeing captives, while the Martians are undone by Earth's germs, so the shared idea is only loose overlap in survival and ruins.",
+    "evidence_a": "The infection by a bacterium",
+    "evidence_b": "Martians felled by microbes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The pairing rests on a shared disease motif that works in opposite directions in each story.",
+    "spoiler": false
+  }
+}

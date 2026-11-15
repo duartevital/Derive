@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__super-mario-64-1996",
+  "a": "elden-ring-2022",
+  "b": "super-mario-64-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both let the player tackle goals in any order toward a gated finale, but that is shared game structure, and their tones (lonely decay versus toy-like cheer) pull apart.",
+    "evidence_a": "Open roaming toward the sacred tree, blocked by the wall of thorns",
+    "evidence_b": "Castle hub with paintings and the star-gated endless staircase",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Nonlinear order with a gated finale describes many open-structure games, so it fails the swap test.",
+    "spoiler": false
+  }
+}

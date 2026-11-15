@@ -1,0 +1,25 @@
+{
+  "pair": "perfect-blue-1997__twelve-monkeys-1995",
+  "a": "perfect-blue-1997",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both keep the protagonist and audience unsure what is real, but that disoriented paranoia is common to many psychological thrillers, and the causes differ (staged fame and a double versus time travel and a loop).",
+    "evidence_a": "Mima's unmarked cuts between real life, drama and hallucination",
+    "evidence_b": "James Cole doubting his memories after being labeled delusional",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Reality-versus-hallucination confusion is a genre staple, so the link would fit Jacob's Ladder or Mulholland Drive just as well.",
+    "spoiler": false
+  }
+}

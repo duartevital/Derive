@@ -1,0 +1,25 @@
+{
+  "pair": "a-night-at-the-opera-1975__american-idiot-2004",
+  "a": "a-night-at-the-opera-1975",
+  "b": "american-idiot-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The overlaps are a theatrical flavour, multi-part suites and odd instruments over loud guitars, which fit many ambitious rock albums, while one is a plotless genre parody and the other a political story with a protagonist.",
+    "evidence_a": "Layered guitars with harp, ukulele and double bass",
+    "evidence_b": "Overdriven guitars with timpani and glockenspiel",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any rock opera or ambitious concept album shares theatricality, suites and extra percussion, so the link does not pass the swap test.",
+    "spoiler": false
+  }
+}

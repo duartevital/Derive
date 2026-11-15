@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__infinite-jest-1996",
+  "a": "goodfellas-1990",
+  "b": "infinite-jest-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Henry's cocaine-fuelled paranoia in Goodfellas and Infinite Jest's view of addiction as a universal condition only share the subject of drugs, and the tone, structure and central questions differ.",
+    "evidence_a": "Henry Hill's cocaine-ridden paranoia",
+    "evidence_b": "The recovery house and the lethal film",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The overlap is shared subject matter (addiction and excess), not a shared idea handled in a comparable way.",
+    "spoiler": false
+  }
+}

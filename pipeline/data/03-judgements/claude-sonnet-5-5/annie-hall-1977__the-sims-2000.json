@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__the-sims-2000",
+  "a": "annie-hall-1977",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Annie Hall's memory-essay autopsy of a breakup and The Sims' open-ended household management share only a loose domestic frame, with no specific common idea.",
+    "evidence_a": "Alvy replaying his relationship with Annie",
+    "evidence_b": "Need meters and the house grid",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only bridge is that both lack a neat resolution, which is true of many works and is reached by opposite means.",
+    "spoiler": false
+  }
+}

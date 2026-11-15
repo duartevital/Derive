@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__the-sopranos-1999",
+  "a": "bioshock-infinite-2013",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Booker's unforgivable past and Tony's therapy both touch redemption, but BioShock Infinite answers it with a sacrifice while The Sopranos keeps it open, and the link would fit many works about violent men.",
+    "evidence_a": "Booker DeWitt, whose violent past needs redeeming",
+    "evidence_b": "Tony Soprano in the therapist's office",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The question is not kept open in both, and any story of a guilty antihero would match it.",
+    "spoiler": false
+  }
+}

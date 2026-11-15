@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__twelve-monkeys-1995",
+  "a": "catch-22-1961",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who counts as sane when the truth sounds mad? Yossarian's fear of the missions is held up as proof he can keep flying them. Cole describes the future accurately and is locked in an asylum.",
+    "evidence_a": "Yossarian, whose reasonable fear of death is turned into proof of sanity by Catch-22",
+    "evidence_b": "James Cole, treated as delusional for accurately describing the future",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mechanisms differ, since Catch-22 is a circular rule about fitness to fly while 12 Monkeys is about disbelieved prophecy, so the shared sanity theme is somewhat loose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-thing-1982__the-war-of-the-worlds-1898",
+  "a": "the-thing-1982",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are alien-invasion dread with isolation and bleak endings, but The Thing's suspicion inside a group and Wells's imperial inversion share no specific idea beyond genre.",
+    "evidence_a": "The Thing's heated-wire blood test",
+    "evidence_b": "The War of the Worlds' tripod machines and hiding in ruins",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared claustrophobic dread and a cold, unsympathetic alien threat are just genre traits of alien-invasion stories.",
+    "spoiler": false
+  }
+}

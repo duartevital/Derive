@@ -1,0 +1,25 @@
+{
+  "pair": "suspiria-1977__taxi-driver-1976",
+  "a": "suspiria-1977",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.88,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry feverish dread and sudden red violence, but Suspiria's dread comes from a watched, supernatural institution and Taxi Driver's from one man's isolated mind, so the shared mood is too generic.",
+    "evidence_a": "Suspiria's blood-red, nightmarish academy",
+    "evidence_b": "Travis Bickle's insomniac night cab rides",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is only a period and genre feel of 1970s dread and red-lit violence, and the sources of that feeling differ completely.",
+    "spoiler": false
+  }
+}

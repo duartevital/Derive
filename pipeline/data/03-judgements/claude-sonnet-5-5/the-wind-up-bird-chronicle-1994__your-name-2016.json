@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-up-bird-chronicle-1994__your-name-2016",
+  "a": "the-wind-up-bird-chronicle-1994",
+  "b": "your-name-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.709,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are contemporary Japanese stories with a link across realities, but the Murakami novel's deadpan dread and war-haunted marriage share no specific idea with the film's bright body-swap romance.",
+    "evidence_a": "the dry well leading to the hotel room",
+    "evidence_b": "the body swap across three years",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both involve a mystical passage between separated people, but the tones, stakes and handling differ too much for a real shared idea.",
+    "spoiler": false
+  }
+}

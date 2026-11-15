@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__succession-2018",
+  "a": "bleak-house-1853",
+  "b": "succession-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Richard Carstone pins his future on the Jarndyce inheritance suit that never resolves. The Roy siblings pin theirs on winning Logan Roy's company. Waiting on the prize hollows each heir out before any payout comes.",
+    "evidence_a": "Richard Carstone and the endless Jarndyce and Jarndyce suit",
+    "evidence_b": "The Roy siblings competing for Logan Roy's company",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Bleak House's suit is an impersonal system while Succession's prize is held by a withholding father, so the shared idea of heirs consumed by waiting is fairly broad.",
+    "spoiler": false
+  }
+}

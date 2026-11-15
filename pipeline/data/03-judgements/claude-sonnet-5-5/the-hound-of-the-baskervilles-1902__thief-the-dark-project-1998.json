@@ -1,0 +1,25 @@
+{
+  "pair": "the-hound-of-the-baskervilles-1902__thief-the-dark-project-1998",
+  "a": "the-hound-of-the-baskervilles-1902",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread from unseen threats, but that is generic to suspense, and the Baskerville moor mystery and Thief's stealth heists share no specific structure, theme or question.",
+    "evidence_a": "The baying hound and fog on the moor",
+    "evidence_b": "Garrett's shadowy, haunted districts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread is listed in both profiles, but it is too common a mood to justify a line.",
+    "spoiler": false
+  }
+}

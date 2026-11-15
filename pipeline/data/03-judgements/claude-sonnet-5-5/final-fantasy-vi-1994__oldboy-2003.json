@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__oldboy-2003",
+  "a": "final-fantasy-vi-1994",
+  "b": "oldboy-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are called operatic, but FF6's grief mixed with farce and Oldboy's ceremonial brutality are different qualities, so the link rests on a loose label.",
+    "evidence_a": "Operatic tragedy tinged with absurdity",
+    "evidence_b": "Operatic brutality",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared word \"operatic\" hides very different experiences, one warm and ensemble-driven and the other claustrophobic and vengeful.",
+    "spoiler": false
+  }
+}

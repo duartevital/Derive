@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__princess-mononoke-1997",
+  "a": "anna-karenina-1878",
+  "b": "princess-mononoke-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a sympathetic, verdict-free treatment of flawed figures, which many serious tragedies share, and the concrete elements (adultery and social exclusion versus a cursed arm and a forest war) do not meet.",
+    "evidence_a": "Anna's social exclusion and the unsparing compassion toward flawed figures",
+    "evidence_b": "Lady Eboshi as a tragic caretaker of the iron town",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Withholding judgment and showing empathy for all sides is a broad trait of tragic works and does not tie these two together specifically.",
+    "spoiler": false
+  }
+}

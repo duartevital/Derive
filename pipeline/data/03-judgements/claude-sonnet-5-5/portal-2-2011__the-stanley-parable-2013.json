@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__the-stanley-parable-2013",
+  "a": "portal-2-2011",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Deadpan chatter covers a lonely, emptied workplace. Chell crosses decayed corridors under GLaDOS's cold jokes. Stanley wanders an abandoned office under the Narrator's dry commentary. In each, the humour sits on top of unease.",
+    "evidence_a": "Chell alone in decayed corridors under GLaDOS's deadpan voice",
+    "evidence_b": "Stanley in the abandoned office with the dry Narrator",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "A talkative voice over a lone silent protagonist in an empty corporate space is a fairly common setup, and the pairing is an obvious one.",
+    "spoiler": false
+  }
+}

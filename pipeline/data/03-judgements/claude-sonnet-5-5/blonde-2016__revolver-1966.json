@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__revolver-1966",
+  "a": "blonde-2016",
+  "b": "revolver-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use studio-warped voices and a sound built for recording, but Blonde's pitch-shifted voices split one self in two, while Revolver's filtered voice sounds godlike, and their palettes are opposite (pale and sparse against dense and saturated).",
+    "evidence_a": "Two pitch-shifted voices",
+    "evidence_b": "a voice filtered to sound godlike",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Studio vocal manipulation is common to many experimental pop albums, and the two albums use it for different purposes and in opposite textures.",
+    "spoiler": false
+  }
+}

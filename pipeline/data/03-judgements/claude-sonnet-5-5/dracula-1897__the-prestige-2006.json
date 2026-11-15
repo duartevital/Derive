@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-prestige-2006",
+  "a": "dracula-1897",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use diaries and withhold a secret, but Dracula's diaries pool many voices against an enemy while The Prestige's coded diary serves a rivalry puzzle, so the shared idea is only a generic Victorian document frame.",
+    "evidence_a": "Letters, diaries and ship's log",
+    "evidence_b": "Coded diary read inside diaries",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many epistolary or diary-framed stories share this device, and the two works use it for different purposes.",
+    "spoiler": false
+  }
+}

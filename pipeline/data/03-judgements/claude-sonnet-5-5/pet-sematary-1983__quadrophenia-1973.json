@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sematary-1983__quadrophenia-1973",
+  "a": "pet-sematary-1983",
+  "b": "quadrophenia-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end on an open, bleak final image of a lone man, but this is a shallow structural echo, and the grief-driven supernatural horror of Pet Sematary shares no real idea with the mod identity crisis of Quadrophenia.",
+    "evidence_a": "Louis Creed playing cards alone at the end",
+    "evidence_b": "Jimmy alone on the rock in the rain",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "An unresolved ending with a solitary man is common to countless works and says nothing distinctive about either one.",
+    "spoiler": false
+  }
+}

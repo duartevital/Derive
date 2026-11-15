@@ -1,0 +1,80 @@
+{
+  "id": "super-metroid-1994",
+  "qid": "Q1194825",
+  "title": "Super Metroid",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Super_Metroid",
+    "revision_id": 1384606173
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Solitude in a hostile ecosystem",
+        "note": "A lone armored figure traverses a vast, mostly empty alien world, with companionship limited to a few rescuable creatures glimpsed leaving at the end."
+      },
+      {
+        "label": "Predator imprinted as child",
+        "note": "The creature the protagonist hunts for and the creatures she once fought turn out to treat her as a parent, so the stolen larva becomes a ward rather than a prize."
+      },
+      {
+        "label": "Sacrifice transferring power",
+        "note": "The decisive weapon is not found but given: the grown creature dies and passes its energy to the protagonist, turning a loss into the means of victory."
+      },
+      {
+        "label": "Knowledge gated by acquired ability",
+        "note": "Every barrier in the world is a lock whose key is a new capacity, so understanding the place grows only as the body does."
+      },
+      {
+        "label": "Science's gifts turned to ruin",
+        "note": "A study meant to harness the larva's energy for civilization ends with dead scientists, a colony self-destructing and an enemy base rebuilt."
+      },
+      {
+        "label": "Mastery shown through speed",
+        "note": "Finishing faster changes the final image, rewarding fluency with the world by revealing the person under the armor."
+      }
+    ],
+    "questions": [
+      "What is owed to a creature that regards you as its mother when you were sent to destroy its kind?",
+      "Is power truly yours when it is handed over by someone who dies giving it?",
+      "Can a place be understood by someone who has not yet become able to reach all of it?"
+    ],
+    "mood": [
+      {
+        "label": "Isolated dread",
+        "note": "Long stretches alone in a ruined, hostile place keep tension high and quiet."
+      },
+      {
+        "label": "Slow-building competence",
+        "note": "The sense of vulnerability gives way to fluid, confident movement as abilities accumulate."
+      },
+      {
+        "label": "Unexpected tenderness",
+        "note": "The climax swerves from violence to a creature's mercy and self-sacrifice."
+      },
+      {
+        "label": "Exhilarated release",
+        "note": "The final escape and empowered last battle deliver a cathartic surge after prolonged struggle."
+      }
+    ],
+    "aesthetic": "Dense, dim, mechanical-organic interiors of caverns, flooded ruins and fortress corridors, in saturated colour zones that each have their own temperature and hazard. Sound mixes sparse, echoing ambience with surging themes, so silence and swelling score alternate. The look is layered and detailed, with sharply drawn armored silhouettes against murky backdrops.",
+    "narrative": "After a short prologue ending in a destroyed outpost, the work opens into a sprawling interconnected space the protagonist explores nonlinearly, returning to old places with new abilities. Story is told sparingly, with a long run of boss confrontations leading to a reversal: the apparent threat spares her and the final fight turns on a sacrifice. It ends with a frantic escape, with variant closing images depending on speed and on whether side creatures were saved.",
+    "world": "A ruined alien planet of linked caverns, jungles, flooded zones and a fortress base, ruled by a pirate faction and a biomechanical brain that controls its systems. Doors, elevators and save stations punctuate an otherwise unguided expanse.",
+    "symbols": [
+      "Curled sphere rolling into tight gaps",
+      "Larva in a glass capsule",
+      "Self-destructing base and countdown",
+      "Locked doors and barriers awaiting a key ability",
+      "Armored suit removed in the ending",
+      "Small creatures fleeing the planet"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Dim, murky, saturated colour zones and echoing ambient sound with surging themes come from general knowledge, not the text.",
+      "The countdown timing and 'dread' atmosphere partly rely on general knowledge; the text mentions atmosphere and self-destruct sequences only briefly."
+    ]
+  }
+}

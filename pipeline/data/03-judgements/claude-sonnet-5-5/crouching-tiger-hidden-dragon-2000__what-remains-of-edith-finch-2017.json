@@ -1,0 +1,25 @@
+{
+  "pair": "crouching-tiger-hidden-dragon-2000__what-remains-of-edith-finch-2017",
+  "a": "crouching-tiger-hidden-dragon-2000",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ground is elegiac tragedy and ambiguous endings, and the concrete elements (Jen's mountain leap, the Finch memorial bedrooms) do not meet on one specific idea.",
+    "evidence_a": "Jen's leap from the mountain bridge into mist",
+    "evidence_b": "Sealed memorial bedrooms of the Finch house",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Escape that delivers the feared end could link the leap and the Finch deaths, but it is thin and the leap's outcome is left open.",
+    "spoiler": false
+  }
+}

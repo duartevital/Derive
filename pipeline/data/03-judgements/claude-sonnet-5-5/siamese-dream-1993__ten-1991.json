@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__ten-1991",
+  "a": "siamese-dream-1993",
+  "b": "ten-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Despair delivered in a bright, anthemic package. Siamese Dream's \"Today\" sets a day of suicidal depression inside a sticky melody. Ten's \"Alive\" lays a triumphant chorus over a buried family secret.",
+    "evidence_a": "\"Today\", a day of suicidal depression set to sticky, polished melody",
+    "evidence_b": "\"Alive\", the triumphant chorus over a family secret",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Hooky, grand-sounding songs about pain describe much of early 1990s alternative rock, so the link is close to a scene category.",
+    "spoiler": false
+  }
+}

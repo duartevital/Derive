@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__madame-bovary-1857",
+  "a": "doki-doki-literature-club-2017",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Emma Bovary measures her husband and child against the sentimental novels from her convent school. The literature club runs on a dating story script too. Its stock girl types hide real damage the script never asks about.",
+    "evidence_a": "Emma Bovary's sentimental convent school novels",
+    "evidence_b": "The literature club's dating story script and stock girl types",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Emma is a victim of scripts she internalized, while the club's characters are archetypes built by the game, so the two uses of genre scripts differ in kind.",
+    "spoiler": false
+  }
+}

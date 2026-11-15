@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-stand-1978",
+  "a": "dracula-1897",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both gather many viewpoints against a dark figure and treat evil as contagion, but Dracula's pooled documents and The Stand's dream-drawn camps work differently, so the overlap stays at general genre level.",
+    "evidence_a": "Dracula's pooled letters, diaries and logs",
+    "evidence_b": "The Stand's scattered strands converging in two camps",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The multi-voice structure and contagion motif are common to many horror epics and do not tie these two together specifically.",
+    "spoiler": false
+  }
+}

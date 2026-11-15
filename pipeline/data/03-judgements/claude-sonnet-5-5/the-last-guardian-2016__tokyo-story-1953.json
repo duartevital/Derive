@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-guardian-2016__tokyo-story-1953",
+  "a": "the-last-guardian-2016",
+  "b": "tokyo-story-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are restrained and melancholy, but that quiet sorrow is a common register, and the cores differ: a bond built with a captive creature versus children drifting from aging parents.",
+    "evidence_a": "The boy's slowly earned bond with the creature",
+    "evidence_b": "The aging parents visiting their busy children",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared restraint and muted tone is generic, and the stories and stakes do not match.",
+    "spoiler": false
+  }
+}

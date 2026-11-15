@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__soma-2015",
+  "a": "dead-space-2008",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.881,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is derelict industrial sci-fi horror with bodily mutation and isolation, which is shared genre, and the nearest specific echo (Dead Space's Nicole lure versus SOMA's mind copy) handles grief and identity in unrelated ways.",
+    "evidence_a": "Dead Space's fabricated vision of Nicole",
+    "evidence_b": "SOMA's brain scan copy and the WAU's mutants",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both turn preserved or lost humans into mutated bodies, but this is a genre staple and the works differ sharply, with Dead Space built on combat and SOMA on helpless evasion.",
+    "spoiler": false
+  }
+}

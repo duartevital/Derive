@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__raging-bull-1980",
+  "a": "goodfellas-1990",
+  "b": "raging-bull-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Ordinary talk can turn violent without warning. Tommy's jokes among the crew in Goodfellas curdle into beatings. Jake LaMotta in Raging Bull hears a passing compliment as an insult. Nobody in the room can relax.",
+    "evidence_a": "Tommy, whose joke or insult turns into a beating",
+    "evidence_b": "Jake LaMotta, a casual compliment triggering rage",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are Scorsese's New York mob-adjacent films, so the pairing is obvious and the volatile-violence motif is a shared authorial habit more than a separate idea.",
+    "spoiler": false
+  }
+}

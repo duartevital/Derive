@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__twelve-monkeys-1995",
+  "a": "atlanta-2016",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix absurd humor with unease, but Atlanta's deadpan racial surrealism and 12 Monkeys' fatalistic time-loop paranoia are different in kind, so the overlap is only a loose shared tone.",
+    "evidence_a": "Deadpan unease around the bleached-skin recluse",
+    "evidence_b": "James Cole's disoriented paranoia and grim absurdist humor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Comic dread and a sense of being unsure what is real describe many surreal or paranoid works, so the link is too generic.",
+    "spoiler": false
+  }
+}

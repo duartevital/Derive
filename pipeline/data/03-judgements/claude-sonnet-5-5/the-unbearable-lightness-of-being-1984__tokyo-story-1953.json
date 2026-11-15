@@ -1,0 +1,25 @@
+{
+  "pair": "the-unbearable-lightness-of-being-1984__tokyo-story-1953",
+  "a": "the-unbearable-lightness-of-being-1984",
+  "b": "tokyo-story-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a gentle melancholy toward people who hurt each other without malice, but Kundera's ironic, essayistic, non-linear study of desire and politics shares no specific structure or situation with Ozu's still, linear family journey.",
+    "evidence_a": "Wry, essayistic melancholy toward Tomas and Tereza",
+    "evidence_b": "Resigned tenderness of the parents in Tokyo Story",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Rueful, non-blaming sorrow is a broad quality shared by many literary dramas, so it does not single out this pair.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-night-at-the-opera-1975__paranoid-1970",
+  "a": "a-night-at-the-opera-1975",
+  "b": "paranoid-1970",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open with an angry denunciation and run as separate pieces, but the first is a personal contract grudge answered with polished excess and the second is a political war accusation answered with raw dread, so the shared shape is generic.",
+    "evidence_a": "Opening venomous retort at former business managers",
+    "evidence_b": "Opening denunciation of bankers and warmongers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Opening with an angry attack and following with varied separate tracks describes countless albums, and the moods and sounds are opposite.",
+    "spoiler": false
+  }
+}

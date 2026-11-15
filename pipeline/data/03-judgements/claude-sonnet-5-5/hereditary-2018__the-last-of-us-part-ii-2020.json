@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-last-of-us-part-ii-2020",
+  "a": "hereditary-2018",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature a shocking death and grief turning to guilt, but that is common to many tragedies, and one is about inherited fate while the other is about revenge, so no specific shared idea holds.",
+    "evidence_a": "Annie's family after the sudden death of her daughter",
+    "evidence_b": "Ellie's pursuit after the murder of Joel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief turning to blame after a sudden death is generic and does not tie these two works together specifically.",
+    "spoiler": false
+  }
+}

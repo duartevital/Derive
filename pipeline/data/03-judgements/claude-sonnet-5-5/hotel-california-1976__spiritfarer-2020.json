@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__spiritfarer-2020",
+  "a": "hotel-california-1976",
+  "b": "spiritfarer-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a cynical warning about the American dream's comfortable trap, the other a gentle ritual of ferrying the dying, so any link through leaving, endings or elegiac tone is too loose to survive the swap test.",
+    "evidence_a": "The Hotel California, a luxurious hotel you cannot leave",
+    "evidence_b": "The gateway to the afterlife that Stella ferries spirits to",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A place you cannot leave versus a threshold you are ready to cross is a superficial echo, and the moods and concerns are opposed.",
+    "spoiler": false
+  }
+}

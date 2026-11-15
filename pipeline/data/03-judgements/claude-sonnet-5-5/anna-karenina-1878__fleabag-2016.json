@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__fleabag-2016",
+  "a": "anna-karenina-1878",
+  "b": "fleabag-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are loose (a woman's transgression, faith, family hypocrisy) and the two handle them in unrelated ways, so no specific shared idea survives the swap test.",
+    "evidence_a": "Anna's affair and social exclusion",
+    "evidence_b": "Fleabag's grief hidden behind promiscuity",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show a woman using passion to run from something and being judged for it, but that is too generic to be a specific link.",
+    "spoiler": false
+  }
+}

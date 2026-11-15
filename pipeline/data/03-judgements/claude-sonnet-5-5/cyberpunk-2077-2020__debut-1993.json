@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__debut-1993",
+  "a": "cyberpunk-2077-2020",
+  "b": "debut-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a bright surface over urban unease, which fits countless city-set works, and the two differ in texture, stakes and tone (fatalistic night versus playful daytime euphoria).",
+    "evidence_a": "Night City's neon hedonism over desperation",
+    "evidence_b": "Glossy dance pulse over city loneliness",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Glossy surface hiding alienation is too generic to pass the swap test, and the moods are otherwise opposed.",
+    "spoiler": false
+  }
+}

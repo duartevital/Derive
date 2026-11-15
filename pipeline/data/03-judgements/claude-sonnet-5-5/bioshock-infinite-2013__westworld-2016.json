@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__westworld-2016",
+  "a": "bioshock-infinite-2013",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Period instruments play modern pop so the anachronism hints that the world is off. Columbia's 1912 crowds hear old-time arrangements of later hits. Westworld's saloon player piano tinkles modern rock songs.",
+    "evidence_a": "Old-time arrangements of modern pop in Columbia's 1912 setting",
+    "evidence_b": "The saloon player piano playing modern rock and pop",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "It is a shared musical device and a surface trick, and the two works justify it differently (rifts in time versus deliberate park design).",
+    "spoiler": false
+  }
+}

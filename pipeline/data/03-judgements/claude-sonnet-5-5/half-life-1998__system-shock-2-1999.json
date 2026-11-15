@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__system-shock-2-1999",
+  "a": "half-life-1998",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell their story through first-person descent and environmental storytelling, but that is a shared design tradition, and their betrayals and tones differ (state soldiers and a recruiter versus a fake ally and a hive).",
+    "evidence_a": "Overheard scientists and guards during the descent",
+    "evidence_b": "Recorded logs and ghostly apparitions on the ship's decks",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is the obvious first-person immersive-sim pairing, and the shared storytelling method is a genre convention rather than a specific idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__silent-hill-1999",
+  "a": "dead-space-2008",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A search for a missing loved one pulls a man deeper into a place shaped by a religious group's ritual. Isaac Clarke follows Nicole's trail through the Ishimura. Harry Mason follows Cheryl through Silent Hill.",
+    "evidence_a": "Isaac Clarke searching the Ishimura for Nicole, amid the Unitologist artifact worship",
+    "evidence_b": "Harry Mason searching Silent Hill for Cheryl, amid the cult's ritual",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "A missing loved one plus a cult is a common survival horror setup, and the strongest parallel, that the sought person is a lure or a divided self, depends on late reveals.",
+    "spoiler": false
+  }
+}

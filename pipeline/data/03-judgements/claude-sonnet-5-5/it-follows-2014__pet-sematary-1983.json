@@ -1,0 +1,25 @@
+{
+  "pair": "it-follows-2014__pet-sematary-1983",
+  "a": "it-follows-2014",
+  "b": "pet-sematary-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared slow, inevitable dread is a general horror quality, and the concrete engines differ: a sexually transmitted pursuer versus grief-driven resurrection, so the link would not survive the swap test.",
+    "evidence_a": "The slow figure walking toward the protagonist",
+    "evidence_b": "The burial ground beyond the pet cemetery",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are horror stories about death that cannot be escaped, which describes much of the genre and does not tie these two together.",
+    "spoiler": false
+  }
+}

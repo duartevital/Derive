@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__westworld-2016",
+  "a": "lost-2004",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are layered mystery-box series with shifting timelines and withheld answers, but that shape is shared by many such series and the profiles give no distinctive common mechanism.",
+    "evidence_a": "Flashbacks to each survivor's past life",
+    "evidence_b": "Interleaved timelines hiding who is human",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any puzzle-box drama with time shifts, such as Dark or Mr. Robot, fits this line equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

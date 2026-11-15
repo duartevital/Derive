@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sematary-1983__the-giver-1993",
+  "a": "pet-sematary-1983",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Evasion of death appears in both, but a family's private silence about a dead cat and a society's engineered euphemism for killing are handled differently, and the link only holds through a late reveal.",
+    "evidence_a": "Louis struggling to tell Ellie her cat died",
+    "evidence_b": "The word 'released'",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Avoiding death talk and euphemism for killing are only loosely related, and many dystopias and horror stories share that broad idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__pet-sematary-1983",
+  "a": "hereditary-2018",
+  "b": "pet-sematary-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Louis Creed, a doctor who handles death clinically, and Steve, a psychiatrist who treats his wife Annie's fears as madness, trust their training over warnings. In both, a grieving household outruns that rational calm.",
+    "evidence_a": "Steve, the psychiatrist father who dismisses Annie's claims as madness",
+    "evidence_b": "Louis Creed, the physician who manages death clinically",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The skeptical professional husband is a common horror trope, and the pairing leans on shared grief-horror genre rather than a distinctive handling.",
+    "spoiler": false
+  }
+}

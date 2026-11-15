@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__return-of-the-obra-dinn-2018",
+  "a": "dead-space-2008",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a ship's disaster together from recovered fragments, but that holds for any derelict-ship story, and the tone, the role of the player and the way each is told differ.",
+    "evidence_a": "Recorded messages on the derelict Ishimura",
+    "evidence_b": "Frozen final moments aboard the Obra Dinn",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any derelict-ship tale, such as Alien or Event Horizon, has the same recovered-logs structure, so the link names a genre habit.",
+    "spoiler": false
+  }
+}

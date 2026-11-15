@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__groundhog-day-1993",
+  "a": "cats-cradle-1963",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only shared quality is gallows humor over despair, which fits any black comedy, and the premises (a world-ending substance versus a repeating day) point to different questions.",
+    "evidence_a": "Deadpan narrator reporting the world's end with jokes",
+    "evidence_b": "Phil's repeated suicides played lightly",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dark comedy about meaninglessness is a broad category, and nothing in the two profiles ties these particular works together beyond it.",
+    "spoiler": false
+  }
+}

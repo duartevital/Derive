@@ -1,0 +1,25 @@
+{
+  "pair": "dazed-and-confused-1993__fallout-new-vegas-2010",
+  "a": "dazed-and-confused-1993",
+  "b": "fallout-new-vegas-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a warm, nostalgic look and a sense of freedom, but the cruising teens of 1976 Texas and the courier's political desert errand share no specific idea beyond that broad feel.",
+    "evidence_a": "Cars cruising at night in a small Texas town",
+    "evidence_b": "The courier's wandering across the Mojave desert",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Aimless drift in Dazed and Confused is carefree, while New Vegas freedom carries accumulating political consequences, so the moods are opposed.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__final-fantasy-vii-1997",
+  "a": "bioshock-infinite-2013",
+  "b": "final-fantasy-vii-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a just revolt stay just once it turns violent? Columbia's Vox Populi rise against a prophet's regime, and Avalanche bombs Shinra's reactors at the cost of bystanders. Each makes the rebels' cause morally uneasy.",
+    "evidence_a": "Vox Populi, the rebel underclass of Columbia",
+    "evidence_b": "Avalanche, the resistance bombing Shinra's reactors",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Morally compromised rebels are a common trope, and the two works frame it differently, as becoming the oppressor versus justified collateral damage.",
+    "spoiler": false
+  }
+}

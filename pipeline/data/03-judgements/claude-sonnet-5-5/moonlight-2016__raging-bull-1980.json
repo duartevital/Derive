@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__raging-bull-1980",
+  "a": "moonlight-2016",
+  "b": "raging-bull-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Moonlight's Chiron uses hardness as a protective costume over tenderness, while Raging Bull's Jake LaMotta uses violence as his only language, so the shared masculinity theme is handled in opposite ways and rests on shared category.",
+    "evidence_a": "Chiron's gold grill and muscled body as armor",
+    "evidence_b": "Jake LaMotta's violence as his only language",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both show hard men, but the profiles show armor over a hidden tender self in one and unguarded rage in the other, so the link is only a broad masculinity category.",
+    "spoiler": false
+  }
+}

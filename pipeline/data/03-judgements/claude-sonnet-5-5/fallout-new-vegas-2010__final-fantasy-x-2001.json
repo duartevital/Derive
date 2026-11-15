@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__final-fantasy-x-2001",
+  "a": "fallout-new-vegas-2010",
+  "b": "final-fantasy-x-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "New Vegas offers rival political orders with no clear right answer, while Final Fantasy X is a linear pilgrimage exposing a religion's lie, so the shared ideas of ruined worlds and flawed institutions are only generic.",
+    "evidence_a": "The four factions contesting the dam",
+    "evidence_b": "The clergy's hidden truth about the pilgrimage",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a post-catastrophe world with suspect institutions, which fits countless games.",
+    "spoiler": false
+  }
+}

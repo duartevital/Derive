@@ -1,0 +1,81 @@
+{
+  "id": "thief-the-dark-project-1998",
+  "qid": "Q931737",
+  "title": "Thief: The Dark Project",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Thief:_The_Dark_Project",
+    "revision_id": 1385426448
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Power through invisibility and restraint",
+        "note": "The protagonist is weak in open confrontation (limited sword skill, low damage resistance), so competence means going unseen, and harder settings add bans on killing."
+      },
+      {
+        "label": "Order versus chaos, with balance",
+        "note": "Two religious orders, one devoted to progress and craftsmanship and one to the wild and natural, are opposed, while a secretive third group tries to keep the two in equilibrium."
+      },
+      {
+        "label": "Mercenary neutrality pulled into cosmic stakes",
+        "note": "A thief who steals only for loot and left a disciplined order to do so is manipulated through a series of jobs into stopping a god's plan to return the world to wildness."
+      },
+      {
+        "label": "Bodily cost of being used",
+        "note": "The protagonist is hired, tested and betrayed, loses an eye, and later carries a mechanical replacement, so his trade leaves a permanent mark."
+      },
+      {
+        "label": "Faith made architecture",
+        "note": "Each faction's beliefs show in the design of its buildings, and the setting's history is pieced together from found notes and overheard talk rather than told outright."
+      },
+      {
+        "label": "Industrial age displacing old magic",
+        "note": "A medieval city mixed with electricity, machinery and magic ends with a warning that a 'metal age' is coming."
+      }
+    ],
+    "questions": [
+      "Is a person who refuses to take sides still responsible when his private jobs serve a catastrophe?",
+      "Is it better to be unseen and uninvolved than to confront what threatens the world?",
+      "Must order and wildness be held in balance, or does either one win by destroying the other?"
+    ],
+    "mood": [
+      {
+        "label": "Held-breath suspense",
+        "note": "Threat is constant but mostly unseen, so every footstep and shifting light level carries tension."
+      },
+      {
+        "label": "Predatory patience",
+        "note": "The pleasure lies in waiting, watching patrols and choosing the moment, not in acting quickly."
+      },
+      {
+        "label": "Creeping dread",
+        "note": "Abandoned districts, undead inhabitants, spiders and ghosts turn some stretches into haunted-house unease."
+      },
+      {
+        "label": "Wry cynicism",
+        "note": "A self-serving, sardonic voice frames the whole affair as a job and keeps sentiment at a distance."
+      }
+    ],
+    "aesthetic": "Deep pools of shadow broken by torchlight, with a gem-like indicator brightening and dimming to show exposure. Sound carries much of the texture: footsteps change with the surface (muffled on carpet and grass, loud on metal and tile), voices echo around corners, and silence is a working material. The look mixes stone cathedrals, mansions, caves and ruins with gaslit, steam-and-gear industrial touches, in a gritty, cold palette with some areas so dark they are hard to see.",
+    "narrative": "The work is a sequence of self-contained heists with objectives that sometimes change midway. Each is open and maze-like, so the route is the person's own choice, and a short opening tells the protagonist's orphan backstory. What the client wants stays hidden through several jobs, and the reveal that the patron is the threat comes only after the theft succeeds. It then turns to rescue and undoing the damage, and ends on a quiet street with a warning of a coming age.",
+    "world": "A dark, unnamed fantasy metropolis called the City, which blends medieval structures, electricity, magic and 19th-century machinery. Three factions share it: a rigid builder-worshipping order, an animalistic nature-worshipping pagan sect, and secretive neutral watchers.",
+    "symbols": [
+      "A gem that glows or dims with exposure",
+      "A stolen eye and its mechanical replacement",
+      "Torches doused and relit",
+      "Sealed cathedral",
+      "Footsteps on different surfaces",
+      "A booby-trapped replica swapped for the real relic"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The protagonist's voice is sardonic and cynical (general knowledge of the narration's tone)",
+      "Palette described as cold and gritty, and gaslit look (inferred from general knowledge and the steampunk description)",
+      "Stone cathedrals, mansions, caves and ruins as visual settings are partly inferred from mission descriptions"
+    ]
+  }
+}

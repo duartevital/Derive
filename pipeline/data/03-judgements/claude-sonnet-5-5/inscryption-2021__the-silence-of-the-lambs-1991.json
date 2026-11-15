@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__the-silence-of-the-lambs-1991",
+  "a": "inscryption-2021",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared claustrophobic dread and polite captor figures are generic to many horror works, and the concrete elements (Leshy's cabin, Lecter's glass cell) do not share a distinct idea beyond that.",
+    "evidence_a": "The shadowy host in the dim cabin",
+    "evidence_b": "Hannibal Lecter in the glass-walled cell",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any horror pairing with a menacing, courteous captor would fit this line equally well.",
+    "spoiler": false
+  }
+}

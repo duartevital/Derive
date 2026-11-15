@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__to-the-lighthouse-1927",
+  "a": "moonlight-2016",
+  "b": "to-the-lighthouse-1927",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Moonlight cuts Chiron's life into three titled parts and skips the years between them. To the Lighthouse lets a decade pass in one short interlude. Change in each is left to be inferred.",
+    "evidence_a": "Moonlight's three titled sections with skipped time between them",
+    "evidence_b": "To the Lighthouse's short middle interlude covering ten years",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Three-part structures with time jumps are common, and the Lighthouse interlude is a deliberate hollow pause while Moonlight's gaps are simply cuts between life stages.",
+    "spoiler": false
+  }
+}

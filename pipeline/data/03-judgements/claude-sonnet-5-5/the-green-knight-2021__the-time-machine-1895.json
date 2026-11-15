@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__the-time-machine-1895",
+  "a": "the-green-knight-2021",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are generic ones, such as dread, melancholy and decay of human order, and they do not tie the Green Knight's honour bargain to the Time Machine's class-split future.",
+    "evidence_a": "The tree-like green figure and the decaying Round Table court",
+    "evidence_b": "The ruined monumental buildings of the year 802,701",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nature outlasting civilization is a loose echo that would fit many works about decline, so it fails the swap test.",
+    "spoiler": false
+  }
+}

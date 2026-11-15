@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__max-payne-2001",
+  "a": "final-fantasy-vi-1994",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both trace harm to an institution's experiments, but Final Fantasy VI is an ensemble epic about rebuilding hope while Max Payne is a lone man's hard-boiled revenge, so the overlap stays at plot-level subject matter.",
+    "evidence_a": "The empire's magic-draining experiments",
+    "evidence_b": "The Valkyr drug as a failed soldier-enhancement project",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Military or corporate experiments gone wrong are a common trope, and the two works treat grief, tone and structure in opposite ways.",
+    "spoiler": false
+  }
+}

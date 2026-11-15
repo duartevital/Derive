@@ -1,0 +1,25 @@
+{
+  "pair": "baldurs-gate-3-2023__half-life-2-2004",
+  "a": "baldurs-gate-3-2023",
+  "b": "half-life-2-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest link is a hero steered by a hidden patron, but in Baldur's Gate 3 that is a late reveal and the hero speaks and chooses, while Half-Life 2's silent Gordon is an instrument, so the shared idea is too thin.",
+    "evidence_a": "The false benevolent guide in the prism",
+    "evidence_b": "The G-Man who stasis-freezes the silent protagonist",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many games feature a mysterious patron manipulating the hero, and the two handle agency in opposite ways.",
+    "spoiler": false
+  }
+}

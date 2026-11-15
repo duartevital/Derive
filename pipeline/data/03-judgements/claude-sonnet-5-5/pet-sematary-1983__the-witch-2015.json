@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sematary-1983__the-witch-2015",
+  "a": "pet-sematary-1983",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a family undone by a dark bargain near a hostile wood, but the bargains and their causes differ (grief over a dead child versus escape from patriarchal piety), so the overlap is mostly shared folk-horror setup.",
+    "evidence_a": "The burial ground beyond the pet graveyard",
+    "evidence_b": "The dark forest edge and the book to sign",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any isolated-family horror with a malign wilderness fits this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

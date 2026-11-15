@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__system-shock-2-1999",
+  "a": "resident-evil-1996",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Can you trust whoever is helping you survive? Captain Wesker leads the squad into the mansion with a hidden agenda. The voice posing as a dead survivor guides the amnesiac soldier toward aims of its own.",
+    "evidence_a": "Captain Wesker, the mole leading the elite squad",
+    "evidence_b": "The voice posing as a dead survivor guiding the amnesiac soldier",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "A betrayal by a trusted ally is a common horror and thriller twist, and the two betrayals work differently, one from a teammate and one from a remote voice.",
+    "spoiler": true
+  }
+}

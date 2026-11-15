@@ -1,0 +1,25 @@
+{
+  "pair": "baldurs-gate-3-2023__red-dead-redemption-2-2018",
+  "a": "baldurs-gate-3-2023",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The best link is warm camp scenes with companions against looming doom, but many party-based games share it, and the tone, setting and structure otherwise differ.",
+    "evidence_a": "Campfire rest with companions",
+    "evidence_b": "Camp as makeshift home",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Camp-as-refuge is a common convention of companion-driven games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

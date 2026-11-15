@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__the-graduate-1967",
+  "a": "half-life-1998",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Half-Life's institutional cover-up and hostile research complex share nothing specific with The Graduate's aimless suburban drift, and the only overlap, an ambiguous ending, is too generic.",
+    "evidence_a": "Ambiguous offer from the suited man in a doorway",
+    "evidence_b": "Ending on the bus with joy fading to doubt",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Unresolved endings are common, and the two works differ in tone, theme and structure.",
+    "spoiler": false
+  }
+}

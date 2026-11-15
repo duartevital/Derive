@@ -1,0 +1,25 @@
+{
+  "pair": "oryx-and-crake-2003__what-remains-of-edith-finch-2017",
+  "a": "oryx-and-crake-2003",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Snowman's invented myths for the Crakers and Edith's journal for her unborn child both pass stories on, but the situations and stakes differ too much and the link is generic to survivor-narrator stories.",
+    "evidence_a": "Snowman inventing myths for the Crakers",
+    "evidence_b": "Edith's journal addressed to her unborn child",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Handing down stories is true of countless memory-driven narratives, and the two tones and purposes differ.",
+    "spoiler": false
+  }
+}

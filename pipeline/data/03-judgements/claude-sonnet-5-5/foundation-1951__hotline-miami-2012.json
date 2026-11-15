@@ -1,0 +1,25 @@
+{
+  "pair": "foundation-1951__hotline-miami-2012",
+  "a": "foundation-1951",
+  "b": "hotline-miami-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The recorded messages from Foundation's vault confirm leaders' own plans, while Hotline Miami's answering machine messages command a pawn, so the shared surface of unseen authors hides opposite ideas and moods.",
+    "evidence_a": "Vault of recorded messages from the dead founder",
+    "evidence_b": "Answering machine messages directing each massacre",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Hotline Miami's orders are late-revealed manipulation of an expendable operative, whereas Foundation's messages are reassurance, so the link is a superficial echo.",
+    "spoiler": false
+  }
+}

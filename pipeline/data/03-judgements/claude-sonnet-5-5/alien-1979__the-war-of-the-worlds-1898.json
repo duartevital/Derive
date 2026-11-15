@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-war-of-the-worlds-1898",
+  "a": "alien-1979",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is hostile alien life and an indifferent universe with hiding and helplessness, which is shared genre, while the cores differ: Alien is about corporate betrayal of workers, and The War of the Worlds is about colonial inversion.",
+    "evidence_a": "The xenomorph and the crew hunted in the ship's ducts",
+    "evidence_b": "The Martian tripods and the narrator hiding in ruins",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any invasion or alien-horror story would fit the same claim about indifferent hostile life and helpless humans.",
+    "spoiler": false
+  }
+}

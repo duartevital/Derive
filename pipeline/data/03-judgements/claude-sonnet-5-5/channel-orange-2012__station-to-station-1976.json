@@ -1,0 +1,25 @@
+{
+  "pair": "channel-orange-2012__station-to-station-1976",
+  "a": "channel-orange-2012",
+  "b": "station-to-station-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Love sung from numbness. Frank Ocean's narrator tells white lies to a beloved amid sunny Californian luxury. Bowie's hollow aristocrat, the Thin White Duke, performs romance and faith to test whether he can feel anything.",
+    "evidence_a": "Narrator's white lies to the beloved amid wealthy, numb Southern California",
+    "evidence_b": "The hollow aristocratic persona (Thin White Duke) singing romance and faith to test feeling",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The numbness is the persona's own deliberate pose in Station to Station but a symptom of social class in Channel Orange, and the sounds are opposite, warm and hazy against glacial.",
+    "spoiler": false
+  }
+}

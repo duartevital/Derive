@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1961__the-war-of-the-worlds-1898",
+  "a": "solaris-1961",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show humans humbled by alien minds, but Solaris' unreadable ocean that mirrors its observers is the opposite of the Martians' legible, hostile conquest, so the link stays at generic alien-contact humility.",
+    "evidence_a": "The black gelatinous ocean",
+    "evidence_b": "The striding tripod machines",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Shared cold dread and human decentering are common to most alien-contact fiction, and the two works treat the alien in opposite ways.",
+    "spoiler": false
+  }
+}

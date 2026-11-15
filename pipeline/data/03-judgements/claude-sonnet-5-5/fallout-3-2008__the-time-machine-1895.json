@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__the-time-machine-1895",
+  "a": "fallout-3-2008",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a far-future ruined landscape with decaying monuments and desolation, which is shared setting and genre, not a specific shared idea.",
+    "evidence_a": "Washington Monument on the horizon",
+    "evidence_b": "Derelict museum of green porcelain",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Ruined monuments and lonely desolation appear in almost any post-collapse or far-future story, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

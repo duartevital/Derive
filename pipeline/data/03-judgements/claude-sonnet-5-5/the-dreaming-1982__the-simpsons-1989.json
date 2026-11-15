@@ -1,0 +1,25 @@
+{
+  "pair": "the-dreaming-1982__the-simpsons-1989",
+  "a": "the-dreaming-1982",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both are dense, crowded and have little silence, but that is a loose texture match between a delirious, angry art-rock record and a sunny, affectionate cartoon sitcom, so it fails the swap test.",
+    "evidence_a": "Thick, polyrhythmic layering of looped voices",
+    "evidence_b": "Background gags and rapid-fire dialogue in Springfield",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Density and lack of silence describe countless works, and the moods (anger and unease versus warm irreverence) are opposite.",
+    "spoiler": false
+  }
+}

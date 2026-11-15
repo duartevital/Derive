@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__breaking-bad-2008",
+  "a": "anna-karenina-1878",
+  "b": "breaking-bad-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The closest link is a fated dread, but Anna's omen of the train worker and Breaking Bad's opening promise create inevitability in different ways, and the rest is a generic tragedy of ruin.",
+    "evidence_a": "The worker killed by a train as omen",
+    "evidence_b": "Walter's opening premise of a limited lifespan",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Foreboding and a doomed protagonist appear in many tragedies, and the omen and the promise work differently.",
+    "spoiler": false
+  }
+}

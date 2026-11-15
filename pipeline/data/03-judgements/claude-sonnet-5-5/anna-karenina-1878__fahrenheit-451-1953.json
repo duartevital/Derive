@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__fahrenheit-451-1953",
+  "a": "anna-karenina-1878",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Anna Karenina is a realist study of adultery and faith in 1870s Russia, and Fahrenheit 451 is a dystopian attack on a society that gave up reading, so they share only a loose sense of numbed, hollow lives.",
+    "evidence_a": "Levin's doubt resolved through a conversation with a peasant",
+    "evidence_b": "Montag's awakening through the teenager Clarisse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any two works about a person waking from complacency could be linked this way, and the two differ in method, scale and tone.",
+    "spoiler": false
+  }
+}

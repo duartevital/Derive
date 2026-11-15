@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-1999__the-war-of-the-worlds-1898",
+  "a": "silent-hill-1999",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.88,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both leave an ordinary, underpowered person helpless against an uncanny threat, but that holds for most horror, and the settings, themes and structures otherwise share nothing specific.",
+    "evidence_a": "The protagonist's labored breathing and shaky aim in the fog",
+    "evidence_b": "The narrator hiding in ruins from the tripod machines",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Helpless dread in the face of overwhelming force is generic to horror and would fit many other pairings equally well.",
+    "spoiler": false
+  }
+}

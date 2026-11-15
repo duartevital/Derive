@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__the-perks-of-being-a-wallflower-1999",
+  "a": "hotel-california-1976",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry creeping unease and elegiac loss, but one builds it from a glossy, lush surface about national myth and the other from a plain teenage diary voice, so the shared mood is too generic.",
+    "evidence_a": "The hotel you cannot leave",
+    "evidence_b": "Charlie's flat, confessional letters",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unease and nostalgia are common moods, and the sources of dread (social critique versus hidden trauma) are unrelated.",
+    "spoiler": false
+  }
+}

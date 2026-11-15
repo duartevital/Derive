@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__madame-bovary-1857",
+  "a": "anna-karenina-1878",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Anna leaves her marriage for Vronsky, and Emma Bovary moves from Rodolphe to Léon. In both, the escape goes stale and costs more each time, leaving the woman more cornered than the life she fled.",
+    "evidence_a": "Anna's escape with Vronsky decaying into boredom and suspicion",
+    "evidence_b": "Emma's two affairs and credit-funded shopping going stale",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is the standard adultery-novel arc and the pairing is the most obvious one in the canon, while Tolstoy's compassion and Flaubert's irony treat it very differently.",
+    "spoiler": false
+  }
+}

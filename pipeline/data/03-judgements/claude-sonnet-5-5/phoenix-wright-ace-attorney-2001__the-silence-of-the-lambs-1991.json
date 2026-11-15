@@ -1,0 +1,25 @@
+{
+  "pair": "phoenix-wright-ace-attorney-2001__the-silence-of-the-lambs-1991",
+  "a": "phoenix-wright-ace-attorney-2001",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both turn questioning into a high-stakes duel, but that is common to detective and courtroom stories, and the comic exuberance of one clashes with the claustrophobic dread of the other.",
+    "evidence_a": "Cross-examination with a dwindling life gauge",
+    "evidence_b": "Clarice's cell interviews with Hannibal Lecter",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Interrogation as a duel fits countless crime stories, and the tones of the two works are opposite.",
+    "spoiler": false
+  }
+}

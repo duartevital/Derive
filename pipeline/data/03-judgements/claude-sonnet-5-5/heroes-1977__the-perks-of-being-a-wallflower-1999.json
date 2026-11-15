@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__the-perks-of-being-a-wallflower-1999",
+  "a": "heroes-1977",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a qualified hopefulness after recovery, but that is a broad shared mood. Heroes is oblique and evasive while the letters confide everything plainly, so no specific shared idea holds.",
+    "evidence_a": "The kiss at the wall's foot, one-day heroism",
+    "evidence_b": "Charlie's letters about belonging that is already ending",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Weary optimism after hardship fits countless works, and the two handle expression in opposite ways.",
+    "spoiler": false
+  }
+}

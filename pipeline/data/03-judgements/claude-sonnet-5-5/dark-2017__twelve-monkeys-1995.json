@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__twelve-monkeys-1995",
+  "a": "dark-2017",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does trying to change the past mean anything if the attempt is already part of it? Jonas in Dark goes back to undo his losses. James Cole in 12 Monkeys is sent back to stop a plague.",
+    "evidence_a": "Jonas travelling back to undo loss in Winden",
+    "evidence_b": "James Cole sent back to prevent the plague",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Closed-loop fatalism is a stock time-travel idea, so this could describe many time-travel stories such as The Terminator.",
+    "spoiler": true
+  }
+}

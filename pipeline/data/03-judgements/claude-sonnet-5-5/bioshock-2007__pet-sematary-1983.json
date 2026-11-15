@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__pet-sematary-1983",
+  "a": "bioshock-2007",
+  "b": "pet-sematary-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a trusted guide who leads the protagonist wrong and a shared creeping dread, but Atlas steers by deliberate control while Jud passes on a warning out of kindness, so the link is loose and generic horror.",
+    "evidence_a": "Atlas, the friendly voice guiding the descent",
+    "evidence_b": "Jud, the neighbor who shows Louis the burial ground",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The guide parallel is superficial because one guide is a manipulator and the other is a well-meaning elder who warns against the act.",
+    "spoiler": false
+  }
+}

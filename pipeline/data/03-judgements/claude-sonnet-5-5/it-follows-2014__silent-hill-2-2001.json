@@ -1,0 +1,25 @@
+{
+  "pair": "it-follows-2014__silent-hill-2-2001",
+  "a": "it-follows-2014",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.873,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share slow dread and numb melancholy in an emptied town, but that is generic horror mood, and the sources differ: an external, transmissible curse versus a protagonist's repressed guilt.",
+    "evidence_a": "The slow walking figure that never runs",
+    "evidence_b": "Pyramid-helmeted executioner in the fog",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared dread and dreamlike emptiness would fit many horror works, so the line tells nothing specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__the-x-files-1993",
+  "a": "dead-space-2008",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you stay objective about a truth that could answer your private loss? Isaac Clarke searches the wrecked ship for his partner Nicole. Mulder chases proof about his abducted sister Samantha. Each wound drives the quest and clouds judgment.",
+    "evidence_a": "Isaac Clarke's search for his lost partner Nicole",
+    "evidence_b": "Mulder's quest rooted in his abducted sister",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Lost-loved-one motivation is a common trope, and Dead Space turns it into a lure for a trap while The X-Files treats it as a driver of faith, so the handling differs.",
+    "spoiler": false
+  }
+}

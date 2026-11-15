@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__moonlight-2016",
+  "a": "anna-karenina-1878",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a flawed, unjudged cast and a parent who fails a child, which fits many character dramas and gives no concrete shared structure, image or question.",
+    "evidence_a": "Anna's passion and the cost to her son",
+    "evidence_b": "Chiron's mother, lost to addiction",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both withhold judgment on flawed people, but that is a common trait of serious realist drama and not a specific shared idea.",
+    "spoiler": false
+  }
+}

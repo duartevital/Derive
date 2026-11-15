@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__the-elder-scrolls-v-skyrim-2011",
+  "a": "good-omens-1990",
+  "b": "the-elder-scrolls-v-skyrim-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a destiny still count if it arrives by mistake? Good Omens has a nun's baby mix-up send the Antichrist to a village family. Skyrim has a prisoner swept into an execution line by error, then recognised as prophesied.",
+    "evidence_a": "The fumbling nun's baby mix-up that misplaces the Antichrist",
+    "evidence_b": "The prisoner caught by mistake in the execution line, later called the prophesied dragon-soul bearer",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Good Omens plays the mix-up for farce and nurture versus nature, while Skyrim's mistaken arrest is just a game opening, so the shared question is thinner than it sounds.",
+    "spoiler": false
+  }
+}

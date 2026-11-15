@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__the-blueprint-2001",
+  "a": "flowers-for-algernon-1959",
+  "b": "the-blueprint-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.719,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Flowers for Algernon is a tragic fall of an engineered mind told in plain progress reports, while The Blueprint is a sample-based run of rap bravado, and no concrete shared idea survives the swap test.",
+    "evidence_a": "Charlie's misspelled progress reports",
+    "evidence_b": "chopped soul vocal loops",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as vulnerability inside a mask, is generic and the two works handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

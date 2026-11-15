@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__under-the-skin-2013",
+  "a": "blade-runner-1982",
+  "b": "under-the-skin-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is feeling for another what makes someone human? Blade Runner's empathy interview sorts people from replicants, yet the hunter lacks what the hunted show. Under the Skin's alien lures men while feeling nothing for them.",
+    "evidence_a": "The empathy interview that gauges humanity, with the hunter lacking empathy",
+    "evidence_b": "The alien predator who lures men without feeling anything for them",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Empathy as the mark of humanity is a common trope in stories about artificial or alien beings, and the two films treat it very differently, one as a test and one as a slow awakening.",
+    "spoiler": false
+  }
+}

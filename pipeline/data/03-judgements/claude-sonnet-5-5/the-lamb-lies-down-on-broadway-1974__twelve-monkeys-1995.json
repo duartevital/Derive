@@ -1,0 +1,25 @@
+{
+  "pair": "the-lamb-lies-down-on-broadway-1974__twelve-monkeys-1995",
+  "a": "the-lamb-lies-down-on-broadway-1974",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only real overlap is a late reveal that a haunting figure is the hero himself, which works differently in each and rests on twists, while the shared damp underground dread is mostly setting and genre.",
+    "evidence_a": "The brother with the stamped forehead, revealed as Rael's own face",
+    "evidence_b": "The recurring dream of a man shot in an airport terminal",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The self-reveal is a common twist device, and here it serves different purposes: an allegory of a split personality versus a closed time loop.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rez-2001__the-metamorphosis-1915",
+  "a": "rez-2001",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Rez is an abstract, euphoric rescue of a sleeping machine mind, while The Metamorphosis is a claustrophobic family tragedy, so only loose ideas like fragility or alienation overlap.",
+    "evidence_a": "The sleeping artificial intelligence",
+    "evidence_b": "Gregor's locked bedroom door",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link, such as a wordless unexplained setup or a shrinking self, is too generic and strained across such different works.",
+    "spoiler": false
+  }
+}

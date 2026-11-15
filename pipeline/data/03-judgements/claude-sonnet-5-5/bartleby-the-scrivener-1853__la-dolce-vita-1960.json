@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__la-dolce-vita-1960",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's flat refusal to act and Marcello's restless, indulgent drifting are opposite responses to modern emptiness, so the overlap stays at general alienation in a commercial city.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Marcello's nightly rounds in Rome",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any pair of works about alienation under capitalism would fit this link, and the two protagonists behave in opposite ways.",
+    "spoiler": false
+  }
+}

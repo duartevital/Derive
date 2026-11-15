@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__the-wonderful-wizard-of-oz-1900",
+  "a": "doctor-who-1963",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.731,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is survivable, gentle menace for young audiences, which is true of most family adventure and does not need these two specific works.",
+    "evidence_a": "Hiding behind the sofa, cosy menace",
+    "evidence_b": "Wolves, crows and bees threatening repairable companions",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any children's adventure with episodic perils and a quirky companion group would match this equally well.",
+    "spoiler": false
+  }
+}

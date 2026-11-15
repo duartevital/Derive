@@ -1,0 +1,25 @@
+{
+  "pair": "stardew-valley-2016__the-sims-2000",
+  "a": "stardew-valley-2016",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a life of repeated daily tasks add up to something? Stardew Valley's farmer fills bundles to rebuild the community hall. The Sims' households run on draining need meters and bills, with no goal set.",
+    "evidence_a": "The farmer's community hall bundles",
+    "evidence_b": "Need meters and the daily agenda queue",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Any life simulation, such as Animal Crossing, would fit this same pairing, and Stardew answers the question warmly while The Sims leaves it open.",
+    "spoiler": false
+  }
+}

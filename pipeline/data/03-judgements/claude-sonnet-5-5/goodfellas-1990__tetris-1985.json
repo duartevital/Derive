@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__tetris-1985",
+  "a": "goodfellas-1990",
+  "b": "tetris-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build mounting tension, but that is generic escalation, and the mob's paranoia has nothing specific in common with a falling-block stack or its licensing comedy.",
+    "evidence_a": "Henry's drug-fuelled paranoia in the later stretches",
+    "evidence_b": "The stack creeping toward the top",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Rising tension and an unavoidable collapse describe countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

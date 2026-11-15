@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__lawrence-of-arabia-1962",
+  "a": "fallout-new-vegas-2010",
+  "b": "lawrence-of-arabia-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The link rests on desert setting and rival powers contesting a region, which is category, while the works diverge on identity and disillusionment versus player-driven faction choice.",
+    "evidence_a": "The courier choosing among four factions over the dam",
+    "evidence_b": "Lawrence in borrowed robes among the tribes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both show an outsider drawn into a desert power struggle, but that is setting and premise, not a shared idea handled in a comparable way.",
+    "spoiler": false
+  }
+}

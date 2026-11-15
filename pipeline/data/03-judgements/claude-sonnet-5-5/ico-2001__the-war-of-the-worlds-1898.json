@@ -1,0 +1,25 @@
+{
+  "pair": "ico-2001__the-war-of-the-worlds-1898",
+  "a": "ico-2001",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a hushed, lonely mood and a vast empty setting, which fits many works, and the themes and plots diverge (tender protection versus cold invasion).",
+    "evidence_a": "Ico's empty castle halls and sparse sound",
+    "evidence_b": "Hiding in ruins in The War of the Worlds",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared quiet and emptiness is generic and the emotional cores are opposite.",
+    "spoiler": false
+  }
+}

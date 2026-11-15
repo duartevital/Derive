@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-silence-of-the-lambs-1991",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.872,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic, but Shinji's dread comes from being trapped in a machine and family while Clarice's comes from glass-walled interrogations, so the shared label is generic and the sources differ.",
+    "evidence_a": "Shinji trapped inside the Eva",
+    "evidence_b": "Clarice's interviews through Lecter's glass-walled cell",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread is true of many thrillers and horror works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

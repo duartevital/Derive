@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__in-utero-1993",
+  "a": "hotel-california-1976",
+  "b": "in-utero-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both voice weary disgust at fame and commerce, but that is common to many rock albums, and the polished hotel-as-trap story and the raw bodily parasite imagery share no specific structure or texture.",
+    "evidence_a": "the luxurious hotel you cannot leave",
+    "evidence_b": "the umbilical noose and parasite imagery",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fame-weariness after huge success describes countless rock albums, so the link fails the swap test, and the sound and imagery are opposites.",
+    "spoiler": false
+  }
+}

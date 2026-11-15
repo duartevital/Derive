@@ -1,0 +1,25 @@
+{
+  "pair": "the-great-gatsby-1925__wish-you-were-here-1975",
+  "a": "the-great-gatsby-1925",
+  "b": "wish-you-were-here-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Gatsby throws lavish parties he never joins, packed with guests who never know him. Wish You Were Here sets its party with no real contact beside a friend addressed but absent. Glamour surrounds a missing centre.",
+    "evidence_a": "Gatsby's lavish parties hosted by someone who doesn't join in",
+    "evidence_b": "the party with no real contact and the absent friend addressed directly",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The album's absent friend is a lost bandmate, while Gatsby is present but aloof, so the missing centre is a loose parallel.",
+    "spoiler": false
+  }
+}

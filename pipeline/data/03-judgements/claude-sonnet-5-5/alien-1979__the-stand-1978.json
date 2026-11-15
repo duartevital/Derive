@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-stand-1978",
+  "a": "alien-1979",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Institutional failure appears in both, but Alien's is a deliberate corporate betrayal of its crew and The Stand's is an accidental lab leak, so the shared idea is only generic dread and distrust of institutions.",
+    "evidence_a": "The company directive and the android Ash",
+    "evidence_b": "The weaponized flu escaping the military lab",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two works treat institutions differently, since one is calculated betrayal and the other is bureaucratic accident, and creeping dread is a shared genre trait.",
+    "spoiler": false
+  }
+}

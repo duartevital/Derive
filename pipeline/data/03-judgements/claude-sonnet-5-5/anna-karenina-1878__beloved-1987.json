@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__beloved-1987",
+  "a": "anna-karenina-1878",
+  "b": "beloved-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who has the right to judge a woman who breaks the rules for love? Anna is snubbed by Petersburg society while Vronsky moves freely. Sethe's house is shunned by neighbors who never faced her choice.",
+    "evidence_a": "Anna snubbed and barred by society while Vronsky moves freely",
+    "evidence_b": "Sethe's shunned house at the edge of the community",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two women's transgressions differ so much in kind and scale that the shared judging question is a loose frame, and many novels about shunned women would fit.",
+    "spoiler": false
+  }
+}

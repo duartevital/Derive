@@ -1,0 +1,25 @@
+{
+  "pair": "super-metroid-1994__the-disintegration-loops-2002",
+  "a": "super-metroid-1994",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Solitude and dim desolation appear in both, but Super Metroid builds toward competence and cathartic release while the Loops only erode, so no specific shared idea holds.",
+    "evidence_a": "Samus alone in the ruined caverns of Zebes",
+    "evidence_b": "Tape loops fraying into gaps and noise",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only overlap is a generic atmosphere of desolation, and the arcs of growth versus decay point in opposite directions.",
+    "spoiler": false
+  }
+}

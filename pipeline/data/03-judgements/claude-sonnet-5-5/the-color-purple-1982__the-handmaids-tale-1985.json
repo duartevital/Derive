@@ -1,0 +1,25 @@
+{
+  "pair": "the-color-purple-1982__the-handmaids-tale-1985",
+  "a": "the-color-purple-1982",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Celie writes letters to God while the men around her hold all power. Offred keeps a private, unconvinced prayer under a regime that quotes scripture. For each, God is the one listener a silenced woman can still address.",
+    "evidence_a": "Celie's letters addressed to God",
+    "evidence_b": "Offred's private, unconvinced prayer",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two uses of God differ sharply, since Celie's letters build a self while Offred's prayer is a minor, doubtful habit, so the link may be thinner than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2-2018__seven-samurai-1954",
+  "a": "red-dead-redemption-2-2018",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a band of fighters with an old code in a changing age, but that is shared genre and setting, and the profiles handle it differently (Dutch's decaying leadership versus the samurai's debt to the farmers).",
+    "evidence_a": "Dutch's gang squeezed by railroads and detectives",
+    "evidence_b": "Matchlock firearms killing the best swordsman",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The pairing is the obvious Western-and-samurai parallel, and it rests on genre rather than on a shared specific idea.",
+    "spoiler": false
+  }
+}

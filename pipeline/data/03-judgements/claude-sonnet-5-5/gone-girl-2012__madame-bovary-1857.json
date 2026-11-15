@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__madame-bovary-1857",
+  "a": "gone-girl-2012",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Emma Bovary measures her husband against romances absorbed at convent school. Amy Dunne courts Nick as the effortless \"cool girl\" men supposedly want. In each, a marriage fails against a borrowed script of the ideal woman.",
+    "evidence_a": "Amy Dunne's \"cool girl\" performance for Nick",
+    "evidence_b": "Emma Bovary's convent-school sentimental novels",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Emma is a dupe of her illusions while Amy cynically weaponizes her script, so the two handle the idea very differently.",
+    "spoiler": false
+  }
+}

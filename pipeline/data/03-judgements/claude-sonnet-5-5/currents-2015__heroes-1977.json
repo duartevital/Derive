@@ -1,0 +1,25 @@
+{
+  "pair": "currents-2015__heroes-1977",
+  "a": "currents-2015",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are synth-based albums by artists reinventing themselves with oblique lyrics, but the sound, mood and subject differ and the overlap is general rather than a specific shared idea.",
+    "evidence_a": "Currents' self talking to an older self",
+    "evidence_b": "Heroes' improvised, evasive lyrics beside the wall",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Artistic reinvention with indirect autobiography fits many albums, and the glossy warmth of Currents contrasts with the steel-grey coldness of Heroes.",
+    "spoiler": false
+  }
+}

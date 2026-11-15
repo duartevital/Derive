@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__raging-bull-1980",
+  "a": "grand-theft-auto-v-2013",
+  "b": "raging-bull-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature violent men whose rage wrecks their comfortable lives, but the tone, structure and handling differ, and the link is little more than a shared crime-world setting.",
+    "evidence_a": "Michael's mansion damaged in rage",
+    "evidence_b": "Jake LaMotta's jealous outbursts",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared violence and mob setting is generic crime-story territory, and one is a farcical open-world romp while the other is a bleak biography.",
+    "spoiler": false
+  }
+}

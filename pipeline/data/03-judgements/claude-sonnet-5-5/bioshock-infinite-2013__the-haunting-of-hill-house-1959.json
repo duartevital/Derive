@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__the-haunting-of-hill-house-1959",
+  "a": "bioshock-infinite-2013",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end in a protagonist's death with a feeling of inevitability, but the moods differ (sunlit bright dread against hushed creeping dread), and the shared ending link would rely on spoilers.",
+    "evidence_a": "Columbia's sunlit fairground turning violent",
+    "evidence_b": "Hill House's shadowed corridors and unseen hand",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Tragic resignation ending in self-chosen death is shared, but it is generic to tragedy and spoils both endings.",
+    "spoiler": false
+  }
+}

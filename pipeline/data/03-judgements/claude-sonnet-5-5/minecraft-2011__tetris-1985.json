@@ -1,0 +1,25 @@
+{
+  "pair": "minecraft-2011__tetris-1985",
+  "a": "minecraft-2011",
+  "b": "tetris-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both offer repetitive, trance-like absorption and blocky shapes, but that fits many games, and their structures oppose each other: Minecraft has no fixed goal or loss, while Tetris is built on certain defeat.",
+    "evidence_a": "Calm, repetitive absorption of digging and placing cubes",
+    "evidence_b": "Trance-like absorption of stacking falling tetrominoes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Repetitive absorption and block-based geometry are shared by countless puzzle and sandbox games, so the link passes no swap test.",
+    "spoiler": false
+  }
+}

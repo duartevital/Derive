@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__ulysses-1922",
+  "a": "slaughterhouse-five-1969",
+  "b": "ulysses-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Billy Pilgrim, a dull suburban optometrist, lives through a firebombed city. Leopold Bloom, an ad canvasser, wanders Dublin on a day mapped onto the Odyssey. Small men under vast frames deflate the grand story.",
+    "evidence_a": "Billy Pilgrim, the optometrist who survives the slaughterhouse shelter",
+    "evidence_b": "Leopold Bloom, the canvasser on a day mapped onto the Odyssey",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deflating heroism through an everyman is a common modernist move, and the two books use it for very different ends, one for war trauma and the other for celebrating ordinary life.",
+    "spoiler": false
+  }
+}

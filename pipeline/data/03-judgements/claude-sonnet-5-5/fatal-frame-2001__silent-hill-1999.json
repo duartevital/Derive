@@ -1,0 +1,25 @@
+{
+  "pair": "fatal-frame-2001__silent-hill-1999",
+  "a": "fatal-frame-2001",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mio searches the Himuro mansion for her missing brother Mayu. Harry searches Silent Hill for his missing daughter Cheryl. Both hunts uncover a ritual built on a girl's suffering, and the person they love is tied to it.",
+    "evidence_a": "Mio hunting her brother through the mansion, with rope burns marking her as cursed",
+    "evidence_b": "Harry, an untrained father searching for his missing adopted child",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Missing-relative searches and cult rituals are common in survival horror, and the strongest overlap with the split soul depends on a late reveal in Silent Hill.",
+    "spoiler": true
+  }
+}

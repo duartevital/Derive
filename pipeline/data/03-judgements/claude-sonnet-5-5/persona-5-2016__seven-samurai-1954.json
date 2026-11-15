@@ -1,0 +1,25 @@
+{
+  "pair": "persona-5-2016__seven-samurai-1954",
+  "a": "persona-5-2016",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.726,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both build a team one member at a time and run toward a calendar deadline, but that is a common heist or ensemble structure and the tone, themes and aesthetics diverge.",
+    "evidence_a": "Calendar deadlines and self-contained heists",
+    "evidence_b": "Ripening barley and recruiting the seven",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any team-assembly story with a ticking clock fits this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

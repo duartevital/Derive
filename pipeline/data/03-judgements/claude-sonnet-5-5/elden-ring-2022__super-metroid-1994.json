@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__super-metroid-1994",
+  "a": "elden-ring-2022",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Lonely traversal of a vast ruined world with nonlinear exploration is shared by many open-structure games, and the specific themes, endings and tone differ.",
+    "evidence_a": "The Lands Between crossed alone on horseback",
+    "evidence_b": "Lone armored figure on a ruined alien planet",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Solitude and nonlinear exploration are genre staples, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

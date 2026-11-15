@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__master-of-puppets-1986",
+  "a": "gone-girl-2012",
+  "b": "master-of-puppets-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The puppet motif matches on the surface, but Gone Girl's manipulator is one named spouse staging a story, while the album's controllers are vague institutions acting on people who never notice.",
+    "evidence_a": "Punch and Judy puppets, forged diary",
+    "evidence_b": "white crosses on strings, title piece on addiction",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Control and manipulation as a theme is generic, and the two works handle it in opposite ways, personal and calculated versus impersonal and institutional.",
+    "spoiler": false
+  }
+}

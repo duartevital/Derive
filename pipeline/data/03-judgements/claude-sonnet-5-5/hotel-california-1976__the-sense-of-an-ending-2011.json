@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__the-sense-of-an-ending-2011",
+  "a": "hotel-california-1976",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only a loose mood of regret and a sense of things lost, and they differ in subject, scale and form, so no specific shared idea survives the swap test.",
+    "evidence_a": "The hotel you cannot leave",
+    "evidence_b": "Tony's withheld diary and bitter letter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegiac regret and a calm surface that turns uneasy are common to many works, so the pairing rests on generic mood.",
+    "spoiler": false
+  }
+}

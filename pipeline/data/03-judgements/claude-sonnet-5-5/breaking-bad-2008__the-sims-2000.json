@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-sims-2000",
+  "a": "breaking-bad-2008",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Breaking Bad's slow moral descent of Walter White shares no specific idea with The Sims' open-ended household management, beyond loose talk of consequences and domestic life.",
+    "evidence_a": "Walter White's family-justified descent",
+    "evidence_b": "Need meters and household management",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve consequences for domestic neglect, but this is generic and the tone, structure and agency are opposite.",
+    "spoiler": false
+  }
+}

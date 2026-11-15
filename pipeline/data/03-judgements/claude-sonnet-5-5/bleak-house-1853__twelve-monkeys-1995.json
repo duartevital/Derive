@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__twelve-monkeys-1995",
+  "a": "bleak-house-1853",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.742,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are damp, cluttered and oppressive with dark comedy, but that is a general look and mood, and their structures and central ideas (a lawsuit that consumes its heirs versus a closed time loop) do not meet.",
+    "evidence_a": "Fog over London and the endless Chancery suit",
+    "evidence_b": "Damp underground corridors and the time-loop detective plot",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared cold, damp and cluttered atmosphere is common to many bleak works and does not tell a newcomer anything specific.",
+    "spoiler": false
+  }
+}

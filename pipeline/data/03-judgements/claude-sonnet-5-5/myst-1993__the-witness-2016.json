@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__the-witness-2016",
+  "a": "myst-1993",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Myst leaves its unnamed stranger on a deserted island with no goal. The Witness frees its nameless figure from the bunker onto an empty island with no instruction. Each makes the place the only teacher, so every solution feels self-earned.",
+    "evidence_a": "Myst's unnamed stranger dropped on the island with no stated goal",
+    "evidence_b": "The Witness's nameless figure leaving the bunker with no instruction",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is an obvious pairing, and other wordless exploration puzzle games on empty worlds would fit the same description.",
+    "spoiler": false
+  }
+}

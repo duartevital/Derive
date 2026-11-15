@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sounds-1966__revolver-1966",
+  "a": "pet-sounds-1966",
+  "b": "revolver-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The recording studio is the real instrument. Pet Sounds swaps the band for hired players, a bicycle horn and cans. Revolver builds tape loops and reversed sound for songs never meant to be played live.",
+    "evidence_a": "Hired orchestral players, bicycle horn and cans replacing the band",
+    "evidence_b": "Tape loops and reversed sound on songs not planned for live performance",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is the most obvious pairing of two famous 1966 albums, and many studio-era albums share the same studio-as-instrument idea.",
+    "spoiler": false
+  }
+}

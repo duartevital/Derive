@@ -1,0 +1,25 @@
+{
+  "pair": "the-bloody-chamber-1979__the-handmaiden-2016",
+  "a": "the-bloody-chamber-1979",
+  "b": "the-handmaiden-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A wealthy older collector of erotic art, the Marquis in the title story, makes a young woman his muse and prey. Kouzuki's hoard of obscene books and torture basement do the same to Lady Hideko.",
+    "evidence_a": "The Marquis's gallery of erotic art and murdered wives",
+    "evidence_b": "Kouzuki's library of obscene books and basement torture room",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The link rests on a familiar gothic Bluebeard type, so it may be genre resemblance more than a shared idea, and it omits the reclaiming of the erotic framework that is the deeper tie.",
+    "spoiler": false
+  }
+}

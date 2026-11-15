@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__thief-the-dark-project-1998",
+  "a": "blackstar-2016",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dark and noir-tinged, but Blackstar's staged death and withheld confession have no counterpart in Thief's heists and faction balance, so the overlap is only a shared nocturnal mood.",
+    "evidence_a": "The large black star and the nocturnal, cryptic noir mood",
+    "evidence_b": "Garrett's shadowed City and held-breath suspense",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are dark, noir-flavoured and withhold meaning, but that is generic atmosphere that many works share.",
+    "spoiler": false
+  }
+}

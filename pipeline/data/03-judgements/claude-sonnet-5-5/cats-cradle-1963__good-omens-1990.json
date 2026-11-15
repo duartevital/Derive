@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__good-omens-1990",
+  "a": "cats-cradle-1963",
+  "b": "good-omens-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat the apocalypse as comedy driven by petty mishaps, but this is a shared satirical genre, and the moods diverge (bitter resignation versus cozy defiance).",
+    "evidence_a": "Ice-nine and the chain of petty accidents",
+    "evidence_b": "The hospital baby mix-up that derails the Apocalypse",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Apocalypse-by-accident satire is common, and the two books handle it in opposite spirits, with one ending in doom and the other in affection.",
+    "spoiler": false
+  }
+}

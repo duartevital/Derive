@@ -1,0 +1,25 @@
+{
+  "pair": "the-hound-of-the-baskervilles-1902__under-the-skin-2013",
+  "a": "the-hound-of-the-baskervilles-1902",
+  "b": "under-the-skin-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use fog and cold dread, and both involve bait, but the Hound's rational detective plot and Under the Skin's alien outsider learning empathy share no specific idea beyond a damp, gloomy atmosphere.",
+    "evidence_a": "Fog on the moor, Holmes using Sir Henry as bait",
+    "evidence_b": "Fog and snow, the seductive lure into the black void",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fog, dread and bait are generic and the two works handle them in opposite ways, one resolving rationally and the other leaving everything unexplained.",
+    "spoiler": false
+  }
+}

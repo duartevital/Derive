@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__final-fantasy-vii-1997",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "final-fantasy-vii-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a mid-story false-memory twist, a lost gentle figure, and a ruined setting, but they are handled differently and none gives a specific shared idea beyond genre and year.",
+    "evidence_a": "Dawn, the sister who was always remembered but never existed",
+    "evidence_b": "Cloud's false persona built from borrowed memories",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Implanted memory in one work is a plot device and in the other an identity crisis, so the link is superficial and spoiler-dependent.",
+    "spoiler": false
+  }
+}

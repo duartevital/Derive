@@ -1,0 +1,25 @@
+{
+  "pair": "suspiria-1977__the-lighthouse-2019",
+  "a": "suspiria-1977",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are claustrophobic, feverish horror, but that is genre-level, and the looks differ sharply (saturated colour against stark monochrome) and the dread has different sources (a coven's institution against two men's psyches).",
+    "evidence_a": "Suspiria's dance academy with its hidden passages",
+    "evidence_b": "The Lighthouse's storm-bound rock outpost",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared feverish unreality and isolation fit many surreal horror films, so the line would tell a reader nothing specific.",
+    "spoiler": false
+  }
+}

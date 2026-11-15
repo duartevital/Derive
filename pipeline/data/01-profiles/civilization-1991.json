@@ -1,0 +1,80 @@
+{
+  "id": "civilization-1991",
+  "qid": "Q368286",
+  "title": "Civilization",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Civilization_(video_game)",
+    "revision_id": 1384319079
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Progress as a research ladder",
+        "note": "History is modelled as a branching tree of discoveries, from pottery and the wheel to fission and spaceflight, where the order you choose expresses a style of rule."
+      },
+      {
+        "label": "Civilization as cumulative accretion",
+        "note": "One society is followed across six thousand years, from a lone founding unit to a spacefaring power, so every era's decisions stack on the last."
+      },
+      {
+        "label": "Expansion versus conquest as paths",
+        "note": "Victory can come from exterminating every rival or from being first to reach another star, setting domination and achievement as parallel endings."
+      },
+      {
+        "label": "Monuments as concentrated ambition",
+        "note": "Each great achievement, from ancient pyramids to modern atomic projects, can exist only once in the world and costs far more than ordinary buildings, so one society claims it at every rival's expense."
+      },
+      {
+        "label": "Historical figures as personality types",
+        "note": "Rival nations are led by famous historical rulers and display fixed national temperaments, such as expansionist wealth or peaceful restraint, turning history into caricature."
+      },
+      {
+        "label": "Anachronism and absurd outcomes",
+        "note": "Veteran ancient units can survive into the modern era and defeat far more advanced weapons, exposing how abstract rules diverge from historical logic."
+      }
+    ],
+    "questions": [
+      "Is the history of a people best told as a steady climb in knowledge, or does that model hide what it leaves out?",
+      "Does a ruler who commands an entire people for millennia build something lasting, or only an empire at others' expense?",
+      "Should the goal of a civilization be to outlast and destroy its rivals, or to leave the planet first?"
+    ],
+    "mood": [
+      {
+        "label": "Compulsive one-more-turn pull",
+        "note": "Constant new discoveries, lands and enemies keep the next step always just out of reach, so long sessions slide into the early morning."
+      },
+      {
+        "label": "Godlike detachment",
+        "note": "The ruler surveys millennia from above, moving small units and tax rates while whole eras pass in moments."
+      },
+      {
+        "label": "Slow-building mastery",
+        "note": "Early tentative founding gives way to dense planning, with growing confidence as systems interlock."
+      },
+      {
+        "label": "Wary rivalry",
+        "note": "Computer-led opponents who ally or turn to war keep a steady background tension throughout."
+      }
+    ],
+    "aesthetic": "Top-down tiled map in flat, bright blocks of colour, with each civilization identified by a single hue, starting black and unexplored and gradually revealed. Small iconic units and city symbols sit against terrain squares, and the interface is built from menus and numeric tables rather than ornament. Musical heralds and titles change with the chosen nation, and the overall texture is dry, diagrammatic and schematic.",
+    "narrative": "There is no scripted plot: the work unfolds as a sequence of turns, beginning with one or two settlers in an empty world and widening to a map of cities, roads, railroads and armies. Barbarian threats fade as land is claimed, while new technologies mark epochs and rivals shift between alliance and war. It ends either when one power conquers the rest or when a spacecraft reaches another star system, and the outcome differs each time.",
+    "world": "A randomly generated or Earth-shaped map that begins in 4000 BC with no cities anywhere and can run to AD 2100 and the space age. It is populated by a few competing historical nations, such as Aztecs, Romans and Zulus, plus nationless barbarians who emerge from huts and unclaimed land.",
+    "symbols": [
+      "lone settler founding a city",
+      "technology tree",
+      "Wonders built only once",
+      "unexplored black map",
+      "veteran phalanx against battleship",
+      "spacecraft bound for Alpha Centauri"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Aesthetic details (flat bright tiled top-down map, black unexplored areas, menu/table interface, schematic texture) come from general knowledge of the work's look, not the text beyond color and music heralds.",
+      "The wary rivalry and godlike detachment moods are inferred rather than stated."
+    ]
+  }
+}

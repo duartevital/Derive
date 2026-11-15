@@ -1,0 +1,25 @@
+{
+  "pair": "carrie-1974__the-left-hand-of-darkness-1969",
+  "a": "carrie-1974",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is interleaving invented documents with narration, a common device that serves opposite purposes here (dread of a known catastrophe versus a narrator's chosen, reflective report), so no specific shared idea holds.",
+    "evidence_a": "Carrie's fabricated reports and memoirs",
+    "evidence_b": "Genly Ai's report with Estraven's diary entries",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared use of embedded documents is a general epistolary technique and the works differ in theme, mood and purpose.",
+    "spoiler": false
+  }
+}

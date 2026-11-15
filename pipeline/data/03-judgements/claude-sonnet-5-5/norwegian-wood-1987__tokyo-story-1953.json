@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__tokyo-story-1953",
+  "a": "norwegian-wood-1987",
+  "b": "tokyo-story-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared quiet, unraised grief and muted pace fit many restrained Japanese dramas, and the subjects differ (a young friend's suicide versus aging parents drifting from their children).",
+    "evidence_a": "Quiet, aching melancholy of the narrator's recollection",
+    "evidence_b": "Quiet, accumulating sorrow of the parents' visit",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Letters in one work and off-screen events in the other are different devices, so the link rests on a shared national and tonal category.",
+    "spoiler": false
+  }
+}

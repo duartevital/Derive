@@ -1,0 +1,25 @@
+{
+  "pair": "psychonauts-2005__your-name-2016",
+  "a": "psychonauts-2005",
+  "b": "your-name-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Entering minds to heal them and swapping bodies to live another's life both involve seeing from inside another person, but the purpose, tone and handling differ too much for a specific shared idea.",
+    "evidence_a": "Raz entering other people's minds",
+    "evidence_b": "Mitsuha and Taki swapping bodies",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Mind-entering and body-swapping share only a loose premise category, and one is about therapy while the other is about romance across time.",
+    "spoiler": false
+  }
+}

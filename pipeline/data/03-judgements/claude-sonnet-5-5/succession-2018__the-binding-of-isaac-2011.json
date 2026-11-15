@@ -1,0 +1,25 @@
+{
+  "pair": "succession-2018__the-binding-of-isaac-2011",
+  "a": "succession-2018",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a parent putting a higher allegiance (the company, a divine voice) above the child, but that is a broad parent-damage theme, and the tone, structure and handling differ too much to make a specific line.",
+    "evidence_a": "Logan Roy, who prizes the company over his children",
+    "evidence_b": "Isaac's mother obeying the voice from above",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any story of a neglectful or zealous parent would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

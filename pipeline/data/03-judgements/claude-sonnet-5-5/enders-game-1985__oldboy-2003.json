@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__oldboy-2003",
+  "a": "enders-game-1985",
+  "b": "oldboy-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Ender at Battle School is isolated while every reprieve is engineered to wear him down. Dae-su, released from his sealed room, follows clues that someone else designed. Each builds dread from a hidden hand.",
+    "evidence_a": "Ender isolated at Battle School, with every reprieve engineered to wear him down",
+    "evidence_b": "Dae-su following a trail of clues after release from the sealed room, every step designed by another",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Manipulated-protagonist dread is common in thrillers, and Ender's pressure is institutional and tactical while Oldboy's is a personal revenge puzzle.",
+    "spoiler": false
+  }
+}

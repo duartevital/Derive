@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__la-dolce-vita-1960",
+  "a": "fahrenheit-451-1953",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Montag's city turns book burnings and a manhunt into a public show. Marcello's Rome sends the press swarming to a child's death. In both, the crowd treats catastrophe as entertainment that keeps everyone numb.",
+    "evidence_a": "Montag's world where book burning and the televised helicopter chase become spectacle, with wall screens numbing Mildred",
+    "evidence_b": "Marcello among the press crowds swarming a trampled child's death and a widow",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Fahrenheit 451 is a dystopian critique of censorship, while La Dolce Vita is a character drift story, so the shared media-spectacle angle is only one strand of each.",
+    "spoiler": false
+  }
+}

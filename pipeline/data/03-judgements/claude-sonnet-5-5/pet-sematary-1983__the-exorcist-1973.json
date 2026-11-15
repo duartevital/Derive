@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sematary-1983__the-exorcist-1973",
+  "a": "pet-sematary-1983",
+  "b": "the-exorcist-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A medical rationalist meeting the uncanny and a slow domestic dread are staples of supernatural horror, and the two handle it differently, with Louis driven by grief to repeat a known mistake and Karras driven by failed tests toward belief.",
+    "evidence_a": "Louis Creed, the physician who buries bodies at night",
+    "evidence_b": "Father Karras, the psychiatrist-priest whose tests fail",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Swap in Poltergeist or The Amityville Horror and the claim about a clinical mind undone by the supernatural still holds.",
+    "spoiler": false
+  }
+}

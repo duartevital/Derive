@@ -1,0 +1,25 @@
+{
+  "pair": "everybodys-gone-to-the-rapture-2015__what-remains-of-edith-finch-2017",
+  "a": "everybodys-gone-to-the-rapture-2015",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared intimate trespass through empty homes and fragmentary private stories is a walking-simulator trait that Gone Home or similar games would satisfy equally.",
+    "evidence_a": "Replayed phone calls and light-figure re-enactments in the emptied village",
+    "evidence_b": "Sealed memorial bedrooms of the Finch house",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are first-person walking games about eavesdropping on the absent, so the link is genre, not a distinctive shared idea.",
+    "spoiler": false
+  }
+}

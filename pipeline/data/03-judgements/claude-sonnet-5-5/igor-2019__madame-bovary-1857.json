@@ -1,0 +1,25 @@
+{
+  "pair": "igor-2019__madame-bovary-1857",
+  "a": "igor-2019",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Igor's obsessive love for an unavailable man and Emma Bovary's boredom-driven affairs both involve doomed desire, but the handling differs completely and the link is only the broad category of unfulfilled longing.",
+    "evidence_a": "The servile henchman persona",
+    "evidence_b": "Emma's fantasies from sentimental novels",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared doomed longing is generic and fits countless romance-driven works, and the moods (hazy vs. ironic and airless) are opposed.",
+    "spoiler": false
+  }
+}

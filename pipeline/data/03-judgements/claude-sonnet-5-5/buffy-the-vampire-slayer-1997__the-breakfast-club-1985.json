@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__the-breakfast-club-1985",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.73,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are about teenage pain in a high school, but that is shared setting and subject matter, and Buffy's chosen-one burden and monsters have no real counterpart in the detention-room study of labels.",
+    "evidence_a": "Buffy, a reluctant Slayer at a school over a hellmouth",
+    "evidence_b": "The detention essay on who you think you are",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any teen drama pairs this way, so the link is only high-school genre overlap.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-bends-1995__the-joshua-tree-1987",
+  "a": "the-bends-1995",
+  "b": "the-joshua-tree-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair soaring, anthemic guitar with bleak subjects, but that is a broad stadium-rock trait, and the tones differ: The Bends is jittery, wounded and ironic, while The Joshua Tree is solemn, earnest and political.",
+    "evidence_a": "Pitch-shifted guitar squeal and falsetto in \"uplifting despair\"",
+    "evidence_b": "Chiming, echo-laden guitar and the desert imagery",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Grand guitar rock that lifts despair is shared by many albums of the era, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

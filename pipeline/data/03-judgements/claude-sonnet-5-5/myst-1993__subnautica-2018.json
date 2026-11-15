@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__subnautica-2018",
+  "a": "myst-1993",
+  "b": "subnautica-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve captives and a lone explorer piecing together a vanished past from remains, but that is a common setup, and Subnautica's captive creature only emerges late, so the link is thin and spoiler-prone.",
+    "evidence_a": "Myst's two imprisoned brothers in the red and blue books",
+    "evidence_b": "Subnautica's wrecks and ancient facilities",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Solitary exploration of ruins with recovered backstory fits many games, and the captive parallel is superficial since Myst asks whom to trust while Subnautica centers survival.",
+    "spoiler": false
+  }
+}

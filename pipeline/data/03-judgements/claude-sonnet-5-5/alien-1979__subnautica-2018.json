@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__subnautica-2018",
+  "a": "alien-1979",
+  "b": "subnautica-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Shared elements like eggs, quarantine, ancient ruins and dread are subject matter, and the handling differs: Alien's misread warning beacon is about a corporate betrayal, while Subnautica's containment system is about inherited guilt and solitude.",
+    "evidence_a": "The warning beacon misread as a distress call",
+    "evidence_b": "The quarantine system that shoots down rescuers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A signal that warns outsiders away but draws them in anyway links both setups, but the ideas are too different to carry one true line.",
+    "spoiler": false
+  }
+}

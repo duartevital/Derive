@@ -1,0 +1,25 @@
+{
+  "pair": "atliens-1996__whats-going-on-1971",
+  "a": "atliens-1996",
+  "b": "whats-going-on-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "OutKast's title casts two Atlanta natives as aliens after a national crowd booed their South. Marvin Gaye's returning soldier meets the same estrangement, finding hatred and disconnect in the country he fought for.",
+    "evidence_a": "The title \"ATLiens\" and the booing at the awards ceremony",
+    "evidence_b": "The returning soldier who finds hatred at home",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The estrangement differs in kind, regional snubbing in one and war's aftermath and social neglect in the other, so the match is loose.",
+    "spoiler": false
+  }
+}

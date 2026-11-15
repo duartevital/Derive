@@ -1,0 +1,25 @@
+{
+  "pair": "hellblade-senuas-sacrifice-2017__heroes-1977",
+  "a": "hellblade-senuas-sacrifice-2017",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Hard-won, fragile positivity after darkness appears in both, but it is a broad emotional category and the concrete elements (Senua's voices and underworld trial, the Berlin wall and instrumental half) share no specific idea.",
+    "evidence_a": "Senua's hard-won acceptance rather than triumph",
+    "evidence_b": "Heroes' weary optimism beside the wall",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any recovery story and any bleak-but-hopeful record would fit this same description.",
+    "spoiler": false
+  }
+}

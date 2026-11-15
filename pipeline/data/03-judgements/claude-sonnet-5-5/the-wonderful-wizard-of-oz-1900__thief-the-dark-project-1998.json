@@ -1,0 +1,25 @@
+{
+  "pair": "the-wonderful-wizard-of-oz-1900__thief-the-dark-project-1998",
+  "a": "the-wonderful-wizard-of-oz-1900",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The cheerful, colour-coded quest of Oz and the shadowy, cynical heists of Thief share only a reveal about a hidden patron or ruler, and the ideas, moods and looks differ too much for a specific link.",
+    "evidence_a": "The screen hiding the ruler of the Emerald City",
+    "evidence_b": "The patron who hides what he wants through several jobs",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A hidden figure behind an authority is a common trope, and in Thief the reveal is a villain's plan, while in Oz it is a harmless humbug.",
+    "spoiler": false
+  }
+}

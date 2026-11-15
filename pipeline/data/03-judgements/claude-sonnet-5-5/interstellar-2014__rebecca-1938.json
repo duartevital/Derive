@@ -1,0 +1,25 @@
+{
+  "pair": "interstellar-2014__rebecca-1938",
+  "a": "interstellar-2014",
+  "b": "rebecca-1938",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Interstellar is about a father's bond crossing time and space, while Rebecca is about a dead wife dominating a house, so any overlap (absence shaping the living, a looping frame) is generic and not a shared specific idea.",
+    "evidence_a": "Cooper's delayed messages from his aging daughter",
+    "evidence_b": "Rebecca's preserved bedroom shrine at Manderley",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Absent figures who govern the living and a return to the opening image are common devices, and the two works treat them to opposite ends.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "story-of-your-life-1998__the-witness-2016",
+  "a": "story-of-your-life-1998",
+  "b": "the-witness-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can learning a system of marks change what you see? Louise pairs objects with the heptapods' circular script until her perception shifts. On the island, grid panels teach their rules until trees and cables start to read as puzzles.",
+    "evidence_a": "Louise decoding the heptapods' circular written language",
+    "evidence_b": "The island's grid panels and trees that mimic puzzle diagrams",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link is loose, since the book is about language reshaping time while the game is about puzzle literacy, and many learning-focused works could fit.",
+    "spoiler": false
+  }
+}

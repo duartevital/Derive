@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__majoras-mask-2000",
+  "a": "anna-karenina-1878",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread, but Anna Karenina's omen of the railway worker is a quiet symbolic echo, while Majora's Mask has a literal countdown moon, so the shared idea is only generic doom.",
+    "evidence_a": "The railway worker killed by a train as omen",
+    "evidence_b": "The grimacing moon and clock countdown",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Dread and sympathy for minor lives are common to many works, and the two handle doom in unrelated ways.",
+    "spoiler": false
+  }
+}

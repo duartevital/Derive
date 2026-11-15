@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__master-of-puppets-1986",
+  "a": "batman-arkham-asylum-2009",
+  "b": "master-of-puppets-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is the asylum setting and claustrophobic dread, but Batman is a willing intruder fighting back while the album's caged patient is a helpless victim of unseen control.",
+    "evidence_a": "Arkham Asylum island",
+    "evidence_b": "the caged patient in an asylum",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Sharing an asylum and a dread mood is shared setting and category, not a shared idea handled in a comparable way.",
+    "spoiler": false
+  }
+}

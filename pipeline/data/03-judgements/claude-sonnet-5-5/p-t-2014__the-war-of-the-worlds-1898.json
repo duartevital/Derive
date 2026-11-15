@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__the-war-of-the-worlds-1898",
+  "a": "p-t-2014",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is generic dread and helplessness before an unexplained threat, which fits many horror and invasion works, while P.T.'s looping hallway and family murder have no counterpart in Wells's invasion.",
+    "evidence_a": "The looping L-shaped corridor",
+    "evidence_b": "The narrator hiding in ruins from the tripod machines",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and a withheld explanation are the baseline of horror and would link almost any pair of such works.",
+    "spoiler": false
+  }
+}

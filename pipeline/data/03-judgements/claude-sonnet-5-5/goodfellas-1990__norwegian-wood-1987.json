@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__norwegian-wood-1987",
+  "a": "goodfellas-1990",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are first-person retrospectives ending in a flat, unresolved note, but Goodfellas is a brisk, darkly comic crime rise and fall while Norwegian Wood is a quiet grief story, so the link is only a common narrative frame.",
+    "evidence_a": "Henry's retrospective narration across 25 years",
+    "evidence_b": "The older narrator's recollection of his student years",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Retrospective first-person narration is too common a device to justify a line, and the moods and themes are opposed.",
+    "spoiler": false
+  }
+}

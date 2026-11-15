@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__the-stand-1978",
+  "a": "blue-velvet-1986",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread is the only overlap, and it arises differently (hidden suburban rot versus mass contagion), so the link is generic and fails the swap test.",
+    "evidence_a": "Insects beneath the lawn",
+    "evidence_b": "The dark man in worn cowboy boots",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nothing concrete connects a voyeuristic small-town noir to a sprawling apocalyptic epic beyond generic dread and a good-versus-evil frame.",
+    "spoiler": false
+  }
+}

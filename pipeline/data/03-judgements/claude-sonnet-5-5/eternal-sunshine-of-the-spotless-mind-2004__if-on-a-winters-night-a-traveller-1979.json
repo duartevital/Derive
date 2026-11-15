@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__if-on-a-winters-night-a-traveller-1979",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "if-on-a-winters-night-a-traveller-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both fragment their telling and end with wistful uncertainty, but one is a collapsing-memory romance and the other a playful meta-quest about reading, so the link stays at the level of general fragmentation.",
+    "evidence_a": "Joel's memories collapsing as they are erased",
+    "evidence_b": "Ten interrupted book openings in the second-person frame",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fragmented structure and wistful tone are shared by many postmodern works, and the two fragmentations serve unrelated purposes.",
+    "spoiler": false
+  }
+}

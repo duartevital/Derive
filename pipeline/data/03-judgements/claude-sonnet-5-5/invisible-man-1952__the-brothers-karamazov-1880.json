@@ -1,0 +1,25 @@
+{
+  "pair": "invisible-man-1952__the-brothers-karamazov-1880",
+  "a": "invisible-man-1952",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (feverish intensity, long speeches, suspicion of ideologies) are broad. Ellison's institutions that use the narrator and Dostoevsky's ideas carried out by Smerdyakov are different concerns, so the link fails the swap test.",
+    "evidence_a": "The narrator's betrayals by the college, the paint factory and the political movement",
+    "evidence_b": "Ivan's idea carried out by Smerdyakov",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any dense, speech-heavy novel of ideas has this same fever and suspicion of systems, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

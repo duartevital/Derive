@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__the-time-machine-1895",
+  "a": "silent-hill-2-2001",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and loss, but Silent Hill 2's projected guilt and the Time Machine's class allegory and deep time share no specific idea beyond a generic dark atmosphere.",
+    "evidence_a": "Fog and static in Silent Hill",
+    "evidence_b": "Empty wells leading down to machinery",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and a collapsing first theory are common to many horror and science fiction works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

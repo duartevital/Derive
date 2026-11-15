@@ -1,0 +1,25 @@
+{
+  "pair": "highway-61-revisited-1965__the-black-parade-2006",
+  "a": "highway-61-revisited-1965",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a refusal of audience expectations and a procession image, but one album breaks its sound while the other stages a death story, so the shared idea stays loose.",
+    "evidence_a": "Electric band replacing acoustic folk, closing street procession",
+    "evidence_b": "Marching band as the form death takes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Defying expectations and a parade of figures are common to many ambitious rock albums, and the two parades mean entirely different things.",
+    "spoiler": false
+  }
+}

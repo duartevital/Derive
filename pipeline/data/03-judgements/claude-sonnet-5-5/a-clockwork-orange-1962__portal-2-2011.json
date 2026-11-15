@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__portal-2-2011",
+  "a": "a-clockwork-orange-1962",
+  "b": "portal-2-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair dark humour with danger, but the narrator's seductive complicity in Alex's cruelty and GLaDOS-style deadpan peril are different effects, and no shared concrete idea survives the swap test.",
+    "evidence_a": "Alex's charming direct-address narration",
+    "evidence_b": "Wheatley's chatty, deadpan menace",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Black comedy around violence is shared by countless works, so the line says nothing specific.",
+    "spoiler": false
+  }
+}

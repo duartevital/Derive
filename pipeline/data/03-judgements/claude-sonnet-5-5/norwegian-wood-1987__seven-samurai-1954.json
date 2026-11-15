@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__seven-samurai-1954",
+  "a": "norwegian-wood-1987",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end in loss and ambivalence, but a quiet private grief in one narrator's memory and a communal siege epic with a bittersweet close share only a general melancholy.",
+    "evidence_a": "The narrator's retrospective grief after the suicide",
+    "evidence_b": "The survivors by the burial mounds",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy and a hollow ending are too generic to link a intimate memoir novel and a war epic.",
+    "spoiler": false
+  }
+}

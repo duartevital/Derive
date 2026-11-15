@@ -1,0 +1,25 @@
+{
+  "pair": "paprika-2006__twelve-monkeys-1995",
+  "a": "paprika-2006",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Konakawa's recurring nightmare in Paprika and Cole's recurring airport shooting dream in 12 Monkeys each hide a personal memory. Neither man can place the dream, and the story turns on decoding it.",
+    "evidence_a": "Detective Konakawa's recurring nightmare",
+    "evidence_b": "Cole's recurring dream of the airport terminal shooting",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Recurring dreams that hide memories are a common device, and the two films differ sharply in look and tone.",
+    "spoiler": true
+  }
+}

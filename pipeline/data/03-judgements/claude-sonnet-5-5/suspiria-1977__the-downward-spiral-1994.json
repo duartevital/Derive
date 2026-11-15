@@ -1,0 +1,25 @@
+{
+  "pair": "suspiria-1977__the-downward-spiral-1994",
+  "a": "suspiria-1977",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dread-heavy and abrasive, but Suspiria's outward conspiracy of a coven at the academy and The Downward Spiral's closed solipsistic mind differ in cause and structure, so the overlap stays at general dark intensity.",
+    "evidence_a": "Goblin-style pounding score over the Tanz academy",
+    "evidence_b": "whisper-to-scream voice and industrial roar",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and loud, dominating sound describe many horror films and industrial records, so the link would fit many other pairs.",
+    "spoiler": false
+  }
+}

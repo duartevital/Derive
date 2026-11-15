@@ -1,0 +1,25 @@
+{
+  "pair": "apocalypse-now-1979__kindred-1979",
+  "a": "apocalypse-now-1979",
+  "b": "kindred-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end in numbed, uncathartic aftermath with a first-person voice, but Apocalypse Now renders violence as operatic spectacle while Kindred strips it of spectacle, so the shared feeling is generic and the approaches are opposed.",
+    "evidence_a": "Willard's weary voice-over after the river journey",
+    "evidence_b": "Dana's plain reportorial first-person voice",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Complicity and mirroring a tormentor are different ideas here, since Dana's bond with Rufus is forced by survival while Willard's doubling is a psychological descent.",
+    "spoiler": false
+  }
+}

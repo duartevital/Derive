@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-of-us-2013__the-last-of-us-part-ii-2020",
+  "a": "the-last-of-us-2013",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.877,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas, the cost of violence and the choice to save one girl over a cure, exist because the second work continues the first, so the link is the documented sequel relationship.",
+    "evidence_a": "Joel's choice to save Ellie at the cost of a cure",
+    "evidence_b": "Ellie's revenge hunt through Seattle",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "A sequel that reframes the first work's violence as complicity is a real idea, but it is the continuation itself and not a separate shared idea.",
+    "spoiler": false
+  }
+}

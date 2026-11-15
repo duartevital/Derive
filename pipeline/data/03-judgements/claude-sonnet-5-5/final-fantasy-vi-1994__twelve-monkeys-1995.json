@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__twelve-monkeys-1995",
+  "a": "final-fantasy-vi-1994",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix catastrophe with dark comedy and a ruined world, but that is broad shared tone, and their structures and central questions (rebuilding hope versus fixed fate) point in opposite directions.",
+    "evidence_a": "Clown-faced tyrant beside grand catastrophe",
+    "evidence_b": "Erratic raving and misfiring machinery in a post-plague world",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grim humor beside apocalypse is common to many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

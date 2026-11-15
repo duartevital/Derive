@@ -1,0 +1,25 @@
+{
+  "pair": "crouching-tiger-hidden-dragon-2000__harry-potter-and-the-philosophers-stone-1997",
+  "a": "crouching-tiger-hidden-dragon-2000",
+  "b": "harry-potter-and-the-philosophers-stone-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hidden identities and misleading appearances appear in both, but this is common to many mystery and adventure stories, and the tones, stakes and structures differ.",
+    "evidence_a": "Jen, the noblewoman who is secretly a master fighter",
+    "evidence_b": "Quirrell's turban hiding a second face",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Concealed selves and hidden talent are a generic trope, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

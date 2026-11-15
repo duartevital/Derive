@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__the-godfather-1972",
+  "a": "goodfellas-1990",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Conditional loyalty and violence inside a New York mob family is shared genre and subject, and any other mob story would fit, while the tones differ: Goodfellas is a giddy party and The Godfather is hushed ritual tragedy.",
+    "evidence_a": "Henry's crew where bonds can be cancelled by murder",
+    "evidence_b": "The Corleone family's favors and loyalty code",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is the most obvious pairing in the mob genre, and the shared ideas are category-level, not particular to these two.",
+    "spoiler": false
+  }
+}

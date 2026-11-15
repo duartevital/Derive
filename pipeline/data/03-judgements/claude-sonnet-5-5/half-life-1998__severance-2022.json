@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__severance-2022",
+  "a": "half-life-1998",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a sterile institutional complex with fluorescent corridors and hidden powers, which is shared setting and genre, and the closest question link (a coerced choice) only appears in Half-Life's ending.",
+    "evidence_a": "Black Mesa's fluorescent-lit corridors",
+    "evidence_b": "Lumon's sterile corridors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Half-Life's institution tries to kill its staff while Lumon's confines and divides them, so the two corporate-menace stories differ in what they actually do.",
+    "spoiler": false
+  }
+}

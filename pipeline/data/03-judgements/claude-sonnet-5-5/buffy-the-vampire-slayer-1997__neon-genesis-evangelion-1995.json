@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__neon-genesis-evangelion-1995",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both put a reluctant teenager in a monster-fighting role and tie it to inner pain, but that is a broad genre pattern, and the tones and motives differ (Buffy's quippy defiance versus Shinji's need for his father's approval).",
+    "evidence_a": "Buffy, the reluctant chosen Slayer",
+    "evidence_b": "Shinji, the teenage pilot summoned by his father",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many teen-hero stories pair monster fighting with adolescent turmoil, so the link would fit far more works than these two.",
+    "spoiler": false
+  }
+}

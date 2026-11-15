@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "portal-2-2011",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared deadpan humour over lethal catastrophe is a common trait of comic science fiction, and the test-subject overlap relies on the mice reveal, so no specific idea survives the swap test.",
+    "evidence_a": "Cheerful menace of the facility and its potato-powered overlord",
+    "evidence_b": "Cheerful nihilism around Earth's demolition and Marvin the depressed robot",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any dry comic science fiction pairs this way, so the line tells a reader nothing they could not guess from the genre.",
+    "spoiler": false
+  }
+}

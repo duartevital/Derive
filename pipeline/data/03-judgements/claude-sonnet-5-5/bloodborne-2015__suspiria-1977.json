@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__suspiria-1977",
+  "a": "bloodborne-2015",
+  "b": "suspiria-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Can a place that promises care be what consumes you? Bloodborne's Healing Church offers blood ministration that cures the sick and breeds beasts. Suspiria's dance academy trains its young women while feeding on them.",
+    "evidence_a": "The Healing Church's blood ministration in Yharnam",
+    "evidence_b": "The dance academy that sacrifices its students to a coven",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many gothic horror works pair a nurturing institution with a hidden predator, and the two differ greatly in tone and look.",
+    "spoiler": false
+  }
+}

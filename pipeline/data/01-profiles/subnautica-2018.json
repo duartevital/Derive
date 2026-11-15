@@ -1,0 +1,82 @@
+{
+  "id": "subnautica-2018",
+  "qid": "Q21039915",
+  "title": "Subnautica",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Subnautica",
+    "revision_id": 1385730878
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Quarantine as inherited cruelty",
+        "note": "A sealed-off planet's ancient containment system shoots down the would-be rescuers, so the protagonist's isolation is the lasting result of a long-dead civilization's panicked mistake."
+      },
+      {
+        "label": "Cure born of a catastrophe",
+        "note": "The disease that threatens the protagonist was released by an attempt to extract a cure from a captive animal, and it is ended by freeing that animal's young instead of exploiting them."
+      },
+      {
+        "label": "Exploitation versus release of captives",
+        "note": "The earlier civilization's desperation led it to take eggs and force hatchings, while the protagonist trades freedom for the enzyme recipe."
+      },
+      {
+        "label": "Solitude among ruins",
+        "note": "The protagonist wakes as the only survivor and pieces together the history of two earlier failures (an older crash and the ancient facilities) by exploring their remains."
+      },
+      {
+        "label": "Dependence on a hostile environment",
+        "note": "Survival means harvesting, crafting and building from the same ocean that threatens to drown, crush or eat the protagonist, with depth setting the limits of how far one can go."
+      },
+      {
+        "label": "Consciousness outlasting the body",
+        "note": "The remaining members of the old civilization upload themselves into data hubs, while the last of an ancient species dies at peace and compares itself to the protagonist."
+      }
+    ],
+    "questions": [
+      "Who is responsible for a disaster when it was caused by desperation to save one's own people?",
+      "Is a quarantine that traps the innocent justified by the harm it prevents?",
+      "Can a life be saved without taking something from another creature, or must freedom be given in exchange?"
+    ],
+    "mood": [
+      {
+        "label": "Dread of depth",
+        "note": "Open water that darkens and deepens makes every descent feel like a bet against limited air and unseen predators."
+      },
+      {
+        "label": "Lonely curiosity",
+        "note": "The silence of being the only survivor is pushed back by the pull of each new wreck, cave and facility."
+      },
+      {
+        "label": "Mounting urgency",
+        "note": "Depleting oxygen, hunger and thirst keep a steady pressure on every trip away from safety."
+      },
+      {
+        "label": "Quiet resolution",
+        "note": "The ending trades threat for a gentle, telepathic farewell and a clean departure."
+      }
+    ],
+    "aesthetic": "By day the water is bright and saturated with coral and kelp colour, and it shifts to near-black as the day-and-night cycle and the depth reduce visibility. Sound is muffled and spacious, with deep creature calls and alarms breaking the silence. Ancient alien architecture and rusting wreckage give the cold, vast space a sense of scale.",
+    "narrative": "The protagonist is dropped into an open, freely explorable setting with clear survival goals and no fixed route. The backstory is withheld and recovered gradually through wrecks, records and ancient facilities, and it reveals that the cause of the isolation was an old mistake. It builds toward a telepathic encounter with a dying captive creature, which cures the infection, and then ends with the protagonist building a rocket and leaving.",
+    "world": "A remote ocean planet that is almost entirely water, with only two small islands, an eclipse that happens often, and sea life ranging from harmless to huge. Beneath the surface lie the wrecks of crashed ships and the abandoned facilities of a vanished civilization.",
+    "symbols": [
+      "Crashed ship wreckage",
+      "Descending depth and dwindling oxygen",
+      "Eggs and captive young",
+      "Infection by a bacterium",
+      "Telepathic voice of an ancient creature",
+      "Escape rocket"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Colour palette, bright coral and kelp, and dark depths are inferred from general knowledge of the setting.",
+      "Muffled sound, creature calls and alarms come from general knowledge, not the text.",
+      "The presence of coral and kelp is general knowledge.",
+      "Rusting wreckage and the vast scale of the alien architecture go beyond the supplied text."
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "aja-1977__the-last-guardian-2016",
+  "a": "aja-1977",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.739,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Aja's glossy, ironic, clinical polish and The Last Guardian's patient, exposed tenderness share only a loose wistfulness, which fits many unrelated works.",
+    "evidence_a": "Aja's wistful, polished sound",
+    "evidence_b": "The boy and the creature Trico",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only overlap is generic melancholy, and the two works differ in distance, texture and structure.",
+    "spoiler": false
+  }
+}

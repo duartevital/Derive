@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__the-hound-of-the-baskervilles-1902",
+  "a": "annihilation-2014",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread in a damp, remote landscape is shared, but it is common to many gothic and weird tales, and the works resolve opposite ways: one explains everything, the other explains nothing.",
+    "evidence_a": "The zone's marsh and lighthouse with unexplained moaning",
+    "evidence_b": "The Grimpen mire and the baying hound on the moor",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared dread and fog-bound wilderness describe any atmospheric horror or gothic work, and the two stories treat the unexplained in opposite ways.",
+    "spoiler": false
+  }
+}

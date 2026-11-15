@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__half-life-2-2004",
+  "a": "civilization-1991",
+  "b": "half-life-2-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Civilization is a godlike, scriptless sandbox of cumulative expansion, while Half-Life 2 is a scripted, grounded journey of a voiceless man under occupation, so no specific shared idea holds beyond both being games with rival powers.",
+    "evidence_a": "Technology tree and lone settler founding a city",
+    "evidence_b": "Occupied city under the tower",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve conquest and rival empires, but that is only shared subject matter.",
+    "spoiler": false
+  }
+}

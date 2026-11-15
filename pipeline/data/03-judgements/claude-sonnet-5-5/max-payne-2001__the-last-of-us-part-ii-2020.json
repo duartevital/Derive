@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__the-last-of-us-part-ii-2020",
+  "a": "max-payne-2001",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared question of whether vengeance restores anything fits most revenge stories, and the two handle it differently: Max Payne makes killing exhilarating spectacle while The Last of Us Part II makes it uncomfortable complicity.",
+    "evidence_a": "Max Payne's hunt for his family's killers",
+    "evidence_b": "Ellie's hunt for the killer of Joel",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any revenge story, such as Red Dead Redemption or Kill Bill, would satisfy the same line about vengeance restoring nothing.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "animal-crossing-new-horizons-2020__the-simpsons-1989",
+  "a": "animal-crossing-new-horizons-2020",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both share bright saturated colours and a never-ending, non-progressing cycle, but these are generic traits and the tones differ (gentle escapism versus irreverent satire), so no specific shared idea holds.",
+    "evidence_a": "Bright, soft, saturated island palette",
+    "evidence_b": "Yellow-skinned family in Springfield",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Open-ended repetition and saturated cartoon colour are shared by many cartoons and life-sims, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

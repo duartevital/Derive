@@ -1,0 +1,25 @@
+{
+  "pair": "the-sims-2000__the-third-man-1949",
+  "a": "the-sims-2000",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The Sims is a gentle, goalless domestic sandbox and The Third Man is a cynical postwar thriller, so the only overlap is a jaunty light sound against darker events, which is too thin to carry a line.",
+    "evidence_a": "Nonsense-language chatter and jazz piano",
+    "evidence_b": "The plucked zither theme",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cheerful music over grim events is common, and The Sims' tone is affectionate comedy, not dread.",
+    "spoiler": false
+  }
+}

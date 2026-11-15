@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__the-haunting-of-hill-house-1959",
+  "a": "anne-of-green-gables-1908",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Anne, the orphan who arrives at Green Gables by mistake, hungers for a first real home. Eleanor, freed from nursing her mother, grows attached to Hill House. The same longing meets a kind house and a hostile one.",
+    "evidence_a": "Anne at Green Gables, the house with gables as her first real home",
+    "evidence_b": "Eleanor, freed from caring for her mother, drawn to Hill House",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Lonely outsiders finding a home is a common trope, and the two works treat it in opposite tones, so the link rests on a contrast more than a shared handling.",
+    "spoiler": false
+  }
+}
