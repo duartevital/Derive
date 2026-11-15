@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__the-picture-of-dorian-gray-1890",
+  "a": "max-payne-2001",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Max Payne's vengeance against a corporate conspiracy and Dorian Gray's sin displaced onto a portrait share only a general moral-cost theme, with no specific common idea.",
+    "evidence_a": "Max's vengeance hunt widening to a pharmaceutical firm",
+    "evidence_b": "Dorian's ageing portrait in the locked room",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both have a protagonist damaged by violence and a hidden moral cost, but this is generic and the handling differs completely.",
+    "spoiler": false
+  }
+}

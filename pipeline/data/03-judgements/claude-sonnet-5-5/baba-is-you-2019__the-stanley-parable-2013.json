@@ -1,0 +1,25 @@
+{
+  "pair": "baba-is-you-2019__the-stanley-parable-2013",
+  "a": "baba-is-you-2019",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn their own game structure into material, but Baba Is You is about rewritable rules while The Stanley Parable is about scripted choice, so the shared idea stays at the level of metagame cleverness.",
+    "evidence_a": "Word tiles forming sentences",
+    "evidence_b": "The narrator's voice and the reset to the beginning",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many self-aware indie games break their own frame, and the two handle rules and choice in opposite ways.",
+    "spoiler": false
+  }
+}

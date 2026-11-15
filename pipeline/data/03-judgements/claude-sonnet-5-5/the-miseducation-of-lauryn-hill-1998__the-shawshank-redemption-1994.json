@@ -1,0 +1,25 @@
+{
+  "pair": "the-miseducation-of-lauryn-hill-1998__the-shawshank-redemption-1994",
+  "a": "the-miseducation-of-lauryn-hill-1998",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is hard-won hope and resisting an institution, but that is generic, and the schoolroom of Lauryn Hill's truant student and the prison of Shawshank work in unrelated ways.",
+    "evidence_a": "The classroom roll call with an absent student",
+    "evidence_b": "Andy's rock hammer and the tunnel behind the posters",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Hope earned through hardship and defiance of an institution fits countless works, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__the-sopranos-1999",
+  "a": "fleabag-2016",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does talking to a confidant change anyone? Fleabag's asides to her unseen confidant let her steer her own story. Tony Soprano's sessions with Dr. Melfi give him words for his panic but leave him the same man.",
+    "evidence_a": "Fleabag's direct asides to the unseen confidant",
+    "evidence_b": "Tony Soprano's sessions with Dr. Melfi",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Fleabag's asides are a stylistic device aimed at the audience, not therapy, and the second series arguably does let confession change her, so the parallel is loose.",
+    "spoiler": false
+  }
+}

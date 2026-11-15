@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__what-remains-of-edith-finch-2017",
+  "a": "final-fantasy-x-2001",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is mourning a matter of holding on or letting go? Yuna must dance the dead onward or they turn monstrous. The Finch family keeps its dead in sealed bedroom shrines that trap the living.",
+    "evidence_a": "Yuna's sending dance for the unsent dead",
+    "evidence_b": "The sealed memorial bedrooms of the Finch house",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two answer the question in opposite ways and one is literal fantasy, so the link rests on a loose parallel between ritual release and preserved shrines.",
+    "spoiler": false
+  }
+}

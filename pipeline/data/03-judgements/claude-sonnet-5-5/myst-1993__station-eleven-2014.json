@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__station-eleven-2014",
+  "a": "myst-1993",
+  "b": "station-eleven-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both leave traces of a vanished past in objects, but that is common to many abandoned-world stories, and Myst's captive-trust dilemma has no counterpart in Station Eleven.",
+    "evidence_a": "Torn journal pages in the island library",
+    "evidence_b": "The museum of obsolete phones and laptops",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Recovering history from relics is generic to abandoned-world fiction, and the two works use it for different purposes.",
+    "spoiler": false
+  }
+}

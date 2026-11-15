@@ -1,0 +1,25 @@
+{
+  "pair": "the-count-of-monte-cristo-1844__the-matrix-1999",
+  "a": "the-count-of-monte-cristo-1844",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared arc of a man pulled from his old life, taught by a mentor and reborn as a new self is a generic hero's journey, and the revenge engineering and simulated reality do not meet on any specific idea.",
+    "evidence_a": "Edmond's confinement with his mentor and escape",
+    "evidence_b": "Neo's training under Morpheus and awakening",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Mentor-led transformation and a remade identity fit countless stories, so the link would pass the swap test for any chosen-one or revenge tale.",
+    "spoiler": false
+  }
+}

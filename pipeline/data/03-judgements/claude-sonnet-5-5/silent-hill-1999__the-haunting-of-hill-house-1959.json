@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-1999__the-haunting-of-hill-house-1959",
+  "a": "silent-hill-1999",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.886,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A haunted place mirroring one person's inner life is common to the genre, and Silent Hill settles it with a late reveal while Hill House keeps it deliberately ambiguous.",
+    "evidence_a": "The fog-bound town that shifts into a rusted nightmare realm",
+    "evidence_b": "Hill House and Eleanor's possible unconscious telekinetic power",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many haunted-place stories link the setting to a troubled mind, and the shared idea here depends on Silent Hill's late reveal.",
+    "spoiler": false
+  }
+}

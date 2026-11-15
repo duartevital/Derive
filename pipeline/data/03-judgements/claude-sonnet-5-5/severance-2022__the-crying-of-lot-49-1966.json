@@ -1,0 +1,25 @@
+{
+  "pair": "severance-2022__the-crying-of-lot-49-1966",
+  "a": "severance-2022",
+  "b": "the-crying-of-lot-49-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comic absurdity with dread around an opaque system, but that is a broad genre trait, and Severance rations answers while Oedipa's quest withholds them, so no specific shared idea holds.",
+    "evidence_a": "Severance's meaningless data-sorting work",
+    "evidence_b": "Oedipa's muted post horn clues",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any paranoid, bureaucratic satire would fit this line equally well.",
+    "spoiler": false
+  }
+}

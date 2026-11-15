@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__spec-ops-the-line-2012",
+  "a": "fahrenheit-451-1953",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow an agent of destruction who slides into complicity, but Montag's numbed society and Walker's self-serving distortion of guilt are different ideas, so the overlap stays generic.",
+    "evidence_a": "Montag, the fireman burning books",
+    "evidence_b": "Walker pushing past the order to withdraw",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The televised chase and the player-implicating combat both treat violence as spectacle, but the profiles do not show the same question being kept open in each.",
+    "spoiler": false
+  }
+}

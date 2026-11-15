@@ -1,0 +1,25 @@
+{
+  "pair": "perfect-blue-1997__the-haunting-of-hill-house-1959",
+  "a": "perfect-blue-1997",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both unsettle a lone woman's perception, but Perfect Blue is about a manufactured public image and fan ownership while Hill House is about belonging and a group expelling her, so the overlap is generic psychological unreliability.",
+    "evidence_a": "Mima's double in an idol costume",
+    "evidence_b": "Eleanor, the only one who sees most events",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any psychological thriller or ghost story with a fragile protagonist would fit this same description.",
+    "spoiler": false
+  }
+}

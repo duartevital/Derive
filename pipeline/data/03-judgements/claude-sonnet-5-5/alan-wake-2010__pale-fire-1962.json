@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__pale-fire-1962",
+  "a": "alan-wake-2010",
+  "b": "pale-fire-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Alan Wake's pages he cannot remember writing make prophecy a literal threat, while Pale Fire's Kinbote hijacks a poem to tell his own story, so the shared writing and authorship surface hides different ideas about control and identity.",
+    "evidence_a": "Alan Wake's manuscript pages that predict and cause events",
+    "evidence_b": "Kinbote's commentary on the poem",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any story about a writer whose text escapes his control would fit, and the profiles show different questions: responsibility for consequences versus who the narrator really is.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "station-eleven-2014__the-left-hand-of-darkness-1969",
+  "a": "station-eleven-2014",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have restrained grief and cold, quiet settings, but that is a general register and the concrete elements (a Shakespeare troupe after a plague, an envoy on an ice planet) share no specific idea.",
+    "evidence_a": "Travelling Symphony's caravan on the snowy road",
+    "evidence_b": "Genly Ai's trek across the ice sheet",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Restrained grief and wintry settings are common to many literary science fiction novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

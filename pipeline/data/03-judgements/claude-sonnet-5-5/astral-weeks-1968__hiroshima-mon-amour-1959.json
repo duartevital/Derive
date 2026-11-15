@@ -1,0 +1,25 @@
+{
+  "pair": "astral-weeks-1968__hiroshima-mon-amour-1959",
+  "a": "astral-weeks-1968",
+  "b": "hiroshima-mon-amour-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Astral Weeks repeats phrases about its barely remembered Belfast street until they become incantation. Hiroshima mon amour loops the man's refrain that she has seen nothing over unmatched images. Repetition becomes a trance where memory stays out of reach.",
+    "evidence_a": "Repeated incantatory phrases about the Belfast childhood street",
+    "evidence_b": "The man's refrain \"you saw nothing\" over documentary-like images",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Incantatory repetition and elusive memory are common devices, and the two works use them for different ends, one mystical and one political.",
+    "spoiler": false
+  }
+}

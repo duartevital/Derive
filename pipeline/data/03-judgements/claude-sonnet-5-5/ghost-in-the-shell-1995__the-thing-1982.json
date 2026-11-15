@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__the-thing-1982",
+  "a": "ghost-in-the-shell-1995",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you be a copy and not know it? Motoko cannot prove her mind is not manufactured. The imitations among the Antarctic crew may not know they are imitations, so neither can anyone trust what feels like a self.",
+    "evidence_a": "Motoko, who cannot tell whether her mind is manufactured",
+    "evidence_b": "The Antarctic crew's imitations who may not know they are copies",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The Thing's doubt is about others and group trust, while Ghost in the Shell's doubt is inward, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

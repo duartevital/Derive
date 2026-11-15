@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__we-have-always-lived-in-the-castle-1962",
+  "a": "fight-club-1999",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use an unreliable first-person narrator who hides a key truth, but that is a shared device, and the works treat society, tone and the narrator's relation to it in opposite ways.",
+    "evidence_a": "The unnamed insomniac narrator",
+    "evidence_b": "Merricat's withholding first-person voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unreliable narration is a common device, and the two works differ in tone, aim and what the narrator withholds.",
+    "spoiler": false
+  }
+}

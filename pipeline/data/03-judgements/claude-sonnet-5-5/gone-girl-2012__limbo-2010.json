@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__limbo-2010",
+  "a": "gone-girl-2012",
+  "b": "limbo-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and end without resolution, but Gone Girl's glib, ironic marital con and Limbo's wordless monochrome trap-filled search share no specific idea beyond a generic bleak tone.",
+    "evidence_a": "Forged diary and the staged disappearance",
+    "evidence_b": "The nameless boy and the giant spider",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and an unresolved ending describe countless dark works, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

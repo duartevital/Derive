@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__her-2013",
+  "a": "grim-fandango-1998",
+  "b": "her-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only a wistful romance and a quiet ending, while Grim Fandango is about a corrupt afterlife bureaucracy and Her is about love with a disembodied AI, so no specific shared idea survives the swap test.",
+    "evidence_a": "Manny Calavera's years-long pursuit across the Eighth Underworld",
+    "evidence_b": "Theodore's romance with Samantha, a voice in the ear",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy romance and a quiet send-off are generic traits that fit many unrelated works.",
+    "spoiler": false
+  }
+}

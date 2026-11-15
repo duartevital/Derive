@@ -1,0 +1,25 @@
+{
+  "pair": "ori-and-the-blind-forest-2015__the-last-guardian-2016",
+  "a": "ori-and-the-blind-forest-2015",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a tiny hero in a vast world with a mournful narrating voice, but Ori's buoyant, hunted agility and The Last Guardian's patient, wary pacing differ, so the overlap is mostly shared genre and tone.",
+    "evidence_a": "Ori, small glowing spirit with mournful narrator",
+    "evidence_b": "The boy and the creature, framed by an old man's voice",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Many emotional adventure games pair a small protagonist with a narrator and a melancholy score, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

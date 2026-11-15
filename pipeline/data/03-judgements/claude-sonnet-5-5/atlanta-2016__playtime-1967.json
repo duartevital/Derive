@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__playtime-1967",
+  "a": "atlanta-2016",
+  "b": "playtime-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are deadpan and loosely episodic, but Atlanta's racial surrealism and doubled selves share no concrete idea with Playtime's gags about sterile modernity and conformity.",
+    "evidence_a": "Deadpan unease in Atlanta's sun-flat settings",
+    "evidence_b": "Deadpan gags buried in Playtime's glass Paris",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan humor and episodic structure are common to many comedies, so the link is only a shared tone.",
+    "spoiler": false
+  }
+}

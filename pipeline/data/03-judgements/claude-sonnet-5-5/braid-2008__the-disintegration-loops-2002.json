@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__the-disintegration-loops-2002",
+  "a": "braid-2008",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does returning to something save it or wear it away? Braid gives Tim an unlimited rewind to repair his mistakes. The Disintegration Loops replay old tape until each pass sheds more of the recording.",
+    "evidence_a": "Tim's unlimited time rewind",
+    "evidence_b": "Tape loops shedding their coating with each playback",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Braid's rewind is a puzzle mechanic about regret, while the tape decay is a physical process, so the shared question is a loose analogy and not a matched handling.",
+    "spoiler": false
+  }
+}

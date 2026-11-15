@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__infinite-jest-1996",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "infinite-jest-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The strongest overlap is comic melancholy and a fragmented timeline, but that fits many tragicomic works, and the two handle it differently (tender and hazy against dense and maximalist).",
+    "evidence_a": "Stoned, lovesick technicians adding comedy to a tragedy",
+    "evidence_b": "Deadpan humour over suicide and isolation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Tragicomic tone and non-linear structure are shared by countless works, so the link would not survive the swap test.",
+    "spoiler": false
+  }
+}

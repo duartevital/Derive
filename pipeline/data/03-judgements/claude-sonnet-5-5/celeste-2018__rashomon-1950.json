@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__rashomon-1950",
+  "a": "celeste-2018",
+  "b": "rashomon-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Celeste's dark double is about living with self-doubt, while Rashomon's witnesses lie to protect their self-image, so the only overlap is a loose idea of an unreliable self-view.",
+    "evidence_a": "Madeline's dark double",
+    "evidence_b": "The witnesses' self-flattering testimonies",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The link needs a stretch, because self-deception for vanity and anxious self-sabotage are different ideas.",
+    "spoiler": false
+  }
+}

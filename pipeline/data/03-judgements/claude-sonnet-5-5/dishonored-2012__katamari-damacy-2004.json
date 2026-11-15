@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__katamari-damacy-2004",
+  "a": "dishonored-2012",
+  "b": "katamari-damacy-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both split play into self-contained assignments from a patron, but that is a common game structure, and their tones, themes and looks share nothing more specific.",
+    "evidence_a": "The Outsider, an amoral patron granting powers",
+    "evidence_b": "The King of All Cosmos, an imperious patron setting timed tasks",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Mission-based structure with a patron figure fits many games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

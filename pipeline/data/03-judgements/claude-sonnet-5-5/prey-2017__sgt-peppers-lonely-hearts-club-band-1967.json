@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__sgt-peppers-lonely-hearts-club-band-1967",
+  "a": "prey-2017",
+  "b": "sgt-peppers-lonely-hearts-club-band-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is a constructed identity or false front (Prey's fake apartment and wiped memory, Sgt. Pepper's invented band), but one is a paranoid survival story and the other a playful persona, so the shared idea is only loose.",
+    "evidence_a": "The fake apartment hiding a lab",
+    "evidence_b": "The fictional Sgt. Pepper band persona",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "An alter-ego that frees an artist has nothing in common with a wiped memory that forces a person to rebuild themselves, so the link is a pun on identity.",
+    "spoiler": false
+  }
+}

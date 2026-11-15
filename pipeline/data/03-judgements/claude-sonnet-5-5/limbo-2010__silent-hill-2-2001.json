@@ -1,0 +1,25 @@
+{
+  "pair": "limbo-2010__silent-hill-2-2001",
+  "a": "limbo-2010",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread and lonely melancholy in a hostile, sparse-sounding landscape fit many horror games, and Limbo's indifferent machinery and withheld meaning differ from Silent Hill 2's psyche-driven town and guilt.",
+    "evidence_a": "Limbo's hidden traps and the giant spider",
+    "evidence_b": "Silent Hill 2's fog and static",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair of atmospheric horror games shares hidden threats, sparse sound and isolation, so the link adds nothing specific.",
+    "spoiler": false
+  }
+}

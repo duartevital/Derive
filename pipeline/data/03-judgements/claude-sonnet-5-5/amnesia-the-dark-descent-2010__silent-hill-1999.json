@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__silent-hill-1999",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared helplessness and dark, light-limited dread is survival-horror genre, and the deeper ideas (self-erased guilt, a parent's search for a child) do not match.",
+    "evidence_a": "Daniel's lantern and dwindling oil",
+    "evidence_b": "Harry's flashlight beam in the fog",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any survival-horror game with a weak protagonist and poor visibility would fit the same line, so it says nothing particular about these two.",
+    "spoiler": false
+  }
+}

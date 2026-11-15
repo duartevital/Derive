@@ -1,0 +1,25 @@
+{
+  "pair": "ori-and-the-blind-forest-2015__the-breakfast-club-1985",
+  "a": "ori-and-the-blind-forest-2015",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is damage traced back to parents, but Kuro's grief-driven theft in a fantasy quest and the detention students' parental pressure are handled in very different ways and fit many other works.",
+    "evidence_a": "Kuro, the giant owl who took the core to protect her unborn child",
+    "evidence_b": "The students' offences traced to their parents",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Harm caused by parents is a broad theme that links countless works, and here it works in opposite directions: a protector's love versus parental pressure.",
+    "spoiler": false
+  }
+}

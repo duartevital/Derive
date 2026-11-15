@@ -1,0 +1,25 @@
+{
+  "pair": "heart-of-darkness-1899__spec-ops-the-line-2012",
+  "a": "heart-of-darkness-1899",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who is responsible for what a mission becomes? Marlow keeps serving the ivory company's \"great cause\" while seeing its plunder. Walker keeps pushing into Dubai past the order to withdraw, justifying each step.",
+    "evidence_a": "Marlow serving the ivory company's \"great cause\" upriver",
+    "evidence_b": "Walker pushing deeper into Dubai past the order to withdraw",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is the obvious one, since the game is widely known to adapt the novel's frame, and Walker does not see the evil clearly the way Marlow does.",
+    "spoiler": false
+  }
+}

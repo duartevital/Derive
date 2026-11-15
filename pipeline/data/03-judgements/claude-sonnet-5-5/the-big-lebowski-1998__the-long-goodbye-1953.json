@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-lebowski-1998__the-long-goodbye-1953",
+  "a": "the-big-lebowski-1998",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are Los Angeles detective stories about loyal friendship and hollow wealth, but the Dude's shaggy, deflated farce and Marlowe's brooding, unresolved loyalty to Terry Lennox share mostly genre and setting, not a specific idea.",
+    "evidence_a": "The Dude's bowling friendships",
+    "evidence_b": "Marlowe's gimlets with Terry Lennox",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The pairing rests on the well-known Chandler influence and the shared LA detective frame, so it adds little a reader would not already assume.",
+    "spoiler": false
+  }
+}

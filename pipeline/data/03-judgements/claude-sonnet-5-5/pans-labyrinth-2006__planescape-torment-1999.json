@@ -1,0 +1,25 @@
+{
+  "pair": "pans-labyrinth-2006__planescape-torment-1999",
+  "a": "pans-labyrinth-2006",
+  "b": "planescape-torment-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.712,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a labyrinth, a blood cost and a dark fantasy underworld, which are shared imagery and genre, while the core ideas (defiance of cruel authority versus atonement through lost memory) do not match.",
+    "evidence_a": "Ofelia's refusal to harm the infant",
+    "evidence_b": "The Nameless One's amnesia and tattoos",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Sacrifice and a maze appear in both, but they serve unrelated ideas, so the link would rest on surface motifs.",
+    "spoiler": false
+  }
+}

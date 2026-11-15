@@ -1,0 +1,25 @@
+{
+  "pair": "groundhog-day-1993__the-queen-is-dead-1986",
+  "a": "groundhog-day-1993",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.884,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix gallows humour with despair, but that is a common mood, and the album's performed martyrdom and anti-monarchy satire have no real counterpart in the loop story.",
+    "evidence_a": "Phil's repeated suicides played as jokes",
+    "evidence_b": "Jokes beside death in the double-decker bus crash fantasy",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry gallows humour is shared by many works, so the pairing would hold for countless other comedies and albums.",
+    "spoiler": false
+  }
+}

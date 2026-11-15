@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-handmaids-tale-1985",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.743,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's refusal as resistance and Offred's survival through compliance share only a loose link of complicity under a system, and the endings' unverified framings are a late reveal that is too thin to earn a line.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Offred's small complicity under the regime",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "One work is about total refusal and the other about coerced compliance, so the shared idea is only a generic one about individuals and oppressive systems.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__london-calling-1979",
+  "a": "fahrenheit-451-1953",
+  "b": "london-calling-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mildred sits numb before wall-sized screens and ear-plug radios. London Calling's supermarket numbs its shoppers through constant buying. In each, political apathy grows from comfort people accept freely, with no ruler needed.",
+    "evidence_a": "Mildred's wall-sized screens and seashell ear radios",
+    "evidence_b": "The supermarket as numbing space",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Anti-consumerist numbness is a common critique, and London Calling treats it as one thread among many while Fahrenheit 451 builds its whole world on it.",
+    "spoiler": false
+  }
+}

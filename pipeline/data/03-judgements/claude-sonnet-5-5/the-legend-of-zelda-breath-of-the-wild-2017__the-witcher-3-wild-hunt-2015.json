@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-breath-of-the-wild-2017__the-witcher-3-wild-hunt-2015",
+  "a": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlap is mostly open-world genre (wandering, optional side content, ruined lands), while the tone, questions and structure differ: solitary recovery of memory versus moral choices in a hunt for a daughter.",
+    "evidence_a": "Link recovering memories at places from his past",
+    "evidence_b": "Geralt following a trail of witnesses to Ciri",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Retracing a lost person's steps is a common open-world quest structure and the two games use it for very different ends.",
+    "spoiler": false
+  }
+}

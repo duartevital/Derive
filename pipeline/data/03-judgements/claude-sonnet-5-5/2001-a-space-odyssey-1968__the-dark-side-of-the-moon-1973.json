@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__the-dark-side-of-the-moon-1973",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "the-dark-side-of-the-moon-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Calm surfaces hide a low dread. HAL's soft voice and the routine of the Jupiter ship carry the menace, as the heartbeat and ticking clocks do under the smooth, unbroken flow of The Dark Side of the Moon.",
+    "evidence_a": "HAL's calm, soft-voiced presence and the silent routine aboard the Jupiter ship",
+    "evidence_b": "The heartbeat, ticking clocks and alarms under the seamless, continuous sequencing",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Hypnotic, uneasy calm is common to much slow space-themed art, and the film's dread comes from one character while the album's comes from sound texture.",
+    "spoiler": false
+  }
+}

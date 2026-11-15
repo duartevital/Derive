@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__the-dispossessed-1974",
+  "a": "bioshock-2007",
+  "b": "the-dispossessed-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a society founded on rejecting the state avoid rebuilding domination? Rapture, the secret city built free of government, decays into exploitation. Anarres, the stateless moon, stifles its best thinker with unwritten custom.",
+    "evidence_a": "Rapture, the hidden underwater city founded free of government and religion",
+    "evidence_b": "Anarres, the stateless anarchist moon with unwritten customs and peer pressure",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The founding ideologies are opposites (radical individualism versus communal anarchism), and the failures differ in kind, so the shared question may be only a loose family resemblance.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__red-dead-redemption-2-2018",
+  "a": "half-life-2-2004",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is only warm companions set against dread, which fits many games, and the central ideas (alien occupation with a silent instrument hero versus a dying outlaw gang) do not match.",
+    "evidence_a": "Alyx and Dog offsetting the bleak city",
+    "evidence_b": "Camp life and the bonded horse",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Companionable warmth against oppressive bleakness is generic to narrative games and does not tie these two together.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-bell-jar-1963__the-lighthouse-2019",
+  "a": "the-bell-jar-1963",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair claustrophobic dread with dark comedy, but that pairing is common, and the causes differ: social roles and depression in Esther's glass jar versus a stolen identity and storm isolation on the lighthouse rock.",
+    "evidence_a": "The glass bell jar pressing down",
+    "evidence_b": "Two keepers in the storm-bound cottage",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Airless enclosure with sardonic humor is a shared texture, but it fits many psychological horror and confessional works.",
+    "spoiler": false
+  }
+}

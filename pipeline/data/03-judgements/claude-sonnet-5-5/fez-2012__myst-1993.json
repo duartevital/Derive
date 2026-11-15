@@ -1,0 +1,25 @@
+{
+  "pair": "fez-2012__myst-1993",
+  "a": "fez-2012",
+  "b": "myst-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Fez's obelisks and ciphered alphabet leave an ancient people's thinking untranslated. Myst's torn journal pages and empty libraries do the same for a vanished family of world-writers. Both leave you traces and no guide.",
+    "evidence_a": "Obelisks and ciphered alphabet left by an ancient civilization",
+    "evidence_b": "Torn journal pages and the island library of the vanished family",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Piecing together a lost culture from artifacts with no guidance is common to many exploration puzzle games, so the link leans on genre.",
+    "spoiler": false
+  }
+}

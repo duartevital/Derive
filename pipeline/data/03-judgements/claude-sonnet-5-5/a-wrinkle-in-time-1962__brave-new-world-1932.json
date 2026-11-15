@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__brave-new-world-1932",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "brave-new-world-1932",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is safety worth everyone becoming the same? Camazotz offers it through identical houses and children bouncing balls in unison. The World State offers it through hatchery rows of identical bottled people, kept content by conditioning and soma.",
+    "evidence_a": "Camazotz, with identical houses and synchronised bouncing balls",
+    "evidence_b": "World State hatchery rows and the drug soma",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Enforced conformity under a pleasant surface is a stock dystopian idea, and Camazotz is ruled by a controlling mind while the World State relies on conditioned consent.",
+    "spoiler": false
+  }
+}

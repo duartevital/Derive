@@ -1,0 +1,25 @@
+{
+  "pair": "spec-ops-the-line-2012__taxi-driver-1976",
+  "a": "spec-ops-the-line-2012",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Soldiers whose rescues feed their own need to be heroes. Captain Walker pushes deeper into buried Dubai past the order to withdraw, justifying each step as help. Travis Bickle fixes on saving Iris, who does not ask for it.",
+    "evidence_a": "Captain Walker's recon-and-extract mission continuing past the order to withdraw",
+    "evidence_b": "Travis Bickle's effort to rescue Iris, who resists him",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The hero-complex soldier is a familiar trope, and Walker's self-deception is more about guilt and complicity than about a need to be needed.",
+    "spoiler": false
+  }
+}

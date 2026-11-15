@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-red-and-blue-1996__resident-evil-1996",
+  "a": "pokemon-red-and-blue-1996",
+  "b": "resident-evil-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Pokémon's collecting of creatures and trading by cable shares no specific idea with Resident Evil's rationed ammo and mansion dread, and gated progress is only generic game structure.",
+    "evidence_a": "Encyclopedia with empty entries",
+    "evidence_b": "Rationed ammunition and herbs",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve creatures, items and gated areas, but that is shared genre mechanics, not a shared idea.",
+    "spoiler": false
+  }
+}

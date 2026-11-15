@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__something-wicked-this-way-comes-1962",
+  "a": "dracula-1897",
+  "b": "something-wicked-this-way-comes-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a night-arriving predator and creeping dread, but that is shared genre, and their handling differs (Dracula's contagion and purity versus the carnival's wishes about age).",
+    "evidence_a": "Dracula's arrival in England",
+    "evidence_b": "The carnival arriving by night train",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea of a gothic outsider invading a town is generic horror, and the library research overlap is too thin to carry a line.",
+    "spoiler": false
+  }
+}

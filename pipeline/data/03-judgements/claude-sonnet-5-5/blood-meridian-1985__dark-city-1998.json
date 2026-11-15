@@ -1,0 +1,25 @@
+{
+  "pair": "blood-meridian-1985__dark-city-1998",
+  "a": "blood-meridian-1985",
+  "b": "dark-city-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have pale, ominous antagonists and a dread atmosphere, but the judge's philosophy of war and Dark City's amnesia and captivity do not share a specific idea beyond general menace.",
+    "evidence_a": "The judge, hairless and ageless",
+    "evidence_b": "Pale men in long dark coats",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Menacing pale antagonists and dread are common to many dark works, so the link is only surface resemblance.",
+    "spoiler": false
+  }
+}

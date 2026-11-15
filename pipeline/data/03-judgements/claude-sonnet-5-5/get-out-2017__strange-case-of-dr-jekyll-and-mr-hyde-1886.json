@@ -1,0 +1,25 @@
+{
+  "pair": "get-out-2017__strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "a": "get-out-2017",
+  "b": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Respectable surfaces hiding horror and a self displaced inside its own body appear in both, but Jekyll's concealment is about self-repression while Get Out's is about racial predation, so the shared idea stays generic Gothic.",
+    "evidence_a": "The Armitage family's polite hospitality hiding the surgical basement",
+    "evidence_b": "Dr Jekyll's respectable front and the neglected back door",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Respectability masking vice is a staple of Gothic and horror, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

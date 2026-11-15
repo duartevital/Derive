@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__katamari-damacy-2004",
+  "a": "boyhood-2014",
+  "b": "katamari-damacy-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose idea of ordinary things accumulating into something larger, but Boyhood's year-by-year aging and Katamari's sticky ball of clutter differ in tone, structure and intent, so the link is too vague to hold.",
+    "evidence_a": "Year-sized episodes of Mason's ordinary growing up",
+    "evidence_b": "The growing adhesive katamari ball",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Accumulation of small things into a whole is a metaphor that fits almost any long-form or incremental work, and nothing ties these two together specifically.",
+    "spoiler": false
+  }
+}

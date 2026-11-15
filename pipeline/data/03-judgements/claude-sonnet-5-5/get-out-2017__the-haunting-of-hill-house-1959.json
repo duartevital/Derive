@@ -1,0 +1,25 @@
+{
+  "pair": "get-out-2017__the-haunting-of-hill-house-1959",
+  "a": "get-out-2017",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlap is a protagonist's guilt over a mother, but in Get Out it is a hypnotic lever used by captors and in Hill House it is diffuse resentment feeding ambiguous haunting, so the works handle it differently.",
+    "evidence_a": "Chris's guilt over his mother's death",
+    "evidence_b": "Eleanor's resentment of caring for her invalid mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are just isolated-house horror stories with a haunted-by-mother protagonist, and the mechanisms of dread are unrelated.",
+    "spoiler": false
+  }
+}

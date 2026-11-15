@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__ori-and-the-blind-forest-2015",
+  "a": "fallout-3-2008",
+  "b": "ori-and-the-blind-forest-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both restore a failing water supply after a parent's loss, but the sacrifice differs in kind (the hero's own life versus the antagonist's), and the tones are opposed, so the link stays surface-level.",
+    "evidence_a": "The water purifier and the father's unfinished mission",
+    "evidence_b": "Restoring water, wind and warmth by returning the tree's core",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Orphaned heroes restoring a ruined land at a cost is a common pattern, and the sacrifices work in opposite ways here.",
+    "spoiler": false
+  }
+}

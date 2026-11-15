@@ -1,0 +1,25 @@
+{
+  "pair": "get-out-2017__the-big-lebowski-1998",
+  "a": "get-out-2017",
+  "b": "the-big-lebowski-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Get Out is a tense social horror about predation under polite liberalism, while The Big Lebowski is a shaggy comedy whose plot deflates, so only wealthy-family and abduction trappings overlap.",
+    "evidence_a": "The Armitage family estate and the sunken place",
+    "evidence_b": "The Dude's ruined rug and the fake kidnapping",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a wealthy family hiding a deceptive abduction scheme, but that is a surface plot resemblance with opposite tone and purpose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__silent-hill-1999",
+  "a": "p-t-2014",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.864,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (flashlight, radio, claustrophobic dread, split identity, a place shaped by family trauma) are shared horror-game conventions and franchise lineage, and the specific mechanisms differ too much to name one idea that other works wouldn't also satisfy.",
+    "evidence_a": "Looping L-shaped corridor with a radio broadcasting violence",
+    "evidence_b": "Fog-bound town slipping into a rusted alternate reality",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any survival-horror game with a haunted space and a flashlight would fit the same line.",
+    "spoiler": false
+  }
+}

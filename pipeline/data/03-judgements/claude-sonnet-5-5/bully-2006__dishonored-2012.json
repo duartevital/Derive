@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__dishonored-2012",
+  "a": "bully-2006",
+  "b": "dishonored-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The strongest overlap is a mid-story betrayal by an ally, which is a late reveal and a common structure, while the tones and worlds (cartoonish school versus plague city) share little else.",
+    "evidence_a": "Jimmy's paranoid best friend sabotaging him",
+    "evidence_b": "The resistance poisoning Corvo",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Betrayal by an ally midway is a common game trope and the two betrayals differ in kind and motive.",
+    "spoiler": false
+  }
+}

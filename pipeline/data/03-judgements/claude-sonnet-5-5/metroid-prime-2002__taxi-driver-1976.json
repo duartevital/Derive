@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__taxi-driver-1976",
+  "a": "metroid-prime-2002",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both give claustrophobic solitude through one narrow viewpoint (a visor, a windshield), but that is a general framing device, and the plots, themes and tones otherwise share nothing specific.",
+    "evidence_a": "Samus's sealed visor view",
+    "evidence_b": "Travis's cab windshield",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "A framed first-person view and isolation are shared by many works, and here they serve opposite purposes: curious investigation versus curdling obsession.",
+    "spoiler": false
+  }
+}

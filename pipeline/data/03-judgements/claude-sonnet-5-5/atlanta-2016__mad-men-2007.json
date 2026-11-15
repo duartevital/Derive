@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__mad-men-2007",
+  "a": "atlanta-2016",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Paper Boi's stage name and Don Draper's stolen name both touch constructed identity, but in Atlanta the distortion is imposed by the world, while in Mad Men it is self-authored, and the tones and structures differ too much.",
+    "evidence_a": "Stage name versus given name",
+    "evidence_b": "Don Draper's name taken from a dead officer",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories about fame or reinvention involve a persona name, so the link is thin and the two treat identity in opposite ways.",
+    "spoiler": false
+  }
+}

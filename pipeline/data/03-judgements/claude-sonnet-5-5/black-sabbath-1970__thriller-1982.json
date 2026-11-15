@@ -1,0 +1,25 @@
+{
+  "pair": "black-sabbath-1970__thriller-1982",
+  "a": "black-sabbath-1970",
+  "b": "thriller-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use thunder and horror sound effects, but Black Sabbath plays them as sincere dread and Thriller as camp party spectacle, so the overlap is surface imagery with opposite effect.",
+    "evidence_a": "Tolling bells, thunder and rain opening",
+    "evidence_b": "Creaking doors, thunder and howling dogs finale",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared horror sound effects are a genre trope, and the two albums use them for opposite moods, rawness versus gloss.",
+    "spoiler": false
+  }
+}

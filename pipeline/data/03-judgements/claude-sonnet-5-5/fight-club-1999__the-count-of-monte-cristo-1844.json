@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-count-of-monte-cristo-1844",
+  "a": "fight-club-1999",
+  "b": "the-count-of-monte-cristo-1844",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both feature a wronged man who builds a new persona and a campaign against an order, but the grievances differ (personal betrayal versus consumerist numbness), so the link stays at generic revenge or rebellion.",
+    "evidence_a": "Tyler Durden and Project Mayhem",
+    "evidence_b": "The Count's personas and plan against three betrayers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The similarity is only that a man in a disguise destroys things, which fits many revenge stories.",
+    "spoiler": false
+  }
+}

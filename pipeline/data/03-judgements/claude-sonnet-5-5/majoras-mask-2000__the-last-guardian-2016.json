@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-last-guardian-2016",
+  "a": "majoras-mask-2000",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a quiet melancholy and a bittersweet parting, but that is common to many tender adventure games, and the concrete elements (the looping moon countdown and the bond with a chained creature) do not connect.",
+    "evidence_a": "Majora's Mask: melancholy tenderness of side characters",
+    "evidence_b": "The Last Guardian: restrained melancholy of the old man's retelling",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared sadness and parting at the end is generic and would fit many emotional adventure games.",
+    "spoiler": false
+  }
+}

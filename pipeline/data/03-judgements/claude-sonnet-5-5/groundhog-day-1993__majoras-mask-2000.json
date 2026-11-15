@@ -1,0 +1,25 @@
+{
+  "pair": "groundhog-day-1993__majoras-mask-2000",
+  "a": "groundhog-day-1993",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Phil, stuck in one day in Punxsutawney, grows by learning the locals' routines and helping them. Link, looping through three days in Clock Town, learns each resident's timetable of misfortune. Repetition becomes a way to care for strangers.",
+    "evidence_a": "Phil using the repeated day to help strangers, like the old man",
+    "evidence_b": "Link learning Clock Town residents' fixed schedules",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Time-loop stories commonly use repetition to learn routines and help others, so the link may rest on the shared loop premise.",
+    "spoiler": false
+  }
+}

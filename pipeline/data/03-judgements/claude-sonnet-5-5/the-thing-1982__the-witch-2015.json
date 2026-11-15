@@ -1,0 +1,25 @@
+{
+  "pair": "the-thing-1982__the-witch-2015",
+  "a": "the-thing-1982",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Suspicion hurts more than the monster. In The Thing, the Antarctic crew cannot trust anyone who might be an imitation. In The Witch, the exiled family turns on eldest daughter Thomasin after the infant vanishes.",
+    "evidence_a": "The Antarctic crew who cannot tell who is an imitation",
+    "evidence_b": "The family blaming Thomasin after the infant vanishes",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Isolated groups turning on each other is a common horror pattern, and in The Thing the threat really is hidden among them while in The Witch the blame is misplaced.",
+    "spoiler": false
+  }
+}

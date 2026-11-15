@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "black-mirror-2011",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread and withhold the full truth until late, but that fits many horror and thriller works, and their cores differ: technology amplifying human flaws versus a child facing an ancient being.",
+    "evidence_a": "Creeping dread of the self-contained what-if stories",
+    "evidence_b": "The boy's creeping domestic dread at the farm",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and a withheld late truth are generic to the genre and do not tie any specific element of one work to the other.",
+    "spoiler": false
+  }
+}

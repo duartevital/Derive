@@ -1,0 +1,25 @@
+{
+  "pair": "katamari-damacy-2004__the-wire-2002",
+  "a": "katamari-damacy-2004",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Katamari's cheerful, absurd cosmic cleanup and The Wire's angry, documentary account of failing institutions share no specific idea in theme, mood, aesthetic or structure.",
+    "evidence_a": "The sticky ball that grows by gathering everything",
+    "evidence_b": "Parallel storylines across city institutions",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Katamari's accumulation of everyday clutter and The Wire's sprawling accumulation of institutions could be loosely linked, but that is a stretch.",
+    "spoiler": false
+  }
+}

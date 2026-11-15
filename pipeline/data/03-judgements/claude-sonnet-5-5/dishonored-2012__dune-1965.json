@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__dune-1965",
+  "a": "dishonored-2012",
+  "b": "dune-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open with a betrayal that destroys the hero's position and a poisoning motif, but this is a common intrigue pattern, and the deeper concerns (tracked player morality versus messianic prophecy) do not match.",
+    "evidence_a": "Corvo framed for the murder of the Empress",
+    "evidence_b": "House Atreides destroyed by betrayal",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Betrayal followed by an outcast's return is a generic revenge-and-intrigue template that fits many works.",
+    "spoiler": false
+  }
+}

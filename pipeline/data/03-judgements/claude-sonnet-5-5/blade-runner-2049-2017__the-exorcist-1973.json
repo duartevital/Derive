@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-exorcist-1973",
+  "a": "blade-runner-2049-2017",
+  "b": "the-exorcist-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The strongest overlap is a slow investigation that ends in a self-sacrifice, but that shape is common and the investigations pursue different things, so it fails the swap test and relies on endings.",
+    "evidence_a": "K's clue-by-clue investigation of the buried box and carved date",
+    "evidence_b": "Father Karras's medical tests on Regan before accepting exorcism",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Slow-burn investigations and sacrificial endings are generic, and the two works differ in tone, stakes and what the investigation seeks.",
+    "spoiler": false
+  }
+}

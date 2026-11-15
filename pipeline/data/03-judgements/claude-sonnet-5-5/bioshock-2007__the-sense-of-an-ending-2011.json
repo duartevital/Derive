@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__the-sense-of-an-ending-2011",
+  "a": "bioshock-2007",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both recast earlier events through a late reveal, but that is a common twist shape, and here one is an outside controller's deception while the other is a narrator's self-edited memory.",
+    "evidence_a": "The friendly guiding voice revealed as controller",
+    "evidence_b": "Tony's self-flattering account and the withheld diary",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Retroactive reinterpretation is shared by countless twist stories, and the mechanisms differ: external manipulation versus self-deceiving memory.",
+    "spoiler": false
+  }
+}

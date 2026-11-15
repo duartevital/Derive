@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__minecraft-2011",
+  "a": "dishonored-2012",
+  "b": "minecraft-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Dishonored's amoral Outsider leaves morality to the player, but Minecraft withholds goals altogether, so the shared idea of unguided freedom is loose and fits many open-ended games.",
+    "evidence_a": "The Outsider's gifts with no judgement",
+    "evidence_b": "No required goal, no instructions",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dishonored is tightly mission-driven with tracked moral consequences, while Minecraft has no consequences or plot, so the freedom the two offer is not comparable.",
+    "spoiler": false
+  }
+}

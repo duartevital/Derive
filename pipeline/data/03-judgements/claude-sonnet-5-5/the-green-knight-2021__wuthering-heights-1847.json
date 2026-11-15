@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__wuthering-heights-1847",
+  "a": "the-green-knight-2021",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The wild-versus-refined opposition is shared, but it is a broad setting-level contrast, and the works handle it differently: one is a quest about honour and courage, the other a revenge story about possession.",
+    "evidence_a": "tree-like green figure intruding on the decaying court",
+    "evidence_b": "wild farmhouse versus genteel walled estate",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nature versus civilization is a common motif, and here it plays opposite roles, so the link tells a newcomer little.",
+    "spoiler": false
+  }
+}

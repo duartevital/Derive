@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__donnie-darko-2001",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "donnie-darko-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both unsettle through a calm suburban surface hiding a cosmic threat, but that is a broad shared setup, and the handling differs: Camazotz enforces sameness while Donnie Darko's suburb is hollow in a different way.",
+    "evidence_a": "Camazotz's identical houses and synchronised bouncing balls",
+    "evidence_b": "Donnie's October 1988 Virginia suburb and the skull-faced rabbit",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Suburban uncanny dread plus a time-bending cosmos fits many other works, so the link is genre-level.",
+    "spoiler": false
+  }
+}

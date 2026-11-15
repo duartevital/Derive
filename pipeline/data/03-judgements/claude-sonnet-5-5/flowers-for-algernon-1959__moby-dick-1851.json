@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__moby-dick-1851",
+  "a": "flowers-for-algernon-1959",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread of a foretold fate, but through different devices and in opposite registers, so the link is generic tragedy rather than a specific shared idea.",
+    "evidence_a": "Algernon the mouse, whose decline foretells the protagonist's fate",
+    "evidence_b": "Ships met at sea bearing damage and warnings",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Foreshadowing of doom is common to many tragedies, and the plain intimate voice of Charlie's reports has nothing in common with Melville's swollen, digressive style.",
+    "spoiler": false
+  }
+}

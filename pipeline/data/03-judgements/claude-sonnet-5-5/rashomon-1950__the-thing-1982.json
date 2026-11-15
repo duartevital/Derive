@@ -1,0 +1,25 @@
+{
+  "pair": "rashomon-1950__the-thing-1982",
+  "a": "rashomon-1950",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared suspicion of other people comes from different causes (self-serving testimony versus possible imitation), so the link would hold for any paranoia story and fails the swap test.",
+    "evidence_a": "The four conflicting testimonies about the killing",
+    "evidence_b": "The heated-wire blood test among the Antarctic crew",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Corrosive suspicion is a generic quality of many thrillers, and the two works produce it by unrelated means.",
+    "spoiler": false
+  }
+}

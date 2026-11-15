@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__howls-moving-castle-2004",
+  "a": "half-life-2-2004",
+  "b": "howls-moving-castle-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end with a partial victory and a companionable household set against war, but that is a broad mood overlap, and the occupation story and the pacifist-curse fairy tale share no specific idea.",
+    "evidence_a": "The stasis-freezing figure who leaves the victory feeling owned by someone else",
+    "evidence_b": "Bombers still heading toward another war after the joyful ending",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared \"unresolved unease\" and warm companions describes many war stories, and the causes of the unease are unrelated.",
+    "spoiler": false
+  }
+}

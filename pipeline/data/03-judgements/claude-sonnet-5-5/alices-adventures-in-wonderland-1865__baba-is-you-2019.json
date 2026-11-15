@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__baba-is-you-2019",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "baba-is-you-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Alice changes size whenever she obeys a written label like Drink me, so what she is shifts with outside words. In Baba Is You, rewording a word-tile sentence turns Baba or a rock into something else.",
+    "evidence_a": "Alice and the labelled Drink me bottle and Eat me cake",
+    "evidence_b": "Baba and the word tiles forming sentences like BABA IS YOU",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Alice's labels are one-way triggers for bodily change, while Baba's tiles are a rewritable grammar the player controls, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

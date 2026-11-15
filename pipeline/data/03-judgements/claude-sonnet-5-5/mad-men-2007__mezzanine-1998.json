@@ -1,0 +1,25 @@
+{
+  "pair": "mad-men-2007__mezzanine-1998",
+  "a": "mad-men-2007",
+  "b": "mezzanine-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only link is a loose metaphor between Don Draper's borrowed name and Mezzanine's sampled fragments, while the moods and textures differ, so it would not hold up as a true shared idea.",
+    "evidence_a": "A name taken from a dead officer",
+    "evidence_b": "Sampled fragments of older records",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Stolen identity as deception and sampling as creative method are different things, so the parallel is only wordplay.",
+    "spoiler": false
+  }
+}

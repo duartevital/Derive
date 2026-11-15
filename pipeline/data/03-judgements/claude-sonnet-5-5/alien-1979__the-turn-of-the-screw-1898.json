@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-turn-of-the-screw-1898",
+  "a": "alien-1979",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.869,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread in a closed space, but Alien's threat is a physical creature the crew can see and fight, while the governess's apparitions are unverifiable, so the shared mood is only generic horror.",
+    "evidence_a": "Crew trapped in the Nostromo's ducts with a hidden hunter",
+    "evidence_b": "The governess at Bly seeing figures on the tower",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and claustrophobia are shared by most horror, so the link passes no swap test.",
+    "spoiler": false
+  }
+}

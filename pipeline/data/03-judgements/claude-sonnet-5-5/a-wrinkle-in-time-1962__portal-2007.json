@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__portal-2007",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a disembodied controlling mind over a sterile, regimented place, but the tones differ: the brain's enforced sameness versus a chirpy voice's lethal tests, and the shared idea stays at the level of the genre trope.",
+    "evidence_a": "The disembodied pulsing brain on Camazotz",
+    "evidence_b": "The chirpy supervising voice over the test chambers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story with a machine overlord and a lone escapee would fit this line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

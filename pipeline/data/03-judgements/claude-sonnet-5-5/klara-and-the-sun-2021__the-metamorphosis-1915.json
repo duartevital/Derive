@@ -1,0 +1,25 @@
+{
+  "pair": "klara-and-the-sun-2021__the-metamorphosis-1915",
+  "a": "klara-and-the-sun-2021",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What is owed to someone whose whole value is their use? Klara, the android companion bought to serve Josie, and Gregor Samsa, the son who pays his family's debts, give quiet devotion that others simply treat as a function.",
+    "evidence_a": "Klara, the solar-powered android companion bought to serve one sick child",
+    "evidence_b": "Gregor Samsa, the son treated by his family as a source of income",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Klara is loved by Josie in a way Gregor is not by his family, so the devotion-for-use parallel flattens a real difference in how each is treated.",
+    "spoiler": false
+  }
+}

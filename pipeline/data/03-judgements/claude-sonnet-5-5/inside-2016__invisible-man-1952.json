@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__invisible-man-1952",
+  "a": "inside-2016",
+  "b": "invisible-man-1952",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The boy in INSIDE steers slack bodies with a mind-control helmet while something unseen may be steering him. Invisible Man's narrator carries sealed letters from institutions that each want an obedient puppet. Who holds the strings stays hidden.",
+    "evidence_a": "The boy's mind-control helmet steering slack bodies",
+    "evidence_b": "The narrator's sealed letters of recommendation from institutions that want a puppet",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "INSIDE treats control as dystopian body horror with no explained cause, while Invisible Man treats it as racial and political critique, so the shared puppet idea is only a loose analogy.",
+    "spoiler": false
+  }
+}

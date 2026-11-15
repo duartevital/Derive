@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__the-dispossessed-1974",
+  "a": "celeste-2018",
+  "b": "the-dispossessed-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Celeste is about coexisting with an inner self-doubt, while The Dispossessed is about a stateless society's political and ethical contradictions, so only loose echoes of journey and ambiguous resolution connect them.",
+    "evidence_a": "Madeline's dark double on the mountain",
+    "evidence_b": "The low wall around the spaceport",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared idea of a journey that clarifies home or self is generic and applies to many quest stories.",
+    "spoiler": false
+  }
+}

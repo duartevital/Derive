@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__infinite-jest-1996",
+  "a": "black-mirror-2011",
+  "b": "infinite-jest-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both warn about seductive media and technology, but Black Mirror's rating feeds and memory implants amplify specific flaws in anthology stories, while Infinite Jest's lethal film is about addiction and sincerity, so the link stays at general media-critique.",
+    "evidence_a": "rating scores and social feeds",
+    "evidence_b": "the lethal film that cannot be stopped watching",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap is the generic idea that entertainment technology can consume people, which fits many satires.",
+    "spoiler": false
+  }
+}

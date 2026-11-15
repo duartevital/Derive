@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-velvet-underground-and-nico-1967",
+  "a": "fight-club-1999",
+  "b": "the-velvet-underground-and-nico-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A flat, deadpan voice makes self-destruction feel seductive and cold at once. The unnamed narrator's voiceover jokes through the fight club's bruises. Lou Reed's chant tracks a man hunting a heroin dealer in the same unmoved tone.",
+    "evidence_a": "The unnamed narrator's deadpan voiceover over the fight club",
+    "evidence_b": "Lou Reed's chanted account of the wait for the heroin dealer",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan delivery of extremes is a common device, and Fight Club ends up moralizing about its violence while the album withholds judgment.",
+    "spoiler": false
+  }
+}

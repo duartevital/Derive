@@ -1,0 +1,25 @@
+{
+  "pair": "fear-of-a-black-planet-1990__les-miserables-1862",
+  "a": "fear-of-a-black-planet-1990",
+  "b": "les-miserables-1862",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.746,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both indict a society that wrongs its poor, but that is a broad social-protest category, and the specifics (invented racial fear and media versus a convict's redemption and mercy against law) do not meet on one handled idea.",
+    "evidence_a": "Whiteness as invented fear",
+    "evidence_b": "Poverty as a manufacturing of crime",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any social-protest work would match the claim that institutions punish the poor, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "pulp-fiction-1994__the-dark-side-of-the-moon-1973",
+  "a": "pulp-fiction-1994",
+  "b": "the-dark-side-of-the-moon-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works differ in mood and form: Pulp Fiction's shuffled crime episodes and ironic detachment have no real counterpart in the album's seamless, sorrowful arc about time, greed and madness, so any link would be loose genre-level overlap.",
+    "evidence_a": "Vincent and Jules' casual talk beside killing",
+    "evidence_b": "Overheard spoken fragments and the cash-register sounds",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both use everyday chatter as texture, but that is too generic to meet the swap test.",
+    "spoiler": false
+  }
+}

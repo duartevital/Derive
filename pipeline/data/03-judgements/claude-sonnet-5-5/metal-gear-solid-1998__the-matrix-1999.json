@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__the-matrix-1999",
+  "a": "metal-gear-solid-1998",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared paranoia and remote guiding voice (radio calls, phone lifelines) is generic, and the voices work differently: Snake's support team lies to him while Morpheus's guidance is trustworthy.",
+    "evidence_a": "radio call from a hidden voice",
+    "evidence_b": "telephones as lifelines",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many espionage and sci-fi thrillers pair a hero with a remote handler and a sense of being watched, so the link is not specific to these two.",
+    "spoiler": false
+  }
+}

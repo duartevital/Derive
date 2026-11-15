@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__the-dark-side-of-the-moon-1973",
+  "a": "dishonored-2012",
+  "b": "the-dark-side-of-the-moon-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The responsibility questions only resemble each other loosely, since one is about chosen cruelty and the other about pressures that break a mind, and the moods and aesthetics do not meet.",
+    "evidence_a": "The tracked chaos tally that shapes the ending",
+    "evidence_b": "Everyday pressures that drive a person mad",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Asking who is responsible is a generic question that fits many works, and the two settings of blame are unrelated.",
+    "spoiler": false
+  }
+}

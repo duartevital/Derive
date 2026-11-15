@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__l-a-noire-2011",
+  "a": "dishonored-2012",
+  "b": "l-a-noire-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both split into self-contained assignments and turn on a betrayal by allies, but that is a common structure in story-driven games, and the settings, tones and central mechanics (stealth and tallied violence versus interrogation) share no specific idea.",
+    "evidence_a": "Mission-by-mission assignments and the resistance's betrayal",
+    "evidence_b": "Self-contained cases and the corrupt partner",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Episodic missions plus a betrayal is generic and the link rests on a late twist.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__nevermind-1991",
+  "a": "fallout-3-2008",
+  "b": "nevermind-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is cheerful sound set against grim content, which is a common contrast and does not tie Fallout 3's big-band music over ruin to Nevermind's catchy melodies in any specific way.",
+    "evidence_a": "1940s and 1950s crooning over the ruined capital",
+    "evidence_b": "Childlike melodies under distortion",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Nostalgic irony and sweet-and-sour menace are different effects, and many works pair cheerful sound with dark content.",
+    "spoiler": false
+  }
+}

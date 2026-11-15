@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__the-sopranos-1999",
+  "a": "the-shining-1980",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a violent man's cruelty his own choice or something handed down to him? Jack Torrance, a recovering drinker, has his rage drawn out by the Overlook Hotel. Tony Soprano's therapy traces his rage to his mother and changes nothing.",
+    "evidence_a": "Jack Torrance, recovering drinker whose rage the Overlook Hotel pulls out",
+    "evidence_b": "Tony Soprano's therapy sessions about rage and his mother",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Shining locates the cause in a haunted place while The Sopranos locates it in family and psychology, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

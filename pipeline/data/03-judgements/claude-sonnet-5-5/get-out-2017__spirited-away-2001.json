@@ -1,0 +1,25 @@
+{
+  "pair": "get-out-2017__spirited-away-2001",
+  "a": "get-out-2017",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.736,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve identity being seized, but Get Out's polite racial predation and body theft differ from Spirited Away's name contract and consumer-greed critique, so the link stays loose and generic.",
+    "evidence_a": "The sunken place",
+    "evidence_b": "Yubaba taking Chihiro's name",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Identity loss in a seemingly hospitable place fits many horror and fantasy works, and the mechanisms and intents here are unrelated.",
+    "spoiler": false
+  }
+}

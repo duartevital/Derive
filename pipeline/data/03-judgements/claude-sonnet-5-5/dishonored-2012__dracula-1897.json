@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__dracula-1897",
+  "a": "dishonored-2012",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.867,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Dishonored's plague as a tool of a corrupt regime and Dracula's vampirism as an invasive contagion share only a general disease-and-corruption subject, and their concerns (class politics versus foreign purity) differ.",
+    "evidence_a": "The plague of Dunwall and its rats",
+    "evidence_b": "Vampirism spreading like infection, Renfield",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea is only that both feature a gothic-flavoured epidemic, which fits many works in the genre.",
+    "spoiler": false
+  }
+}

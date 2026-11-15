@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__the-castle-1926",
+  "a": "fargo-1996",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared snow and deadpan tone is surface likeness, since Fargo's comedy comes from criminal blunders and decency while The Castle's comes from unknowable bureaucracy.",
+    "evidence_a": "Woodchipper and the argument over a car, told in flat understatement",
+    "evidence_b": "The villagers' long contradictory justifications of the castle's officials",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Snowbound setting and deadpan humor are shared texture only, and the stories' concerns (violent greed versus opaque authority) do not meet.",
+    "spoiler": false
+  }
+}

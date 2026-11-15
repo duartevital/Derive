@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__moby-dick-1851",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both share awe at scale, dread and a creature as a mirror of its pursuers, but this fits many cosmic-horror and sublime tales, and the two handle the mirror differently (Ahab's projection versus a narrator's late pity).",
+    "evidence_a": "Narrator's revised sympathy for the Elder Things",
+    "evidence_b": "The white whale as Ahab's projected mask",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea is generic sublime dread, and the monster-as-mirror parallel is forced since the whale is never shown to mirror the hunters' acts.",
+    "spoiler": false
+  }
+}

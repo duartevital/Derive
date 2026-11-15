@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__get-out-2017",
+  "a": "catch-22-1961",
+  "b": "get-out-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a trusted side turning out to be the threat, which is too broad, and the tones, mechanisms and targets (bureaucratic absurdity versus racial predation) differ.",
+    "evidence_a": "Yossarian fearing his own commanders",
+    "evidence_b": "Chris and the welcoming Armitage family",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many paranoid or satirical works feature a supposedly friendly institution that endangers the hero, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

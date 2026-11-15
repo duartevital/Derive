@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__planescape-torment-1999",
+  "a": "disco-elysium-2019",
+  "b": "planescape-torment-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a man answerable for a past he cannot remember? Harry wakes in a wrecked hotel and rebuilds himself through a murder case. The Nameless One wakes in a morgue and follows tattooed clues to the harm he did.",
+    "evidence_a": "Harry, the amnesiac detective investigating a murder",
+    "evidence_b": "The Nameless One waking in the mortuary, following tattoos left by past selves",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Amnesiac protagonists who piece together a guilty past are a common trope, and these two are an obvious pairing.",
+    "spoiler": false
+  }
+}

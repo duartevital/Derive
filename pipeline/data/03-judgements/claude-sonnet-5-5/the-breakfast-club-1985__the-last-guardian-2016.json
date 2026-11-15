@@ -1,0 +1,25 @@
+{
+  "pair": "the-breakfast-club-1985__the-last-guardian-2016",
+  "a": "the-breakfast-club-1985",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Hostility giving way to tenderness appears in both, but it is a common arc and the contexts differ too much for a specific shared idea.",
+    "evidence_a": "Five detainees moving from mockery to confession in the library",
+    "evidence_b": "The chained, hostile creature slowly accepting the boy",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any story where antagonism softens into trust would fit, so the link names no idea unique to these two.",
+    "spoiler": false
+  }
+}

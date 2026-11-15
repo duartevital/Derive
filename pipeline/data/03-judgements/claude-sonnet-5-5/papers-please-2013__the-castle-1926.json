@@ -1,0 +1,25 @@
+{
+  "pair": "papers-please-2013__the-castle-1926",
+  "a": "papers-please-2013",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Belonging by permission has two sides. Papers, Please seats you in a checkpoint booth, stamping strangers in or out. In The Castle, K., summoned by a clerical error, is the stranger no one will settle.",
+    "evidence_a": "The checkpoint booth, where the inspector stamps approve or deny on applicants' papers",
+    "evidence_b": "K., the surveyor summoned by a clerical error whose right to stay is never settled",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pairing Kafkaesque bureaucracy with Papers, Please is an obvious comparison, and the game is about complicity while the novel is about unreachable authority.",
+    "spoiler": false
+  }
+}

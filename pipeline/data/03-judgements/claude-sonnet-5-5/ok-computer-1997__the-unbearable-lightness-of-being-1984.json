@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__the-unbearable-lightness-of-being-1984",
+  "a": "ok-computer-1997",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared cool, detached observer voice with feeling underneath and a quiet ending is true of many works, and the two address different concerns (consumer overload versus political occupation and love).",
+    "evidence_a": "neutral camera-like observer voice",
+    "evidence_b": "ironic essayistic narrator tender toward Tomas and Tereza",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Detached narration with hidden tenderness and a calm close is generic and does not tie the two concretely.",
+    "spoiler": false
+  }
+}

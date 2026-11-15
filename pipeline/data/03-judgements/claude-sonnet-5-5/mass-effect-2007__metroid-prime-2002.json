@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__metroid-prime-2002",
+  "a": "mass-effect-2007",
+  "b": "metroid-prime-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a vanished older civilization whose traces the hero decodes, but that is shared setting, and the works differ in mood and structure, with crew-led command versus a solitary gated exploration.",
+    "evidence_a": "Vision-bearing beacon left by the vanished elder race",
+    "evidence_b": "Scanned fragments of the vanished bird-like civilization",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Decoding a dead civilization's remains is a common science fiction game trope, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

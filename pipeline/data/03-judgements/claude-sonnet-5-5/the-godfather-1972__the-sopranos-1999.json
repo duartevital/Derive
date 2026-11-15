@@ -1,0 +1,25 @@
+{
+  "pair": "the-godfather-1972__the-sopranos-1999",
+  "a": "the-godfather-1972",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas (family loyalty built on violence, a wife kept from the truth) are standard for any mob story, and the works differ in tone, with the Corleones operatic and Tony Soprano's world deflated and suburban.",
+    "evidence_a": "Kay shut out by the closing door",
+    "evidence_b": "Carmela denying the source of the household's comfort",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Swapping in Goodfellas or any other mob story would leave the explanation just as true, and the wife's shutting out comes from the ending.",
+    "spoiler": false
+  }
+}

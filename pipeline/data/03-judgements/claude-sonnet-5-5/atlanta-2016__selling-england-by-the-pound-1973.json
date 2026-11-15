@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__selling-england-by-the-pound-1973",
+  "a": "atlanta-2016",
+  "b": "selling-england-by-the-pound-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch on culture being commodified, but Atlanta treats it through surreal race and personal ambition while the album laments a national tradition with snobbish nostalgia, so the handling is not comparable.",
+    "evidence_a": "The mogul who produces content exploiting Black people",
+    "evidence_b": "The price tag on a nation",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Commodification of culture is a broad subject shared by many satirical works, and the tone and stance differ sharply.",
+    "spoiler": false
+  }
+}

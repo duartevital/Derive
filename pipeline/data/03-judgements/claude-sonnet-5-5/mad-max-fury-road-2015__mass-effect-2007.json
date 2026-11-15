@@ -1,0 +1,25 @@
+{
+  "pair": "mad-max-fury-road-2015__mass-effect-2007",
+  "a": "mad-max-fury-road-2015",
+  "b": "mass-effect-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both have a mid-point revelation and a climactic battle, but that is generic structure, and Fury Road's relentless chase and Mass Effect's talky, command-heavy dread share no specific idea.",
+    "evidence_a": "Mid-point reversal of the destination to the green homeland that is now a swamp",
+    "evidence_b": "Mid-point mask-drop revealing the ancient machine race",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "A mid-point twist and a final battle describe most blockbuster stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "a": "metroid-prime-2002",
+  "b": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve piecing together a hidden past from fragments and a self-mirroring antagonist, but that mirror is a late reveal in Metroid Prime and the shared mood and structure are too generic to pass the swap test.",
+    "evidence_a": "Scanning ruins to reconstruct the vanished civilization's fate",
+    "evidence_b": "Utterson gathering fragments, a will and a broken cane",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any investigation story assembles clues from fragments, so the link is category-level, and the doppelganger echo depends on an ending.",
+    "spoiler": false
+  }
+}

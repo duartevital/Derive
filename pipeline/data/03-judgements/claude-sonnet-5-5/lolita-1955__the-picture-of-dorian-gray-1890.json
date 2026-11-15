@@ -1,0 +1,25 @@
+{
+  "pair": "lolita-1955__the-picture-of-dorian-gray-1890",
+  "a": "lolita-1955",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Humbert Humbert's confession to a jury charms with wordplay while Lolita's grief goes unnoticed. Lord Henry's epigrams make cruelty sound attractive while Sibyl Vane is discarded for failing on stage. The wit seduces us into complicity.",
+    "evidence_a": "Humbert Humbert's jury-addressed, dazzling confession",
+    "evidence_b": "Lord Henry's epigrammatic talk and Sibyl Vane's discarding",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Seductive wit around cruelty is a common feature of amoral-narrator fiction, and Lord Henry is a conversational foil rather than a narrator confessing to a jury.",
+    "spoiler": false
+  }
+}

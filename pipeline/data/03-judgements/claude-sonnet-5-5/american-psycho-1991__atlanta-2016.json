@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__atlanta-2016",
+  "a": "american-psycho-1991",
+  "b": "atlanta-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The mistaken identities in American Psycho come from social inattention and status sameness, while Atlanta's doubles are racialised distortions, so the overlap is only a loose flat tone and unstable identity.",
+    "evidence_a": "Colleagues constantly mistaking one another for someone else",
+    "evidence_b": "The white man who shares the protagonist's name",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Flat delivery of absurd events and shaky identity are common to many satires, and the causes of the instability differ completely.",
+    "spoiler": false
+  }
+}

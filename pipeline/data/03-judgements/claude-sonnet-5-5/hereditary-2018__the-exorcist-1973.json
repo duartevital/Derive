@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-exorcist-1973",
+  "a": "hereditary-2018",
+  "b": "the-exorcist-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Clinical skepticism becomes the obstacle. Steve, a psychiatrist, explains his wife Annie's fears as grief and madness. Father Karras, also a psychiatrist, demands every medical test fail before he accepts that Regan is possessed.",
+    "evidence_a": "Steve, the psychiatrist father who dismisses Annie's claims as madness",
+    "evidence_b": "Father Karras, the psychiatrist-priest who needs every rational test to fail",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Rational skepticism giving way to the supernatural is a standard horror trope, and the pairing of these two films is obvious.",
+    "spoiler": false
+  }
+}

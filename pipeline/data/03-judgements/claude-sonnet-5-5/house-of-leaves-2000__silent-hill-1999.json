@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__silent-hill-1999",
+  "a": "house-of-leaves-2000",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share claustrophobic dread and a mundane place hiding a hostile space, but that is genre-level, and the house's indifferent ancient maze differs from the town's externalized girl's nightmare.",
+    "evidence_a": "The ash-gray labyrinth inside the Virginia house",
+    "evidence_b": "Fog-bound Silent Hill slipping into a rusted alternate realm",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared dread and uncanny space are common to horror and do not tie these two works together specifically.",
+    "spoiler": false
+  }
+}

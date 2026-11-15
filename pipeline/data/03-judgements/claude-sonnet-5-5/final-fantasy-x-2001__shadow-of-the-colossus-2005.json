@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__shadow-of-the-colossus-2005",
+  "a": "final-fantasy-x-2001",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for a quest whose true price was hidden? Yevon's clergy send Yuna on a sacred pilgrimage without saying what its end really means. Dormin's voice sends Wander to kill the colossi while concealing what each kill puts inside him.",
+    "evidence_a": "Yuna's pilgrimage sanctioned by Yevon's clergy, who hide what the Final Summoning means",
+    "evidence_b": "Dormin's voice sending Wander to slay the colossi while hiding the bodily cost",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "A trusted guide hiding the real cost of a quest is a common trope, and the two works differ greatly in tone, pacing and aesthetic.",
+    "spoiler": true
+  }
+}

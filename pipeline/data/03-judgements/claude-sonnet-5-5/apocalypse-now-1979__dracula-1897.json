@@ -1,0 +1,25 @@
+{
+  "pair": "apocalypse-now-1979__dracula-1897",
+  "a": "apocalypse-now-1979",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold their antagonist until late, but that is a common structure, and the two differ in voice, in the antagonist's role and in what the withholding is for.",
+    "evidence_a": "Willard studying the dossier on Kurtz",
+    "evidence_b": "Dracula known only through letters, diaries and logs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any quest story with an unseen villain fits this, and Kurtz does speak at length while Dracula never does.",
+    "spoiler": false
+  }
+}

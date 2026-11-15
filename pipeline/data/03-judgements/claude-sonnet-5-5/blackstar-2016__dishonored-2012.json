@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__dishonored-2012",
+  "a": "blackstar-2016",
+  "b": "dishonored-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dark and unsettling, but Blackstar's staged dying and withheld confession has no counterpart in Dishonored's tracked-violence and betrayal story, so the link is only general dread.",
+    "evidence_a": "Blackstar's brooding noir menace",
+    "evidence_b": "Dishonored's grimy plague city dread",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared gloom and a masked or ambiguous persona are too generic to carry a specific line.",
+    "spoiler": false
+  }
+}

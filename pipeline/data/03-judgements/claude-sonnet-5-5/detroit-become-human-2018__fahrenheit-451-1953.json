@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__fahrenheit-451-1953",
+  "a": "detroit-become-human-2018",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "An enforcer who starts to doubt the system he serves (Connor, the android investigator, and Montag, the book-burning fireman) is a common dystopian arc, and the two works frame it very differently.",
+    "evidence_a": "Connor, the investigator built to hunt deviants",
+    "evidence_b": "Montag, the fireman who burns books",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The enforcer-turned-doubter arc appears in countless dystopias, and Detroit is about android personhood while Fahrenheit 451 is about voluntary public complacency.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__the-walking-dead-2012",
+  "a": "moonlight-2016",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A compromised man becomes a child's only shelter. Juan feeds and teaches young Chiron while selling the drugs that ruin Chiron's mother. Lee, a convicted criminal, trains orphaned Clementine to survive.",
+    "evidence_a": "Juan, the dealer who feeds, teaches and defends the boy Chiron",
+    "evidence_b": "Lee, the convicted criminal who protects and teaches orphaned Clementine",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The flawed surrogate father is a common figure, and Lee's guilt is a backstory while Juan's complicity is an ongoing harm to the boy's own family.",
+    "spoiler": false
+  }
+}

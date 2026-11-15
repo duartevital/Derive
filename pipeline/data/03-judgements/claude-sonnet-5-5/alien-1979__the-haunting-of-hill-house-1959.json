@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-haunting-of-hill-house-1959",
+  "a": "alien-1979",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread built from restraint is shared, but it fits most horror, and Alien shows its creature while Hill House never explains its terrors.",
+    "evidence_a": "Long silences and slow steps toward the egg chamber",
+    "evidence_b": "The hand held in the dark",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared dread is generic to horror, and the two works differ on whether the threat is shown or an external, knowable creature.",
+    "spoiler": false
+  }
+}

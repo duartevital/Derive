@@ -1,0 +1,25 @@
+{
+  "pair": "abbey-road-1969__pornography-1982",
+  "a": "abbey-road-1969",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is that each was framed as a farewell statement, which fits many final albums, and their sound, mood and construction are opposites (polished warmth versus claustrophobic self-loathing).",
+    "evidence_a": "Abbey Road's side-long medley as a closing statement",
+    "evidence_b": "Pornography's mountain of empty bottles and 'ultimate' final statement",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Making a deliberate last statement while the group is privately falling apart is a generic farewell-album trope, not a specific shared idea.",
+    "spoiler": false
+  }
+}

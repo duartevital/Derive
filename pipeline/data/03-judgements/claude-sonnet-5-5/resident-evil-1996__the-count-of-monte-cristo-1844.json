@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__the-count-of-monte-cristo-1844",
+  "a": "resident-evil-1996",
+  "b": "the-count-of-monte-cristo-1844",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Betrayal by a trusted ally appears in both, but it is a common plot device here, and the works differ in tone, structure and aim (survival horror versus engineered revenge).",
+    "evidence_a": "The mole in the elite squad",
+    "evidence_b": "Dantès betrayed by his friends",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Betrayal by someone close is a generic trope and the works handle it in entirely different ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "katamari-damacy-2004__the-little-prince-1943",
+  "a": "katamari-damacy-2004",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared tiny prince and stars are surface motifs, and the works treat value oppositely, with the Katamari's indiscriminate gathering against the Little Prince's singular, tamed rose.",
+    "evidence_a": "The tiny prince rolling the katamari",
+    "evidence_b": "The little prince and his rose",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both pair a small prince with cosmic stakes and a wistful undertone, but this is shared imagery rather than a shared idea.",
+    "spoiler": false
+  }
+}

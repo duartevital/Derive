@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__night-in-the-woods-2017",
+  "a": "atlanta-2016",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Earn and Mae are both dropouts drifting through jokey, melancholy days, but that mix of comedy and unease fits many works. Their settings, causes of dread and looks differ too much for a specific shared idea.",
+    "evidence_a": "Earn, the Princeton dropout with no money or home",
+    "evidence_b": "Mae, the college dropout back in Possum Springs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry melancholy over aimless dropout drift describes countless slice-of-life comedies, so it fails the swap test.",
+    "spoiler": false
+  }
+}

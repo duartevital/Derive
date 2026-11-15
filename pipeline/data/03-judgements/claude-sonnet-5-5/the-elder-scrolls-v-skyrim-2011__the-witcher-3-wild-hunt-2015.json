@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-v-skyrim-2011__the-witcher-3-wild-hunt-2015",
+  "a": "the-elder-scrolls-v-skyrim-2011",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared idea of urgent main quests competing with tempting detours is true of nearly any open-world fantasy RPG, and the two tones differ (Skyrim's indifferent grandeur versus Witcher 3's moral unease).",
+    "evidence_a": "Main quest about dragons that can be postponed indefinitely",
+    "evidence_b": "Geralt's search for Ciri competing with side contracts",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is just shared genre: any open-world RPG lets players ignore the main quest.",
+    "spoiler": false
+  }
+}

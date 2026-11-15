@@ -1,0 +1,25 @@
+{
+  "pair": "pulp-fiction-1994__the-marshall-mathers-lp-2000",
+  "a": "pulp-fiction-1994",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Jules and Vincent chat about foot massages and hamburgers on the way to a killing. The Marshall Mathers LP grins through horror comic violence. In each, joke and threat share one breath, so laughter lands beside cruelty.",
+    "evidence_a": "Jules and Vincent's small talk about foot massages and food before shootings",
+    "evidence_b": "The narrator's grinning horror comic violence and dark humor",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Funny menace is common to many crime stories and shock rap, so the shared mood is broad, and the album's menace is confessional rage while the film's is detached irony.",
+    "spoiler": false
+  }
+}

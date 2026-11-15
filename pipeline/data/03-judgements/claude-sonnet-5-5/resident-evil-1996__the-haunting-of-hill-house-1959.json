@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__the-haunting-of-hill-house-1959",
+  "a": "resident-evil-1996",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are isolated-mansion horror with dread and claustrophobia, but that is shared genre and setting, while Resident Evil's corporate bioweapon zombies and Hill House's ambiguous psychological haunting pull in opposite directions.",
+    "evidence_a": "The Spencer mansion hiding a laboratory",
+    "evidence_b": "Hill House regarded as a living thing",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link is only the shared haunted-mansion setting, which any pair of mansion horror works would satisfy.",
+    "spoiler": false
+  }
+}

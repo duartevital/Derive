@@ -1,0 +1,25 @@
+{
+  "pair": "something-wicked-this-way-comes-1962__to-kill-a-mockingbird-1960",
+  "a": "something-wicked-this-way-comes-1962",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is autumn or summer small-town nostalgia, creeping dread and a decent father guiding children, which is shared by many coming-of-age stories and has no concrete mechanism in common.",
+    "evidence_a": "Charles Halloway, the tired father who becomes a fighter",
+    "evidence_b": "Atticus Finch defending a doomed case",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any small-town childhood story with a dark undercurrent and a wise father would fit this line equally well.",
+    "spoiler": false
+  }
+}

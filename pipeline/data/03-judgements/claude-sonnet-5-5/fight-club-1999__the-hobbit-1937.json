@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-hobbit-1937",
+  "a": "fight-club-1999",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The comfortable-home departure and the corrupting grip of possessions appear on both sides, but they are handled in opposite spirits, so the link is generic and would hold for many other works.",
+    "evidence_a": "The narrator's catalogue-furnished apartment",
+    "evidence_b": "Bilbo's round-doored burrow",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Leaving a cosy home for danger is a common adventure pattern, and Fight Club treats comfort as a trap while The Hobbit treats it as something to long for.",
+    "spoiler": false
+  }
+}

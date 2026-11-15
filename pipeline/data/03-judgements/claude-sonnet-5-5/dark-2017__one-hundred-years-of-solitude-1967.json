@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__one-hundred-years-of-solitude-1967",
+  "a": "dark-2017",
+  "b": "one-hundred-years-of-solitude-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Winden's four families replay each other's affairs and griefs in new bodies at different ages. Macondo's Buendías reuse the same names and temperaments, so each newborn re-enacts an ancestor inside one isolated town.",
+    "evidence_a": "Winden's four interlocking families repeating wounds across generations",
+    "evidence_b": "The Buendías' recurring names and temperaments in Macondo",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Many multigenerational family sagas show inherited patterns, and Dark's repetition comes from literal time travel while the novel's comes from temperament and naming.",
+    "spoiler": false
+  }
+}

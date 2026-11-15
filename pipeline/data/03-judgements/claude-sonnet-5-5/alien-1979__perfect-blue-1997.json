@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__perfect-blue-1997",
+  "a": "alien-1979",
+  "b": "perfect-blue-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is creeping dread and bodily revulsion, which many horror works share, and the concerns differ: Alien is about expendable workers and an invading organism, Perfect Blue about a fractured public identity.",
+    "evidence_a": "The chest-bursting scene aboard the Nostromo",
+    "evidence_b": "The doppelgänger in the idol costume",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and revulsion is generic horror territory and would fit many thrillers equally well.",
+    "spoiler": false
+  }
+}

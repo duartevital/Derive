@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__her-2013",
+  "a": "doki-doki-literature-club-2017",
+  "b": "her-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve love for a constructed being, but that is subject matter, and their handling differs: Doki Doki Literature Club! turns a pastel dating setup into horror, while Her treats a voice romance as sincere and gentle.",
+    "evidence_a": "Monika's direct address to the real person",
+    "evidence_b": "Samantha, the voice in Theodore's ear",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea is only that a person falls for a non-human or fictional partner, which fits many works.",
+    "spoiler": false
+  }
+}

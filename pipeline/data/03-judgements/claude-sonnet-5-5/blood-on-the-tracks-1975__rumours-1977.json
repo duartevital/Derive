@@ -1,0 +1,25 @@
+{
+  "pair": "blood-on-the-tracks-1975__rumours-1977",
+  "a": "blood-on-the-tracks-1975",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can heartbreak become public art and still stay private? Dylan denies that the songs on Blood on the Tracks are confessional while dropping hints. On Rumours, Fleetwood Mac's ex-couples sing their splits at each other.",
+    "evidence_a": "Dylan insisting the Blood on the Tracks songs aren't confessional while hinting they are",
+    "evidence_b": "Rumours' ex-couples performing and answering each other's breakup songs in the studio",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are simply famous 1970s breakup albums, so the pairing is obvious, and the approaches differ (denial and code versus open, mutual answering).",
+    "spoiler": false
+  }
+}

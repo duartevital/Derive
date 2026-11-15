@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-chronic-1992",
+  "a": "the-big-sleep-1939",
+  "b": "the-chronic-1992",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both sit in Los Angeles with casual menace, but Marlowe's weary, oppressive dread differs from the Chronic's swaggering, hazy party warmth, so the link is mostly setting.",
+    "evidence_a": "Marlowe's investigation of the Sternwood household",
+    "evidence_b": "Drawled gunplay over swampy bass",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared Los Angeles setting and low-key threat are category-level, and the moods (bitter melancholy versus swaggering conviviality) actually diverge.",
+    "spoiler": false
+  }
+}

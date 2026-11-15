@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-breath-of-the-wild-2017__the-wonderful-wizard-of-oz-1900",
+  "a": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only a broad fantasy-quest frame, while Breath of the Wild's amnesia, free exploration and elegiac ruin contrast with Oz's linear, brisk, colour-coded road and its humbug ruler.",
+    "evidence_a": "Link, waking after a hundred years",
+    "evidence_b": "Dorothy on the yellow brick road",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a journey across a magical land, but that is only genre and setting.",
+    "spoiler": false
+  }
+}

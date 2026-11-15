@@ -1,0 +1,25 @@
+{
+  "pair": "klara-and-the-sun-2021__the-green-knight-2021",
+  "a": "klara-and-the-sun-2021",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature bargains and sacrifice, but Klara's faith in the sun and Gawain's beheading pact work differently, so the link is only a loose shared motif.",
+    "evidence_a": "Klara's bargain with the sun",
+    "evidence_b": "The beheading pact with the Green Knight",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Klara bargains with an unknowing power out of naive hope, while Gawain is bound to a known challenger and learns to face death unprotected, so the bargains share a word and little else.",
+    "spoiler": false
+  }
+}

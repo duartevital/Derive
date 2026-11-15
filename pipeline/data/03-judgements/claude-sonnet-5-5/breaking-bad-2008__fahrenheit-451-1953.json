@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__fahrenheit-451-1953",
+  "a": "breaking-bad-2008",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow an ordinary man who breaks from his job and home, but Walter White's slide into crime and Montag's awakening against book-burning point in opposite directions, so no specific shared idea holds.",
+    "evidence_a": "Walter White, the mild chemistry teacher turned criminal",
+    "evidence_b": "Montag, the fireman who burns books",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any story of a man changing under pressure would fit this link, so it fails the swap test.",
+    "spoiler": false
+  }
+}

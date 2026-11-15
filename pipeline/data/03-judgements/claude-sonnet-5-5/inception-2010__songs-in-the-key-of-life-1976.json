@@ -1,0 +1,25 @@
+{
+  "pair": "inception-2010__songs-in-the-key-of-life-1976",
+  "a": "inception-2010",
+  "b": "songs-in-the-key-of-life-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.728,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Inception is a tense, melancholy heist about guilt and dream layers, while Songs in the Key of Life is a sprawling, joyful, spiritual survey of a life, so they share no specific idea beyond a vague nostalgia.",
+    "evidence_a": "Cobb's longing for his children",
+    "evidence_b": "Tender nostalgia of a mother's call",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nostalgia and parenthood appear in countless works, so the link would pass the swap test for almost any sentimental pair.",
+    "spoiler": false
+  }
+}

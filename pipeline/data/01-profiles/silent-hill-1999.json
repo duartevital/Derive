@@ -1,0 +1,80 @@
+{
+  "id": "silent-hill-1999",
+  "qid": "Q753164",
+  "title": "Silent Hill",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Silent_Hill_(video_game)",
+    "revision_id": 1383495704
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Town as externalized nightmare",
+        "note": "A fog-bound, emptied town periodically peels into a rusted, bloodied alternate reality that turns out to be one tortured girl's inner world."
+      },
+      {
+        "label": "Ordinary parent against the uncanny",
+        "note": "The protagonist is an untrained everyman who tires quickly, aims badly and never stops searching for a missing adopted child."
+      },
+      {
+        "label": "Fractured identity and split soul",
+        "note": "The child he seeks is revealed as half of a divided person, so the object of his love is also the thing he is told to destroy."
+      },
+      {
+        "label": "Complicity of institutions and addiction",
+        "note": "Medical staff, a drug supply and a cult's ritual together enable a child's prolonged, secret suffering."
+      },
+      {
+        "label": "Reality as possibly a dying dream",
+        "note": "The protagonist questions whether he is already dead, and the bleakest outcome confirms the whole ordeal as a dying mind's invention."
+      },
+      {
+        "label": "Faith used as manipulation",
+        "note": "A devout guide hands over a protective charm while steering him into delivering her own daughter to a ritual."
+      }
+    ],
+    "questions": [
+      "Is a parent's love still love when the child he searches for turns out to be someone else's suffering?",
+      "Can a person who is complicit through weakness or addiction be forgiven, or only pitied?",
+      "If the world around you may be a dream, do your choices inside it still carry moral weight?"
+    ],
+    "mood": [
+      {
+        "label": "Claustrophobic dread",
+        "note": "Visibility is kept to a few steps by fog and darkness, so threats arrive without warning."
+      },
+      {
+        "label": "Helpless vulnerability",
+        "note": "The protagonist's labored breathing and shaky aim keep him feeling underpowered at every encounter."
+      },
+      {
+        "label": "Desolate melancholy",
+        "note": "Out-of-season snow, an empty town and the sorrowful revelations about a suffering child give the dread a grieving undertone."
+      },
+      {
+        "label": "Unsettling disorientation",
+        "note": "Sudden shifts from ordinary streets to a rusted, bloodied reality leave the ground feeling unreliable."
+      }
+    ],
+    "aesthetic": "Grey fog and near-darkness dominate, with a narrow flashlight beam and bursts of radio static as the only guides. The alternate reality is rusted metal, grating and blood, cold and corroded. Sound is industrial: abrasive, mechanical noise that was mistaken for a malfunction, set against a single tango at the close.",
+    "narrative": "It opens with a crash and a missing child, then proceeds as a search through locations that each add a fragment of a hidden history. Allies appear and drop out, and the central truth about the child's origin is withheld until near the end. Several different endings are possible, depending on whether certain people were saved, ranging from a dying-dream collapse to an escape with an infant, plus one absurd outlier.",
+    "world": "A small, deserted American resort town blanketed in fog and unseasonal snow, with a school, hospital, church and lakeside area. It periodically slips into a darker, corroded parallel realm shaped by a cult's ritual and a girl's suffering.",
+    "symbols": [
+      "Fog swallowing the streets",
+      "Rusted metal and blood-stained grating",
+      "Radio static warning of danger",
+      "Out-of-season snow",
+      "Church bells drawing him onward",
+      "A charm that neutralizes the girl's powers"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The 'resort town' and 'lakeside area' framing is lightly inferred from the vacation premise and a Resort Area mention.",
+      "The tango's closing placement is from the ending-theme note; its mood is not stated."
+    ]
+  }
+}

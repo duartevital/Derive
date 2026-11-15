@@ -1,0 +1,78 @@
+{
+  "id": "rashomon-1950",
+  "qid": "Q135465",
+  "title": "Rashomon",
+  "medium": "film",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Rashomon",
+    "revision_id": 1385107247
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Self-flattering lies about oneself",
+        "note": "Each witness, including the dead man speaking through a medium, rewrites the same killing so that they appear brave, honorable or victimized, so that even confession serves vanity."
+      },
+      {
+        "label": "Truth unrecoverable from testimony",
+        "note": "Four incompatible accounts of one death are presented with no authoritative arbiter, and the supposedly honest fourth account is itself shown to be tainted by a concealed theft."
+      },
+      {
+        "label": "Shame and the ruined woman",
+        "note": "The wife's violation is treated by the men as a question of status and ownership, and each version assigns her a different role: defender, victim, fickle schemer or taunting instigator."
+      },
+      {
+        "label": "Faith in people tested by cynicism",
+        "note": "A monk who has lost belief in humanity and a mocking commoner who assumes everyone is selfish frame the story, and the conflict is settled by one act of care rather than by argument."
+      },
+      {
+        "label": "Dishonor beneath heroic codes",
+        "note": "The duel is clumsy, unwilling and pathetic in the last version, which strips the warrior ideal of the nobility the earlier versions claimed."
+      }
+    ],
+    "questions": [
+      "If everyone lies to preserve their self-image, can any account of an event be trusted, or is the truth only what each person can bear?",
+      "Is a small lie or theft by a basically decent person different in kind from the lies of the guilty?",
+      "Can a single act of compassion justify faith in people after a demonstration of their selfishness?"
+    ],
+    "mood": [
+      {
+        "label": "Corrosive unease",
+        "note": "Every confident story is undermined by the next, leaving the person experiencing it suspicious of each narrator."
+      },
+      {
+        "label": "Oppressive, rain-soaked dread",
+        "note": "A relentless downpour and a ruined gate give the telling a damp, heavy, claustrophobic weight."
+      },
+      {
+        "label": "Tentative, fragile relief",
+        "note": "The ending offers a modest gesture of kindness, and the rain stopping suggests a lifting without fully resolving anything."
+      },
+      {
+        "label": "Hypnotic tension",
+        "note": "Repetition of the same event in new versions builds a trance-like, accusatory suspense."
+      }
+    ],
+    "aesthetic": "Stark contrast between a dark, sodden ruin in heavy rain and a forest dappled with harsh sunlight glaring through branches. Movement and image carry much of the telling, in a manner close to silent work, while a repeating, gradually building rhythmic orchestral figure drives the forest episodes. Textures are wet timber, rope, mud and sweat, with stylized, almost theatrical performances.",
+    "narrative": "A frame of three men sheltering from rain interrupts and recasts a sequence of testimonies: bandit, wife, dead husband via a medium, then a witness who admits he lied. Each version replays the same core events with shifted blame, and the final account withholds its most damaging detail until a cynic deduces it. It closes back at the frame with an abandoned infant, a small act of adoption, and the rain ending.",
+    "world": "Heian-era Kyoto, a period of ruin and lawlessness, split between a decaying city gate where people wait out a storm and a sunlit forest where a murder took place. A court hears testimony, and a spirit medium can summon the dead to speak.",
+    "symbols": [
+      "Ruined gate in a downpour",
+      "Sun glaring through forest branches",
+      "Dagger that goes missing",
+      "Abandoned baby with amulet",
+      "Rain stopping at the end",
+      "Spirit medium speaking for the dead"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Sunlight glaring through branches described as dappled forest light and harsh contrast, from general knowledge of the visuals beyond the text's mention of pointing the camera at the sun",
+      "Repeating rhythmic orchestral figure building (inferred from the Boléro-like music mentioned; the build is general knowledge)",
+      "Stylized, almost theatrical performances",
+      "Heian-era described as ruin and lawlessness"
+    ]
+  }
+}

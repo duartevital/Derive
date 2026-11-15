@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-guardian-2016__the-remains-of-the-day-1989",
+  "a": "the-last-guardian-2016",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both hold back emotion and look back from old age, but that is a common register. The game's restraint serves a slowly earned bond, while the book's restraint is self-deception, so no specific shared idea holds.",
+    "evidence_a": "Old man's retrospective frame and sparse muted score",
+    "evidence_b": "Stevens's formal, restrained recollection of the past",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Restrained melancholy and a recollection frame are shared by many works, and the two stories differ in what that restraint does.",
+    "spoiler": false
+  }
+}

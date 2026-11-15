@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__klara-and-the-sun-2021",
+  "a": "blade-runner-2049-2017",
+  "b": "klara-and-the-sun-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "K treats a remembered wooden horse as proof of a real birth. Klara treats the sun as a benefactor whose favour she can win. These artificial heroes build private faith from fragments and stake everything on it.",
+    "evidence_a": "K's belief that the wooden toy horse memory proves he was born",
+    "evidence_b": "Klara's faith in the sun as a living benefactor",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "K's belief rests on a planted memory while Klara's rests on observed rituals, so the two kinds of faith differ more than the line admits.",
+    "spoiler": false
+  }
+}

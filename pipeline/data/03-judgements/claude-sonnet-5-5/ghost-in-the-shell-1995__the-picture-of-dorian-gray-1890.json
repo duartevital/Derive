@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__the-picture-of-dorian-gray-1890",
+  "a": "ghost-in-the-shell-1995",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both split a person from a body, but one asks whether any authentic self remains and the other is about moral cost and hypocrisy, so the shared idea is only a loose surface parallel.",
+    "evidence_a": "Motoko's replaceable prosthetic body",
+    "evidence_b": "Dorian's portrait that ages in his place",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The body and image split serves opposite questions, identity doubt versus evaded conscience, so the link would mislead.",
+    "spoiler": false
+  }
+}

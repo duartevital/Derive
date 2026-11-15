@@ -1,0 +1,25 @@
+{
+  "pair": "stardew-valley-2016__yume-nikki-2004",
+  "a": "stardew-valley-2016",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use plotless daily loops and pixel art, but that is shared genre and form, while their moods, one cosy and one dreadful, pull in opposite directions.",
+    "evidence_a": "Four 28-day seasons loop",
+    "evidence_b": "Wake, write, sleep loop with hub of doors",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Plotless looping structure and pixel art are common across many indie games, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

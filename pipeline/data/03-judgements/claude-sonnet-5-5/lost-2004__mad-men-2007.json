@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__mad-men-2007",
+  "a": "lost-2004",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both slowly reveal characters' pasts, but Lost's island mysteries and fate-versus-chance puzzle have no counterpart in Mad Men's period character study, so the link is generic backstory structure.",
+    "evidence_a": "Flashbacks to each survivor's life before the crash",
+    "evidence_b": "Don Draper's gradually revealed stolen identity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many dramas reveal hidden pasts gradually, so the shared idea would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

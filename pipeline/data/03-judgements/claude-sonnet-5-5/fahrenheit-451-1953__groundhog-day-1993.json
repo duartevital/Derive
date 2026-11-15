@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__groundhog-day-1993",
+  "a": "fahrenheit-451-1953",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a complacent man changed by outside pressure, but Montag's numbness comes from a society's chosen comfort and Phil's from a private loop, so the link is only a generic awakening arc.",
+    "evidence_a": "Montag's nightly walks with Clarisse",
+    "evidence_b": "Phil Connors repeating Groundhog Day",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The awakening-of-a-complacent-man arc fits countless stories, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

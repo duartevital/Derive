@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__the-castle-1926",
+  "a": "catch-22-1961",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Catch-22 is a rule quoted by every officer but never produced. In The Castle, K. is held by records the officials call perfect, though a clerical mix-up summoned him. Each outsider fights an authority whose logic cannot be checked.",
+    "evidence_a": "The Catch-22 rule that is quoted but never produced",
+    "evidence_b": "K., the surveyor summoned by a clerical mix-up, and the castle's \"flawless\" records",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pairing absurdist bureaucracy novels is an obvious move, and the Catch-22 rule is a closed logical loop while the Castle's opacity is reverent and quasi-religious.",
+    "spoiler": false
+  }
+}

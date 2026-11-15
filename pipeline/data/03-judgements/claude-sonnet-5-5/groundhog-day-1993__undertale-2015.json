@@ -1,0 +1,25 @@
+{
+  "pair": "groundhog-day-1993__undertale-2015",
+  "a": "groundhog-day-1993",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do acts matter when they can be undone? Phil Connors relives one day and tries theft and seduction before kindness. Undertale offers Spare or kill in every encounter, though a reload can erase the result.",
+    "evidence_a": "Phil Connors repeating the same day, first exploiting then helping people",
+    "evidence_b": "The Spare or kill choice in every encounter, with reloading possible",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Undertale's reset is a game mechanic that later runs remember, while Groundhog Day's loop is unexplained, so the consequence-free premise only partly matches.",
+    "spoiler": false
+  }
+}

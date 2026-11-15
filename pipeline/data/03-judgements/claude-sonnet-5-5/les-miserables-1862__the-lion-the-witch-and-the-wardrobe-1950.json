@@ -1,0 +1,25 @@
+{
+  "pair": "les-miserables-1862__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "les-miserables-1862",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does mercy outrank a law that is perfectly valid? Valjean is given the silver candlesticks he stole instead of being sent back to prison. The Witch claims traitor Edmund's life under the Deep Magic, and an older rule stands against her.",
+    "evidence_a": "Valjean given the silver candlesticks he stole",
+    "evidence_b": "The Witch's claim on Edmund under the Deep Magic",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Grace overriding law is a common Christian-inflected motif, and the two handle it differently, one through human kindness and the other through cosmic substitution.",
+    "spoiler": false
+  }
+}

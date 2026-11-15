@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__the-stranger-1942",
+  "a": "metal-gear-solid-1998",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A stealth game about cloned soldiers and deceptive radio voices shares no specific idea with a detached, sun-struck trial story about a man who will not perform feeling.",
+    "evidence_a": "Snake and the hidden virus he carries",
+    "evidence_b": "Meursault at his mother's vigil",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both feature a man defined by a role others impose on him, but this is too loose to hold up as a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "melodrama-2017__siamese-dream-1993",
+  "a": "melodrama-2017",
+  "b": "siamese-dream-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Melodrama stacks voices and pulsing synths, then drops to plain piano. Siamese Dream layers guitars dozens of times into a wall, then hushes into sweet passages. Each makes heartbreak sound glossy and lush.",
+    "evidence_a": "Stacked voices and pulsing synths against plain piano",
+    "evidence_b": "Guitars layered dozens of times into a wall, against hushed sweet passages",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Maximalist production with big-to-quiet dynamics over sad material is common, and the two sound very different (synth pop against fuzz guitar).",
+    "spoiler": false
+  }
+}

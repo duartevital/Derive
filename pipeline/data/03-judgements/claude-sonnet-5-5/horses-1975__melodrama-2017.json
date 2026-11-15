@@ -1,0 +1,25 @@
+{
+  "pair": "horses-1975__melodrama-2017",
+  "a": "horses-1975",
+  "b": "melodrama-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Horses turns mourning into a raw, stripped-down charge to revive rock, while Melodrama frames one breakup as a glossy party night, so grief and shifting voices are the only overlap and they are handled in opposite ways.",
+    "evidence_a": "Horses let loose after reins are pulled",
+    "evidence_b": "The house party",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both albums use a single voice to take on several selves and both end in release, but that is too generic to separate them from many other albums.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__persona-1966",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "persona-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Does closeness to another person threaten the self? Shinji's force fields work as emotional walls while a hidden plan aims to merge all souls. Alma the talker and Elisabet the mute grow alike until their faces overlay.",
+    "evidence_a": "Force fields as emotional walls and the plan to merge all souls",
+    "evidence_b": "Alma and Elisabet's overlaid faces",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Evangelion treats merging as a proposed cure for loneliness while Persona treats it as a drain on identity, so the shared idea is looser than it sounds.",
+    "spoiler": false
+  }
+}

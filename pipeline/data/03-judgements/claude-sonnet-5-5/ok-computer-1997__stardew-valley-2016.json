@@ -1,0 +1,25 @@
+{
+  "pair": "ok-computer-1997__stardew-valley-2016",
+  "a": "ok-computer-1997",
+  "b": "stardew-valley-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn away from corporate speed, but that is a generic anti-corporate escape, and the dread of OK Computer and the cosy contentment of Stardew Valley are opposite in mood and handling.",
+    "evidence_a": "The closing instruction to slow down",
+    "evidence_b": "The protagonist quitting a corporate job for the inherited farm",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Slowing down is only an instruction in one work and a whole way of living in the other, so the link is a loose thematic echo.",
+    "spoiler": false
+  }
+}

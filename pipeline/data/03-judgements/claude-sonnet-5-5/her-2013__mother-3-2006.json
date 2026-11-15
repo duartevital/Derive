@@ -1,0 +1,25 @@
+{
+  "pair": "her-2013__mother-3-2006",
+  "a": "her-2013",
+  "b": "mother-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend tender sadness with gentle humor and soft pastel looks, but that is a broad tonal overlap, and Her's quiet intimacy and Mother 3's slapstick-beside-death tragedy are different experiences.",
+    "evidence_a": "Theodore's tender melancholy with Samantha's voice",
+    "evidence_b": "Mother 3's whimsical sorrow with puns beside death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many gentle, melancholy works share soft humor and pastel palettes, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

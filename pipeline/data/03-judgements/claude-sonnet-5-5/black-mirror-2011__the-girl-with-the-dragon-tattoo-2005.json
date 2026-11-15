@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__the-girl-with-the-dragon-tattoo-2005",
+  "a": "black-mirror-2011",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread, but that is a generic thriller mood, and the settings, themes and structures otherwise differ, so no specific shared idea survives the swap test.",
+    "evidence_a": "Black Mirror's step-by-step slide into a trap",
+    "evidence_b": "The pressed flowers sent each birthday",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared creeping dread is too generic to justify a line between an anthology about technology and a Swedish crime novel.",
+    "spoiler": false
+  }
+}

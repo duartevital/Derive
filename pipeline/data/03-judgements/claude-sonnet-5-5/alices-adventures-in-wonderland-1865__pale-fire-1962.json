@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__pale-fire-1962",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "pale-fire-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair wordplay with a dark undercurrent, but Alice's dream-logic and mock trial have little in common with Pale Fire's annotated edition and contested authorship, so the link stays at general tone.",
+    "evidence_a": "Alice's puns and the Queen's beheading orders",
+    "evidence_b": "Kinbote's anagrams and notes on the poem",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Playful language over menace describes many literary comedies, so the pairing rests on a loose tonal resemblance.",
+    "spoiler": false
+  }
+}

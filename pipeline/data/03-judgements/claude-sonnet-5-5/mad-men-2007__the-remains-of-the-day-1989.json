@@ -1,0 +1,25 @@
+{
+  "pair": "mad-men-2007__the-remains-of-the-day-1989",
+  "a": "mad-men-2007",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Don Draper sells desire to others but never shows his own. Stevens, butler of Darlington Hall, treats dignity as hiding every feeling. Each man's flawless professional manner stands in for a life he never admits wanting.",
+    "evidence_a": "Don Draper, the ad man who sells desire but cannot name what he wants",
+    "evidence_b": "Stevens, the butler who equates dignity with suppressing feeling",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Emotionally repressed professionals who hide behind a role are common in period drama, and Don's concealment is about a secret past while Stevens's is about class duty.",
+    "spoiler": false
+  }
+}

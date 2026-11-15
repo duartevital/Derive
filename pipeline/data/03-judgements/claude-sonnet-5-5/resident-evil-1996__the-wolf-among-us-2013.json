@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__the-wolf-among-us-2013",
+  "a": "resident-evil-1996",
+  "b": "the-wolf-among-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic (a hidden threat among trusted people, compromised institutions), while the tone, structure and play differ: scarcity-driven survival horror in a mansion versus a neon noir murder mystery driven by dialogue.",
+    "evidence_a": "Umbrella's bioweapons lab under the mansion",
+    "evidence_b": "Bigby Wolf's investigation in Fabletown",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Any mystery or horror with a traitor and a corrupt organisation would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

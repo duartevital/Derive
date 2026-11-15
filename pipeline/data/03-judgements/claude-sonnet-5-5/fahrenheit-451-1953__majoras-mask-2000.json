@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__majoras-mask-2000",
+  "a": "fahrenheit-451-1953",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Mildred's wall screens numb people by design, while Clock Town's festival-planning residents are simply carrying on, so the shared idea of ignoring looming doom is generic and the causes differ.",
+    "evidence_a": "Mildred and her friends numbed by wall-sized screens",
+    "evidence_b": "Clock Town preparing its festival under the descending moon",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Ignoring approaching disaster is a common trope, and Fahrenheit 451 blames chosen distraction while Majora's Mask shows ordinary denial.",
+    "spoiler": false
+  }
+}

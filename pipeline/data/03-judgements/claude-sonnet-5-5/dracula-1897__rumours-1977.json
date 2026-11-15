@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__rumours-1977",
+  "a": "dracula-1897",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.726,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a multi-voiced telling, but Dracula's pooled diaries build a case against an unseen enemy while Rumours' three writers answer each other about one breakup, so the shared idea is too thin.",
+    "evidence_a": "Dracula's letters, diaries and ship's log",
+    "evidence_b": "Rumours' three songwriters answering each other",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many multi-perspective works share this structure, and the purposes of the voices differ completely.",
+    "spoiler": false
+  }
+}

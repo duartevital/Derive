@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-of-us-2013__the-walking-dead-2012",
+  "a": "the-last-of-us-2013",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does protecting a child mean hardening her? Joel, who lost his own daughter, ends up guarding Ellie and watching her kill to survive. Lee, a convict, teaches Clementine to defend herself.",
+    "evidence_a": "Joel guarding fourteen-year-old Ellie, traumatised by her first self-defence kill",
+    "evidence_b": "Lee, a convicted man, preparing the orphaned Clementine to defend herself",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is an obvious pairing of two zombie-era games with a damaged man guarding a girl, and the shared idea is a familiar surrogate-parent trope.",
+    "spoiler": false
+  }
+}

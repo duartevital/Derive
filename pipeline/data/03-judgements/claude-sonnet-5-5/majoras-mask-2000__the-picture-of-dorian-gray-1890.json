@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-picture-of-dorian-gray-1890",
+  "a": "majoras-mask-2000",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Majora's Mask centers on a looping countdown to doom and the sorrows of minor townspeople, while Dorian Gray centers on hidden moral cost and hedonist corruption, so only loose overlaps like masks and portraits exist.",
+    "evidence_a": "The corrupting Majora's Mask",
+    "evidence_b": "Dorian's aging portrait",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "A corrupting object that carries a hidden moral burden is a common motif, and here the mask amplifies grief while the portrait absorbs sin, so the mechanisms differ.",
+    "spoiler": false
+  }
+}

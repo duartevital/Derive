@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__groundhog-day-1993",
+  "a": "earthbound-1994",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a jokey surface with dread, but that tonal blend is common in comedies, and EarthBound's cosmic hatred and Groundhog Day's time loop do not share a concrete mechanism.",
+    "evidence_a": "Cheery, quirky warmth over the cosmic menace of Giygas",
+    "evidence_b": "Gallows humor in Phil's repeated Groundhog Day loop",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Comic-over-dread is a generic tonal pairing, and the works differ in structure, scale and what the dread is about.",
+    "spoiler": false
+  }
+}

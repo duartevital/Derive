@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__metroid-prime-2002",
+  "a": "inscryption-2021",
+  "b": "metroid-prime-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold backstory and make the player assemble it from clues, but that is common to many games, and Inscryption's cursed-file obsession and rule-shifting hosts have no real counterpart in Metroid Prime's scan-and-gate exploration.",
+    "evidence_a": "The buried floppy disk and the clues about it",
+    "evidence_b": "Scanned fragments about the vanished bird-like civilization",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Withheld, clue-based storytelling is a generic game trait, and the two works treat it with different tone and purpose.",
+    "spoiler": false
+  }
+}

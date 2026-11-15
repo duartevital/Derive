@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__taxi-driver-1976",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve a rescue and some dread, but Meg's love-driven rescue in an earnest cosmic fable and Travis's self-serving rescue in a feverish urban study share no specific idea.",
+    "evidence_a": "Camazotz and its synchronised bouncing balls",
+    "evidence_b": "Travis Bickle's cab and diary voice-over",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Rescue plots and unease are too generic to link these, and the tones are opposite: earnest consolation against ironic, complicit dread.",
+    "spoiler": false
+  }
+}

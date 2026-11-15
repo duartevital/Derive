@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__until-dawn-2015",
+  "a": "batman-arkham-asylum-2009",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Fear gets aimed at you, not just the hero. Scarecrow's toxin nightmares fake a breakdown of the screen itself to rattle you. Dr. Hill's interviews turn you into a patient whose fears and choices get profiled.",
+    "evidence_a": "Scarecrow's fear-toxin nightmare sequences",
+    "evidence_b": "Dr. Hill's direct-address therapy interviews",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mechanisms differ: Scarecrow's tricks are one-off scares aimed at the hero's mind, while Dr. Hill's sessions are a framing device that analyses the person playing.",
+    "spoiler": false
+  }
+}

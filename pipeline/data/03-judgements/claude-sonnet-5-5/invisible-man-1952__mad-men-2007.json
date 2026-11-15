@@ -1,0 +1,25 @@
+{
+  "pair": "invisible-man-1952__mad-men-2007",
+  "a": "invisible-man-1952",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a reinvented self freedom or erasure? Invisible Man's narrator, in hat and dark glasses, is taken for the shapeshifting Rinehart. Don Draper builds his life on a name taken from a dead officer.",
+    "evidence_a": "Narrator's hat and dark glasses, mistaken for Rinehart",
+    "evidence_b": "Don Draper's name taken from a dead officer",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "In Invisible Man the false identity is imposed by others' misreading, while Don Draper chooses his deliberately, so the shared question is framed more loosely than the works treat it.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__fahrenheit-451-1953",
+  "a": "dr-strangelove-1964",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are Cold War warnings that end in nuclear destruction, but Strangelove is about rigid deterrence machinery and Fahrenheit 451 is about a public choosing comfort over books, so the shared idea stays at era and category.",
+    "evidence_a": "The doomsday machine nobody was told about",
+    "evidence_b": "Guy Montag burning books",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The only real overlap is a nuclear ending and Cold War anxiety, which is era and spoiler, not a shared idea.",
+    "spoiler": false
+  }
+}

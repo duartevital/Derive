@@ -1,0 +1,25 @@
+{
+  "pair": "the-chronic-1992__yes-minister-1980",
+  "a": "the-chronic-1992",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both profiles list \"uneasy complicity\", but it comes from different sources (a smooth groove over street violence versus confiding asides on bureaucratic scheming), so the link is a shared label and not a shared experience.",
+    "evidence_a": "The groove over gunplay on The Chronic",
+    "evidence_b": "Sir Humphrey's confiding asides in Yes Minister",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The overlap is a shared mood label with no common concrete mechanism, and it would hold for many unrelated works that make cruelty or cynicism enjoyable.",
+    "spoiler": false
+  }
+}

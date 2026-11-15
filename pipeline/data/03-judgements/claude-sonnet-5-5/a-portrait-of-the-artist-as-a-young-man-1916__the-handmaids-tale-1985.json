@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__the-handmaids-tale-1985",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve religious authority pressing on an individual, but Stephen's refusal of church and nation and Offred's survival under a theocracy are different stories, so the link is shared subject matter rather than a shared idea.",
+    "evidence_a": "Stephen Dedalus and the hell sermon",
+    "evidence_b": "Offred and the regime's scripture-based control",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Religious oppression and a dry, ironic first-person voice appear in many novels, so the pairing rests on category.",
+    "spoiler": false
+  }
+}

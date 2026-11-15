@@ -1,0 +1,25 @@
+{
+  "pair": "the-bell-jar-1963__the-thing-1982",
+  "a": "the-bell-jar-1963",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and white and cold, but that is generic enclosure, and the Bell Jar's inner depression and the Thing's external paranoia about imitation do not share a specific idea.",
+    "evidence_a": "The glass jar pressing down",
+    "evidence_b": "The Antarctic station cut off by storms",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobia and sterile whiteness are shared by many works, so the link would pass for countless other pairs.",
+    "spoiler": false
+  }
+}

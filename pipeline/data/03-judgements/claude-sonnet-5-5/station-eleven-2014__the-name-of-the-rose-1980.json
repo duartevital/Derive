@@ -1,0 +1,25 @@
+{
+  "pair": "station-eleven-2014__the-name-of-the-rose-1980",
+  "a": "station-eleven-2014",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do chains of coincidence mean anything, or do we impose pattern afterward? A borrowed cigarette links strangers across decades in one. William of Baskerville reads the abbey's deaths as signs to be deduced in the other.",
+    "evidence_a": "The borrowed cigarette and the comic linking strangers",
+    "evidence_b": "William of Baskerville reading the abbey deaths as signs",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Pattern versus accident is a common literary question, and the two works answer it through very different devices, a mosaic of connections versus a detective's deduction.",
+    "spoiler": false
+  }
+}

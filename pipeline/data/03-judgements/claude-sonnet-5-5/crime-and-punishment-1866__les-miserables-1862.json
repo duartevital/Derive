@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__les-miserables-1862",
+  "a": "crime-and-punishment-1866",
+  "b": "les-miserables-1862",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A man sealed off from others is reached by undeserved kindness. Valjean is turned by the bishop's gift of the silver candlesticks. Raskolnikov is drawn back by Sonya, a poor prostitute whose faith he cannot argue away.",
+    "evidence_a": "Sonya's faith reaching the isolated Raskolnikov",
+    "evidence_b": "The bishop's silver candlesticks given to Valjean",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Redemption through another person's compassion is a staple of 19th-century social novels, and the pairing is the obvious one anyone would make.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__apocalypse-now-1979",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "apocalypse-now-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both move through episodic encounters with absurd authority, but Alice's playful nonsense and Apocalypse Now's institutional war madness share only a loose structure that fits many journey stories.",
+    "evidence_a": "Queen of Hearts' constant beheading orders",
+    "evidence_b": "the river journey toward Kurtz",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The episodic descent and arbitrary-authority overlap is generic, and the tones (whimsical comedy versus moral horror) are opposed.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mad-men-2007__mulholland-drive-2001",
+  "a": "mad-men-2007",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is an invented self an escape or a debt? Don Draper lives under a name taken from a dead officer while his craft sells polished images. In Mulholland Drive, Betty's glossy Hollywood dream cannot keep the past out.",
+    "evidence_a": "Don Draper's name taken from a dead officer",
+    "evidence_b": "Betty's idealized Hollywood fantasy, with the past leaking through",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Mad Men is realist and Mulholland Drive is dream logic, so the shared idea of a constructed self is broad and the link rests on a late reveal about Betty's fantasy.",
+    "spoiler": true
+  }
+}

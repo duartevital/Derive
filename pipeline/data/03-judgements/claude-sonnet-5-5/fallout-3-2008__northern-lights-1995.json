@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__northern-lights-1995",
+  "a": "fallout-3-2008",
+  "b": "northern-lights-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "A sheltered young person leaving home to follow a parent's trail is a common quest shape, and the parents' goals and the tone of each work differ too much for a specific shared idea.",
+    "evidence_a": "The Vault Dweller tracing their father",
+    "evidence_b": "Lyra's journey north toward her father",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both open with a sheltered youth who learns a parent's hidden purpose through others' accounts, but that holds for many quest stories.",
+    "spoiler": false
+  }
+}

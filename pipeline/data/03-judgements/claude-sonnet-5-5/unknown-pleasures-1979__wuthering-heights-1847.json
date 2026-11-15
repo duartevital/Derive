@@ -1,0 +1,25 @@
+{
+  "pair": "unknown-pleasures-1979__wuthering-heights-1847",
+  "a": "unknown-pleasures-1979",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a shared sense of claustrophobic dread and a bleak northern English setting, which is mood and place rather than a specific shared idea, and it would hold for many gothic or post-punk works.",
+    "evidence_a": "Claustrophobic dread of the album's sealed-in, monotone pressure",
+    "evidence_b": "Snowed-in rooms and the ghost at the window",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cold, austere, withheld post-punk and a sprawling 19th-century revenge saga share only a generic gothic gloom and a northern setting.",
+    "spoiler": false
+  }
+}

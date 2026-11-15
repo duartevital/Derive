@@ -1,0 +1,25 @@
+{
+  "pair": "heart-of-darkness-1899__the-picture-of-dorian-gray-1890",
+  "a": "heart-of-darkness-1899",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A polished surface survives by hiding its cost elsewhere. Dorian's vices collect in a portrait locked in an upstairs room. The ivory company's noble rhetoric sits beside dying labourers left out of sight in ravines.",
+    "evidence_a": "Dying labourers left in ravines behind the ivory company's noble rhetoric",
+    "evidence_b": "Dorian's portrait hidden in the locked upstairs room",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Hypocrisy behind a respectable front is a common Victorian theme, and the portrait is a supernatural device while the ravines are plain colonial violence, so the parallel is loose.",
+    "spoiler": false
+  }
+}

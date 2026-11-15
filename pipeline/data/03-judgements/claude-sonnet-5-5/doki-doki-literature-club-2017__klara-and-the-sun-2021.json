@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__klara-and-the-sun-2021",
+  "a": "doki-doki-literature-club-2017",
+  "b": "klara-and-the-sun-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask what is owed to beings made to serve people, but that is a generic made-to-serve theme, and the works differ: one is about characters built to please a player, the other about a companion's loyalty and disposal.",
+    "evidence_a": "Characters who exist only to be played",
+    "evidence_b": "Klara, the loyal android companion",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any story about artificial servants or constructed beings raises the same question of obligation, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

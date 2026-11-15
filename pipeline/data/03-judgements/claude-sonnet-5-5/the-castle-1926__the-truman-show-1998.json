@@ -1,0 +1,25 @@
+{
+  "pair": "the-castle-1926__the-truman-show-1998",
+  "a": "the-castle-1926",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an unseen controlling system around one man, but K struggles to get in through opaque bureaucracy while Truman is trapped by staged comfort, so the shared idea stays generic.",
+    "evidence_a": "K., the surveyor, seeking access to the Castle",
+    "evidence_b": "Truman, living in the staged town of Seahaven",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The works invert each other: one man fights to enter, the other to leave, and opacity versus manufactured transparency are different mechanisms.",
+    "spoiler": false
+  }
+}

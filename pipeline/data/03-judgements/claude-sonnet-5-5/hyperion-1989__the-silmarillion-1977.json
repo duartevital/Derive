@@ -1,0 +1,25 @@
+{
+  "pair": "hyperion-1989__the-silmarillion-1977",
+  "a": "hyperion-1989",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Deathlessness that is grasped at turns into diminishment. Hyperion's cruciform parasite revives its hosts as ever worse copies. The sea-kings of Númenor in The Silmarillion reach for immortality and instead shorten their own lives.",
+    "evidence_a": "The cruciform parasite that revives hosts as degrading copies",
+    "evidence_b": "The sea-kings of Númenor grasping for deathlessness",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The Númenor episode is a minor strand of The Silmarillion, and the parasite is technological resurrection while Númenor is a hubristic grab for immortality, so the parallel is loose.",
+    "spoiler": false
+  }
+}

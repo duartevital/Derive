@@ -1,0 +1,25 @@
+{
+  "pair": "sorry-to-bother-you-2018__the-picture-of-dorian-gray-1890",
+  "a": "sorry-to-bother-you-2018",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Cassius's borrowed white voice is a economic survival tactic under capitalism, while Dorian's borrowed philosophy is a hedonist's corruption, so the shared idea of a man paying a hidden moral cost for success stays too generic.",
+    "evidence_a": "Cassius's borrowed white voice",
+    "evidence_b": "Dorian's portrait that ages in secret",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both are rise-and-fall tales with a hidden cost, which fits many works, and the motives and mechanisms differ completely.",
+    "spoiler": false
+  }
+}

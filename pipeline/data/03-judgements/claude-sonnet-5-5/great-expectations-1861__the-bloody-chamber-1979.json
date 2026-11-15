@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__the-bloody-chamber-1979",
+  "a": "great-expectations-1861",
+  "b": "the-bloody-chamber-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared gothic decay, such as Miss Havisham's stopped-clock mansion and the Bloody Chamber's dusty castles, is genre texture, and the moral concerns and narrative shapes differ.",
+    "evidence_a": "Miss Havisham's stopped-clock mansion with rotting wedding dress",
+    "evidence_b": "Decaying gothic mansions and castles",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Gothic decay and a wedding motif are common to many Victorian and neo-Gothic works, so the link says little about these two.",
+    "spoiler": false
+  }
+}

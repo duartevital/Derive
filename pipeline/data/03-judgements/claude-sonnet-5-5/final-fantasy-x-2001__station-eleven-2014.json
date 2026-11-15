@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__station-eleven-2014",
+  "a": "final-fantasy-x-2001",
+  "b": "station-eleven-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Elegiac tenderness with dread and a hopeful close is shared, but it fits many post-catastrophe stories, and the concrete elements (a pilgrimage of summoners versus a travelling theatre troupe) do not meet on one idea.",
+    "evidence_a": "The ritual sending of the dead in Spira",
+    "evidence_b": "The Travelling Symphony performing Shakespeare",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn on mourning and meaning after catastrophe, but one works through ritual and the other through art, so the link stays at the level of general tone.",
+    "spoiler": false
+  }
+}

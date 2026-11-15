@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__planescape-torment-1999",
+  "a": "atlanta-2016",
+  "b": "planescape-torment-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix wry humour with melancholy in a strange world, but that is a broad tonal match, and their doubles differ (Atlanta's racialised reflections versus Planescape's own past selves).",
+    "evidence_a": "Bleached-skin recluse double",
+    "evidence_b": "Tattoos left as messages by past selves",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Doubles and unstable selfhood are handled for opposite reasons, so the link is only a loose resemblance in tone.",
+    "spoiler": false
+  }
+}

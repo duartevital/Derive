@@ -1,0 +1,25 @@
+{
+  "pair": "illmatic-1994__metal-gear-solid-1998",
+  "a": "illmatic-1994",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.759,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Illmatic's documentary vignettes of Queensbridge and Metal Gear Solid's cloned-soldier infiltration of an Alaskan island share only a loose wariness, which fails the swap test.",
+    "evidence_a": "Brooding vigilance of rooftop lookouts",
+    "evidence_b": "Paranoid tension of being seen while sneaking",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Watchfulness in each work comes from different sources, street danger versus stealth gameplay and betrayal, so the link is superficial.",
+    "spoiler": false
+  }
+}

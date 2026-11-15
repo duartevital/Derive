@@ -1,0 +1,25 @@
+{
+  "pair": "madvillainy-2004__the-breakfast-club-1985",
+  "a": "madvillainy-2004",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.731,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Madvillainy's masked persona and withheld meaning share no specific idea with The Breakfast Club's teenagers shedding labels through confession, so any link would be forced and generic.",
+    "evidence_a": "Metal mask and supervillain persona",
+    "evidence_b": "The essay on who you think you are",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve identity and masks, but Madvillainy hides behind a persona while the film strips labels away, so they point in opposite directions.",
+    "spoiler": false
+  }
+}

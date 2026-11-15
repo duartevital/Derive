@@ -1,0 +1,25 @@
+{
+  "pair": "pale-fire-1962__sorry-to-bother-you-2018",
+  "a": "pale-fire-1962",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Pale Fire's annotator hijacking a dead poet's poem and Sorry to Bother You's borrowed white voice both involve performed or false identity, but the handling, concerns and tone differ too much for a specific shared idea.",
+    "evidence_a": "Kinbote's commentary on the poem",
+    "evidence_b": "Cassius Green's borrowed white voice",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Unreliable identity in one and economic code-switching in the other are unrelated ideas that only share a loose label.",
+    "spoiler": false
+  }
+}

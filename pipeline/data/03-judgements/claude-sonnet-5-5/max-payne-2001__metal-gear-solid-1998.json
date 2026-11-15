@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__metal-gear-solid-1998",
+  "a": "max-payne-2001",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared paranoia, snowy setting and military-experiment conspiracy are genre staples, and the works differ in how they use them: Max Payne is a vengeance story, while Metal Gear Solid is about a manipulated infiltrator.",
+    "evidence_a": "Max Payne's allies with hidden agendas",
+    "evidence_b": "Metal Gear Solid's deceptive radio voices",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Distrust of allies and a snowbound conspiracy would fit many thrillers, so the link adds little.",
+    "spoiler": false
+  }
+}

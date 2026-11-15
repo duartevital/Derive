@@ -1,0 +1,25 @@
+{
+  "pair": "nier-automata-2017__spec-ops-the-line-2012",
+  "a": "nier-automata-2017",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does killing on orders leave the killer unharmed? 2B is an android soldier forbidden to feel. Captain Walker's uniform and commands decay as he pushes on. Each game turns combat into damage done to the fighter.",
+    "evidence_a": "2B, an android soldier forbidden to feel, assigned to kill",
+    "evidence_b": "Captain Walker's decaying uniform and ragged orders",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many war stories show violence harming soldiers, and the two games reach it through very different means (forbidden emotion versus psychological collapse).",
+    "spoiler": false
+  }
+}

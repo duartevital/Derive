@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__frankenstein-1818",
+  "a": "bioshock-2007",
+  "b": "frankenstein-1818",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a general theme of ambitious creation going wrong, and the concrete elements (Rapture's collapse, the Little Sisters versus the creature's abandonment and rejection) do not match in a specific way.",
+    "evidence_a": "Rapture, the underwater utopia in ruins",
+    "evidence_b": "Victor Frankenstein abandoning his creature",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hubristic creation with dire consequences fits many works, and BioShock's manufactured protagonist only matches through a late twist.",
+    "spoiler": false
+  }
+}

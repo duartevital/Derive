@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__the-unbearable-lightness-of-being-1984",
+  "a": "mirror-1975",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both interleave eras and motifs instead of a causal plot, and both set private life against state history, but that fits many modernist Eastern Bloc works, and their moods (hypnotic confession versus wry essayistic distance) diverge.",
+    "evidence_a": "Newsreel cut into the memory fragments",
+    "evidence_b": "Tomas losing his surgeon's profession after the invasion",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Non-linear structure and politics intruding on private life describe countless works from the Soviet sphere, so the link passes no swap test.",
+    "spoiler": false
+  }
+}

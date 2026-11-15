@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-lebowski-1998__the-big-sleep-1939",
+  "a": "the-big-lebowski-1998",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a solution matter if the people and the mood are truer than the plot? Marlowe's small blackmail job and the Dude's ruined rug both snowball through rich households into tangles that matter less than the people in them.",
+    "evidence_a": "The Dude, whose ruined rug sets off a tangled kidnapping plot",
+    "evidence_b": "Marlowe, hired for a small blackmail job that multiplies into killings",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The Coen brothers openly modelled The Big Lebowski on Chandler, so the pairing is obvious and the tonal gap (warm farce versus bitter noir) is large.",
+    "spoiler": false
+  }
+}

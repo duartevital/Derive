@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__lift-your-skinny-fists-like-antennas-to-heaven-2000",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "lift-your-skinny-fists-like-antennas-to-heaven-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow, wordless and awe-inspiring, but that is a broad shared texture, and their feeling diverges (the monolith's cold distance versus the album's communal, defiant uplift).",
+    "evidence_a": "Long wordless stretches over orchestral music",
+    "evidence_b": "Slow crescendos of strings and guitars",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Slow, hypnotic, sparse-voiced awe describes many films and post-rock records, so the link does not single out these two.",
+    "spoiler": false
+  }
+}

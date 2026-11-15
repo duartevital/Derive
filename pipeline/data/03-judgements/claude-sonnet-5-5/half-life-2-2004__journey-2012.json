@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__journey-2012",
+  "a": "half-life-2-2004",
+  "b": "journey-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are wordless, linear trips toward a distant landmark, but Half-Life 2's occupation thriller and Journey's anonymous pilgrimage differ in mood and theme, and the shared structure is common to many games.",
+    "evidence_a": "Silent protagonist heading toward the ruler's tower",
+    "evidence_b": "Wordless traveler heading toward the glowing mountain",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Silent protagonists and linear journeys toward a landmark appear in countless games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

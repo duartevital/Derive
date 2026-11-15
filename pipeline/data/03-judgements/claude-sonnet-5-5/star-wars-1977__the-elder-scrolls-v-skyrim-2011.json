@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-1977__the-elder-scrolls-v-skyrim-2011",
+  "a": "star-wars-1977",
+  "b": "the-elder-scrolls-v-skyrim-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a reluctant chosen hero and a fraying empire, but that is shared fantasy and space-opera category, and the profiles show the destiny handled very differently (Luke's guided initiation versus a postponable prophecy).",
+    "evidence_a": "Luke, the farm boy pulled into the war",
+    "evidence_b": "Prisoner at the executioner's block recognised as dragon-soul bearer",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The chosen-one-by-accident setup is a common trope, so the pairing would hold for countless hero's-journey works.",
+    "spoiler": false
+  }
+}

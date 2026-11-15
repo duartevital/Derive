@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__songs-in-the-key-of-life-1976",
+  "a": "blue-1971",
+  "b": "songs-in-the-key-of-life-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are 1970s song cycles that address a child and draw on one life, but Blue's sparse, wry heartbreak and Songs in the Key of Life's lavish, sunlit celebration share no specific idea beyond the album format.",
+    "evidence_a": "\"Little Green\", the lullaby to a daughter given up",
+    "evidence_b": "The new-child and father songs",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A child song on each album is thin, and the two treat it in opposite ways, so the link is only shared subject matter.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "aftersun-2022__the-walking-dead-2012",
+  "a": "aftersun-2022",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a father figure and a child, but Calum's hidden depression and Lee's protective hardening of Clementine are different ideas, so the link rests on the shared parent-child category.",
+    "evidence_a": "Calum, who hides his depression from his daughter Sophie",
+    "evidence_b": "Lee, who protects and teaches the orphaned Clementine",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about a father and daughter touches protection and loss, so this pairing proves nothing specific.",
+    "spoiler": false
+  }
+}

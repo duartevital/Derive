@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__blood-meridian-1985",
+  "a": "batman-arkham-asylum-2009",
+  "b": "blood-meridian-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a dark antagonist and a hero who resists becoming a monster, but one is an empowered superhero power fantasy with a clear hero and the other denies any stable moral footing, so the shared idea is only loose resemblance.",
+    "evidence_a": "Batman declining the Titan mutation",
+    "evidence_b": "the kid's flicker of mercy against Judge Holden",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Refusing to become the monster is a generic hero-versus-villain trope, and the two works treat it in opposite ways, as a triumph in one and a cause of ruin in the other.",
+    "spoiler": false
+  }
+}

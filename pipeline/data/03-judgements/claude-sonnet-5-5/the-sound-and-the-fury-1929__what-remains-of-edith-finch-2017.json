@@ -1,0 +1,25 @@
+{
+  "pair": "the-sound-and-the-fury-1929__what-remains-of-edith-finch-2017",
+  "a": "the-sound-and-the-fury-1929",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A family's ruin is told in separate pieces, each with its own voice and style. Benjy's mind blurs past and present. Each sealed Finch bedroom opens a different account. Either way the truth must be pieced together.",
+    "evidence_a": "Benjy's section, in which past and present blur, among three brothers' distinct voices",
+    "evidence_b": "The sealed Finch bedrooms, each opening an episode in its own form",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Fragmented multi-perspective family stories are a common structure, and the two differ in that one uses sequential narrators while the other is an anthology framed by a walk through a house.",
+    "spoiler": false
+  }
+}

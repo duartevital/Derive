@@ -1,0 +1,25 @@
+{
+  "pair": "the-handmaids-tale-1985__the-sound-and-the-fury-1929",
+  "a": "the-handmaids-tale-1985",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use fragmented first-person accounts that withhold key facts, but this is common in modernist and dystopian fiction, and the Handmaid's regime and Faulkner's family decline share no specific idea.",
+    "evidence_a": "The narrator, who withholds her real name and tells her story through flashbacks",
+    "evidence_b": "Four out-of-order sections with the absent sister never given a voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Withheld facts and shifting time frames are generic literary devices, so the pairing fits many novels.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mad-men-2007__picnic-at-hanging-rock-1975",
+  "a": "mad-men-2007",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show polished, restrictive period societies hiding unease, but that is shared category, and Mad Men's reinvented identity and Picnic's unexplained vanishing share no specific idea.",
+    "evidence_a": "Don Draper's stolen name",
+    "evidence_b": "The vanishing at Hanging Rock",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Repression under rigid propriety is a generic period-drama trait and the works handle it in different ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__the-crying-of-lot-49-1966",
+  "a": "journey-2012",
+  "b": "the-crying-of-lot-49-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Journey is a earnest wordless pilgrimage with a clear emotional arc, while The Crying of Lot 49 is a paranoid satirical puzzle with no resolution, so the shared quest and silence are only loose category overlap.",
+    "evidence_a": "The traveler's pilgrimage toward the glowing mountain",
+    "evidence_b": "Oedipa's search for the muted post horn",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a lone seeker reading hidden signs in a lost system's remnants, but that is generic quest structure and the tones are opposed.",
+    "spoiler": false
+  }
+}

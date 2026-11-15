@@ -1,0 +1,25 @@
+{
+  "pair": "persona-1966__the-haunting-of-hill-house-1959",
+  "a": "persona-1966",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared claustrophobic intimacy and uncertain perspective are common to isolated psychological dramas, and the guilt over motherhood differs in kind (a rejected child versus resentment of an invalid mother), so no specific shared idea survives the swap test.",
+    "evidence_a": "Alma and Elisabet in the seaside cottage",
+    "evidence_b": "Eleanor in Hill House",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn on a woman's repressed guilt toward a mother figure in an isolated place with ambiguous reality, which may be more than generic mood.",
+    "spoiler": false
+  }
+}

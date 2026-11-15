@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__limbo-2010",
+  "a": "hereditary-2018",
+  "b": "limbo-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread with sparse sound and sudden violence, but that is a shared horror register, and their subjects, looks and structures differ.",
+    "evidence_a": "The family home with its clicks and droning silences",
+    "evidence_b": "The dark forest with its hidden bear traps",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Creeping dread and sudden shocks describe most horror, so the line would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

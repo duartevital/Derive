@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__fleabag-2016",
+  "a": "earthbound-1994",
+  "b": "fleabag-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Jokes giving way to sudden sorrow and occasional direct address are shared, but this is a common tragicomic habit, and EarthBound's teasing frame-breaks differ from Fleabag's confidant asides, which are central to its grief story.",
+    "evidence_a": "EarthBound's quirky humour swinging into sudden poignancy",
+    "evidence_b": "Fleabag's raucous humour undercut by sorrow",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Humour curdling into sorrow describes countless tragicomedies, and the fourth-wall address serves different purposes in each work.",
+    "spoiler": false
+  }
+}

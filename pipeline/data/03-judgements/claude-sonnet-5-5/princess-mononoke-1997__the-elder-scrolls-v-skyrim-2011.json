@@ -1,0 +1,25 @@
+{
+  "pair": "princess-mononoke-1997__the-elder-scrolls-v-skyrim-2011",
+  "a": "princess-mononoke-1997",
+  "b": "the-elder-scrolls-v-skyrim-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are only shared genre traits (fantasy, outcasts, cold wilderness, nature-as-gods), and Mononoke's progress-versus-nature tragedy has no real counterpart in Skyrim's prophecy and civil-war plot.",
+    "evidence_a": "Ashitaka's cursed arm",
+    "evidence_b": "Dragonborn absorbing dragon souls",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Power that comes with a cost to the hero is too loose a link, since Skyrim's soul-absorbing is a reward and not a curse.",
+    "spoiler": false
+  }
+}

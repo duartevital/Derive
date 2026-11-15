@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__fahrenheit-451-1953",
+  "a": "boyhood-2014",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Boyhood's drifting, climax-free years and Fahrenheit 451's urgent dystopian diatribe share only loose ideas like a quiet hopeful ending and a protagonist awakened by others, which fit many works.",
+    "evidence_a": "Mason's year-by-year growth with no turning point",
+    "evidence_b": "Montag's walks with Clarisse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The two works differ in tone, structure and subject, so any link would be forced.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__the-shawshank-redemption-1994",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve institutions that shape the self, but Stephen refuses church and school by choice while Andy and Red are literally imprisoned, so the shared idea is only a broad category.",
+    "evidence_a": "Stephen Dedalus refusing church, school and nation",
+    "evidence_b": "Shawshank's walls that define the inmates",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The institution-as-cage link is generic, and the two works treat it in opposite ways: one is a chosen exile, the other is enforced confinement.",
+    "spoiler": false
+  }
+}

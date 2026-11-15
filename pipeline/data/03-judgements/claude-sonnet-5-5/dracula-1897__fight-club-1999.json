@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__fight-club-1999",
+  "a": "dracula-1897",
+  "b": "fight-club-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are a feverish pace and charged male intimacy, but these are generic labels and the works handle them in unrelated ways, so no specific shared idea survives the swap test.",
+    "evidence_a": "Count Dracula's possessiveness over his male guest",
+    "evidence_b": "Tyler Durden's charismatic pull on the narrator",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A vampire who seduces and a charismatic double who recruits both turn a man's will against him, but this is too loose to hold without relying on Fight Club's twist.",
+    "spoiler": false
+  }
+}

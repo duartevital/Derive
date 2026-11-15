@@ -1,0 +1,25 @@
+{
+  "pair": "the-walking-dead-2012__until-dawn-2015",
+  "a": "the-walking-dead-2012",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you be blamed for a decision made in seconds? Lee's timed dialogue choices in The Walking Dead count silence as a choice. Until Dawn's no-reload rule makes every snap decision permanent, so the guilt lands on you.",
+    "evidence_a": "Lee's timed dialogue choices where silence counts as a choice",
+    "evidence_b": "Until Dawn's strict no-reload rule and timed decisions",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Timed, irreversible choices are a standard trait of choice-driven interactive dramas, so this may be genre mechanics more than a shared idea.",
+    "spoiler": false
+  }
+}

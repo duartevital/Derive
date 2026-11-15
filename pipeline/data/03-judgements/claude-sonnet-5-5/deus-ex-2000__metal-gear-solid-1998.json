@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__metal-gear-solid-1998",
+  "a": "deus-ex-2000",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you trust a mission when those directing you hide its real purpose? JC Denton takes orders from UNATCO. Solid Snake takes them from a radio support team. Their handlers hold back facts until the briefing proves false.",
+    "evidence_a": "JC Denton, agent of the counter-terror agency UNATCO, whose employers hide the plague's cause",
+    "evidence_b": "Solid Snake, guided by a radio support team that withholds the mission's real purpose",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Handler betrayal is a common conspiracy-thriller trope, and the two are an obvious pairing as stealth-leaning games of the same era.",
+    "spoiler": true
+  }
+}

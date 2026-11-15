@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__violator-1990",
+  "a": "kid-a-2000",
+  "b": "violator-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does sorrow still matter if nobody says what caused it? Kid A buries it in vocoded voices and scrambled phrases. Violator hides it behind a polished pop sheen and the image of a perfectly formed void.",
+    "evidence_a": "Kid A's vocoded voice and randomly reassembled phrases",
+    "evidence_b": "Violator's \"perfectly formed void\" and unexplained melancholy",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Kid A is fragmentary and deliberately hard to read while Violator is sleek and hook-driven, so the shared unexplained sorrow may be too generic to carry the line.",
+    "spoiler": false
+  }
+}

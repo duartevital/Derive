@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__metal-gear-solid-1998",
+  "a": "dishonored-2012",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared handler betrayal only appears through late twists, and the rest (stealth play, grim tone with playful tricks) is genre category that many stealth games share.",
+    "evidence_a": "The resistance that poisons the framed bodyguard",
+    "evidence_b": "Support team hiding the hidden virus from the hero",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Being betrayed by your own handlers is a common stealth and espionage trope, and here it depends on spoilers.",
+    "spoiler": false
+  }
+}

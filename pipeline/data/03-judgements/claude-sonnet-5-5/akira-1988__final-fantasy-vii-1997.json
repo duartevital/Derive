@@ -1,0 +1,25 @@
+{
+  "pair": "akira-1988__final-fantasy-vii-1997",
+  "a": "akira-1988",
+  "b": "final-fantasy-vii-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (a neon megacity, secret lab experiments, a power-mad product of the lab) are genre staples, and the stronger ties such as the false identity or the weak friend's resentment do not match on both sides.",
+    "evidence_a": "Government experiments on children who become psychic weapons",
+    "evidence_b": "Lab-made antagonist infused with alien cells",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many cyberpunk and sci-fi works pair a megacity with lab-made human weapons, so the link says little about these two.",
+    "spoiler": false
+  }
+}

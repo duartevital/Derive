@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__taxi-driver-1976",
+  "a": "resident-evil-1996",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share claustrophobic isolation, but that is a generic mood. Resident Evil's mansion horror and rationed survival have little in common with Taxi Driver's journal-narrated psychological spiral.",
+    "evidence_a": "The mansion with locked doors",
+    "evidence_b": "Travis's night-shift cab and diary voice-over",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a generic sense of isolation and dread, which fits many horror and thriller works.",
+    "spoiler": false
+  }
+}

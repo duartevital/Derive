@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__hades-2020",
+  "a": "bioshock-2007",
+  "b": "hades-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both hide the protagonist's true parentage, but in BioShock that is a late twist and the works differ in mood, structure and tone, so the link rests on a reveal and a loose resemblance.",
+    "evidence_a": "The protagonist's fabricated parentage and implanted past",
+    "evidence_b": "Zagreus's falsified parentage and the forbidden name of his mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden parentage is a common trope, and the BioShock side only appears through its late twist.",
+    "spoiler": false
+  }
+}

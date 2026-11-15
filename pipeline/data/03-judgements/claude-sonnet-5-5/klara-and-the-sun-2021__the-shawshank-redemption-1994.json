@@ -1,0 +1,25 @@
+{
+  "pair": "klara-and-the-sun-2021__the-shawshank-redemption-1994",
+  "a": "klara-and-the-sun-2021",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Klara's faith in the sun is a bargain with an unknowing power, while Andy's hope in Shawshank is patient labour with a rock hammer, so the shared word \"hope\" hides different ideas and tones.",
+    "evidence_a": "Klara's faith in the sun",
+    "evidence_b": "Andy's rock hammer and tunnel",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both use an observing narrator who does not fully know the protagonist's plans, but that is a common device and not a specific shared idea.",
+    "spoiler": false
+  }
+}

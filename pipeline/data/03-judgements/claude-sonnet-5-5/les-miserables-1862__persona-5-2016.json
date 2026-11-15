@@ -1,0 +1,25 @@
+{
+  "pair": "les-miserables-1862__persona-5-2016",
+  "a": "les-miserables-1862",
+  "b": "persona-5-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature outlaws set against unjust institutions, but Valjean's quiet redemption through mercy and the Phantom Thieves' stylish, morally murky vigilantism are handled in very different ways, so the link stays at genre-level rebellion.",
+    "evidence_a": "Valjean, the convict hunted across decades",
+    "evidence_b": "The Phantom Thieves and their calling cards",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any story about outlaws versus corrupt authority would fit this line equally well.",
+    "spoiler": false
+  }
+}

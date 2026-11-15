@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__silent-hill-1999",
+  "a": "my-neighbor-totoro-1988",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both involve searching for a missing child and a hidden realm tied to a girl, but the tone, handling and purpose are opposite, so the overlap is only a generic premise.",
+    "evidence_a": "Satsuki searching for her missing little sister Mei",
+    "evidence_b": "Harry Mason searching for his missing adopted daughter Cheryl",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A missing-child search is a common premise, and the two works treat it with opposite moods and meanings.",
+    "spoiler": false
+  }
+}

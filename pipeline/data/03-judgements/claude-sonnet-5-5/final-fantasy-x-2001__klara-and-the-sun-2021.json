@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__klara-and-the-sun-2021",
+  "a": "final-fantasy-x-2001",
+  "b": "klara-and-the-sun-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a tender, sacrificial journey and a gentle sorrow, but the sacrifice in one is a corrupt institutional rite and in the other a private bargain with the sun, so the shared idea stays too generic.",
+    "evidence_a": "The pilgrimage's sacrificial rite",
+    "evidence_b": "Klara's bargain with the sun",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared sacrifice and elegiac mood describe many tragic stories and the two handle faith and sacrifice in opposite ways.",
+    "spoiler": false
+  }
+}

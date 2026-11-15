@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__heavy-rain-2010",
+  "a": "dark-2017",
+  "b": "heavy-rain-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a missing child, grief and damage passed between generations, which is shared subject matter, and Winden's looping time and Heavy Rain's ticking-clock investigation are handled in very different ways.",
+    "evidence_a": "Winden's four families repeating wounds across generations",
+    "evidence_b": "The Origami Killer reenacting his childhood trauma",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many crime and mystery stories pair a missing child with inherited trauma, so the link would hold for countless other works.",
+    "spoiler": false
+  }
+}

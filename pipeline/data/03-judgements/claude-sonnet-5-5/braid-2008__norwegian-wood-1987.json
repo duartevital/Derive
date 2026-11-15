@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__norwegian-wood-1987",
+  "a": "braid-2008",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are wistful and regretful, but Braid's time-rewind puzzles and unreliable pursuer narration have no counterpart in Norwegian Wood's plain, trustworthy grief over a friend's suicide, so the link is only a general melancholy.",
+    "evidence_a": "Braid's regretful narrating voice and acoustic music",
+    "evidence_b": "Norwegian Wood's calm, reminiscent grief",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Melancholy and regret in retrospect fit countless works, and Norwegian Wood does not question its narrator's reliability the way Braid does.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2-2018__the-shawshank-redemption-1994",
+  "a": "red-dead-redemption-2-2018",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas of redemption for guilty men and a leader whose preached virtue is hollow are real but generic, and they differ in handling, since Arthur's redemption is self-sacrifice and Red's is parole.",
+    "evidence_a": "Arthur Morgan, a violent enforcer reassessing his deeds",
+    "evidence_b": "Red, the guilty narrator, and Warden Norton quoting scripture",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Redemption of a guilty man and a hypocritical authority figure appear in countless crime and western stories, so the link would pass for many other pairs.",
+    "spoiler": false
+  }
+}

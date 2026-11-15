@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__neuromancer-1984",
+  "a": "bioshock-2007",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Atlas guides Jack through Rapture with friendly radio objectives. Case takes orders from his patron Armitage under a poison timer. In each, the helpful guide hides who is really steering the hero, and the story withholds it.",
+    "evidence_a": "Atlas, the friendly voice supplying objectives to Jack",
+    "evidence_b": "Armitage, the patron who hired Case with a poison timer",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The hidden-controller guide is a familiar trope, and the two controllers work in very different ways, one by hypnosis and one by a puppeteering AI.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__wuthering-heights-1847",
+  "a": "jane-eyre-1847",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps (Gothic dread, a ghostly voice or window, a cruel childhood, Yorkshire moors) are shared era, genre and setting, and the two books handle love and childhood wounds in opposite ways.",
+    "evidence_a": "The locked attic and the voice calling across miles",
+    "evidence_b": "The ghost at the window",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pairing of two 1847 Gothic Brontë novels would be justified by the same generic Gothic and moorland features.",
+    "spoiler": false
+  }
+}

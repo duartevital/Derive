@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__the-castle-1926",
+  "a": "nineteen-eighty-four-1949",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Authority that protects its infallibility through paperwork. Winston feeds contradicting records into the memory hole. The Castle calls its files flawless, though a clerical mix-up is the reason K. the surveyor is there.",
+    "evidence_a": "Winston's job feeding records into the memory hole",
+    "evidence_b": "The Castle's flawless files and the mix-up that summoned K.",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The Party rewrites records on purpose to control truth, while the Castle's paperwork is muddled by opacity, so the shared idea papers over very different mechanisms.",
+    "spoiler": false
+  }
+}

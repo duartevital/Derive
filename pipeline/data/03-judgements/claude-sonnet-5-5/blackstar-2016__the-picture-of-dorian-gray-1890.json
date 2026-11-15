@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-picture-of-dorian-gray-1890",
+  "a": "blackstar-2016",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Masks and withheld confession appear in both, but they are handled in opposite ways, and the link is loose enough to fit many works about personas and hidden lives.",
+    "evidence_a": "The refrain \"I can't give everything away\"",
+    "evidence_b": "Dorian's portrait in the locked upstairs room",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Blackstar's persona-play is a chosen artistic mask, while Dorian's double life is a moral concealment, so the two ideas only share a loose word.",
+    "spoiler": false
+  }
+}

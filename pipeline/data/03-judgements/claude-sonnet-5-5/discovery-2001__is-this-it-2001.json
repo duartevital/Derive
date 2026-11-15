@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__is-this-it-2001",
+  "a": "discovery-2001",
+  "b": "is-this-it-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can an artificial surface carry real feeling? Daft Punk's vocoded and pitch corrected voices sing of longing. The Strokes' filtered, distant vocal and rigid machine drumming let melancholy seep through the cool.",
+    "evidence_a": "Vocoded, pitch-corrected voices singing about longing",
+    "evidence_b": "Filtered, distant vocal over rigid machine-like drumming",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two albums answer the question from opposite directions, glossy excess versus dry restraint, so the shared question may be too loose to count as a real kinship.",
+    "spoiler": false
+  }
+}

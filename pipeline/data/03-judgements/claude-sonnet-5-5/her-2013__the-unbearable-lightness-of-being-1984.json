@@ -1,0 +1,25 @@
+{
+  "pair": "her-2013__the-unbearable-lightness-of-being-1984",
+  "a": "her-2013",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone love one person fully while sharing themselves with many others? Samantha, the voice who loves hundreds, says it deepens her love for Theodore. Tomas, the surgeon, insists sex and love are separate while Tereza cannot live with that.",
+    "evidence_a": "Samantha, the operating system who says loving many deepens her love for Theodore",
+    "evidence_b": "Tomas, the surgeon who separates love from sex, and Tereza's torment",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Samantha's multiplicity is about an AI's scale of attention while Tomas's is ordinary infidelity, so the two situations differ in kind.",
+    "spoiler": false
+  }
+}

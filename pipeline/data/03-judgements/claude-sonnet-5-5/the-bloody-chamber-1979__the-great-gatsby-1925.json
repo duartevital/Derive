@@ -1,0 +1,25 @@
+{
+  "pair": "the-bloody-chamber-1979__the-great-gatsby-1925",
+  "a": "the-bloody-chamber-1979",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show wealth hiding rot beneath glittering surfaces, but Carter's marriage-as-predation and women turning predator share no specific handling with Gatsby's class, lost time and careless money.",
+    "evidence_a": "The wealthy husband who collects his young bride",
+    "evidence_b": "Gatsby's lavish parties and the valley of ashes",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Glamour masking moral decay is generic and true of many works about the rich.",
+    "spoiler": false
+  }
+}

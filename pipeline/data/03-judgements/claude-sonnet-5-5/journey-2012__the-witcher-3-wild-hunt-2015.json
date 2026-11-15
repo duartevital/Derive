@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__the-witcher-3-wild-hunt-2015",
+  "a": "journey-2012",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are long journeys with melancholy and ruins, but Journey's wordless anonymous pilgrimage and Geralt's talky, choice-laden search for Ciri share only genre-level traits.",
+    "evidence_a": "The traveler's pilgrimage toward the glowing mountain",
+    "evidence_b": "Geralt's search for Ciri",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "A journey through ruins with melancholy tone fits countless games, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

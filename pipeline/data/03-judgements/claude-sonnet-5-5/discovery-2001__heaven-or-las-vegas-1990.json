@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__heaven-or-las-vegas-1990",
+  "a": "discovery-2001",
+  "b": "heaven-or-las-vegas-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both have glossy, saturated sound and expressive treated voices, but Discovery's vocoded lyrics and unironic nostalgic joy differ from the invented syllables and the joy-masking-ruin tension of Heaven or Las Vegas, so the overlap stays generic.",
+    "evidence_a": "Vocoded, pitch-corrected voices",
+    "evidence_b": "Alien-tongue syllables",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Processed voices carrying emotion is common to much electronic and dream pop, and the two albums use the voice for opposite purposes.",
+    "spoiler": false
+  }
+}

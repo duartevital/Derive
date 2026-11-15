@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__random-access-memories-2013",
+  "a": "discovery-2001",
+  "b": "random-access-memories-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a synthetic voice carry real longing? Discovery's vocoded and pitch-corrected voices sing of yearning. Random Access Memories gives a vocoded voice that cannot remember its own name, singing over sparse piano.",
+    "evidence_a": "Discovery's vocoded, pitch-corrected voices singing about longing",
+    "evidence_b": "The vocoded voice that cannot remember its own name over sparse piano",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is the duo's signature vocoder device, so it mostly restates the shared creators rather than a separate idea.",
+    "spoiler": false
+  }
+}

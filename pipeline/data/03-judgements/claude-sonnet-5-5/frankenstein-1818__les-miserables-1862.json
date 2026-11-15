@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__les-miserables-1862",
+  "a": "frankenstein-1818",
+  "b": "les-miserables-1862",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does cruelty make monsters and kindness make good men? Valjean, hardened by nineteen years as a convict, is turned by a stranger's mercy. Frankenstein's creature, gentle and self-taught, is turned bitter by rejection for his looks.",
+    "evidence_a": "The creature, self-educated and kind, rejected for his appearance",
+    "evidence_b": "Valjean, hardened convict turned by undeserved kindness",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Sympathy for the outcast shaped by society is a common 19th-century theme, and the pairing is fairly obvious.",
+    "spoiler": false
+  }
+}

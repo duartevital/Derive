@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__fight-club-1999",
+  "a": "a-clockwork-orange-1962",
+  "b": "fight-club-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.883,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Alex's witty direct address makes his beatings sound like fun. Tyler Durden's charm and the thrill of the basement fistfights pull in the narrator the same way. Violence seduces before it costs anything.",
+    "evidence_a": "Alex's charming direct-address narration of rapes and beatings",
+    "evidence_b": "Tyler Durden's charm and the basement fistfights",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Charming violent narrators and seductive menace appear in many antihero stories, so the pairing is fairly obvious and the mood link is broad.",
+    "spoiler": false
+  }
+}

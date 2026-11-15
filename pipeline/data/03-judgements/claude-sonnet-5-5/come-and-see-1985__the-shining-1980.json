@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__the-shining-1980",
+  "a": "come-and-see-1985",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build sustained dread and disorientation, but that is shared genre feel, while the worlds, looks and handling of violence (muddy wartime witnessing versus a symmetrical haunted hotel) have no specific shared idea.",
+    "evidence_a": "Boy's hallucinatory shock after the bombing",
+    "evidence_b": "Overlook Hotel's impossible architecture",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and withheld resolution describe countless horror and war films, so the line would pass the swap test for many other works.",
+    "spoiler": false
+  }
+}

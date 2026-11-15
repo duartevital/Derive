@@ -1,0 +1,80 @@
+{
+  "id": "mass-effect-2007",
+  "qid": "Q275960",
+  "title": "Mass Effect",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Mass_Effect_(video_game)",
+    "revision_id": 1384155106
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Cycles of extinction and harvest",
+        "note": "Civilization is revealed as a stage in a recurring 50,000-year cull, with the apparent infrastructure of progress (transit network, seat of government) actually being the trap's machinery."
+      },
+      {
+        "label": "Institutions that refuse evidence",
+        "note": "The governing council dismisses the protagonist's proof and warnings, so the hero must act outside sanctioned authority and even take the ship without permission."
+      },
+      {
+        "label": "Mind control as quiet corruption",
+        "note": "Allies and adversaries are being slowly indoctrinated by the machine intelligence, and one antagonist sincerely believes serving it will save organic life."
+      },
+      {
+        "label": "Sacrifice decided by the protagonist",
+        "note": "Key losses (a squad member, a rival ally, a fleet carrying the governing body) hinge on choices the protagonist makes, with a cost either way."
+      },
+      {
+        "label": "Newcomer species earning a seat",
+        "note": "Humanity is the youngest member of the galactic community, and its standing rises or becomes dominant depending on whom the protagonist chose to save."
+      },
+      {
+        "label": "Inherited ruins and warnings",
+        "note": "A vanished older civilization leaves behind visions, beacons, a preserved machine intelligence and sabotaged devices that must be decoded to understand the threat."
+      }
+    ],
+    "questions": [
+      "Is a person's trust in a corrupt or blind institution worth keeping when it will not heed proof of catastrophe?",
+      "When saving one group means abandoning another, what justifies the choice, and who is owed the explanation?",
+      "If a vast, indifferent intelligence offers survival through servitude, is submission ever a rational form of rescue?"
+    ],
+    "mood": [
+      {
+        "label": "Escalating dread",
+        "note": "Early hints of a distant cyclical threat grow into a certainty that the enemy is patient, ancient and already inside the structures people trust."
+      },
+      {
+        "label": "Gravity of command",
+        "note": "Decisions land on the protagonist's shoulders with a solemn, sometimes relentlessly serious tone."
+      },
+      {
+        "label": "Companionable warmth",
+        "note": "Time spent with a diverse crew between missions builds attachment and a romantic subplot adds intimacy."
+      },
+      {
+        "label": "Frontier curiosity",
+        "note": "A map of many worlds, most only glimpsed and a few landed on, invites roaming and surveying."
+      }
+    ],
+    "aesthetic": "Cool, polished science-fiction surfaces: starship interiors, glowing interface rings, armored silhouettes, and alien worlds ranging from barren rock to ornate station districts. Orchestral-electronic score and expressive, closely framed faces give conversations a cinematic, dramatic weight, while firefights are brisk with overheating weapons and shields. Density is high in exposition and lore, with long pauses for talk between bursts of action.",
+    "narrative": "A hunt for a rogue agent runs through a chain of planets, each yielding a clue, an ally or a deeper layer of the truth, until the pursuer's master is revealed to be an ancient machine race. Withholding is strong early on, with a slow start and a bewildering setting, then a mid-point mask-drop and a chosen-loss sequence lead to a climactic battle at the seat of power. It ends on a partial victory and a vow, explicitly setting up further chapters.",
+    "world": "The Milky Way in 2183, linked by relay networks left by an extinct elder race and governed by a council of alien species, with humanity newly admitted. Mercenaries, special agents with broad authority, networked synthetic enemies and a hidden machine race shape its stations and colonies.",
+    "symbols": [
+      "Vision-bearing beacon",
+      "Statue concealing a gateway",
+      "Seat of government that is a weapon",
+      "Shielded ship slipping out of command",
+      "Dialogue ring of charm versus intimidation",
+      "Ancient machine awaiting at the galaxy's edge"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Orchestral-electronic score character is inferred from the mention of an 'evocative soundtrack' only; its exact style comes from general knowledge.",
+      "Cool, polished visual palette and glowing interface rings are general-knowledge impressions, not stated in the text."
+    ]
+  }
+}

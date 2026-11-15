@@ -1,0 +1,25 @@
+{
+  "pair": "currents-2015__disintegration-1989",
+  "a": "currents-2015",
+  "b": "disintegration-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Lush melancholy and an unresolved ending are shared, but they are common to many introspective albums, and the sounds differ: Currents is glossy and hi-fi, Disintegration is cold, damp and murky.",
+    "evidence_a": "Currents' smooth synth arrangements with doubtful, guilty lyrics",
+    "evidence_b": "Disintegration's orchestral synth washes around despair",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Sweet sound over sad words and an open ending describe countless albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__mass-effect-2007",
+  "a": "dracula-1897",
+  "b": "mass-effect-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both feature an ancient hidden enemy revealed gradually, but that is a generic horror and sci-fi pattern, and the profiles show different structures: pooled diaries versus a planet-hopping quest.",
+    "evidence_a": "Pooled letters and diaries against the Count",
+    "evidence_b": "Chain of planets yielding clues about the machine race",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared element is only a slowly revealed ancient threat, which fits countless works.",
+    "spoiler": false
+  }
+}

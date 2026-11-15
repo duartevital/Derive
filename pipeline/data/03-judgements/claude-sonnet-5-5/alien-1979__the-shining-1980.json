@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-shining-1980",
+  "a": "alien-1979",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared dread of isolation and the employer-bound worker are loose overlaps, since one is a corporate betrayal story and the other a haunted-place study, and their looks are opposite.",
+    "evidence_a": "The Nostromo crew bound by contract to investigate the signal",
+    "evidence_b": "Jack's given word binding him to the hotel's owners",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Employment is incidental in The Shining, where the real force is the haunted place and Jack's own violence, so the link rests on genre-level isolation and dread.",
+    "spoiler": false
+  }
+}

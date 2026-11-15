@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__the-wall-1979",
+  "a": "come-and-see-1985",
+  "b": "the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show war damaging a young person into numbness, but this fits many war-trauma works, and the specifics differ: Flyora witnesses massacre while Pink builds a wall from private grievances.",
+    "evidence_a": "Flyora's hollowed, aged face after the massacre",
+    "evidence_b": "The wall built brick by brick from Pink's wounds",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared war trauma and lack of catharsis is category-level, and the works treat trauma in opposite ways (external atrocity versus self-built isolation).",
+    "spoiler": false
+  }
+}

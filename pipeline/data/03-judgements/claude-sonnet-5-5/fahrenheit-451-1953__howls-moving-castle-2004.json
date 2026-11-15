@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__howls-moving-castle-2004",
+  "a": "fahrenheit-451-1953",
+  "b": "howls-moving-castle-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have fire and a looming war, but Fahrenheit 451 is about a public numbed into banning books while Howl's Moving Castle is about pacifism and care, so the link is only shared imagery and setting.",
+    "evidence_a": "Montag's firemen burning books",
+    "evidence_b": "Howl's walking house under bomber formations",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fire imagery and a background war are surface overlaps, and the themes and moods point in opposite directions.",
+    "spoiler": false
+  }
+}

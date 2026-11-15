@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__northern-lights-1995",
+  "a": "half-life-2-2004",
+  "b": "northern-lights-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a hero steered by hidden purposes, but Gordon is a voiceless instrument of the G-Man while Lyra is a loud improviser, so the shared idea is too thin and genre-level.",
+    "evidence_a": "The G-Man placing Gordon in stasis",
+    "evidence_b": "The prophecy kept from Lyra",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Lyra acts with her own drive and cunning, so she is not an instrument the way Gordon is.",
+    "spoiler": false
+  }
+}

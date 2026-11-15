@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__fahrenheit-451-1953",
+  "a": "bleak-house-1853",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both condemn a social order, but one targets a faceless legal process that consumes its petitioners and the other a public that chose numbness, so no shared specific idea survives the swap test.",
+    "evidence_a": "The Chancery lawsuit and its piles of paper",
+    "evidence_b": "Montag's book-burning firemen and wall screens",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Diffuse social critique and a shared fire or fog motif do not amount to a comparable handling of one idea.",
+    "spoiler": false
+  }
+}

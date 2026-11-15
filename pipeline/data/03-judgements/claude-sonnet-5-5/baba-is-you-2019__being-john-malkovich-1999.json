@@ -1,0 +1,25 @@
+{
+  "pair": "baba-is-you-2019__being-john-malkovich-1999",
+  "a": "baba-is-you-2019",
+  "b": "being-john-malkovich-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is deadpan treatment of an impossible premise, which fits many absurdist works, and the puzzle logic of rewriting rules has no real counterpart in the film's possession story.",
+    "evidence_a": "Baba Is You's deadpan \"object is another object\" statements",
+    "evidence_b": "The half-height office floor and ticketed portal in Being John Malkovich",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Becoming another thing by rewording a sentence and entering another person's head are only loosely analogous, and the moods differ: cerebral and tidy versus squirming and bleak.",
+    "spoiler": false
+  }
+}

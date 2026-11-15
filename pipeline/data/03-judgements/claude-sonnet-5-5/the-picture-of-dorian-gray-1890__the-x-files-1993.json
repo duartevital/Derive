@@ -1,0 +1,25 @@
+{
+  "pair": "the-picture-of-dorian-gray-1890__the-x-files-1993",
+  "a": "the-picture-of-dorian-gray-1890",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is creeping dread behind a polite surface, which fits many gothic and conspiracy works, and the concrete elements (the ageing portrait, the X-Files' Mulder and Scully) share no specific idea.",
+    "evidence_a": "The hidden ageing portrait in the locked room",
+    "evidence_b": "Mulder and Scully's basement office",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread is a generic label, and the two works' sources of menace (private vice versus a government conspiracy) are unrelated.",
+    "spoiler": false
+  }
+}

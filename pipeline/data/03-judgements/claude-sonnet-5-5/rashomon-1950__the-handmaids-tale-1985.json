@@ -1,0 +1,25 @@
+{
+  "pair": "rashomon-1950__the-handmaids-tale-1985",
+  "a": "rashomon-1950",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Rashomon pits four conflicting self-serving accounts against each other, while The Handmaid's Tale offers one account whose later scholarly framing is a late reveal, so the shared unreliable testimony idea is loose and spoiler-dependent.",
+    "evidence_a": "Four incompatible testimonies of the killing",
+    "evidence_b": "Offred's recorded account examined by scholars",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unverifiable testimony is common to many works, and the two handle it differently: rival vanity-driven versions against a single account.",
+    "spoiler": false
+  }
+}

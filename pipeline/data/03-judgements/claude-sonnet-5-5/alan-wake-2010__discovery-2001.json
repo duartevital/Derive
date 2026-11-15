@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__discovery-2001",
+  "a": "alan-wake-2010",
+  "b": "discovery-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Alan Wake's dangerous authorship and light-versus-dark horror have no real counterpart in Discovery's joyful, sincere reconstruction of childhood pop culture, so any link is surface-level.",
+    "evidence_a": "Alan Wake's manuscript pages that predict events",
+    "evidence_b": "Discovery's vocoded, pitch-corrected voices",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve creation and a dreamlike realm, but that is too generic to support a specific line.",
+    "spoiler": false
+  }
+}

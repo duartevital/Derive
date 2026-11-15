@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-metamorphosis-1915",
+  "a": "fight-club-1999",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature alienated workers in dead-end jobs with deadpan humor, but that is a broad category, and the narrator's rebellion and Gregor's passive self-erasure lead in opposite directions.",
+    "evidence_a": "The narrator's catalogue-furnished life and office job",
+    "evidence_b": "Gregor Samsa's shallow job and family dependence",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works about alienated clerks and deadpan absurdity would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

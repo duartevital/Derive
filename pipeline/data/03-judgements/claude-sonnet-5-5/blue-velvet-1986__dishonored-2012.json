@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__dishonored-2012",
+  "a": "blue-velvet-1986",
+  "b": "dishonored-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Hiding and eavesdropping appear in both, but Jeffrey's closet watching sits under a sunny surface hiding rot, while Dishonored's city is openly diseased, so the link is only generic stealth.",
+    "evidence_a": "Jeffrey watching from the closet",
+    "evidence_b": "Corvo hiding and eavesdropping in plague streets",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any stealth game or thriller with a hiding protagonist would fit the same line.",
+    "spoiler": false
+  }
+}

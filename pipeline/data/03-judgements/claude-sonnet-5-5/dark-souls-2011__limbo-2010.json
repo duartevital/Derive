@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__limbo-2010",
+  "a": "dark-souls-2011",
+  "b": "limbo-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Dark Souls turns each bloodstain into a lesson about the spot where the undead hero died. Limbo's hidden bear traps and saws reveal themselves only by killing the boy. In both, repeated dying is the teacher.",
+    "evidence_a": "Bloodstains marking a death, and mastery through memorising enemy placement",
+    "evidence_b": "The nameless boy's deaths from hidden bear traps and saws",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Learning through repeated death is a common trait of trial-and-error games, so the link is close to a genre trait, and the two works differ greatly in tone and look.",
+    "spoiler": false
+  }
+}

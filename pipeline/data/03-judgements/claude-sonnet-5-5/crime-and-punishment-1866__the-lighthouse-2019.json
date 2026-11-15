@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__the-lighthouse-2019",
+  "a": "crime-and-punishment-1866",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both show a guilty man unravelling in fevered claustrophobia, but that is a broad guilt-and-isolation category, and Raskolnikov's theory of the exempt man has no counterpart in the lighthouse keeper's stolen name.",
+    "evidence_a": "Raskolnikov's coffin-like rented room and fever",
+    "evidence_b": "The younger keeper in the storm-bound lighthouse cottage",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works of guilt in confinement, such as The Tell-Tale Heart or Macbeth, would fit the same sentence equally well.",
+    "spoiler": false
+  }
+}

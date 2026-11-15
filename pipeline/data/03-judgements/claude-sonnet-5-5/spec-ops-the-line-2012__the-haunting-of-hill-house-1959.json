@@ -1,0 +1,25 @@
+{
+  "pair": "spec-ops-the-line-2012__the-haunting-of-hill-house-1959",
+  "a": "spec-ops-the-line-2012",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both unsettle through an unreliable single perspective and creeping dread, but that fits many psychological horror works, and the underlying engines differ: Walker's guilt-driven hallucinations versus Eleanor's ambiguous haunting and longing to belong.",
+    "evidence_a": "Walker's hallucinations and distorted memory",
+    "evidence_b": "Eleanor, the only one who sees most events",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unreliable perception and dread are generic to psychological horror, and the shared guilt theme is handled very differently.",
+    "spoiler": false
+  }
+}

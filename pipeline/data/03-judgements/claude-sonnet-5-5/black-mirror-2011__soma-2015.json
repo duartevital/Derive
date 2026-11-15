@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__soma-2015",
+  "a": "black-mirror-2011",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a copied mind owed the same consideration as the original? Simon's brain scan in SOMA runs in a new body while the original stays behind. Black Mirror's space-crew simulation holds trapped minds that others treat as disposable.",
+    "evidence_a": "Black Mirror's space-crew simulation containing trapped minds",
+    "evidence_b": "Simon's brain scan run in a new body while the original stays behind",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Black Mirror is an anthology, so the copied-mind idea belongs to a few episodes, and SOMA is about continuity of self more than the moral status of copies.",
+    "spoiler": false
+  }
+}

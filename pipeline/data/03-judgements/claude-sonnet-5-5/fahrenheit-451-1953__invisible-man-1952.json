@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__invisible-man-1952",
+  "a": "fahrenheit-451-1953",
+  "b": "invisible-man-1952",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow a loyal insider who is disillusioned and ends up outside society, but that arc is common, and Montag's flight to the exiles differs from the narrator's sealed underground room.",
+    "evidence_a": "Montag, the fireman who turns fugitive",
+    "evidence_b": "The narrator's underground room lit by stolen electricity",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared arc of a loyal insider turning outcast fits many mid-century dystopian and picaresque novels, so it fails the swap test.",
+    "spoiler": false
+  }
+}

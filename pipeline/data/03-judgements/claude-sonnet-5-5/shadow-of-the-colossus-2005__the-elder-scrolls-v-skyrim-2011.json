@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__the-elder-scrolls-v-skyrim-2011",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "the-elder-scrolls-v-skyrim-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn slain giants into the hero's power, but Shadow of the Colossus frames it as a hidden bodily cost with guilt, while Skyrim frames it as a gift, and the shared solitary-wilderness mood is common to many open-world games.",
+    "evidence_a": "Each colossus kill releases essence into the protagonist, paling his skin",
+    "evidence_b": "Absorbing dragon souls to unlock shouts",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The soul-absorbing parallel is superficial, since one work treats it as tragic cost and the other as a power fantasy.",
+    "spoiler": false
+  }
+}

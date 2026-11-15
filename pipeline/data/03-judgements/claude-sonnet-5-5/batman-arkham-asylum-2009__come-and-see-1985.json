@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__come-and-see-1985",
+  "a": "batman-arkham-asylum-2009",
+  "b": "come-and-see-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use hallucinatory disorientation and dread, but this is a generic horror trait, and the Scarecrow nightmares in Arkham Asylum are power-fantasy set pieces while Come and See uses dissociation to show atrocity's damage.",
+    "evidence_a": "Scarecrow's fear toxin hallucinations",
+    "evidence_b": "Flora's deafness and dissociation after the bombing",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared disorientation is superficial, and the works differ completely in tone, purpose and treatment of violence.",
+    "spoiler": false
+  }
+}

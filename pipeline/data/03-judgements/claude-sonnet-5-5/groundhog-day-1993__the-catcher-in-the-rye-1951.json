@@ -1,0 +1,25 @@
+{
+  "pair": "groundhog-day-1993__the-catcher-in-the-rye-1951",
+  "a": "groundhog-day-1993",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is contempt for everyone else a way of avoiding being known? Phil Connors, the weatherman, calls himself a god above the townspeople. Holden Caulfield sorts everyone into phonies. In both, the scorn keeps rebounding on its owner.",
+    "evidence_a": "Phil Connors, the contemptuous weatherman who calls himself a god of the weather",
+    "evidence_b": "Holden Caulfield, who sorts nearly everyone into phonies",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cynical, scornful protagonists are common, and Phil's arc is driven by the time loop, which has no counterpart in Holden's drifting weekend.",
+    "spoiler": false
+  }
+}

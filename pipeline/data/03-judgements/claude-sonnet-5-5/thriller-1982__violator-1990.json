@@ -1,0 +1,25 @@
+{
+  "pair": "thriller-1982__violator-1990",
+  "a": "thriller-1982",
+  "b": "violator-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair a glossy pop surface with dark material and single-ready tracks, but that describes many polished late-century pop albums, and their moods differ: Thriller's playful camp dread against Violator's cold clinical restraint.",
+    "evidence_a": "Thriller's hit-sized tracks with camp horror finale",
+    "evidence_b": "Violator's pop-single pieces over a perfectly formed void",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Pop sheen over darkness and single-shaped tracks is generic to major-label pop albums, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

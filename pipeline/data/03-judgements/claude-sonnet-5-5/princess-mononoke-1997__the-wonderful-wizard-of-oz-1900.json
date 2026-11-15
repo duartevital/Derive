@@ -1,0 +1,25 @@
+{
+  "pair": "princess-mononoke-1997__the-wonderful-wizard-of-oz-1900",
+  "a": "princess-mononoke-1997",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are journey stories with an authority figure, but Mononoke's morally balanced conflict and grim tone share no specific idea with Oz's brisk fairy tale about powers already possessed and a humbug ruler.",
+    "evidence_a": "Ashitaka's cursed arm and westward journey",
+    "evidence_b": "Dorothy's road-quest to the Wizard",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any shared journey structure is generic quest form and the tones and themes are opposed.",
+    "spoiler": false
+  }
+}

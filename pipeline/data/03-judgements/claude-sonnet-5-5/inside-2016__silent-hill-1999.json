@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__silent-hill-1999",
+  "a": "inside-2016",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps (fog, dread, a labored-breathing protagonist, a rusted industrial look) are common to horror games, and the hidden-manipulator idea only appears through late reveals.",
+    "evidence_a": "The boy's panicked breathing while hunted",
+    "evidence_b": "Harry's labored breathing and shaky aim",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any survival horror game with a vulnerable protagonist in grey, foggy settings would fit the same line.",
+    "spoiler": false
+  }
+}

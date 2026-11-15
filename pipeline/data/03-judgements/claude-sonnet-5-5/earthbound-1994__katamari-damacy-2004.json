@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__katamari-damacy-2004",
+  "a": "earthbound-1994",
+  "b": "katamari-damacy-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Goofy comedy carries a faint sadness. EarthBound's puns and vomit piles sit beside moments of loneliness. Katamari Damacy's drunken god and sticky ball sit beside the vanished stars and a grounded astronaut.",
+    "evidence_a": "EarthBound's puns and vomit piles beside loneliness and loss",
+    "evidence_b": "Katamari's drunken god and vanished stars, grounded astronaut",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Comedy with underlying wistfulness is common in quirky games, and Katamari's melancholy is much fainter than EarthBound's sudden poignancy.",
+    "spoiler": false
+  }
+}

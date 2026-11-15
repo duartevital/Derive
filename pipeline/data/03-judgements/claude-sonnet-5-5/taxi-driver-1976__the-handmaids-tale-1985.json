@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-handmaids-tale-1985",
+  "a": "taxi-driver-1976",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a withdrawn first-person record and an ambiguous ending, but Travis's self-made mission and Offred's imposed oppression differ, so the link is generic first-person claustrophobia.",
+    "evidence_a": "Travis's diary voice-over",
+    "evidence_b": "Offred's recorded account",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many first-person narratives with ambiguous endings and claustrophobic mood would fit the same description equally well.",
+    "spoiler": false
+  }
+}

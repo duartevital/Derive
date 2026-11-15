@@ -1,0 +1,25 @@
+{
+  "pair": "hounds-of-love-1985__rumours-1977",
+  "a": "hounds-of-love-1985",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both are polished, layered studio albums about love, but Hounds of Love's drowning dream suite and Rumours' breakup among bandmates share no specific idea beyond that.",
+    "evidence_a": "The drowning suite with gated drums",
+    "evidence_b": "Three-part harmonies over the breakup songs",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Studio polish and love as subject describe countless pop albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

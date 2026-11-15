@@ -1,0 +1,25 @@
+{
+  "pair": "howls-moving-castle-2004__white-noise-1985",
+  "a": "howls-moving-castle-2004",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a warm makeshift household with looming catastrophe, but that mix is common, and the war-as-curse theme and the death-fear satire of consumer media share no specific idea.",
+    "evidence_a": "Howl's walking house of scrap sheltering a household of misfits during war",
+    "evidence_b": "Jack Gladney's blended family under the black airborne toxic cloud",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Domestic warmth under external threat describes countless family dramas, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

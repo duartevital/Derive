@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__rashomon-1950",
+  "a": "doki-doki-literature-club-2017",
+  "b": "rashomon-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both replay events a second time, but Doki Doki's restart exposes a manipulated system while Rashomon's retellings shift blame among unreliable witnesses, so the shared idea is only loose repetition.",
+    "evidence_a": "The restart that replays events with a character missing",
+    "evidence_b": "The four conflicting testimonies of the killing",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Repetition with variation is a common structure, and the purposes here (system collapse versus unreliable testimony) are unrelated.",
+    "spoiler": false
+  }
+}

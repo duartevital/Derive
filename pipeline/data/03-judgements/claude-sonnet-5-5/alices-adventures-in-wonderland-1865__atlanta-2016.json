@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__atlanta-2016",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "atlanta-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic and treat strange events without explanation, but that fits many surreal works, and Alice's size-shifting self and Atlanta's racialised doubles are different ideas of identity.",
+    "evidence_a": "Alice's chain of eccentric encounters",
+    "evidence_b": "Atlanta's self-contained, unexplained episodes",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared episodic surrealism is generic, and the identity themes differ in cause and meaning.",
+    "spoiler": false
+  }
+}

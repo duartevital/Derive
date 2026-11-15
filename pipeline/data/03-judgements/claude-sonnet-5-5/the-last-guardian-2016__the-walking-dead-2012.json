@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-guardian-2016__the-walking-dead-2012",
+  "a": "the-last-guardian-2016",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a protective bond with a vulnerable companion, but that is broad, and the handling differs: the boy and the creature in the Nest build slow tender trust, while Lee's guardianship of Clementine is about hardening her under timed, brutal choices.",
+    "evidence_a": "The boy and the chained creature in the Nest",
+    "evidence_b": "Lee protecting and teaching Clementine",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared companion-bond idea is generic to many games, and the moods and questions of the two works point in opposite directions.",
+    "spoiler": false
+  }
+}

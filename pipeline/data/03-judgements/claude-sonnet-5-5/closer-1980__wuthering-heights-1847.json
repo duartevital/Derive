@@ -1,0 +1,25 @@
+{
+  "pair": "closer-1980__wuthering-heights-1847",
+  "a": "closer-1980",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are bleak and claustrophobic, but Closer's cold, rigidly controlled restraint differs from Wuthering Heights' savage, passionate outbursts, so the link is only generic gloom.",
+    "evidence_a": "Closer's steady, heavy pulse and confinement imagery",
+    "evidence_b": "Snowed-in rooms and the ghost at the window",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and confinement would fit many gloomy works, and the two differ in temperature and emotional release.",
+    "spoiler": false
+  }
+}

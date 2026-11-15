@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__the-downward-spiral-1994",
+  "a": "come-and-see-1985",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow one figure down an escalating path with no catharsis, but that is a generic descent shape, and one hollowing comes from outside atrocity while the other is a chosen, solipsistic self-destruction.",
+    "evidence_a": "The boy's escalating journey ending in a death-toll title card",
+    "evidence_b": "The downward spiral sequence with its recurring chromatic piano motif",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any bleak descent story shares this arc, and the causes of ruin (witnessed war versus self-steered ruin) are opposite.",
+    "spoiler": false
+  }
+}

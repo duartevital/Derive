@@ -1,0 +1,81 @@
+{
+  "id": "baba-is-you-2019",
+  "qid": "Q62061666",
+  "title": "Baba Is You",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Baba_Is_You",
+    "revision_id": 1378983855
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Rules as movable matter",
+        "note": "Laws governing the world are physical objects that can be pushed, broken apart and reassembled, so the protagonist's situation is always negotiable."
+      },
+      {
+        "label": "Identity is a reassignable sentence",
+        "note": "Any thing can be made into the controlled self, the goal, or another thing entirely by rewording a statement, so what an object is depends on what is written about it."
+      },
+      {
+        "label": "Constraints as the toolset",
+        "note": "Fixed, unbreakable rules placed out of reach define each puzzle, and progress comes from exploiting what is locked rather than escaping it."
+      },
+      {
+        "label": "Unlearning assumed logic",
+        "note": "Solutions often appear nonsensical until the person abandons inherited expectations about how rules in such a system must behave."
+      },
+      {
+        "label": "Recursion of the frame",
+        "note": "Late in the work the selection map itself becomes a puzzle, so the structure that contains the challenges turns into something to be rewritten."
+      },
+      {
+        "label": "Failure without punishment",
+        "note": "Nothing is ever formally lost; a stuck state is just a rule configuration to undo, which makes dead ends a matter of reconsidering syntax."
+      }
+    ],
+    "questions": [
+      "If the rules that define a thing can be rewritten, what remains of the thing itself?",
+      "Are limits truly fixed, or only seem so until one questions how they are phrased?",
+      "What is lost when the system you rely on can be changed by the one who acts within it?"
+    ],
+    "mood": [
+      {
+        "label": "Cerebral bafflement",
+        "note": "Single-screen problems look simple but resist solution until a sudden reframing breaks them open."
+      },
+      {
+        "label": "Eureka-driven satisfaction",
+        "note": "Answers arrive as small lateral leaps in which a familiar rule is turned against itself."
+      },
+      {
+        "label": "Playful absurdity",
+        "note": "Statements like one object being another are treated as deadpan mechanics, giving a dry, whimsical tone."
+      },
+      {
+        "label": "Fraying frustration",
+        "note": "As vocabulary and interacting variables accumulate, some puzzles turn obscure and exhausting."
+      }
+    ],
+    "aesthetic": "Flat, minimal, low-resolution pictograms on a grid: a small white creature, rocks, walls, flags, in simple colour fields with chunky bold word-blocks as the dominant visual element. Quiet and sparse, with a clean tidy density that grows crowded as sentences multiply; sound is light and unobtrusive.",
+    "narrative": "Structured as hundreds of self-contained single-screen problems grouped on a navigable map, each introducing or twisting one grammatical possibility. There is little conventional story; the arc is the escalating vocabulary, from basic nouns and properties to negation, transformation and finally treating the levels themselves as objects. It withholds explicit instruction, leaving the person to infer how each new word behaves.",
+    "world": "A grid-bound set of tiny tabletop-like rooms populated by simple creatures, terrain and hazards, where physics and goals are made of readable words lying on the floor. Rooms are linked by a map that eventually behaves like another room.",
+    "symbols": [
+      "Word tiles forming sentences",
+      "A small white creature",
+      "The goal flag",
+      "Walls that can stop or be passed",
+      "Map screen turned into a puzzle",
+      "An object transformed into another"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Flat low-resolution pictogram look, colour fields and light sound design come from general knowledge (text only says 'beautifully simple in its graphics')",
+      "Absence of conventional story is inferred, not stated",
+      "Whimsical deadpan tone is inferred from the mechanics"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-lighthouse-2019",
+  "a": "alien-1979",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is claustrophobic dread in a cramped, isolated setting with grimy textures, which fits many horror films, while Alien's corporate betrayal and bodily invasion have no counterpart in The Lighthouse's unravelling identity and shared madness.",
+    "evidence_a": "Air ducts and narrow compartments aboard the towing ship",
+    "evidence_b": "Two keepers in a cramped cottage during the storm",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic isolation and grime are generic to horror, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

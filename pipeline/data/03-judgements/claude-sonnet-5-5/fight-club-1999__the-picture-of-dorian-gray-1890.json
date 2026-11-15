@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-picture-of-dorian-gray-1890",
+  "a": "fight-club-1999",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for a charming man's creed once it is put into practice? Lord Henry's talk of beauty and sensation shapes Dorian. Tyler Durden's gospel of pain and wrecked comforts pulls the narrator into fight clubs.",
+    "evidence_a": "Tyler Durden's charismatic gospel behind the fight clubs",
+    "evidence_b": "Lord Henry's doctrine of beauty and sensation taken up by Dorian",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Tyler is not truly a separate mentor who escapes consequences the way Lord Henry does, so the responsibility question fits the two works unevenly.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rashomon-1950__the-stranger-1942",
+  "a": "rashomon-1950",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does the story told about a killing matter more than the killing? Rashomon's witnesses each rewrite the forest death to flatter themselves. Meursault's court in The Stranger builds a monster from his lack of grief.",
+    "evidence_a": "The four conflicting self-flattering testimonies about the forest killing",
+    "evidence_b": "Meursault's trial, which judges his unfelt grief at his mother's funeral",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Rashomon is about liars protecting their image while Meursault refuses to lie at all, so the two stories about narrative may point in opposite directions.",
+    "spoiler": false
+  }
+}

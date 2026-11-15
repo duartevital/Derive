@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__fahrenheit-451-1953",
+  "a": "dracula-1897",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a breathless pursuit and a reliance on records or memory, which are too loose and handled in opposite ways, since Dracula's hunters trust modern machinery while Fahrenheit 451 distrusts it.",
+    "evidence_a": "The hunters' pooled diaries, logs and phonograph records",
+    "evidence_b": "The exiles who carry memorized books",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Preserving knowledge in records is a very general idea, and the two books treat technology and the written word in opposite ways.",
+    "spoiler": false
+  }
+}

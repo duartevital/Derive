@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__prey-2017",
+  "a": "metroid-prime-2002",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are first-person explorations of an emptied hostile site with backstory in scanned or recorded fragments, but that is shared genre practice, and the opening losses differ (abilities versus memory).",
+    "evidence_a": "Samus's suit stripped of upgrades after the explosion",
+    "evidence_b": "Morgan Yu's wiped memory and the fake apartment",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any first-person exploration game with logs, such as System Shock or BioShock, would fit this link equally well.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__come-and-see-1985",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "come-and-see-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a young protagonist through a world that unmakes who they were, but in Alice this is comic size-shifting and in Come and See it is atrocity, so the shared idea stays too generic and the handling is opposite.",
+    "evidence_a": "Alice's size changes after Drink me and Eat me",
+    "evidence_b": "Flera's face aging after the massacre",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any coming-of-age story with a changed protagonist would fit this link, and the tones have nothing in common.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__severance-2022",
+  "a": "atlanta-2016",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use deadpan unease and split selves, but Atlanta's racialised doubles and industry satire differ from Severance's consent-and-employer premise, so the link is only a loose tonal resemblance.",
+    "evidence_a": "Bleached-skin recluse double",
+    "evidence_b": "Innie and outie split memory",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan dread in mundane settings and doubled selves appear in many prestige series, and the doubling means different things in each.",
+    "spoiler": false
+  }
+}

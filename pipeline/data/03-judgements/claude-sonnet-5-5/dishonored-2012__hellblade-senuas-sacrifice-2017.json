@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__hellblade-senuas-sacrifice-2017",
+  "a": "dishonored-2012",
+  "b": "hellblade-senuas-sacrifice-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature plague, guilt and dread, but Dishonored treats guilt as tracked consequence of chosen violence while Hellblade treats it as misassigned trauma inside a mind, so no specific shared idea holds.",
+    "evidence_a": "Corvo's tally of kills changing the city",
+    "evidence_b": "Senua's voices and misassigned guilt",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Plague, guilt and a bleak mood are shared surface features that many dark games have.",
+    "spoiler": false
+  }
+}

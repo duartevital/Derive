@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__the-witcher-3-wild-hunt-2015",
+  "a": "night-in-the-woods-2017",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.879,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are wandering and melancholy in a game, or human cruelty behind monsters, and the second needs Night in the Woods' late cult reveal, so nothing specific and spoiler-free holds on both sides.",
+    "evidence_a": "Possum Springs' closed mine and the protagonist's aimless wandering",
+    "evidence_b": "Geralt's contracts and the search for Ciri",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry melancholy and wandering exploration fit many open-ended games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

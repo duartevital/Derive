@@ -1,0 +1,25 @@
+{
+  "pair": "les-miserables-1862__the-count-of-monte-cristo-1844",
+  "a": "les-miserables-1862",
+  "b": "the-count-of-monte-cristo-1844",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Valjean leaves the galleys after nineteen years and lives under false names to bury his past. Dantès leaves the island prison after fourteen and takes aliases to ruin his enemies. Valjean's names shelter him. Dantès's names are weapons.",
+    "evidence_a": "Valjean, ex-convict living under successive false names",
+    "evidence_b": "Dantès and his personas (priest, English lord, count)",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is the most obvious pairing between two French novels of the same era, and the shared setup (prison, aliases) is partly shared setting.",
+    "spoiler": false
+  }
+}

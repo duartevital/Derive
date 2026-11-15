@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__silent-hill-1999",
+  "a": "fallout-3-2008",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow a trail of testimony to a missing family member, but that is a common game setup, and the tone, look and central questions diverge (wry nostalgic wasteland versus claustrophobic fog nightmare).",
+    "evidence_a": "The Lone Wanderer tracing their father through others' accounts",
+    "evidence_b": "Harry searching for his missing adopted daughter Cheryl",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The search for a missing relative is a generic quest frame and fails the swap test.",
+    "spoiler": false
+  }
+}

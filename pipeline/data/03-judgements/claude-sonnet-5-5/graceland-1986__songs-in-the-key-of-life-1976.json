@@ -1,0 +1,25 @@
+{
+  "pair": "graceland-1986__songs-in-the-key-of-life-1976",
+  "a": "graceland-1986",
+  "b": "songs-in-the-key-of-life-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Grim subjects ride on sweet, bright music. In \"The Boy in the Bubble\", lines about terrorism and hunger meet a bouncing accordion groove. In \"Village Ghetto Land\", ghetto poverty sits under lush synthesized strings.",
+    "evidence_a": "\"The Boy in the Bubble\": terrorism and hunger lines over a bouncing accordion groove",
+    "evidence_b": "\"Village Ghetto Land\": ghetto portrait under synthesized strings",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pairing social dread with a bright sound is common in pop and soul, so the link is close to a shared tradition more than a unique idea.",
+    "spoiler": false
+  }
+}

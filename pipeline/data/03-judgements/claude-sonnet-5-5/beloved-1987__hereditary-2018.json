@@ -1,0 +1,25 @@
+{
+  "pair": "beloved-1987__hereditary-2018",
+  "a": "beloved-1987",
+  "b": "hereditary-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair a grieving mother with a dead child and a house under dread, but that is shared setup, and Beloved's loving mother and Hereditary's coerced one point in opposite directions.",
+    "evidence_a": "The house haunted by a returning presence",
+    "evidence_b": "The family home after the child's death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Domestic grief horror about mothers and dead children is a common pattern, and the key facts about the child in Beloved are held back until late.",
+    "spoiler": false
+  }
+}

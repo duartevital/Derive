@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__moby-dick-1851",
+  "a": "blackstar-2016",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a blank symbol reveal a truth behind it, or only the shape of whoever looks? Blackstar's lone black star and fragmented lyrics resist one reading, as Moby-Dick's white whale and nailed doubloon do for each onlooker.",
+    "evidence_a": "The large black star and fragmented, cut-up imagery",
+    "evidence_b": "The white whale as blank wall and the nailed gold doubloon",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Blackstar's ambiguity is about a persona and a farewell, while Moby-Dick's is about projection onto a hunted object, so the match is looser than it sounds.",
+    "spoiler": false
+  }
+}

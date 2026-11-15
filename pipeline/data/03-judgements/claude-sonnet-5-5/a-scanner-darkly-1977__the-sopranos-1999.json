@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__the-sopranos-1999",
+  "a": "a-scanner-darkly-1977",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix banter with creeping dread in suburban settings, but that is a general dark-comedy trait, and the core ideas differ: Arctor's self lost to surveillance versus Tony's self-knowledge that never changes him.",
+    "evidence_a": "Arctor's bantering housemates beside the creeping horror of Substance D",
+    "evidence_b": "Tony Soprano's mob business undercut by pettiness and vanity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Laughter beside dread in a suburban setting describes many dark comedies and crime stories, so the link adds nothing specific.",
+    "spoiler": false
+  }
+}

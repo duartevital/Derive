@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__outer-wilds-2019",
+  "a": "mass-effect-2007",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a vanished elder civilization whose ruins must be decoded, which is a common science fiction setup, and the tone, structure and questions differ sharply.",
+    "evidence_a": "Vision-bearing beacon left by the vanished elder race",
+    "evidence_b": "Nomai spiral wall-writing of the dead",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many space-exploration stories use ancient ruins as clues, so this is shared setting and not a shared idea.",
+    "spoiler": false
+  }
+}

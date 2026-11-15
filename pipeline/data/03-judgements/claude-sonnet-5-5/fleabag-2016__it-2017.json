@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__it-2017",
+  "a": "fleabag-2016",
+  "b": "it-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.738,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Fleabag's grief hidden behind jokes and sex and It's monster that takes each child's private fear only meet at the broad level of grief and trauma, and the tones and structures differ.",
+    "evidence_a": "Fleabag's guilt over her friend's death",
+    "evidence_b": "Bill's search for his missing brother Georgie",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Grief, humour as cover and unseen family pain are common across many dramas and horror films, so the link fails the swap test.",
+    "spoiler": false
+  }
+}
