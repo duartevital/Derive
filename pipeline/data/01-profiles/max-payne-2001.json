@@ -1,0 +1,84 @@
+{
+  "id": "max-payne-2001",
+  "qid": "Q1175156",
+  "title": "Max Payne",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Max_Payne_(video_game)",
+    "revision_id": 1382721054
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Vengeance that outlives its answer",
+        "note": "The protagonist's hunt for his family's killers widens from street dealers to a pharmaceutical firm, a secret society and the military, and killing hundreds never restores anything."
+      },
+      {
+        "label": "Corporate-military drug conspiracy",
+        "note": "The drug that destroyed the family turns out to be a failed soldier-enhancement experiment secretly revived by a pharmaceutical company, so private grief is traced to institutional profit and cover-up."
+      },
+      {
+        "label": "Framed man with no allies",
+        "note": "Wrongly accused of a friend's murder, the protagonist is hunted by police and mob alike, and every ally (a colleague, a partner, a secret society) has a hidden agenda."
+      },
+      {
+        "label": "Norse doom in a modern city",
+        "note": "Names and projects drawn from Ragnarök myth (the drug, the project, the company, the society's leader) frame a snowbound city's corruption as an approaching end of the world."
+      },
+      {
+        "label": "Story told by a damaged narrator",
+        "note": "The events are retold from the protagonist's own point of view, and his metaphor-laden inner voice often contradicts what he says aloud."
+      },
+      {
+        "label": "Drug-induced replays of the family's death",
+        "note": "Forced doses of the drug make him relive the night of the murders, which blurs trauma with chemical hallucination."
+      }
+    ],
+    "questions": [
+      "Does avenging the dead restore anything, or does it only produce more dead?",
+      "Who is responsible for a private tragedy when its cause is a system of institutions rather than a single killer?",
+      "Can a man who kills hundreds on the way to justice still claim to be on the side of justice?"
+    ],
+    "mood": [
+      {
+        "label": "Bleak, wry fatalism",
+        "note": "A weary inner voice narrates loss and violence in hard-boiled similes, so despair arrives with deadpan bitterness."
+      },
+      {
+        "label": "Adrenalized spectacle",
+        "note": "Slow-motion dives and stylised gunfights, staged as choreographed duels, make violence feel exhilarating even as the story mourns."
+      },
+      {
+        "label": "Paranoid pressure",
+        "note": "Betrayals pile up and every ally proves compromised, so trust is never safe."
+      },
+      {
+        "label": "Nightmarish dislocation",
+        "note": "Drugged hallucinations of the murder night interrupt the pursuit with grief and unreality."
+      }
+    ],
+    "aesthetic": "Gritty neo-noir: cold, snow-dusted urban night, dim interiors, harsh pools of light, grimy subways, foundries and nightclubs rendered in high-resolution realistic textures. The story is carried by still comic-panel sequences with a gravelly voice-over, which gives it a pulp, ink-and-shadow texture. Tempo alternates between tense, quiet stalking and sudden bursts of time-dilated gunfire.",
+    "narrative": "The work is a first-person retelling in three acts, moving along a linear route from the subway ambush to a rooftop confrontation. Pacing alternates between stills that carry the story and fights that carry the action, and each stage reveals a larger layer of the conspiracy (mob, rival gang, military experiment, corporation, secret society). It ends with the protagonist surrendering, smiling because a hidden protector will clear him, while a presumed-dead assassin remains unresolved.",
+    "world": "A winter-bound New York of mob families, rival Russian gangs, drug dens and corporate towers around 2001, with a secret military research complex beneath an old foundry. The setting is a corrupt noir city, pervaded by Norse-mythic naming.",
+    "symbols": [
+      "Slow-motion dive through gunfire",
+      "Snow falling on a dirty city",
+      "Hourglass that drains and refills with killing",
+      "Painkillers as health",
+      "Drug that bears a Valkyrie's name",
+      "Comic-panel stills with voice-over",
+      "Femme fatale who vanishes from the elevator"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Snow and winter setting of the city (not stated in the text)",
+      "Dim, cold lighting and grimy-environment descriptions are general knowledge",
+      "Gravelly voice-over quality",
+      "Drug name tied to a Valkyrie (a general-knowledge reading of Norse names)",
+      "The framing of a Ragnarök-style doom over the city, beyond the text's note of Norse allusions"
+    ]
+  }
+}

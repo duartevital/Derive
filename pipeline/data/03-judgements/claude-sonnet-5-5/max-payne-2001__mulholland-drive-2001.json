@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__mulholland-drive-2001",
+  "a": "max-payne-2001",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both are noir-tinged stories set in American cities, but Max Payne's snowbound, hard-boiled revenge plot and Mulholland Drive's dreamlike identity collapse share only genre and year, with no specific common idea.",
+    "evidence_a": "Max's drugged hallucinations of the murder night",
+    "evidence_b": "Mulholland Drive's blue box and fractured second half",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The drugged flashbacks and the dream logic both blur reality, but that is a loose resemblance and the two use it for different ends.",
+    "spoiler": false
+  }
+}

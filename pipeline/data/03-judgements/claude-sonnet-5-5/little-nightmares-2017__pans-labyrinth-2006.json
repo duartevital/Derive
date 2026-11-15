@@ -1,0 +1,25 @@
+{
+  "pair": "little-nightmares-2017__pans-labyrinth-2006",
+  "a": "little-nightmares-2017",
+  "b": "pans-labyrinth-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A laden table is a trap for a child who is hungry. Six, starving among gorging guests who send children to the kitchen, meets the same danger as Ofelia, who tastes grapes at the Pale Man's banquet.",
+    "evidence_a": "Six, starving among the gorging guests and the kitchen where children are sent",
+    "evidence_b": "Ofelia and the forbidden grapes at the Pale Man's banquet table",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The link rests on a single scene in Pan's Labyrinth, while appetite is the central engine of Little Nightmares, so the two are weighted unequally.",
+    "spoiler": false
+  }
+}

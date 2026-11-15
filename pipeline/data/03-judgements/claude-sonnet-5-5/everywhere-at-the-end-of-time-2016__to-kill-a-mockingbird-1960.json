@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__to-kill-a-mockingbird-1960",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry nostalgia, but Mockingbird's wry, affectionate remembered childhood never decays into disorientation, so the link is only a loose shared tint of loss.",
+    "evidence_a": "Warm dance-hall loops curdling into dread",
+    "evidence_b": "Scout's adult recollection of Maycomb childhood",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nostalgia is shared only in the most generic sense, and the works differ in structure, tone and subject.",
+    "spoiler": false
+  }
+}

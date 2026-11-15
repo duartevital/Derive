@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__the-haunting-of-hill-house-1959",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a lonely protagonist with buried pain that surfaces sideways, but Holden's restless drift and sardonic contempt for others is nothing like Eleanor's longing to belong in a house, so the overlap stays at the level of general alienation.",
+    "evidence_a": "Holden's grief for his dead brother surfacing through the baseball glove",
+    "evidence_b": "Eleanor's suppressed resentment of her invalid mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any two novels about an isolated, troubled protagonist would fit this description, and the moods and structures differ sharply.",
+    "spoiler": false
+  }
+}

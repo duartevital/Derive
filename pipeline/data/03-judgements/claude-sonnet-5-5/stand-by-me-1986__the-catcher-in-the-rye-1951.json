@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__the-catcher-in-the-rye-1951",
+  "a": "stand-by-me-1986",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Grief that cannot be spoken goes sideways. Gordie walks toward a stranger's corpse to face his brother's death. Holden never speaks plainly of his dead brother Allie and circles him through a baseball glove covered in poems.",
+    "evidence_a": "Gordie walking to the stranger's corpse after his brother's death",
+    "evidence_b": "Holden's baseball glove covered in poems for his dead brother Allie",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Dead siblings and oblique grief are common in coming-of-age stories, and the two works handle it differently, one through a physical journey and the other through digression.",
+    "spoiler": false
+  }
+}

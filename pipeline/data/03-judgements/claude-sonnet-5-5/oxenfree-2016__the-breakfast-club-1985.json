@@ -1,0 +1,25 @@
+{
+  "pair": "oxenfree-2016__the-breakfast-club-1985",
+  "a": "oxenfree-2016",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both confine teenagers to one place for one stretch of time with close intimacy, but that is shared setup, and Oxenfree's ghosts and loops against The Breakfast Club's labels and parental pressure share no specific idea.",
+    "evidence_a": "Alex and friends on the island overnight",
+    "evidence_b": "Detention in the school library",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link is only teens stuck together in one place for one day, which fits many coming-of-age stories.",
+    "spoiler": false
+  }
+}

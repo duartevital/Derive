@@ -1,0 +1,25 @@
+{
+  "pair": "to-kill-a-mockingbird-1960__twin-peaks-1990",
+  "a": "to-kill-a-mockingbird-1960",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a respectable small town hiding cruelty is a broad setting and genre pattern, and the two handle it in opposite ways, with Maycomb's open prejudice versus Twin Peaks' supernatural, concealed rot.",
+    "evidence_a": "Maycomb's rape trial and unwritten social codes",
+    "evidence_b": "Twin Peaks' wholesome surface over Laura Palmer's hidden abuse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any small-town secrets story would fit this link, and the tones, structures and treatment of evil are very different.",
+    "spoiler": false
+  }
+}

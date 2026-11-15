@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__the-seventh-seal-1957",
+  "a": "catch-22-1961",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat war, faith and death with dark wit, but Catch-22's closed bureaucratic loop and the Seventh Seal's allegorical search for God's answer are different ideas, so the link is only a generic war-and-mortality overlap.",
+    "evidence_a": "Yossarian arguing God is bungling",
+    "evidence_b": "The knight demanding a sign from a silent God",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gallows humour about death and doubt in a war setting fits many works, and Catch-22 mocks God while The Seventh Seal pleads with Him.",
+    "spoiler": false
+  }
+}

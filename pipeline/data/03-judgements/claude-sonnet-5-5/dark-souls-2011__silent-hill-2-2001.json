@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__silent-hill-2-2001",
+  "a": "dark-souls-2011",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share sparse sound, ruined solitude and wary dread, but that is generic bleak-horror texture, and their central ideas differ: a dying age to sustain versus a buried personal guilt.",
+    "evidence_a": "Ruined, half-abandoned places with sparse sound and the bonfire",
+    "evidence_b": "Fog-bound town with static and James's flat, numb movement",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared desolate atmosphere and lonely exploration describe many dark games and would hold for swapped works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__the-x-files-1993",
+  "a": "l-a-noire-2011",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both split into self-contained cases with a conspiracy delivered in fragments, but that is a common procedural structure, and the settings, tones and central questions differ.",
+    "evidence_a": "Self-contained cases with collectible conspiracy fragments",
+    "evidence_b": "Standalone cases alongside the serialized invasion plot",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The case-of-the-week plus hidden conspiracy structure fits countless crime series and games, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__ready-to-die-1994",
+  "a": "ghost-in-the-shell-1995",
+  "b": "ready-to-die-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ghost in the Shell asks what remains of a self when body and memory are replaceable, while Ready to Die tells a street dealer's life arc, so only a loose nocturnal-city feel overlaps.",
+    "evidence_a": "The Major's doubt about her manufactured mind",
+    "evidence_b": "Birth-to-suicide arc with the fading heartbeat",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both end on an ambiguous dissolution of the self, but one is a becoming and the other a literal suicide, so the parallel is forced.",
+    "spoiler": false
+  }
+}

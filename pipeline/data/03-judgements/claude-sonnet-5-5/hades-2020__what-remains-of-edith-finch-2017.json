@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__what-remains-of-edith-finch-2017",
+  "a": "hades-2020",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Zagreus grows up in a palace where his mother's name is forbidden. Edith returns to a house where her mother sealed the dead relatives' bedrooms. Each family hides its past from the young, who rebuild it piece by piece.",
+    "evidence_a": "Zagreus, whose mother's name is forbidden in the palace",
+    "evidence_b": "Edith Finch's sealed memorial bedrooms, closed by her mother",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Family secrets and fragmentary revelation are common in games, and the tones differ sharply: Hades treats it with wry humor and Edith Finch with elegy.",
+    "spoiler": false
+  }
+}

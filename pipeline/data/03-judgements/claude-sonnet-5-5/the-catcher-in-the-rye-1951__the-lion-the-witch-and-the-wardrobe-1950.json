@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve siblings and winter, but a cynical drifting teenager's avoidant grief and a mythic allegory of sacrifice and law share no specific idea beyond era and childhood.",
+    "evidence_a": "Holden's fantasy of catching children above the rye cliff",
+    "evidence_b": "Edmund's betrayal and Aslan's sacrifice at the stone table",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared childhood, winter and sibling rescue are generic and the tone, structure and stakes are unrelated.",
+    "spoiler": false
+  }
+}

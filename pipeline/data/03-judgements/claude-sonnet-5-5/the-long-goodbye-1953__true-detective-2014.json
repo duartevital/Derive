@@ -1,0 +1,25 @@
+{
+  "pair": "the-long-goodbye-1953__true-detective-2014",
+  "a": "the-long-goodbye-1953",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Weary, brooding investigators facing corrupt power is shared crime and noir territory, and nothing concrete ties Marlowe's loyalty to a friend to True Detective's long-case obsession.",
+    "evidence_a": "Marlowe's weary defiance of warnings and beatings",
+    "evidence_b": "Middle-aged, scarred detectives carrying a case across years",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any hardboiled detective story and any grim crime series would fit this description equally well.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__pure-heroine-2013",
+  "a": "freaks-and-geeks-1999",
+  "b": "pure-heroine-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Freaks and Geeks keeps its basement hangouts and cafeteria hierarchy unglamorous and its episodes unresolved. Pure Heroine treats idle suburban nights as worth documenting, without spectacle or victory. Teenage life stays ordinary instead of cool.",
+    "evidence_a": "Basement hangouts and the cafeteria hierarchy in the Michigan high school",
+    "evidence_b": "Suburban nights and empty streets treated as subject matter",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The moods differ, since Freaks and Geeks is warm and awkward while Pure Heroine is cool and detached, so the shared refusal of glamour may be too broad.",
+    "spoiler": false
+  }
+}

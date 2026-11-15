@@ -1,0 +1,25 @@
+{
+  "pair": "princess-mononoke-1997__the-wicker-man-1973",
+  "a": "princess-mononoke-1997",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold a clear hero between nature-bound and rigid worldviews, but Mononoke builds tragic empathy around Irontown while The Wicker Man uses that balance as a trap, so the shared idea is too loose and the moods and looks diverge.",
+    "evidence_a": "Irontown against the forest of gods",
+    "evidence_b": "Summerisle's pagan community and Sergeant Howie's devout Christianity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Treating the two as moral equivalents ignores that one is built on sympathy for all sides and the other on a victim's entrapment.",
+    "spoiler": false
+  }
+}

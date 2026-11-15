@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__to-kill-a-mockingbird-1960",
+  "a": "outer-wilds-2019",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix warmth with dread, but the sources differ (a looping supernova countdown versus small-town racial injustice), so the overlap is generic and the pairing fails the swap test.",
+    "evidence_a": "Campfire warmth against the 22-minute supernova countdown",
+    "evidence_b": "Scout's wry, affectionate narration of Maycomb",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Warm tone over a threatening background describes countless works and says nothing particular about these two.",
+    "spoiler": false
+  }
+}

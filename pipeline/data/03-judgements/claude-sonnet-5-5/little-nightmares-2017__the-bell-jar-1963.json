@@ -1,0 +1,25 @@
+{
+  "pair": "little-nightmares-2017__the-bell-jar-1963",
+  "a": "little-nightmares-2017",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve claustrophobic dread and mirrors, but one is a wordless stealth horror about predation and the other a satirical confessional about depression and gender roles, so the overlap stays at the level of generic oppressive atmosphere.",
+    "evidence_a": "The ruler's broken mirrors",
+    "evidence_b": "The glass jar and doubled selves",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Mirrors and enclosure are common motifs, and they serve unrelated ideas here (vanity and predation versus fractured identity and illness).",
+    "spoiler": false
+  }
+}

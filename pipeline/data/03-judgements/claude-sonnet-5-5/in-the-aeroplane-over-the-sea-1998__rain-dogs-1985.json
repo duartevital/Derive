@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__rain-dogs-1985",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "rain-dogs-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Mourning with a circus wink. In the Aeroplane Over the Sea sets funeral march slowness beside carnival brass and a bowed saw. Rain Dogs puts funeral brass under a shabby, circus-like air around its drifters.",
+    "evidence_a": "Funeral march tempos beside circus brass and the singing saw",
+    "evidence_b": "Funeral brass and carnivalesque shabbiness around the drifters",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Funeral brass with a carnival feel is a familiar trait of many folk and cabaret records, so the link rests on a shared instrument palette more than a shared feeling.",
+    "spoiler": false
+  }
+}

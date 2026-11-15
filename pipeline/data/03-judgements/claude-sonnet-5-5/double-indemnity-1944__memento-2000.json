@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__memento-2000",
+  "a": "double-indemnity-1944",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Walter Neff's dictaphone confession starts after the damage is done, then flashes back to show how he got there. Leonard's story starts on a killing played in reverse, then steps backward through his own notes to explain it.",
+    "evidence_a": "Walter Neff's recorded dictaphone confession told in flashback from a wounded opening",
+    "evidence_b": "Leonard's reverse-played opening killing and backward colour strand built from his own notes",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Starting at the aftermath and flashing back is a common noir device, and Memento withholds its outcome while Double Indemnity makes it certain.",
+    "spoiler": false
+  }
+}

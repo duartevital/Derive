@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__dr-strangelove-1964",
+  "a": "double-indemnity-1944",
+  "b": "dr-strangelove-1964",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Death as paperwork appears in both, but one is a private murder driven by vanity and the other a satire of nuclear deterrence, so the shared idea stays thin and the tones differ.",
+    "evidence_a": "Double indemnity clause",
+    "evidence_b": "Mass death as a figure in a binder",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Actuarial murder and Cold War deterrence satire share only a loose idea of cold calculation, and the handling is opposite (wry confession versus escalating farce).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "pans-labyrinth-2006__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "pans-labyrinth-2006",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Innocent blood is the price of rightful rule. Ofelia's faun demands a blood sacrifice that only she can pay. At the Stone Table, an ancient law demands Edmund's life and Aslan offers his own.",
+    "evidence_a": "The faun's demand for blood and Ofelia's sacrifice",
+    "evidence_b": "Aslan at the Stone Table, dying in Edmund's place",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two sacrifices work differently, since one is refusal to shed blood and the other is substitution for a traitor, and the pairing leans on shared portal fantasy with wartime children.",
+    "spoiler": true
+  }
+}

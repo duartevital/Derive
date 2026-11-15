@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__princess-mononoke-1997",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "princess-mononoke-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show war damaging all sides, but Avatar keeps a clear tyrant and a hopeful, reconciling arc, while Mononoke refuses any villain and any tidy resolution, so the shared idea stays at the level of genre.",
+    "evidence_a": "Aang's refusal to kill the Fire Lord",
+    "evidence_b": "Ashitaka's cursed arm and spreading hatred",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Hatred cycles and war's cost appear in countless fantasy epics, and the two works handle them in opposite ways.",
+    "spoiler": false
+  }
+}

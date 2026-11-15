@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__ghost-in-the-shell-1995",
+  "a": "celeste-2018",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is a self resolved by joining with its double, but in Ghost in the Shell that is a late merger with an outside intelligence, so the link rests on an ending and the moods and aesthetics differ.",
+    "evidence_a": "Madeline's dark mirror double",
+    "evidence_b": "The Puppet Master merging with Major Kusanagi",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A mirror double that is a mental illness and an AI that is a separate being are different ideas, so the parallel is forced and depends on endings.",
+    "spoiler": false
+  }
+}

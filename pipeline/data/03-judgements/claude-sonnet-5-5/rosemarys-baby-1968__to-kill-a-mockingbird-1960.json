@@ -1,0 +1,25 @@
+{
+  "pair": "rosemarys-baby-1968__to-kill-a-mockingbird-1960",
+  "a": "rosemarys-baby-1968",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve neighbors and a Gothic building, but Rosemary's friendly neighbors secretly conspire while Maycomb's cruelty is open and communal, so the shared idea is only loose category.",
+    "evidence_a": "The Castevets, kindly elderly neighbors",
+    "evidence_b": "The Radley house and Maycomb's neighbors",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Menace among neighbors is a broad category, and the two works treat it in opposite ways.",
+    "spoiler": false
+  }
+}

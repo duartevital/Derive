@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__the-x-files-1993",
+  "a": "gone-girl-2012",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build paranoia around hidden truth, but Gone Girl's doubt comes from a marriage of curated performances and The X-Files' from government conspiracy, so the shared mood is only genre-level unease.",
+    "evidence_a": "Forged diary and curated narrators",
+    "evidence_b": "Shadow faction concealing the invasion plan",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Paranoia and distrust of official stories appear in nearly every thriller, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

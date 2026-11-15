@@ -1,0 +1,25 @@
+{
+  "pair": "the-fellowship-of-the-ring-2001__watership-down-1972",
+  "a": "the-fellowship-of-the-ring-2001",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (a small unlikely hero, a pastoral start, a perilous journey with a river) are common to quest fantasy, and the works handle them differently: a corrupting object versus a hidden snare of comfort.",
+    "evidence_a": "Frodo, the sheltered hobbit bearing the ring",
+    "evidence_b": "Hazel, the small leader of outcast rabbits",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is the most obvious pairing of the two, and the shared quest-with-humble-hero shape fits any epic journey story.",
+    "spoiler": false
+  }
+}

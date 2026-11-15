@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__papers-please-2013",
+  "a": "grim-fandango-1998",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does doing right matter when paperwork decides people's fates? Manny sells the dead better or worse passage by their deeds, while Arstotzka's border inspector stamps strangers in or out. Forged papers and pay tied to output surround both.",
+    "evidence_a": "Manny, a reaper working on commission selling travel passes, amid forged tickets",
+    "evidence_b": "The Arstotzka border inspector stamping passports amid forged documents and bribes",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The link leans on generic bureaucratic corruption, and Grim Fandango treats it as comic noir while Papers Please treats it as grinding dread.",
+    "spoiler": false
+  }
+}

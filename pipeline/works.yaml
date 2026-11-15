@@ -8,7 +8,8 @@
 # qid:    confirmed from `npx tsx pipeline/resolve.ts` output (pipeline/data/00-resolve.json). Never from memory.
 # hoods:  neighbourhoods: sf (existential science fiction), uncanny (the uncanny and folk horror),
 #         memory (memory, nostalgia and melancholy), dream (dream logic and surrealism),
-#         systems (systems, bureaucracy and absurdity). Two hoods mark a bridge work.
+#         systems (systems, bureaucracy and absurdity), noir (crime, noir and moral rot),
+#         myth (myth, fantasy and the quest), youth (coming of age and first love). Two hoods mark a bridge work.
 # why:    one line on why it is in the set
 
 works:
@@ -189,3 +190,68 @@ works:
   - { id: universal-paperclips-2017, title: Universal Paperclips, medium: game, year: 2017, hoods: [systems, sf], qid: Q43540775, why: "Clicker game; an AI's single goal consumes the universe" }
   - { id: fear-of-a-black-planet-1990, title: Fear of a Black Planet, medium: album, year: 1990, hoods: [systems], qid: Q996926, why: "Public Enemy; dense collage against a racist system" }
   - { id: whats-going-on-1971, title: "What's Going On", medium: album, year: 1971, hoods: [systems], qid: Q901648, why: "Marvin Gaye; war, poverty and the state, seen by a returning soldier" }
+
+  # More works, batch 2 (more-works-2.md D3): three new neighbourhoods, 20 each; 5 film or TV, 5 books, 5 games, 5 albums
+  # Crime, noir and moral rot
+  - { id: chinatown-1974, title: Chinatown, medium: film, year: 1974, hoods: [noir, systems], qid: Q644987, why: "Polanski; a water scheme and a city built on a buried crime" }
+  - { id: taxi-driver-1976, title: Taxi Driver, medium: film, year: 1976, hoods: [noir], qid: Q47221, why: "Scorsese; a lonely man's disgust curdling into violence" }
+  - { id: double-indemnity-1944, title: Double Indemnity, medium: film, year: 1944, hoods: [noir], qid: Q478209, why: "Wilder; an insurance man talked into murder by desire" }
+  - { id: true-detective-2014, title: True Detective, medium: tv, year: 2014, hoods: [noir, uncanny], qid: Q7847400, why: "Two detectives, a ritual killing and pessimism as philosophy" }
+  - { id: breaking-bad-2008, title: Breaking Bad, medium: tv, year: 2008, hoods: [noir, systems], qid: Q1079, why: "A teacher's pride turns him into a drug lord" }
+  - { id: the-big-sleep-1939, title: The Big Sleep, medium: book, year: 1939, hoods: [noir], qid: Q1649862, why: "Chandler; Marlowe in a rich family's rot" }
+  - { id: crime-and-punishment-1866, title: Crime and Punishment, medium: book, year: 1866, hoods: [noir, systems], qid: Q165318, why: "Dostoevsky; a murder as an idea, then the guilt" }
+  - { id: gone-girl-2012, title: Gone Girl, medium: book, year: 2012, hoods: [noir, memory], qid: Q5581570, why: "Flynn; a marriage told by two liars after a disappearance" }
+  - { id: the-secret-history-1992, title: The Secret History, medium: book, year: 1992, hoods: [noir, youth], qid: Q1218321, why: "Tartt; classics students and a murder among friends" }
+  - { id: the-long-goodbye-1953, title: The Long Goodbye, medium: book, year: 1953, hoods: [noir, memory], qid: Q2464542, why: "Chandler; loyalty to a friend who may not deserve it" }
+  - { id: grim-fandango-1998, title: Grim Fandango, medium: game, year: 1998, hoods: [noir, dream], qid: Q592507, why: "A film-noir adventure in the Land of the Dead" }
+  - { id: l-a-noire-2011, title: L.A. Noire, medium: game, year: 2011, hoods: [noir, systems], qid: Q1129094, why: "Interrogating faces in a corrupt postwar city" }
+  - { id: max-payne-2001, title: Max Payne, medium: game, year: 2001, hoods: [noir], qid: Q1175156, why: "A grieving cop narrating his own noir in bullet time" }
+  - { id: hotline-miami-2012, title: Hotline Miami, medium: game, year: 2012, hoods: [noir, dream], qid: Q3389836, why: "Neon violence and a masked killer who asks no questions" }
+  - { id: return-of-the-obra-dinn-2018, title: Return of the Obra Dinn, medium: game, year: 2018, hoods: [noir, memory], qid: Q48987695, why: "Reconstructing a dead crew's fates from frozen moments" }
+  - { id: rain-dogs-1985, title: Rain Dogs, medium: album, year: 1985, hoods: [noir], qid: Q259443, why: "Tom Waits; the urban dispossessed in junkyard sound" }
+  - { id: illmatic-1994, title: Illmatic, medium: album, year: 1994, hoods: [noir, systems], qid: Q847541, why: "Nas; Queensbridge life seen with a novelist's eye" }
+  - { id: nebraska-1982, title: Nebraska, medium: album, year: 1982, hoods: [noir, memory], qid: Q852024, why: "Springsteen; killers and losers on a home four-track" }
+  - { id: ready-to-die-1994, title: Ready to Die, medium: album, year: 1994, hoods: [noir], qid: Q529999, why: "The Notorious B.I.G.; a hustler's life from birth to a suicide note" }
+  - { id: mezzanine-1998, title: Mezzanine, medium: album, year: 1998, hoods: [noir, uncanny], qid: Q844258, why: "Massive Attack; dark, paranoid trip hop" }
+  # Myth, fantasy and the quest
+  - { id: princess-mononoke-1997, title: Princess Mononoke, medium: film, year: 1997, hoods: [myth, systems], qid: Q186572, why: "Miyazaki; gods of the forest against an iron town" }
+  - { id: pans-labyrinth-2006, title: "Pan's Labyrinth", medium: film, year: 2006, hoods: [myth, dream], qid: Q216006, why: "Del Toro; a girl's fairy tale beside a fascist war" }
+  - { id: the-fellowship-of-the-ring-2001, title: "The Lord of the Rings: The Fellowship of the Ring", medium: film, year: 2001, hoods: [myth], qid: Q127367, why: "Jackson; the quest begins and the burden is taken up" }
+  - { id: avatar-the-last-airbender-2005, title: "Avatar: The Last Airbender", medium: tv, year: 2005, hoods: [myth], qid: Q11572, why: "A child must restore balance between four nations" }
+  - { id: the-seventh-seal-1957, title: The Seventh Seal, medium: film, year: 1957, hoods: [myth, memory], qid: Q217189, why: "Bergman; a knight plays chess with Death" }
+  - { id: a-wizard-of-earthsea-1968, title: A Wizard of Earthsea, medium: book, year: 1968, hoods: [myth], qid: Q1771810, why: "Le Guin; a young mage chased by the shadow he released" }
+  - { id: the-hobbit-1937, title: The Hobbit, medium: book, year: 1937, hoods: [myth, youth], qid: Q74287, why: "Tolkien; an unwilling homebody sent on a quest" }
+  - { id: watership-down-1972, title: Watership Down, medium: book, year: 1972, hoods: [myth, systems], qid: Q936801, why: "Adams; rabbits found a society with their own myths" }
+  - { id: american-gods-2001, title: American Gods, medium: book, year: 2001, hoods: [myth, systems], qid: Q430514, why: "Gaiman; old gods fading as new ones are worshipped" }
+  - { id: the-lion-the-witch-and-the-wardrobe-1950, title: "The Lion, the Witch and the Wardrobe", medium: book, year: 1950, hoods: [myth, youth], qid: Q485093, why: "Lewis; children through a wardrobe into a frozen kingdom" }
+  - { id: shadow-of-the-colossus-2005, title: Shadow of the Colossus, medium: game, year: 2005, hoods: [myth, memory], qid: Q846051, why: "Killing gentle giants for a forbidden bargain" }
+  - { id: journey-2012, title: Journey, medium: game, year: 2012, hoods: [myth, dream], qid: Q677274, why: "A wordless pilgrimage to a mountain with a stranger" }
+  - { id: dark-souls-2011, title: Dark Souls, medium: game, year: 2011, hoods: [myth, uncanny], qid: Q1166232, why: "A dying world of fading fire and hollowed undead" }
+  - { id: hades-2020, title: Hades, medium: game, year: 2020, hoods: [myth], qid: Q59756366, why: "A son escapes the underworld again and again" }
+  - { id: okami-2006, title: Ōkami, medium: game, year: 2006, hoods: [myth], qid: Q385184, why: "A sun goddess as a white wolf, painted in ink" }
+  - { id: in-the-court-of-the-crimson-king-1969, title: In the Court of the Crimson King, medium: album, year: 1969, hoods: [myth, dream], qid: Q212799, why: "King Crimson; mellotron dread and mythic courts" }
+  - { id: the-lamb-lies-down-on-broadway-1974, title: The Lamb Lies Down on Broadway, medium: album, year: 1974, hoods: [myth, dream], qid: Q753867, why: "Genesis; a surreal descent through a mythic New York" }
+  - { id: selling-england-by-the-pound-1973, title: Selling England by the Pound, medium: album, year: 1973, hoods: [myth, memory], qid: Q750081, why: "Genesis; Arthurian and suburban England in long suites" }
+  - { id: homogenic-1997, title: Homogenic, medium: album, year: 1997, hoods: [myth], qid: Q617046, why: "Björk; Iceland's volcanic landscape as strings and beats" }
+  - { id: bat-out-of-hell-1977, title: Bat Out of Hell, medium: album, year: 1977, hoods: [myth, youth], qid: Q776064, why: "Meat Loaf; teenage romance staged as Wagnerian myth" }
+  # Coming of age and first love
+  - { id: boyhood-2014, title: Boyhood, medium: film, year: 2014, hoods: [youth, memory], qid: Q4103201, why: "Linklater; one boy filmed growing up over twelve years" }
+  - { id: moonlight-2016, title: Moonlight, medium: film, year: 2016, hoods: [youth], qid: Q21527875, why: "Jenkins; one life in three chapters of hidden tenderness" }
+  - { id: the-breakfast-club-1985, title: The Breakfast Club, medium: film, year: 1985, hoods: [youth, systems], qid: Q499152, why: "Five teen types in Saturday detention find each other" }
+  - { id: stand-by-me-1986, title: Stand by Me, medium: film, year: 1986, hoods: [youth, memory], qid: Q494722, why: "Four boys walk to see a dead body, a last summer" }
+  - { id: freaks-and-geeks-1999, title: Freaks and Geeks, medium: tv, year: 1999, hoods: [youth], qid: Q500769, why: "High school misfits in 1980 Michigan" }
+  - { id: the-catcher-in-the-rye-1951, title: The Catcher in the Rye, medium: book, year: 1951, hoods: [youth], qid: Q183883, why: "Salinger; Holden against a phony adult world" }
+  - { id: to-kill-a-mockingbird-1960, title: To Kill a Mockingbird, medium: book, year: 1960, hoods: [youth, systems], qid: Q212340, why: "Lee; a child watches her town's justice fail" }
+  - { id: norwegian-wood-1987, title: Norwegian Wood, medium: book, year: 1987, hoods: [youth, memory], qid: Q751348, why: "Murakami; first love and loss remembered at 37" }
+  - { id: the-bell-jar-1963, title: The Bell Jar, medium: book, year: 1963, hoods: [youth, systems], qid: Q1213085, why: "Plath; a bright young woman suffocating" }
+  - { id: lord-of-the-flies-1954, title: Lord of the Flies, medium: book, year: 1954, hoods: [youth, systems], qid: Q271764, why: "Golding; stranded boys invent order and cruelty" }
+  - { id: night-in-the-woods-2017, title: Night in the Woods, medium: game, year: 2017, hoods: [youth, memory], qid: Q19383244, why: "A dropout returns to a dying town and old friends" }
+  - { id: oxenfree-2016, title: Oxenfree, medium: game, year: 2016, hoods: [youth, uncanny], qid: Q22095911, why: "Teenagers, a ghostly radio signal and a time loop" }
+  - { id: undertale-2015, title: Undertale, medium: game, year: 2015, hoods: [youth, systems], qid: Q21039924, why: "An RPG where you can spare everyone, and it remembers" }
+  - { id: celeste-2018, title: Celeste, medium: game, year: 2018, hoods: [youth], qid: Q28451532, why: "Climbing a mountain while fighting your own anxiety" }
+  - { id: earthbound-1994, title: EarthBound, medium: game, year: 1994, hoods: [youth, dream], qid: Q2529000, why: "Kids in a suburban America with a cosmic threat" }
+  - { id: born-to-run-1975, title: Born to Run, medium: album, year: 1975, hoods: [youth], qid: Q752366, why: "Springsteen; escaping a dead-end town before it is too late" }
+  - { id: nevermind-1991, title: Nevermind, medium: album, year: 1991, hoods: [youth, systems], qid: Q17444, why: "Nirvana; teen apathy turned into a generation's anthem" }
+  - { id: pure-heroine-2013, title: Pure Heroine, medium: album, year: 2013, hoods: [youth], qid: Q15042463, why: "Lorde; suburban teens and their boredom" }
+  - { id: the-miseducation-of-lauryn-hill-1998, title: The Miseducation of Lauryn Hill, medium: album, year: 1998, hoods: [youth], qid: Q945926, why: "Lauryn Hill; love and growing up through a classroom frame" }
+  - { id: the-queen-is-dead-1986, title: The Queen Is Dead, medium: album, year: 1986, hoods: [youth, memory], qid: Q853308, why: "The Smiths; adolescent longing, wit and melancholy" }

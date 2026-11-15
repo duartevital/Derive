@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__majoras-mask-2000",
+  "a": "chinatown-1974",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and a sense of futility, but Chinatown's cynical conspiracy noir and Majora's Mask's looping countdown share only a general doom mood, not a specific idea.",
+    "evidence_a": "Jake Gittes's investigation of the water conspiracy",
+    "evidence_b": "The descending moon and seventy-two-hour loop",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Futility and dread are generic, and the loop that lets the hero keep learning is the opposite of Chinatown's irreversible failure.",
+    "spoiler": false
+  }
+}

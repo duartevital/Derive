@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__the-hobbit-1937",
+  "a": "night-in-the-woods-2017",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are a homecoming and a cozy tone that darkens, but Mae's return to a hollowed mining town and Bilbo's round-trip adventure are handled too differently, so the link rests on genre-level similarity.",
+    "evidence_a": "Mae returning to Possum Springs",
+    "evidence_b": "Bilbo's burrow and journey home",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Homecoming and cozy-turned-ominous mood fit many works, and the Hobbit's diminished home appears only at its ending.",
+    "spoiler": false
+  }
+}

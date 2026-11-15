@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__moonlight-2016",
+  "a": "in-the-mood-for-love-2000",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Lush, humid colour sits under strings that loop and drag between long silences. In the Mood for Love has the waltz theme in Hong Kong's narrow corridors. Moonlight has its slowed, smeared orchestral score under blue night light.",
+    "evidence_a": "The looping waltz-like string theme in the 1962 Hong Kong corridors",
+    "evidence_b": "The slowed, smeared orchestral score under blue moonlight",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Saturated colour and slow music with silences is a common arthouse romance look, and the two scores differ in genre and function.",
+    "spoiler": false
+  }
+}

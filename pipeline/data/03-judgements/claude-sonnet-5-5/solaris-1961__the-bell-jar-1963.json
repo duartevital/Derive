@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1961__the-bell-jar-1963",
+  "a": "solaris-1961",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry claustrophobic dread and a suicide in the background, but the dread comes from different sources (an alien ocean's visitors versus a social and psychiatric glass jar), so no specific shared idea holds.",
+    "evidence_a": "The hovering station with its materialized visitors",
+    "evidence_b": "The glass jar pressing down",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared claustrophobia and a suicide are only surface overlap, and the works differ in cause, focus and tone.",
+    "spoiler": false
+  }
+}

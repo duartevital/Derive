@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__nebraska-1982",
+  "a": "myst-1993",
+  "b": "nebraska-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are hushed and lonely, but Myst's cool, preserved emptiness and Nebraska's raw, fatalistic human tenderness differ too much, so the link stays at generic quiet solitude.",
+    "evidence_a": "Myst's empty island with mechanical clicks and hums",
+    "evidence_b": "Nebraska's single voice with a creaking chair audible",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Quiet solitude and restrained dread describe countless works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

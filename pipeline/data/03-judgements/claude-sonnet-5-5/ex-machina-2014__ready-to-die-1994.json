@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__ready-to-die-1994",
+  "a": "ex-machina-2014",
+  "b": "ready-to-die-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Charm shadowed by menace appears in both, but it is a broad mood shared with many thrillers and crime stories, and the concrete elements (AI compound, Brooklyn dealer) share no specific idea.",
+    "evidence_a": "Seductive sessions with Ava under watch",
+    "evidence_b": "Smooth, funny narrator over menacing beats",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared charm-over-threat mood is generic and the two works otherwise have nothing in common.",
+    "spoiler": false
+  }
+}

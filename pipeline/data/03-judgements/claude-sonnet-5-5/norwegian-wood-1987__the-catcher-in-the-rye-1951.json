@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__the-catcher-in-the-rye-1951",
+  "a": "norwegian-wood-1987",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A young man's wandering recollection circles a friend's suicide that is never explained. Toru Watanabe retells his Tokyo student years in a calm voice. Holden Caulfield retells his New York weekend in a sardonic one, skirting his dead classmate.",
+    "evidence_a": "Toru Watanabe's retrospective narration of his Tokyo student years after a friend's suicide",
+    "evidence_b": "Holden Caulfield's digressive recollection of his New York weekend, with a classmate's suicide mentioned obliquely",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many first-person coming-of-age retrospectives circle an unexplained death, and the two voices differ sharply, one direct and calm, the other evasive and sardonic.",
+    "spoiler": false
+  }
+}

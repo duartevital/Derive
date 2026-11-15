@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__night-in-the-woods-2017",
+  "a": "alan-wake-2010",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a small town with a buried ancient entity and a protagonist whose mind is doubted, but that is shared genre and setting, and the handling differs (urgent thriller versus aimless melancholy).",
+    "evidence_a": "Alan Wake's crater lake with a trapped dark force",
+    "evidence_b": "Mae's abandoned mine with an ancient entity",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many small-town horror works share a hidden entity beneath an ordinary town, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

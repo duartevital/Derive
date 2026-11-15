@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__return-of-the-obra-dinn-2018",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Naming is central in both, but Earthsea's true names give magical mastery while Obra Dinn's naming is forensic identification of the dead, so the shared idea is only a surface word match.",
+    "evidence_a": "True names giving power, such as the dragon beaten by a guessed name",
+    "evidence_b": "Naming sixty dead crew in the ledger of sketched faces",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on the word naming, and the two works use it for opposite purposes: magical control versus bureaucratic and forensic accounting.",
+    "spoiler": false
+  }
+}

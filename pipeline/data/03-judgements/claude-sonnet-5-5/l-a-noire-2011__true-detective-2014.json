@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__true-detective-2014",
+  "a": "l-a-noire-2011",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Detectives uncovering corruption that the powerful survive is the shared core of most noir and crime drama, so it would hold for many other pairs and the profiles give no distinctive specific link.",
+    "evidence_a": "Housing fraud shielding powerful officials",
+    "evidence_b": "Corrupt institutions behind the crime",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is generic noir corruption, and the works differ in structure, setting and what drives the investigators.",
+    "spoiler": false
+  }
+}

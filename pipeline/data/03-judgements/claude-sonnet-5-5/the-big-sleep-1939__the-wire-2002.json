@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-wire-2002",
+  "a": "the-big-sleep-1939",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared question of whether a decent person can do honest work in a compromised system holds for most noir and crime stories, and Marlowe's lone code differs from The Wire's institutional ensemble.",
+    "evidence_a": "Marlowe refusing bribes and seductions in corrupt Los Angeles",
+    "evidence_b": "Institutions that scapegoat the individuals who commit to them",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both are crime stories about honest people in rotten systems, which is true of Chinatown, L.A. Confidential and countless others.",
+    "spoiler": false
+  }
+}

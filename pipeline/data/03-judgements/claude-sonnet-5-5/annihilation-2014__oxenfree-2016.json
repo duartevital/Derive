@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__oxenfree-2016",
+  "a": "annihilation-2014",
+  "b": "oxenfree-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "They share a damp coastal setting and an uncanny intrusion, but one is clinical fungal biology and the other is teenage banter with analog static, so no specific shared idea holds.",
+    "evidence_a": "The zone's marsh, dunes and lighthouse",
+    "evidence_b": "The island's caves and radio static",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Doubled selves and a sealed uncanny coastal place are only loose genre overlap, and the tone and handling differ completely.",
+    "spoiler": false
+  }
+}

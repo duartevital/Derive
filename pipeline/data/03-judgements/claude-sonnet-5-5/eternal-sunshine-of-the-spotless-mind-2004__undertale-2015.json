@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__undertale-2015",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are loose. Both have a handmade look, and both treat memory of past events as something that shapes later choices. But Clementine and Joel's erased love story and Undertale's replay-aware Spare or Kill choices share no specific idea.",
+    "evidence_a": "Recorded tapes the couple hear before trying again",
+    "evidence_b": "Dialogue that remembers earlier playthroughs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Knowing a past and choosing again is a different thing in a romance than in a replayable game, so the parallel is only metaphorical.",
+    "spoiler": false
+  }
+}

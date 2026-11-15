@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__majoras-mask-2000",
+  "a": "celeste-2018",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is resolving a hostile figure through reconciliation instead of force, which rests on late reveals, while the retry loops serve different ideas (self-forgiveness versus accumulated knowledge).",
+    "evidence_a": "Madeline's dark double",
+    "evidence_b": "The lonely masked Skull Kid",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Reconciliation over conquest and retry-based play are common across games, so the link is loose and depends on endings.",
+    "spoiler": false
+  }
+}

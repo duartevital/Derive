@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-truman-show-1998",
+  "a": "taxi-driver-1976",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Travis's self-made isolation and violent mission in grimy night-time New York has little in common with Truman's engineered captivity in a bright, staged town, so the link stays at the loose level of a man watched or cut off from others.",
+    "evidence_a": "Travis's diary and cab windshield view of the city",
+    "evidence_b": "Truman's hidden-camera town of Seahaven",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two protagonists are opposites: one is invisible and turns violent, the other is constantly watched and escapes peacefully, so any shared idea is forced.",
+    "spoiler": false
+  }
+}

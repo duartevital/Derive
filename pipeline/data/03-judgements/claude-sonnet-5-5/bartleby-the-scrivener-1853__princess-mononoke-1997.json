@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__princess-mononoke-1997",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "princess-mononoke-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a society that marginalises outsiders, which is broad, and the works handle it in opposite ways: Bartleby's passive refusal against Mononoke's violent, collective conflict.",
+    "evidence_a": "Bartleby's refrain 'I would prefer not to'",
+    "evidence_b": "Irontown's outcasts, led by Lady Eboshi",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show an economy that handles its outcasts, but this is generic and the tone, the structure and the central question differ completely.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__the-left-hand-of-darkness-1969",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature icy settings, two rival nations and an outsider, but the shared ideas are generic and their handling differs sharply, with Avatar's war-and-destiny adventure far from the book's gender, trust and indirection study.",
+    "evidence_a": "Aang, the boy frozen in an iceberg",
+    "evidence_b": "Genly Ai, the lone envoy on Winter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap is shared setting and outsider-protagonist category, not a specific shared idea.",
+    "spoiler": false
+  }
+}

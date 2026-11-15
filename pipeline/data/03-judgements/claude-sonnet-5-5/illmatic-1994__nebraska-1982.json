@@ -1,0 +1,25 @@
+{
+  "pair": "illmatic-1994__nebraska-1982",
+  "a": "illmatic-1994",
+  "b": "nebraska-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can violence be told truthfully without becoming glamorous? Nas pairs rooftop snipers and guns with doubt about their pull. Springsteen gives the murderer awaiting execution in \"Nebraska\" plain, unglamorous human detail.",
+    "evidence_a": "Rooftop snipers and guns that both empower and destroy",
+    "evidence_b": "The murderer awaiting execution in the opening song \"Nebraska\"",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Nas stays ambivalent and boastful while Springsteen strips violence of any allure, so they answer the question in different ways and the shared handling is looser than it sounds.",
+    "spoiler": false
+  }
+}

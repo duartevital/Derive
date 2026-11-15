@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__shadow-of-the-colossus-2005",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ged reaches past his limits by raising a dead spirit, and a darkness attaches to him. Wander slays giants to revive a girl, and his skin pales as dark veins spread. Reaching beyond death marks the reacher.",
+    "evidence_a": "Ged raising a dead spirit and the nameless shadow that pursues him",
+    "evidence_b": "Wander's paling skin and spreading dark veins after each giant falls",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Ged's shadow is the result of his own pride and ends in self-acceptance, while Wander's taint comes from a concealed bargain, so the causes differ.",
+    "spoiler": false
+  }
+}

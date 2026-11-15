@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__stand-by-me-1986",
+  "a": "hades-2020",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve young people at odds with neglectful fathers, but that is a broad family-drama link, and Hades' looping ascent and myth setting have no real counterpart in the nostalgic one-weekend walk of Stand by Me.",
+    "evidence_a": "Zagreus fleeing his unloving father Hades",
+    "evidence_b": "Boys with neglectful fathers on the walk to the corpse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Absent or disapproving fathers appear in countless coming-of-age stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

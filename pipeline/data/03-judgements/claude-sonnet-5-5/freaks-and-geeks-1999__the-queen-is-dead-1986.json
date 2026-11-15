@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__the-queen-is-dead-1986",
+  "a": "freaks-and-geeks-1999",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Jokes sitting beside loneliness is a shared tone, but it is common to many comedies and albums, and the concrete elements (a school year of teen cliques, a royal satire and a bus crash fantasy) do not meet.",
+    "evidence_a": "Freaks and Geeks' comedy beside loneliness and aimlessness",
+    "evidence_b": "The Queen Is Dead's gallows humour beside talk of death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared mood of comic sadness and outsider alienation fits countless coming-of-age works and British indie albums, so the link would not tell anyone something specific.",
+    "spoiler": false
+  }
+}

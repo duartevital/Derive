@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-2016__norwegian-wood-1987",
+  "a": "blonde-2016",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are quiet, nostalgic melancholy about youth and lost love, but that fits many reflective works, and Blonde's fragmented overlaid memory differs from the mostly linear retrospective of Norwegian Wood.",
+    "evidence_a": "Hazy, drifting songs with no drums",
+    "evidence_b": "The adult narrator's quiet retrospective",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nostalgic melancholy and an unresolved ending are generic, and the two works differ sharply in structure and subject.",
+    "spoiler": false
+  }
+}

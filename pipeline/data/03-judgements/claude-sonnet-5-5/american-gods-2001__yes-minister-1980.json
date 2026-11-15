@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__yes-minister-1980",
+  "a": "american-gods-2001",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.729,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "American Gods is a melancholy road story about fading gods, while Yes Minister is a dry office comedy about civil service obstruction, so they share no specific idea beyond a loose hidden power behind public life.",
+    "evidence_a": "Gods running cons behind a staged sacred war",
+    "evidence_b": "Sir Humphrey's circular obstruction speeches",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve hidden schemers manipulating a naive figure, but that is true of many conspiracy and satire works.",
+    "spoiler": false
+  }
+}

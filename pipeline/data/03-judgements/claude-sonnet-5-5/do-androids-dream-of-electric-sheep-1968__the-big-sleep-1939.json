@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__the-big-sleep-1939",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared hard-boiled, weary tone is a noir genre trait, and the plots and questions diverge: one tests who counts as human, the other follows a decent investigator through a corrupt family.",
+    "evidence_a": "Deckard's cool, deadpan hunt",
+    "evidence_b": "Marlowe's laconic, weary narration",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Hard-boiled detachment is shared by nearly any noir, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

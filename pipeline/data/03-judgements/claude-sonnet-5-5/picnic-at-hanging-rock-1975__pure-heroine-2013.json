@@ -1,0 +1,25 @@
+{
+  "pair": "picnic-at-hanging-rock-1975__pure-heroine-2013",
+  "a": "picnic-at-hanging-rock-1975",
+  "b": "pure-heroine-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on adolescent girls pressed by their surroundings, but the surroundings, moods and looks differ: Picnic's corseted colonial school and unsolved vanishing share no specific idea with Pure Heroine's deadpan suburban boredom and status critique.",
+    "evidence_a": "The girls shedding corsets at Hanging Rock",
+    "evidence_b": "The teenage 'we' of suburban nights",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Youth as a confined, watchful in-between stage is a loose overlap that fits many coming-of-age works.",
+    "spoiler": false
+  }
+}

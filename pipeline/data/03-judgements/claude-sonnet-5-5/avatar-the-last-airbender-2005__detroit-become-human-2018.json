@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__detroit-become-human-2018",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "detroit-become-human-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The nonviolence question is shared, but Aang weighs killing one tyrant while Detroit's androids weigh whether a whole movement should fight, so it fits many liberation stories and the match is loose.",
+    "evidence_a": "Aang, raised to hold all life sacred, facing a tyrant",
+    "evidence_b": "The android movement choosing peace or war",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories of oppression and resistance pose the pacifism-versus-violence question, and the two questions differ in scale and stakes.",
+    "spoiler": false
+  }
+}

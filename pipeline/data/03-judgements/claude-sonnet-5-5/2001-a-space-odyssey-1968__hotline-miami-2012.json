@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__hotline-miami-2012",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "hotline-miami-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold explanation and have a reality-bending stretch, but that is shared technique, and their moods, aesthetics and central concerns (cold awe at evolution versus complicity in enjoyed violence) differ too much for a specific idea.",
+    "evidence_a": "The monolith, never explained",
+    "evidence_b": "Puzzle pieces hiding a password",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Withheld explanation and surreal endings are common to many arthouse works, so the link would pass the swap test for other works.",
+    "spoiler": false
+  }
+}

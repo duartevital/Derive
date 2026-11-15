@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__the-long-goodbye-1953",
+  "a": "arrival-2016",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both carry quiet melancholy and a commitment to something that will end in loss, but Louise's foreknown choice and Marlowe's loyalty to a friend who used him differ in kind, so the link rests on generic sadness.",
+    "evidence_a": "Louise embracing a life with a foreseen loss",
+    "evidence_b": "Marlowe's loyalty to Terry Lennox",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Embracing a loss with open eyes and loyalty to an unworthy friend are different ideas, and the melancholy mood is shared by countless works.",
+    "spoiler": false
+  }
+}

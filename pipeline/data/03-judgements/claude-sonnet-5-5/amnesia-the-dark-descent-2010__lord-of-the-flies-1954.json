@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__lord-of-the-flies-1954",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap, a fear that turns out to be the characters' own capacity for cruelty, rests on a late reveal in the castle story and is a common horror and allegory move, so it is too generic.",
+    "evidence_a": "Daniel's amnesia potion and the shadow pursuer",
+    "evidence_b": "The imagined beast and the pig's head on a stick",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The external monster that is really an inner one fits countless horror works, and Amnesia's version only appears through its late twist.",
+    "spoiler": false
+  }
+}

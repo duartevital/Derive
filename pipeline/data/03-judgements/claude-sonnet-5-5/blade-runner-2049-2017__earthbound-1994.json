@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__earthbound-1994",
+  "a": "blade-runner-2049-2017",
+  "b": "earthbound-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose ideas like loneliness and a quiet ending, and their tone, aesthetic and central concerns (implanted memory versus cheerful parody of Americana) do not meet in any specific shared idea.",
+    "evidence_a": "K's planted memory of the wooden toy horse",
+    "evidence_b": "Ness and the meteorite crash that starts his quest",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as a chosen-one framing or a quiet ending, would be generic and fail the swap test.",
+    "spoiler": false
+  }
+}

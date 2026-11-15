@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__rebecca-1938",
+  "a": "celeste-2018",
+  "b": "rebecca-1938",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Celeste's Badeline is an internal double the heroine learns to travel with, while Rebecca's dead first wife is an external rival whose shrine-like hold is about class and idealisation, so the shared self-doubt is only generic.",
+    "evidence_a": "Badeline, the dark double",
+    "evidence_b": "Rebecca's preserved bedroom shrine",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both feature a protagonist tormented by a shadowy female figure who embodies her insecurity, but the mechanisms and resolutions are entirely different.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__the-disintegration-loops-2002",
+  "a": "journey-2012",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and elegiac, but Journey's wordless companionship and perseverance toward a mountain share no specific idea with the loops' tape decay, so the link is only a general melancholy.",
+    "evidence_a": "The tiny traveler crossing the desert toward the glowing mountain",
+    "evidence_b": "Tape shedding its coating in the looped pieces",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Slow, elegiac pacing and a fade to white or noise is shared by many contemplative works, so it fails the swap test.",
+    "spoiler": false
+  }
+}

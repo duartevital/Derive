@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-mood-for-love-2000__shadow-of-the-colossus-2005",
+  "a": "in-the-mood-for-love-2000",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both hold emotion back in a melancholic, quiet way, but that is a broad shared mood, and the sources of it (an unconsummated affair in cramped Hong Kong, a lone traveller killing giants) are too different for a specific shared idea.",
+    "evidence_a": "Chow and Mrs. Chan's unspoken, unconsummated love",
+    "evidence_b": "Wander's silent journey across the empty land",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Restraint and melancholy describe countless quiet works, so the line would fail the swap test.",
+    "spoiler": false
+  }
+}

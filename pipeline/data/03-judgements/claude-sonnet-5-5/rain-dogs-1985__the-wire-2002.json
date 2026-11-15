@@ -1,0 +1,25 @@
+{
+  "pair": "rain-dogs-1985__the-wire-2002",
+  "a": "rain-dogs-1985",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both favour unpolished, in-world sound and portray a rough city's outcasts, but that is shared setting and subject, while the carnivalesque cabaret of Rain Dogs and the flat documentary look of The Wire differ.",
+    "evidence_a": "Street noise and accidental sounds kept in",
+    "evidence_b": "Sound only from in-world sources, no score",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gritty urban realism with diegetic sound describes many works about poor city districts, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

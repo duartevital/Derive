@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__moonlight-2016",
+  "a": "boyhood-2014",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.883,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Mason's childhood jumps year by year with no title cards. Chiron's life is cut into three titled chapters. Both skip the events in between, so change shows only in a changed body or manner.",
+    "evidence_a": "Mason's year-sized episodes cut with no title cards",
+    "evidence_b": "Chiron's three titled chapters with gaps between them",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many coming-of-age films skip time, and the two methods differ: one is continuous yearly flow, the other is three discrete chapters.",
+    "spoiler": false
+  }
+}

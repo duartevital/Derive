@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__the-breakfast-club-1985",
+  "a": "moonlight-2016",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A hard exterior hiding private pain fits many coming-of-age stories, and the two handle it differently: Chiron's chosen armor in a triptych against five teens rejecting labels in one detention day.",
+    "evidence_a": "Chiron's muscled, gold-grilled dealer persona",
+    "evidence_b": "The essay rejecting labels like criminal and princess",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The mask-over-vulnerability idea is generic to teen dramas and the structures, moods and aesthetics share nothing.",
+    "spoiler": false
+  }
+}

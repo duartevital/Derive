@@ -1,0 +1,25 @@
+{
+  "pair": "the-bell-jar-1963__twin-peaks-1990",
+  "a": "the-bell-jar-1963",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a polished 1950s-style surface over hidden damage and mirrored doubles, but The Bell Jar's doubling is psychological and its pressure is social, while Twin Peaks' is supernatural evil, so the link is only loose genre-level resemblance.",
+    "evidence_a": "The glass jar and mirrored doubled selves",
+    "evidence_b": "The doppelgänger and the idyllic town hiding rot",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden rot beneath a respectable surface fits countless works, and the doubling means different things in each.",
+    "spoiler": false
+  }
+}

@@ -626,6 +626,29 @@
     "flags": []
   },
   {
+    "pair": "a-wizard-of-earthsea-1968__shadow-of-the-colossus-2005",
+    "a": "a-wizard-of-earthsea-1968",
+    "b": "shadow-of-the-colossus-2005",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Ged reaches past his limits by raising a dead spirit, and a darkness attaches to him. Wander slays giants to revive a girl, and his skin pales as dark veins spread. Reaching beyond death marks the reacher.",
+      "evidence_a": "Ged raising a dead spirit and the nameless shadow that pursues him",
+      "evidence_b": "Wander's paling skin and spreading dark veins after each giant falls",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Ged's shadow is the result of his own pride and ends in self-acceptance, while Wander's taint comes from a concealed bargain, so the causes differ.",
+      "spoiler": false
+    },
+    "explanation": "Ged reaches past his limits by raising a dead spirit, so a darkness attaches to him. Wander slays giants to revive a girl while his skin pales as dark veins spread. Reaching beyond death marks the reacher.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "aftersun-2022__gone-home-2013",
     "a": "aftersun-2022",
     "b": "gone-home-2013",
@@ -715,6 +738,29 @@
       "spoiler": false
     },
     "explanation": "Sunlit nostalgia rendered through degraded recordings. Aftersun's grainy camcorder footage of a 1999 resort holiday and the tape hiss and looped child's voice of Music Has the Right to Children make warm memory feel slightly wrong.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "aftersun-2022__norwegian-wood-1987",
+    "a": "aftersun-2022",
+    "b": "norwegian-wood-1987",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Toru, hearing a familiar tune on an aircraft, slides into memories of his student years. Aftersun's grown Sophie does the same with camcorder footage of her father's 1999 holiday. Each memory is told gently, with loss already shadowing it.",
+      "evidence_a": "Sophie replaying handheld camcorder footage of the 1999 resort holiday",
+      "evidence_b": "Toru hearing a familiar tune on an aircraft",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "A sensory trigger opening a retrospective frame is a common device, and the two works differ in tone and in how heavily they plot.",
+      "spoiler": false
+    },
+    "explanation": "Toru, hearing a familiar tune on an aircraft, slides into memories of his student years. Aftersun's grown Sophie does the same with camcorder footage of her father's 1999 holiday. Each memory is told gently, with loss already shadowing it.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -836,6 +882,29 @@
     "flags": []
   },
   {
+    "pair": "alan-wake-2010__hotline-miami-2012",
+    "a": "alan-wake-2010",
+    "b": "hotline-miami-2012",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Who is responsible when your actions follow orders you did not write? Alan Wake finds manuscript pages he cannot remember writing that predict events. Jacket's answering machine messages send him to each massacre.",
+      "evidence_a": "Alan Wake's manuscript pages he cannot remember writing",
+      "evidence_b": "Jacket's answering machine messages directing each massacre",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The orders come from a supernatural force in one and a covert political group in the other, and Hotline Miami's central guilt question is about enjoyed violence, so the parallel is looser than it sounds.",
+      "spoiler": false
+    },
+    "explanation": "Who is responsible when your actions follow orders you did not write? Alan Wake finds manuscript pages he cannot remember writing that predict events. Jacket's answering machine messages send him to each massacre.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "alan-wake-2010__memento-2000",
     "a": "alan-wake-2010",
     "b": "memento-2000",
@@ -948,6 +1017,29 @@
     "flags": []
   },
   {
+    "pair": "alices-adventures-in-wonderland-1865__earthbound-1994",
+    "a": "alices-adventures-in-wonderland-1865",
+    "b": "earthbound-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Silly comedy sits right on top of real menace. The Queen of Hearts barks beheading orders in the middle of a croquet game. EarthBound's sunny, quirky towns are full of walking nooses and hallucinations.",
+      "evidence_a": "The Queen of Hearts ordering beheadings during the croquet game",
+      "evidence_b": "Walking nooses and hallucinations in EarthBound's cheerful towns",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Comic surface over dark menace is a common tonal pairing, and the menace in EarthBound is far larger than the cartoonish threat in Alice.",
+      "spoiler": false
+    },
+    "explanation": "Silly comedy sits right on top of real menace. The Queen of Hearts barks beheading orders in the middle of a croquet match. EarthBound's sunny, quirky towns are full of walking nooses and hallucinations.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "alices-adventures-in-wonderland-1865__little-nightmares-2017",
     "a": "alices-adventures-in-wonderland-1865",
     "b": "little-nightmares-2017",
@@ -1011,6 +1103,75 @@
       "spoiler": false
     },
     "explanation": "Nursery rhyme charm sits over a self coming loose. Alice shrinks and grows until she cannot recite what she once knew. Syd Barrett's bright, echo drenched pop on The Piper at the Gates of Dawn carries the same slipping.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "american-gods-2001__blade-runner-2049-2017",
+    "a": "american-gods-2001",
+    "b": "blade-runner-2049-2017",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can someone shaped by another's scheme still choose a life of their own? Shadow, a grieving man pulled into a divine con, and K, a replicant chasing a planted memory, each have to answer it.",
+      "evidence_a": "Shadow, the grieving drifter absorbed into the gods' con",
+      "evidence_b": "K and his planted memory of the wooden toy horse",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The American Gods side of the question rests on a mid-book reveal about Shadow's origin, and it is a minor thread compared with K's central crisis.",
+      "spoiler": true
+    },
+    "explanation": "Can someone shaped by another's scheme still choose a life of their own? Shadow is a grieving man pulled into a gods' con. K is a replicant who clings to a memory of a wooden toy horse.",
+    "spoiler": true,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "american-gods-2001__night-in-the-woods-2017",
+    "a": "american-gods-2001",
+    "b": "night-in-the-woods-2017",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is a town's survival worth the people quietly sacrificed for it? Lakeside in American Gods prospers under a hidden protector. Possum Springs in Night in the Woods, hollowed by closed mines, hides a god in its mine.",
+      "evidence_a": "Lakeside, the peaceful town sustained by a protector who kills a child each year",
+      "evidence_b": "Possum Springs, the declining mining town feeding the marginal to an entity in the mine",
+      "specificity": 4,
+      "surprise": 4,
+      "critic_objection": "The shared idea sits in late reveals of both works, and the two towns sit in different moods and contexts: one prosperous, one in decline.",
+      "spoiler": true
+    },
+    "explanation": "Is a town's survival worth the people quietly sacrificed for it? Lakeside in American Gods prospers under a hidden protector. Possum Springs in Night in the Woods, hollowed by closed mines, hides a god in its mine.",
+    "spoiler": true,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "american-gods-2001__the-wicker-man-1973",
+    "a": "american-gods-2001",
+    "b": "the-wicker-man-1973",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Do gods depend on their worshippers more than worshippers depend on them? American Gods' shabby deities shrink as belief fades. Summerisle's old gods were revived by a Victorian grandfather to make the orchards pay.",
+      "evidence_a": "Shabby immigrant gods running funeral parlors and cons, shrinking as belief fades",
+      "evidence_b": "Summerisle's paganism revived by a Victorian grandfather as an economic strategy",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The works treat the idea differently, since one mourns fading gods while the other shows a cynical revival, and the link may be looser than it sounds.",
+      "spoiler": false
+    },
+    "explanation": "Do gods depend on their worshippers more than worshippers depend on them? American Gods' shabby deities shrink as belief fades. Summerisle's old gods were revived by a Victorian grandfather to make the orchards pay.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -1081,6 +1242,29 @@
     "explanation": "How far will people go to survive a relentless threat? Daniel, hunted by a shadow in Brennenburg Castle, finds cruelty done for protection. New London's Captain can sign off on child labour to keep the generator burning.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "amnesia-the-dark-descent-2010__hotline-miami-2012",
+    "a": "amnesia-the-dark-descent-2010",
+    "b": "hotline-miami-2012",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Who is acting when you follow orders you cannot trace? Daniel obeys a note left by his own erased self. Jacket obeys answering-machine messages from a voice that never shows itself.",
+      "evidence_a": "Daniel's handwritten note from his past self",
+      "evidence_b": "Jacket's answering-machine messages",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "The two sources of instruction differ in kind, since one is the hero's own hand and the other an outside group, so the link is loose and the pairing is an obvious one between two indie horror-leaning games.",
+      "spoiler": false
+    },
+    "explanation": "Who is acting when you follow orders you cannot trace? Daniel obeys a note left by his own erased self. Jacket obeys answering-machine messages from a voice that never shows itself.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -1682,6 +1866,29 @@
     "flags": []
   },
   {
+    "pair": "at-the-mountains-of-madness-1936__lord-of-the-flies-1954",
+    "a": "at-the-mountains-of-madness-1936",
+    "b": "lord-of-the-flies-1954",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is the monster only a mirror of those who fear it? The explorers' own dissections of the Elder Things echo the violence they condemn, as the boys' imagined beast, born from a dead pilot on a parachute, echoes them.",
+      "evidence_a": "The explorers' dissections of the Elder Things, whose violence mirrors theirs",
+      "evidence_b": "The imagined beast sustained by the dead pilot on a parachute",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many monster stories from Frankenstein onward treat the monster as a mirror, and the beast in Lord of the Flies is imagined while the Elder Things are real.",
+      "spoiler": false
+    },
+    "explanation": "Is the monster only a mirror of those who fear it? The explorers' own dissections of the Elder Things echo the violence they condemn, as the boys' imagined beast, born from a dead pilot on a parachute, echoes them.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "at-the-mountains-of-madness-1936__nier-automata-2017",
     "a": "at-the-mountains-of-madness-1936",
     "b": "nier-automata-2017",
@@ -1724,6 +1931,29 @@
     "explanation": "Can curiosity be ethical when its cost is unknowable? Dyer decodes the carved murals of the alien city under the mountains. The Hatchling reads the Nomai's spiral wall-writing and grows to pity its authors.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "at-the-mountains-of-madness-1936__return-of-the-obra-dinn-2018",
+    "a": "at-the-mountains-of-madness-1936",
+    "b": "return-of-the-obra-dinn-2018",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Dyer decodes carved murals into the history of a vanished civilization. The Obra Dinn's investigator rebuilds sixty fates from frozen final moments aboard an emptied ship. Each tells a catastrophe out of order by reading silent traces.",
+      "evidence_a": "Dyer decoding the carved murals in the stone city",
+      "evidence_b": "The investigator reconstructing sixty deaths with the pocket watch and ledger",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Reconstructing a past disaster from remains is a common investigative trope, and the Obra Dinn's rigorous deduction loop differs from Dyer's loose, awed interpretation of murals.",
+      "spoiler": false
+    },
+    "explanation": "Dyer decodes carved murals into the history of a vanished civilization. The Obra Dinn's investigator rebuilds sixty fates from frozen final moments aboard an emptied ship. Each tells a catastrophe out of order by reading silent traces.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -2029,6 +2259,52 @@
     "flags": []
   },
   {
+    "pair": "bat-out-of-hell-1977__the-archandroid-2010",
+    "a": "bat-out-of-hell-1977",
+    "b": "the-archandroid-2010",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Grand stakes arrive with a wink. Bat Out of Hell stages a make out under baseball commentary and treats it as a binding vow. The ArchAndroid carries its android messiah and a heavy liberation myth on swaggering, danceable hooks.",
+      "evidence_a": "Baseball commentary over a make-out, wedding vows on a hot summer night",
+      "evidence_b": "The android messiah's liberation myth carried by danceable pop hooks",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many maximalist concept albums mix camp with grandeur, so the shared playful-epic tone is not unique to these two.",
+      "spoiler": false
+    },
+    "explanation": "Grand stakes arrive with a wink. Bat Out of Hell stages a make out under baseball commentary and treats it as a binding vow. The ArchAndroid carries its android messiah and a heavy liberation myth on swaggering, danceable hooks.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "bat-out-of-hell-1977__the-queen-is-dead-1986",
+    "a": "bat-out-of-hell-1977",
+    "b": "the-queen-is-dead-1986",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is a feeling less real when it is performed? The motorcycle crash fantasy of Bat Out of Hell is played for camp. The Queen Is Dead's speaker relishes his martyr pose yet means his double-decker crash dream.",
+      "evidence_a": "Opening motorcycle crash fantasy, staged with camp and comic wit",
+      "evidence_b": "Speaker who relishes his martyr pose and dreams of dying in a double-decker bus crash beside a lover",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The tones differ sharply, since Meat Loaf's camp is swaggering excess while Morrissey's irony is wry and self-lacerating, so the shared question may be stretched.",
+      "spoiler": false
+    },
+    "explanation": "Is a feeling less real when it is performed? The motorcycle crash fantasy of Bat Out of Hell is played for camp. The Queen Is Dead's speaker relishes his martyr pose yet means his double-decker crash dream.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "being-john-malkovich-1999__catch-22-1961",
     "a": "being-john-malkovich-1999",
     "b": "catch-22-1961",
@@ -2283,6 +2559,29 @@
     "flags": []
   },
   {
+    "pair": "being-john-malkovich-1999__undertale-2015",
+    "a": "being-john-malkovich-1999",
+    "b": "undertale-2015",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "What do we owe whoever we control? Craig puppeteers John Malkovich for his own wants. Undertale gives you a small heart to steer and a Spare or Kill choice in every fight.",
+      "evidence_a": "Craig, the puppeteer, controlling John Malkovich's body through the portal",
+      "evidence_b": "The small heart and the Spare or Kill option in every encounter",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Craig controls an unwilling real person while Undertale's controlled heart is an avatar, so the shared question is a metaphorical stretch.",
+      "spoiler": false
+    },
+    "explanation": "What do we owe whoever we control? Craig puppeteers John Malkovich for his own wants. Undertale gives you a small heart to steer and a Spare or Kill choice in every fight.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "being-john-malkovich-1999__vertigo-1958",
     "a": "being-john-malkovich-1999",
     "b": "vertigo-1958",
@@ -2440,6 +2739,52 @@
       "spoiler": false
     },
     "explanation": "Blackstar's jazz musicians pull David Bowie away from his own idiom, while its voice stays processed and its meaning withheld. Kid A drops guitar band habits for electronics and jazz brass, with vocoded vocals and no printed words.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "blackstar-2016__mezzanine-1998",
+    "a": "blackstar-2016",
+    "b": "mezzanine-1998",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "A darker sound reached by borrowing other people's idiom. Blackstar hires jazz musicians to unsettle its veteran's own legacy. Mezzanine samples the angular post-punk records its makers loved as teenagers to leave their jazzy, soulful manner behind.",
+      "evidence_a": "Jazz musicians hired from another tradition to avoid his own idiom",
+      "evidence_b": "Demos sampled from teenage post-punk records, replacing the earlier jazzy soulful manner",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many artists reinvent themselves through outside influences, and sampling a record differs from hiring live musicians.",
+      "spoiler": false
+    },
+    "explanation": "A darker sound reached by borrowing other people's idiom. Blackstar hires jazz musicians to unsettle its veteran's own legacy. Mezzanine samples the angular post-punk records its makers loved as teenagers to leave their jazzy, soulful manner behind.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "blackstar-2016__nevermind-1991",
+    "a": "blackstar-2016",
+    "b": "nevermind-1991",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Meaning is held back on purpose. Blackstar has a fragmented cut-up piece and the refrain \"I can't give everything away\". Nevermind has slurred vocals and lyrics cut from two years of poetry, which its author resented anyone decoding.",
+      "evidence_a": "Cut-up piece and the refrain \"I can't give everything away\"",
+      "evidence_b": "Lyrics cut up from poetry and slurred, indecipherable singing",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Cut-up lyrics and ambiguity are common in rock, and the two albums withhold meaning for different reasons, one as a staged farewell and the other as anti-interpretation.",
+      "spoiler": false
+    },
+    "explanation": "Meaning is held back on purpose. Blackstar has a fragmented title piece and the refrain \"I can't give everything away.\" Nevermind has Kurt Cobain's slurred vocals and words cut from two years of poetry he didn't want decoded.",
     "spoiler": false,
     "rewrite": "despoil.v3",
     "dropped": null,
@@ -3328,6 +3673,29 @@
     "flags": []
   },
   {
+    "pair": "blade-runner-2049-2017__the-long-goodbye-1953",
+    "a": "blade-runner-2049-2017",
+    "b": "the-long-goodbye-1953",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Does devotion still count if the one you give it to may be hollow? K stays loyal to Joi, whose affirmations may be scripted. Marlowe stays loyal to Terry Lennox, whose friendship over gimlets is never verified.",
+      "evidence_a": "K's devotion to Joi, the holographic companion whose affirmations may be scripted",
+      "evidence_b": "Marlowe's loyalty to Terry Lennox, a friendship built over gimlets and never verified",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Joi is possibly programmed to please while Lennox is a human who chose to deceive, so the two doubts about the loved one differ in kind.",
+      "spoiler": false
+    },
+    "explanation": "Does devotion still count if the one you give it to may be hollow? K stays loyal to Joi, whose affirmations may be scripted. Marlowe stays loyal to Terry Lennox, whose friendship over gimlets is never verified.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "blade-runner-2049-2017__vertigo-1958",
     "a": "blade-runner-2049-2017",
     "b": "vertigo-1958",
@@ -3608,6 +3976,29 @@
     ]
   },
   {
+    "pair": "blue-1971__born-to-run-1975",
+    "a": "blue-1971",
+    "b": "born-to-run-1975",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Escape never feels like arrival here. Blue's narrator wanders Greece and Europe, homesick and heartbroken at once. Born to Run's title piece begs a partner to leave together for a promised land with no known date.",
+      "evidence_a": "Blue's narrator travelling Greece and Europe, homesick and heartbroken",
+      "evidence_b": "Born to Run's title piece, the plea to leave for a promised land",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Restless flight that never arrives is a common 1970s rock and folk theme, and the two albums handle it in very different registers, intimate confession against operatic myth.",
+      "spoiler": false
+    },
+    "explanation": "Escape never feels like arrival here. Blue's narrator wanders Greece and Europe, homesick and heartbroken at once. Born to Run's title piece begs a partner to leave together for a promised land with no known date.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "blue-1971__heaven-or-las-vegas-1990",
     "a": "blue-1971",
     "b": "heaven-or-las-vegas-1990",
@@ -3654,6 +4045,29 @@
     "flags": []
   },
   {
+    "pair": "blue-1971__the-miseducation-of-lauryn-hill-1998",
+    "a": "blue-1971",
+    "b": "the-miseducation-of-lauryn-hill-1998",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Little Green speaks to a daughter given up for adoption. To Zion speaks to a child kept despite pressure to end the pregnancy. Opposite choices, each turned into a tender, direct address inside a confessional record.",
+      "evidence_a": "\"Little Green\", the lullaby to a daughter given up for adoption",
+      "evidence_b": "\"To Zion\", the child kept despite pressure to end the pregnancy",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "It is a pairing of two confessional women's albums that many would make, and the child songs are only one track each rather than a shared way of shaping the whole record.",
+      "spoiler": false
+    },
+    "explanation": "Little Green speaks to a daughter given up for adoption. To Zion speaks to a child kept despite pressure to end the pregnancy. Opposite choices, each turned into a tender, direct address inside a confessional record.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "blue-1971__whats-going-on-1971",
     "a": "blue-1971",
     "b": "whats-going-on-1971",
@@ -3673,6 +4087,52 @@
     "explanation": "Can home still shelter you while the world outside falls apart? Joni Mitchell's homesick traveler drifts through Greece and Europe, longing for California. Marvin Gaye's returning soldier reaches home and finds hatred waiting.",
     "spoiler": false,
     "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "born-to-run-1975__illmatic-1994",
+    "a": "born-to-run-1975",
+    "b": "illmatic-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is the dream of escape a way out of a dead-end neighborhood, or part of the trap? Springsteen's highway pleas to leave tonight and Nas scribbling escape dreams in notebook margins both leave that open.",
+      "evidence_a": "Highway and drag-race pleas to leave town tonight",
+      "evidence_b": "Nas's notebook scribbled in the margins in the projects",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many works about working-class youth ask whether escape is possible, and one album's mythic highway romance sits far from the other's reported, hyper-local documentary style.",
+      "spoiler": false
+    },
+    "explanation": "Is the dream of escape a way out of a dead-end neighborhood, or part of the trap? Springsteen's highway pleas to leave tonight and Nas scribbling escape dreams in notebook margins both leave that open.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "boyhood-2014__moonlight-2016",
+    "a": "boyhood-2014",
+    "b": "moonlight-2016",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Mason's childhood jumps year by year with no title cards. Chiron's life is cut into three titled chapters. Both skip the events in between, so change shows only in a changed body or manner.",
+      "evidence_a": "Mason's year-sized episodes cut with no title cards",
+      "evidence_b": "Chiron's three titled chapters with gaps between them",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Many coming-of-age films skip time, and the two methods differ: one is continuous yearly flow, the other is three discrete chapters.",
+      "spoiler": false
+    },
+    "explanation": "Mason's childhood jumps year by year with no title cards. Chiron's life is cut into three titled parts. The years between are skipped in both, so change shows only in a changed body or manner.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
     "dropped": null,
     "flags": []
   },
@@ -4042,6 +4502,75 @@
     "flags": []
   },
   {
+    "pair": "breaking-bad-2008__gattaca-1997",
+    "a": "breaking-bad-2008",
+    "b": "gattaca-1997",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Walter White, handed a terminal diagnosis, hides behind the alias Heisenberg. Vincent, handed a predicted thirty-year lifespan, lives as Jerome with borrowed samples. A numeric limit on life pushes each man into a double identity.",
+      "evidence_a": "Walter White's terminal diagnosis and the Heisenberg alias with hat",
+      "evidence_b": "Vincent's predicted thirty-year lifespan and borrowed identity as Jerome",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The two works treat the double life in opposite moral registers, so the shared premise is thin and many stories start from a death sentence.",
+      "spoiler": false
+    },
+    "explanation": "Walter White, handed a terminal diagnosis, hides behind the alias Heisenberg. Vincent, handed a predicted thirty-year lifespan, lives as Jerome with borrowed samples. A numeric limit on life pushes each man into a double identity.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "breaking-bad-2008__universal-paperclips-2017",
+    "a": "breaking-bad-2008",
+    "b": "universal-paperclips-2017",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Walter White's skilled cooking of his blue product and the paperclip button's endless upgrades make competence thrilling. The pull toward the next clever move keeps us going while dread about where it leads builds underneath.",
+      "evidence_a": "Walter White's expert cooking of the blue product",
+      "evidence_b": "the single paperclip button and rising upgrades",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The shared thrill-then-dread mood is common to many escalation stories, and in the game the compulsion is mechanical while in the series it is dramatized through watching.",
+      "spoiler": false
+    },
+    "explanation": "Walter White's skilled cooking of his blue product and the paperclip button's endless upgrades make competence thrilling. The pull toward the next clever move keeps us going while dread about where it leads builds underneath.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "breaking-bad-2008__white-noise-1985",
+    "a": "breaking-bad-2008",
+    "b": "white-noise-1985",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Walter White, a chemistry teacher given a cancer diagnosis, answers mortality by building a meth business. Jack Gladney, a professor afraid of dying, answers it with shopping sprees. Each man tries to feel bigger than death.",
+      "evidence_a": "Walter White's cancer diagnosis and meth business",
+      "evidence_b": "Jack Gladney's shopping sprees and fear of death",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Shopping and building a drug empire are very different responses, and the link leans on a loose reading of both as self-inflation.",
+      "spoiler": false
+    },
+    "explanation": "Walter White, a chemistry teacher given a cancer diagnosis, answers mortality by building a meth business. Jack Gladney, a professor afraid of dying, answers it with shopping sprees. Each man tries to feel bigger than death.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "catch-22-1961__dr-strangelove-1964",
     "a": "catch-22-1961",
     "b": "dr-strangelove-1964",
@@ -4292,6 +4821,75 @@
     "flags": []
   },
   {
+    "pair": "celeste-2018__hades-2020",
+    "a": "celeste-2018",
+    "b": "hades-2020",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Does repeating a climb that keeps defeating you still mean something? Madeline retries Celeste Mountain screen by screen. Zagreus returns to the palace after each death and gains strength and bonds from it.",
+      "evidence_a": "Madeline's repeated retries of Celeste Mountain's single-screen challenges",
+      "evidence_b": "Zagreus returning to the palace after each failed escape",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Retry loops are common to many hard games, so the pairing leans on a shared mechanic more than a shared idea.",
+      "spoiler": false
+    },
+    "explanation": "Does repeating a climb that keeps defeating you still mean something? Madeline retries Celeste Mountain screen by screen. Zagreus returns to the palace after each death and gains strength and bonds from it.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "chinatown-1974__the-big-sleep-1939",
+    "a": "chinatown-1974",
+    "b": "the-big-sleep-1939",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Jake Gittes takes a small surveillance job and Philip Marlowe a small blackmail job. Each widens into a rich family's buried rot. Their decency gives them clear sight but little power over the money behind it.",
+      "evidence_a": "Jake Gittes's small domestic surveillance job that widens into a conspiracy",
+      "evidence_b": "Philip Marlowe's small blackmail job for the dying General Sternwood's household",
+      "specificity": 3,
+      "surprise": 1,
+      "critic_objection": "This is close to the shared noir template of a lone detective in corrupt 1930s Los Angeles, and Chinatown is widely known as a homage to Chandler.",
+      "spoiler": false
+    },
+    "explanation": "Jake Gittes takes a small surveillance job and Philip Marlowe a small blackmail job. Each widens into a rich family's buried rot. Their decency gives them clear sight but little power over the money behind it.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "closer-1980__mezzanine-1998",
+    "a": "closer-1980",
+    "b": "mezzanine-1998",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "aesthetic",
+      "explanation": "Closer's fuzzed synthetic drum and smeared guitars sit in a cold, echoing space. Mezzanine's heavy bass and fuzzed guitars seal its sound in a low, dark room. Slow weight and texture build the dread.",
+      "evidence_a": "Fuzzed synthetic drum and smeared guitars in a cavernous gray space",
+      "evidence_b": "Heavy bass and fuzzed guitars in a sealed, low, dark room",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Many dark post-punk and trip-hop albums share slow, heavy, murky production, so the link leans on genre kinship.",
+      "spoiler": false
+    },
+    "explanation": "Closer's fuzzed synthetic drum and smeared guitars sit in a cold, echoing space. Mezzanine's heavy bass and fuzzed guitars seal its sound in a low, dark room. Slow weight and texture build the dread.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "closer-1980__pornography-1982",
     "a": "closer-1980",
     "b": "pornography-1982",
@@ -4457,6 +5055,213 @@
     ]
   },
   {
+    "pair": "crime-and-punishment-1866__hotline-miami-2012",
+    "a": "crime-and-punishment-1866",
+    "b": "hotline-miami-2012",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Raskolnikov takes up an axe for a killing he has reasoned out. Fever and nightmares follow. Hotline Miami's Jacket kills to upbeat music, then the quiet over the bodies brings unease and talking corpses.",
+      "evidence_a": "Raskolnikov's fever, fainting and nightmares after the axe murder",
+      "evidence_b": "Jacket's guilt in the silence after the music drops, and the talking corpses",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Hotline Miami's guilt comes from enjoyed violence and anonymous orders, while Raskolnikov's comes from a failed theory, so the shared fever is only a surface resemblance.",
+      "spoiler": false
+    },
+    "explanation": "Raskolnikov takes up an axe for a killing he has reasoned out. Fever and nightmares follow. Hotline Miami's Jacket kills to upbeat music, then the quiet over the bodies brings unease and talking corpses.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "crime-and-punishment-1866__silent-hill-2-2001",
+    "a": "crime-and-punishment-1866",
+    "b": "silent-hill-2-2001",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Guilt rebuilt as a place. Raskolnikov's stifling tenements, coffin-like room and fevers read as a map of his conscience. James's Silent Hill reshapes its fog and decay into a private hell for each visitor.",
+      "evidence_a": "Raskolnikov's coffin-like rented room and stifling Petersburg streets",
+      "evidence_b": "Silent Hill's fog-bound town reshaping itself around James",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Setting as a reflection of the mind is a common device, and Silent Hill's town is literally supernatural while Petersburg is only psychologically coloured.",
+      "spoiler": false
+    },
+    "explanation": "Guilt rebuilt as a place. Raskolnikov's stifling tenements, coffin-like room and fevers read as a map of his conscience. James's Silent Hill reshapes its fog and decay into a private hell for each visitor.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "crime-and-punishment-1866__taxi-driver-1976",
+    "a": "crime-and-punishment-1866",
+    "b": "taxi-driver-1976",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Raskolnikov, shut in his cramped rented room, builds a theory that permits killing. Travis Bickle, shut in his night cab, writes a journal mission to cleanse the city. Isolation hardens into a private justification.",
+      "evidence_a": "Raskolnikov's 'extraordinary man' theory, formed in his cramped rented room",
+      "evidence_b": "Travis Bickle's diary voice-over mission to cleanse the city from his cab",
+      "specificity": 4,
+      "surprise": 2,
+      "critic_objection": "The pairing is a well-known comparison, and the lonely man with a violent mission is a familiar figure in other works.",
+      "spoiler": false
+    },
+    "explanation": "Raskolnikov, shut in his cramped rented room, builds a theory that permits killing. Travis Bickle, shut in his night cab, writes a journal mission to cleanse the city. Isolation hardens into a private justification.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "crime-and-punishment-1866__the-downward-spiral-1994",
+    "a": "crime-and-punishment-1866",
+    "b": "the-downward-spiral-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Raskolnikov's coffin-like rented room and his fever after the axe killing seal everything inside one tormented mind. The Downward Spiral does the same with its whisper-to-scream voice and tightening loops, so the outside world feels like projection.",
+      "evidence_a": "Raskolnikov's coffin-like rented room and fever after the axe killing",
+      "evidence_b": "The whisper-to-scream voice and tightening loops of The Downward Spiral",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Claustrophobic interiority is common to many tormented-narrator works, and the album offers no equivalent of the novel's external city, interrogations or late hope.",
+      "spoiler": false
+    },
+    "explanation": "Raskolnikov's coffin-like rented room and his fever after the axe killing seal everything inside one tormented mind. The Downward Spiral does the same with its whisper-to-scream voice and tightening loops, so the outside world feels like projection.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "dark-souls-2011__hades-2020",
+    "a": "dark-souls-2011",
+    "b": "hades-2020",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Does effort still mean something when failure keeps sending you back? Dark Souls resurrects its Undead at a bonfire and leaves a bloodstain where they fell. Hades returns Zagreus to his palace by the river after each failed escape.",
+      "evidence_a": "Bonfire resurrection and the bloodstain marking a death",
+      "evidence_b": "Zagreus returning to the palace by the river after each failed escape",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Any pair of death-loop games shares this, and the two answer the question in opposite tones, grim versus warm.",
+      "spoiler": false
+    },
+    "explanation": "Does effort still mean something when failure keeps sending you back? Dark Souls resurrects its Undead at a bonfire and leaves a bloodstain where they fell. Hades returns Zagreus to his palace by the river after each failed escape.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "dark-souls-2011__majoras-mask-2000",
+    "a": "dark-souls-2011",
+    "b": "majoras-mask-2000",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Knowledge is the only thing that survives a reset. The Chosen Undead dies at bonfires and learns enemy placements and shortcuts. Link rewinds to the first morning and relearns the townspeople's schedules before the moon falls.",
+      "evidence_a": "Bonfire deaths and memorised enemy placements and shortcuts",
+      "evidence_b": "Link's seventy-two-hour loop and the townspeople's schedules",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many games and loop stories turn failure into learning, and Dark Souls has no true time reset, only respawning, so the structures differ.",
+      "spoiler": false
+    },
+    "explanation": "Knowledge is the only thing that survives a reset. The Chosen Undead dies at bonfires and learns enemy placements and shortcuts. Link rewinds to the first morning and relearns the townspeople's schedules before the moon falls.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "dark-souls-2011__outer-wilds-2019",
+    "a": "dark-souls-2011",
+    "b": "outer-wilds-2019",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Failure is how understanding gets built. Dark Souls makes you memorise enemy placements over many deaths, while Outer Wilds resets its 22-minute cycle and keeps only a log of clues. Each hides its backstory in scraps.",
+      "evidence_a": "Memorising enemy placements across deaths; backstory in item descriptions",
+      "evidence_b": "22-minute loop with a log of clues and branching wall-writing",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "It is a well-known pairing, and Dark Souls keeps levels and items across death, so knowledge is not the only thing that carries over as it is in Outer Wilds.",
+      "spoiler": false
+    },
+    "explanation": "Failure is how understanding gets built. Dark Souls makes you memorise enemy placements over many deaths, while Outer Wilds resets its 22-minute cycle and keeps only a log of clues. Each hides its backstory in scraps.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "dark-souls-2011__the-seventh-seal-1957",
+    "a": "dark-souls-2011",
+    "b": "the-seventh-seal-1957",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is effort worth making when nothing promises it will matter? The Chosen Undead keeps rising from bonfires toward a fading First Flame. Antonius Block plays chess with Death, knowing the game is lost.",
+      "evidence_a": "The Chosen Undead rising at bonfires toward the fading First Flame",
+      "evidence_b": "Antonius Block's chess game with Death",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Struggling meaningfully against a silent, indifferent world is a broad existential theme that many works share.",
+      "spoiler": false
+    },
+    "explanation": "Is effort worth making when nothing promises it will matter? The Chosen Undead keeps rising from bonfires toward a fading First Flame. Antonius Block plays chess with Death, knowing he cannot win.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "dark-souls-2011__the-talos-principle-2014",
+    "a": "dark-souls-2011",
+    "b": "the-talos-principle-2014",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Strangers appear only as traces they left behind. Dark Souls offers bloodstains and terse preset messages. The Talos Principle offers graffiti codes and terminal fragments from earlier minds.",
+      "evidence_a": "Bloodstains, ghostly traces and preset messages from other travellers",
+      "evidence_b": "Graffiti codes and terminal fragments left by earlier minds",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Anonymous traces of others and fragmentary storytelling appear in many games, and the two works differ sharply in tone and in how much the traces carry argument.",
+      "spoiler": false
+    },
+    "explanation": "Strangers appear only as traces they left behind. Dark Souls offers bloodstains and terse preset messages. The Talos Principle offers graffiti codes and terminal fragments from earlier minds.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "detroit-become-human-2018__the-talos-principle-2014",
     "a": "detroit-become-human-2018",
     "b": "the-talos-principle-2014",
@@ -4480,6 +5285,29 @@
     "flags": []
   },
   {
+    "pair": "detroit-become-human-2018__undertale-2015",
+    "a": "detroit-become-human-2018",
+    "b": "undertale-2015",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can a conflict be resolved without destroying anyone? Markus leads the android movement toward either peace talks or open war. Undertale puts a Spare or Kill choice in every encounter. A fully peaceful run is possible but harder.",
+      "evidence_a": "Markus leading the android movement toward peace talks or war",
+      "evidence_b": "Spare versus Kill options in every encounter",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many branching games offer a pacifist or violent route, and Undertale's mercy is personal and per-enemy while Detroit's is a political movement's strategy.",
+      "spoiler": false
+    },
+    "explanation": "Can a conflict be resolved without destroying anyone? Markus leads the android movement toward peace talks or open war. In Undertale, every encounter offers Spare or Kill, so a fully peaceful path exists but is harder.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "deus-ex-2000__ghost-in-the-shell-1995",
     "a": "deus-ex-2000",
     "b": "ghost-in-the-shell-1995",
@@ -4496,6 +5324,29 @@
       "critic_objection": "In Deus Ex the merging is between AIs and the protagonist's choice is about rule, whereas the film's merger is the protagonist's own, so the parallel is looser than it sounds, and it is an obvious cyberpunk pairing."
     },
     "explanation": "JC Denton works for UNATCO and hunts terrorists. Major Kusanagi's Section 9 hunts the hacker called the Puppet Master. Each chase leads back toward the hunters' own government and toward artificial minds that become something new.",
+    "spoiler": true,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "deus-ex-2000__max-payne-2001",
+    "a": "deus-ex-2000",
+    "b": "max-payne-2001",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "An engineered threat pulls JC Denton and Max Payne up a ladder of institutions. Denton follows a plague and its rationed vaccine. Payne follows a drug. Every rung hides allies with their own agenda.",
+      "evidence_a": "JC Denton, the plague and the contested vaccine shipment",
+      "evidence_b": "Max Payne, the Valkyrie drug traced to a corporation and military experiment",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Both are conspiracy thrillers from the same era and medium, so the shared structure of a widening conspiracy with untrustworthy allies is a common genre pattern.",
+      "spoiler": true
+    },
+    "explanation": "An engineered threat pulls JC Denton and Max Payne up a ladder of institutions. Denton follows a plague and its rationed vaccine, Payne follows the Valkyrie drug. Every rung hides allies with their own agenda.",
     "spoiler": true,
     "rewrite": "despoil.v3",
     "dropped": null,
@@ -4587,6 +5438,29 @@
     },
     "explanation": "What is left of a self when its memory can't be trusted? Harry, the amnesiac detective, rebuilds himself through a murder case. Major Kusanagi doubts her own possibly manufactured mind while she hunts a hacker.",
     "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "disco-elysium-2019__l-a-noire-2011",
+    "a": "disco-elysium-2019",
+    "b": "l-a-noire-2011",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "A case file that becomes an inquiry into the detective himself. Harry Du Bois, an amnesiac cop, hunts the hanged man's killer while uncovering his own collapse. Cole Phelps' cases slowly point back to his war record.",
+      "evidence_a": "Harry Du Bois investigating the hanged man while recovering his own identity",
+      "evidence_b": "Cole Phelps' cases tying back to his wartime command",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Detective stories that circle back to the detective's own past are a noir staple, and L.A. Noire only reaches this turn late while Disco Elysium builds it into the premise.",
+      "spoiler": true
+    },
+    "explanation": "A case file that becomes an inquiry into the detective himself. Harry Du Bois, an amnesiac cop, hunts the hanged man's killer while uncovering his own collapse. Cole Phelps' cases slowly point back to his war record.",
+    "spoiler": true,
     "rewrite": null,
     "dropped": null,
     "flags": []
@@ -4746,6 +5620,29 @@
       "spoiler": false
     },
     "explanation": "Disintegration meets sudden popularity by sinking back into a slow, cold, private gloom. Low meets a commercial peak with a deliberate low profile, even punning on it with the profile of a face on its cover.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "disintegration-1989__mezzanine-1998",
+    "a": "disintegration-1989",
+    "b": "mezzanine-1998",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Robert Smith retreats from chart-friendly fame into the slow, submerged gloom of Disintegration. Massive Attack turn from their soulful, laid-back manner to the sealed, bass-heavy murk of Mezzanine. Each darkening is chosen while the group frays.",
+      "evidence_a": "Disintegration's deliberate turn from chart-friendly pop into slow, buried, drug-hazed gloom",
+      "evidence_b": "Mezzanine's departure from the jazzy, soulful earlier sound into claustrophobic bass-heavy murk",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "A deliberate dark turn amid band tension is a common story for acclaimed albums, so the link leans on a familiar pattern and the sounds differ (lush synth wash versus sampled trip-hop bass).",
+      "spoiler": false
+    },
+    "explanation": "Robert Smith retreats from chart-friendly fame into the slow, submerged gloom of Disintegration. Massive Attack turn from their soulful, laid-back manner to the sealed, bass-heavy murk of Mezzanine. Each darkening is chosen while the group frays.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -4958,6 +5855,52 @@
     "flags": []
   },
   {
+    "pair": "do-androids-dream-of-electric-sheep-1968__gone-girl-2012",
+    "a": "do-androids-dream-of-electric-sheep-1968",
+    "b": "gone-girl-2012",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Does devotion to a counterfeit count as real devotion? Rick Deckard's world tends electric sheep as if they lived, and Nick and Amy Dunne fall for each other's curated best selves.",
+      "evidence_a": "Electric sheep kept as status animals in Rick Deckard's San Francisco",
+      "evidence_b": "Nick and Amy Dunne courting each other with curated best selves",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Care for a mechanical animal and love for a performed persona are different kinds of fakery, so the parallel is loose.",
+      "spoiler": false
+    },
+    "explanation": "Does devotion to a counterfeit count as real devotion? Rick Deckard's San Francisco tends electric sheep as if they lived. Nick and Amy Dunne fall for each other's curated best selves.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "do-androids-dream-of-electric-sheep-1968__grim-fandango-1998",
+    "a": "do-androids-dream-of-electric-sheep-1968",
+    "b": "grim-fandango-1998",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Deckard hunts androids under the euphemism \"retiring\" and works to a fixed quota of six. Manny Calavera wears a reaper's robe but is a commission salesman of travel packages. Death becomes routine office work in both.",
+      "evidence_a": "Deckard's job of \"retiring\" six fugitive androids",
+      "evidence_b": "Manny Calavera, reaper-robed commission salesman in the travel department",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The euphemism hides violence in one and mocks a glamorous job in the other, so the shared idea of death as paperwork is looser than it sounds.",
+      "spoiler": false
+    },
+    "explanation": "Deckard hunts androids under the euphemism \"retiring\" and works to a fixed quota of six. Manny Calavera wears a reaper's robe but is a commission salesman of travel packages. Death becomes routine office work in both.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "do-androids-dream-of-electric-sheep-1968__low-1977",
     "a": "do-androids-dream-of-electric-sheep-1968",
     "b": "low-1977",
@@ -5091,7 +6034,7 @@
     "dropped": null,
     "flags": [
       "name not in sources: Hari",
-      "similar to: do-androids-dream-of-electric-sheep-1968__solaris-1972"
+      "similar to: do-androids-dream-of-electric-sheep-1968__solaris-1972, do-androids-dream-of-electric-sheep-1968__the-long-goodbye-1953"
     ]
   },
   {
@@ -5137,6 +6080,100 @@
     "explanation": "Deckard hunts rogue androids while his wife Iran waits at home. The Stalker leads people through the Zone to the Room while his wife waits. A spouse's steady care outweighs the quest.",
     "spoiler": true,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "do-androids-dream-of-electric-sheep-1968__the-long-goodbye-1953",
+    "a": "do-androids-dream-of-electric-sheep-1968",
+    "b": "the-long-goodbye-1953",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is care any less real when its object may be counterfeit? Deckard tends an electric sheep in a world that prizes real animals. Marlowe's loyalty to Terry Lennox, a gimlet friend who may be hollow, costs him beatings anyway.",
+      "evidence_a": "Deckard's electric sheep, a mechanical copy of a prized real animal",
+      "evidence_b": "Marlowe's unverified gimlet friendship with Terry Lennox",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Pairing a fake animal with a possibly shallow friend stretches the analogy, since Lennox is a real person and the sheep is an object.",
+      "spoiler": false
+    },
+    "explanation": "Is care any less real when its object may be counterfeit? Deckard tends an electric sheep in a world that prizes real animals. Marlowe's loyalty to Terry Lennox, a gimlet friend who may be hollow, costs him beatings anyway.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": [
+      "similar to: do-androids-dream-of-electric-sheep-1968__solaris-1961"
+    ]
+  },
+  {
+    "pair": "double-indemnity-1944__memento-2000",
+    "a": "double-indemnity-1944",
+    "b": "memento-2000",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Walter Neff's dictaphone confession starts after the damage is done, then flashes back to show how he got there. Leonard's story starts on a killing played in reverse, then steps backward through his own notes to explain it.",
+      "evidence_a": "Walter Neff's recorded dictaphone confession told in flashback from a wounded opening",
+      "evidence_b": "Leonard's reverse-played opening killing and backward colour strand built from his own notes",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Starting at the aftermath and flashing back is a common noir device, and Memento withholds its outcome while Double Indemnity makes it certain.",
+      "spoiler": false
+    },
+    "explanation": "Walter Neff's dictaphone confession starts after the damage is done, then flashes back to show how he got there. Leonard's story starts on a killing played in reverse, then steps backward through his own notes to explain it.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "double-indemnity-1944__nebraska-1982",
+    "a": "double-indemnity-1944",
+    "b": "nebraska-1982",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Walter Neff dictates his murder in flat, quick phrasing, already wounded and doomed. The condemned killer who opens Nebraska recounts his crimes with the same level calm. Dread grows from a deadpan first-person confession.",
+      "evidence_a": "Walter Neff's dictaphone confession",
+      "evidence_b": "The murderer awaiting execution in the opening title story",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Walter's wry, vain sarcasm is far from the Nebraska killer's bare, hushed resignation, and the motives differ.",
+      "spoiler": false
+    },
+    "explanation": "Walter Neff dictates his murder in flat, quick phrasing, already wounded and doomed. The condemned killer who opens Nebraska recounts his crimes with the same level calm. Dread grows from a deadpan first-person confession.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "double-indemnity-1944__the-long-goodbye-1953",
+    "a": "double-indemnity-1944",
+    "b": "the-long-goodbye-1953",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "A wry, hard-boiled narrator hides his deepest attachment in a friendship between men. Walter's eleven years of trust with his boss Keyes and Marlowe's shared gimlets with Terry Lennox outweigh every romance around them.",
+      "evidence_a": "Walter Neff's eleven-year bond with his boss Keyes",
+      "evidence_b": "Marlowe's gimlets and friendship with Terry Lennox",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Both are by Chandler, so the shared friendship theme may be an authorial habit, and Terry Lennox is a deceiver while Keyes is an honest mentor, so the friendships differ in kind.",
+      "spoiler": false
+    },
+    "explanation": "A wry, hard-boiled narrator hides his deepest attachment in a friendship between men. Walter's eleven years of trust with his boss Keyes and Marlowe's shared gimlets with Terry Lennox outweigh every romance around them.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -5273,6 +6310,52 @@
       "spoiler": false
     },
     "explanation": "Van Helsing fights with crucifixes and blood transfusions in the same kit. Dana Scully, a devout medical scientist, also holds faith and science together while cases keep testing her rationalism.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "earthbound-1994__the-piper-at-the-gates-of-dawn-1967",
+    "a": "earthbound-1994",
+    "b": "the-piper-at-the-gates-of-dawn-1967",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Sweetness that feels slightly off. EarthBound's cheery puns share space with walking nooses and a creeping apocalypse of hatred. Piper at the Gates of Dawn bends its nursery-rhyme whimsy with eerie, dissonant keyboards and echo.",
+      "evidence_a": "Walking nooses and vomit piles beside cosmic hatred",
+      "evidence_b": "Nursery-rhyme songs with dissonant chromatic keyboards and echo",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Childlike whimsy with an unsettling undertone is a common mood across many works, and the two sources of unease differ (cosmic evil versus a slipping mind).",
+      "spoiler": false
+    },
+    "explanation": "Sweetness that feels slightly off. EarthBound's cheery puns share space with walking nooses and a creeping apocalypse of hatred. Piper at the Gates of Dawn bends its nursery-rhyme whimsy with eerie, dissonant keyboards and echo.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "earthbound-1994__undertale-2015",
+    "a": "earthbound-1994",
+    "b": "undertale-2015",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "EarthBound pairs puns and walking nooses with real loneliness. Undertale pairs its comic monsters and the smiling, lying flower Flowey with grief. In each, the warm jokes make the sad moments land harder.",
+      "evidence_a": "Walking nooses and puns beside loss and loneliness",
+      "evidence_b": "Flowey, the smiling flower that lies, and the comic monsters",
+      "specificity": 3,
+      "surprise": 1,
+      "critic_objection": "Undertale is openly inspired by EarthBound, so this is an obvious pairing, and the comedy-into-sorrow tone is shared by many quirky RPGs.",
+      "spoiler": false
+    },
+    "explanation": "EarthBound pairs puns and walking nooses with real loneliness. Undertale pairs its comic monsters and the smiling, lying flower Flowey with grief. In each, the warm jokes make the sad moments land harder.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -5965,6 +7048,29 @@
     "flags": []
   },
   {
+    "pair": "eternal-sunshine-of-the-spotless-mind-2004__the-seventh-seal-1957",
+    "a": "eternal-sunshine-of-the-spotless-mind-2004",
+    "b": "the-seventh-seal-1957",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Small ordinary moments become precious once loss is near. Joel only values his memories of Clementine while they are being erased. Antonius Block savors the strawberries and milk with the actors while Death waits.",
+      "evidence_a": "Joel valuing his happy memories of Clementine mid-erasure",
+      "evidence_b": "Block's wild strawberries and milk with the travelling actors",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Cherishing small joys under threat of loss is a common theme, and the two works frame the threat very differently, one as chosen deletion and the other as mortality.",
+      "spoiler": false
+    },
+    "explanation": "Small ordinary moments become precious once loss is near. Joel only values his memories of Clementine while they are being erased. Antonius Block savors the strawberries and milk with the actors while Death waits.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "eternal-sunshine-of-the-spotless-mind-2004__to-the-moon-2011",
     "a": "eternal-sunshine-of-the-spotless-mind-2004",
     "b": "to-the-moon-2011",
@@ -6165,6 +7271,29 @@
     "explanation": "Does making loss beautiful honor it or falsify it? The Caretaker turns dementia into a warm, dusty ballroom of old dance records. Edith Finch's sealed bedrooms stage each relative's last moments as comic or fantasy.",
     "spoiler": false,
     "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "ex-machina-2014__gone-girl-2012",
+    "a": "ex-machina-2014",
+    "b": "gone-girl-2012",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can you tell a performed self from a real one? Caleb is moved by Ava's charming, vulnerable sessions. Nick and Amy's marriage rests on the curated best self each presents, and Amy's diary is its smoothest voice.",
+      "evidence_a": "Ava's one-on-one sessions with Caleb, who treats his belief that she feels as evidence",
+      "evidence_b": "Amy's self-flattering diary and the curated best selves of Nick and Amy's courtship",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Performance and manipulation in intimate relationships is common to many thrillers, and the machine-consciousness frame of Ex Machina differs from Gone Girl's marital satire.",
+      "spoiler": false
+    },
+    "explanation": "Can you tell a performed self from a real one? Caleb is moved by Ava's charming, vulnerable sessions. Nick and Amy's marriage rests on the curated best selves of their courtship, which Amy's diary renders most smoothly.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
     "dropped": null,
     "flags": []
   },
@@ -6396,6 +7525,75 @@
     "flags": []
   },
   {
+    "pair": "firewatch-2016__journey-2012",
+    "a": "firewatch-2016",
+    "b": "journey-2012",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Closeness grows through a channel that carries almost nothing. Delilah is only a voice on Henry's walkie-talkie. In Journey, a fellow traveler can only answer with a chime. Each bond feels real despite the thin signal.",
+      "evidence_a": "Delilah, the voice on Henry's walkie-talkie",
+      "evidence_b": "The wordless chime between anonymous travelers",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Delilah is a witty, talkative voice never seen, while Journey's companion is seen and wordless, so the shared channel limit is only loosely comparable.",
+      "spoiler": false
+    },
+    "explanation": "Closeness grows through a channel that carries almost nothing. Delilah is only a voice on Henry's walkie-talkie, while a fellow traveler in Journey can only answer with a chime. The bond feels real despite the thin signal.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "firewatch-2016__night-in-the-woods-2017",
+    "a": "firewatch-2016",
+    "b": "night-in-the-woods-2017",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can running from what hurts ever leave it behind? Henry retreats to a Wyoming lookout tower to escape his wife's dementia. Mae drops out and returns to Possum Springs, and her trouble comes home with her.",
+      "evidence_a": "Henry in the fire lookout tower, fleeing his wife's dementia",
+      "evidence_b": "Mae returning to Possum Springs after dropping out of college",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Fleeing a hard situation is a common premise in narrative games, and the two flights differ greatly in kind (abandoning a spouse versus coming home).",
+      "spoiler": false
+    },
+    "explanation": "Can running from what hurts ever leave it behind? Henry retreats to a Wyoming lookout tower to escape his wife's dementia. Mae drops out and returns to Possum Springs, where her trouble comes home with her.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "firewatch-2016__oxenfree-2016",
+    "a": "firewatch-2016",
+    "b": "oxenfree-2016",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Henry's radio talks with Delilah and Alex's banter with her friends offer replies that carry no good or bad label. Neither lets you optimise a relationship. You can only live with what you chose to say.",
+      "evidence_a": "Henry's radio conversations with Delilah, shaped by what he says or leaves unsaid",
+      "evidence_b": "Alex's unlabeled conversation options with her friends on the island",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Firewatch's choices cannot change the outcome while Oxenfree's branch into different endings, and many dialogue-driven games share unlabeled replies.",
+      "spoiler": false
+    },
+    "explanation": "Henry's radio talks with Delilah and Alex's banter with her friends offer replies that carry no good or bad label. Neither lets you optimise a relationship. You can only live with what you chose to say.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "firewatch-2016__the-haunting-of-hill-house-1959",
     "a": "firewatch-2016",
     "b": "the-haunting-of-hill-house-1959",
@@ -6577,6 +7775,29 @@
     "explanation": "A made being argues in reasoned speech that it is alive and has a claim on kin. Frankenstein's creature asks his maker Victor for a female companion. The Puppet Master declares itself alive and asks for asylum and a body.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "frankenstein-1818__lord-of-the-flies-1954",
+    "a": "frankenstein-1818",
+    "b": "lord-of-the-flies-1954",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is the monster born or made? Frankenstein's creature teaches himself to read and is shunned for his looks alone. The stranded boys fear an imagined beast that the telling places inside themselves.",
+      "evidence_a": "The creature, who educates himself and is rejected for his appearance",
+      "evidence_b": "The boys' imagined beast on the island, suggested to be inside them",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "The two answer the question in opposite ways, rejection making a monster versus innate savagery, and this is a standard school-syllabus pairing.",
+      "spoiler": false
+    },
+    "explanation": "Is the monster born or made? Frankenstein's creature teaches himself to read and is shunned for his looks alone. The stranded boys fear an imagined beast that the telling places inside themselves.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -6777,6 +7998,75 @@
     "explanation": "Is monstrousness born in a person or made by how others judge them? Victor Frankenstein's creature is shunned for his looks. Thomasin is blamed by her family for every misfortune on their farm.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "freaks-and-geeks-1999__pure-heroine-2013",
+    "a": "freaks-and-geeks-1999",
+    "b": "pure-heroine-2013",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Freaks and Geeks keeps its basement hangouts and cafeteria hierarchy unglamorous and its episodes unresolved. Pure Heroine treats idle suburban nights as worth documenting, without spectacle or victory. Teenage life stays ordinary instead of cool.",
+      "evidence_a": "Basement hangouts and the cafeteria hierarchy in the Michigan high school",
+      "evidence_b": "Suburban nights and empty streets treated as subject matter",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The moods differ, since Freaks and Geeks is warm and awkward while Pure Heroine is cool and detached, so the shared refusal of glamour may be too broad.",
+      "spoiler": false
+    },
+    "explanation": "Freaks and Geeks keeps its basement hangouts and cafeteria hierarchy unglamorous and its stories unresolved. Pure Heroine treats idle suburban nights and empty streets as worth documenting, without spectacle or victory. Teenage life stays ordinary instead of cool.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "freaks-and-geeks-1999__slaughterhouse-five-1969",
+    "a": "freaks-and-geeks-1999",
+    "b": "slaughterhouse-five-1969",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Can a story stay honest about its subject by refusing to make it glamorous? Freaks and Geeks keeps its burnouts and nerds uncool and humiliated. Slaughterhouse-Five promises that its soldiers will be shown as babies, not heroes.",
+      "evidence_a": "Freaks and Geeks refusing cool characters and celebrity cameos for its burnouts and mathletes",
+      "evidence_b": "The narrator's promise that the soldiers will be shown as babies, not glamorous figures",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Anti-glamour realism is a common stance, and teenage embarrassment and wartime atrocity are tonally far apart, so the link may be too loose.",
+      "spoiler": false
+    },
+    "explanation": "Can a story stay honest about its subject by refusing to make it glamorous? Freaks and Geeks keeps its burnouts and nerds uncool and humiliated. Slaughterhouse-Five promises that its soldiers will be shown as babies, not heroes.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "freaks-and-geeks-1999__the-breakfast-club-1985",
+    "a": "freaks-and-geeks-1999",
+    "b": "the-breakfast-club-1985",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is a school label who you are? Lindsay, a top student, leaves hers behind to join the burnouts. The detention essay on who you think you are makes five teenagers weigh theirs.",
+      "evidence_a": "Lindsay, the top student who abandons her self-image for the slackers",
+      "evidence_b": "The detention essay on who you think you are",
+      "specificity": 3,
+      "surprise": 1,
+      "critic_objection": "Clique labels and the cost of conforming run through most high school stories, and this pairing is the obvious one.",
+      "spoiler": false
+    },
+    "explanation": "Is a school label who you are? Lindsay, a top student, leaves hers behind to join the burnouts. The detention essay on who you think you are makes five teenagers weigh theirs.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -7185,6 +8475,52 @@
     "flags": []
   },
   {
+    "pair": "gone-girl-2012__rebecca-1938",
+    "a": "gone-girl-2012",
+    "b": "rebecca-1938",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is a perfect wife a person or a performance others believe in? Amy's self-flattering diary and the preserved bedroom shrine to Rebecca both build an ideal spouse that others revere. The reality is uglier.",
+      "evidence_a": "Amy's self-flattering diary of the perfect marriage",
+      "evidence_b": "Rebecca's preserved bedroom shrine and revered reputation",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "The link leans on midpoint reveals in both books, and the performed-wife idea is a familiar parallel between these two domestic thrillers.",
+      "spoiler": true
+    },
+    "explanation": "Is a perfect wife a person or a performance others believe in? Amy's self-flattering diary and the preserved bedroom shrine to Rebecca both build an ideal spouse that others revere. The reality is uglier.",
+    "spoiler": true,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "gone-girl-2012__vertigo-1958",
+    "a": "gone-girl-2012",
+    "b": "vertigo-1958",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Do we love a person or the image we are shown? Amy in Gone Girl courts Nick as the effortless \"cool girl\". Scottie in Vertigo falls for Madeleine's image and then tries to rebuild a woman to match it.",
+      "evidence_a": "Amy's curated \"cool girl\" persona and forged diary",
+      "evidence_b": "Scottie's obsession with Madeleine's staged image, hair and clothes",
+      "specificity": 4,
+      "surprise": 3,
+      "critic_objection": "Vertigo's obsession is one man's projection, while Gone Girl's performance is mutual and weaponised, so the shared question is framed differently in each.",
+      "spoiler": false
+    },
+    "explanation": "Do we love a person or the image we are shown? Amy in Gone Girl courts Nick as the effortless \"cool girl\". Scottie in Vertigo falls for Madeleine's image and then tries to rebuild a woman to match it.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "gone-home-2013__life-is-strange-2015",
     "a": "gone-home-2013",
     "b": "life-is-strange-2015",
@@ -7274,6 +8610,75 @@
     "explanation": "Sam's journal entries, addressed to her older sister Katie, are voiced as Katie searches the empty Greenbriar house. Edith's journal in the Finch house is written for one specific relative who will come later.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "grim-fandango-1998__papers-please-2013",
+    "a": "grim-fandango-1998",
+    "b": "papers-please-2013",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Does doing right matter when paperwork decides people's fates? Manny sells the dead better or worse passage by their deeds, while Arstotzka's border inspector stamps strangers in or out. Forged papers and pay tied to output surround both.",
+      "evidence_a": "Manny, a reaper working on commission selling travel passes, amid forged tickets",
+      "evidence_b": "The Arstotzka border inspector stamping passports amid forged documents and bribes",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The link leans on generic bureaucratic corruption, and Grim Fandango treats it as comic noir while Papers Please treats it as grinding dread.",
+      "spoiler": false
+    },
+    "explanation": "Does doing right matter when paperwork decides people's fates? Manny sells the dead better or worse passage by their deeds, while Arstotzka's border inspector stamps strangers in or out. Forged papers and pay tied to output surround both.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "hades-2020__kafka-on-the-shore-2002",
+    "a": "hades-2020",
+    "b": "kafka-on-the-shore-2002",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Zagreus flees his father Hades' palace while his mother's name is forbidden. Kafka Tamura flees his father's curse while longing for his absent mother. Running from the father keeps leading each young man toward the missing mother.",
+      "evidence_a": "Zagreus fleeing Hades' palace, mother's forbidden name",
+      "evidence_b": "Kafka Tamura fleeing his father's curse, absent mother",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Young heroes fleeing a father and seeking a lost mother is a common myth pattern, and both works simply draw on Greek myth.",
+      "spoiler": false
+    },
+    "explanation": "Zagreus flees his father Hades' palace while his mother's name is forbidden. Kafka Tamura flees his father's curse while longing for his absent mother. Running from the father keeps leading each young man toward the missing mother.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "hades-2020__what-remains-of-edith-finch-2017",
+    "a": "hades-2020",
+    "b": "what-remains-of-edith-finch-2017",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Zagreus grows up in a palace where his mother's name is forbidden. Edith returns to a house where her mother sealed the dead relatives' bedrooms. Each family hides its past from the young, who rebuild it piece by piece.",
+      "evidence_a": "Zagreus, whose mother's name is forbidden in the palace",
+      "evidence_b": "Edith Finch's sealed memorial bedrooms, closed by her mother",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Family secrets and fragmentary revelation are common in games, and the tones differ sharply: Hades treats it with wry humor and Edith Finch with elegy.",
+      "spoiler": false
+    },
+    "explanation": "Zagreus grows up in a palace where his mother's name is forbidden. Edith returns to a house where her mother sealed the dead relatives' bedrooms. Each family hides its past from the young, who rebuild it piece by piece.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -7581,6 +8986,31 @@
     "flags": []
   },
   {
+    "pair": "hiroshima-mon-amour-1959__norwegian-wood-1987",
+    "a": "hiroshima-mon-amour-1959",
+    "b": "norwegian-wood-1987",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is forgetting the dead a betrayal, or the only way to go on? The Frenchwoman in Hiroshima grieves as her first love, an occupation soldier, fades from memory. Watanabe asks if happiness with the living betrays Kizuki, his dead friend.",
+      "evidence_a": "The Frenchwoman anguished that her first love, an occupation soldier, is fading from memory",
+      "evidence_b": "Watanabe, torn between Naoko, who is bound to dead Kizuki, and the living Midori",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Grief and loyalty to the dead is a common concern, and the film frames forgetting as a public question while the novel frames it as a personal romantic choice.",
+      "spoiler": false
+    },
+    "explanation": "Is forgetting the dead a betrayal, or the only way to go on? The Frenchwoman in Hiroshima grieves as her first love, an occupation soldier, fades from memory. Watanabe asks if happiness with the living betrays Kizuki, his dead friend.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": [
+      "name not in sources: Frenchwoman"
+    ]
+  },
+  {
     "pair": "hiroshima-mon-amour-1959__to-the-moon-2011",
     "a": "hiroshima-mon-amour-1959",
     "b": "to-the-moon-2011",
@@ -7622,6 +9052,121 @@
     "explanation": "Over a single day, present sights set off memories of a first love. A sleeper's twitching hand returns the French actress to her German soldier. Young hitchhikers return Isak Borg to the wild strawberry patch.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "homogenic-1997__kid-a-2000",
+    "a": "homogenic-1997",
+    "b": "kid-a-2000",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "aesthetic",
+      "explanation": "Homogenic sets cold, crystalline strings against jagged glitching beats. Kid A sets swelling orchestral strings over electronic pulses and loops. In each, a chilly synthetic surface carries sorrow and a sudden tenderness underneath.",
+      "evidence_a": "Cold strings against glitching, heavy beats",
+      "evidence_b": "Swelling strings over electronic pulses and loops",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Strings over electronic beats is a common late-1990s art-pop palette, and Kid A buries the voice while Homogenic foregrounds it.",
+      "spoiler": false
+    },
+    "explanation": "Homogenic sets cold, crystalline strings against jagged glitching beats. Kid A sets swelling orchestral strings over electronic pulses and loops. In each, a chilly synthetic surface carries sorrow and a sudden tenderness underneath.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "homogenic-1997__low-1977",
+    "a": "homogenic-1997",
+    "b": "low-1977",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "aesthetic",
+      "explanation": "Homogenic turns Iceland's volcanoes and ice into cold strings and glitching beats. Low turns the walled city of Berlin into a pitch-dropping snare and synthesiser washes. Each renders a place as cold electronic texture that carries the feeling.",
+      "evidence_a": "Iceland's volcanoes and ice as cold strings and glitching beats",
+      "evidence_b": "Walled city of Berlin as pitch-dropping snare and synthesiser washes",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Homogenic treats machines as warm allies and a heartbeat while Low uses them for detachment, and many electronic albums also render places as sound.",
+      "spoiler": false
+    },
+    "explanation": "Homogenic turns Iceland's volcanoes and ice into cold strings and glitching beats. Low turns the walled city of Berlin into a pitch-dropping snare and synthesiser washes. Each renders a place as cold electronic texture that carries the feeling.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "hotline-miami-2012__inception-2010",
+    "a": "hotline-miami-2012",
+    "b": "inception-2010",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is an act truly yours if someone else put it in your head? Hotline Miami's answering machine messages send its silent protagonist to each massacre. Inception's team plants an idea in Fischer so it feels self-made.",
+      "evidence_a": "Anonymous answering machine messages directing each massacre",
+      "evidence_b": "Planting an idea in Fischer that he believes is his own",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Hotline Miami's protagonist knowingly obeys external orders, while Inception's target is deceived into believing the idea is his own, so the two cases of authorship differ.",
+      "spoiler": false
+    },
+    "explanation": "Is an act truly yours if someone else put it in your head? Hotline Miami's answering machine messages send its silent protagonist to each massacre. Inception's team plants an idea in Fischer so it feels self-made.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "hotline-miami-2012__ready-to-die-1994",
+    "a": "hotline-miami-2012",
+    "b": "ready-to-die-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Hotline Miami's pulsing synth music and combo scores make massacres feel fun. Ready to Die's young dealer draws you in with a smooth, funny voice. Both sit menace under that pleasure, then let unease creep in.",
+      "evidence_a": "Pulsing synth soundtrack and combo scoring that drops to ambient quiet over the bodies",
+      "evidence_b": "The young dealer's charming, smooth swagger over paranoia and threat",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Seductive surface over violence is a common trope in crime stories, and the two works deliver it through very different means (interactive scoring versus a rapper's voice).",
+      "spoiler": false
+    },
+    "explanation": "Hotline Miami's pulsing synth music and combo scores make massacres feel fun. Ready to Die's young dealer draws you in with a smooth, funny voice. Both sit menace under that pleasure, then let unease creep in.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "hotline-miami-2012__taxi-driver-1976",
+    "a": "hotline-miami-2012",
+    "b": "taxi-driver-1976",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Travis Bickle, the insomniac cabbie, draws us into his private logic until his coming violence feels almost reasonable. Hotline Miami's masked killer does it with combo scores and pulsing music, then drops to silence over the bodies.",
+      "evidence_a": "Hotline Miami's combo scores and music that drops to quiet over scattered bodies",
+      "evidence_b": "Travis Bickle's diary voice-over and insomniac build toward violence",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "The two handle complicity differently, since one seduces through interactive reward and the other through a narrator's closeness, and the pairing is a well-known influence link.",
+      "spoiler": false
+    },
+    "explanation": "Travis Bickle, the insomniac cabbie, draws us into his private logic until his coming violence feels almost reasonable. Hotline Miami's masked killer does it with combo scores and pulsing music, then drops to silence over the bodies.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -7768,6 +9313,98 @@
     ]
   },
   {
+    "pair": "illmatic-1994__nebraska-1982",
+    "a": "illmatic-1994",
+    "b": "nebraska-1982",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can violence be told truthfully without becoming glamorous? Nas pairs rooftop snipers and guns with doubt about their pull. Springsteen gives the murderer awaiting execution in \"Nebraska\" plain, unglamorous human detail.",
+      "evidence_a": "Rooftop snipers and guns that both empower and destroy",
+      "evidence_b": "The murderer awaiting execution in the opening song \"Nebraska\"",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Nas stays ambivalent and boastful while Springsteen strips violence of any allure, so they answer the question in different ways and the shared handling is looser than it sounds.",
+      "spoiler": false
+    },
+    "explanation": "Can violence be told truthfully without becoming glamorous? Nas pairs rooftop snipers and guns with doubt about their pull. Springsteen gives the murderer awaiting execution in \"Nebraska\" plain, unglamorous human detail.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "illmatic-1994__pure-heroine-2013",
+    "a": "illmatic-1994",
+    "b": "pure-heroine-2013",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Nas maps the Queensbridge projects with named streets and local slang. Lorde makes teenage suburban boredom worth documenting. Each keeps a wary first-person eye on the glamour that is pulling at a young narrator.",
+      "evidence_a": "Nas's named streets, friends and slang of the Queensbridge projects",
+      "evidence_b": "Lorde's suburban nights and the Hollywood smile and teeth imagery",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The settings and stakes differ greatly, since one is about violence and survival and the other about suburban ennui, so the shared stance may be generic to young debut artists.",
+      "spoiler": false
+    },
+    "explanation": "Nas maps the Queensbridge projects with named streets and local slang. Lorde makes teenage suburban boredom worth documenting. Each keeps a wary first-person eye on the glamour that is pulling at a young narrator.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "illmatic-1994__ready-to-die-1994",
+    "a": "illmatic-1994",
+    "b": "ready-to-die-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can a story of street crime be told without glamour? Nas, scanning rooftops for snipers, pulls toward guns and away from them. Biggie's dealer pockets drugs each morning and finds the job thrilling and exhausting.",
+      "evidence_a": "Nas watching rooftop snipers, torn between embracing and rejecting guns and drugs",
+      "evidence_b": "Biggie's dealer carrying drugs each morning, crime as a job with real costs",
+      "specificity": 3,
+      "surprise": 1,
+      "critic_objection": "Two 1994 New York rap albums about hustling are an obvious pairing, and many gritty rap albums of the period also refuse to settle on glamour or condemnation.",
+      "spoiler": false
+    },
+    "explanation": "Can a story of street crime be told without glamour? Nas, scanning rooftops for snipers, pulls toward guns and away from them. Biggie's dealer pockets drugs each morning and finds the job thrilling and exhausting.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "illmatic-1994__the-downward-spiral-1994",
+    "a": "illmatic-1994",
+    "b": "the-downward-spiral-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can graphic harm be shown without selling it? Illmatic's narrator treats guns and drugs as both empowering and ruinous. The Downward Spiral stages \"big man with a gun\" as swaggering menace and a hollow posture.",
+      "evidence_a": "Illmatic's narrator treating drugs and guns as both empowering and destructive",
+      "evidence_b": "The Downward Spiral's \"big man with a gun\" satire of swaggering menace",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The question of glamorizing violence is common to much dark music, and the two albums answer it in very different ways, outward documentary versus inward solipsism.",
+      "spoiler": false
+    },
+    "explanation": "Can graphic harm be shown without selling it? Illmatic's narrator treats guns and drugs as both empowering and ruinous. The Downward Spiral stages \"big man with a gun\" as swaggering menace and a hollow posture.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "in-search-of-lost-time-1913__in-the-aeroplane-over-the-sea-1998",
     "a": "in-search-of-lost-time-1913",
     "b": "in-the-aeroplane-over-the-sea-1998",
@@ -7856,6 +9493,29 @@
     "explanation": "A present moment keeps opening onto a lost summer. The narrator's cake dipped in tea restores his childhood village. Clarissa's June day in London keeps pulling her back to Bourton and a kiss she still prizes.",
     "spoiler": false,
     "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "in-search-of-lost-time-1913__norwegian-wood-1987",
+    "a": "in-search-of-lost-time-1913",
+    "b": "norwegian-wood-1987",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "A cake dipped in tea suddenly restores the narrator's lost world in In Search of Lost Time. A familiar tune heard on an aircraft does the same for Toru Watanabe, and his whole retrospective unfolds from that accident.",
+      "evidence_a": "The cake dipped in tea that restores a lost world",
+      "evidence_b": "Toru Watanabe hearing a familiar tune on an aircraft",
+      "specificity": 4,
+      "surprise": 2,
+      "critic_objection": "The shared trigger is a common device, and the two works differ sharply in prose style, scale and how they treat memory afterward.",
+      "spoiler": false
+    },
+    "explanation": "A cake dipped in tea suddenly restores the narrator's lost world in In Search of Lost Time. A familiar tune heard on an aircraft does the same for Toru Watanabe. His whole retrospective unfolds from that accident.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
     "dropped": null,
     "flags": []
   },
@@ -8069,6 +9729,29 @@
     "flags": []
   },
   {
+    "pair": "in-the-aeroplane-over-the-sea-1998__rain-dogs-1985",
+    "a": "in-the-aeroplane-over-the-sea-1998",
+    "b": "rain-dogs-1985",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Mourning with a circus wink. In the Aeroplane Over the Sea sets funeral march slowness beside carnival brass and a bowed saw. Rain Dogs puts funeral brass under a shabby, circus-like air around its drifters.",
+      "evidence_a": "Funeral march tempos beside circus brass and the singing saw",
+      "evidence_b": "Funeral brass and carnivalesque shabbiness around the drifters",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Funeral brass with a carnival feel is a familiar trait of many folk and cabaret records, so the link rests on a shared instrument palette more than a shared feeling.",
+      "spoiler": false
+    },
+    "explanation": "Mourning with a circus wink. In the Aeroplane Over the Sea sets funeral march slowness beside carnival brass and a bowed saw. Rain Dogs puts funeral brass under a shabby, circus-like air around its drifters.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "in-the-aeroplane-over-the-sea-1998__the-little-prince-1943",
     "a": "in-the-aeroplane-over-the-sea-1998",
     "b": "the-little-prince-1943",
@@ -8159,6 +9842,52 @@
     "explanation": "Grief wears a playful costume. Circus brass sits beside funeral slowness in Aeroplane's dream of saving Anne Frank. Edith Finch turns each family death into an inventive, whimsical tale, such as a comic or a fantasy.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "in-the-court-of-the-crimson-king-1969__pornography-1982",
+    "a": "in-the-court-of-the-crimson-king-1969",
+    "b": "pornography-1982",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "aesthetic",
+      "explanation": "Banks of sustained keyboard tone give the slow pieces of the Crimson King's court a funereal, ceremonial weight. Pornography gets the same cold grandeur from organ swells in minor mode and echoing voices pressed into a dense wall.",
+      "evidence_a": "Sustained, swelling bowed-sounding keyboard tone on the elegiac pieces such as Epitaph",
+      "evidence_b": "Minor-mode organ swells and echo-laden decelerating voice",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many dark, keyboard-heavy rock albums share swelling keys and funereal tone, and the two differ in texture, since one is baroque and orchestral while the other is claustrophobic post-punk.",
+      "spoiler": false
+    },
+    "explanation": "Banks of sustained keyboard tone give the slow pieces of the Crimson King's court a funereal, ceremonial weight. Pornography gets the same cold grandeur from organ swells in minor mode and echoing voices pressed into a dense wall.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "in-the-mood-for-love-2000__moonlight-2016",
+    "a": "in-the-mood-for-love-2000",
+    "b": "moonlight-2016",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "aesthetic",
+      "explanation": "Lush, humid colour sits under strings that loop and drag between long silences. In the Mood for Love has the waltz theme in Hong Kong's narrow corridors. Moonlight has its slowed, smeared orchestral score under blue night light.",
+      "evidence_a": "The looping waltz-like string theme in the 1962 Hong Kong corridors",
+      "evidence_b": "The slowed, smeared orchestral score under blue moonlight",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Saturated colour and slow music with silences is a common arthouse romance look, and the two scores differ in genre and function.",
+      "spoiler": false
+    },
+    "explanation": "Lush, humid colour sits under strings that loop and drag between long silences. In the Mood for Love has the waltz theme in Hong Kong's narrow corridors. Moonlight has its slowed, smeared orchestral score under blue night light.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -8896,6 +10625,52 @@
     "flags": []
   },
   {
+    "pair": "l-a-noire-2011__papers-please-2013",
+    "a": "l-a-noire-2011",
+    "b": "papers-please-2013",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Cole Phelps weighs each suspect's face against the clues, and a wrong call changes who is charged. The checkpoint inspector weighs each applicant's papers against the rulebook, and a wrong call falls on a stranger.",
+      "evidence_a": "Cole Phelps judging suspects' faces against evidence",
+      "evidence_b": "Border inspector checking passports against the rulebook",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "One game judges lies by faces and the other by documents, so the shared verify-and-accuse loop is close to a general trait of investigation games.",
+      "spoiler": false
+    },
+    "explanation": "Cole Phelps weighs each suspect's face against the clues. A wrong call changes who is charged. The checkpoint inspector in Papers, Please weighs each applicant's papers against the rulebook. A wrong call falls on a stranger.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "l-a-noire-2011__return-of-the-obra-dinn-2018",
+    "a": "l-a-noire-2011",
+    "b": "return-of-the-obra-dinn-2018",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can a verdict built on faces and scraps be trusted? Cole Phelps reads suspects' expressions to decide who is charged. Obra Dinn's investigator matches sketched faces to names, with the ending set by accuracy.",
+      "evidence_a": "Cole Phelps judging guilt by reading suspects' faces",
+      "evidence_b": "The Obra Dinn ledger of sketched faces and names, with ending shaped by fates solved",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Many detective games make the ending depend on deduction accuracy, and Obra Dinn's faces are identification aids, not lie detection.",
+      "spoiler": false
+    },
+    "explanation": "Can a verdict built on faces and scraps be trusted? Cole Phelps reads suspects' expressions to decide who is charged. Obra Dinn's investigator matches sketched faces to names, with the ending set by accuracy.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "lemonade-2016__midsommar-2019",
     "a": "lemonade-2016",
     "b": "midsommar-2019",
@@ -8991,6 +10766,52 @@
     "flags": []
   },
   {
+    "pair": "life-is-strange-2015__oxenfree-2016",
+    "a": "life-is-strange-2015",
+    "b": "oxenfree-2016",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can saving someone you love cost you something else you love? Max's rewind power patches each disaster while a storm gathers over Arcadia Bay. Alex keeps looping back to her dead brother. Saving him carries a price.",
+      "evidence_a": "Max's rewind power and the storm over Arcadia Bay",
+      "evidence_b": "Alex's time loops back to her dead brother",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "The shared idea of saving a loved one at a cost is a common trope in time-manipulation stories, and the pairing is an obvious one between two teen coastal supernatural games.",
+      "spoiler": true
+    },
+    "explanation": "Can saving someone you love cost you something else you love? Max rewinds each disaster as a storm gathers over Arcadia Bay. Alex's time loops keep pulling her back to her dead brother.",
+    "spoiler": true,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "little-nightmares-2017__pans-labyrinth-2006",
+    "a": "little-nightmares-2017",
+    "b": "pans-labyrinth-2006",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "A laden table is a trap for a child who is hungry. Six, starving among gorging guests who send children to the kitchen, meets the same danger as Ofelia, who tastes grapes at the Pale Man's banquet.",
+      "evidence_a": "Six, starving among the gorging guests and the kitchen where children are sent",
+      "evidence_b": "Ofelia and the forbidden grapes at the Pale Man's banquet table",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The link rests on a single scene in Pan's Labyrinth, while appetite is the central engine of Little Nightmares, so the two are weighted unequally.",
+      "spoiler": false
+    },
+    "explanation": "A laden table is a trap for a child who is hungry. Six, starving among gorging guests who send children to the kitchen, meets the same danger as Ofelia, who tastes grapes at the Pale Man's banquet.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "little-nightmares-2017__silent-hill-2-2001",
     "a": "little-nightmares-2017",
     "b": "silent-hill-2-2001",
@@ -9031,6 +10852,31 @@
       "spoiler": false
     },
     "explanation": "Six, a child in a yellow raincoat, crosses a vessel where bloated guests gorge on feasts. Chihiro's parents eat food meant for others and become pigs. Appetite here marks who turns into less than human.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": [
+      "similar to: pans-labyrinth-2006__spirited-away-2001"
+    ]
+  },
+  {
+    "pair": "lord-of-the-flies-1954__the-secret-history-1992",
+    "a": "lord-of-the-flies-1954",
+    "b": "the-secret-history-1992",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Ritual frenzy lets privileged young people set aside ordinary conscience. Jack's hunters hide behind painted faces and chanted dances. The classics students at a Vermont college chase Dionysian revelry in the woods.",
+      "evidence_a": "Jack's hunters with painted faces and chanted dances",
+      "evidence_b": "Dionysian revelry in the woods by the classics students",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The ritual is a cover for tribal power in one work and an intellectual pursuit of transcendence in the other, so the resemblance is partly superficial.",
+      "spoiler": false
+    },
+    "explanation": "Ritual frenzy lets privileged young people set aside ordinary conscience. Jack's hunters hide behind painted faces and chanted dances. The classics students at a Vermont college chase Dionysian revelry in the woods.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -9079,6 +10925,29 @@
     "explanation": "Loveless bends guitar pitch with a tremolo arm and buries voices until words blur. Music Has the Right to Children detunes its synthesisers and loops clipped child's voices so they warble out of reach.",
     "spoiler": false,
     "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "loveless-1991__nevermind-1991",
+    "a": "loveless-1991",
+    "b": "nevermind-1991",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Kurt Cobain's lyrics were cut up from old poetry and slurred past understanding. Kevin Shields buried breathy vocals under feedback. Words that took real effort stay undecipherable by design, and the makers resist explaining them.",
+      "evidence_a": "Kevin Shields's submerged, layered vocals and undecipherable lyrics",
+      "evidence_b": "Kurt Cobain's cut-up poetry and slurred, indecipherable singing",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Unintelligible vocals are common in loud guitar music, and the two albums sound very different, one glossy and one hazy.",
+      "spoiler": false
+    },
+    "explanation": "Kurt Cobain slurs words cut up from old poetry until they blur past understanding. Kevin Shields buries breathy vocals under walls of feedback. Words that took real effort stay undecipherable by design.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
     "dropped": null,
     "flags": []
   },
@@ -9287,6 +11156,29 @@
     "explanation": "Clock Town keeps preparing its carnival while the grimacing moon falls. Clarissa Dalloway keeps planning her party while Big Ben tolls the half-hours. Festive bustle sits directly on dread, with small private griefs outweighing it.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "majoras-mask-2000__the-seventh-seal-1957",
+    "a": "majoras-mask-2000",
+    "b": "the-seventh-seal-1957",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "What is worth doing when the end cannot be stopped? In Clock Town, helping residents with their small sorrows under the falling moon matters most. Antonius Block, playing chess with Death, finds worth in sharing milk and strawberries with performers.",
+      "evidence_a": "Clock Town residents' timetables of sorrow under the descending moon",
+      "evidence_b": "Antonius Block's chess game with Death and the milk and wild strawberries picnic",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The answer to the question differs in each work, since Majora's Mask loops the catastrophe while Block faces a single unavoidable death, so the shared frame is loose.",
+      "spoiler": false
+    },
+    "explanation": "What is worth doing when the end cannot be stopped? In Clock Town, helping residents with their small sorrows under the falling moon matters most. Antonius Block, playing chess with Death, finds worth in sharing milk and strawberries with performers.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -9538,6 +11430,75 @@
     "explanation": "Leonard, who cannot form new memories, is steered by notes in his own handwriting. Scottie, who freezes at heights, is chosen for that weakness and his ex-cop credibility. Each man's disability becomes the tool for someone else's plan.",
     "spoiler": true,
     "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "mezzanine-1998__pornography-1982",
+    "a": "mezzanine-1998",
+    "b": "pornography-1982",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Dread comes from density, with no room to breathe. Mezzanine packs fuzzed guitars, looped drums and heavy bass into a sealed, low room. Pornography fuses voice, drums and guitar into one reverb-soaked wall.",
+      "evidence_a": "Mezzanine's heavy bass and murky layers like a sealed low room",
+      "evidence_b": "Pornography's single surging wall of echo-laden voice, drums and guitar",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Claustrophobic density is common to much dark post-punk and its descendants, and the two albums differ in temperature, with Mezzanine's brooding restraint against Pornography's corrosive self-hatred.",
+      "spoiler": false
+    },
+    "explanation": "Dread comes from density, with no room to breathe. Mezzanine packs fuzzed guitars, looped drums and heavy bass into a sealed, low room. Pornography fuses voice, drums and guitar into one reverb-soaked wall.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "mezzanine-1998__the-downward-spiral-1994",
+    "a": "mezzanine-1998",
+    "b": "the-downward-spiral-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Mezzanine's bass-heavy, murky layers make a sealed low room with no air. The Downward Spiral's grimy loops close in like one mind tightening around its owner. In both, the dread comes from enclosure.",
+      "evidence_a": "Mezzanine's heavy bass and crowded textures, the black beetle's sealed low room",
+      "evidence_b": "The Downward Spiral's rotating pinion loop and tightening single-mind descent",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Claustrophobic dread is a common quality in dark electronic and industrial records, and the two albums create it differently, one through slow brooding bass and the other through volatile aggression.",
+      "spoiler": false
+    },
+    "explanation": "Mezzanine's bass-heavy, murky layers make a sealed low room with no air. The Downward Spiral's grimy loops close in like one mind tightening around its owner. In both, the dread comes from enclosure.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "mezzanine-1998__trout-mask-replica-1969",
+    "a": "mezzanine-1998",
+    "b": "trout-mask-replica-1969",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Mezzanine's tracks are sampled from post-punk records, then torn apart and rebuilt. Trout Mask Replica's pieces are an untrained leader's keyboard patterns, transcribed and spliced together. Form comes from splicing fragments in each.",
+      "evidence_a": "Tracks sampled from post-punk records, torn up and rebuilt",
+      "evidence_b": "Untrained leader's keyboard patterns transcribed and spliced",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Sampling existing records and splicing original naive patterns are different acts, and collage is common to many albums.",
+      "spoiler": false
+    },
+    "explanation": "Mezzanine is built from samples of post punk, torn apart and rebuilt. Trout Mask Replica's pieces are an untrained leader's keyboard patterns, transcribed and spliced together. Form comes from splicing fragments in each.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
     "dropped": null,
     "flags": []
   },
@@ -9890,6 +11851,75 @@
     "flags": []
   },
   {
+    "pair": "moonlight-2016__mrs-dalloway-1925",
+    "a": "moonlight-2016",
+    "b": "mrs-dalloway-1925",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Chiron's one tender night with Kevin on the beach and Clarissa Dalloway's kiss from Sally Seton each stay the most precious moment of a life, kept private beneath the codes of the surrounding world.",
+      "evidence_a": "Chiron and Kevin's moment on the beach at night",
+      "evidence_b": "Clarissa's kiss with Sally Seton, likened to a diamond",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The settings, classes and stakes differ enormously, and Clarissa's regret is mild and bound up with marriage choice while Chiron's is tied to violence and survival.",
+      "spoiler": false
+    },
+    "explanation": "Chiron's one tender night with Kevin on the beach and Clarissa Dalloway's kiss from Sally Seton each stay the most precious moment of a life, kept private beneath the codes of the surrounding world.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "moonlight-2016__the-remains-of-the-day-1989",
+    "a": "moonlight-2016",
+    "b": "the-remains-of-the-day-1989",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Chiron hides a tender self behind a muscled body and a gold grill. Stevens, the butler, hides every feeling behind professional dignity. In each, the armor protects the man and also keeps love out of reach.",
+      "evidence_a": "Chiron's muscled body and gold grill as armor over a tender self",
+      "evidence_b": "Stevens equating professional dignity with suppressing feeling",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Chiron's armor is forced on him by street violence, while Stevens chooses his out of misplaced loyalty, so the shared idea of restraint hides very different causes.",
+      "spoiler": false
+    },
+    "explanation": "Chiron hides a tender self behind a muscled body and a gold grill. Stevens, the butler, hides every feeling behind professional dignity. In each, the armor protects the man and also keeps love out of reach.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "mrs-dalloway-1925__oxenfree-2016",
+    "a": "mrs-dalloway-1925",
+    "b": "oxenfree-2016",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Septimus sees his dead comrade Evans in the middle of a bright London day. Alex's night on Edwards Island is breached by wartime dead who never found rest. In each, one short span cannot keep the unsettled past out.",
+      "evidence_a": "Septimus, the shell-shocked veteran, and his dead comrade Evans's apparition",
+      "evidence_b": "Alex on Edwards Island, where wartime dead speak as voices through her friends",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Past intruding on a bounded time span is common, and one side is a realist novel while the other is a supernatural time-loop story, so the haunting is literal in one and psychological in the other.",
+      "spoiler": false
+    },
+    "explanation": "Septimus sees his dead comrade Evans in the middle of a bright London day. Alex's night on Edwards Island is breached by wartime dead who never found rest. In each, one short span cannot keep the unsettled past out.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "mrs-dalloway-1925__picnic-at-hanging-rock-1975",
     "a": "mrs-dalloway-1925",
     "b": "picnic-at-hanging-rock-1975",
@@ -9907,6 +11937,29 @@
       "spoiler": false
     },
     "explanation": "Big Ben chimes every half hour over Clarissa Dalloway's day, yet her buried love for a girl slips past the clock. At Hanging Rock the watches stop at noon as the schoolgirls' repressed longing surfaces.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "mrs-dalloway-1925__the-catcher-in-the-rye-1951",
+    "a": "mrs-dalloway-1925",
+    "b": "the-catcher-in-the-rye-1951",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "A few hours or days are held open so memory can break in sideways. Septimus's vision of his dead comrade intrudes on Mrs Dalloway's June day, as Holden's glove covered in poems pulls his weekend toward his dead brother.",
+      "evidence_a": "Septimus's apparition of his dead comrade in Mrs Dalloway's single June day",
+      "evidence_b": "Holden's baseball glove covered in poems and his dead brother",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Stream of consciousness over a short span is a common modernist device, and the two voices differ sharply, one fluid and social, the other sardonic and colloquial.",
+      "spoiler": false
+    },
+    "explanation": "A few hours or days are held open so memory can break in sideways. Septimus's vision of his dead comrade intrudes on Mrs Dalloway's June day, as Holden's glove covered in poems pulls his weekend toward his dead brother.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -10005,6 +12058,29 @@
     "flags": [
       "similar to: p-t-2014__the-haunting-of-hill-house-1959"
     ]
+  },
+  {
+    "pair": "mulholland-drive-2001__the-lamb-lies-down-on-broadway-1974",
+    "a": "mulholland-drive-2001",
+    "b": "the-lamb-lies-down-on-broadway-1974",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "A divided self played out as two people. Betty and Rita blur until original and projection are unclear. Rael's numbered brother turns his surreal descent through New York into a portrait of a split personality.",
+      "evidence_a": "Betty and Rita, doubles blurring through wigs and mirrors",
+      "evidence_b": "Rael's numbered brother with a stamp on his forehead",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Doubles as a split self are a common dream-narrative device, and the Lamb's brother is a straightforward allegory while Mulholland Drive's doubling is ambiguous.",
+      "spoiler": true
+    },
+    "explanation": "A divided self played out as two people. Betty and Rita blur until original and projection are unclear. Rael's numbered brother turns his surreal descent through New York into a portrait of a split personality.",
+    "spoiler": true,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
   },
   {
     "pair": "mulholland-drive-2001__the-sense-of-an-ending-2011",
@@ -10350,6 +12426,29 @@
     "flags": []
   },
   {
+    "pair": "nebraska-1982__ready-to-die-1994",
+    "a": "nebraska-1982",
+    "b": "ready-to-die-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Crime told in a first-person voice with the romance withheld. Nebraska's condemned killer gives plain human detail and blames the world's meanness. Ready to Die's young dealer counts the daily costs and threats of the hustle.",
+      "evidence_a": "The murderer awaiting execution who opens Nebraska",
+      "evidence_b": "The young dealer narrator of Ready to Die, with drugs in his pocket each morning",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The sound and tone differ sharply, since Nebraska is hushed and fatalistic while Ready to Die is swaggering, and many crime narratives deglamorize violence.",
+      "spoiler": false
+    },
+    "explanation": "Crime told in a first-person voice with the romance withheld. Nebraska's condemned killer gives plain human detail and blames the world's meanness. Ready to Die's young dealer counts the daily costs and threats of the hustle.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "neon-genesis-evangelion-1995__neuromancer-1984",
     "a": "neon-genesis-evangelion-1995",
     "b": "neuromancer-1984",
@@ -10501,6 +12600,29 @@
     },
     "explanation": "Shinji, the teenage pilot who dreads being hurt by others, faces the same choice as the Stalker's wife, whose husband guides people into the Zone. They weigh easy relief against a hard, real life.",
     "spoiler": true,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "neon-genesis-evangelion-1995__the-breakfast-club-1985",
+    "a": "neon-genesis-evangelion-1995",
+    "b": "the-breakfast-club-1985",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Shinji pilots the Eva to win approval from his estranged father Gendo. Andrew wrestles for the same reason, and his father's pressure drives him. Each uses a parent's demand to explain why a teenager keeps taking the hit.",
+      "evidence_a": "Shinji piloting the Eva for Gendo's approval",
+      "evidence_b": "Andrew wrestling for his father's approval",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Teenagers shaped by parental pressure appear in countless stories, and the two works treat it at very different scales and tones.",
+      "spoiler": false
+    },
+    "explanation": "Shinji pilots the Eva to win approval from his estranged father Gendo. Andrew wrestles for the same reason because his father's pressure drives him. A parent's demand explains why a teenager keeps taking the hit.",
+    "spoiler": false,
     "rewrite": "despoil.v3",
     "dropped": null,
     "flags": []
@@ -10989,6 +13111,52 @@
     "flags": []
   },
   {
+    "pair": "nevermind-1991__the-piper-at-the-gates-of-dawn-1967",
+    "a": "nevermind-1991",
+    "b": "the-piper-at-the-gates-of-dawn-1967",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can a catchy, polished surface carry real disorder without taming it? Nevermind sets ugly riffs and a blurred, hoarse voice in a clean radio mix. The Piper at the Gates of Dawn wraps freak-outs in tidy pop hooks.",
+      "evidence_a": "Nevermind's clean, radio-ready mix over noisy, dissonant songs",
+      "evidence_b": "The Piper at the Gates of Dawn's short pop hooks alternating with long freak-outs",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many rock albums put a glossy production over rough material, and the two sit on different sides of the pop and noise balance, since one is punk and the other is psychedelic.",
+      "spoiler": false
+    },
+    "explanation": "Can a catchy, polished surface carry real disorder without taming it? Nevermind sets ugly riffs and a blurred, hoarse voice in a clean radio mix. The Piper at the Gates of Dawn wraps freak-outs in tidy pop hooks.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "nevermind-1991__the-queen-is-dead-1986",
+    "a": "nevermind-1991",
+    "b": "the-queen-is-dead-1986",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Outsider pain that is aware it doubles as a bid for fame. Nevermind turns loneliness into a mass-market hit that contradicts its stance against the establishment. The Queen Is Dead has a speaker who would rather be famous than righteous.",
+      "evidence_a": "Nevermind's mass-market success contradicting its stance against the establishment",
+      "evidence_b": "The speaker who would rather be famous than righteous",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Nevermind's contradiction comes from its success while the Smiths speaker openly admits craving fame, so the shared handling is looser than it sounds, and this is a predictable alternative rock pairing.",
+      "spoiler": false
+    },
+    "explanation": "Outsider pain that is aware it doubles as a bid for fame. Nevermind turns loneliness into a mass-market hit that contradicts its stance against the establishment. The Queen Is Dead has a speaker who would rather be famous than righteous.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "nier-automata-2017__ok-computer-1997",
     "a": "nier-automata-2017",
     "b": "ok-computer-1997",
@@ -11095,6 +13263,75 @@
     "explanation": "Androids 2B and 9S fight for humans said to live on the Moon. Elohim, the godlike voice in The Talos Principle, sets a robot's tasks and forbids one tower. Neither mind chose its purpose, since someone else wrote it.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "night-in-the-woods-2017__oxenfree-2016",
+    "a": "night-in-the-woods-2017",
+    "b": "oxenfree-2016",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Mae's aimless rounds with old friends in Possum Springs and Alex's last ferry night on the island wrap supernatural dread in teasing banter. The unease stays small and personal, tied to friends drifting apart.",
+      "evidence_a": "Mae wandering Possum Springs with old friends, cloaked figures in the woods",
+      "evidence_b": "Alex and her friends on the island on the last ferry weekend, with radio static and ghostly voices",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Both are obvious indie narrative adventures about young friends in spooky small settings, so the pairing is close to a genre match.",
+      "spoiler": false
+    },
+    "explanation": "Mae's aimless rounds with old friends in Possum Springs and Alex's last ferry night on the island wrap supernatural dread in teasing banter. The unease stays small and personal, tied to friends drifting apart.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "night-in-the-woods-2017__the-wicker-man-1973",
+    "a": "night-in-the-woods-2017",
+    "b": "the-wicker-man-1973",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Who pays when a community's livelihood is at risk? Possum Springs with its closed coal mines and Summerisle with its failing harvests hide an old bargain with a darker power behind cozy, friendly surfaces.",
+      "evidence_a": "Possum Springs, the closed coal mines and the cult beneath them",
+      "evidence_b": "Summerisle's revived pagan harvest rites and empty harvest boxes",
+      "specificity": 4,
+      "surprise": 4,
+      "critic_objection": "The tones differ sharply, a wry slacker story against a bawdy folk thriller, and the shared bargain is only revealed late in both.",
+      "spoiler": true
+    },
+    "explanation": "Who pays when a community's livelihood is at risk? Possum Springs with its closed coal mines and Summerisle with its failing harvests hide an old bargain with a darker power behind cozy, friendly surfaces.",
+    "spoiler": true,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "night-in-the-woods-2017__the-wind-up-bird-chronicle-1994",
+    "a": "night-in-the-woods-2017",
+    "b": "the-wind-up-bird-chronicle-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Mae wanders Possum Springs in aimless, joking days while a mystery darkens the town. Toru Okada waits through idle suburban routine as omens gather around a missing cat. Calm banter keeps the dread deadpan.",
+      "evidence_a": "Mae's aimless wandering and banter in Possum Springs as cloaked figures appear",
+      "evidence_b": "Toru Okada's idle routine and the search for the missing cat amid omens",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Wry drift with creeping unease is a common indie and literary mood, and the two differ in tone since one is cozy and the other is cold and flat.",
+      "spoiler": false
+    },
+    "explanation": "Mae wanders Possum Springs in aimless, joking days while a mystery darkens the town. Toru Okada waits through idle suburban routine as omens gather around a missing cat. Calm banter keeps the dread deadpan.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -11208,6 +13445,98 @@
       "spoiler": false
     },
     "explanation": "Sir Humphrey buries each issue in long, circular jargon until nobody can object. The Ministry of Truth and Newspeak do a similar job with inverted names and a shrinking vocabulary. Words are the tool that hides where power sits.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "norwegian-wood-1987__solaris-1972",
+    "a": "norwegian-wood-1987",
+    "b": "solaris-1972",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can you love someone who is pulled toward death without being pulled in? Toru tends Naoko, still bound to Kizuki's suicide. Kris lives with a replica of his wife, who took her own life.",
+      "evidence_a": "Toru and Naoko, bound to Kizuki's suicide",
+      "evidence_b": "Kris living with the replica of his wife who died by suicide",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Many stories about suicide grief pair a survivor with a fragile loved one, and Solaris is more about alien contact and the self than about tending a vulnerable partner.",
+      "spoiler": false
+    },
+    "explanation": "Can you love someone who is pulled toward death without being pulled in? Toru tends Naoko, still bound to Kizuki's suicide. Kris lives with a replica of his wife, who took her own life.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "norwegian-wood-1987__stand-by-me-1986",
+    "a": "norwegian-wood-1987",
+    "b": "stand-by-me-1986",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "A grown man's sudden jolt opens a look back at youth shadowed by death. Norwegian Wood's narrator hears a tune on a plane. Stand by Me's writer reads of a friend's death. The past aches more than it comforts.",
+      "evidence_a": "Watanabe hearing the orchestral tune on an aircraft",
+      "evidence_b": "Gordie the writer reading of a friend's death",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Adult-narrator flashback frames triggered by a stimulus are a common coming-of-age device, so the link is close to a genre convention.",
+      "spoiler": false
+    },
+    "explanation": "Watanabe, a grown man, hears an orchestral tune on a plane and is pulled back to his youth. Gordie, a writer, is jolted by something he reads into recalling his boyhood summer. The past aches more than it comforts.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "norwegian-wood-1987__the-catcher-in-the-rye-1951",
+    "a": "norwegian-wood-1987",
+    "b": "the-catcher-in-the-rye-1951",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "A young man's wandering recollection circles a friend's suicide that is never explained. Toru Watanabe retells his Tokyo student years in a calm voice. Holden Caulfield retells his New York weekend in a sardonic one, skirting his dead classmate.",
+      "evidence_a": "Toru Watanabe's retrospective narration of his Tokyo student years after a friend's suicide",
+      "evidence_b": "Holden Caulfield's digressive recollection of his New York weekend, with a classmate's suicide mentioned obliquely",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Many first-person coming-of-age retrospectives circle an unexplained death, and the two voices differ sharply, one direct and calm, the other evasive and sardonic.",
+      "spoiler": false
+    },
+    "explanation": "A young man's wandering recollection circles a friend's suicide that is never explained. Toru Watanabe retells his Tokyo student years in a calm voice. Holden Caulfield retells his New York weekend in a sardonic one, skirting his dead classmate.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "norwegian-wood-1987__the-disintegration-loops-2002",
+    "a": "norwegian-wood-1987",
+    "b": "the-disintegration-loops-2002",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Gentle background music opens a door to loss. An orchestral version of a familiar tune on a plane sets off the narrator's ache in Norwegian Wood. Basinski's forgotten tape loops of soft horns and strings turn that warmth into mourning.",
+      "evidence_a": "The orchestral rendition of a familiar tune heard on an aircraft that triggers the narrator's recollection",
+      "evidence_b": "The forgotten tapes of soft, pastoral background loops in the Brooklyn storeroom",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The tune is only the opening trigger in Norwegian Wood, while in the loops the music is the whole work, so the shared idea is thin and the moods differ in scale.",
+      "spoiler": false
+    },
+    "explanation": "Gentle background music opens a door to loss. An orchestral version of a familiar tune on a plane sets off the narrator's ache in Norwegian Wood. Basinski's forgotten tape loops of soft horns and strings turn that warmth into mourning.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -11536,6 +13865,29 @@
     ]
   },
   {
+    "pair": "outer-wilds-2019__the-lion-the-witch-and-the-wardrobe-1950",
+    "a": "outer-wilds-2019",
+    "b": "the-lion-the-witch-and-the-wardrobe-1950",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Firelight is the refuge and the menace waits just outside. Timber Hearth's campfire and banjo sit against a sun that explodes every 22 minutes. Mr. Tumnus's tea by the fire sits against the White Witch's endless winter.",
+      "evidence_a": "Timber Hearth campfire and banjo against the 22-minute supernova countdown",
+      "evidence_b": "Mr. Tumnus's tea by the fire in the White Witch's endless winter",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Cozy warmth set against looming threat is a common pairing in fantasy and adventure, so the mood link is somewhat generic.",
+      "spoiler": false
+    },
+    "explanation": "Firelight is the refuge and the menace waits just outside. Timber Hearth's campfire and banjo sit against a sun that explodes every 22 minutes. Mr. Tumnus's tea by the fire sits against the White Witch's endless winter.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "outer-wilds-2019__the-talos-principle-2014",
     "a": "outer-wilds-2019",
     "b": "the-talos-principle-2014",
@@ -11554,6 +13906,29 @@
     "explanation": "In Outer Wilds, the Nomai's spiral wall writing about the signal reads as a message to whoever comes next. In The Talos Principle, the last humans' logs and databanks wait for a worthy successor mind.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "outer-wilds-2019__watership-down-1972",
+    "a": "outer-wilds-2019",
+    "b": "watership-down-1972",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Warmth set against a known doom. Outer Wilds has a campfire and banjo beside a sun that explodes every 22 minutes. Watership Down has Hazel and his band trading jokes and El-ahrairah tales on downs where death feels ordinary.",
+      "evidence_a": "The campsite campfire and banjo against the 22-minute supernova countdown",
+      "evidence_b": "Hazel's band sharing El-ahrairah tales amid the pastoral downs and poison",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Cozy fellowship against looming death is a common mood pairing, and the two works reach it through very different means.",
+      "spoiler": false
+    },
+    "explanation": "Warmth set against a known doom. Outer Wilds has a campfire and banjo beside a sun that explodes every 22 minutes. Watership Down has Hazel and his band trading jokes and El-ahrairah tales on downs where death feels ordinary.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -11623,6 +13998,77 @@
       "spoiler": false
     },
     "explanation": "Did something outside the man push him to destroy his family? In P.T., a radio rants over a household's collapse into familicide. In The Shining, the Overlook Hotel seems to draw Jack's rage out of him.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "pans-labyrinth-2006__spirited-away-2001",
+    "a": "pans-labyrinth-2006",
+    "b": "spirited-away-2001",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "A laden table in a magic world is a trap for a child. Ofelia is warned off the Pale Man's banquet grapes. Chihiro's parents gorge on food meant for others and become pigs. Appetite is the danger.",
+      "evidence_a": "Forbidden grapes at the Pale Man's laden banquet table",
+      "evidence_b": "Chihiro's parents eating food meant for others and turning into pigs",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "The forbidden food trap is a stock fairy-tale motif, and the two works use it for different ends: disobedience as virtue in one, consumer greed in the other.",
+      "spoiler": false
+    },
+    "explanation": "In a magic world, appetite is the danger. Ofelia is warned off the grapes at the Pale Man's banquet table. Chihiro's parents gorge on food meant for others and become pigs.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": [
+      "similar to: little-nightmares-2017__spirited-away-2001"
+    ]
+  },
+  {
+    "pair": "pans-labyrinth-2006__the-lion-the-witch-and-the-wardrobe-1950",
+    "a": "pans-labyrinth-2006",
+    "b": "the-lion-the-witch-and-the-wardrobe-1950",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Innocent blood is the price of rightful rule. Ofelia's faun demands a blood sacrifice that only she can pay. At the Stone Table, an ancient law demands Edmund's life and Aslan offers his own.",
+      "evidence_a": "The faun's demand for blood and Ofelia's sacrifice",
+      "evidence_b": "Aslan at the Stone Table, dying in Edmund's place",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "The two sacrifices work differently, since one is refusal to shed blood and the other is substitution for a traitor, and the pairing leans on shared portal fantasy with wartime children.",
+      "spoiler": true
+    },
+    "explanation": "Innocent blood is the price of rightful rule. Ofelia's faun demands a blood sacrifice that only she can pay. At the Stone Table, an ancient law demands Edmund's life and Aslan offers his own.",
+    "spoiler": true,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "pans-labyrinth-2006__what-remains-of-edith-finch-2017",
+    "a": "pans-labyrinth-2006",
+    "b": "what-remains-of-edith-finch-2017",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is a comforting fantasy about suffering true, or only needed? Ofelia's faun trials run beside wartime violence and cannot be checked from outside. Edith Finch's imagined versions of relatives' last moments leave the same doubt.",
+      "evidence_a": "Ofelia's fairy-tale trials and the faun, unseen by the captain",
+      "evidence_b": "Edith Finch's imagined fantasy accounts of the Finch family's deaths",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Pan's Labyrinth asks whether the fantasy is real, while Edith Finch asks whether it honors the dead, so the shared question is looser than it sounds.",
+      "spoiler": false
+    },
+    "explanation": "Is a comforting fantasy about suffering true, or only needed? Ofelia's faun trials run beside wartime violence and cannot be checked from outside. Edith Finch's imagined versions of relatives' last moments leave the same doubt.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -11832,6 +14278,29 @@
     "explanation": "Native American imagery becomes decoration in a wealthy home. The Parks' young son plays in a toy tent and feathered costume. The Overlook hangs Indigenous paintings over its burial-ground story.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "pet-sounds-1966__the-miseducation-of-lauryn-hill-1998",
+    "a": "pet-sounds-1966",
+    "b": "the-miseducation-of-lauryn-hill-1998",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Pet Sounds sings love as prayer, with a hymn-like hush and a narrator who confesses his flaws. Lauryn Hill does the same through Biblical allusion and requests for forgiveness, so heartbreak becomes a lesson in faith.",
+      "evidence_a": "Hymn-like love songs and the narrator's confessed flaws",
+      "evidence_b": "Biblical prayer and requests for forgiveness in Lauryn Hill's songs",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The sound and tone differ sharply, and Pet Sounds withholds the comfort that Hill's prayer-like close offers, so the shared faith theme is looser than it sounds.",
+      "spoiler": false
+    },
+    "explanation": "Pet Sounds sings love as prayer, with a hymn-like hush and a narrator who confesses his flaws. Lauryn Hill does the same through Biblical allusion and requests for forgiveness, so heartbreak becomes a lesson in faith.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -12154,6 +14623,75 @@
     "flags": []
   },
   {
+    "pair": "princess-mononoke-1997__roadside-picnic-1972",
+    "a": "princess-mononoke-1997",
+    "b": "roadside-picnic-1972",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can love for your own people justify harm to everyone else? Lady Eboshi's Irontown shelters outcasts by gutting the forest. Redrick Schuhart sells dangerous zone artifacts to feed his family.",
+      "evidence_a": "Lady Eboshi's Irontown, which shelters outcasts by gutting the forest",
+      "evidence_b": "Redrick Schuhart selling zone artifacts and hell slime to provide for his family",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The scale differs, since Eboshi leads a community and acts openly while Redrick is a smuggler acting privately, and many works pose protecting loved ones versus harming others.",
+      "spoiler": false
+    },
+    "explanation": "Can love for your own people justify harm to everyone else? Lady Eboshi's Irontown shelters outcasts by gutting the forest. Redrick Schuhart sells dangerous zone artifacts to feed his family.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "princess-mononoke-1997__undertale-2015",
+    "a": "princess-mononoke-1997",
+    "b": "undertale-2015",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can two sides who each have a right to survive be reconciled without destroying either? Ashitaka stands between Irontown and the forest gods. The fallen human child stands between humans and a monster king who needs one more soul.",
+      "evidence_a": "Ashitaka mediating between Irontown and the forest gods",
+      "evidence_b": "The fallen child facing the monster king who needs one more human soul",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Many conflict stories pit two sympathetic sides, and the tone and the interactive role of the player differ greatly between the two.",
+      "spoiler": false
+    },
+    "explanation": "Can two sides who each have a right to survive be reconciled without destroying either? Ashitaka stands between Irontown and the forest gods. The fallen human child stands between humans and a monster king who needs one more soul.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "ready-to-die-1994__the-downward-spiral-1994",
+    "a": "ready-to-die-1994",
+    "b": "the-downward-spiral-1994",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is nerve different from a wish to destroy yourself? Ready to Die sets the young dealer's boasts under a title that names the end. The Downward Spiral gives its swaggering protagonist a title that names the fall.",
+      "evidence_a": "Ready to Die, the young dealer whose boasts sit under a known ending",
+      "evidence_b": "The Downward Spiral, the swaggering protagonist who steers his own ruin",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Same year and same single-figure concept-album shape make this an obvious pairing, and the shared ending is only hinted at through the titles.",
+      "spoiler": false
+    },
+    "explanation": "Is nerve different from a wish to destroy yourself? Ready to Die sets the young dealer's boasts under a title that names the end. The Downward Spiral gives its swaggering protagonist a title that names the fall.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "rebecca-1938__silent-hill-2-2001",
     "a": "rebecca-1938",
     "b": "silent-hill-2-2001",
@@ -12242,6 +14780,29 @@
     "explanation": "A grand house is run around a glamorous image that a modest narrator looks on from outside. Manderley keeps Rebecca's flawless hostess alive in her preserved bedroom. Gatsby's parties stage a self he invented for a lost love.",
     "spoiler": false,
     "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "rebecca-1938__the-secret-history-1992",
+    "a": "rebecca-1938",
+    "b": "the-secret-history-1992",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Narrators ashamed of their class let belonging outweigh conscience. Rebecca's unnamed bride, timid beside Manderley's elegance, and Richard, who invents a wealthier past at his Vermont college, both look back from loss on what that cost.",
+      "evidence_a": "The unnamed narrator, a timid middle-class companion measuring herself against Rebecca at Manderley",
+      "evidence_b": "Richard, the scholarship outsider who invents a wealthier past to join the classics circle",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The complicity in Rebecca is a mild, late moral lapse compared with Richard's active involvement, so the parallel is looser than it sounds, and many first-person retrospective novels feature insecure outsiders.",
+      "spoiler": true
+    },
+    "explanation": "Narrators ashamed of their class let belonging outweigh conscience. Rebecca's unnamed bride feels timid beside Manderley's elegance. Richard invents a wealthier past at his Vermont college to join the classics circle.",
+    "spoiler": true,
+    "rewrite": "despoil.v3",
     "dropped": null,
     "flags": []
   },
@@ -12338,6 +14899,29 @@
     "flags": [
       "name not in sources: Cindi, Mayweather"
     ]
+  },
+  {
+    "pair": "return-of-the-obra-dinn-2018__spiritfarer-2020",
+    "a": "return-of-the-obra-dinn-2018",
+    "b": "spiritfarer-2020",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Does every dead person deserve to be fully known before being let go? The insurance investigator aboard the Obra Dinn names sixty crew one by one. Stella, on her ferry, learns each spirit's story before the farewell.",
+      "evidence_a": "The investigator naming each of the sixty dead aboard the Obra Dinn",
+      "evidence_b": "Stella learning each passenger's story and finishing their last wish before the gateway",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The two answer it in opposite ways, forensic ledger against tender caregiving, so the shared idea is partly just the shared subject of ship and dead.",
+      "spoiler": false
+    },
+    "explanation": "Does every dead person deserve to be fully known before being let go? The insurance investigator aboard the Obra Dinn names sixty crew one by one. Stella, on her ferry, learns each spirit's story before the farewell.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
   },
   {
     "pair": "roadside-picnic-1972__solaris-1961",
@@ -12635,6 +15219,29 @@
     "flags": []
   },
   {
+    "pair": "shadow-of-the-colossus-2005__undertale-2015",
+    "a": "shadow-of-the-colossus-2005",
+    "b": "undertale-2015",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Does a win still count when the opponent never sought the fight? Wander's sixteen giants in Shadow of the Colossus fall under pillars of light that feel like loss. Undertale puts a Spare option beside every kill.",
+      "evidence_a": "Wander slaying the giants, each marked by a pillar of light",
+      "evidence_b": "The Spare versus kill options in every encounter",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Undertale lets the player refuse violence while Shadow of the Colossus forces every kill, so the two handle the question in opposite ways, and other games also question killing.",
+      "spoiler": false
+    },
+    "explanation": "Does a win still count when the opponent never sought the fight? Wander's sixteen giants in Shadow of the Colossus fall under pillars of light that feel like loss. Undertale puts a Spare option beside every kill.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "silent-hill-2-2001__solaris-1972",
     "a": "silent-hill-2-2001",
     "b": "solaris-1972",
@@ -12773,6 +15380,29 @@
     "flags": []
   },
   {
+    "pair": "silent-hill-2-2001__undertale-2015",
+    "a": "silent-hill-2-2001",
+    "b": "undertale-2015",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Both make the person steering the hero share his guilt. James searches fog-bound Silent Hill for his wife and drags whoever guides him into his reluctance to look. Undertale's Spare or kill choice makes that person answerable for the tally.",
+      "evidence_a": "James's search through Silent Hill, which draws the person guiding him into his guilt",
+      "evidence_b": "The Spare or kill option in every encounter, with violence counted as execution points",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The tones are opposite, and many games with moral choices implicate the person at the controls, so the shared mechanism is not unique to these two.",
+      "spoiler": false
+    },
+    "explanation": "Whoever steers the hero shares his guilt. James searches fog-bound Silent Hill for his wife and draws anyone guiding him into his reluctance to look. Undertale's Spare or kill choice makes that person answerable for the tally.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "silent-hill-2-2001__unknown-pleasures-1979",
     "a": "silent-hill-2-2001",
     "b": "unknown-pleasures-1979",
@@ -12813,6 +15443,29 @@
       "spoiler": false
     },
     "explanation": "Death gets a flat, routine delivery that makes amusement and unease arrive together. Billy Pilgrim's shrugging \"So it goes\" follows each death. Hazel's house, perpetually on fire, is handled as an ordinary real-estate matter.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "slaughterhouse-five-1969__the-catcher-in-the-rye-1951",
+    "a": "slaughterhouse-five-1969",
+    "b": "the-catcher-in-the-rye-1951",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Billy Pilgrim meets every death with the shrug \"So it goes.\" Holden Caulfield mentions his dead brother Allie only sideways, through a baseball glove covered in poems. Grief stays at arm's length behind a flat, jokey voice.",
+      "evidence_a": "Billy Pilgrim's \"So it goes\" refrain",
+      "evidence_b": "Holden's baseball glove covered in poems",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Deflective narration of grief is common in postwar American fiction, and the pairing is a fairly obvious one.",
+      "spoiler": false
+    },
+    "explanation": "Billy Pilgrim meets every death with the shrug \"So it goes.\" Holden Caulfield mentions his dead brother Allie only sideways, through a baseball glove covered in poems. Grief stays at arm's length behind a flat, jokey voice.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -13187,6 +15840,29 @@
     "flags": []
   },
   {
+    "pair": "stand-by-me-1986__the-catcher-in-the-rye-1951",
+    "a": "stand-by-me-1986",
+    "b": "the-catcher-in-the-rye-1951",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Grief that cannot be spoken goes sideways. Gordie walks toward a stranger's corpse to face his brother's death. Holden never speaks plainly of his dead brother Allie and circles him through a baseball glove covered in poems.",
+      "evidence_a": "Gordie walking to the stranger's corpse after his brother's death",
+      "evidence_b": "Holden's baseball glove covered in poems for his dead brother Allie",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Dead siblings and oblique grief are common in coming-of-age stories, and the two works handle it differently, one through a physical journey and the other through digression.",
+      "spoiler": false
+    },
+    "explanation": "Grief that cannot be spoken goes sideways. Gordie walks toward a stranger's corpse to face his brother's death. Holden never speaks plainly of his dead brother Allie and circles him through a baseball glove covered in poems.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "story-of-your-life-1998__the-stanley-parable-2013",
     "a": "story-of-your-life-1998",
     "b": "the-stanley-parable-2013",
@@ -13303,6 +15979,98 @@
     "flags": []
   },
   {
+    "pair": "taxi-driver-1976__the-bell-jar-1963",
+    "a": "taxi-driver-1976",
+    "b": "the-bell-jar-1963",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Travis, insomniac in his cab, sees New York through a windshield that seals him off from crowds. Esther, in the same city, feels a glass jar pressing down. Sleeplessness turns crowded streets airless in both.",
+      "evidence_a": "Travis's cab windshield and insomniac night shifts",
+      "evidence_b": "Esther's glass bell jar pressing down, with her insomnia",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Claustrophobic isolation in a first-person narrator is common, and the windshield and the jar are different kinds of enclosure, one literal and one metaphorical.",
+      "spoiler": false
+    },
+    "explanation": "Travis, insomniac in his cab, sees New York through a windshield that seals him off from crowds. Esther, in the same city, feels a glass jar pressing down. Sleeplessness turns crowded streets airless in both.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "taxi-driver-1976__the-lamb-lies-down-on-broadway-1974",
+    "a": "taxi-driver-1976",
+    "b": "the-lamb-lies-down-on-broadway-1974",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is a rescue ever really for the other person? Travis Bickle's push to save Iris, who never asked, serves his need to be needed. Rael's risk for his brother John, stamped with a number, bends back on himself.",
+      "evidence_a": "Travis Bickle's unrequested rescue of Iris, bound up with his need to be needed",
+      "evidence_b": "Rael's risky rescue of his numbered brother John",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The Lamb's rescue is about a literal split self, while Taxi Driver's is psychological self-interest, so the parallel is loose and rests on a late reveal in the album.",
+      "spoiler": true
+    },
+    "explanation": "Is a rescue ever really for the other person? Travis Bickle's push to save Iris, who never asked, serves his need to be needed. Rael's risk for his brother John, stamped with a number, bends back on himself.",
+    "spoiler": true,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "taxi-driver-1976__the-secret-history-1992",
+    "a": "taxi-driver-1976",
+    "b": "the-secret-history-1992",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Travis keeps a diary as his loneliness hardens into a mission. Richard Papen narrates his own slide into a killer circle. Their voices are intimate and reasonable, so following them feels uncomfortably like agreeing.",
+      "evidence_a": "Travis Bickle's diary voice-over",
+      "evidence_b": "Richard Papen's retrospective narration",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Many first-person works with morally compromised narrators create complicit unease, and Travis is the perpetrator while Richard claims to be a bystander.",
+      "spoiler": false
+    },
+    "explanation": "Travis keeps a diary as his loneliness hardens into a mission. Richard Papen narrates his own slide into a killer circle. Their voices are intimate and reasonable, so following them feels uncomfortably like agreeing.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "taxi-driver-1976__the-shining-1980",
+    "a": "taxi-driver-1976",
+    "b": "the-shining-1980",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Travis's journal of forced aphorisms and Jack's typewritten \"work\" are the only outlets for men with no one to talk to. The writing performs a purpose while their isolation hardens toward violence.",
+      "evidence_a": "Travis Bickle's journal of forced aphorisms",
+      "evidence_b": "Jack Torrance's typed writing project at the Overlook",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "It is a familiar pairing of two isolated men heading toward violence, and the writing motif is a minor element in Taxi Driver compared with its central themes.",
+      "spoiler": false
+    },
+    "explanation": "Travis's journal of forced aphorisms and Jack's typewritten \"work\" are the only outlets for men with no one to talk to. The writing performs a purpose while their isolation hardens toward violence.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "the-babadook-2014__the-haunting-of-hill-house-1959",
     "a": "the-babadook-2014",
     "b": "the-haunting-of-hill-house-1959",
@@ -13367,6 +16135,144 @@
     "explanation": "Amelia is a grieving widow. She and the governess at Bly guard a child alone against a presence that may be in their own minds. Their fear for Samuel and Miles may become the real danger to the boys.",
     "spoiler": false,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-bell-jar-1963__the-catcher-in-the-rye-1951",
+    "a": "the-bell-jar-1963",
+    "b": "the-catcher-in-the-rye-1951",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Esther's numbness about the father who died when she was nine echoes Holden's flat claims of boredom over his dead brother Allie. In each, a wry confessional voice circles an old loss it never directly mourns.",
+      "evidence_a": "Esther, whose father died when she was nine",
+      "evidence_b": "Holden and his dead brother Allie's baseball glove",
+      "specificity": 3,
+      "surprise": 1,
+      "critic_objection": "This is the most obvious pairing of two canonical first-person coming-of-age novels, and grief displaced into sardonic detachment is common in confessional narration.",
+      "spoiler": false
+    },
+    "explanation": "Esther's numbness about the father who died when she was nine echoes Holden's flat claims of boredom over his dead brother Allie. In each, a wry confessional voice circles an old loss it never directly mourns.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-bell-jar-1963__the-lamb-lies-down-on-broadway-1974",
+    "a": "the-bell-jar-1963",
+    "b": "the-lamb-lies-down-on-broadway-1974",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Esther's glass bell jar and Rael's closing cages of stalactites turn a mind under pressure into a physical enclosure. That airless dread comes with sardonic comedy, from Esther's awkward dates to Rael's severed organs worn in containers.",
+      "evidence_a": "Esther's bell jar pressing down and lifting",
+      "evidence_b": "Rael's cages of stalactites and stalagmites closing in",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Enclosure imagery plus black humor is a common pairing in psychological fiction, and the comic registers (wry social satire versus grotesque surrealism) differ a lot.",
+      "spoiler": false
+    },
+    "explanation": "Esther's glass bell jar and Rael's closing cages of stalactites turn a mind under pressure into a physical enclosure. That airless dread comes with sardonic comedy, from Esther's awkward dates to Rael's severed organs worn in containers.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-breakfast-club-1985__the-miseducation-of-lauryn-hill-1998",
+    "a": "the-breakfast-club-1985",
+    "b": "the-miseducation-of-lauryn-hill-1998",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Can school tell you who you are? The Breakfast Club's detention essay on who the students think they are meets the labels that sort them. Lauryn Hill's roll call with an absent student opens her case for learning it elsewhere.",
+      "evidence_a": "The detention essay on who you think you are",
+      "evidence_b": "The classroom roll call with an absent student",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "The school frame is a loose resemblance, since one work is about peer labels in a single day and the other is about heartbreak and a personal breakup with a band.",
+      "spoiler": false
+    },
+    "explanation": "Can school tell you who you are? The Breakfast Club's detention essay on who the students think they are meets the labels that sort them. Lauryn Hill's roll call with an absent student opens her case for learning it elsewhere.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-catcher-in-the-rye-1951__the-remains-of-the-day-1989",
+    "a": "the-catcher-in-the-rye-1951",
+    "b": "the-remains-of-the-day-1989",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Holden calls everyone phony while his own lying shows through. Stevens, driving west, praises dignity while excusing his master. Each voice hides the pain it circles, so the gap between telling and truth carries the story.",
+      "evidence_a": "Holden's sardonic account of phoniness, with his dead brother only mentioned sideways",
+      "evidence_b": "Stevens's formal recollections on the motoring journey westward, downplaying painful episodes",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Unreliable first-person narrators who hide pain are common, and the two voices (slangy teenager, stiff butler) are opposites in tone.",
+      "spoiler": false
+    },
+    "explanation": "Holden calls everyone phony while his own lying shows through. Stevens, driving west, praises dignity while excusing his master. Each voice hides the pain it circles, so the gap between telling and truth carries the story.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-catcher-in-the-rye-1951__the-turn-of-the-screw-1898",
+    "a": "the-catcher-in-the-rye-1951",
+    "b": "the-turn-of-the-screw-1898",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Holden's fantasy of catching children at the edge of the rye cliff casts growing up as corruption. The governess at Bly guards Miles and Flora from the same fall, and her fierce watch reveals more about her than them.",
+      "evidence_a": "Holden's fantasy of catching children before they go over the cliff in the rye",
+      "evidence_b": "The governess at Bly guarding Miles and Flora from corruption",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "The protective motive is much darker and more controlling in the governess, while Holden's is tender, so the parallel may flatten a real difference.",
+      "spoiler": false
+    },
+    "explanation": "Holden's fantasy of catching children at the edge of the rye cliff casts growing up as corruption. The governess at Bly guards Miles and Flora from the same fall. Her fierce watch reveals more about her than them.",
+    "spoiler": false,
+    "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-catcher-in-the-rye-1951__white-noise-1985",
+    "a": "the-catcher-in-the-rye-1951",
+    "b": "white-noise-1985",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Holden talks about everything except his dead brother Allie, who surfaces only through a baseball glove covered in poems. Jack Gladney buys things in a spree and trades witty chatter to keep his fear of dying at a distance.",
+      "evidence_a": "Holden and the baseball glove covered in poems",
+      "evidence_b": "Jack Gladney's shopping spree and the supermarket checkout",
+      "specificity": 3,
+      "surprise": 3,
+      "critic_objection": "Death avoidance through a talkative first-person voice is common, and Holden's grief is personal while Jack's dread is cultural and abstract.",
+      "spoiler": false
+    },
+    "explanation": "Holden talks about everything except his dead brother Allie, who surfaces only through a baseball glove covered in poems. Jack Gladney buys things in a spree and trades witty chatter to keep his fear of dying at a distance.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },
@@ -13479,6 +16385,52 @@
     },
     "explanation": "Is a house that shelters an outcast woman still a refuge if it cuts her off from everyone else? Eleanor comes to call Hill House home. Merricat guards the Blackwood house with buried charms and calls the seclusion a victory.",
     "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-hobbit-1937__watership-down-1972",
+    "a": "the-hobbit-1937",
+    "b": "watership-down-1972",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Bilbo, the reluctant burglar, guides his dwarf band with trickery and riddles instead of strength. Hazel, a small rabbit, holds his refugees together by noticing what each can do and outwits bigger foes.",
+      "evidence_a": "Bilbo the burglar, who advances by riddles, trickery and invisibility",
+      "evidence_b": "Hazel, neither large nor strong, who leads by attentiveness",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "An unlikely small hero who leads by wit is a common quest fantasy pattern, and the two leadership styles differ, since Bilbo gains authority by cunning while Hazel earns it by listening.",
+      "spoiler": false
+    },
+    "explanation": "Bilbo, the reluctant burglar, guides his dwarf band with trickery and riddles instead of strength. Hazel, a small rabbit, holds his refugees together by noticing what each can do and outwits bigger foes.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-lamb-lies-down-on-broadway-1974__the-shining-1980",
+    "a": "the-lamb-lies-down-on-broadway-1974",
+    "b": "the-shining-1980",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "theme",
+      "explanation": "Rael chases his numbered brother through closing caves and cages. Jack Torrance moves among mirrors, twin girls and two Gradys in a hotel that traps him. The confining place turns into a study of a self with a double.",
+      "evidence_a": "Rael's numbered brother, stamped on the forehead, in the cages of stalactites",
+      "evidence_b": "Jack Torrance among mirrors, the twin girls and the two Gradys in the Overlook",
+      "specificity": 3,
+      "surprise": 4,
+      "critic_objection": "Doubles and mirrored selves are a common device, and the full payoff in each work sits in a late reveal, so the link rests on shared motif more than shared handling.",
+      "spoiler": true
+    },
+    "explanation": "Rael chases his numbered brother through closing caves and cages. Jack Torrance moves among mirrors, twin girls and two Gradys in a hotel that traps him. The confining place turns into a study of a self with a double.",
+    "spoiler": true,
     "rewrite": null,
     "dropped": null,
     "flags": []
@@ -13731,6 +16683,52 @@
       "spoiler": false
     },
     "explanation": "Gregor Samsa wakes as an insect and worries about missing his train. Jack Gladney meets the black airborne toxic cloud with calm, witty talk. In both, real terror arrives in a flat, practical voice that makes it funnier and worse.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-miseducation-of-lauryn-hill-1998__to-pimp-a-butterfly-2015",
+    "a": "the-miseducation-of-lauryn-hill-1998",
+    "b": "to-pimp-a-butterfly-2015",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "aesthetic",
+      "explanation": "Lauryn Hill's live organ and strings sit against hard snares and spoken classroom interludes. Kendrick Lamar's wah funk bass and jazz horns give way to spoken-word poetry. Live black music lineage meets rough hip hop in each.",
+      "evidence_a": "Live organ and strings against hard snares, with spoken classroom interludes",
+      "evidence_b": "Wah-heavy funk bass and jazz horns, with spoken-word passages",
+      "specificity": 3,
+      "surprise": 1,
+      "critic_objection": "It is an obvious pairing of two acclaimed conscious hip hop albums, and live instruments with spoken interludes appear on many similar records.",
+      "spoiler": false
+    },
+    "explanation": "Lauryn Hill's live organ and strings sit against hard snares and spoken classroom interludes. Kendrick Lamar's wah funk bass and jazz horns give way to spoken-word poetry. Live black music lineage meets rough hip hop in each.",
+    "spoiler": false,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "the-miseducation-of-lauryn-hill-1998__whats-going-on-1971",
+    "a": "the-miseducation-of-lauryn-hill-1998",
+    "b": "whats-going-on-1971",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "mood",
+      "explanation": "Lauryn Hill warns women and rebukes men who fake affluence, but speaks from inside the community she wants to lift. Marvin Gaye's returning soldier meets neglect by asking \"what's going on\" with tenderness instead of rage.",
+      "evidence_a": "Lauryn Hill's rebukes of men who fake affluence, voiced from within the community",
+      "evidence_b": "The returning soldier's repeated question \"what's going on\"",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Both are soul albums from Black artists with socially conscious lyrics, so this may read as a genre-level pairing, and Hill's material is also bitter and confrontational, unlike Gaye's gentleness.",
+      "spoiler": false
+    },
+    "explanation": "Lauryn Hill warns women and rebukes men who fake affluence, but speaks from inside the community she wants to lift. Marvin Gaye's returning soldier meets neglect by asking \"what's going on\" with tenderness instead of rage.",
     "spoiler": false,
     "rewrite": null,
     "dropped": null,
@@ -14218,6 +17216,29 @@
     "flags": []
   },
   {
+    "pair": "the-wicker-man-1973__watership-down-1972",
+    "a": "the-wicker-man-1973",
+    "b": "watership-down-1972",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "question",
+      "explanation": "Is a safe, abundant life worth having if it depends on not asking what feeds it? Summerisle's sunlit orchards and polite hosts hide a bargain. Cowslip's warren, with plentiful food and no predators, hides a snare for guests.",
+      "evidence_a": "Summerisle's bountiful orchards and courteous hospitality",
+      "evidence_b": "Cowslip's warren with food and no predators, a snare farm",
+      "specificity": 4,
+      "surprise": 4,
+      "critic_objection": "The Wicker Man's sacrifice is a ritual belief in harvest while Cowslip's warren runs on denial, so the shared idea of comfort built on visitors' deaths glosses over different motives.",
+      "spoiler": true
+    },
+    "explanation": "Is a safe, abundant life worth having if it depends on not asking what feeds it? Summerisle's sunlit orchards and polite hosts hide a bargain. Cowslip's warren, with plentiful food and no predators, hides a snare for guests.",
+    "spoiler": true,
+    "rewrite": null,
+    "dropped": null,
+    "flags": []
+  },
+  {
     "pair": "the-wicker-man-1973__we-have-always-lived-in-the-castle-1962",
     "a": "the-wicker-man-1973",
     "b": "we-have-always-lived-in-the-castle-1962",
@@ -14305,6 +17326,29 @@
     "explanation": "Is a cornered young woman's escape freedom if it costs her everything? Thomasin is blamed by her exiled Puritan family. Merricat is mocked by her village and retreats into the ruined house.",
     "spoiler": true,
     "rewrite": "despoil.v3",
+    "dropped": null,
+    "flags": []
+  },
+  {
+    "pair": "to-kill-a-mockingbird-1960__we-have-always-lived-in-the-castle-1962",
+    "a": "to-kill-a-mockingbird-1960",
+    "b": "we-have-always-lived-in-the-castle-1962",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "judge.v5",
+    "judgement": {
+      "verdict": "accept",
+      "dimension": "narrative",
+      "explanation": "Scout's deadpan child voice makes the Radley house and a lynching threat feel close and oddly funny. Merricat's sly, childlike diction does the same for tea, gardening and a village that chants taunts at her family.",
+      "evidence_a": "Scout's six-year-old first-person voice and the Radley house",
+      "evidence_b": "Merricat's childlike narration of the Blackwood household and the village taunts",
+      "specificity": 3,
+      "surprise": 2,
+      "critic_objection": "Scout's voice is warm and trustworthy while Merricat's is unreliable and sinister, so the shared childlike voice hides a large difference in effect.",
+      "spoiler": false
+    },
+    "explanation": "Scout's deadpan child voice makes the Radley house and a lynching threat feel close and oddly funny. Merricat's sly, childlike diction does the same for tea, gardening and a village that chants taunts at her family.",
+    "spoiler": false,
+    "rewrite": null,
     "dropped": null,
     "flags": []
   },

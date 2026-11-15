@@ -1,0 +1,25 @@
+{
+  "pair": "8-and-a-half-1963__max-payne-2001",
+  "a": "8-and-a-half-1963",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both blend memory and hallucination with the present, but in 8½ it is a tender, unmarked drift of fantasy and the drug-forced replays of the murder night in Max Payne are an intrusive trauma device, so the link is only a generic dream-and-reality trope.",
+    "evidence_a": "Guido's fantasies and childhood memories sliding into the present",
+    "evidence_b": "Max's drugged replays of the night his family died",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hallucinated flashbacks appear in countless works, and the tone and purpose here are opposite.",
+    "spoiler": false
+  }
+}

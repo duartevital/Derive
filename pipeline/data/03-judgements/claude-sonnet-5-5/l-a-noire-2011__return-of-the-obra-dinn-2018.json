@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__return-of-the-obra-dinn-2018",
+  "a": "l-a-noire-2011",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a verdict built on faces and scraps be trusted? Cole Phelps reads suspects' expressions to decide who is charged. Obra Dinn's investigator matches sketched faces to names, with the ending set by accuracy.",
+    "evidence_a": "Cole Phelps judging guilt by reading suspects' faces",
+    "evidence_b": "The Obra Dinn ledger of sketched faces and names, with ending shaped by fates solved",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many detective games make the ending depend on deduction accuracy, and Obra Dinn's faces are identification aids, not lie detection.",
+    "spoiler": false
+  }
+}

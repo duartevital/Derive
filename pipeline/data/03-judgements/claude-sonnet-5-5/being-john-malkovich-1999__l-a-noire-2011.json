@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__l-a-noire-2011",
+  "a": "being-john-malkovich-1999",
+  "b": "l-a-noire-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share no specific idea beyond loose concerns with identity and hidden truth, since a deadpan fantasy about inhabiting a stranger's mind and a 1940s police procedural about reading suspects' faces differ in theme, mood and structure.",
+    "evidence_a": "The portal into John Malkovich's head",
+    "evidence_b": "Cole Phelps reading suspects' faces",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both end with a protagonist who loses everything and a winner who prospers, but this is too generic to hold as a shared idea.",
+    "spoiler": false
+  }
+}

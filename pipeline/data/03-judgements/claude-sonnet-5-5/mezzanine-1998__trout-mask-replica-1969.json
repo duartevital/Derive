@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__trout-mask-replica-1969",
+  "a": "mezzanine-1998",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mezzanine's tracks are sampled from post-punk records, then torn apart and rebuilt. Trout Mask Replica's pieces are an untrained leader's keyboard patterns, transcribed and spliced together. Form comes from splicing fragments in each.",
+    "evidence_a": "Tracks sampled from post-punk records, torn up and rebuilt",
+    "evidence_b": "Untrained leader's keyboard patterns transcribed and spliced",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Sampling existing records and splicing original naive patterns are different acts, and collage is common to many albums.",
+    "spoiler": false
+  }
+}

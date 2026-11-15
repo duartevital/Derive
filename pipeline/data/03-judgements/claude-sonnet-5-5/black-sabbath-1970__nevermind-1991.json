@@ -1,0 +1,25 @@
+{
+  "pair": "black-sabbath-1970__nevermind-1991",
+  "a": "black-sabbath-1970",
+  "b": "nevermind-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use thick distorted guitar and simple riffs, but that is shared genre, and their moods and production stances (raw one-day live take versus glossy radio polish) point in opposite directions.",
+    "evidence_a": "Sabbath's down-weighted distorted riff and one-day live take",
+    "evidence_b": "Nevermind's fuzzy guitars under a cleaned-up mix",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Heavy distorted guitar and simple riffs describe most rock albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-lamb-lies-down-on-broadway-1974",
+  "a": "taxi-driver-1976",
+  "b": "the-lamb-lies-down-on-broadway-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a rescue ever really for the other person? Travis Bickle's push to save Iris, who never asked, serves his need to be needed. Rael's risk for his brother John, stamped with a number, bends back on himself.",
+    "evidence_a": "Travis Bickle's unrequested rescue of Iris, bound up with his need to be needed",
+    "evidence_b": "Rael's risky rescue of his numbered brother John",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Lamb's rescue is about a literal split self, while Taxi Driver's is psychological self-interest, so the parallel is loose and rests on a late reveal in the album.",
+    "spoiler": true
+  }
+}

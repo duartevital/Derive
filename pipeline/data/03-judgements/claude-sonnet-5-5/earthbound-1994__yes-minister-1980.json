@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__yes-minister-1980",
+  "a": "earthbound-1994",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a comic tone with a darker undercurrent and self-aware address, which is too generic, since the two works differ in setting, form and what they are about.",
+    "evidence_a": "Goofy surface over cosmic dread",
+    "evidence_b": "Dry, knowing cynicism",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Satire of institutions and affectionate parody of Americana are different comic modes, so the link would be forced.",
+    "spoiler": false
+  }
+}

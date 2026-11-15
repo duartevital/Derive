@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__in-the-court-of-the-crimson-king-1969",
+  "a": "blade-runner-2049-2017",
+  "b": "in-the-court-of-the-crimson-king-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel cold and ominous, but that is a broad shared tone, and the themes differ: Blade Runner 2049 is about a made being's identity while the album is about war and corrupt rule.",
+    "evidence_a": "Vast, indifferent environments and unhurried dread",
+    "evidence_b": "Portentous, stately dread of the court of the crimson ruler",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cold, dread-laden grandeur fits many dark science fiction films and many progressive rock albums, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

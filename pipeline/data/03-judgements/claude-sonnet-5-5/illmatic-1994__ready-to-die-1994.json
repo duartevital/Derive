@@ -1,0 +1,25 @@
+{
+  "pair": "illmatic-1994__ready-to-die-1994",
+  "a": "illmatic-1994",
+  "b": "ready-to-die-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a story of street crime be told without glamour? Nas, scanning rooftops for snipers, pulls toward guns and away from them. Biggie's dealer pockets drugs each morning and finds the job thrilling and exhausting.",
+    "evidence_a": "Nas watching rooftop snipers, torn between embracing and rejecting guns and drugs",
+    "evidence_b": "Biggie's dealer carrying drugs each morning, crime as a job with real costs",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Two 1994 New York rap albums about hustling are an obvious pairing, and many gritty rap albums of the period also refuse to settle on glamour or condemnation.",
+    "spoiler": false
+  }
+}

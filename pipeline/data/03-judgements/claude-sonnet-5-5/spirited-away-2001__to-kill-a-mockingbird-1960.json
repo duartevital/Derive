@@ -1,0 +1,25 @@
+{
+  "pair": "spirited-away-2001__to-kill-a-mockingbird-1960",
+  "a": "spirited-away-2001",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both feature a child meeting adult cruelty and acting decently, but that is a broad coming-of-age pattern, and the specifics (name-seizing bathhouse versus Maycomb's racial caste and trial) share no concrete mechanism.",
+    "evidence_a": "Chihiro working in the bathhouse",
+    "evidence_b": "Scout watching Atticus defend Tom Robinson",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of a child keeping decency inside a corrupt system fits many coming-of-age stories and fails the swap test.",
+    "spoiler": false
+  }
+}

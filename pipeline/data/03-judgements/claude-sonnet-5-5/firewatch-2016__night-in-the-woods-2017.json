@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__night-in-the-woods-2017",
+  "a": "firewatch-2016",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can running from what hurts ever leave it behind? Henry retreats to a Wyoming lookout tower to escape his wife's dementia. Mae drops out and returns to Possum Springs, and her trouble comes home with her.",
+    "evidence_a": "Henry in the fire lookout tower, fleeing his wife's dementia",
+    "evidence_b": "Mae returning to Possum Springs after dropping out of college",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Fleeing a hard situation is a common premise in narrative games, and the two flights differ greatly in kind (abandoning a spouse versus coming home).",
+    "spoiler": false
+  }
+}

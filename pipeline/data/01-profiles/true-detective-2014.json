@@ -1,0 +1,83 @@
+{
+  "id": "true-detective-2014",
+  "qid": "Q7847400",
+  "title": "True Detective",
+  "medium": "tv",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/True_Detective",
+    "revision_id": 1382909580
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Crime that reaches occult and corrupt power",
+        "note": "Each cycle's investigation drifts from a single killing or disappearance toward ritual, political corruption or institutional rot, such as a serial killer with occult links or a murdered corrupt politician."
+      },
+      {
+        "label": "Memory as unreliable evidence",
+        "note": "One cycle splits its case across three time periods, so what the detectives recall of a macabre child-disappearance becomes as uncertain as the crime itself."
+      },
+      {
+        "label": "Cases that outlast the investigators' lives",
+        "note": "The first cycle follows a pursuit across 17 years, so the hunt shapes the partners' lives and relationships more than it resolves."
+      },
+      {
+        "label": "Self-contained stories, repeated forms",
+        "note": "Every cycle drops the cast and place and keeps the pattern of a pair or trio of damaged investigators in a hostile regional landscape."
+      },
+      {
+        "label": "Place as pressure on people",
+        "note": "Louisiana, California, the Ozarks and Alaska each give the crime a distinct local grain, from bayou to freeway sprawl to polar isolation."
+      },
+      {
+        "label": "Existential dread behind the procedural",
+        "note": "The crimes work as occasions for investigators to face meaning and mortality, and the tone is frequently grim to the point of heaviness."
+      }
+    ],
+    "questions": [
+      "Can a person who cannot trust their own memory still pursue justice?",
+      "Is solving a crime worth what the pursuit does to the people who do it?",
+      "Does uncovering a hidden evil change anything when the powerful structures around it persist?"
+    ],
+    "mood": [
+      {
+        "label": "Brooding menace",
+        "note": "The investigations are steeped in unrelenting grimness, with occult and corrupt undertones that rarely let up."
+      },
+      {
+        "label": "Obsessive pull",
+        "note": "Long, slow pursuit of a single case invites a fixation that mirrors the detectives' own."
+      },
+      {
+        "label": "Weary melancholy",
+        "note": "Middle-aged, scarred protagonists carry their cases across years, so the feeling is attrition more than thrill."
+      },
+      {
+        "label": "Cold isolation",
+        "note": "The most recent cycle in particular places a small group in a frozen, remote, vanishing-prone setting."
+      }
+    ],
+    "aesthetic": "Weathered regional landscapes carry the look: humid and low-lit in the south, sun-bleached and smoggy in the west, wooded and rural in the highlands, and frozen and dark in the far north. The texture is dense and florid, with heavy, ornate dialogue and slow, deliberate pacing. The surface is sleek and polished despite the grimy subject matter.",
+    "narrative": "Each cycle is a self-contained mystery that withholds its answers across a long investigation, often moving between time periods so that the past and the aftermath interrogate one another. The first cycle spans 17 years, and another uses three timelines to expose how recollection fails. Each cycle ends its case without carrying characters into the next, and the mystery tends to widen into something larger than the original crime.",
+    "world": "An anthology of separate American crime settings: Louisiana with occult-tinged killings, California with three overlapping police jurisdictions, the Ozarks in Arkansas, and a remote Alaskan research station. Each is a place where law enforcement is thin, compromised or overwhelmed.",
+    "symbols": [
+      "Pairs of mismatched detectives",
+      "Occult-linked crime scenes",
+      "Overlapping time periods",
+      "Remote regional landscapes",
+      "Missing children or vanished men",
+      "Corrupt institutions behind the crime"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Aesthetic descriptions of each landscape's light and colour (humid, smoggy, frozen) are inferred from the settings and general knowledge.",
+      "The claim that cycles end by widening the mystery and not resolving it neatly is a general-knowledge characterisation.",
+      "The ornate, heavy, florid dialogue and slow pacing partly rest on general knowledge, though florid prose is hinted at in the text.",
+      "The existential dread theme leans on general knowledge of the first cycle's philosophical tone and the phrase 'existential themes' in the text.",
+      "Pairs of mismatched detectives as a recurring pattern is generalised from the cast descriptions."
+    ]
+  }
+}

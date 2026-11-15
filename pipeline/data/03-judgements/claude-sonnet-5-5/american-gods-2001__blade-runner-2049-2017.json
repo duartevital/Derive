@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__blade-runner-2049-2017",
+  "a": "american-gods-2001",
+  "b": "blade-runner-2049-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone shaped by another's scheme still choose a life of their own? Shadow, a grieving man pulled into a divine con, and K, a replicant chasing a planted memory, each have to answer it.",
+    "evidence_a": "Shadow, the grieving drifter absorbed into the gods' con",
+    "evidence_b": "K and his planted memory of the wooden toy horse",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The American Gods side of the question rests on a mid-book reveal about Shadow's origin, and it is a minor thread compared with K's central crisis.",
+    "spoiler": true
+  }
+}

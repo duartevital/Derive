@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__the-metamorphosis-1915",
+  "a": "night-in-the-woods-2017",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is a group quietly deciding who is expendable under money pressure, and it rests on late reveals in both, while the early setups (a returning dropout in a dying town, a salesman turned insect in a family flat) differ in handling and tone.",
+    "evidence_a": "Possum Springs' decline and the cult in the mine",
+    "evidence_b": "Gregor Samsa's family valuing him by his earnings",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "In one work the expendable are strangers fed to a god, in the other a son is abandoned by his family, so the shared idea is only loose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__silent-hill-2-2001",
+  "a": "mezzanine-1998",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a generic claustrophobic, brooding dread, and the sources of it (sampled bass-heavy fragments versus fog and a psyche-shaped town) share no specific idea.",
+    "evidence_a": "Mezzanine's heavy bass and sealed, murky textures",
+    "evidence_b": "Silent Hill's fog and static",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any dark album and any horror game would share this claustrophobic dread, so the line fails the swap test.",
+    "spoiler": false
+  }
+}

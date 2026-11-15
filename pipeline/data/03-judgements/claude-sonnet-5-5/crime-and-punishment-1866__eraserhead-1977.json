@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__eraserhead-1977",
+  "a": "crime-and-punishment-1866",
+  "b": "eraserhead-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have claustrophobic cramped rooms and one violent act, but Raskolnikov's calculated, theory-driven killing and Henry's passive, late, dreamlike violence are opposite in kind, so the overlap is only generic dread and squalor.",
+    "evidence_a": "Raskolnikov's coffin-like rented room",
+    "evidence_b": "Henry's one-room apartment with the humming drone",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Claustrophobic rooms as an image of a tormented mind fit many bleak urban works, and the two protagonists' relation to violence is opposite.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__oxenfree-2016",
+  "a": "journey-2012",
+  "b": "oxenfree-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Journey's wordless, anonymous companionship and Oxenfree's overlapping teenage banter about friendships and grief share only a quiet walking pace and a ruined past, which is too generic to link them.",
+    "evidence_a": "Anonymous travelers who can only chime",
+    "evidence_b": "Alex's interruptible conversations with friends",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both end on a cycle that restarts, but that is a loose parallel and one that leans on the endings.",
+    "spoiler": false
+  }
+}

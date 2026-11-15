@@ -1,0 +1,25 @@
+{
+  "pair": "rain-dogs-1985__wild-strawberries-1957",
+  "a": "rain-dogs-1985",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Elegiac tenderness is the only overlap, and it is too general, since Rain Dogs' grimy street vignettes and Wild Strawberries' single-day memory journey differ in structure, texture and subject.",
+    "evidence_a": "Elegiac melancholy of funeral brass and blues",
+    "evidence_b": "Elegiac tenderness of the sunlit strawberry patch memories",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegy mixed with unease fits countless works, so the line would not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

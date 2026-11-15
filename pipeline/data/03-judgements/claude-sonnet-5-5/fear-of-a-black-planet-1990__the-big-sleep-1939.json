@@ -1,0 +1,25 @@
+{
+  "pair": "fear-of-a-black-planet-1990__the-big-sleep-1939",
+  "a": "fear-of-a-black-planet-1990",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a besieged protagonist voice facing a corrupt, hostile environment, which is too generic, since the album's collage of found sound and the novel's hard-boiled plot share no specific idea.",
+    "evidence_a": "The dense collage of sirens and speech clips",
+    "evidence_b": "Marlowe, the laconic investigator in 1930s Los Angeles",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A lone voice holding to a code amid a hostile system fits countless works, and the moods (besieged intensity versus weary cynicism) actually differ.",
+    "spoiler": false
+  }
+}

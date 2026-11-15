@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__unknown-pleasures-1979",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread and austerity, but Earthsea's dread resolves into glad reconciliation while Unknown Pleasures never resolves, so the shared quality is only generic gloom.",
+    "evidence_a": "The nameless shadow pursuing Ged",
+    "evidence_b": "The pulsar signal plot and sustained monotone pressure",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Austere, monochrome textures and dread are common to many works, and the endings point in opposite directions.",
+    "spoiler": false
+  }
+}

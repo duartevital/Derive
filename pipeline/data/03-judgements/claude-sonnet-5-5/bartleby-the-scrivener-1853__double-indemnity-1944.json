@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__double-indemnity-1944",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are retrospective accounts set in commercial offices, but that is shared setting and framing, and the moods, themes and questions diverge (passive refusal and charity versus scheming and murder).",
+    "evidence_a": "The lawyer narrator recounting Bartleby's refusals",
+    "evidence_b": "Neff's dictaphone confession to Keyes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A first-person self-justifying narrator in an office is a loose frame, and the two narrators' motives and stakes have nothing in common.",
+    "spoiler": false
+  }
+}

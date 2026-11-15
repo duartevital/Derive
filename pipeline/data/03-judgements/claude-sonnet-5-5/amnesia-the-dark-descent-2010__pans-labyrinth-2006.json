@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__pans-labyrinth-2006",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "pans-labyrinth-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve dread, helplessness and dark fantasy, but the specifics differ (self-erased guilt in a Gothic castle versus defiance and imagined refuge in wartime Spain), so the overlap is only genre-level.",
+    "evidence_a": "Daniel's lantern light and inability to fight",
+    "evidence_b": "Ofelia's locked bedroom and mounting helplessness",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Helplessness and dread are shared by most horror and dark fantasy, so the line would tell a reader nothing specific.",
+    "spoiler": false
+  }
+}

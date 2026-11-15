@@ -1,0 +1,25 @@
+{
+  "pair": "gone-girl-2012__neuromancer-1984",
+  "a": "gone-girl-2012",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Amy's chosen performance of the Cool Girl and Armitage's imposed personality both involve constructed selves, but one is a social act and the other a technological overwrite, so the shared idea is only loose and generic.",
+    "evidence_a": "Amy's Cool Girl performance",
+    "evidence_b": "Armitage, the constructed personality",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Performing a self by choice and being overwritten against one's will are different ideas, and the shared paranoia is common to most thrillers.",
+    "spoiler": false
+  }
+}

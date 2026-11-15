@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-metamorphosis-1915",
+  "a": "breaking-bad-2008",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a man defined as family provider, but Walter White's family motive is a cover for ego while Gregor's sacrifice is sincere, so the handling diverges and the link rests on a broad provider-father category.",
+    "evidence_a": "Walter White's stash of money for the family",
+    "evidence_b": "Gregor Samsa, valued for his income",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The provider-and-family theme is shared only at the level of subject matter, and the two works treat the motive in opposite ways.",
+    "spoiler": false
+  }
+}

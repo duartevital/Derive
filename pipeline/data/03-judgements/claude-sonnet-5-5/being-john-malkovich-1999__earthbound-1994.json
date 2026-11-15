@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__earthbound-1994",
+  "a": "being-john-malkovich-1999",
+  "b": "earthbound-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a mundane American setting with absurdity and a sinister undercurrent, but the tones differ (flat deadpan versus cheery warmth), and the body-transfer overlap only appears late, so no specific shared idea holds.",
+    "evidence_a": "The half-height office floor and ticketed portal",
+    "evidence_b": "Cheery oddities beside cosmic menace",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any surreal comedy set in ordinary America would fit this description equally well.",
+    "spoiler": false
+  }
+}

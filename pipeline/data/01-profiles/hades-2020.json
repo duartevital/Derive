@@ -1,0 +1,82 @@
+{
+  "id": "hades-2020",
+  "qid": "Q59756366",
+  "title": "Hades",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+    "revision_id": 1384327837
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Death as the engine of progress",
+        "note": "Each failed escape returns the protagonist to the starting palace, and the repeated defeats build both his strength and his relationships rather than ending the story."
+      },
+      {
+        "label": "Escaping a family you can't leave",
+        "note": "The protagonist flees an unloving father and a home he is bound to, and learns that he will die if he stays outside it."
+      },
+      {
+        "label": "Concealed origins and family secrets",
+        "note": "A mother's name is forbidden, the protagonist's parentage has been falsified, and the truth about a stillbirth, a bargain with fate and a disappearance surfaces gradually through repeated attempts."
+      },
+      {
+        "label": "Reconciling quarrelsome divine relatives",
+        "note": "Gods who bicker, bestow favours and hide the truth end up smoothing things over with a staged feast and a cover story they probably don't believe."
+      },
+      {
+        "label": "Myth retold with sympathy",
+        "note": "Figures from Greek legend, including damned residents of the underworld and monsters, appear as warm, flawed individuals, and the mortal-realm departure is recast as a family dispute."
+      },
+      {
+        "label": "Futile effort that still matters",
+        "note": "Even after the goal is reached, the protagonist keeps trying to leave, because the attempt now carries love, visits and a parent's grudging respect."
+      }
+    ],
+    "questions": [
+      "If a journey can never be completed, does repeating it still give it meaning?",
+      "What do we owe the family that raised us when it conceals the truth about where we come from?",
+      "Is a lie that everyone half-knows to be false a kind of peace?"
+    ],
+    "mood": [
+      {
+        "label": "Driven, kinetic defiance",
+        "note": "Fast, punishing combat and a refusal to stay put keep the experience restless and combative."
+      },
+      {
+        "label": "Warm familiarity",
+        "note": "Recurring conversations with the inhabitants of the palace make a realm of the dead feel like a home full of people."
+      },
+      {
+        "label": "Wry irreverence",
+        "note": "Divine figures are written as petty, flirtatious and fussy, which undercuts grandeur with humour."
+      },
+      {
+        "label": "Tender ache",
+        "note": "The revelations about a lost child and a mother's grief give the later stretch a quiet sorrow."
+      }
+    ],
+    "aesthetic": "Saturated, painterly figures in reds, golds, and deep greens and blacks, lit by glowing fire, lava and river water, with heavily stylised portraits of godlike profiles. The surfaces are dense and ornamented, viewed from a raised angle, and the soundscape is driving and rhythmic, with a strong vocal presence and spoken performances that carry personality. Tempo swings between frantic bursts and calmer interludes in a decorated, lived-in palace.",
+    "narrative": "The work is built from many repeated attempts at the same ascent through four regions, each reshuffled in order and encounter. Story is delivered in small branching pieces between and during attempts, so revelations about the mother, the birth and the bargain with fate arrive gradually and out of order. The main goal is reached partway through, but the structure carries on past it, with an epilogue of reconciliation and an unending cycle of escape attempts.",
+    "world": "A subterranean realm of the dead from Greek myth, split into four tiers from a prison pit to a temple by the river of forgetting, with a sprawling palace at its centre where the ruling family lives. Above it lie Olympus and a sunlit cottage in the mortal world, both reachable only briefly.",
+    "symbols": [
+      "A river that returns the dead to the palace",
+      "Pomegranate seeds",
+      "Gifts bestowed by gods",
+      "Forbidden name of a mother",
+      "Laurel and fire-lit portraits",
+      "Chariot, crown and gates of the underworld"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Four-tier underworld described as 'from a prison pit to a temple by the river of forgetting' extends the text's region names with general knowledge of the myth.",
+      "Palette of reds, golds, deep greens and blacks, fire and lava lighting, and the driving rhythmic soundscape come from general knowledge of the art and music, not the supplied text.",
+      "Laurel motif, chariot, crown and gates as symbols are partly general knowledge; the text only mentions a chariot, the gates and the Styx.",
+      "Flirtatious and fussy characterisation of the gods and the palace being 'lived-in' draw on general knowledge."
+    ]
+  }
+}

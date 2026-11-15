@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__norwegian-wood-1987",
+  "a": "boyhood-2014",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are quiet, melancholy coming-of-age stories, but Boyhood's year-by-year accumulation of ordinary time and Norwegian Wood's grief-driven retrospective about suicide share only a general tone, not a specific idea.",
+    "evidence_a": "Year-sized episodes of Mason's growing up",
+    "evidence_b": "Narrator's retrospective after Kizuki's suicide",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Tender melancholy in a coming-of-age story fits many works, so the line would pass the swap test for any similar pair.",
+    "spoiler": false
+  }
+}

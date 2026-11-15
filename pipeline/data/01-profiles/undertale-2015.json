@@ -1,0 +1,81 @@
+{
+  "id": "undertale-2015",
+  "qid": "Q21039924",
+  "title": "Undertale",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Undertale",
+    "revision_id": 1384606966
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Violence as a measured stat",
+        "note": "Killing earns points that the work later reveals stand for 'level of violence' and 'execution points', so the usual reward for fighting is recast as an accounting of harm."
+      },
+      {
+        "label": "Mercy as the harder path",
+        "note": "Every enemy can be spared or befriended through the right responses, and a fully peaceful run is possible but requires patience and attention to each opponent's feelings."
+      },
+      {
+        "label": "Complicity of the one controlling",
+        "note": "The person at the controls is judged and addressed directly, and a run of total killing turns them into the antagonist who drives the world's inhabitants to flee or die."
+      },
+      {
+        "label": "Choices remembered across replays",
+        "note": "Dialogue shifts based on what happened in earlier playthroughs, and erasing the world can only be undone at the cost of a permanent change to the best ending."
+      },
+      {
+        "label": "Grief and a family broken by war",
+        "note": "A dead child, a son killed while carrying a body home, and two parents split by loss sit behind the central conflict between two peoples."
+      },
+      {
+        "label": "Monsters as ordinary, sympathetic people",
+        "note": "The enemies are simple, comic and domestic, which makes befriending them feel like intimacy and makes their absence in the killing route feel like loss."
+      }
+    ],
+    "questions": [
+      "Does a person who kills only because the system allows and rewards it carry responsibility for the consequences?",
+      "Can mercy still mean something when the one showing it can reload and undo everything?",
+      "Is it possible to resolve a long-running conflict without destroying anyone?"
+    ],
+    "mood": [
+      {
+        "label": "Absurd, warm comedy",
+        "note": "Jokes and oddball characters keep the tone playful and affectionate, even in tense confrontations."
+      },
+      {
+        "label": "Guilt that creeps in",
+        "note": "In the violent route the tone sours, the world empties out, and remaining characters speak about what the protagonist is doing."
+      },
+      {
+        "label": "Tender, earned catharsis",
+        "note": "The peaceful ending gathers befriended characters around the protagonist in a moment of reconciliation and relief."
+      },
+      {
+        "label": "Tense, quick-reflex pressure",
+        "note": "Dodging attacks inside a tiny box keeps the body alert while conversation runs alongside it."
+      }
+    ],
+    "aesthetic": "Low-resolution, simple pixel imagery with blunt, expressive character designs and a small heart as the central icon in combat. The music is chiptune-flavoured and built from recurring character melodies that return in reworked forms, shifting between jaunty, melancholy and frantic. The overall texture is homemade and hand-built rather than polished, with bright colour accents against dark underground settings.",
+    "narrative": "A journey upward through connected regions, with each stop introducing a character who can be fought or befriended, while the backstory of a lost child emerges in fragments. The work branches into peaceful, neutral and violent routes, withholds its fullest truths until the peaceful route is completed, and the violent route ends with the world erased and a price demanded for continuing. Repeated play is built into the structure, with later runs acknowledging earlier ones.",
+    "world": "A sealed region beneath a mountain where monsters were banished after a war with humans, divided into snowy forest, caverns, a laboratory and a royal castle, behind a magical barrier. Its inhabitants are comic and warm, ruled by a king who needs one more human soul to break the barrier.",
+    "symbols": [
+      "A small heart standing for the soul",
+      "A magical barrier with a single gap",
+      "A flower that smiles and lies",
+      "Spare versus kill options in every encounter",
+      "A phone call and a judgment before the final fight",
+      "A fallen child's soul used as a key"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Bright colour accents against dark underground settings (general impression of the visuals, not stated in the text)",
+      "The tone of the violent route souring and the comic warmth of the work are partly from general knowledge of the experience",
+      "Homemade texture is inferred from the single-developer note and the mixed reaction to the art"
+    ]
+  }
+}

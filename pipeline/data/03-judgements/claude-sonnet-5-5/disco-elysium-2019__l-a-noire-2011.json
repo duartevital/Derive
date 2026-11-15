@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__l-a-noire-2011",
+  "a": "disco-elysium-2019",
+  "b": "l-a-noire-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A case file that becomes an inquiry into the detective himself. Harry Du Bois, an amnesiac cop, hunts the hanged man's killer while uncovering his own collapse. Cole Phelps' cases slowly point back to his war record.",
+    "evidence_a": "Harry Du Bois investigating the hanged man while recovering his own identity",
+    "evidence_b": "Cole Phelps' cases tying back to his wartime command",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Detective stories that circle back to the detective's own past are a noir staple, and L.A. Noire only reaches this turn late while Disco Elysium builds it into the premise.",
+    "spoiler": true
+  }
+}

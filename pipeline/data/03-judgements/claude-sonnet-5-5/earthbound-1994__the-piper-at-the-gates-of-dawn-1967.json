@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__the-piper-at-the-gates-of-dawn-1967",
+  "a": "earthbound-1994",
+  "b": "the-piper-at-the-gates-of-dawn-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Sweetness that feels slightly off. EarthBound's cheery puns share space with walking nooses and a creeping apocalypse of hatred. Piper at the Gates of Dawn bends its nursery-rhyme whimsy with eerie, dissonant keyboards and echo.",
+    "evidence_a": "Walking nooses and vomit piles beside cosmic hatred",
+    "evidence_b": "Nursery-rhyme songs with dissonant chromatic keyboards and echo",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Childlike whimsy with an unsettling undertone is a common mood across many works, and the two sources of unease differ (cosmic evil versus a slipping mind).",
+    "spoiler": false
+  }
+}

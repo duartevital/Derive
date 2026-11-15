@@ -44,7 +44,7 @@ Detail lives in the plan files; this is the orientation.
 
 ## Current state
 
-Milestone 2 done (2026-11-12): the app loads the full graph (151 works after More works batch 1, 48 concepts, 440 judged edges, capped at 10 per work by D12), live on derivemap.pages.dev. Active: Milestone 3 (polish), see `Plan/milestones/milestone-3.md`: steps 1 to 9 (trail in the URL, trail bar, node panel, spoiler reveal, controls, 46 documented influences as factual edges, random landing, About overlay, noindex, polish pass) done; step 10 (your check and close) left. Alongside it: More works batch 1 (30 works into the existing neighbourhoods; the static app stops at 1,000 works), see `Plan/milestones/more-works-1.md`: steps 1 to 8 done and step 9 exported (151 works, 440 judged edges); your check next.
+Milestone 2 done (2026-11-12): the app loads the full graph (211 works after More works batches 1 and 2, 56 concepts, 547 judged edges, capped at 10 per work by D12), live on derivemap.pages.dev. Active: Milestone 3 (polish), see `Plan/milestones/milestone-3.md`: steps 1 to 9 done; step 10 (your check and close) left. Alongside it: the More works track (the static app stops at 1,000 works): batch 1 (30 works) in `Plan/milestones/more-works-1.md`, batch 2 (60 works, new neighbourhoods `noir`, `myth`, `youth`) in `Plan/milestones/more-works-2.md`, exported and deployed; your check next.
 
 Commands: `npm install`, `npm run typecheck`, `npm test`. Pipeline scripts run with `npx tsx pipeline/<script>.ts`. Frontend: `npm run dev`, `npm run build`, `npm run deploy` (build + upload to Cloudflare Pages; needs `npx wrangler login` once) (app in `web/`; placeholder graph from `npx tsx pipeline/fixture.ts`).
 

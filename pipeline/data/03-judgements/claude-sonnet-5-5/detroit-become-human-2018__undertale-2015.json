@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__undertale-2015",
+  "a": "detroit-become-human-2018",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a conflict be resolved without destroying anyone? Markus leads the android movement toward either peace talks or open war. Undertale puts a Spare or Kill choice in every encounter. A fully peaceful run is possible but harder.",
+    "evidence_a": "Markus leading the android movement toward peace talks or war",
+    "evidence_b": "Spare versus Kill options in every encounter",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many branching games offer a pacifist or violent route, and Undertale's mercy is personal and per-enemy while Detroit's is a political movement's strategy.",
+    "spoiler": false
+  }
+}

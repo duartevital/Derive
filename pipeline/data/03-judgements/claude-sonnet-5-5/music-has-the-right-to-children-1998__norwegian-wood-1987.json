@@ -1,0 +1,25 @@
+{
+  "pair": "music-has-the-right-to-children-1998__norwegian-wood-1987",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are wistful adult looks back at youth, but that is a broad category, and the album's degraded, borrowed broadcast memory has no counterpart in the novel's plain, grief-driven personal recollection.",
+    "evidence_a": "Looped child's voice and decaying public-television fragments",
+    "evidence_b": "Narrator's retrospective after hearing a familiar tune on an aircraft",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nostalgic melancholy is shared by countless works, and the album's uncanny, degraded-memory texture differs sharply from the novel's grief over suicide.",
+    "spoiler": false
+  }
+}

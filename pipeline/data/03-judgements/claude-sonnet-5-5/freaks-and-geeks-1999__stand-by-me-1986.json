@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__stand-by-me-1986",
+  "a": "freaks-and-geeks-1999",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Humor beside real neglect and a bittersweet look back at youth fits most coming-of-age stories, so the link rests on genre and nostalgia rather than a shared specific idea.",
+    "evidence_a": "Lindsay's circle of slackers and the geeks' basement hangouts",
+    "evidence_b": "The boys' walk along the railroad tracks to the corpse",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pair of period coming-of-age stories with neglectful parents and comic cruelty would satisfy the same sentence.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__soma-2015",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a lonely, melancholic journey through an emptied world, but that is a broad genre quality, and the concrete elements (colossi and a hidden bargain versus copied minds and undersea stations) do not support one specific shared idea.",
+    "evidence_a": "Wanderer alone with his horse in the forbidden land",
+    "evidence_b": "Simon alone in the flooded undersea stations",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Isolation and quiet grief appear in many solitary-journey games, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

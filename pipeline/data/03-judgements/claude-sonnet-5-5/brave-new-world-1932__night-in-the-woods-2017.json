@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__night-in-the-woods-2017",
+  "a": "brave-new-world-1932",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a pleasant surface hiding something sinister, which fits many works, and the engineered contentment of the World State differs from Possum Springs' economic decay and cult.",
+    "evidence_a": "The World State's soma-driven contentment",
+    "evidence_b": "Possum Springs feeding the marginal to the mine entity",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both sacrifice individuals for a society's stability, but this is too loose and rests on a late reveal in the game.",
+    "spoiler": false
+  }
+}

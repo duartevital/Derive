@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-breakfast-club-1985",
+  "a": "boyhood-2014",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show teenagers damaged by flawed parents, but that is shared coming-of-age subject matter, and the telling is opposite: twelve years of drift against one confined Saturday of confession.",
+    "evidence_a": "Mason's mother cycling through alcoholic partners",
+    "evidence_b": "The essay on who you think you are",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Parental pressure shaping teens appears in countless coming-of-age films, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

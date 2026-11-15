@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__double-indemnity-1944",
+  "a": "blackstar-2016",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a dying voice and noir tinges, but Blackstar withholds its confession while Double Indemnity is a full one, so the link is category overlap rather than a shared handling.",
+    "evidence_a": "Refrain \"I can't give everything away\"",
+    "evidence_b": "Walter Neff's dictaphone confession",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared dying-voice premise is real, but the two treat confession in opposite ways, so it is a contrast and not a shared idea.",
+    "spoiler": false
+  }
+}

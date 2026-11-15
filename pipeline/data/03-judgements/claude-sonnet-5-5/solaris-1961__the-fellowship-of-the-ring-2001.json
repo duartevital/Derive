@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1961__the-fellowship-of-the-ring-2001",
+  "a": "solaris-1961",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Solaris is about the limits of human understanding before an unreadable alien mind, while The Fellowship of the Ring is about a corrupting object and a company on a quest, so no specific idea is shared.",
+    "evidence_a": "The black gelatinous ocean",
+    "evidence_b": "The Ring",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both leave their endings unresolved and involve an isolated group under pressure, but that is too generic to count as a shared idea.",
+    "spoiler": false
+  }
+}

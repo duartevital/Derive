@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__psychonauts-2005",
+  "a": "l-a-noire-2011",
+  "b": "psychonauts-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both split into self-contained episodes under a larger mystery, but that is a common game structure, and the tone, look and central ideas differ completely.",
+    "evidence_a": "Self-contained cases in 1947 Los Angeles",
+    "evidence_b": "Interior mind episodes in the summer camp hub",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Reading faces to judge guilt and entering minds to heal them are both about understanding people, but that link is too loose and the works treat it very differently.",
+    "spoiler": false
+  }
+}

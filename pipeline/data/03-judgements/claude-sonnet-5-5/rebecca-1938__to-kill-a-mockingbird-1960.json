@@ -1,0 +1,25 @@
+{
+  "pair": "rebecca-1938__to-kill-a-mockingbird-1960",
+  "a": "rebecca-1938",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared creeping dread and retrospective first-person voice are broad traits, and the unseen figures (Rebecca, Boo Radley) work in opposite ways, one idealised and one demonised.",
+    "evidence_a": "Manderley's preserved bedroom shrine to Rebecca",
+    "evidence_b": "The Radley house and the unseen Boo",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both have an unseen figure at the center of a Gothic house, but this is a surface parallel and the works treat reputation and rumor to opposite ends.",
+    "spoiler": false
+  }
+}

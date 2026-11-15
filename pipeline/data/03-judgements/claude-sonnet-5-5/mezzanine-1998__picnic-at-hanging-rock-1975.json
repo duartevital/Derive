@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__picnic-at-hanging-rock-1975",
+  "a": "mezzanine-1998",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Mezzanine's sealed, bass-heavy dread and Picnic at Hanging Rock's sunlit, airy trance both unsettle, but they do so in opposite ways, and nothing concrete ties them together.",
+    "evidence_a": "Mezzanine's heavy bass and murky, enclosed textures",
+    "evidence_b": "The stopped watches and the hazy, sun-drenched Hanging Rock",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both leave unease unresolved, but that is a loose similarity of tone and does not hold up against how differently each one sounds and looks.",
+    "spoiler": false
+  }
+}

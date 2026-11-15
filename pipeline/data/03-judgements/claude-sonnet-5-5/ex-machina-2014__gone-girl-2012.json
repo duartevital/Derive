@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__gone-girl-2012",
+  "a": "ex-machina-2014",
+  "b": "gone-girl-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you tell a performed self from a real one? Caleb is moved by Ava's charming, vulnerable sessions. Nick and Amy's marriage rests on the curated best self each presents, and Amy's diary is its smoothest voice.",
+    "evidence_a": "Ava's one-on-one sessions with Caleb, who treats his belief that she feels as evidence",
+    "evidence_b": "Amy's self-flattering diary and the curated best selves of Nick and Amy's courtship",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Performance and manipulation in intimate relationships is common to many thrillers, and the machine-consciousness frame of Ex Machina differs from Gone Girl's marital satire.",
+    "spoiler": false
+  }
+}

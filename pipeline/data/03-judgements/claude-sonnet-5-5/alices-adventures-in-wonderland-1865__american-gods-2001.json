@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__american-gods-2001",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "american-gods-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both move a protagonist through episodic odd encounters in a hidden world, but that is a generic journey shape, and their tones, concerns and protagonists (curious girl versus grieving drifter) differ.",
+    "evidence_a": "Alice's chain of eccentric encounters after the rabbit hole",
+    "evidence_b": "Shadow's road trip through motels and diners",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The episodic wanderer structure is shared by countless fantasy works and says nothing specific about these two.",
+    "spoiler": false
+  }
+}

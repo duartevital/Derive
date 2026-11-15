@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__gone-girl-2012",
+  "a": "blade-runner-2049-2017",
+  "b": "gone-girl-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch on manufactured selves, but K's implanted memory is a sincere search for origin while Amy's staged diary is a deliberate weapon, so the shared idea stays too loose to hold.",
+    "evidence_a": "K's implanted memory of the wooden toy horse",
+    "evidence_b": "Amy's forged diary",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fabricated identity here means opposite things: an innocent victim of false memory versus a calculating author of false stories.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__spiritfarer-2020",
+  "a": "norwegian-wood-1987",
+  "b": "spiritfarer-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both deal with grief and tending to the dying in a gentle tone, but Norwegian Wood's muted, unresolved loss after a suicide differs from Spiritfarer's ritual farewells and acceptance, so the link stays at the level of shared subject.",
+    "evidence_a": "Naoko at the mountain sanatorium",
+    "evidence_b": "Stella ferrying spirits to the gateway",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief and gentle melancholy are shared by countless works about death, and the aesthetics and structures here point in opposite directions.",
+    "spoiler": false
+  }
+}

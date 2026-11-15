@@ -1,0 +1,25 @@
+{
+  "pair": "austerlitz-2001__journey-2012",
+  "a": "austerlitz-2001",
+  "b": "journey-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Fragmentary images that hint at a lost past (Austerlitz's anonymous photographs, Journey's wall art) and a shared slow elegiac pace are loose resemblances, since the ruin, the tone and the purpose of the images differ too much to support a specific shared idea.",
+    "evidence_a": "photographs of anonymous people",
+    "evidence_b": "wall art telling the fallen civilization's story",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many elegiac works tell a lost past through fragments, and the personal erased identity in one has little in common with the mythic pilgrimage in the other.",
+    "spoiler": false
+  }
+}

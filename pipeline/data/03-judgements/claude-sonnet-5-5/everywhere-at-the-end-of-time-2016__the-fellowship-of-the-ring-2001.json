@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__the-fellowship-of-the-ring-2001",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Cosy warmth turning to dread is the only overlap, but it is a common arc, and the two works handle it in unrelated ways (a decaying mind versus a quest into darkness).",
+    "evidence_a": "The ballroom dance-band loops that curdle into unease",
+    "evidence_b": "The Shire giving way to Moria and the Black Riders",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works move from pastoral comfort to dread, so the link would fit countless pairs and says nothing particular about either work.",
+    "spoiler": false
+  }
+}

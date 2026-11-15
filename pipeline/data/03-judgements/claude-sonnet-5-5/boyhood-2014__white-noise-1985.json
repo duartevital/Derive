@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__white-noise-1985",
+  "a": "boyhood-2014",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow a blended family through loosely plotted episodes and end unresolved, but Boyhood is about time and growth while White Noise is about death-dread and media simulation, so the overlap is only generic family-drama structure.",
+    "evidence_a": "Year-sized episodes of the boy's growing up",
+    "evidence_b": "Slow, nearly plotless family life in the first part",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Plotless accumulation of domestic life is shared by many works, and the tone and concerns of these two differ sharply.",
+    "spoiler": false
+  }
+}

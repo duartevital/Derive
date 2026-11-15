@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__norwegian-wood-1987",
+  "a": "night-in-the-woods-2017",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Aimless wandering and wry melancholy around young adults with mental illness is a broad coming-of-age tone, and the works differ in tone, since one turns to cult horror and the other stays in quiet grief.",
+    "evidence_a": "Mae wandering Possum Springs with her slipping mental state",
+    "evidence_b": "Toru walking aimlessly on Sundays beside Naoko's illness",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many coming-of-age stories pair drift, jokes and fragile mental health, so the link would fit far more works than these two.",
+    "spoiler": false
+  }
+}

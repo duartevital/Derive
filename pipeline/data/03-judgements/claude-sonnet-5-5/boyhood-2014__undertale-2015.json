@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__undertale-2015",
+  "a": "boyhood-2014",
+  "b": "undertale-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Boyhood is about ordinary years accumulating without climaxes, while Undertale is about the moral weight of choices across branching replays, so they share only loose ideas of choice versus circumstance.",
+    "evidence_a": "Mason's year-by-year growth without a turning point",
+    "evidence_b": "Spare or kill options in every encounter",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The choice versus chance question is generic and Undertale's design stresses choice while Boyhood stresses passivity, so the link is forced.",
+    "spoiler": false
+  }
+}

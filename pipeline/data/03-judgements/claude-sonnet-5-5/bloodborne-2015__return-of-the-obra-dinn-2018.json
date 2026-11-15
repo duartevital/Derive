@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__return-of-the-obra-dinn-2018",
+  "a": "bloodborne-2015",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both piece a past catastrophe together from fragments, but Bloodborne does it through item descriptions and Obra Dinn through a systematic ledger of frozen deaths, so the shared idea is too generic and the swap test fails.",
+    "evidence_a": "Item descriptions and cryptic encounters in Yharnam",
+    "evidence_b": "Pocket watch replaying frozen deaths aboard the Obra Dinn",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any fragmentary-lore game, such as Dark Souls, would fit the same line equally well.",
+    "spoiler": false
+  }
+}

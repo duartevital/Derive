@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__dracula-1897",
+  "a": "crime-and-punishment-1866",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are feverish and dread-laden, but Raskolnikov's airless inner torment and Dracula's documentary, externally assembled pursuit share only a general tone, so the link fails the swap test.",
+    "evidence_a": "Raskolnikov's fever and delirium in his coffin-like room",
+    "evidence_b": "Dracula's dated telegrams and diary entries driving urgency",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Feverish dread in a nineteenth-century novel is generic, and the sources of that feeling (one sealed mind versus a many-voiced chase) are opposite.",
+    "spoiler": false
+  }
+}

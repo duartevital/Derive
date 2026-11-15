@@ -1,0 +1,25 @@
+{
+  "pair": "the-hobbit-1937__we-have-always-lived-in-the-castle-1962",
+  "a": "the-hobbit-1937",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have cosy domestic surfaces, but Bilbo's burrow warmth is sincere and he leaves it for adventure, while Merricat's cosy calm hides violence and she refuses to leave, so the moods and arcs diverge.",
+    "evidence_a": "Bilbo's round-door burrow and teatime warmth",
+    "evidence_b": "Merricat's cosy routines over hidden poisoning",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cosy domesticity with darkness beneath is a common pairing, and here the darkness in The Hobbit is open peril, not hidden menace.",
+    "spoiler": false
+  }
+}

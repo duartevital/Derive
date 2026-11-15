@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__lord-of-the-flies-1954",
+  "a": "crime-and-punishment-1866",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel feverish and end in a bitter reckoning, but Raskolnikov's fever is one mind unravelling after a theory-driven murder, while the island's heat is a crowd sliding into violence, so the shared idea is only loose.",
+    "evidence_a": "Raskolnikov's fever and fainting after the axe murder",
+    "evidence_b": "the pig's head swarming with flies and the hunters' chanting",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Individual conscience collapsing in isolation and a mob dissolving morality are opposite dynamics, so the link is only a surface similarity of heat and fever.",
+    "spoiler": false
+  }
+}

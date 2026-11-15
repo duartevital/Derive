@@ -1,0 +1,25 @@
+{
+  "pair": "illmatic-1994__little-nightmares-2017",
+  "a": "illmatic-1994",
+  "b": "little-nightmares-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a watchful, wary mood, which fits many works about danger, and the concrete elements (Illmatic's rooftop lookouts, Little Nightmares' hiding from the Janitor) share no deeper idea.",
+    "evidence_a": "Rooftop lookouts and dealers in the narrator's neighborhood",
+    "evidence_b": "Six hiding from large hunting figures on the vessel",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Vigilance is generic, and the works differ in voice, agency and what the danger means.",
+    "spoiler": false
+  }
+}

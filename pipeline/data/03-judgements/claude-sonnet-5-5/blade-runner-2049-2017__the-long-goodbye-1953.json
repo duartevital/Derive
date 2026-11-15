@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-long-goodbye-1953",
+  "a": "blade-runner-2049-2017",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does devotion still count if the one you give it to may be hollow? K stays loyal to Joi, whose affirmations may be scripted. Marlowe stays loyal to Terry Lennox, whose friendship over gimlets is never verified.",
+    "evidence_a": "K's devotion to Joi, the holographic companion whose affirmations may be scripted",
+    "evidence_b": "Marlowe's loyalty to Terry Lennox, a friendship built over gimlets and never verified",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Joi is possibly programmed to please while Lennox is a human who chose to deceive, so the two doubts about the loved one differ in kind.",
+    "spoiler": false
+  }
+}

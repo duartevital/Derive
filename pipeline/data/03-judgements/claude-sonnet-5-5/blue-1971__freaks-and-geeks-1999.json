@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__freaks-and-geeks-1999",
+  "a": "blue-1971",
+  "b": "freaks-and-geeks-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Bittersweet melancholy and unresolved endings are shared, but this is a broad emotional register that fits many confessional or nostalgic works, and no concrete element links the two.",
+    "evidence_a": "Blue's unfinished closing chord",
+    "evidence_b": "Freaks and Geeks episodes ending on unresolved moments",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Melancholy beneath gentle or comic surfaces is a generic quality, and the Detroit connection is only setting.",
+    "spoiler": false
+  }
+}

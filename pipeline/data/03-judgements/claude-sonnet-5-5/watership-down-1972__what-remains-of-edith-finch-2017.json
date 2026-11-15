@@ -1,0 +1,25 @@
+{
+  "pair": "watership-down-1972__what-remains-of-edith-finch-2017",
+  "a": "watership-down-1972",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared dread under gentle surroundings and inset stories fits many works, and the warren's denial of its price is not the same idea as Edith's mother sealing the bedrooms.",
+    "evidence_a": "The warren with snares",
+    "evidence_b": "Sealed memorial bedrooms",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The link is a loose analogy between denial of a hidden cost and grief-driven silence, and the profiles do not support treating them as one idea.",
+    "spoiler": false
+  }
+}

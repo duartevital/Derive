@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__to-kill-a-mockingbird-1960",
+  "a": "hereditary-2018",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build domestic dread, but Hereditary's occult grief horror and Maycomb's wry, nostalgic small-town moral education share no specific idea beyond a generic mood label.",
+    "evidence_a": "The family home with its dollhouse miniatures",
+    "evidence_b": "The Radley house",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread is a shared label, but the sources and effects of the dread are entirely different.",
+    "spoiler": false
+  }
+}

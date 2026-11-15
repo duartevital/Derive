@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__taxi-driver-1976",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lone man whose violent rescue of a girl changes him, but Wander's sanctioned quest against unprovoking giants and Travis's urban rage over rejection are handled too differently to share a specific idea.",
+    "evidence_a": "Wander, who slays sixteen giants to revive a girl",
+    "evidence_b": "Travis Bickle's rescue of a young girl",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared rescue-through-violence frame is generic, and the moods and structures diverge, with one a hidden bargain and the other a self-deceived mission.",
+    "spoiler": false
+  }
+}

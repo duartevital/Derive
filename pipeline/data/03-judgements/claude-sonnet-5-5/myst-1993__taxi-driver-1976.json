@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__taxi-driver-1976",
+  "a": "myst-1993",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a solitary outsider, but Myst's calm, puzzle-driven moral choice between two captives has no real counterpart in Taxi Driver's feverish, violent self-delusion.",
+    "evidence_a": "The stranger choosing between the imprisoned brothers",
+    "evidence_b": "Travis Bickle's diary voice-over",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Isolation and a rescue impulse are generic, and the moods and aesthetics are opposite.",
+    "spoiler": false
+  }
+}

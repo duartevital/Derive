@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__the-turn-of-the-screw-1898",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Holden's fantasy of catching children at the edge of the rye cliff casts growing up as corruption. The governess at Bly guards Miles and Flora from the same fall, and her fierce watch reveals more about her than them.",
+    "evidence_a": "Holden's fantasy of catching children before they go over the cliff in the rye",
+    "evidence_b": "The governess at Bly guarding Miles and Flora from corruption",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The protective motive is much darker and more controlling in the governess, while Holden's is tender, so the parallel may flatten a real difference.",
+    "spoiler": false
+  }
+}

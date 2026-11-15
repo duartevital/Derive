@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__flowers-for-algernon-1959",
+  "a": "double-indemnity-1944",
+  "b": "flowers-for-algernon-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a first-person recorded account, but Walter's retrospective dictaphone confession and Charlie's real-time progress reports work in opposite ways, so the shared frame is only superficial.",
+    "evidence_a": "Walter's dictaphone confession",
+    "evidence_b": "Charlie's dated progress reports",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A shared first-person record format and a sense of known doom is too generic, and the tone, stakes and narrative timing differ completely.",
+    "spoiler": false
+  }
+}

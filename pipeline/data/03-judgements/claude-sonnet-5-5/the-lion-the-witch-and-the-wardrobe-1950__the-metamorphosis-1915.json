@@ -1,0 +1,25 @@
+{
+  "pair": "the-lion-the-witch-and-the-wardrobe-1950__the-metamorphosis-1915",
+  "a": "the-lion-the-witch-and-the-wardrobe-1950",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a sacrifice within a family, but Aslan's redemptive substitution for Edmund is the opposite of Gregor's self-erasure that his family quietly discards, so no shared idea holds up.",
+    "evidence_a": "Aslan dying in Edmund's place at the stone table",
+    "evidence_b": "Gregor's starvation behind the locked bedroom door",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Sacrifice and family betrayal are shared only at the level of subject matter, and the works treat them in opposite ways.",
+    "spoiler": false
+  }
+}

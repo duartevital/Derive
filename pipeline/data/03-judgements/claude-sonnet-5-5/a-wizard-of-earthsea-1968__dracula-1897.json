@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__dracula-1897",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold the nature of a pursuing menace for most of the telling, but Earthsea's shadow is the hero's own self while Dracula's Count is an external invader, so the shared idea is only a generic fog-and-dread device.",
+    "evidence_a": "The nameless shadow pursuing the young wizard",
+    "evidence_b": "The professor who will not name the threat",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The withheld-enemy structure is common to many horror and fantasy tales, and the two works treat it in opposite ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__white-noise-1985",
+  "a": "breaking-bad-2008",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Walter White, a chemistry teacher given a cancer diagnosis, answers mortality by building a meth business. Jack Gladney, a professor afraid of dying, answers it with shopping sprees. Each man tries to feel bigger than death.",
+    "evidence_a": "Walter White's cancer diagnosis and meth business",
+    "evidence_b": "Jack Gladney's shopping sprees and fear of death",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Shopping and building a drug empire are very different responses, and the link leans on a loose reading of both as self-inflation.",
+    "spoiler": false
+  }
+}

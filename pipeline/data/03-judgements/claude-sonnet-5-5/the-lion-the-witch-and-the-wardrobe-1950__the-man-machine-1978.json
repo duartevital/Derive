@@ -1,0 +1,25 @@
+{
+  "pair": "the-lion-the-witch-and-the-wardrobe-1950__the-man-machine-1978",
+  "a": "the-lion-the-witch-and-the-wardrobe-1950",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.737,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Narnia's cozy dread of warm tea beside frozen statues and Kraftwerk's chilled, deadpan factory calm share no specific idea beyond a loose warm-versus-cold contrast.",
+    "evidence_a": "Cold white winter set against firelit tea tables",
+    "evidence_b": "Cool metallic sound of the unmanned factory",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only link is a superficial cold-versus-warm imagery overlap, and the works differ in theme, mood and structure.",
+    "spoiler": false
+  }
+}

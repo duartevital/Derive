@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__true-detective-2014",
+  "a": "outer-wilds-2019",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.76,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve piecing together a mystery over time, but Outer Wilds treats curiosity as worthwhile and cozy, while True Detective is grim obsession with corrupt power, so no specific shared idea survives the swap test.",
+    "evidence_a": "The 22-minute loop and the clue log",
+    "evidence_b": "The 17-year pursuit in the first Louisiana cycle",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Investigation as obsession is generic to mystery works, and the tones and attitudes toward the pursuit are opposite.",
+    "spoiler": false
+  }
+}

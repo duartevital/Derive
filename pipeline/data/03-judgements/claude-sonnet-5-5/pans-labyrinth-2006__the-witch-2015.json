@@ -1,0 +1,25 @@
+{
+  "pair": "pans-labyrinth-2006__the-witch-2015",
+  "a": "pans-labyrinth-2006",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place a girl under a harsh patriarchal authority beside a forest with a dubious creature, but the works treat it oppositely: defiance is virtue in one and damnation in the other, so it stays shared setup.",
+    "evidence_a": "Ofelia and the faun who demands blood",
+    "evidence_b": "Thomasin and the speaking black goat",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap of a girl, a forest and an ambiguous tempter is genre convention in dark fairy-tale horror, and the works resolve their moral questions in opposite ways.",
+    "spoiler": false
+  }
+}

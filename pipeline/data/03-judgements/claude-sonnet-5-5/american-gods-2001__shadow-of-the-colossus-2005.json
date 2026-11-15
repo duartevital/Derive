@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__shadow-of-the-colossus-2005",
+  "a": "american-gods-2001",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "A grieving man serving a patron with a hidden agenda fits many quest stories, and the shared cost-of-bargain idea works only through late reveals, while the tones and structures differ.",
+    "evidence_a": "Shadow Moon, grieving, drawn into Wednesday's con",
+    "evidence_b": "Wander, guided by the voice that sets the quest",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any grief-driven quest under a patron with concealed motives matches this, and the specific hidden-cost payoffs differ in kind.",
+    "spoiler": false
+  }
+}

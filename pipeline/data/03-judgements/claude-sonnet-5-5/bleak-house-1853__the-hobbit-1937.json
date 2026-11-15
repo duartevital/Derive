@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__the-hobbit-1937",
+  "a": "bleak-house-1853",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Jarndyce suit that eats an estate and the Arkenstone-driven quarrel over a hoard both involve inheritance and greed, but one is an impersonal institution and the other a personal jewel-sickness, so the link is only loose category.",
+    "evidence_a": "The Chancery suit Jarndyce and Jarndyce",
+    "evidence_b": "The Arkenstone and the dragon's hoard",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Greed over a disputed treasure is generic, and the mechanisms differ completely, one systemic and bureaucratic, the other personal and magical.",
+    "spoiler": false
+  }
+}

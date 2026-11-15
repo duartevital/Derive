@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__the-breakfast-club-1985",
+  "a": "frostpunk-2018",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Frostpunk is about a leader's moral burden in a freezing city and The Breakfast Club is about teens escaping labels in a single detention, so they share only loose ideas of pressure and fragile hope.",
+    "evidence_a": "The leader weighing harsh laws around the generator",
+    "evidence_b": "The five students in the library detention",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Fragile hope and social cohesion under pressure fit countless works, and the two works handle them in unrelated ways.",
+    "spoiler": false
+  }
+}

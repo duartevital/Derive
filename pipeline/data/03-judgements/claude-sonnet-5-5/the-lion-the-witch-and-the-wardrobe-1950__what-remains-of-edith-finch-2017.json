@@ -1,0 +1,25 @@
+{
+  "pair": "the-lion-the-witch-and-the-wardrobe-1950__what-remains-of-edith-finch-2017",
+  "a": "the-lion-the-witch-and-the-wardrobe-1950",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlaps are a magical house as entry point and warm domestic detail beside dread, which are broad traits of many fantasies and family tales, and the works differ in theme, structure and tone.",
+    "evidence_a": "The wardrobe and the tea by the fire in a land of winter",
+    "evidence_b": "The sealed bedrooms of the Finch house",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cozy dread and whimsical dread are different feelings, and a house with a portal is only a setting.",
+    "spoiler": false
+  }
+}

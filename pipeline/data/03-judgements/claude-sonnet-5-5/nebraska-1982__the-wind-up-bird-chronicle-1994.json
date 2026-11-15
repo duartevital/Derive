@@ -1,0 +1,25 @@
+{
+  "pair": "nebraska-1982__the-wind-up-bird-chronicle-1994",
+  "a": "nebraska-1982",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both deliver violence in a calm voice, but this is a common device, and the works differ in tone, with Nebraska bleak and fatalistic and Murakami deadpan and wry.",
+    "evidence_a": "The murderer awaiting execution in the opening story, told in a hushed voice",
+    "evidence_b": "The wartime testimonies of flaying told in calm voices",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Calm narration of atrocity against an ordinary backdrop is true of many works, and the tonal registers here are opposed.",
+    "spoiler": false
+  }
+}

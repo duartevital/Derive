@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-shining-1980",
+  "a": "taxi-driver-1976",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Travis's journal of forced aphorisms and Jack's typewritten \"work\" are the only outlets for men with no one to talk to. The writing performs a purpose while their isolation hardens toward violence.",
+    "evidence_a": "Travis Bickle's journal of forced aphorisms",
+    "evidence_b": "Jack Torrance's typed writing project at the Overlook",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is a familiar pairing of two isolated men heading toward violence, and the writing motif is a minor element in Taxi Driver compared with its central themes.",
+    "spoiler": false
+  }
+}

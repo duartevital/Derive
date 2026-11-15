@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__the-queen-is-dead-1986",
+  "a": "grim-fandango-1998",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared wry gallows humour beside melancholy romance is a broad tonal match, and the settings, noir skeletons versus 1980s British satire, give no specific common element.",
+    "evidence_a": "Deadpan jokes about death and sales quotas",
+    "evidence_b": "Black-comic barbs beside talk of death and loneliness",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works pair dark humour with romantic sadness, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__the-fellowship-of-the-ring-2001",
+  "a": "bloodborne-2015",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a power that corrupts those who take it up, but that is a common fantasy trope, and the works handle it differently: Bloodborne's blood-healing is a cure that spreads plague, while the Ring is a weapon to be destroyed.",
+    "evidence_a": "Blood transfusion medicine that cures and breeds beasts",
+    "evidence_b": "The Ring that bends everyone who takes it up",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Corrupting power and dark fantasy ordeal are shared by countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

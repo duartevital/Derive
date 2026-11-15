@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__ready-to-die-1994",
+  "a": "alan-wake-2010",
+  "b": "ready-to-die-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Alan Wake's cursed manuscript pages and Ready to Die's birth-to-death arc both give foreknowledge of an ending, but the dread works very differently, so the link is too loose to hold up.",
+    "evidence_a": "Manuscript pages found out of order",
+    "evidence_b": "Birth to death arc with a fading heartbeat",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared foreknowledge of an ending is a vague similarity, and the two works use it for unrelated purposes (supernatural prophecy versus a life story told in order).",
+    "spoiler": false
+  }
+}

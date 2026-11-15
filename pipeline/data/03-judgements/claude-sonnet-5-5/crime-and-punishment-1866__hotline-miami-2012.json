@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__hotline-miami-2012",
+  "a": "crime-and-punishment-1866",
+  "b": "hotline-miami-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Raskolnikov takes up an axe for a killing he has reasoned out. Fever and nightmares follow. Hotline Miami's Jacket kills to upbeat music, then the quiet over the bodies brings unease and talking corpses.",
+    "evidence_a": "Raskolnikov's fever, fainting and nightmares after the axe murder",
+    "evidence_b": "Jacket's guilt in the silence after the music drops, and the talking corpses",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hotline Miami's guilt comes from enjoyed violence and anonymous orders, while Raskolnikov's comes from a failed theory, so the shared fever is only a surface resemblance.",
+    "spoiler": false
+  }
+}

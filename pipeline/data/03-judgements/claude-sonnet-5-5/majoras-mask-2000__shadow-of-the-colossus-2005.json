@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__shadow-of-the-colossus-2005",
+  "a": "majoras-mask-2000",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and a repeating cycle of regional tasks, but the loop in one is time rewinding around townspeople and in the other is a hunt across empty land, so the shared idea is only a general sad tone.",
+    "evidence_a": "The three-day loop under the grimacing moon",
+    "evidence_b": "The cycle of sixteen colossus hunts",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Melancholy plus a repeated quest cycle fits many adventure games, so the link is too loose to teach anything.",
+    "spoiler": false
+  }
+}

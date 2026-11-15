@@ -1,0 +1,80 @@
+{
+  "id": "l-a-noire-2011",
+  "qid": "Q1129094",
+  "title": "L.A. Noire",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/L.A._Noire",
+    "revision_id": 1384333046
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Veteran's guilt and wartime orders",
+        "note": "The protagonist's decorated war record hides a command that led a subordinate to burn civilians, and the consequences of that order surface years later in the conspiracy he investigates."
+      },
+      {
+        "label": "Corruption beneath civic idealism",
+        "note": "A housing program billed as help for returning soldiers is really a land-and-insurance fraud meant to profit from a government highway purchase."
+      },
+      {
+        "label": "Truth versus institutional convenience",
+        "note": "Real culprits are killed or protected but cannot be named because of their connection to powerful officials, and the wrongly arrested are released on a technicality."
+      },
+      {
+        "label": "Reading faces to judge honesty",
+        "note": "Guilt is decided by watching a suspect's expression and weighing it against evidence, and a wrong call changes who is charged and how much of the story is revealed."
+      },
+      {
+        "label": "Rigid rectitude as self-destruction",
+        "note": "The protagonist's insistence on moral clarity coexists with an affair, which his corrupt partner uses to ruin him, and he is posthumously whitewashed by that same partner."
+      },
+      {
+        "label": "Rivalry that was never enmity",
+        "note": "Two former comrades with an intense rivalry turn out, in a closing revelation, to have been bound by a refusal and a secret rather than by hatred."
+      }
+    ],
+    "questions": [
+      "Can a person who did what was ordered in wartime ever be a clean arbiter of justice afterward?",
+      "When the guilty are too powerful to be named, is a false public story better than none?",
+      "How reliably can we tell a lie from the face of the person telling it?"
+    ],
+    "mood": [
+      {
+        "label": "Slow-burning suspicion",
+        "note": "Each interview and clue hunt builds doubt about whom to trust, including the protagonist's own partners."
+      },
+      {
+        "label": "Weary fatalism",
+        "note": "The rise through ranks leads to disgrace and a death by flood, with only a hollow eulogy to follow."
+      },
+      {
+        "label": "Procedural absorption",
+        "note": "Steady cycles of searching, questioning and accusing create a methodical, puzzle-like engagement punctuated by bursts of chase and gunfire."
+      },
+      {
+        "label": "Moral unease",
+        "note": "Ambiguous outcomes and wrongful convictions leave the sense that being right is not the same as being vindicated."
+      }
+    ],
+    "aesthetic": "Postwar 1940s city rendered with fastidious period detail: cars, landmarks, jazz clubs and civic buildings, in warm dusty daylight and shadowed interiors, with an option to drain everything to black and white. The score is a big, mournful orchestra with muted brass, mixed with period jazz, and a musical cue that resolves once every clue is found. Human faces are rendered with unusual fidelity, expressive and slightly at odds with stiffer bodies.",
+    "narrative": "The story is divided into self-contained cases, each a loop of searching for clues, questioning people and sometimes a chase, while the protagonist moves through successive departments of increasing seriousness. A larger conspiracy is only hinted at, with scraps delivered through collectible fragments, until a morphine investigation ties it to the protagonist's wartime past. It then breaks his career, shifts control to his rival for part of the final stretch, and ends with his death in a flooded tunnel, a false eulogy and an epilogue revealing what the rival knew.",
+    "world": "Los Angeles in 1947, an open city of recreated real landmarks where police work, press scandal, real estate money and organised crime overlap, and where returning soldiers are both exploited and traumatised.",
+    "symbols": [
+      "Fire and burned-out homes",
+      "Flooding storm-drain tunnel",
+      "Morphine ampoules",
+      "Notebook of clues and questions",
+      "Black-and-white drained colour",
+      "Housing developments built cheaply"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Phelps's wartime order and the cave burning are stated in the text; the claim that the 'false eulogy' is hollow is an interpretive reading, not general knowledge.",
+      "The inference that the music cue and visual fade are the 'aesthetic' feel of warm dusty daylight is from general impression of the visuals, not stated in the text."
+    ]
+  }
+}

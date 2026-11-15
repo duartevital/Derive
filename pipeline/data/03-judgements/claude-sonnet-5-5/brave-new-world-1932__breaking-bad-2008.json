@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__breaking-bad-2008",
+  "a": "brave-new-world-1932",
+  "b": "breaking-bad-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a satire of engineered contentment in a conditioned society and the other is a character study of one man's pride turning him into a criminal, so no specific shared idea survives the swap test.",
+    "evidence_a": "Soma and sleep-taught conditioning in the World State",
+    "evidence_b": "Walter White citing family to justify his drug business",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both touch on self-justifying rationales for moral compromise, but that is too generic to link them.",
+    "spoiler": false
+  }
+}

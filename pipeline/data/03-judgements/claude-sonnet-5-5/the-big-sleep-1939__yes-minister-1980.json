@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__yes-minister-1980",
+  "a": "the-big-sleep-1939",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a dry, cynical tone about compromised institutions, but Marlowe stays incorruptible while Hacker's idealism curdles, so the shared idea is only generic world-weariness.",
+    "evidence_a": "Marlowe, the laconic investigator refusing bribes",
+    "evidence_b": "Hacker, the minister outmanoeuvred by Sir Humphrey",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Weary cynicism toward corrupt systems fits countless noir and satire works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

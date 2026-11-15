@@ -1,0 +1,25 @@
+{
+  "pair": "the-bell-jar-1963__the-lamb-lies-down-on-broadway-1974",
+  "a": "the-bell-jar-1963",
+  "b": "the-lamb-lies-down-on-broadway-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Esther's glass bell jar and Rael's closing cages of stalactites turn a mind under pressure into a physical enclosure. That airless dread comes with sardonic comedy, from Esther's awkward dates to Rael's severed organs worn in containers.",
+    "evidence_a": "Esther's bell jar pressing down and lifting",
+    "evidence_b": "Rael's cages of stalactites and stalagmites closing in",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Enclosure imagery plus black humor is a common pairing in psychological fiction, and the comic registers (wry social satire versus grotesque surrealism) differ a lot.",
+    "spoiler": false
+  }
+}

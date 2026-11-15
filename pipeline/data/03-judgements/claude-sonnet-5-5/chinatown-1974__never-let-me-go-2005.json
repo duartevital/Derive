@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__never-let-me-go-2005",
+  "a": "chinatown-1974",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end in resigned defeat before a hidden system, but Jake's cynical fight against a conspiracy and Kathy's passive acceptance of donation are different stances, so the link is generic.",
+    "evidence_a": "Jake Gittes, whose clear sight comes too late",
+    "evidence_b": "Kathy, the carer who never thinks of resisting",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any bleak story of powerless people under a corrupt system would fit the same line.",
+    "spoiler": false
+  }
+}

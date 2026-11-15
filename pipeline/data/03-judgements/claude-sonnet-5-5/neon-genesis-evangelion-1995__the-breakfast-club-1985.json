@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-breakfast-club-1985",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Shinji pilots the Eva to win approval from his estranged father Gendo. Andrew wrestles for the same reason, and his father's pressure drives him. Each uses a parent's demand to explain why a teenager keeps taking the hit.",
+    "evidence_a": "Shinji piloting the Eva for Gendo's approval",
+    "evidence_b": "Andrew wrestling for his father's approval",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Teenagers shaped by parental pressure appear in countless stories, and the two works treat it at very different scales and tones.",
+    "spoiler": false
+  }
+}

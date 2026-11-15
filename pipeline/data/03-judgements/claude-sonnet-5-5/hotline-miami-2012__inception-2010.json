@@ -1,0 +1,25 @@
+{
+  "pair": "hotline-miami-2012__inception-2010",
+  "a": "hotline-miami-2012",
+  "b": "inception-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is an act truly yours if someone else put it in your head? Hotline Miami's answering machine messages send its silent protagonist to each massacre. Inception's team plants an idea in Fischer so it feels self-made.",
+    "evidence_a": "Anonymous answering machine messages directing each massacre",
+    "evidence_b": "Planting an idea in Fischer that he believes is his own",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hotline Miami's protagonist knowingly obeys external orders, while Inception's target is deceived into believing the idea is his own, so the two cases of authorship differ.",
+    "spoiler": false
+  }
+}

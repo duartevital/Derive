@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__selling-england-by-the-pound-1973",
+  "a": "earthbound-1994",
+  "b": "selling-england-by-the-pound-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "EarthBound lovingly parodies Americana as an outsider, while Selling England mourns American influence with snobbish irony, so the stances are opposite and the shared whimsy is only generic quirkiness.",
+    "evidence_a": "Affectionate parody of Americana (payphones, hippies)",
+    "evidence_b": "The price tag on a nation",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both are quirky works about American cultural influence, but one celebrates it and the other laments it, so there is no shared idea.",
+    "spoiler": false
+  }
+}

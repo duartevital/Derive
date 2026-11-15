@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "boyhood-2014",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both prize ordinary remembered moments and end on open hope, but that is broad shared sentiment, and the structures and concerns differ too much for a specific, swap-proof link.",
+    "evidence_a": "Year-by-year episodes of Mason's ordinary growing up",
+    "evidence_b": "Joel valuing happy memories mid-erasure",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Boyhood never treats memory as unreliable or erasable, so the link rests on a vague shared tenderness toward small moments.",
+    "spoiler": false
+  }
+}

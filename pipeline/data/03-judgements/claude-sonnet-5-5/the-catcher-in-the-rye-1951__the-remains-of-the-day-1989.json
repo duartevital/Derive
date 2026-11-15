@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__the-remains-of-the-day-1989",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Holden calls everyone phony while his own lying shows through. Stevens, driving west, praises dignity while excusing his master. Each voice hides the pain it circles, so the gap between telling and truth carries the story.",
+    "evidence_a": "Holden's sardonic account of phoniness, with his dead brother only mentioned sideways",
+    "evidence_b": "Stevens's formal recollections on the motoring journey westward, downplaying painful episodes",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Unreliable first-person narrators who hide pain are common, and the two voices (slangy teenager, stiff butler) are opposites in tone.",
+    "spoiler": false
+  }
+}

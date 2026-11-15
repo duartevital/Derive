@@ -1,0 +1,25 @@
+{
+  "pair": "ready-to-die-1994__rosemarys-baby-1968",
+  "a": "ready-to-die-1994",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a pleasant surface with dread, but the sources differ: charming swagger over street danger versus kindly neighbors hiding a conspiracy, so the link is only generic menace under charm.",
+    "evidence_a": "Charming, funny narrator over constant threat",
+    "evidence_b": "Kindly neighbors offering chocolate mousse and health drinks",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Charm masking menace describes countless crime and horror works, and nothing here ties these two together specifically.",
+    "spoiler": false
+  }
+}

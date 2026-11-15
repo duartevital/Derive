@@ -1,0 +1,25 @@
+{
+  "pair": "kentucky-route-zero-2013__okami-2006",
+  "a": "kentucky-route-zero-2013",
+  "b": "okami-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a communal gathering near the end, and that is too generic, since the dreamlike dark melancholy of Kentucky Route Zero and the sunlit mythic wonder of Ōkami differ in tone, look and structure.",
+    "evidence_a": "Gathering to mourn horses and sing at the house",
+    "evidence_b": "Ordinary people sending prayers to the wolf Amaterasu",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Communal warmth appears in many works, and the two differ sharply in palette, pacing and structure.",
+    "spoiler": false
+  }
+}

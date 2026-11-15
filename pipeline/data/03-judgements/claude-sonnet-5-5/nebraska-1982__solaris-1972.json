@@ -1,0 +1,25 @@
+{
+  "pair": "nebraska-1982__solaris-1972",
+  "a": "nebraska-1982",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps (hushed dread, a father's house, a hedged consoling ending) are generic, and the two works handle them in unrelated ways: raw working-class crime stories versus a sci-fi grief puzzle.",
+    "evidence_a": "Nebraska's hushed, raw solo recordings",
+    "evidence_b": "Solaris's slow dread on the orbital station",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any melancholy, slow work with an ambiguous ending would match this link equally well.",
+    "spoiler": false
+  }
+}

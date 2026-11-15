@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__selling-england-by-the-pound-1973",
+  "a": "night-in-the-woods-2017",
+  "b": "selling-england-by-the-pound-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both look at a place hollowed by economic change and its aimless young people, but Night in the Woods treats them with sympathy and Selling England with snobbish irony, so the shared idea is mostly generic decline.",
+    "evidence_a": "Possum Springs, the former coal-mining town with closed mines",
+    "evidence_b": "The price tag on a nation and working-class youth going nowhere",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Commercial decline eroding a place is a broad subject, and the two works take opposite stances toward ordinary young people.",
+    "spoiler": false
+  }
+}

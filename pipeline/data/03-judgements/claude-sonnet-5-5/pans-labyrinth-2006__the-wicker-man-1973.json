@@ -1,0 +1,25 @@
+{
+  "pair": "pans-labyrinth-2006__the-wicker-man-1973",
+  "a": "pans-labyrinth-2006",
+  "b": "the-wicker-man-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature blood sacrifice, but Pan's Labyrinth uses it to test a child's defiance of cruel authority while The Wicker Man uses it to show a community's bargain with scarcity, so the shared idea stays at subject matter.",
+    "evidence_a": "The faun's demand for innocent blood",
+    "evidence_b": "The wicker effigy filled with living victims",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pair of works with ritual sacrifice would fit this line, and the moods, looks and structures are opposed.",
+    "spoiler": false
+  }
+}

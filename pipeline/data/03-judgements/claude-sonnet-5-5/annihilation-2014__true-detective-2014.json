@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__true-detective-2014",
+  "a": "annihilation-2014",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest overlap is distrust of one's own perception, but Annihilation's hypnotic suggestion planted by the team leader differs from True Detective's failing memory, and the shared dread and institutional-lie themes are generic to investigative weird fiction.",
+    "evidence_a": "Team leader's scheduled hypnotic suggestion shaping what the team sees",
+    "evidence_b": "Three-timeline case where detectives' recollection fails",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unreliable perception and a widening mystery turn up in many investigative stories, so the link adds little.",
+    "spoiler": false
+  }
+}

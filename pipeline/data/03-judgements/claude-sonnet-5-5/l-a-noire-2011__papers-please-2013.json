@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__papers-please-2013",
+  "a": "l-a-noire-2011",
+  "b": "papers-please-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Cole Phelps weighs each suspect's face against the clues, and a wrong call changes who is charged. The checkpoint inspector weighs each applicant's papers against the rulebook, and a wrong call falls on a stranger.",
+    "evidence_a": "Cole Phelps judging suspects' faces against evidence",
+    "evidence_b": "Border inspector checking passports against the rulebook",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "One game judges lies by faces and the other by documents, so the shared verify-and-accuse loop is close to a general trait of investigation games.",
+    "spoiler": false
+  }
+}

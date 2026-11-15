@@ -1,0 +1,25 @@
+{
+  "pair": "the-hobbit-1937__watership-down-1972",
+  "a": "the-hobbit-1937",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Bilbo, the reluctant burglar, guides his dwarf band with trickery and riddles instead of strength. Hazel, a small rabbit, holds his refugees together by noticing what each can do and outwits bigger foes.",
+    "evidence_a": "Bilbo the burglar, who advances by riddles, trickery and invisibility",
+    "evidence_b": "Hazel, neither large nor strong, who leads by attentiveness",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "An unlikely small hero who leads by wit is a common quest fantasy pattern, and the two leadership styles differ, since Bilbo gains authority by cunning while Hazel earns it by listening.",
+    "spoiler": false
+  }
+}

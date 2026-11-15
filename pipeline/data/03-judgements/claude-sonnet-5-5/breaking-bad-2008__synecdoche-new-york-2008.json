@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__synecdoche-new-york-2008",
+  "a": "breaking-bad-2008",
+  "b": "synecdoche-new-york-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Walter White's pride-driven criminal rise and Caden Cotard's ever-growing replica of his life both involve obsessive men facing mortality, but the profiles show different engines (family excuse versus self-understanding through art), so the link stays at a loose category.",
+    "evidence_a": "Walter White, who cites family while chasing pride",
+    "evidence_b": "Caden's warehouse replica of the city",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are about a man's mortality and obsession, which fits many works, and the drivers differ.",
+    "spoiler": false
+  }
+}

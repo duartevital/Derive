@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-up-bird-chronicle-1994__to-kill-a-mockingbird-1960",
+  "a": "the-wind-up-bird-chronicle-1994",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix a light, wry tone with creeping dread, but that blend is common, and the settings, concerns and narrative shapes differ too much for a specific shared idea.",
+    "evidence_a": "Calm testimonies of flaying and entombment in suburban Tokyo",
+    "evidence_b": "Scout's deadpan telling beside the night crowd outside the jail",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry humor beside dread is a generic tonal pairing, and the two books use it for unrelated ends.",
+    "spoiler": false
+  }
+}

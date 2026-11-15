@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__chinatown-1974",
+  "a": "blackstar-2016",
+  "b": "chinatown-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is noir dread and cryptic unease, which is genre texture, and Blackstar's staged death and persona questions have no counterpart in Chinatown's investigation of water and land.",
+    "evidence_a": "Blackstar's brooding pulp-noir underworld",
+    "evidence_b": "Chinatown's creeping dread in 1937 Los Angeles",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared noir menace is a category match, and nothing concrete ties the album's mask-and-farewell themes to the film's conspiracy plot.",
+    "spoiler": false
+  }
+}
