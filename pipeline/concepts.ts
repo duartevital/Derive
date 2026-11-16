@@ -27,10 +27,10 @@ const DATA_DIR = join(PIPELINE_DIR, "data");
 export const PROMPT_VERSION = "concepts.v3";
 const MODEL: Model = "claude-sonnet-5-5";
 const EFFORT: Effort = "medium";
-// D11: new concepts on 3 to 12 works. Hard cap 15% of the works: 18 at 120, 22 at about 150 (more-works-1.md D6), 31 at about 210 (more-works-2.md D3), 46 at about 310 (more-works-3.md D3), 61 at about 410 (more-works-4.md D3), 76 at about 510 (more-works-5.md D3).
+// D11: new concepts on 3 to 12 works. Hard cap 15% of the works: 18 at 120, 22 at about 150 (more-works-1.md D6), 31 at about 210 (more-works-2.md D3), 46 at about 310 (more-works-3.md D3), 61 at about 410 (more-works-4.md D3), 76 at about 510 (more-works-5.md D3), 106 at about 710 (more-works-6.md D3).
 export const MIN_WORKS = 3;
 export const TARGET_MAX_WORKS = 12;
-export const MAX_WORKS = 76;
+export const MAX_WORKS = 106;
 
 export type LabelKind = "theme" | "mood" | "question" | "symbol";
 
