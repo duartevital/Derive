@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-gold-and-silver-1999__world-of-warcraft-2004",
+  "a": "pokemon-gold-and-silver-1999",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both offer incremental reward loops, but that holds for most progression-driven games, and the real-time clock in Gold and Silver is a different thing from WoW's shared persistent world.",
+    "evidence_a": "Real-time clock and day/night cycle",
+    "evidence_b": "Persistent world with its own economy and holidays",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is generic game-loop design, and the two works treat it with opposite moods, cozy versus compulsive.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__native-son-1940",
+  "a": "enders-game-1985",
+  "b": "native-son-1940",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a person shaped by a system answer for what he does? Ender is molded by Battle School commanders who isolate and manipulate him. Bigger Thomas is boxed in by Chicago's South Side and a wealthy household's benevolent blindness.",
+    "evidence_a": "Ender, isolated and manipulated by his Battle School commanders",
+    "evidence_b": "Bigger Thomas, boxed in by Chicago's South Side and the Daltons",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Ender's manipulation is deliberate deception by named authorities, while Bigger's is diffuse social structure, so the shared question is framed more loosely than the situations really match.",
+    "spoiler": false
+  }
+}

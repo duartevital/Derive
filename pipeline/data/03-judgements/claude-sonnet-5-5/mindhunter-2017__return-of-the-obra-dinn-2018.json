@@ -1,0 +1,25 @@
+{
+  "pair": "mindhunter-2017__return-of-the-obra-dinn-2018",
+  "a": "mindhunter-2017",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Violence turns into case material through filing. Mindhunter's agents sort killers under chalkboard categories and calm taped interviews. Obra Dinn's investigator logs sixty deaths in a ledger, choosing each cause from a catalogue while the moments show cruelty.",
+    "evidence_a": "Chalkboard categories and tape recorder at the prison interview table",
+    "evidence_b": "Ledger of sketched faces with cause of death chosen from a catalogue",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many investigation stories turn violence into procedure, and the two handle it differently, with interviews in one and reconstruction of frozen moments in the other.",
+    "spoiler": false
+  }
+}

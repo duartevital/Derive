@@ -1,0 +1,25 @@
+{
+  "pair": "lolita-1955__the-postman-always-rings-twice-1934",
+  "a": "lolita-1955",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Humbert Humbert pleads his case to a jury in a confession meant to surface only after he is dead. Frank Chambers tells his diner story with the same hope of posthumous publication, so each voice argues for itself.",
+    "evidence_a": "Humbert Humbert's jury-addressed confession, sealed until after death",
+    "evidence_b": "Frank Chambers's death-row statement written for publication after his execution",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The styles are opposite, ornate against clipped, and the shared frame is a single structural device that Postman only reveals at its end.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-night-at-the-opera-1975__all-eyez-on-me-1996",
+  "a": "a-night-at-the-opera-1975",
+  "b": "all-eyez-on-me-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is excess freedom after being bound by money? Queen answer a bad contract with dozens of stacked voices and a costly spree. Tupac, freed by a label owner's bail, answers with cognac and plush cars.",
+    "evidence_a": "Queen's lavish layered-voice production made after escaping an exploitative contract",
+    "evidence_b": "Tupac's cognac and plush-car excess after prison release bought through a label contract",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Queen escaped a contract while Tupac entered one, so the money situations are opposite and the shared question may be forced.",
+    "spoiler": false
+  }
+}

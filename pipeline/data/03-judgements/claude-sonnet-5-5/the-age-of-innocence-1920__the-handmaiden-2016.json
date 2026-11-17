@@ -1,0 +1,25 @@
+{
+  "pair": "the-age-of-innocence-1920__the-handmaiden-2016",
+  "a": "the-age-of-innocence-1920",
+  "b": "the-handmaiden-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Polite surfaces hide calculation. May Welland's guileless poise in 1870s New York and Lady Hideko's sheltered innocence on her uncle's estate are both performances that a later turn of events exposes.",
+    "evidence_a": "May Welland, the seemingly guileless fiancée",
+    "evidence_b": "Lady Hideko's staged innocence on the estate",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The innocent-seeming woman who proves calculating is a common twist, and the two works use it for opposite ends, one to trap a man in conformity and the other to free women.",
+    "spoiler": true
+  }
+}

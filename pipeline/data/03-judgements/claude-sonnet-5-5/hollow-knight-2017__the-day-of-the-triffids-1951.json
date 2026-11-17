@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__the-day-of-the-triffids-1951",
+  "a": "hollow-knight-2017",
+  "b": "the-day-of-the-triffids-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask who is to blame for a ruin of human making, but Hollow Knight's is a protective seal that backfires while Triffids' is profit-driven carelessness, so the shared idea stays too loose.",
+    "evidence_a": "The sealed hollow vessel meant to contain the plague",
+    "evidence_b": "Triffids farmed worldwide for oil",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many collapse stories ask who is to blame for a self-made disaster, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

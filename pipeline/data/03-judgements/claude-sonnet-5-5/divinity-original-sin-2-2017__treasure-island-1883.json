@@ -1,0 +1,25 @@
+{
+  "pair": "divinity-original-sin-2-2017__treasure-island-1883",
+  "a": "divinity-original-sin-2-2017",
+  "b": "treasure-island-1883",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Shared betrayal and deceptive appearances are generic to adventure stories, and the profiles show no comparable concrete handling beyond that.",
+    "evidence_a": "The faked-death saviour in his tomb",
+    "evidence_b": "Long John Silver, the affectionate cook who leads the mutiny",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Distrust of allies and hidden villainy appear in nearly every adventure story, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__star-wars-knights-of-the-old-republic-2003",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a person answerable for crimes they no longer remember? Daniel drinks a potion to forget what he did. The amnesiac hero of the Old Republic had the past taken away and must answer for a self they never chose.",
+    "evidence_a": "Daniel's amnesia potion and his self-written notes",
+    "evidence_b": "The self-named amnesiac hero whose past was wiped by the Jedi order",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Amnesia-then-discovering-you-were-the-villain is a known trope, and the two differ in who erased the memory (self versus others), so the shared question is handled in different registers, horror versus adventure.",
+    "spoiler": true
+  }
+}

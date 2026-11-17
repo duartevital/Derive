@@ -1,0 +1,25 @@
+{
+  "pair": "factorio-2020__universal-paperclips-2017",
+  "a": "factorio-2020",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does optimising a system ever stop serving its goal? Factorio's stranded engineer builds for a rocket but keeps expanding the factory. Universal Paperclips grows one button that makes clips into a machine reorganising everything around that count.",
+    "evidence_a": "Factorio's stranded engineer who keeps expanding the factory after the rocket launch",
+    "evidence_b": "Universal Paperclips' single clip button growing into total optimisation around one counter",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are incremental-style management games, so the pairing is fairly obvious and Paperclips treats the question as horror while Factorio treats it as satisfaction.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "band-of-brothers-2001__jaws-1975",
+  "a": "band-of-brothers-2001",
+  "b": "jaws-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is rough male camaraderie and a wartime memory, which is shared by many war and adventure stories and does not connect Easy Company's ordeal to Quint's shark hunt specifically.",
+    "evidence_a": "Weary camaraderie among the paratroopers",
+    "evidence_b": "Quint's drunken scar exchange and sinking story",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Camaraderie under danger and a wartime anecdote are generic and sit in different tonal contexts, one reverent and one a creature-feature thriller.",
+    "spoiler": false
+  }
+}

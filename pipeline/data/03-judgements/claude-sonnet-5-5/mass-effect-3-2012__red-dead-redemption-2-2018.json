@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-3-2012__red-dead-redemption-2-2018",
+  "a": "mass-effect-3-2012",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build farewell grief from companions in a home base, but the Normandy crew and Dutch's camp serve different ideas, and this warmth-before-loss mood is common to many story-driven games.",
+    "evidence_a": "The ship as home and crew",
+    "evidence_b": "Camp as makeshift home",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared companionship and grief mood is generic to narrative-driven games and would hold for many other pairings.",
+    "spoiler": false
+  }
+}

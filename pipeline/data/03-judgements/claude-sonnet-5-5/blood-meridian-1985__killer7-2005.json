@@ -1,0 +1,25 @@
+{
+  "pair": "blood-meridian-1985__killer7-2005",
+  "a": "blood-meridian-1985",
+  "b": "killer7-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is violence as a perpetual cycle sponsored by states, but it is broad, mostly rests on endings, and the two handle it very differently, so it is not specific enough.",
+    "evidence_a": "The scalp bounty contracts and the judge who never dies",
+    "evidence_b": "The government-hired assassins and the immortal opposing leaders",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works about state-sponsored killing and eternal conflict fit this, and the immortality link depends on late reveals.",
+    "spoiler": false
+  }
+}

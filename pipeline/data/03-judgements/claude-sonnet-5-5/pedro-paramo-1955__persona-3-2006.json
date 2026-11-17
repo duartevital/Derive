@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__persona-3-2006",
+  "a": "pedro-paramo-1955",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Inherited guilt (Juan Preciado carrying his father's sins, teenagers inheriting a corporation's experiments) is shared, but it is handled very differently and fits many works, so the link fails the swap test.",
+    "evidence_a": "Juan Preciado, whom the spirits treat as payment for his father's sins",
+    "evidence_b": "Teenagers inheriting the corporation's experiments and the Dark Hour",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Inherited guilt and a hidden world of the dead are common motifs, and the tone and handling differ completely.",
+    "spoiler": false
+  }
+}

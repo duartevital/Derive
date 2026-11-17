@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-2049-2017__the-book-thief-2005",
+  "a": "blade-runner-2049-2017",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only a broad link of oppressed people finding meaning through private acts of defiance, and their concrete elements (planted memory, stolen books) do not meet on a common idea.",
+    "evidence_a": "K's planted memory and the wooden toy horse",
+    "evidence_b": "Liesel's stolen books and the basement walls",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any two stories about individuals resisting an oppressive system could be linked this way, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

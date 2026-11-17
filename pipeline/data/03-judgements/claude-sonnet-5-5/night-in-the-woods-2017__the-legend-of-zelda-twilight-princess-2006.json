@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__the-legend-of-zelda-twilight-princess-2006",
+  "a": "night-in-the-woods-2017",
+  "b": "the-legend-of-zelda-twilight-princess-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a melancholy dusk and a hidden dark power, but Night in the Woods is a grounded story of stalled young adulthood while Twilight Princess is a heroic quest, so the overlap is only generic atmosphere.",
+    "evidence_a": "Possum Springs, the closed mine",
+    "evidence_b": "The creeping wall of twilight",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared autumnal, dusk-lit melancholy and a buried evil are common to many games and do not tie these two together.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__final-fantasy-tactics-1997",
+  "a": "a-game-of-thrones-1996",
+  "b": "final-fantasy-tactics-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn on a succession war among noble houses with grim political dread, but that is shared genre and setting, and the specific engines differ (open dynastic war versus a church-manufactured pretext and a suppressed record).",
+    "evidence_a": "The disputed succession pulling every great family into war",
+    "evidence_b": "The succession fight between two ducal houses, the black and white lions",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pseudo-medieval political fantasy about a succession war would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

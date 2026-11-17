@@ -1,0 +1,25 @@
+{
+  "pair": "mirrors-edge-2008__outlast-2013",
+  "a": "mirrors-edge-2008",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a protagonist who flees instead of fighting, which many evasion-focused games share, and the moods differ: Faith's exhilarating speed against Miles's helpless dread.",
+    "evidence_a": "Faith, the courier who keeps momentum and is fragile against gunfire",
+    "evidence_b": "Miles Upshur, the reporter with only a night-vision camcorder",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both make an unarmed protagonist survive by running, but this is a generic mechanic and the emotional and visual effects are opposite.",
+    "spoiler": false
+  }
+}

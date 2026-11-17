@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__chrono-cross-1999",
+  "a": "born-in-the-usa-1984",
+  "b": "chrono-cross-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry melancholy and a wistful close, but that is generic, and the album's working-class protest anthems share no concrete idea with the game's parallel-world identity story.",
+    "evidence_a": "Upbeat chant-ready songs about abandoned veterans",
+    "evidence_b": "Sunlit tropical surface with dreamlike melancholy",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Bright surface over sadness is common to many works, and nothing specific ties these two together.",
+    "spoiler": false
+  }
+}

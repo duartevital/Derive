@@ -1,0 +1,25 @@
+{
+  "pair": "and-then-there-were-none-1939__memento-2000",
+  "a": "and-then-there-were-none-1939",
+  "b": "memento-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link, a quest for justice that hides another motive, only appears through each work's late reveal, and the motives differ (appetite to kill versus a comforting lie), so the shared mood of paranoia is generic.",
+    "evidence_a": "Wargrave's staged justice on the island",
+    "evidence_b": "Leonard's revenge hunt guided by notes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Justice masking a different motive is a common crime-story trope, and the two disguises work in unrelated ways.",
+    "spoiler": false
+  }
+}

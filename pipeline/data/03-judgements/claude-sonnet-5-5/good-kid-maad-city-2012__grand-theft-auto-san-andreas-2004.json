@@ -1,0 +1,25 @@
+{
+  "pair": "good-kid-maad-city-2012__grand-theft-auto-san-andreas-2004",
+  "a": "good-kid-maad-city-2012",
+  "b": "grand-theft-auto-san-andreas-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you leave the place that made you? Kendrick's teenager keeps getting dragged back by his neighbourhood's streets and friends. CJ comes home to Grove Street and must rebuild the gang he left.",
+    "evidence_a": "Kendrick, a teenager repeatedly pulled back by his neighbourhood's streets",
+    "evidence_b": "CJ returning to Grove Street and rebuilding his old gang",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many West Coast gang stories ask whether you can leave the hood, and the two works frame it from opposite directions, one escaping and one returning.",
+    "spoiler": false
+  }
+}

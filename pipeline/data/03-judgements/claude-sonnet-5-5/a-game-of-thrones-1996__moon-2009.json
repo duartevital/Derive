@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__moon-2009",
+  "a": "a-game-of-thrones-1996",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Only the generic \"creeping dread\" label overlaps, and the dread comes from court intrigue in one work and a hidden corporate clone system in the other, so the link is too thin.",
+    "evidence_a": "Small betrayals and half-known secrets in the southern court",
+    "evidence_b": "Sam Bell's hallucinated girl and the impossible call",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread is shared by countless thrillers and dramas, and nothing specific ties these two together.",
+    "spoiler": false
+  }
+}

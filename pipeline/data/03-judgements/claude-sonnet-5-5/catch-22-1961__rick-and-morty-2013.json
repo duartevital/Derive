@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__rick-and-morty-2013",
+  "a": "catch-22-1961",
+  "b": "rick-and-morty-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair absurdist comedy with creeping dread, but that is the shared register of dark comedy in general, and their concrete concerns (circular military rules versus multiverse nihilism and family) do not meet.",
+    "evidence_a": "Deadpan paradoxes of the rising mission quota",
+    "evidence_b": "Gleeful nihilism over Rick's flask and portals",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any dark comedy where laughter turns uneasy would fit this line equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

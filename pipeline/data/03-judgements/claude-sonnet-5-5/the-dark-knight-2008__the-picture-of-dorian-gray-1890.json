@@ -1,0 +1,25 @@
+{
+  "pair": "the-dark-knight-2008__the-picture-of-dorian-gray-1890",
+  "a": "the-dark-knight-2008",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a spotless public image over hidden rot, but Harvey Dent's preserved symbol is a late sacrificial lie by others, while Dorian's portrait is his own self-serving concealment, so the shared idea is loose.",
+    "evidence_a": "Harvey Dent as Gotham's white knight symbol",
+    "evidence_b": "Dorian's portrait in the locked upstairs room",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The link depends on the ending's noble lie and equates two very different moral structures.",
+    "spoiler": false
+  }
+}

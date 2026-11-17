@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__hybrid-theory-2000",
+  "a": "a-game-of-thrones-1996",
+  "b": "hybrid-theory-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap in dread and bleakness is generic, and the works differ in kind, with a sprawling political epic against a compressed album of personal adolescent injury.",
+    "evidence_a": "Creeping dread of Winterfell and King's Landing intrigue",
+    "evidence_b": "Claustrophobic dread of the subway and dark room",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and futility appear in countless dark works, so the link would fail the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__resident-evil-2-1998",
+  "a": "bloodborne-2015",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a medical institution causing a plague, but that is shared horror subject matter, and the handling differs: cosmic, ritual dread against pulpy corporate conspiracy and scarcity-driven survival.",
+    "evidence_a": "The Healing Church's blood transfusion medicine",
+    "evidence_b": "Umbrella's bioweapon research beneath Raccoon City",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any horror game with a plague caused by an institution would fit this line equally well.",
+    "spoiler": false
+  }
+}

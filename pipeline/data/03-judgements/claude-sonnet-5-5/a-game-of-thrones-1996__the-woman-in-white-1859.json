@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-woman-in-white-1859",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-woman-in-white-1859",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hidden parentage and multiple narrators appear in both, but they are handled differently, as a war over a throne versus a documentary legal conspiracy, so the link is mostly generic.",
+    "evidence_a": "Concealed adultery and bastardy deciding who may rule",
+    "evidence_b": "Forged entry in a parish register",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Secret illegitimacy and rotating narrators are common devices, and the two books use them for very different ends.",
+    "spoiler": false
+  }
+}

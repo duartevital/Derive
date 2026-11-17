@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iv-oblivion-2006__the-witcher-3-wild-hunt-2015",
+  "a": "the-elder-scrolls-iv-oblivion-2006",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The strongest overlap is an urgent main quest that can wait while you wander, which is true of nearly any open-world fantasy RPG, and the stories otherwise differ in tone and theme.",
+    "evidence_a": "Freedom to ignore the Oblivion crisis",
+    "evidence_b": "Geralt's detours while searching for Ciri",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any open-world RPG shares the wandering-versus-urgency tension, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "donkey-kong-1981__the-longest-journey-1999",
+  "a": "donkey-kong-1981",
+  "b": "the-longest-journey-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.734,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Donkey Kong is a minimal arcade climb toward a captor, while The Longest Journey is a slow, lore-heavy adventure about two split worlds, so no specific shared idea survives the swap test.",
+    "evidence_a": "Donkey Kong's repeating ascent of crooked girders",
+    "evidence_b": "The Longest Journey's split worlds of science and magic",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both have a protagonist moving between stages, but that is true of nearly any game.",
+    "spoiler": false
+  }
+}

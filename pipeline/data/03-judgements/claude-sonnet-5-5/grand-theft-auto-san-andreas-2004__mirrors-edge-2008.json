@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-san-andreas-2004__mirrors-edge-2008",
+  "a": "grand-theft-auto-san-andreas-2004",
+  "b": "mirrors-edge-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature trusted allies betraying their community, but that is a common crime-story beat, and the settings, moods and structures differ too much for a specific shared idea.",
+    "evidence_a": "The childhood friend who sold out Grove Street",
+    "evidence_b": "The trusted ally who colludes with the courier-hunting program",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Betrayal by a friend and a corrupt state appear in countless crime and dystopian stories, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

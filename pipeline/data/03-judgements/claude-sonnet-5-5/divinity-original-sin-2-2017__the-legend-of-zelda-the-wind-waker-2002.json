@@ -1,0 +1,25 @@
+{
+  "pair": "divinity-original-sin-2-2017__the-legend-of-zelda-the-wind-waker-2002",
+  "a": "divinity-original-sin-2-2017",
+  "b": "the-legend-of-zelda-the-wind-waker-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a buried older world and a final choice about it, which rests on endings, while tone, look and structure differ and the shared idea is too generic to pass the swap test.",
+    "evidence_a": "The exiled original rulers and the four final fates",
+    "evidence_b": "The drowned castle and the king's wish",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both involve an older hidden world and a decision about power, but that fits many fantasy adventures and depends on late reveals.",
+    "spoiler": false
+  }
+}

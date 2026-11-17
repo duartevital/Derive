@@ -1,0 +1,25 @@
+{
+  "pair": "the-marshall-mathers-lp-2000__the-slim-shady-lp-1999",
+  "a": "the-marshall-mathers-lp-2000",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared mask question, the Slim Shady persona and the sparse beats all come from one artist continuing his own project, so the link rests on the documented creator tie and adds nothing beyond it.",
+    "evidence_a": "The Marshall Mathers LP's blurred line between the Slim Shady persona and the named private man",
+    "evidence_b": "The Slim Shady LP's alter ego as a deniable outlet for monstrous speech",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The second album openly develops the first album's persona, so any shared idea is just the same artist's continuity.",
+    "spoiler": false
+  }
+}

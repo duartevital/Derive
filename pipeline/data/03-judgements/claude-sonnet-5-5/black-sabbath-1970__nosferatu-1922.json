@@ -1,0 +1,25 @@
+{
+  "pair": "black-sabbath-1970__nosferatu-1922",
+  "a": "black-sabbath-1970",
+  "b": "nosferatu-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow occult dread, but that is shared horror genre mood, and the profiles show no more specific idea linking the tolling riff to the creeping vampire.",
+    "evidence_a": "The tritone toll with bells, thunder and rain",
+    "evidence_b": "Count Orlok's slow, creeping arrival",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pair of occult horror works would share this slow dread, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

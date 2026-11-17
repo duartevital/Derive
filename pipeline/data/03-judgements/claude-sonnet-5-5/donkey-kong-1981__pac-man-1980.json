@@ -1,0 +1,25 @@
+{
+  "pair": "donkey-kong-1981__pac-man-1980",
+  "a": "donkey-kong-1981",
+  "b": "pac-man-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Can a pursuit be won if it only speeds up until it breaks? Donkey Kong's girder climb and Pac-Man's dot maze both loop faster each round toward a glitch level that no one can clear.",
+    "evidence_a": "Donkey Kong's looping girder climb that dies at the glitched 22nd level",
+    "evidence_b": "Pac-Man's looping dot maze that breaks at the overflow stage",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many arcade games of the era escalate until a kill screen, so the link is partly an era-wide trait and the pairing is obvious.",
+    "spoiler": true
+  }
+}

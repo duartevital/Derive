@@ -1,0 +1,25 @@
+{
+  "pair": "jurassic-park-1993__the-island-of-doctor-moreau-1896",
+  "a": "jurassic-park-1993",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Moreau's chanted Law is meant to hold his animal-made men in human shape. Jurassic Park's fences and all-female breeding are meant to hold its dinosaurs in check. The wager is the same: made creatures will not follow their own nature.",
+    "evidence_a": "Jurassic Park's electric fences and all-female breeding safeguards",
+    "evidence_b": "Moreau's chanted Law enforced by threat of the operating room",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is the generic mad-scientist creations-escape pattern, and a fence and a chanted moral code are very different kinds of control.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2-2010__star-wars-knights-of-the-old-republic-2003",
+  "a": "mass-effect-2-2010",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared hub of recruiting broken companions with personal quests is BioWare house style, and the identity-rewritten-by-an-institution link depends on KOTOR's late twist.",
+    "evidence_a": "Recruitment dossiers and loyalty trials",
+    "evidence_b": "Hub-and-spoke quest with companion side stories",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The structure and fellowship are shared by many BioWare games, so it is a creator link in disguise.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__get-out-2017",
+  "a": "a-game-of-thrones-1996",
+  "b": "get-out-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Politeness hiding menace appears in both, but it is a common trait of political and social thrillers, and the works differ in how it works (court scheming versus a family's predatory hospitality).",
+    "evidence_a": "Conversations as negotiations and traps under courtesy",
+    "evidence_b": "The weekend visit with overly warm remarks and the spoon in the teacup",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Courtesy masking threat is true of many thrillers, so the link does not tell a newcomer anything specific about these two.",
+    "spoiler": false
+  }
+}

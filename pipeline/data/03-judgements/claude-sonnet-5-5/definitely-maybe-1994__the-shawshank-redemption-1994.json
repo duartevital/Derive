@@ -1,0 +1,25 @@
+{
+  "pair": "definitely-maybe-1994__the-shawshank-redemption-1994",
+  "a": "definitely-maybe-1994",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.686,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve hope and escape, but Definitely Maybe's loud swagger and instant certainty is the opposite of Shawshank's slow, hidden, patient hope, so the link is shared year and broad theme only.",
+    "evidence_a": "Definitely Maybe's swaggering anthems of certain stardom",
+    "evidence_b": "Andy's rock hammer tunnel dug over nineteen years",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hope and escape are generic themes, and the two works treat them in contrasting ways, with no shared structure, mood or texture.",
+    "spoiler": false
+  }
+}

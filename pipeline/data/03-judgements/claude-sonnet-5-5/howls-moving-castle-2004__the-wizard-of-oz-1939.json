@@ -1,0 +1,25 @@
+{
+  "pair": "howls-moving-castle-2004__the-wizard-of-oz-1939",
+  "a": "howls-moving-castle-2004",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a heroine gathering misfit companions and a character missing a heart, but these are shared fairy-tale devices, and the works use them for opposite ideas (a war curse and domestic care versus self-reliance and illusory tokens).",
+    "evidence_a": "Howl, whose heart is missing and kept in a fire",
+    "evidence_b": "The Tin Man seeking a heart on the yellow road",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The heart motif is a generic fairy-tale trope, and its meaning differs in each work.",
+    "spoiler": false
+  }
+}

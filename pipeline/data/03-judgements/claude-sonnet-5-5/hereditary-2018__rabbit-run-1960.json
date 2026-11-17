@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__rabbit-run-1960",
+  "a": "hereditary-2018",
+  "b": "rabbit-run-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A child's death breaking a household appears in both, but one is about fate arranged by a coven and the other about a man fleeing duty, so the handling shares nothing specific.",
+    "evidence_a": "The family's grief after a child's death",
+    "evidence_b": "Rabbit's flight after the infant's drowning",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared domestic dread and a child's death is subject matter, and the works treat guilt and agency in opposite ways.",
+    "spoiler": false
+  }
+}

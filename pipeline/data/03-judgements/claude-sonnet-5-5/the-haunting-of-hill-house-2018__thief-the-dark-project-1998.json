@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-2018__thief-the-dark-project-1998",
+  "a": "the-haunting-of-hill-house-2018",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have creeping dread in old mansions, but that is shared genre and setting. Hill House is about inherited grief and Thief is about a cynical thief's neutrality, so no specific idea links them.",
+    "evidence_a": "Hill House's shadowed mansion with hidden rooms",
+    "evidence_b": "Garrett's haunted, abandoned districts in the City",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dread in dark mansions is true of countless horror and stealth works, so the link is only atmosphere.",
+    "spoiler": false
+  }
+}

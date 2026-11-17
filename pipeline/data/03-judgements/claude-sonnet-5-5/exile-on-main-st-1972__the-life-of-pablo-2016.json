@@ -1,0 +1,25 @@
+{
+  "pair": "exile-on-main-st-1972__the-life-of-pablo-2016",
+  "a": "exile-on-main-st-1972",
+  "b": "the-life-of-pablo-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a work get truer by staying loose? Exile on Main St. grew from all-night sessions in a rented villa. The Life of Pablo kept changing its titles and track order after release.",
+    "evidence_a": "All-night sessions at a rented villa with a mobile recording unit",
+    "evidence_b": "Titles and track order revised after release, the open draft",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Exile's looseness came from circumstance and chaos, while Pablo's revisions were a deliberate public stance, so the shared question is framed differently.",
+    "spoiler": false
+  }
+}

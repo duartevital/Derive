@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__darkest-dungeon-2016",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "darkest-dungeon-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve inherited family corruption in a gothic setting, but Alucard carries it as a son's burden of blood while Darkest Dungeon's heir commands expendable recruits, so the handling differs and the link stays at genre level.",
+    "evidence_a": "Alucard, the half-human son of Dracula",
+    "evidence_b": "The heir who inherits the ancestor's estate and memoirs",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Inherited ancestral guilt in a gothic setting fits many works, and the two games treat it in different ways.",
+    "spoiler": false
+  }
+}

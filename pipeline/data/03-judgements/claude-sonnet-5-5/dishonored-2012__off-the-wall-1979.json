@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__off-the-wall-1979",
+  "a": "dishonored-2012",
+  "b": "off-the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.723,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "A grimy plague-ridden stealth game and a glossy disco-funk album share no specific idea beyond loose \"playfulness against a darker backdrop\", which fits countless works.",
+    "evidence_a": "Dishonored's playful power-combining tricks",
+    "evidence_b": "Off the Wall's tuxedo with mismatched socks",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a vague contrast of playfulness with darkness, which is too generic to support a line.",
+    "spoiler": false
+  }
+}

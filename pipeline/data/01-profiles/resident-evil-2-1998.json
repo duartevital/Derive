@@ -1,0 +1,81 @@
+{
+  "id": "resident-evil-2-1998",
+  "qid": "Q733992",
+  "title": "Resident Evil 2",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_2",
+    "revision_id": 1383886928
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Corporate greed manufactures catastrophe",
+        "note": "A pharmaceutical company's secret bioweapon research, protected by a bribed police chief, turns an entire town into the dead, and the survivors are left to clean up after an institution that never appears accountable."
+      },
+      {
+        "label": "Duty versus self-preservation",
+        "note": "A rookie officer on his first day insists on protecting a stranger and takes a bullet for her, while limited ammunition keeps forcing the choice between fighting and fleeing."
+      },
+      {
+        "label": "Trust in a possible deceiver",
+        "note": "The protagonist chooses to believe a woman accused of being a spy who used her lover for information, and the ambiguous final voice leaves that faith unconfirmed."
+      },
+      {
+        "label": "Parenthood corrupted into monstrosity",
+        "note": "A scientist injects himself to protect his life's work and hunts his own daughter, whom he has implanted with an embryo, while the mother dies handing over the cure."
+      },
+      {
+        "label": "One disaster, contradictory accounts",
+        "note": "Two protagonists' paths overlap and alter each other, so the same night is told in versions that contradict one another and only one is declared canon."
+      },
+      {
+        "label": "Institutions failing the ordinary",
+        "note": "The police station that should offer refuge is full of dead officers, and the city is ultimately destroyed to hide what happened."
+      }
+    ],
+    "questions": [
+      "How far should you trust someone whose motives may be a lie, if their actions toward you seem sincere?",
+      "What do people owe strangers when escape is possible and resources are scarce?",
+      "Who is responsible when the people who created a catastrophe are protected by the institutions meant to prevent it?"
+    ],
+    "mood": [
+      {
+        "label": "Scarcity-driven dread",
+        "note": "Limited ammunition, limited carrying space and slow, awkward movement make every encounter a calculation about whether to fight or flee."
+      },
+      {
+        "label": "Desperation",
+        "note": "Percussive, militaristic and ominous underscoring keeps survival feeling precarious rather than heroic."
+      },
+      {
+        "label": "Pulpy melodrama",
+        "note": "Far-fetched conspiracies, mutating monsters and deathbed confessions are played with earnest, sometimes stiff, seriousness."
+      },
+      {
+        "label": "Relentless pursuit",
+        "note": "A hulking engineered pursuer repeatedly drops back into the protagonist's path, so safety is always temporary."
+      }
+    ],
+    "aesthetic": "Richly detailed, static painted-looking interiors seen from fixed, often awkward angles, with blocky figures moving over them. Muted, gloomy palettes of dim corridors, wet sewers, sterile laboratories and the glow of molten metal. Sound alternates between silence and sparse ominous piano, industrial clanking and martial drumming, with a recurring three-note motif.",
+    "narrative": "Two parallel campaigns follow separate protagonists through the same night, with partners, puzzles and encounters that differ, and the second run reflects what was done in the first. Information about the conspiracy is withheld and arrives through documents, a dying confession and enemy taunts, with revelations ramping toward a escape-by-rail climax against a gigantic mutated antagonist. It ends in escape with open threads: an unidentified helper, a stolen sample, and a vow to pursue the company.",
+    "world": "A fictional Midwestern American mountain city, overrun by the infected dead, whose police station, sewers, factory and hidden underground laboratory reveal the corporate research beneath it. The setting is set in late September 1998, two months after a prior outbreak at a mansion.",
+    "symbols": [
+      "Typewriter and ink ribbon in safe rooms",
+      "Golden pendant hiding a virus sample",
+      "Item boxes and limited carry slots",
+      "Hulking coat-wearing pursuer dropped from the sky",
+      "Escape train",
+      "Molten metal pit"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Specific atmosphere descriptions (muted palette, gloomy sewers and lab, sparse silence) are inferred from general knowledge of the work's look.",
+      "Mr. X is described as coat-wearing, which comes from general knowledge, not the text.",
+      "The pursuer's repeated pursuit and relentless mood is partly inferred from the text's mention of multiple encounters."
+    ]
+  }
+}

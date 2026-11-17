@@ -1,0 +1,25 @@
+{
+  "pair": "i-am-legend-1954__la-dolce-vita-1960",
+  "a": "i-am-legend-1954",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a weary, numbed protagonist and a night-to-dawn rhythm, but Neville's besieged isolation and Marcello's glamorous drift are different experiences, so the overlap is only loose and generic.",
+    "evidence_a": "Neville's boarded-up house under nightly siege",
+    "evidence_b": "Marcello's nightly rounds of clubs and parties",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Night cycles and weary detachment are too common to link these two works, which differ in nearly every concrete way.",
+    "spoiler": false
+  }
+}

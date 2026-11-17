@@ -1,0 +1,25 @@
+{
+  "pair": "the-dark-knight-2008__the-exorcist-1973",
+  "a": "the-dark-knight-2008",
+  "b": "the-exorcist-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use cold, realistic urban settings and a sacrifice ending, but that is shared tone and genre habit, and the Gotham crime saga and the demonic possession story share no specific idea.",
+    "evidence_a": "Rain-dark Gotham with steel-and-glass surfaces",
+    "evidence_b": "Cold, grainy Georgetown townhouse and hospital whites",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Grounded realism in a modern city is true of many thrillers and horror films, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sematary-1983__the-house-of-the-spirits-1982",
+  "a": "pet-sematary-1983",
+  "b": "the-house-of-the-spirits-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Pet Sematary is a contained tale of a father's grief driving him to resurrect the dead, while The House of the Spirits is a political family saga with magical realism, so they share only the loose presence of the supernatural and fatalism.",
+    "evidence_a": "The burial ground beyond the pet cemetery",
+    "evidence_b": "Clara's clairvoyance and the moving three-legged table",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Fatalism and the dead being present are generic traits, and the tone, scope and purpose of the two books differ completely.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "la-la-land-2016__the-social-network-2010",
+  "a": "la-la-land-2016",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ambition costing a relationship is common to many dramas, and here it is a mutual drifting apart in one work and a calculated betrayal with legal fallout in the other, so the handling differs.",
+    "evidence_a": "Sebastian and Mia, whose encouragement of each other's dreams ends the romance",
+    "evidence_b": "Mark Zuckerberg and Eduardo, whose founding friendship is severed",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pairing of a success story with a lost relationship would fit this same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

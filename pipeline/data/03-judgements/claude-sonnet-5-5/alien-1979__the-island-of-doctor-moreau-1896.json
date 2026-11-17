@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__the-island-of-doctor-moreau-1896",
+  "a": "alien-1979",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold a hidden aim until midway and end with an isolated survivor, but that is a generic horror structure, and the corporate betrayal of Alien's crew and Moreau's creator's remaking of animals are different ideas.",
+    "evidence_a": "The crew's hidden corporate directive revealed at the midpoint",
+    "evidence_b": "Moreau stating his aim outright midway",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared structure of a withheld explanation followed by a lone survivor fits many horror and science fiction stories.",
+    "spoiler": false
+  }
+}

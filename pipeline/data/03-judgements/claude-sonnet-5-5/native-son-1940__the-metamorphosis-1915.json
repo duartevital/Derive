@@ -1,0 +1,25 @@
+{
+  "pair": "native-son-1940__the-metamorphosis-1915",
+  "a": "native-son-1940",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The vermin image and cramped rooms are shared, but the profiles show Bigger's rat as a symbol of his corner while Gregor is literally changed, so the link rests on an inferred parallel and the works handle it very differently.",
+    "evidence_a": "the rat cornered and beaten with a skillet",
+    "evidence_b": "Gregor's locked bedroom door",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cramped rooms and dread are generic, and the vermin parallel is inferred rather than stated in the profiles.",
+    "spoiler": false
+  }
+}

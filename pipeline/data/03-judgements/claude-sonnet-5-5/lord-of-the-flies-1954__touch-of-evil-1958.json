@@ -1,0 +1,25 @@
+{
+  "pair": "lord-of-the-flies-1954__touch-of-evil-1958",
+  "a": "lord-of-the-flies-1954",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build feverish menace, but that label is generic, and the island's slide into tribal violence has little in common with a corrupt cop's frame-up in a border town.",
+    "evidence_a": "Hunting, chanting and the pig's head swarming with flies",
+    "evidence_b": "Hank Quinlan's planted dynamite and the ticking bomb",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared mood label is shallow, and the sources of menace (mob fear versus a crooked investigator) are unrelated.",
+    "spoiler": false
+  }
+}

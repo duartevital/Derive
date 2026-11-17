@@ -1,0 +1,81 @@
+{
+  "id": "ghost-of-tsushima-2020",
+  "qid": "Q42564798",
+  "title": "Ghost of Tsushima",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Ghost_of_Tsushima",
+    "revision_id": 1384326664
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Honor versus effective survival",
+        "note": "The protagonist must abandon a rigid warrior code to repel invaders, and the work makes the most lethal methods the dishonorable ones, so success is bought with disgrace."
+      },
+      {
+        "label": "Becoming a feared legend",
+        "note": "Villagers come to revere him as a spirit of vengeance, and that mythic identity costs him his name, his clan and his standing with his own side."
+      },
+      {
+        "label": "Loyalty to a mentor against conscience",
+        "note": "A guardian-uncle who embodies the code ends up ordering the protagonist's arrest, and the choice to spare or kill him is left to the person controlling the protagonist."
+      },
+      {
+        "label": "Inherited guilt over a father's death",
+        "note": "A childhood failure to save a parent resurfaces as drug-induced hallucinations, and is resolved only by accepting the dead man's faults."
+      },
+      {
+        "label": "Order and obedience versus the common people",
+        "note": "The ruling hierarchy treats the protagonist's unorthodox rescue of the island as a threat to the status quo of obedience, while ordinary survivors are the ones he actually protects."
+      },
+      {
+        "label": "Betrayal by friends and allies",
+        "note": "Trusted companions defect for food and reward, or die for wanting to prove themselves, so each alliance carries a price."
+      }
+    ],
+    "questions": [
+      "If the honorable way loses, is keeping to it a virtue or a vanity?",
+      "When others turn your violent methods into a legend, who do you become?",
+      "Can you forgive the person who killed your parent once you understand why it happened?"
+    ],
+    "mood": [
+      {
+        "label": "Somber resolve",
+        "note": "Losses pile up, with a fallen army, a beheaded ally, a dying nurse and a shot horse, and the protagonist keeps going with a grim sense of duty."
+      },
+      {
+        "label": "Serene contemplation",
+        "note": "Quiet pauses such as hot springs, composing short poems and following birds or wind offer calm between bouts of brutality."
+      },
+      {
+        "label": "Tense, lethal duels",
+        "note": "Confrontations are stripped to fast, fatal exchanges in which a few hits decide everything, which produces a coiled, anxious focus."
+      },
+      {
+        "label": "Guilt-laden unease",
+        "note": "Success through stealth, poison and terror comes with a lingering sense that the methods are loathed by the people the protagonist most respects."
+      }
+    ],
+    "aesthetic": "Wide, painterly landscapes of grass, bamboo, mist and shrine gates, with a sparse, minimalist presentation and almost no on-screen clutter. Colour swings between saturated golds, reds and greens in calm stretches and mud, blood and steel-grey in violence. Sound alternates between sparse traditional-instrument textures, wind chimes and birdsong, and swelling, layered percussion and strings when blades are drawn; silence before a duel is used as a weapon.",
+    "narrative": "A defeat at the start strips the protagonist of his army and forces a slow climb: he gathers a ragged band of allies, retakes strongholds one by one, and is gradually worn down by betrayals and by conflict with his guardian. The middle widens into many small, self-contained stories of survivors, and the central rupture comes when his dishonorable methods are discovered by his mentor. It ends with the villain's death, a duel with the mentor with a choice about his fate, and an outcome in which the protagonist wins but is made an outlaw; a later self-contained arc revisits his childhood trauma on a neighbouring island.",
+    "world": "A feudal island in 13th-century Japan during the first Mongol invasion, ruled by five clans and then overrun, with villages, shrines, hot springs and castles scattered across three regions. A neighbouring island held by raiders adds a second, more haunted setting.",
+    "symbols": [
+      "Wind that guides the traveller",
+      "Birds and foxes as guides",
+      "Torii gates and shrines",
+      "Wind chimes",
+      "Poison as sacred medicine",
+      "The masked spirit of vengeance"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Mongol fleet detail and the dishonor tension are from the text; the claim that the hierarchy 'treats' him as a threat is paraphrased from the text, not general knowledge.",
+      "The 'mask' in the final symbol is partly from the text (a masked raider) but the ghost's being masked is general knowledge/inference.",
+      "Colour palette of saturated golds, reds and greens is inferred from general knowledge of the visual look, not the text."
+    ]
+  }
+}

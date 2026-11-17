@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-1999__system-shock-1994",
+  "a": "silent-hill-1999",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both give lonely, disorienting dread in a hostile place, but that fits most survival horror, and the concrete elements (fog town and a cult's ritual versus an AI-run station) share no specific idea.",
+    "evidence_a": "Harry's labored breathing and fog-limited visibility",
+    "evidence_b": "SHODAN's taunting voice and the recorded logs of the dead",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Isolation and vulnerability are shared by almost every horror game, so the pairing says nothing particular about these two.",
+    "spoiler": false
+  }
+}

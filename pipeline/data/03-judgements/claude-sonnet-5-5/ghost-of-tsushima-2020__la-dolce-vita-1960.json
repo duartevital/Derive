@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-of-tsushima-2020__la-dolce-vita-1960",
+  "a": "ghost-of-tsushima-2020",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Jin's honor-versus-survival struggle in a feudal war has no comparable counterpart in Marcello's drift through Roman nightlife, so only loose notions of moral cost and disillusion overlap.",
+    "evidence_a": "Jin abandoning the samurai code",
+    "evidence_b": "Marcello's nightly rounds in Rome",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve a protagonist who is hollowed out by what he does, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

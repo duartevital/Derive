@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__nosferatu-1922",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "nosferatu-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Earthsea's shadow is the hero's own pride made flesh and Nosferatu's Orlok is an invading outsider, so the shared ideas of a pursuing dark figure and a bleak sea-borne dread stay at genre level.",
+    "evidence_a": "The nameless shadow pursuing Ged",
+    "evidence_b": "Count Orlok arriving by ship",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shadow-as-self and the monster-as-outsider are opposite ideas, so no shared handling exists.",
+    "spoiler": false
+  }
+}

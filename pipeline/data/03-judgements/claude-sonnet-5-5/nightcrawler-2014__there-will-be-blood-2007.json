@@ -1,0 +1,25 @@
+{
+  "pair": "nightcrawler-2014__there-will-be-blood-2007",
+  "a": "nightcrawler-2014",
+  "b": "there-will-be-blood-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Lou Bloom sells himself with a video résumé and motivational slogans. Daniel Plainview sells himself to investors with an adopted child as a family image. Each man turns the people near him into props for his business.",
+    "evidence_a": "Lou Bloom's video résumé and slogans, and his hired assistant",
+    "evidence_b": "Plainview's adopted child used as an investor-friendly family image",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Ambitious antihero portraits are a familiar pairing, and the two men differ in that one is a hollow salesman while the other is driven by open hatred.",
+    "spoiler": false
+  }
+}

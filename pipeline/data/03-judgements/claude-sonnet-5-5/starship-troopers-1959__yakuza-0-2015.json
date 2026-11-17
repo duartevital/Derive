@@ -1,0 +1,25 @@
+{
+  "pair": "starship-troopers-1959__yakuza-0-2015",
+  "a": "starship-troopers-1959",
+  "b": "yakuza-0-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a sermonizing argument for militarized citizenship and the other is a comic, operatic crime melodrama about greed, so they share only loose hierarchy and loyalty themes with no comparable handling.",
+    "evidence_a": "Heinlein's boot camp and flogging post",
+    "evidence_b": "Yakuza 0's oath brotherhood and the empty lot",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Loyalty to a hierarchical organisation is a generic subject shared by many military and crime stories.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-age-of-innocence-1920__the-house-on-mango-street-1984",
+  "a": "the-age-of-innocence-1920",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is women being trained into constrained roles, which fits many works about patriarchal societies, and the tone, form, class and central questions differ.",
+    "evidence_a": "May Welland shaped by her mother into conformity",
+    "evidence_b": "Esperanza's borrowed high heels",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gendered social training is a broad category, and the two works handle it with opposite registers, genteel irony versus a child's plain voice.",
+    "spoiler": false
+  }
+}

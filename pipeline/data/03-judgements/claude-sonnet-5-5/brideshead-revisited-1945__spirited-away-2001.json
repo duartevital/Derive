@@ -1,0 +1,25 @@
+{
+  "pair": "brideshead-revisited-1945__spirited-away-2001",
+  "a": "brideshead-revisited-1945",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is nostalgia for a vanishing old culture, which is broad, and the handling differs: Brideshead mourns an aristocratic Catholic house, while Spirited Away is a child's fable about names, greed and pollution.",
+    "evidence_a": "The requisitioned great house and its chapel",
+    "evidence_b": "The abandoned theme park and bathhouse of folk spirits",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegy for a fading heritage fits countless works, so the line adds nothing a reader could not guess.",
+    "spoiler": false
+  }
+}

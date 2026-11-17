@@ -1,0 +1,25 @@
+{
+  "pair": "mindhunter-2017__the-silence-of-the-lambs-1991",
+  "a": "mindhunter-2017",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you understand a monster without letting him in? Holden Ford's rapport with jailed killers makes him effective, then bends his judgment. Clarice Starling pays for Lecter's insight with her own private pain.",
+    "evidence_a": "Holden Ford interviewing imprisoned killers across a table with a tape recorder",
+    "evidence_b": "Clarice Starling trading private pain for Hannibal Lecter's insight through the glass-walled cell",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is an obvious pairing, and the shared question of studying killers is close to the shared subject matter of serial killer stories.",
+    "spoiler": false
+  }
+}

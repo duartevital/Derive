@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__the-sirens-of-titan-1959",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "the-sirens-of-titan-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Humans revere objects whose real meaning is mundane and hidden from them. Leibowitz's monks illuminate a blueprint and a shopping list they cannot read. In The Sirens of Titan, ancient monuments carry a message far smaller than they seem.",
+    "evidence_a": "Monks venerating the blueprint and shopping list",
+    "evidence_b": "Ancient monuments as alien status reports",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The two cases differ: the monks lack understanding of a real document, while Sirens' humans are unknowing puppets of aliens, so the shared idea is looser than it sounds.",
+    "spoiler": true
+  }
+}

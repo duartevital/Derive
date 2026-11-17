@@ -1,0 +1,25 @@
+{
+  "pair": "factorio-2020__the-sims-2000",
+  "a": "factorio-2020",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are absorbing top-down grid builders, but that is shared genre, and Factorio has a stated rocket goal and enemy pressure while The Sims has neither, so no specific shared idea holds.",
+    "evidence_a": "Factorio's conveyor belts and the one-more-fix loop",
+    "evidence_b": "The Sims' rearranging of walls and furniture on square tiles",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any management or simulation game with a grid and tinkering loop would fit the same claim equally well.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__touch-of-evil-1958",
+  "a": "l-a-noire-2011",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature compromised cops and black-and-white noir styling, but that is shared genre, and the specific ideas differ: Cole Phelps judging guilt by faces versus Quinlan planting proof for a hunch.",
+    "evidence_a": "Cole Phelps reading suspects' faces",
+    "evidence_b": "Quinlan planting dynamite evidence",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any police noir pairs corrupt lawmen with institutional rot, so the link would hold for many other crime stories.",
+    "spoiler": false
+  }
+}

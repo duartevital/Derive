@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__moon-2009",
+  "a": "black-mirror-2011",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared idea is copied minds owed moral weight, but that is subject matter many works share, and in the anthology it holds for only some stories while Moon builds on a late reveal.",
+    "evidence_a": "simulated worlds containing trapped minds",
+    "evidence_b": "Sam Bell's implanted memories of a family",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any story about cloned or uploaded minds, such as Westworld or Severance, would fit this link equally well.",
+    "spoiler": false
+  }
+}

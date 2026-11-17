@@ -1,0 +1,25 @@
+{
+  "pair": "jurassic-park-1993__treasure-island-1883",
+  "a": "jurassic-park-1993",
+  "b": "treasure-island-1883",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are island adventures with a betrayal and chained escapes, but that is shared genre and setting, and no specific idea ties the park's failed control to the pirates' charm and greed.",
+    "evidence_a": "Nedry's sabotage of the park's security",
+    "evidence_b": "Long John Silver's mutiny",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared island-adventure structure and insider betrayal are generic and would hold for many adventure stories.",
+    "spoiler": false
+  }
+}

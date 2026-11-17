@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__silent-hill-2-2001",
+  "a": "pedro-paramo-1955",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Juan Preciado travels to Comala to find his father. James Sunderland follows a letter from his dead wife into Silent Hill. In each town the errand slowly gives way to a reckoning with guilt.",
+    "evidence_a": "Juan Preciado's journey to Comala to find his father",
+    "evidence_b": "James Sunderland following the letter from his dead wife into Silent Hill",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Juan's guilt is inherited from his father while James's is his own, so the guilt shared is only loosely comparable, and many ghost-town quests share the pattern.",
+    "spoiler": false
+  }
+}

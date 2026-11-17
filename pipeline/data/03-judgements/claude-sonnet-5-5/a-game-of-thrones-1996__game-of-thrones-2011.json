@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__game-of-thrones-2011",
+  "a": "a-game-of-thrones-1996",
+  "b": "game-of-thrones-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The profiles describe the same story in two media, so the only shared ideas (the ice wall, the succession war, killing the apparent hero early) come from the adaptation itself and would need a spoiler to state.",
+    "evidence_a": "The towering wall of ice and the succession war",
+    "evidence_b": "The wall of ice on the northern border and the Iron Throne",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is a straight adaptation, so any line between the two only restates that one is based on the other.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "stalker-shadow-of-chernobyl-2007__the-searchers-1956",
+  "a": "stalker-shadow-of-chernobyl-2007",
+  "b": "the-searchers-1956",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are long pursuits whose true purpose is withheld, but the hidden purposes differ (self-identity versus vengeance and racism), so the link rests on a generic manhunt shape.",
+    "evidence_a": "The amnesiac hunting a target with a note reading 'Kill'",
+    "evidence_b": "Ethan's years-long search for the abducted Debbie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any revenge quest with a late reveal fits, and the shared idea would only hold through the identity twist, which is a spoiler.",
+    "spoiler": false
+  }
+}

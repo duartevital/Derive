@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-of-tsushima-2020__seven-samurai-1954",
+  "a": "ghost-of-tsushima-2020",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a warrior's code survive an enemy that ignores it? Jin in Ghost of Tsushima must give up samurai honor for stealth and poison. In Seven Samurai, the bandits' matchlocks test what swordsmanship and its codes are worth.",
+    "evidence_a": "Jin abandoning the samurai code for stealth and poison",
+    "evidence_b": "Matchlock firearms undercutting the old sword code",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Ghost of Tsushima is openly an homage to Kurosawa, so the pairing is obvious, and the honor-versus-pragmatism question is common to many samurai stories.",
+    "spoiler": false
+  }
+}

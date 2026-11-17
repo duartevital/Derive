@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-san-andreas-2004__mass-effect-2-2010",
+  "a": "grand-theft-auto-san-andreas-2004",
+  "b": "mass-effect-2-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a hero forced to serve a predatory or illegal power, but the tone, the stakes and the handling differ, and the link is mostly shared game structure and loyalty tropes.",
+    "evidence_a": "Corrupt police unit that blackmails the protagonist",
+    "evidence_b": "Cerberus, the human-supremacist group that revives the protagonist",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Being coerced into working for a corrupt authority is a common premise, and the two works treat it in very different ways, as satire versus grim moral tests.",
+    "spoiler": false
+  }
+}

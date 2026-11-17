@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__the-slim-shady-lp-1999",
+  "a": "bojack-horseman-2014",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What do makers of popular entertainment owe the people their work hurts? BoJack's Hollywoo stories about mass shootings and predatory men argue for restraint. The Slim Shady LP opens with a mock warning label and stages its own censorship.",
+    "evidence_a": "BoJack's thinly veiled satires of mass shootings and predatory men in Hollywoo",
+    "evidence_b": "The mock warning label and the call telling the artist to tone it down",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "BoJack argues for restraint sincerely while the album uses its disclaimer ironically, so the shared question is handled in opposite ways.",
+    "spoiler": false
+  }
+}

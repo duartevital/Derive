@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__severance-2022",
+  "a": "moon-2009",
+  "b": "severance-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "What does a company owe a worker whose mind it has shaped to suit the job? Sam Bell on the lunar station and the severed innies of Lumon live inside memory their employer controls, which keeps them cheap and compliant.",
+    "evidence_a": "Sam Bell, a lone lunar worker whose family memories and three-year contract serve the company",
+    "evidence_b": "Lumon's severed innies, who have no outside memory",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious, and Severance splits one mind by choice while Moon's worker is deceived, so the consent angle differs.",
+    "spoiler": true
+  }
+}

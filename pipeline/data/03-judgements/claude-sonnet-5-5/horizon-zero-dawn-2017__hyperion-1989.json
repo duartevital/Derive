@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__hyperion-1989",
+  "a": "horizon-zero-dawn-2017",
+  "b": "hyperion-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The overlap on whether a made or used person can own their choices rests on late reveals and is a broad science fiction concern, while the tone, structure and look of the two works differ.",
+    "evidence_a": "Aloy, a clone made as a contingency plan",
+    "evidence_b": "The poet and the soldier, used by a higher power",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many science fiction works ask whether a manufactured or manipulated person is free, and the link depends on late reveals.",
+    "spoiler": false
+  }
+}

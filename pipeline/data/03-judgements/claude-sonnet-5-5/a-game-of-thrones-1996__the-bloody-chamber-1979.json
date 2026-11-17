@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-bloody-chamber-1979",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-bloody-chamber-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat marriage as a transaction that endangers women, but the Game of Thrones bride is traded for armies while the Bloody Chamber bride is consumed by a collector, so the handling and aim differ too much.",
+    "evidence_a": "Brides traded in betrothals for armies and loyalty",
+    "evidence_b": "The wealthy older husband who collects and consumes his young bride",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared snow, blood and marriage-as-danger motifs are broad gothic and fantasy conventions, not a distinct shared idea.",
+    "spoiler": false
+  }
+}

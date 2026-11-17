@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-2018__the-sixth-sense-1999",
+  "a": "the-haunting-of-hill-house-2018",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are grief-soaked ghost stories where believers and doubters split, but that fits many ghost stories, and The Sixth Sense settles the question of reality where Hill House keeps it open.",
+    "evidence_a": "Siblings split between those who see the ghosts and those who deny them",
+    "evidence_b": "Cole's mother doubting his visions",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any ghost story with grieving family and a doubter would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

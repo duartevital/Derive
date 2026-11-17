@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__divinity-original-sin-2-2017",
+  "a": "dark-city-1998",
+  "b": "divinity-original-sin-2-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hidden rulers who exploit a population appear in both, but the works differ in how, since Dark City is about memory and selfhood and Divinity is about divine usurpation and power, so the link is only a generic conspiracy reveal.",
+    "evidence_a": "The alien keepers who rewrite memories each midnight",
+    "evidence_b": "Gods who invented mortals as fuel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Concealed rulers and a staged reveal of a world's true nature fit many science fiction and fantasy works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "lift-your-skinny-fists-like-antennas-to-heaven-2000__super-mario-world-1990",
+  "a": "lift-your-skinny-fists-like-antennas-to-heaven-2000",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Godspeed's slow, swelling, elegiac wall of sound and Super Mario World's brisk, bright, playful platforming share only a vague note of hopefulness, so no specific idea connects them.",
+    "evidence_a": "Four twenty-minute crescendo movements",
+    "evidence_b": "Overhead map with branching paths",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both lean hopeful, but that is too generic to support a line, and their tempo, texture and structure are opposites.",
+    "spoiler": false
+  }
+}

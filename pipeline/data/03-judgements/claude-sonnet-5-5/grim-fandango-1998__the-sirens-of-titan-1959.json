@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__the-sirens-of-titan-1959",
+  "a": "grim-fandango-1998",
+  "b": "the-sirens-of-titan-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Cosmic stakes get a flat, businesslike delivery. Manny Calavera, a reaper chasing sales quotas, sells passage to the next world like travel packages. The Martian army in The Sirens of Titan treats invading Earth as routine.",
+    "evidence_a": "Manny Calavera, a reaper working commission selling afterlife travel packages",
+    "evidence_b": "The Martian army's invasion of Earth treated as routine business",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Deadpan treatment of big stakes is common in satire, and Grim Fandango's noir romanticism and warmth differ from the book's bleak resignation.",
+    "spoiler": false
+  }
+}

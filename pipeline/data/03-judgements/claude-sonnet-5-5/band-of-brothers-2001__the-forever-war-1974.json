@@ -1,0 +1,25 @@
+{
+  "pair": "band-of-brothers-2001__the-forever-war-1974",
+  "a": "band-of-brothers-2001",
+  "b": "the-forever-war-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow soldiers through training and combat, but Band of Brothers frames the bond among Easy Company's men as sustaining, while The Forever War's troops cling to a hollow military out of alienation, so the shared idea is just generic war-veteran themes.",
+    "evidence_a": "Easy Company's bond among men once the cause recedes",
+    "evidence_b": "Mandella re-enlisting because the military is the only familiar place",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Soldier loyalty and veteran alienation appear in countless war stories, and the two works treat them in opposite spirits.",
+    "spoiler": false
+  }
+}

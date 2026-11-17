@@ -1,0 +1,25 @@
+{
+  "pair": "chungking-express-1994__night-in-the-woods-2017",
+  "a": "chungking-express-1994",
+  "b": "night-in-the-woods-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend light, funny melancholy with aimless drift and a small hopeful ending, but that is a common indie tone, and the settings (crowded Hong Kong, a dying Rust Belt town) and concerns differ.",
+    "evidence_a": "Pineapple tins with an expiry date",
+    "evidence_b": "Mae wandering Possum Springs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared wistful-but-playful tone is generic to many indie works and would hold for many replacements.",
+    "spoiler": false
+  }
+}

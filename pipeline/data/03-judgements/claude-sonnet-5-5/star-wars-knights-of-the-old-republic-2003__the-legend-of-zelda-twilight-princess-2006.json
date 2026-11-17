@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-knights-of-the-old-republic-2003__the-legend-of-zelda-twilight-princess-2006",
+  "a": "star-wars-knights-of-the-old-republic-2003",
+  "b": "the-legend-of-zelda-twilight-princess-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both collect relic fragments across regions and hold a mid-game reveal, but that is common adventure-game structure, and the reveals differ in kind (hero's erased past versus guide's identity).",
+    "evidence_a": "Star map fragments gathered across worlds",
+    "evidence_b": "Fused shadow relic fragments earned in trial-spaces",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fragment-collecting quests with a late reveal describe countless adventure games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

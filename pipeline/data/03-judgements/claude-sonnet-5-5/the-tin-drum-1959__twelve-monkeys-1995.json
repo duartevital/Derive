@@ -1,0 +1,25 @@
+{
+  "pair": "the-tin-drum-1959__twelve-monkeys-1995",
+  "a": "the-tin-drum-1959",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place a doubted protagonist in an asylum, but Oskar's contradictory confession leaves his sanity open while Cole's visions are proven true, so the handling differs and the link stays at shared setting.",
+    "evidence_a": "Oskar narrating from the asylum with contradictory accounts",
+    "evidence_b": "Cole labeled delusional in the asylum ward",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Asylum and doubted-sanity framing is a common trope, and the two works resolve it in opposite ways.",
+    "spoiler": false
+  }
+}

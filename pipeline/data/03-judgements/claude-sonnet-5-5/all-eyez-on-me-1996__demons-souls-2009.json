@@ -1,0 +1,25 @@
+{
+  "pair": "all-eyez-on-me-1996__demons-souls-2009",
+  "a": "all-eyez-on-me-1996",
+  "b": "demons-souls-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general sense of dread or being hunted, which comes from very different sources (party-lit swagger and surveillance versus fog and sudden death) and does not hold up as a specific shared idea.",
+    "evidence_a": "Paranoid pressure under the party mood",
+    "evidence_b": "Oppressive dread of the Deep Fog",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Feeling watched and feeling hunted is a broad overlap, and the two works treat it in opposite registers, glossy excess against austere survival.",
+    "spoiler": false
+  }
+}

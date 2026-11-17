@@ -1,0 +1,25 @@
+{
+  "pair": "akira-1988__jurassic-park-1993",
+  "a": "akira-1988",
+  "b": "jurassic-park-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.728,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a made thing escaping its makers, but that is a generic cautionary frame, and the tone, scale and handling differ too much for a specific shared idea.",
+    "evidence_a": "Secret research turning children into psychic weapons",
+    "evidence_b": "Cloned dinosaurs breeding past the park's safeguards",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hubris and creations escaping control fit Frankenstein-style stories everywhere, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

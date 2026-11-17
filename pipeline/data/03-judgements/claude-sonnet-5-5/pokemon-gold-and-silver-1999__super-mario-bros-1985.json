@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-gold-and-silver-1999__super-mario-bros-1985",
+  "a": "pokemon-gold-and-silver-1999",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both continue past an apparent ending, but Pokémon's second act in the changed earlier region and Mario's harder replay of the same route are different structures, so the link is too loose.",
+    "evidence_a": "Second act in the earlier region after the champion council",
+    "evidence_b": "Eight worlds of decoy tyrants in castles",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Calling a new region-sized act and a harder replay the same turn stretches the word \"continuation\" until it fits most games.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__picnic-at-hanging-rock-1975",
+  "a": "horizon-zero-dawn-2017",
+  "b": "picnic-at-hanging-rock-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Aloy's buried past is steadily excavated and explained, while Hanging Rock withholds any answer, so the shared pull of an ancient landscape holding secrets is only surface similarity.",
+    "evidence_a": "Aloy's search through ruins and recordings",
+    "evidence_b": "Hanging Rock and the unsolved vanishing",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve an outcast or unprotected girl and a mysterious ancient place, but the handling of mystery is opposite.",
+    "spoiler": false
+  }
+}

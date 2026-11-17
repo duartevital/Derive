@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__super-mario-world-1990",
+  "a": "final-fantasy-ix-2000",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a princess kidnapping as an opening frame, but that is a genre trope, and the works diverge sharply in mood and theme, with existential drone mortality against a breezy, thin rescue errand.",
+    "evidence_a": "The staged kidnapping by the theater troupe",
+    "evidence_b": "The princess seized during the island holiday",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "The shared kidnapping opening is a stock fantasy-game trope and the two works otherwise differ in tone and theme.",
+    "spoiler": false
+  }
+}

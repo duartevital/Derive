@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__nosferatu-1922",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "nosferatu-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow dread from antique-feeling material, but that is a broad horror trait, and the profiles share no specific idea like structure or theme beyond it.",
+    "evidence_a": "the decaying haunted ballroom of looped dance-band records",
+    "evidence_b": "Count Orlok's slow menace in the 1922 film",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Slow creeping dread and a dated, degraded look are common to many horror works and do not link these two specifically.",
+    "spoiler": false
+  }
+}

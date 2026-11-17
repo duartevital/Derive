@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-twilight-princess-2006__the-time-machine-1895",
+  "a": "the-legend-of-zelda-twilight-princess-2006",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both split the world into a light realm and a dark one, but Twilight Princess treats them as interdependent halves while The Time Machine uses surface and underground as a class critique, so no specific shared idea holds.",
+    "evidence_a": "The creeping wall of twilight and the mirror realm",
+    "evidence_b": "The Eloi above ground and the Morlocks below",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Light versus dark worlds and a lost small companion are generic fantasy and science fiction tropes, and the two works use them for different purposes.",
+    "spoiler": false
+  }
+}

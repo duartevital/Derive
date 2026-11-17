@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-2-1998__the-plague-1947",
+  "a": "resident-evil-2-1998",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve outbreaks and failing authorities, but that is shared subject matter, and the tones differ completely, with a pulpy conspiracy of bioweapons against a stoic chronicle of ordinary duty.",
+    "evidence_a": "The bribed police chief and the pharmaceutical company's cover-up",
+    "evidence_b": "Authorities downplaying the notices until the town is sealed",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Official denial and outbreak is a generic epidemic-fiction trope, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

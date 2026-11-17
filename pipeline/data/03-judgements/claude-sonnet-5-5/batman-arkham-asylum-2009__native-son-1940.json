@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__native-son-1940",
+  "a": "batman-arkham-asylum-2009",
+  "b": "native-son-1940",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread is the only real overlap, and it is generic, since Arkham's gothic island siege and Bigger Thomas's Chicago ghetto crime story share no specific idea beyond that.",
+    "evidence_a": "Arkham Asylum's corridors, sewers and morgues",
+    "evidence_b": "Bigger's cramped rat-infested room",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fear and the question of becoming a monster appear in both, but they are handled in opposite ways, as a hero's power fantasy versus a social tragedy.",
+    "spoiler": false
+  }
+}

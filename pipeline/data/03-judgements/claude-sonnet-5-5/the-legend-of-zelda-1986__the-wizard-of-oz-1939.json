@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-1986__the-wizard-of-oz-1939",
+  "a": "the-legend-of-zelda-1986",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Zelda's old man gives a sword to spare a lone boy, while Oz's Glinda withholds the way home as a late reveal, so the shared \"minimal help\" idea is generic quest-mentor material and rests on a spoiler.",
+    "evidence_a": "Old man in a cave offering a sword",
+    "evidence_b": "Glinda withholding the way home",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Almost any quest story has a mentor who gives limited help, and the Oz side depends on a late reveal.",
+    "spoiler": false
+  }
+}

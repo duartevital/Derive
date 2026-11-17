@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__sherlock-2010",
+  "a": "pac-man-1980",
+  "b": "sherlock-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Pac-Man's abstract maze chase with cheerful futility shares no specific idea with Sherlock's witty London mysteries beyond a loose sense of playful tension.",
+    "evidence_a": "Pac-Man's four ghosts and flashing pellets",
+    "evidence_b": "Sherlock's archenemy and his staged game",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Playful tension over real menace describes countless works, so the pairing rests on a generic mood match.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__anne-of-green-gables-1908",
+  "a": "adventure-time-2010",
+  "b": "anne-of-green-gables-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Chosen family and comic episodes that turn sad appear in many works, and nothing concrete ties Finn and Jake's ruined Ooo to Anne's Green Gables beyond that.",
+    "evidence_a": "Finn and Jake as adoptive brothers",
+    "evidence_b": "Anne taken in by Marilla and Matthew",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Found family and tonal shifts from comedy to grief are generic, so the swap test fails.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "no-mans-sky-2016__wall-e-2008",
+  "a": "no-mans-sky-2016",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared lonely, wordless opening and the collecting of found things are common to many solitary-explorer stories, and the two works differ in tone, theme and purpose.",
+    "evidence_a": "The protagonist alone beside a crashed starship",
+    "evidence_b": "WALL-E's solitary routine with a cockroach",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Lonely wonder and tender loneliness overlap only as generic solitary-protagonist moods, and the swap test fails.",
+    "spoiler": false
+  }
+}

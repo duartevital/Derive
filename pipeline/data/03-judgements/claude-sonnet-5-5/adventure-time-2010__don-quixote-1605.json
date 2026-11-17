@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__don-quixote-1605",
+  "a": "adventure-time-2010",
+  "b": "don-quixote-1605",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a mind lost to delusion earn tenderness instead of mockery? The Ice King, a menacing wizard slowly seen as damaged by lost memory, meets it. Don Quixote, pranked by nobles for sport, tests it.",
+    "evidence_a": "The Ice King, menacing wizard reframed as damaged by memory loss",
+    "evidence_b": "Don Quixote, deluded knight pranked by nobles",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Ice King's problem is memory loss and illness while Quixote's is a bookish delusion, so the parallel stretches and the Ice King's reframing is only a minor strand of Adventure Time.",
+    "spoiler": false
+  }
+}

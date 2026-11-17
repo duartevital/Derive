@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "east-of-eden-1952",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is a fragile hopeful ending about choosing against a repeating pattern, which rests on late reveals and is too loose, since inherited sin and erased memory are different questions.",
+    "evidence_a": "The word 'thou mayest'",
+    "evidence_b": "The couple choosing to try again after hearing the tapes",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Choosing to break an inherited cycle and choosing to repeat a known love are opposite moves, and both depend on endings.",
+    "spoiler": false
+  }
+}

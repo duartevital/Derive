@@ -1,0 +1,25 @@
+{
+  "pair": "the-departed-2006__the-postman-always-rings-twice-1934",
+  "a": "the-departed-2006",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only real overlap is a bleak ironic fate that undoes the winner, which is generic crime-noir and reachable only through each ending, while the setups (undercover moles versus a drifter's affair and murder) differ.",
+    "evidence_a": "The impostor's honors undone by a final shot",
+    "evidence_b": "The narrator's execution for a death he did not cause",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Ironic downfall endings are standard in noir, so the link would fit many crime stories and depends on spoilers.",
+    "spoiler": false
+  }
+}

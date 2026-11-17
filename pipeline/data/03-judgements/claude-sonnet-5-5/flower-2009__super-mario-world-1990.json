@@ -1,0 +1,25 @@
+{
+  "pair": "flower-2009__super-mario-world-1990",
+  "a": "flower-2009",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are bright, low-stakes games with gentle menace, but Flower's wordless, failure-free healing drift and Super Mario World's brisk, mastery-driven rescue cycle share only a cheerful surface, so the link is mostly genre and tone.",
+    "evidence_a": "Petal drifting on wind reviving gray fields",
+    "evidence_b": "Cape gliding over the island",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Flower's introspective, goalless calm is the opposite of Super Mario World's brisk, goal-driven momentum, so any shared mood is superficial.",
+    "spoiler": false
+  }
+}

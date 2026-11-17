@@ -1,0 +1,25 @@
+{
+  "pair": "dookie-1994__frostpunk-2018",
+  "a": "dookie-1994",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Dookie's jittery slacker vignettes and Frostpunk's grim survival-leadership dilemmas share no specific idea beyond a general sense of pressure, and the moods, aesthetics and structures differ.",
+    "evidence_a": "Dookie's bored, panicking narrator in a dead-end town",
+    "evidence_b": "Frostpunk's coal-fired generator and its concentric rings",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve anxiety under pressure, but that is too generic to be a real shared idea.",
+    "spoiler": false
+  }
+}

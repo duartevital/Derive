@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-last-of-us-part-ii-2020",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both spread sympathy across rival sides and show brutal sudden violence, but that is common to many grim epics, and the revenge theme in the second work differs from the power-game focus of the first.",
+    "evidence_a": "Rotating viewpoints across Stark and rival houses",
+    "evidence_b": "Ellie's story replayed from Abby's side",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared moral ambiguity and sudden violence describe countless dark dramas, so the line does not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

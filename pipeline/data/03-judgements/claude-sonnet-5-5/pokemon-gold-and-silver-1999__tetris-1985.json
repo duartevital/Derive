@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-gold-and-silver-1999__tetris-1985",
+  "a": "pokemon-gold-and-silver-1999",
+  "b": "tetris-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are absorbing repetitive games, but Pokémon's low-pressure cozy accumulation and Tetris's mounting near-panic are opposite feelings, so only the generic idea of absorption is shared.",
+    "evidence_a": "Walking, catching and raising creatures in Pokémon Gold and Silver",
+    "evidence_b": "Falling tetrominoes and the creeping stack in Tetris",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Absorption and never-fully-finished play describe most replayable games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

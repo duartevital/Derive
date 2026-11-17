@@ -1,0 +1,25 @@
+{
+  "pair": "nosferatu-1922__suspiria-1977",
+  "a": "nosferatu-1922",
+  "b": "suspiria-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only real overlap is that a servant or structure collapses when the master evil dies, which is an ending reveal and a common horror trope, while mood and look are opposite (slow, stark dread versus assaultive, saturated shock).",
+    "evidence_a": "Knock, the insane property dealer serving the monster",
+    "evidence_b": "The coven and academy that collapse when the leader is killed",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many horror stories end with a servant or lair falling apart once the master evil is destroyed, so the link is generic and relies on the ending.",
+    "spoiler": false
+  }
+}

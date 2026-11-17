@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__the-dark-knight-2008",
+  "a": "gone-home-2013",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Gone Home is a quiet, antagonist-free house exploration about a teenage romance, while The Dark Knight is a relentless crime thriller about escalation, so they share no specific idea beyond a loosely ominous setup.",
+    "evidence_a": "Note taped to the front door",
+    "evidence_b": "Burned undelivered letter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a withheld truth and an ending that avoids the feared outcome, but that is far too generic and the tones and structures are opposite.",
+    "spoiler": false
+  }
+}

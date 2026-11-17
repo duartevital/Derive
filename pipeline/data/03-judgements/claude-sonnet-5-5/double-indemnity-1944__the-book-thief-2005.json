@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__the-book-thief-2005",
+  "a": "double-indemnity-1944",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Walter Neff's dictaphone confession tells us at the start that his scheme is doomed. Death, narrating The Book Thief, announces deaths early too. Each dry, wry voice makes how and why matter more than whether.",
+    "evidence_a": "Walter Neff's recorded dictaphone confession that opens near the end",
+    "evidence_b": "Death as narrator announcing key deaths ahead of time",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Foreknowing narrators are common, and the tones differ since one is a cynical killer's guilt and the other a gentle supernatural witness.",
+    "spoiler": false
+  }
+}

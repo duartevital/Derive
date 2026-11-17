@@ -1,0 +1,25 @@
+{
+  "pair": "no-mans-sky-2016__super-metroid-1994",
+  "a": "no-mans-sky-2016",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared lonely, tense exploration of a hostile alien world with sparse ambient sound is true of many solo exploration games, and the structures differ (open procedural galaxy versus ability-gated handmade map).",
+    "evidence_a": "Lonely wonder near the crashed starship",
+    "evidence_b": "Isolated dread in the ruined alien planet",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any solitary sci-fi exploration game with ambient sound would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

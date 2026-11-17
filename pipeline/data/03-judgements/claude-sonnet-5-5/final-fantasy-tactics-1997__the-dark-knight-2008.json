@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-tactics-1997__the-dark-knight-2008",
+  "a": "final-fantasy-tactics-1997",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who deserves to be remembered when the record is bent for the public's sake? Ramza is written into history as a heretic by those in power. Batman is made Gotham's villain so its idealist stays a hero.",
+    "evidence_a": "Ramza, the hero erased as a heretic with the chronicler's papers burned",
+    "evidence_b": "Batman taking the blame to preserve Harvey Dent's image",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "In Tactics an institution imposes the false record, while in The Dark Knight the hero chooses the lie, so the moral questions differ.",
+    "spoiler": true
+  }
+}

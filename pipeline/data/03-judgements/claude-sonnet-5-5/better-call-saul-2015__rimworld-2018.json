@@ -1,0 +1,25 @@
+{
+  "pair": "better-call-saul-2015__rimworld-2018",
+  "a": "better-call-saul-2015",
+  "b": "rimworld-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix slow-burn tension with dark comedy, but that is a generic mood overlap, and the works differ in structure: a fixed, known fall versus an algorithmic story with no fixed plot.",
+    "evidence_a": "Jimmy's petty schemes and the black-and-white flash-forwards",
+    "evidence_b": "Colonists' mood meter and breakdowns",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared mood of slow tension and dark farce fits countless dramas and sims, and nothing links the two works specifically.",
+    "spoiler": false
+  }
+}

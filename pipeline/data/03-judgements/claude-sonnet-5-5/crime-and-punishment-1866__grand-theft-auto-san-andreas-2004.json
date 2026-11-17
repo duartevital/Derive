@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__grand-theft-auto-san-andreas-2004",
+  "a": "crime-and-punishment-1866",
+  "b": "grand-theft-auto-san-andreas-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Raskolnikov's feverish guilt over a theory-driven murder has no real counterpart in San Andreas, whose swagger, open-world sprawl and betrayal arc share only crime and poverty as subject matter.",
+    "evidence_a": "Raskolnikov's axe murder and collapsing theory",
+    "evidence_b": "Carl Johnson's return to Grove Street",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve crime in poor urban settings, but that is only shared subject matter, and the tone, structure and moral questions differ.",
+    "spoiler": false
+  }
+}

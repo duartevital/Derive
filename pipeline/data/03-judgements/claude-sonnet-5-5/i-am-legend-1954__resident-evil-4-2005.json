@@ -1,0 +1,25 @@
+{
+  "pair": "i-am-legend-1954__resident-evil-4-2005",
+  "a": "i-am-legend-1954",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature infected hordes besieging a lone man, but that is genre overlap, and the works differ in tone, with Neville's resigned isolation against Leon's empowered, campy action.",
+    "evidence_a": "Neville's boarded-up house under nightly siege",
+    "evidence_b": "Village siege by mind-controlled farmers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Siege by infected is a shared horror setup and the moods otherwise diverge sharply.",
+    "spoiler": false
+  }
+}

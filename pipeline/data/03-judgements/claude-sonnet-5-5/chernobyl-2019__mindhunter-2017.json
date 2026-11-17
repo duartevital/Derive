@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__mindhunter-2017",
+  "a": "chernobyl-2019",
+  "b": "mindhunter-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a restrained, desaturated, procedural dread with a tape recorder in each, which fits many prestige dramas, and the institutions play opposite roles (concealing truth versus resisting new knowledge).",
+    "evidence_a": "Crackling dosimeter and bureaucratic denials in Chernobyl",
+    "evidence_b": "Calm prison interviews with Ed Kemper-style killers, tape recorder on the table",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared grey palette, fluorescent rooms and slow dread are generic traits of serious period television, not a specific shared idea.",
+    "spoiler": false
+  }
+}

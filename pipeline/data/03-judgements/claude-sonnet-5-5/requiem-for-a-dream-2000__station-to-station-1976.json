@@ -1,0 +1,25 @@
+{
+  "pair": "requiem-for-a-dream-2000__station-to-station-1976",
+  "a": "requiem-for-a-dream-2000",
+  "b": "station-to-station-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is addiction as subject matter plus a television image, but Requiem for a Dream is about hope consumed by dependency while Station to Station is about numbness testing itself through faith and persona.",
+    "evidence_a": "Sara's diet pills and the television game show",
+    "evidence_b": "Cocaine-fogged persona and the television swallowing a lover",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Addiction and a television motif are shared surface features, and the album's addiction is the making of the work, not its subject.",
+    "spoiler": false
+  }
+}

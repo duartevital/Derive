@@ -1,0 +1,25 @@
+{
+  "pair": "the-americans-2013__the-name-of-the-rose-1980",
+  "a": "the-americans-2013",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow, simmering dread punctuated by sudden violence, but that is a generic trait of slow-burn thrillers, and the settings, themes and concerns do not otherwise meet.",
+    "evidence_a": "Slow-burning dread in the suburban home",
+    "evidence_b": "Claustrophobic dread in the abbey's labyrinthine library",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared dread and sudden violence fit countless slow-burn thrillers, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

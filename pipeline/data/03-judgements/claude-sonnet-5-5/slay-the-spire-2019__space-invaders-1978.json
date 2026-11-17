@@ -1,0 +1,25 @@
+{
+  "pair": "slay-the-spire-2019__space-invaders-1978",
+  "a": "slay-the-spire-2019",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared pull of short, resettable rounds that end in defeat is true of almost any arcade or roguelike game, and the two differ in structure, since the Spire's runs can be won and Space Invaders' cannot.",
+    "evidence_a": "Slay the Spire's resettable climb with unlocks after each death",
+    "evidence_b": "Space Invaders' endless descending waves and its score",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "It is the generic just-one-more-try loop shared by nearly every score-driven or run-based game.",
+    "spoiler": false
+  }
+}

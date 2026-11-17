@@ -1,0 +1,25 @@
+{
+  "pair": "i-am-legend-1954__the-last-of-us-2013",
+  "a": "i-am-legend-1954",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Robert Neville buries the loss of his wife and daughter in lab research on the infected. Joel, whose daughter dies in the opening minutes, pours his grief into getting Ellie across the country. Grief finds a task to hide in.",
+    "evidence_a": "Neville's obsessive research over flashbacks of his dead daughter",
+    "evidence_b": "Joel's grief for his daughter redirected onto Ellie",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Grief redirected into purpose is a common post-apocalyptic trope, and the two redirections differ, since one is work and the other is a person.",
+    "spoiler": false
+  }
+}

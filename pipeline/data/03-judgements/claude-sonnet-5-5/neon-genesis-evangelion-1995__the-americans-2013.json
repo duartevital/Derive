@@ -1,0 +1,25 @@
+{
+  "pair": "neon-genesis-evangelion-1995__the-americans-2013",
+  "a": "neon-genesis-evangelion-1995",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask what is owed to an institution that uses people as tools, but Shinji is a conscripted child and Philip and Elizabeth are willing adult agents, so the link is loose and the tone, style and structure differ.",
+    "evidence_a": "Shinji, summoned by his estranged father to pilot the Eva",
+    "evidence_b": "Philip and Elizabeth, Soviet deep-cover agents in a suburban home",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared question about duty to an institution fits many stories about soldiers or spies and does not hold the two works together.",
+    "spoiler": false
+  }
+}

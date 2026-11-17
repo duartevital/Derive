@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__the-breakfast-club-1985",
+  "a": "east-of-eden-1952",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Craving a parent's approval appears in both, but it is a common family-drama theme, and the works differ in form, scale and tone, so no specific shared idea survives the swap test.",
+    "evidence_a": "Cal, who craves his father's approval",
+    "evidence_b": "Andrew, who wrestles for his father's approval",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Parental pressure shaping a child's misdeeds is true of countless coming-of-age and family stories, and the East of Eden payoff depends on a late rejection.",
+    "spoiler": false
+  }
+}

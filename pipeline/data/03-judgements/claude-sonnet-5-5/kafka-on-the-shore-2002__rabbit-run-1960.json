@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__rabbit-run-1960",
+  "a": "kafka-on-the-shore-2002",
+  "b": "rabbit-run-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a man who runs from his life, but Kafka's boy flees a spoken prophecy in a dreamlike parallel world while Rabbit flees domestic dullness in realist suburbia, so the shared idea is only the generic runaway.",
+    "evidence_a": "The boy fleeing his father's curse",
+    "evidence_b": "Rabbit leaving his marriage and job",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any runaway-protagonist novel would fit this link, and the works treat flight with opposite purposes and tones.",
+    "spoiler": false
+  }
+}

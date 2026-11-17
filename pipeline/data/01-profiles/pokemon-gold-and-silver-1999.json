@@ -1,0 +1,81 @@
+{
+  "id": "pokemon-gold-and-silver-1999",
+  "qid": "Q837346",
+  "title": "Pokémon Gold and Silver",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+    "revision_id": 1385489596
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Collecting as a form of mastery",
+        "note": "Success is defined twice: defeating the top-ranked challengers, and filling a catalogue of 251 creatures that cannot be completed without exchanging with other people's copies."
+      },
+      {
+        "label": "Sequel revisiting its own past",
+        "note": "After the main quest ends, the protagonist travels back to the earlier region and finds it altered three years on, including a town almost wholly swallowed by a volcanic eruption."
+      },
+      {
+        "label": "Surpassing the previous champion",
+        "note": "The hardest final challenge is the earlier work's protagonist, waiting deep in a remote mountain, so the player's ambition ends in a confrontation with a predecessor."
+      },
+      {
+        "label": "Time passing in real time",
+        "note": "An internal clock ties events and creature appearances to the actual hour and weekday, so the world keeps its own schedule whether or not the protagonist is present."
+      },
+      {
+        "label": "Care, inheritance and breeding",
+        "note": "Creatures hold items, hatch from eggs and inherit traits from each parent, turning battling companions into lineages the protagonist tends."
+      },
+      {
+        "label": "Rivalry and stolen beginnings",
+        "note": "A secretive rival who stole one of the starting creatures keeps returning to measure the protagonist's growth, while a criminal gang tries to restore its fallen leader's power."
+      }
+    ],
+    "questions": [
+      "Is mastery complete when you have beaten every opponent, or only when you have gathered and exchanged everything with others?",
+      "What do you owe the earlier hero and the earlier world once you have outgrown them?",
+      "How does a world feel different when it keeps its own time rather than waiting for you?"
+    ],
+    "mood": [
+      {
+        "label": "Cozy, accumulative absorption",
+        "note": "Small repeated acts of walking, catching, raising and checking the clock build a long, low-pressure momentum."
+      },
+      {
+        "label": "Nostalgic return",
+        "note": "Going back to a familiar region and finding it changed adds a quiet, wistful note after the main victory."
+      },
+      {
+        "label": "Anticipatory curiosity",
+        "note": "Rare roaming creatures, scarce colour variants and phone calls about rarities keep a low hum of possibility running."
+      },
+      {
+        "label": "Earned daunting finale",
+        "note": "The optional last opponent in a dangerous mountain feels like a deliberately steep reward for those who persist."
+      }
+    ],
+    "aesthetic": "Small-screen, top-down view in bright, saturated colour, with grass, forest, cave and sea terrains as distinct palettes. Traditional Japanese temples and older architectural motifs give the region a calm, rooted character, and the turn-based fights shift the view abruptly into a stripped, menu-driven frame. Soundscape is implied to be chiptune-like and radio-capable; the tone is gentle, dense with small items and menus, and mid-tempo.",
+    "narrative": "A linear journey of eight regional trials leads to a council of four top challengers and a reigning champion, with a rival and a criminal gang recurring along the way. After that apparent ending, the work opens a second, nearly equal-sized act in the previous region, then a final hidden summit. Pacing is open and exploratory, with side-goals like breeding, calls and roaming creatures that never fully close.",
+    "world": "A fictional region modelled on traditional western Japan, populated by collectible creatures living in fields, forests, caves and seas, adjoining the earlier region that has changed in the three years since. Humans organise their lives around training, battling and trading these creatures.",
+    "symbols": [
+      "Real-time clock and day/night cycle",
+      "Eggs hatching at a daycare",
+      "Roaming legendary creatures",
+      "Rare colour-variant creatures",
+      "Phone and radio device",
+      "Silver mountain holding the old champion"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Soundscape described as chiptune-like and gentle mid-tempo is from general knowledge, not the text.",
+      "Bright saturated colour palette is inferred from the mention of full-color graphics and general knowledge.",
+      "Tone descriptions such as cozy and low-pressure are interpretive rather than stated in the text."
+    ]
+  }
+}

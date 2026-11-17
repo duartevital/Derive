@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "horizon-zero-dawn-2017",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both have a secretive guide and a bright open world, but that is shared genre structure, and the profiles show no specific idea tying Aloy's buried-history quest to Link's time-split quest.",
+    "evidence_a": "Sylens, the secretive guide",
+    "evidence_b": "Sheik, the disguised guide",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A withheld-identity guide and saturated colours appear in many open-world adventure games, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

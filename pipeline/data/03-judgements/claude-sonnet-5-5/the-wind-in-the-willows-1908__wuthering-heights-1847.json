@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-in-the-willows-1908__wuthering-heights-1847",
+  "a": "the-wind-in-the-willows-1908",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a house seized by an outsider and a wild versus refined contrast, but one is a cosy comic rescue and the other a savage revenge, so the shared idea is only generic setting and property plot.",
+    "evidence_a": "Toad Hall seized by the Wild Wooders",
+    "evidence_b": "Heathcliff taking Wuthering Heights and Thrushcross Grange",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The seized-house and wild-versus-polished contrasts are handled in opposite tones, so the pairing is superficial.",
+    "spoiler": false
+  }
+}

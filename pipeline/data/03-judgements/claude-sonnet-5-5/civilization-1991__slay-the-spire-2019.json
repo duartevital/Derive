@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__slay-the-spire-2019",
+  "a": "civilization-1991",
+  "b": "slay-the-spire-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The strongest overlap is a compulsive one-more-turn or one-more-try pull, which is shared by most strategy and roguelike games and fails the swap test.",
+    "evidence_a": "Compulsive one-more-turn pull",
+    "evidence_b": "Compulsive just-one-more-try after defeat",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "The pull works differently in each, with Civilization's accumulating empire against Slay the Spire's resetting climb, so the shared mood is only superficial.",
+    "spoiler": false
+  }
+}

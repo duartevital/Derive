@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__stalker-shadow-of-chernobyl-2007",
+  "a": "bioshock-2007",
+  "b": "stalker-shadow-of-chernobyl-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Jack follows a friendly voice's objectives through Rapture. Strelok, an amnesiac with a note reading \"Kill\", runs errands through the Zone. Their origins stay hidden, and a late reveal recasts every earlier task.",
+    "evidence_a": "Jack, guided by Atlas's objectives through Rapture, with a fabricated past",
+    "evidence_b": "Strelok, the amnesiac with a tattoo and a note reading 'Kill'",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are same-year first-person shooters, so the pairing is obvious, and withholding the hero's identity until a late twist is a common structure.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "killer7-2005__mad-men-2007",
+  "a": "killer7-2005",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a constructed identity over a buried past, but Killer7's seven absorbed personae and Mad Men's stolen name work differently, and the shared idea stays generic enough to fit many stories about hidden selves.",
+    "evidence_a": "Wheelchair-bound old man who becomes seven killers",
+    "evidence_b": "A name taken from a dead officer",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works pair a hidden past with a polished public image, and the mechanisms here (absorbed souls versus a stolen name) are too different to share one idea.",
+    "spoiler": false
+  }
+}

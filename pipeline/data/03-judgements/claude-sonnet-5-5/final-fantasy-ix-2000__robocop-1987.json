@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__robocop-1987",
+  "a": "final-fantasy-ix-2000",
+  "b": "robocop-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.748,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared question of whether a made being's life is its own fits many works about engineered or owned beings, and the tones, one tender and one gleefully brutal, give no further specific link.",
+    "evidence_a": "Black-mage drones made for someone else's purpose",
+    "evidence_b": "RoboCop, owned by the corporation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Swapping in Blade Runner or Frankenstein for either work leaves the claim just as true, and the late origin reveals would risk spoilers.",
+    "spoiler": false
+  }
+}

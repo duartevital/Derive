@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__nosferatu-1922",
+  "a": "dracula-1897",
+  "b": "nosferatu-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas, a foreign predator arriving by ship as contagion and a ship with a dead crew, are inherited directly from the adaptation, so they add nothing beyond the documented link.",
+    "evidence_a": "Count Dracula's arrival by ship as contamination",
+    "evidence_b": "Count Orlok arriving by ship with rats and coffins",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "The overlap is simply what an adaptation carries over, so the line only restates that Nosferatu is based on Dracula.",
+    "spoiler": false
+  }
+}

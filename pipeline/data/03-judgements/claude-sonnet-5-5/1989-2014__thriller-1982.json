@@ -1,0 +1,25 @@
+{
+  "pair": "1989-2014__thriller-1982",
+  "a": "1989-2014",
+  "b": "thriller-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "When gossip owns your private life, is the public image a costume or a trap? \"Blank Space\" plays the tabloid serial romantic as theater. \"Billie Jean\" meets a paternity accusation with dread.",
+    "evidence_a": "\"Blank Space\" playing the tabloid caricature of a serial romantic",
+    "evidence_b": "\"Billie Jean\" and its paternity accusation and gossip",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many pop star albums address fame and tabloid scrutiny, and the profiles do not name these tracks, so the link leans on outside knowledge.",
+    "spoiler": false
+  }
+}

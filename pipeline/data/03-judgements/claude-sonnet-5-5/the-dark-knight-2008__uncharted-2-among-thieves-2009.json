@@ -1,0 +1,25 @@
+{
+  "pair": "the-dark-knight-2008__uncharted-2-among-thieves-2009",
+  "a": "the-dark-knight-2008",
+  "b": "uncharted-2-among-thieves-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only broad genre traits like betrayal and a villain, while their tones differ completely, with bleak moral vertigo against breathless pulp escapism, and the profiles show no specific shared idea.",
+    "evidence_a": "The Joker's wager on civilised people",
+    "evidence_b": "Nathan Drake's chain of betrayals among thieves",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Drake's unexamined violence against a villain's cruelty loosely echoes the hero-versus-villain question, but Uncharted never treats it as a dilemma.",
+    "spoiler": false
+  }
+}

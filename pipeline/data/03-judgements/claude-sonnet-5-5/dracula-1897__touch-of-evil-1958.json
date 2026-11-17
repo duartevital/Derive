@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__touch-of-evil-1958",
+  "a": "dracula-1897",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is a loose moral question about righteous pursuers using ruthless means, but Dracula's hunters never fabricate proof, so the match is too thin and generic to hold on both sides.",
+    "evidence_a": "Van Helsing's hunters staking Lucy",
+    "evidence_b": "Hank Quinlan planting dynamite evidence",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Staking a vampire and framing a suspect are different kinds of ruthlessness, so the shared question is forced.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-on-blonde-1966__the-low-end-theory-1991",
+  "a": "blonde-on-blonde-1966",
+  "b": "the-low-end-theory-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both blend two musical worlds, but Blonde on Blonde stages friction between New York and Nashville while The Low End Theory argues jazz and rap share one root, so the link stays at generic genre fusion.",
+    "evidence_a": "New York sensibility among Nashville session players",
+    "evidence_b": "upright bass and jazz atmosphere under rap",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any genre-crossing album would fit, and the two works take opposite stances on whether the traditions clash or are kin.",
+    "spoiler": false
+  }
+}

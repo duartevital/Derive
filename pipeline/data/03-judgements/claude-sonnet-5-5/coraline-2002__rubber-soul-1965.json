@@ -1,0 +1,25 @@
+{
+  "pair": "coraline-2002__rubber-soul-1965",
+  "a": "coraline-2002",
+  "b": "rubber-soul-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.757,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Imitation is the only overlap, and it works in opposite ways: Coraline's Other Mother makes a sinister copy of the home, while Rubber Soul openly borrows soul styles as homage.",
+    "evidence_a": "The Other Mother's distorted copy of the home",
+    "evidence_b": "The \"plastic soul\" pun in the title",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve copying, but the copying is menace in one and tribute in the other, so the shared idea is only a word.",
+    "spoiler": false
+  }
+}

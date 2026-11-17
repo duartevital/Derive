@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__it-takes-a-nation-of-millions-to-hold-us-back-1988",
+  "a": "american-idiot-2004",
+  "b": "it-takes-a-nation-of-millions-to-hold-us-back-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry political anger and urgency, but American Idiot delivers it through a bright, melodic rock opera, while Nation of Millions uses abrasive sample collage, so the shared idea stays generic.",
+    "evidence_a": "Snarling urgency of the protest songs",
+    "evidence_b": "Abrasive urgency of the dense collage",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Angry, fast protest music from two different eras is a category match, and the sound and structure differ sharply.",
+    "spoiler": false
+  }
+}

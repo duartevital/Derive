@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__chinatown-1974",
+  "a": "a-study-in-scarlet-1887",
+  "b": "chinatown-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Police arresting the wrong suspect and a late-revealed motive are common detective conventions, and the works differ in tone (cool puzzle versus fatalistic dread) and in how the detective's skill ends up mattering.",
+    "evidence_a": "Holmes outreasoning the police inspectors",
+    "evidence_b": "Jake Gittes and the police at the finale",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared point is generic detective-fiction structure that would fit many other investigator stories.",
+    "spoiler": false
+  }
+}

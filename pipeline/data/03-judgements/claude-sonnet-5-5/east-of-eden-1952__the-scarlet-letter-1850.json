@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__the-scarlet-letter-1850",
+  "a": "east-of-eden-1952",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does sin fix who a person is? Cal fears he inherited his mother Cathy's cruelty. Hester Prynne embroiders her scarlet letter into something beautiful and lives by her own conscience.",
+    "evidence_a": "Cal and Aron fearing they inherited their mother Cathy's nature",
+    "evidence_b": "Hester Prynne embroidering the scarlet letter into something beautiful",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is an obvious American-canon one, and inherited nature versus a publicly imposed brand are different mechanisms of sin's hold.",
+    "spoiler": false
+  }
+}

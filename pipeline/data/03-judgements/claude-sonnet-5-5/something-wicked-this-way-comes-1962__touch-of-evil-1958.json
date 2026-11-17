@@ -1,0 +1,25 @@
+{
+  "pair": "something-wicked-this-way-comes-1962__touch-of-evil-1958",
+  "a": "something-wicked-this-way-comes-1962",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both have a baroque, ornamental, night-lit look, but Bradbury's tempting carnival and Welles's corrupt border town share only a loose grotesque texture and no comparable idea or structure.",
+    "evidence_a": "The carnival's hall of mirrors and backward carousel",
+    "evidence_b": "Hank Quinlan's border town with its grotesque minor figures",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The \"carnival\" resemblance is a metaphor in one work and literal in the other, so the link rests on a surface word and not a shared idea.",
+    "spoiler": false
+  }
+}

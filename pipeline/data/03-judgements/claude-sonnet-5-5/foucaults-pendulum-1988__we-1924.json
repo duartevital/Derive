@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__we-1924",
+  "a": "foucaults-pendulum-1988",
+  "b": "we-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan irony with creeping dread and an unreliable first-person voice, but that is common to satire, and their subjects differ (runaway interpretation versus engineered conformity).",
+    "evidence_a": "Belbo's hidden-in-a-museum narrator in Foucault's Pendulum",
+    "evidence_b": "D-503's numbered journal entries",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is only generic satirical tone and unreliable narration, which many works share.",
+    "spoiler": false
+  }
+}

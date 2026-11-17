@@ -1,0 +1,25 @@
+{
+  "pair": "divinity-original-sin-2-2017__the-dark-knight-2008",
+  "a": "divinity-original-sin-2-2017",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a revered savior figure with a hidden truth and morally unclean choices, but this is generic moral ambiguity, and the concrete setups (a faked-death chosen one versus a hero taking the blame) do not share a specific idea.",
+    "evidence_a": "The chosen one found alive in his tomb",
+    "evidence_b": "The hero taking the blame for Harvey Dent's murders",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap is only generic moral ambiguity and a hidden truth about a hero, which fits many works.",
+    "spoiler": false
+  }
+}

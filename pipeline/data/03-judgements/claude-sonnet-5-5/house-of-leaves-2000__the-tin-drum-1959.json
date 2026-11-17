@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__the-tin-drum-1959",
+  "a": "house-of-leaves-2000",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Johnny Truant buries a dead man's manuscript under his own footnotes and tangents. Oskar, writing from his asylum room, narrates his own guilt as if he were a bystander. Each uses the telling to dodge responsibility.",
+    "evidence_a": "Johnny Truant's deteriorating personal footnotes on the dead man's manuscript",
+    "evidence_b": "Oskar's confession written in the asylum, narrated as a bystander",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many unreliable narrators use storytelling as evasion, and Johnny's evasion is about his own life while Oskar's is about guilt for deaths.",
+    "spoiler": false
+  }
+}

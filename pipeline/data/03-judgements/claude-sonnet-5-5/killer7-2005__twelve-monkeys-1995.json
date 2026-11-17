@@ -1,0 +1,25 @@
+{
+  "pair": "killer7-2005__twelve-monkeys-1995",
+  "a": "killer7-2005",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared fatalism, that choices change nothing, rests on each work's ending and is a broad stance, so the link is too generic and spoiler-bound to earn a line.",
+    "evidence_a": "Final binary choice with the same catastrophe either way",
+    "evidence_b": "The traveler's actions fulfilling the past he tried to change",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fatalism about outcomes is common to many conspiracy and time-loop stories, and the concrete anchors are late reveals.",
+    "spoiler": false
+  }
+}

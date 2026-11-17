@@ -1,0 +1,25 @@
+{
+  "pair": "band-of-brothers-2001__the-picture-of-dorian-gray-1890",
+  "a": "band-of-brothers-2001",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A wartime ensemble about loyalty and a hedonist's moral decay share no specific idea, only the generic cost of violence or guilt, so the pairing fails the swap test.",
+    "evidence_a": "Easy Company's bond in the frozen foxholes",
+    "evidence_b": "Dorian's portrait that ages in a locked room",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both are framed as testimony of moral cost, but that link is too loose to hold up.",
+    "spoiler": false
+  }
+}

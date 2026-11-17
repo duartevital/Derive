@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__super-mario-world-1990",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both hide extra content behind exploration, but the upside-down castle is a mandatory second half while Super Mario World's secret region is optional, and the moods and looks differ, so the link is only generic reward for curiosity.",
+    "evidence_a": "The upside-down castle",
+    "evidence_b": "Secret exits and the late hidden region",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many exploration games hide content behind secrets, and the two structures serve different purposes here.",
+    "spoiler": false
+  }
+}

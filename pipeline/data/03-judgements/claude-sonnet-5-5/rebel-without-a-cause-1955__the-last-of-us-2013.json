@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__the-last-of-us-2013",
+  "a": "rebel-without-a-cause-1955",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a makeshift parent-child bond, but this is a common theme, and the handling differs: a teen's pretend household after neglect versus a grieving father's survival journey.",
+    "evidence_a": "The pretend household in the abandoned mansion",
+    "evidence_b": "Joel's grief redirected onto Ellie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Surrogate family is a widespread trope and the two works treat it in unrelated ways and tones.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__the-colour-of-magic-1983",
+  "a": "rick-and-morty-2013",
+  "b": "the-colour-of-magic-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The cynical-guide-and-naive-companion pairing and the comic cosmic indifference are shared, but they fit many comic adventure duos, and the tones differ (Rick's bleak nihilism and ache versus Pratchett's affectionate, dread-free parody).",
+    "evidence_a": "Rick, the nihilist genius, and anxious Morty",
+    "evidence_b": "Rincewind, the cowardly wizard, and tourist Twoflower",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Mismatched tones and a generic odd-couple structure make this a category link, not a specific shared idea.",
+    "spoiler": false
+  }
+}

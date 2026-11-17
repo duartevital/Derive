@@ -1,0 +1,25 @@
+{
+  "pair": "jurassic-park-1993__vertigo-1958",
+  "a": "jurassic-park-1993",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Jurassic Park's engineered dinosaurs escaping control and Vertigo's obsession with a staged woman share no specific idea beyond both being suspense films with a slow-built payoff.",
+    "evidence_a": "Female-only dinosaur breeding that fails",
+    "evidence_b": "Scottie remaking Judy into Madeleine",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are about fabricated things that outrun their makers, but this is too loose and fails the swap test.",
+    "spoiler": false
+  }
+}

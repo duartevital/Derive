@@ -1,0 +1,25 @@
+{
+  "pair": "the-americans-2013__the-sopranos-1999",
+  "a": "the-americans-2013",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Philip and Elizabeth Jennings hide their work from their children inside a suburban home. Tony Soprano's family eats well on violence his wife Carmela chooses not to name. In each, the kitchen table carries the threat.",
+    "evidence_a": "Philip and Elizabeth Jennings's suburban home as cover",
+    "evidence_b": "Tony and Carmela Soprano's comfortable suburban household and kitchen",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Any prestige drama about a criminal or secret life in the suburbs, such as Breaking Bad, would fit the same line.",
+    "spoiler": false
+  }
+}

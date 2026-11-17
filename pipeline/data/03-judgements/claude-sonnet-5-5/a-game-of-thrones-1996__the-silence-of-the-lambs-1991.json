@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-silence-of-the-lambs-1991",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and end with an open threat, but the courtly scheming in a feudal realm and the cell-bound duels with Hannibal Lecter share only a generic tone and unresolved ending.",
+    "evidence_a": "Scheming under courtesy in the southern court",
+    "evidence_b": "Hannibal Lecter's soft-spoken politeness in the glass-walled cell",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread and an unresolved ending describe countless thrillers and epics, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

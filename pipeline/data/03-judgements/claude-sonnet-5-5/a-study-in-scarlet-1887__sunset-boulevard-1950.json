@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__sunset-boulevard-1950",
+  "a": "a-study-in-scarlet-1887",
+  "b": "sunset-boulevard-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a first-person narrator and a late-revealed backstory, but this is a common structure, and the themes, tone and look of Holmes's London and the Utah backstory share nothing specific with Norma Desmond's decaying mansion.",
+    "evidence_a": "Watson's account, then the Utah backstory",
+    "evidence_b": "Joe's voice-over from the pool",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared narrator and flashback structure is too generic to need a line.",
+    "spoiler": false
+  }
+}

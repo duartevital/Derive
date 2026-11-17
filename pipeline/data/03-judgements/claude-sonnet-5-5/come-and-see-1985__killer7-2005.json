@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__killer7-2005",
+  "a": "come-and-see-1985",
+  "b": "killer7-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and disorientation around violence, but Come and See is literal wartime atrocity and Killer7 is deadpan political conspiracy, so the shared mood is only generic unease.",
+    "evidence_a": "Flora's boy Flyora's shocked, deafened perception",
+    "evidence_b": "Laughing invisible enemies",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is generic dread and guilt, which fits many violent works, and the guilt link in Killer7 depends on a late reveal.",
+    "spoiler": false
+  }
+}

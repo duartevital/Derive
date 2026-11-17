@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__we-1924",
+  "a": "memories-of-murder-2003",
+  "b": "we-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are generic (creeping dread, an open ending, absurd humour), and the works differ in what drives them: Memories of Murder is about failed proof in a rural police hunt, while We is about engineered conformity in a glass city-state.",
+    "evidence_a": "Rain-soaked stakeouts in the rural town",
+    "evidence_b": "The narrator's deadpan journal in the glass city-state",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread, dark humour and unresolved endings are true of many works and tie these two together only loosely.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "metropolis-1927__parasite-2019",
+  "a": "metropolis-1927",
+  "b": "parasite-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Rank is fixed by height. Metropolis puts the idle rich in towers and pleasure gardens above workers in caverns. Parasite puts the Parks' hillside house above the Kims' flood-prone semi-basement flat, joined by staircases.",
+    "evidence_a": "The towers and pleasure gardens above the workers' caverns",
+    "evidence_b": "The Parks' hillside house above the Kims' semi-basement flat",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Class shown as vertical space is a common device, so the link is fairly obvious and not unique to these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "paprika-2006__the-maltese-falcon-1941",
+  "a": "paprika-2006",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are detective stories built around a sought object and a hidden culprit, but that is genre, and their tone, style and ideas about truth differ completely.",
+    "evidence_a": "Detective's repressed memory and stolen dream device",
+    "evidence_b": "Sam Spade and the black bird statuette",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared detective framing and a prize or device that drives the plot is only genre convention, with no distinct shared idea.",
+    "spoiler": false
+  }
+}

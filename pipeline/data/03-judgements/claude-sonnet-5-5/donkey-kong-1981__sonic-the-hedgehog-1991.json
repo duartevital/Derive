@@ -1,0 +1,25 @@
+{
+  "pair": "donkey-kong-1981__sonic-the-hedgehog-1991",
+  "a": "donkey-kong-1981",
+  "b": "sonic-the-hedgehog-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Shared traits like a taunting villain, thin plot and saturated colour are common to arcade-era platformers, and Sonic's rivalry with Mario is only an indirect link to Donkey Kong.",
+    "evidence_a": "The ape's sneer at failure",
+    "evidence_b": "The villain juggling the gems",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Many platformers share a mocking villain and minimal plot, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

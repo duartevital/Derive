@@ -1,0 +1,25 @@
+{
+  "pair": "jurassic-park-1993__oryx-and-crake-2003",
+  "a": "jurassic-park-1993",
+  "b": "oryx-and-crake-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Corporate gene-splicing with no foresight is shared subject matter, and Jurassic Park's accident-prone arc differs from Oryx and Crake's deliberate engineered extinction, so the link is mostly genre category.",
+    "evidence_a": "Park's amber DNA patched with frog genes",
+    "evidence_b": "Pigoons and rakunks sold by biotech compounds",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any bioengineering cautionary tale, such as Frankenstein or Never Let Me Go, would fit the same sentence.",
+    "spoiler": false
+  }
+}

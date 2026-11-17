@@ -1,0 +1,25 @@
+{
+  "pair": "the-maltese-falcon-1941__the-phantom-of-the-opera-1910",
+  "a": "the-maltese-falcon-1941",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Sam Spade's lie-filled hunt for the black bird and the Phantom's Gothic romance under the opera house share only a mystery frame, with no specific idea in common.",
+    "evidence_a": "Sam Spade's hunt for the black bird statuette",
+    "evidence_b": "The Phantom's lair beneath the opera house",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve deception and a dangerous romantic pull, but that is generic to mystery stories.",
+    "spoiler": false
+  }
+}

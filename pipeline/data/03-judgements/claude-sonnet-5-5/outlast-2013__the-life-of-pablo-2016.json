@@ -1,0 +1,25 @@
+{
+  "pair": "outlast-2013__the-life-of-pablo-2016",
+  "a": "outlast-2013",
+  "b": "the-life-of-pablo-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Outlast's helpless witness in a derelict asylum and Kanye West's gospel-meets-appetite collage share no concrete idea beyond loose themes of madness and religion, and they would not survive the swap test.",
+    "evidence_a": "Miles, the reporter with a night-vision camcorder",
+    "evidence_b": "The choir-led prayer opening and the wolves and lamb's wool",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both use religious imagery and madness, but handled in opposite ways: one is survival horror about powerlessness, the other is a swaggering confession of ego.",
+    "spoiler": false
+  }
+}

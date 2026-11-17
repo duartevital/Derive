@@ -1,0 +1,25 @@
+{
+  "pair": "coraline-2002__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "coraline-2002",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The doubled world and the child crossing a threshold are loose parallels, since Coraline's copied home lures and rots while Ocarina's two ages are a time skip, and the tones (domestic dread versus earnest myth) do not match.",
+    "evidence_a": "The other world behind the locked door",
+    "evidence_b": "The bright childhood and ruined adult versions of Hyrule",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any fantasy about a child entering a second world would fit this link, so it fails the swap test.",
+    "spoiler": false
+  }
+}

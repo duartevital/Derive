@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__once-upon-a-time-in-the-west-1968",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "once-upon-a-time-in-the-west-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a revenge-rooted villain and a quiet ending, but the gothic castle-crawl of Alucard's inverted fortress shares no specific handling with the Western's ritual of waiting and the railroad's arrival.",
+    "evidence_a": "Dracula's vengeance after his wife's execution",
+    "evidence_b": "Frank's childhood cruelty and the harmonica stranger's revenge",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Revenge, elegiac endings and a hero who withdraws are common to many works, so the pairing rests on shared category rather than a distinct idea.",
+    "spoiler": false
+  }
+}

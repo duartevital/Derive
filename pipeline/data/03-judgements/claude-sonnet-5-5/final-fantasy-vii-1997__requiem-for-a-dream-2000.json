@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__requiem-for-a-dream-2000",
+  "a": "final-fantasy-vii-1997",
+  "b": "requiem-for-a-dream-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are generic escalating dread and a character living in a false self, which differ in kind (a fabricated persona versus addiction-fed fantasy) and do not make a specific shared idea.",
+    "evidence_a": "Cloud's false persona built from borrowed memories",
+    "evidence_b": "Sara's diet-pill fantasy of a television appearance",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Self-deception and escalating dread appear in countless works, and the two works handle them in unrelated ways.",
+    "spoiler": false
+  }
+}

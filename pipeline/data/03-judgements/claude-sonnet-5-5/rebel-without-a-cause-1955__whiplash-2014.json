@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__whiplash-2014",
+  "a": "rebel-without-a-cause-1955",
+  "b": "whiplash-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Rebel Without a Cause is about adults who refuse to set limits, while Whiplash is about a mentor who sets cruel ones, so the shared note of young men proving themselves under pressure is too general to hold.",
+    "evidence_a": "Jim Stark begging his father to stand up to his mother",
+    "evidence_b": "Fletcher's humiliating tempo tests on Andrew",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The works treat authority in opposite ways, so any link between them is only a loose pairing of young men under pressure.",
+    "spoiler": false
+  }
+}

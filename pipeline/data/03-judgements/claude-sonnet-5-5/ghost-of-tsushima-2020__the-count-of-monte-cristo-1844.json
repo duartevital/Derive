@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-of-tsushima-2020__the-count-of-monte-cristo-1844",
+  "a": "ghost-of-tsushima-2020",
+  "b": "the-count-of-monte-cristo-1844",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who do you become once a new persona lets you do what your old self could not? Jin becomes the masked Ghost to fight the Mongols. Edmond Dantès becomes the Count to ruin his betrayers.",
+    "evidence_a": "Jin Sakai becoming the masked Ghost, spirit of vengeance",
+    "evidence_b": "Edmond Dantès' personas, ending as the Count of Monte Cristo",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Jin fights invaders in a public legend while Edmond hides behind aliases for private revenge, so the persona works differently in each, and many revenge stories share the idea.",
+    "spoiler": false
+  }
+}

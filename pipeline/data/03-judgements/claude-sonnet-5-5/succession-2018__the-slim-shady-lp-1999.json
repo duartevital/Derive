@@ -1,0 +1,25 @@
+{
+  "pair": "succession-2018__the-slim-shady-lp-1999",
+  "a": "succession-2018",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix profane comedy with underlying despair, but that is a broad tonal overlap, and one is about billionaire heirs while the other is about trailer-park poverty with no shared structure or idea.",
+    "evidence_a": "The Roy siblings' profane put-downs masking need for their father's approval",
+    "evidence_b": "Slim Shady's jokes over a minimum-wage life",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Acid comedy over hidden pain describes many works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-man-in-the-high-castle-1962__we-1924",
+  "a": "the-man-in-the-high-castle-1962",
+  "b": "we-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan irony and creeping dread under a totalitarian order, but that is shared genre texture, and the cores differ: authenticity and chance in one, engineered happiness and imagination in the other.",
+    "evidence_a": "Occupiers' reverence for trinkets and shop-counter etiquette",
+    "evidence_b": "Poetry read at executions and plans to equalise noses",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any dystopian novel with a dry ironic tone, such as Brave New World, would fit the same line.",
+    "spoiler": false
+  }
+}

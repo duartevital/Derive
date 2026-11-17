@@ -1,0 +1,25 @@
+{
+  "pair": "riven-1997__super-mario-world-1990",
+  "a": "riven-1997",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Riven's solitary, stately, unsettling islands and Super Mario World's bright, brisk, cheerful island map share only the game medium and an island setting, with opposite moods and looks.",
+    "evidence_a": "Riven's volcanic archipelago",
+    "evidence_b": "Super Mario World's seven-region island map",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both use a hidden-route structure where exploration unlocks new ground, but this is a generic game trait.",
+    "spoiler": false
+  }
+}

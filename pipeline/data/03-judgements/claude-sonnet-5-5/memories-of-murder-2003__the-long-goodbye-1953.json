@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__the-long-goodbye-1953",
+  "a": "memories-of-murder-2003",
+  "b": "the-long-goodbye-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Convenient confessions appear in both, but that is a common crime-genre trait, and the works differ in tone, structure and what drives the hero (proof-starved procedure versus loyalty to a friend).",
+    "evidence_a": "Police beat a confession out of a disabled young man",
+    "evidence_b": "Authorities accept a dead man's confession to avoid an inquest",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Authorities preferring a convenient culprit to the truth is a staple of crime fiction, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

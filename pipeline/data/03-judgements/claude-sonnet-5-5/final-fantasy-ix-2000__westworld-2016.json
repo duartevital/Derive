@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__westworld-2016",
+  "a": "final-fantasy-ix-2000",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared idea is manufactured beings asking whether their lives are their own, which fits most artificial-being stories, and the tones (warm fairytale versus cold, puzzling dread) pull apart.",
+    "evidence_a": "Vivi, a black-mage drone with a one-year lifespan",
+    "evidence_b": "Dolores and the park hosts with nightly memory resets",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about made beings finding selfhood would fit this line equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

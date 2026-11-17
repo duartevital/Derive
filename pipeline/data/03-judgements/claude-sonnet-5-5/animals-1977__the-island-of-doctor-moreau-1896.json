@@ -1,0 +1,25 @@
+{
+  "pair": "animals-1977__the-island-of-doctor-moreau-1896",
+  "a": "animals-1977",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the beast in people nature, or something a system imposes? Animals sorts society into predatory dogs, despotic pigs and docile sheep. Moreau's island forces surgically made creatures to chant a Law against animal behaviour.",
+    "evidence_a": "Dogs, pigs and sheep as social classes",
+    "evidence_b": "The chanted Law imposed on Dr Moreau's hybrid creatures",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The works use animals in opposite directions, one as a metaphor for class and the other as literal vivisected beasts, so the shared question may be looser than it sounds.",
+    "spoiler": false
+  }
+}

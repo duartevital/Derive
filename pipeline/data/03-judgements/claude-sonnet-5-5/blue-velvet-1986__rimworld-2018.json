@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__rimworld-2018",
+  "a": "blue-velvet-1986",
+  "b": "rimworld-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark humor with sudden violence, but that is a broad tonal category, and Blue Velvet's suburban rot and voyeurism have no real counterpart in RimWorld's systemic colony drama.",
+    "evidence_a": "Frank's sobbing-to-rage violence amid small-town calm",
+    "evidence_b": "Colonist breakdowns cascading into farcical disasters",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Deadpan absurdity beside brutality fits many works, so the pairing rests on a generic tonal overlap.",
+    "spoiler": false
+  }
+}

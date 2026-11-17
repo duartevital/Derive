@@ -1,0 +1,25 @@
+{
+  "pair": "close-encounters-of-the-third-kind-1977__the-wizard-of-oz-1939",
+  "a": "close-encounters-of-the-third-kind-1977",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works treat home and the unknown in opposite ways, and the overlaps (hidden authority, wonder, childlike openness) are too loosely handled to form one specific shared idea.",
+    "evidence_a": "Roy's obsession with the mountain shape and the army's fake nerve-gas cover story",
+    "evidence_b": "Dorothy's yellow road and the Wizard behind the curtain",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve official deception around a marvel, but that is a loose parallel and the stories use it to opposite ends.",
+    "spoiler": false
+  }
+}

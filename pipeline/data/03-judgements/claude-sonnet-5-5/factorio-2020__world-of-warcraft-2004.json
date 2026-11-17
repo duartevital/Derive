@@ -1,0 +1,25 @@
+{
+  "pair": "factorio-2020__world-of-warcraft-2004",
+  "a": "factorio-2020",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared compulsive one-more-step loop holds for nearly any progression game, so swapping in another such game leaves the claim true, and the rest of each work (factory building versus faction questing) differs.",
+    "evidence_a": "Factorio's \"one more expansion\" loop",
+    "evidence_b": "World of Warcraft's task, reward and upgrade loop",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Compulsive progression loops are a staple of the whole genre, so this pairing says nothing specific to these two.",
+    "spoiler": false
+  }
+}

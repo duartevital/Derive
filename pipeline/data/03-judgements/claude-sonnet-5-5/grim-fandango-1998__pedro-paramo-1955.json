@@ -1,0 +1,25 @@
+{
+  "pair": "grim-fandango-1998__pedro-paramo-1955",
+  "a": "grim-fandango-1998",
+  "b": "pedro-paramo-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can absolution be bought? In Grim Fandango, Manny Calavera sells afterlife passage like a travel package that insiders counterfeit. In Pedro Páramo, the landowner pays gold for absolution and the church takes it.",
+    "evidence_a": "Manny Calavera selling premium passage tickets that insiders forge and hoard",
+    "evidence_b": "Gold coins paid to the priest for absolution",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The tones differ sharply, a wry noir comedy versus barren despair, and the shared idea of corrupt salvation is a common religious satire motif.",
+    "spoiler": false
+  }
+}

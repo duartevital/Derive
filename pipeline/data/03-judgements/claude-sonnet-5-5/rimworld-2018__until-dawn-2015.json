@@ -1,0 +1,25 @@
+{
+  "pair": "rimworld-2018__until-dawn-2015",
+  "a": "rimworld-2018",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Does a death weigh more when nothing can be undone? RimWorld's no-reload mode turns a colonist's loss into a fact. Until Dawn's strict no-reload rule does the same, so guilt lands on whoever chose.",
+    "evidence_a": "RimWorld's mode where nothing can be taken back, versus freely reversible mistakes",
+    "evidence_b": "Until Dawn's strict no-reload rule making every decision permanent",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Permadeath and no-reload rules are common in games, and in RimWorld it is an optional mode while in Until Dawn it is the fixed design.",
+    "spoiler": false
+  }
+}

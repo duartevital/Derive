@@ -1,0 +1,25 @@
+{
+  "pair": "the-eminem-show-2002__the-marshall-mathers-lp-2000",
+  "a": "the-eminem-show-2002",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone who is always watched ever stop performing? The Eminem Show builds a hall of mirrors from a life under constant watch. The Marshall Mathers LP asks which self is real, the Slim Shady mask or the man.",
+    "evidence_a": "The hall of mirrors, a life broadcast to an audience",
+    "evidence_b": "The Slim Shady mask versus the named private man",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "These are two albums by one artist working the same obsession, so the pairing is obvious and mostly restates the shared creator.",
+    "spoiler": false
+  }
+}

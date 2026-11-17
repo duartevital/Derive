@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__mass-effect-3-2012",
+  "a": "mass-effect-2007",
+  "b": "mass-effect-3-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared 50,000-year extinction cycle and machine race are just series continuity between a game and its sequel, and the stronger echo (enemy-offered solutions) depends on late reveals.",
+    "evidence_a": "The 50,000-year harvest cycle",
+    "evidence_b": "The machine race culling civilization every 50,000 years",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is an obvious same-franchise pairing, and any shared idea is explained by the sequel relationship rather than a separate insight.",
+    "spoiler": false
+  }
+}

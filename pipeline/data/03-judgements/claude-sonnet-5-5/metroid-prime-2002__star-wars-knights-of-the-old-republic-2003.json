@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__star-wars-knights-of-the-old-republic-2003",
+  "a": "metroid-prime-2002",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Metroid Prime is a solitary scan-and-explore story about reading a dead civilization, while Knights of the Old Republic is a companion-driven moral story about a erased identity, so only loose structural echoes like gated worlds and a mirrored final enemy overlap.",
+    "evidence_a": "Samus scanning ruins of the vanished bird-like civilization",
+    "evidence_b": "The protagonist's wiped memory and light or dark path tallies",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The mirrored-enemy and collect-the-fragments overlaps are generic game structure and do not share a specific idea.",
+    "spoiler": false
+  }
+}

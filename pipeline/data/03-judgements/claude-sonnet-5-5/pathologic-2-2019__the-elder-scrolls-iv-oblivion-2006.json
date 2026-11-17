@@ -1,0 +1,25 @@
+{
+  "pair": "pathologic-2-2019__the-elder-scrolls-iv-oblivion-2006",
+  "a": "pathologic-2-2019",
+  "b": "the-elder-scrolls-iv-oblivion-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a costly sacrifice to save a realm, but that is generic fantasy territory, and the handling is opposite: Pathologic 2 squeezes the player with scarcity and a clock, while Oblivion lets the crisis wait indefinitely.",
+    "evidence_a": "Triage under scarcity in the plague town",
+    "evidence_b": "Freedom to wander off during the Oblivion crisis",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared sacrifice-to-save-the-realm idea is common to many fantasy works and does not tie these two together.",
+    "spoiler": false
+  }
+}

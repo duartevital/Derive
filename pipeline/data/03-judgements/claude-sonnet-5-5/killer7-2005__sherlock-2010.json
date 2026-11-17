@@ -1,0 +1,25 @@
+{
+  "pair": "killer7-2005__sherlock-2010",
+  "a": "killer7-2005",
+  "b": "sherlock-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Killer7's one body holding seven killer personae and Sherlock's self-declared sociopath share no specific idea beyond a loose interest in fractured identity, and their moods and structures differ.",
+    "evidence_a": "Harman Smith, the old man who becomes seven killers",
+    "evidence_b": "Sherlock, who calls himself a high-functioning sociopath",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a hidden gap between a character's self-image and what he really is, but this is too generic to hold up.",
+    "spoiler": false
+  }
+}

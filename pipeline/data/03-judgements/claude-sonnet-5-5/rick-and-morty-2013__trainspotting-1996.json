@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__trainspotting-1996",
+  "a": "rick-and-morty-2013",
+  "b": "trainspotting-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Rick's gross-out adventures stay funny until a sudden moment of family loneliness lands hard. Renton's toilet ordeal in Trainspotting plays as a comic set piece, then withdrawal hallucinations bring real fear.",
+    "evidence_a": "Rick's flippant gross-out adventures interrupted by sincere family loneliness",
+    "evidence_b": "Renton's toilet ordeal and withdrawal hallucinations",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Comedy that curdles into dread is common to many dark comedies, so the shared mood is fairly broad.",
+    "spoiler": false
+  }
+}

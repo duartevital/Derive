@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__the-maltese-falcon-1941",
+  "a": "double-indemnity-1944",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap of a femme fatale, clipped hard-boiled dialogue and shadowed monochrome interiors is classic noir genre, and the male-loyalty-over-desire link only appears through each ending.",
+    "evidence_a": "Walter Neff's bond with his boss Keyes",
+    "evidence_b": "Sam Spade's debt to his murdered partner",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any two classic noirs with a femme fatale would pass this same test, so it is only genre resemblance.",
+    "spoiler": false
+  }
+}

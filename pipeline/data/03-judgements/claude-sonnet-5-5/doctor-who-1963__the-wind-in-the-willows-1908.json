@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__the-wind-in-the-willows-1908",
+  "a": "doctor-who-1963",
+  "b": "the-wind-in-the-willows-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared safe-but-spooky tone of the Daleks and the Wild Wood fits many children's classics, and the works otherwise differ in structure, theme and world.",
+    "evidence_a": "Cosy menace of the Daleks and hiding behind the sofa",
+    "evidence_b": "Gentle menace of the snowy Wild Wood",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cosy fright is a generic trait of British children's fiction, so the pair says little that is specific to these two.",
+    "spoiler": false
+  }
+}

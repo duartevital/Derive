@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__starship-troopers-1959",
+  "a": "slaughterhouse-five-1969",
+  "b": "starship-troopers-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are war novels with plain prose, but Vonnegut's ironic, fatalist grief and Heinlein's earnest, sermonizing militarism are opposites, so no shared idea beyond the war setting remains.",
+    "evidence_a": "\"So it goes\" refrain",
+    "evidence_b": "Classroom lectures on earned citizenship",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "The two could be framed as a contrast on war, but a contrast is not a shared idea.",
+    "spoiler": false
+  }
+}

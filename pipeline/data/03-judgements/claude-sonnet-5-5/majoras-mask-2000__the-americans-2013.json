@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-americans-2013",
+  "a": "majoras-mask-2000",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is disguise, since masks change how people treat Link and wigs change how people treat the spies, but this is a loose resemblance and the two works use it for different ends.",
+    "evidence_a": "Masks that transform the hero into other creatures",
+    "evidence_b": "Wigs and false personas of the deep-cover couple",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Disguise and dread are common to many works, and the game's masks are a gameplay tool for access while the series uses disguise to ask which self is true.",
+    "spoiler": false
+  }
+}

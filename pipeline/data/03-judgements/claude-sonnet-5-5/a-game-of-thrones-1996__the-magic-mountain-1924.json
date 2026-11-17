@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-magic-mountain-1924",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-magic-mountain-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Snow, cold air and a slow, dense telling are shared on the surface, but the works differ in what they do with them, one being a violent political saga and the other a languid sanatorium novel of ideas.",
+    "evidence_a": "The Wall and wolf pups in summer snow",
+    "evidence_b": "Hans Castorp's sanatorium and the blizzard",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Snowy settings and a late supernatural or dreamlike image are generic overlaps that do not describe a shared idea.",
+    "spoiler": false
+  }
+}

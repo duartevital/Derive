@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__the-haunting-of-hill-house-2018",
+  "a": "it-2017",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is childhood trauma and grief inside supernatural horror, which fits many horror works, and the two handle it differently, with a tailored monster in one and damage carried into adulthood in the other.",
+    "evidence_a": "The monster's private shape for each child, such as a dead sibling",
+    "evidence_b": "The siblings' different damage from one loss, such as gloves that block touch",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are childhood-trauma horror, so the link rests on genre and subject matter rather than a shared specific idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__the-lives-of-others-2006",
+  "a": "moon-2009",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a system's own agent quietly siding with the person it controls, but GERTY's help is programmed-level disclosure while Wiesler is changed by art, so the shared idea is too loose and relies on late turns.",
+    "evidence_a": "GERTY, the station AI that helps Sam",
+    "evidence_b": "Wiesler, the Stasi listener who sabotages his own file",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "An AI disclosing a secret and a man morally awakened by music are different arcs, and the pairing rests on late developments.",
+    "spoiler": false
+  }
+}

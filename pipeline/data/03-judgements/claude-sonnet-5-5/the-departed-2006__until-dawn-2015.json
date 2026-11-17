@@ -1,0 +1,25 @@
+{
+  "pair": "the-departed-2006__until-dawn-2015",
+  "a": "the-departed-2006",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry paranoid distrust, but in The Departed it comes from moles in a Boston crime and police war, while in Until Dawn it comes from slasher masks and false deaths, so the link is generic.",
+    "evidence_a": "Mutual mole hunt between Costigan and Sullivan",
+    "evidence_b": "Masked prankster and false deaths",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Paranoid suspicion is common to thrillers and horror, and the two works handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__the-turn-of-the-screw-1898",
+  "a": "pedro-paramo-1955",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are ghost stories with creeping dread and a newcomer entangled with the dead, but they handle it oppositely: Pedro Páramo treats spirits as matter-of-fact, while The Turn of the Screw keeps their reality unverifiable, so the link is genre.",
+    "evidence_a": "Juan Preciado meeting the murmuring dead of Comala",
+    "evidence_b": "The governess seeing figures on the tower and at the window",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both have a narrator who cannot be sure what the apparitions are, but that is a broad ghost-story trait and the profiles show opposite tones toward it.",
+    "spoiler": false
+  }
+}

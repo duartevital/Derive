@@ -1,0 +1,25 @@
+{
+  "pair": "arcane-2021__rebel-without-a-cause-1955",
+  "a": "arcane-2021",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature young people damaged by failing parents and brief tenderness between violence, but this is generic, and Arcane's class war, invention and sibling bond have no real counterpart in the 1950s suburban story.",
+    "evidence_a": "Vi and Jinx, orphaned sisters in Zaun",
+    "evidence_b": "Jim, Judy and Plato in the abandoned mansion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Absent parents and a pretend family are common in youth drama, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

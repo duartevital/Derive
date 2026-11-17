@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__enema-of-the-state-1999",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "enema-of-the-state-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.757,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ignatius's arrested adulthood is a pompous defense against a world he scorns, while the album's prolonged adolescence is a cheerful, sincere stance, so only the generic refusal to grow up is shared.",
+    "evidence_a": "Ignatius, thirty and living with his mother",
+    "evidence_b": "The album's prolonged adolescence and goofy humor",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works about immaturity would fit equally well, and the tone and motive on each side are opposite.",
+    "spoiler": false
+  }
+}

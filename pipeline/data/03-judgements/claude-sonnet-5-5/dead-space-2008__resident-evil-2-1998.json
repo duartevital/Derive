@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__resident-evil-2-1998",
+  "a": "dead-space-2008",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Institutional cover-up causing catastrophe and backstory told through found documents are common survival horror conventions, and the profiles' concrete elements (Dead Space's monolith and grief lure, Resident Evil 2's pharmaceutical company and rookie cop) do not meet on one specific idea.",
+    "evidence_a": "Church and government concealing the monolith",
+    "evidence_b": "Pharmaceutical company protected by a bribed police chief",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Corporate or state cover-up as the root of an outbreak fits a large share of survival horror, so the line would not tell anyone anything specific.",
+    "spoiler": false
+  }
+}

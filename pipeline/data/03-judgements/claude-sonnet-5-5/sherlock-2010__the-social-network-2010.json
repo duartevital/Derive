@@ -1,0 +1,25 @@
+{
+  "pair": "sherlock-2010__the-social-network-2010",
+  "a": "sherlock-2010",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does brilliance excuse the cost it puts on the people nearby? Sherlock, the self-styled sociopath, leans on Watson's loyalty. Mark Zuckerberg, who links millions but cannot keep his few friends, tests Eduardo's loyalty the same way.",
+    "evidence_a": "Sherlock, the self-described high-functioning sociopath, and Watson as his moral anchor",
+    "evidence_b": "Mark Zuckerberg, who builds a platform for connection but cannot keep his friends, and Eduardo",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many stories about cold geniuses with a loyal friend ask this, and the two works treat it in very different tones and with different outcomes.",
+    "spoiler": false
+  }
+}

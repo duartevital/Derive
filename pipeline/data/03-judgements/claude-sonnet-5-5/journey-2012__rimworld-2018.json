@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__rimworld-2018",
+  "a": "journey-2012",
+  "b": "rimworld-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Journey's wordless, anonymous pilgrimage and RimWorld's randomly driven colony survival share only being games about stranded people, with no specific shared idea.",
+    "evidence_a": "The traveler's anonymous chime-only companionship",
+    "evidence_b": "Stranded colonists and the escape ship countdown",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both involve a trek toward escape or a goal, but that is too generic to hold up against the swap test.",
+    "spoiler": false
+  }
+}

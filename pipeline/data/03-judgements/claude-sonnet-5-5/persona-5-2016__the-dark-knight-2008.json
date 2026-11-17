@@ -1,0 +1,25 @@
+{
+  "pair": "persona-5-2016__the-dark-knight-2008",
+  "a": "persona-5-2016",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Masked vigilantes who doubt their own methods is a shared genre premise, and the profiles handle it differently: Persona 5 mirrors heroes with villains, while The Dark Knight centres escalation and a noble lie.",
+    "evidence_a": "The Phantom Thieves' coercive heart-changing",
+    "evidence_b": "Batman's escalating fight with the Joker",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any vigilante story, such as Watchmen or Daredevil, would fit the same line, so it is only a category match.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__oldboy-2003",
+  "a": "a-study-in-scarlet-1887",
+  "b": "oldboy-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Why was this done? A word written in blood on a wall opens A Study in Scarlet. Dae-su's fifteen years in a sealed room open Oldboy. The motive stays hidden until an old wrong recasts the crime.",
+    "evidence_a": "The word scrawled in blood on a wall, with the killer's backstory told after the capture",
+    "evidence_b": "Dae-su's fifteen years in the sealed room, with the question moving from who to why",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Withholding a revenge motive until a late reveal is a common mystery device, so the link is looser than it sounds.",
+    "spoiler": false
+  }
+}

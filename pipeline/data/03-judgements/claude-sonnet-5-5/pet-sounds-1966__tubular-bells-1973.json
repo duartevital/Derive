@@ -1,0 +1,25 @@
+{
+  "pair": "pet-sounds-1966__tubular-bells-1973",
+  "a": "pet-sounds-1966",
+  "b": "tubular-bells-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "One mind builds an orchestra inside the studio. Brian Wilson writes and arranges every layer of Pet Sounds for hired players, with bells and vibraphone. Mike Oldfield plays and stacks nearly every part of Tubular Bells himself.",
+    "evidence_a": "Brian Wilson arranging and producing every layer with hired orchestral players",
+    "evidence_b": "Mike Oldfield layering dozens of tape tracks himself",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Wilson used hired session players while Oldfield played everything himself, and many studio-as-instrument works such as Sgt. Pepper would fit just as well.",
+    "spoiler": false
+  }
+}

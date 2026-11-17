@@ -1,0 +1,25 @@
+{
+  "pair": "the-silmarillion-1977__the-slim-shady-lp-1999",
+  "a": "the-silmarillion-1977",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.721,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The two works share no specific idea: one is an elegiac mythic chronicle of fallen glory and the other is a comic, resentful set of vignettes, so any link would be forced and generic.",
+    "evidence_a": "The three jewels and the oath to recover them",
+    "evidence_b": "Slim Shady, the alter ego",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a fall driven by grievance, but that is a broad category that fits countless works.",
+    "spoiler": false
+  }
+}

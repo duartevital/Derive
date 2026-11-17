@@ -1,0 +1,25 @@
+{
+  "pair": "on-the-road-1957__the-postman-always-rings-twice-1934",
+  "a": "on-the-road-1957",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have drifting narrators on American roads, but that is shared setting and type, since the Postman narrator's drifting ends in a murder plot and a courtroom while the Road narrator's ends in more travel.",
+    "evidence_a": "Sal's repeated cross-country trips",
+    "evidence_b": "The drifter thrown off a truck who settles at the roadside diner",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Restless drifters and a feverish pace are common to much American road fiction, and the two books treat them to opposite ends, so the link is only category.",
+    "spoiler": false
+  }
+}

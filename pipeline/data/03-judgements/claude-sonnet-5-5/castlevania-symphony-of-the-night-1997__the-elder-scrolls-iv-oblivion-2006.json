@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__the-elder-scrolls-iv-oblivion-2006",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "the-elder-scrolls-iv-oblivion-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are bloodline inheritance, stat accumulation and quiet farewells, which are common RPG and fantasy traits, and the bloodline handling differs (a cursed son's exile versus an heir's sacrifice to keep a barrier closed).",
+    "evidence_a": "Alucard, half-human son of the vampire lord",
+    "evidence_b": "Martin, the illegitimate priest-heir",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared bloodline, accumulation and farewell elements are generic genre features and do not make a specific, non-obvious connection.",
+    "spoiler": false
+  }
+}

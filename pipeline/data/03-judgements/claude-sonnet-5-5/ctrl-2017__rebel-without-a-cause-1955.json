@@ -1,0 +1,25 @@
+{
+  "pair": "ctrl-2017__rebel-without-a-cause-1955",
+  "a": "ctrl-2017",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ctrl is about a woman's love life and self-image told as private diary vignettes, while Rebel Without a Cause is about teenage conflict with failing parents, so the overlap stays at general youthful turmoil.",
+    "evidence_a": "The weekend-only secondary partner",
+    "evidence_b": "Jim begging his father to stand up",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both concern youthful insecurity and a craving for being cared for, but that is too generic to need a line between them.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__memories-of-murder-2003",
+  "a": "blue-velvet-1986",
+  "b": "memories-of-murder-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Laughter turns uneasy when comedy sits beside atrocity. Frank Booth weeps at a lip-synced ballad before he turns violent. Detective Park's slapstick police blundering stays funny until its cost to a vulnerable suspect shows.",
+    "evidence_a": "Frank Booth weeping at the lip-synced ballad before violence",
+    "evidence_b": "Detective Park's farcical police blundering and the beaten disabled suspect",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Dark comedy beside atrocity is common to many crime films, and the two works differ in source of the humor (kitsch sentiment versus bureaucratic farce).",
+    "spoiler": false
+  }
+}

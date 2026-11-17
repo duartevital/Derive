@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__donkey-kong-1981",
+  "a": "braid-2008",
+  "b": "donkey-kong-1981",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.739,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a rescue worth it if completing it never delivers what it promised? Donkey Kong's carpenter reaches the ape's top girder only to start climbing again. Braid's Tim chases a princess in a quest that ends up questioning the rescue itself.",
+    "evidence_a": "Tim pursuing the princess in Braid",
+    "evidence_b": "the carpenter climbing to the ape and restarting at higher difficulty",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The link is the well-known fact that Braid subverts the damsel-rescue platformer, and Donkey Kong's loop is a arcade design artifact more than a deliberate questioning of rescue.",
+    "spoiler": true
+  }
+}

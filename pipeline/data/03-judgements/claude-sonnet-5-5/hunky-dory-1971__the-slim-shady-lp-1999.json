@@ -1,0 +1,25 @@
+{
+  "pair": "hunky-dory-1971__the-slim-shady-lp-1999",
+  "a": "hunky-dory-1971",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both albums use personas, but Hunky Dory's restless shifting of masks and Slim Shady's single deniable rage alter ego are handled differently, and their moods and sounds diverge sharply.",
+    "evidence_a": "Masks and changing faces across the opening statement on change",
+    "evidence_b": "Slim Shady, the alter ego born from failure",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Persona use is a common pop and rap device, so the link is category-level and the two personas serve opposite purposes.",
+    "spoiler": false
+  }
+}

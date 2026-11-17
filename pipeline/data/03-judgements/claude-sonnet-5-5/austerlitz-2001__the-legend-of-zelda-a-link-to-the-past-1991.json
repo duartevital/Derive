@@ -1,0 +1,25 @@
+{
+  "pair": "austerlitz-2001__the-legend-of-zelda-a-link-to-the-past-1991",
+  "a": "austerlitz-2001",
+  "b": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Austerlitz is a slow, secondhand meditation on erased origins in archives, while A Link to the Past is a bright quest about restoring the lost, so only loose echoes like arks and lost family connect them.",
+    "evidence_a": "Austerlitz, who lost his origin when he was rescued as an infant",
+    "evidence_b": "The mirror world and the captives Link frees",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve recovering what was lost, but the handling is opposite: one denies restoration and the other grants it by a wish.",
+    "spoiler": false
+  }
+}

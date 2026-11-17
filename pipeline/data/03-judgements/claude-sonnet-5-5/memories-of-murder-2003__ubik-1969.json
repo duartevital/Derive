@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__ubik-1969",
+  "a": "memories-of-murder-2003",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark comedy with dread and end unresolved, but this is a generic tonal overlap, and the open questions differ (an unfindable killer versus who is dead).",
+    "evidence_a": "Farcical police blundering beside the murders",
+    "evidence_b": "Ubik spray-can sales pitches beside death",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dark comedy with dread and an open ending fits many works, so the line would not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

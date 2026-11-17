@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-catcher-in-the-rye-1951",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature cold settings and disillusionment with a corrupt world, but the tones, scales and handling differ, and the link is only a loose category.",
+    "evidence_a": "Ned Stark's rigid honour",
+    "evidence_b": "Holden's phoniness contempt",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The shared idea of idealists meeting a corrupt world is generic and would fit many works.",
+    "spoiler": false
+  }
+}

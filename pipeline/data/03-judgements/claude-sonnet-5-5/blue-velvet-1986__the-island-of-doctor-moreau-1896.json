@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__the-island-of-doctor-moreau-1896",
+  "a": "blue-velvet-1986",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared \"thin veneer over savagery\" idea is generic, and the works handle it oppositely: Blue Velvet's hometown hides rot that was always there, while Moreau's imposed humanity wears off.",
+    "evidence_a": "Insects swarming beneath the manicured lawn",
+    "evidence_b": "The hybrid creatures reverting to walking on all fours",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Civilisation as a veneer over cruelty fits countless works, and the mechanisms here differ: hidden rot versus engineered humanity decaying.",
+    "spoiler": false
+  }
+}

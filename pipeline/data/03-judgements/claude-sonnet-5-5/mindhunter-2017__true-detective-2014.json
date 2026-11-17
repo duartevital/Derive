@@ -1,0 +1,25 @@
+{
+  "pair": "mindhunter-2017__true-detective-2014",
+  "a": "mindhunter-2017",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Investigators whose private lives fray under a long case is a staple of crime drama, and the styles differ sharply, with Mindhunter clinical and restrained and True Detective florid and occult.",
+    "evidence_a": "Holden Ford's rapport with imprisoned killers distorting his judgment",
+    "evidence_b": "Rust Cohle and Marty Hart's 17-year pursuit",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an obvious genre pairing, and the shared cost-of-the-pursuit idea would fit almost any serious crime drama.",
+    "spoiler": false
+  }
+}

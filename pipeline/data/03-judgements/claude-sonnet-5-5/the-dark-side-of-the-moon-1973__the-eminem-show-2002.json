@@ -1,0 +1,25 @@
+{
+  "pair": "the-dark-side-of-the-moon-1973__the-eminem-show-2002",
+  "a": "the-dark-side-of-the-moon-1973",
+  "b": "the-eminem-show-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea is that fame damages the self, but it is a minor strand in the first album and a common theme in many albums about success, and the moods and sounds differ completely.",
+    "evidence_a": "Fame placed above the self, a bandmate left behind",
+    "evidence_b": "The hall of mirrors, a life broadcast to an audience",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fame wrecking the artist is a stock theme, and The Dark Side of the Moon is mainly about time, money and mortality, so the link would not hold if either album were swapped for another about success.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__stalker-shadow-of-chernobyl-2007",
+  "a": "horizon-zero-dawn-2017",
+  "b": "stalker-shadow-of-chernobyl-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Seekers of answers or wishes end up serving the power that offered them. Horizon's Eclipse cult follows a machine intelligence that promises knowledge. S.T.A.L.K.E.R.'s Monolith turns those who reach it into cultist guards.",
+    "evidence_a": "The masked Eclipse cult serving an AI that promises answers",
+    "evidence_b": "The Monolith wish-granting object that turns seekers into cultist guards",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The overlap is a loose parallel, since one cult follows a machine and the other is brainwashed by an artifact, and both games are obvious post-apocalyptic neighbours.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "rimworld-2018",
+  "qid": "Q19581568",
+  "title": "RimWorld",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/RimWorld",
+    "revision_id": 1385549365
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Narrative emerging from systems",
+        "note": "An algorithmic storyteller picks calamities and windfalls to shape tension, so the drama is authored by no one and is read into random events afterward."
+      },
+      {
+        "label": "Fragile community under pressure",
+        "note": "A handful of stranded people with randomized backgrounds and traits must feed, shelter and tolerate one another, and their mutual friction endangers them as much as raiders do."
+      },
+      {
+        "label": "Needs and breakdown",
+        "note": "Comfort, recreation, decent clothes and a place to sit are treated as survival necessities, and neglecting them produces fires, dazes and violence among the group."
+      },
+      {
+        "label": "Regression and advancement across isolation",
+        "note": "Societies cut off by slow interstellar travel range from Neolithic tribes to machine gods, and the colony climbs its own tech ladder from simple clothing to reactors."
+      },
+      {
+        "label": "Escape as the only resolution",
+        "note": "The sole exit is leaving the planet, and it demands a long defended countdown against desperate neighbors, so rescue costs as much as survival."
+      },
+      {
+        "label": "Undoable versus permanent loss",
+        "note": "A choice between freely reversible mistakes and a mode where nothing can be taken back changes whether a death is a setback or a fact."
+      }
+    ],
+    "questions": [
+      "Is a story still meaningful when no one intended it and chance alone selected its tragedies?",
+      "How much cruelty or collapse can a group absorb when its members' needs and temperaments are never fully satisfiable?",
+      "Is escape from a hostile frontier a victory if it means abandoning or exploiting everyone left behind?"
+    ],
+    "mood": [
+      {
+        "label": "Attached dread",
+        "note": "Affection for randomly generated individuals makes each incoming threat feel personal."
+      },
+      {
+        "label": "Slow-building tension with sudden shocks",
+        "note": "Quiet stretches of routine labor are punctured by raids, cold snaps or a colonist's breakdown."
+      },
+      {
+        "label": "Dark comic absurdity",
+        "note": "Mundane causes such as a bad mood, a missed meal or a failed taming attempt cascade into grim, almost farcical disasters."
+      },
+      {
+        "label": "Stubborn resourcefulness",
+        "note": "Recovery from loss comes through improvised building, trade and makeshift defenses rather than heroics."
+      }
+    ],
+    "aesthetic": "A flat, two-dimensional top-down map of small figures, buildings and terrain, read like a schematic with readable icons and meters. The texture is dense with data and incremental construction, moving from crude shelters and sandbags to turrets, panels and a starship. Pacing is adjustable and mostly calm, with abrupt bursts of violence and weather.",
+    "narrative": "There is no fixed plot: a storyteller algorithm with chosen temperament feeds in events, so each run builds its own rises and falls from a small stranded cast. Arcs are withheld until they happen, and the only fixed structure is an escape condition, such as building and defending a ship through a long startup countdown, after which the credits arrive. Variant endings differ by expansion, such as hosting a ruler, selling the colony, or destroying a machine hive.",
+    "world": "A far-future frontier planet at the edge of known space, where humanity is scattered across the galaxy without faster-than-light travel and societies have drifted into wildly different tech levels. Survivors are stranded among hostile factions, wild animals, and harsh weather.",
+    "symbols": [
+      "Stranded colonists",
+      "Mood meter",
+      "Escape ship countdown",
+      "Sandbag and turret defenses",
+      "Tamed animals",
+      "Storyteller personas"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Dark comic absurdity of cascading mundane disasters is an interpretive inference beyond the text.",
+      "Visual description (schematic icons, dense data look) is inferred from the top-down 2D description."
+    ]
+  }
+}

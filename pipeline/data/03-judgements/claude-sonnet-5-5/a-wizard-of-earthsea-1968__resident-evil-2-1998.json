@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__resident-evil-2-1998",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a relentless pursuer, which is a generic trope, and the two works differ in theme, mood and aesthetic, so the line would fail the swap test.",
+    "evidence_a": "The nameless shadow that pursues Ged",
+    "evidence_b": "The hulking coat-wearing pursuer dropped from the sky",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A pursuing menace appears in countless stories, and here it does different work: an inner shadow in one and a physical engineered monster in the other.",
+    "spoiler": false
+  }
+}

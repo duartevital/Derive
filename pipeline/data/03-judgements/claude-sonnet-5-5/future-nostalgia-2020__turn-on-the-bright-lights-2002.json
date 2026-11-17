@@ -1,0 +1,25 @@
+{
+  "pair": "future-nostalgia-2020__turn-on-the-bright-lights-2002",
+  "a": "future-nostalgia-2020",
+  "b": "turn-on-the-bright-lights-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both rework older music (disco and funk, British post-punk), but that is a generic revivalist trait shared by many albums, and their moods, polish and concerns (dance joy versus glacial dread) point in opposite directions.",
+    "evidence_a": "Disco strings and cowbells rebuilt with vocoder textures",
+    "evidence_b": "Post-punk and shoegaze lineage through an American lens",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any retro-minded album would fit this line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

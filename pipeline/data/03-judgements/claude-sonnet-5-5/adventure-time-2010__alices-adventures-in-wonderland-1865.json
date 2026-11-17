@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__alices-adventures-in-wonderland-1865",
+  "a": "adventure-time-2010",
+  "b": "alices-adventures-in-wonderland-1865",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair silly, dreamlike adventure with a darker undercurrent, but that fits many whimsical children's stories, and the specifics (a post-nuclear Ooo, Alice's size changes and the trial) point in different directions.",
+    "evidence_a": "Ooo's cheerful quests turning suddenly melancholy",
+    "evidence_b": "Alice's Wonderland with its beheading orders under the comedy",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared mood of cute surface over menace is generic to whimsical fantasy and does not rest on a distinctive shared element.",
+    "spoiler": false
+  }
+}

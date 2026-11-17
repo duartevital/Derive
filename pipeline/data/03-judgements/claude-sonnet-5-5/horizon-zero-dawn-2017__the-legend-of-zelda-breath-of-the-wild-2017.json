@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "horizon-zero-dawn-2017",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Aloy searches ancient recordings and relics to learn who she is. Link wakes with no memory and pieces his past together from recovered memories among dormant machines. Each identity is dug out of a fallen machine age.",
+    "evidence_a": "Aloy using her Focus earpiece to scan recordings and relics of the ancients",
+    "evidence_b": "Link, amnesiac after a hundred years, recovering optional memories near dormant Guardians and ruins",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Both are 2017 open-world games set in nature-reclaimed ruins with robotic animals, so this may be shared setting more than a shared idea.",
+    "spoiler": false
+  }
+}

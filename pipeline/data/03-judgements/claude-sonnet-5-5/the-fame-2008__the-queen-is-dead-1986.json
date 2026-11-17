@@ -1,0 +1,25 @@
+{
+  "pair": "the-fame-2008__the-queen-is-dead-1986",
+  "a": "the-fame-2008",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a pose any less real when it admits it is a pose? Gaga's \"Poker Face\" delivers its hedonism with a wink. Morrissey's \"Bigmouth Strikes Again\" casts him as a burning Joan of Arc and admits he enjoys it.",
+    "evidence_a": "\"Poker Face\" and its knowing, winking excess",
+    "evidence_b": "\"Bigmouth Strikes Again\" and the speaker as Joan of Arc at the stake",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Self-aware persona play is common in pop and rock, and the two albums handle it in opposite registers, glossy party versus gallows misery.",
+    "spoiler": false
+  }
+}

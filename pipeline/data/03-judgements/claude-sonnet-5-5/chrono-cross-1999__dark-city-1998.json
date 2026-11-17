@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-cross-1999__dark-city-1998",
+  "a": "chrono-cross-1999",
+  "b": "dark-city-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a self still yours once the things that prove it are stripped away? Serge is rejected by his allies after a body swap. John Murdoch wakes with no past, yet keeps acting like himself.",
+    "evidence_a": "Serge, rejected by allies after the body swap",
+    "evidence_b": "John Murdoch, amnesiac who still acts like himself",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two works strip identity differently (body and recognition versus injected memory), and many identity stories could fit the same framing.",
+    "spoiler": false
+  }
+}

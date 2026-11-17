@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-age-of-innocence-1920",
+  "a": "jane-eyre-1847",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is giving up the person you love integrity or a way of avoiding life? Jane Eyre leaves Rochester for conscience. Newland Archer renounces Ellen Olenska for duty. Each leaves open whether the sacrifice is noble or self-denying.",
+    "evidence_a": "Jane refusing Rochester's offer of a life together despite loving him",
+    "evidence_b": "Newland Archer giving up Ellen Olenska out of duty to his marriage",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Jane's refusal rests on faith and self-respect and is rewarded, while Archer's renunciation is mostly social conformity and ends in regret, so the two treat the question differently.",
+    "spoiler": false
+  }
+}

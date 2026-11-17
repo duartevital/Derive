@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__resident-evil-2-1998",
+  "a": "alien-1979",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea is a sinister corporation behind a monster outbreak, which is genre category, and the two handle it differently, with a hidden directive against the crew versus a bribed police chief.",
+    "evidence_a": "Hidden corporate directive and the ship's computer Mother",
+    "evidence_b": "Umbrella's bioweapon research and the bribed police chief",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Evil-corporation horror is shared by many works, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

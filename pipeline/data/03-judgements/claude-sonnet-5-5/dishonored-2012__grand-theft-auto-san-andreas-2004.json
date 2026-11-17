@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__grand-theft-auto-san-andreas-2004",
+  "a": "dishonored-2012",
+  "b": "grand-theft-auto-san-andreas-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is allies betraying the hero, but that is a common crime-and-intrigue beat and a late reveal in both, while the tone, setting and structure differ.",
+    "evidence_a": "The resistance that poisons the framed bodyguard",
+    "evidence_b": "The childhood friend who sold out Grove Street",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Betrayal by trusted allies is a stock plot turn, so the link would pass for many other pairs and it relies on a reveal.",
+    "spoiler": false
+  }
+}

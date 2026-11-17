@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__mass-effect-2007",
+  "a": "horizon-zero-dawn-2017",
+  "b": "mass-effect-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both decode a vanished civilisation's relics to learn of a machine threat, but that is a common science fiction setup, and the tone (hopeful wonder versus escalating dread) and the role of the machine differ.",
+    "evidence_a": "Aloy's Focus earpiece revealing recordings of the past",
+    "evidence_b": "The vision-bearing beacon left by the elder race",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Ancient-relic visions plus a rogue machine intelligence describe many games, so the link would pass for countless other pairs.",
+    "spoiler": false
+  }
+}

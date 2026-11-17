@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__brideshead-revisited-1945",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "brideshead-revisited-1945",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can anyone flee the faith that raised them? Stephen Dedalus renounces Catholicism yet recasts the artist as a priest. Sebastian Flyte runs from his devout mother's religion while Brideshead's image of a thread and hook keeps pulling.",
+    "evidence_a": "Stephen Dedalus recasting the artist as priest after abandoning the Church",
+    "evidence_b": "Sebastian Flyte fleeing his devout mother, and the thread and hook of divine pursuit",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are simply Catholic-upbringing novels, and Joyce treats the retained structure ironically while Waugh affirms grace, so the shared question is framed from opposite stances.",
+    "spoiler": false
+  }
+}

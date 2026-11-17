@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__chungking-express-1994",
+  "a": "arrival-2016",
+  "b": "chungking-express-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.745,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry bittersweet longing, but Arrival's hushed grief and cosmic first contact differ sharply from Chungking Express's playful, neon, restless urban whimsy, so no specific shared idea holds.",
+    "evidence_a": "Hushed melancholy around the dead daughter",
+    "evidence_b": "Wistful longing of the pineapple-tin man",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Bittersweet acceptance of loss is generic and the tonal and aesthetic registers of the two works are opposite.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "baba-is-you-2019__the-fame-2008",
+  "a": "baba-is-you-2019",
+  "b": "the-fame-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.713,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A puzzle game about rewriting rules and a pop album about self-invented fame share no specific idea beyond a loose notion of identity being constructed, which fits countless works.",
+    "evidence_a": "Word tiles forming sentences that redefine objects",
+    "evidence_b": "The poker face and self-projected fame",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Identity as a constructed statement (Baba's rewritable sentences) and fame as a self-declared aura could be linked, but the handling is entirely different and the link is forced.",
+    "spoiler": false
+  }
+}

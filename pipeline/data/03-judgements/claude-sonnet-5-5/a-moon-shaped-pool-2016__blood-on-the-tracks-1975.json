@@ -1,0 +1,25 @@
+{
+  "pair": "a-moon-shaped-pool-2016__blood-on-the-tracks-1975",
+  "a": "a-moon-shaped-pool-2016",
+  "b": "blood-on-the-tracks-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are albums about a long relationship ending, but that is shared subject matter, and their moods, sounds and structures differ too much for a specific shared idea.",
+    "evidence_a": "The backwards-running voice revealing 'half of my life'",
+    "evidence_b": "Blood on the Tracks' coded, time-shifting narratives of a failing marriage",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any two famous breakup albums would fit this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

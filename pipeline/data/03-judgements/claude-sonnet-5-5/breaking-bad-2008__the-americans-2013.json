@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-americans-2013",
+  "a": "breaking-bad-2008",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does protecting a family justify a double life that endangers it? Walter White cooks meth under the Heisenberg alias while his household stays in the dark. Philip and Elizabeth Jennings wear wigs and false names around their children.",
+    "evidence_a": "Walter White's Heisenberg alias and hat, hidden from his suburban household",
+    "evidence_b": "Philip and Elizabeth Jennings' wigs and false identities in their suburban home",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious prestige-TV pairing, and the two shows frame the family question differently, one as personal ego and the other as loyalty to a state.",
+    "spoiler": false
+  }
+}

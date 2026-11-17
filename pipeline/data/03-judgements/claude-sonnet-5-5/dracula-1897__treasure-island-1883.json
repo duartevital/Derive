@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__treasure-island-1883",
+  "a": "dracula-1897",
+  "b": "treasure-island-1883",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are only Victorian-era adventure, rising dread and a hidden threat, and neither pairs a concrete shared structure or idea that other adventure and horror stories wouldn't also satisfy.",
+    "evidence_a": "Dracula's assembled letters, diaries and logs",
+    "evidence_b": "Long John Silver, the charming cook",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both are 19th-century British novels with an unseen menace, but that is era and genre, not a shared idea.",
+    "spoiler": false
+  }
+}

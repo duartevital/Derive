@@ -1,0 +1,25 @@
+{
+  "pair": "rimworld-2018__the-sims-2000",
+  "a": "rimworld-2018",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Small daily needs decide whether a household survives. RimWorld's colonists break down when the mood meter sinks from a missed meal or a bare floor. The Sims' draining need meters push neglected figures toward the same collapse.",
+    "evidence_a": "RimWorld's colonist mood meter and breakdowns",
+    "evidence_b": "The Sims' draining need meters",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is an obvious pairing, and any colony or life sim with need meters, such as Dwarf Fortress, would fit the same sentence.",
+    "spoiler": false
+  }
+}

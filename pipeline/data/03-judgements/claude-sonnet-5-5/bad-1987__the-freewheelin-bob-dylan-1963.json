@@ -1,0 +1,25 @@
+{
+  "pair": "bad-1987__the-freewheelin-bob-dylan-1963",
+  "a": "bad-1987",
+  "b": "the-freewheelin-bob-dylan-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are suites of self-contained songs with a moral appeal, but Bad's glossy swagger and Freewheelin's sparse topical protest share no specific idea that other albums wouldn't also fit.",
+    "evidence_a": "\"Man in the Mirror\" self-reform homily",
+    "evidence_b": "\"A Hard Rain's a-Gonna Fall\" apocalyptic catalogue",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Posture as armour (swagger, humor) is a loose parallel that fits many pop and folk records.",
+    "spoiler": false
+  }
+}

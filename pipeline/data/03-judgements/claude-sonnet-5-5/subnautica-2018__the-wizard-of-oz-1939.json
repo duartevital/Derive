@@ -1,0 +1,25 @@
+{
+  "pair": "subnautica-2018__the-wizard-of-oz-1939",
+  "a": "subnautica-2018",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A stranded survivor wanting to get home is shared, but that is a broad premise, and the two works differ in tone, structure and ideas (inherited quarantine versus qualities already possessed).",
+    "evidence_a": "The survivor of the crashed ship building a rocket to leave",
+    "evidence_b": "Dorothy seeking the way home along the yellow road",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Being stranded in a strange world and wanting to return home fits countless stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-age-of-innocence-1920__the-joshua-tree-1987",
+  "a": "the-age-of-innocence-1920",
+  "b": "the-joshua-tree-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Withheld release links Newland Archer's unconsummated love to the album's slow builds, but one is ironic romantic restraint and the other earnest spiritual searching, so the overlap is generic unfulfilled longing.",
+    "evidence_a": "Newland Archer's refused consummation",
+    "evidence_b": "Slow builds that withhold release",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Unfulfilled longing is common to countless works, and the tones (ironic versus earnest) and the objects of longing (a woman versus faith) differ.",
+    "spoiler": false
+  }
+}

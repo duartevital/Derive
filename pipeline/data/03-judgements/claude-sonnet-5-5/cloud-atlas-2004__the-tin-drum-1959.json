@@ -1,0 +1,25 @@
+{
+  "pair": "cloud-atlas-2004__the-tin-drum-1959",
+  "a": "cloud-atlas-2004",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.74,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Cloud Atlas passes testimony down a chain of readers who distort it, while The Tin Drum is one narrator's self-contradicting confession, so the shared idea of unreliable accounts is too loose to hold.",
+    "evidence_a": "Chain of mediated stories that becomes a sacred text",
+    "evidence_b": "Oskar's asylum confession with contradictory versions",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Distortion across many retellings and a single narrator lying about his own life are different mechanisms, and the pairing would fit many works with unreliable narration.",
+    "spoiler": false
+  }
+}

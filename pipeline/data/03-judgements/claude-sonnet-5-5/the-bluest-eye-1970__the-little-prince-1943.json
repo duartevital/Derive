@@ -1,0 +1,25 @@
+{
+  "pair": "the-bluest-eye-1970__the-little-prince-1943",
+  "a": "the-bluest-eye-1970",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only a loose contrast between children's perception and adult blindness, and they handle it in opposite ways, a fable of cherished uniqueness against a story of imported self-hatred.",
+    "evidence_a": "The primer family text that dissolves",
+    "evidence_b": "The rose under a glass globe",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on a generic child versus adult framing and would fit many books that use a childlike voice.",
+    "spoiler": false
+  }
+}

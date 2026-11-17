@@ -1,0 +1,25 @@
+{
+  "pair": "chungking-express-1994__to-the-moon-2011",
+  "a": "chungking-express-1994",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Objects carrying unspoken feeling is common to many melancholy love stories, and here the uses differ: the pineapple cans stand in for a lost lover, while the paper rabbits are messages aimed at one partner.",
+    "evidence_a": "Cans of pineapple with an expiry date",
+    "evidence_b": "Paper rabbits folded for a spouse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea of objects holding love is generic, and the two works use objects for opposite purposes.",
+    "spoiler": false
+  }
+}

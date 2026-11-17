@@ -1,0 +1,25 @@
+{
+  "pair": "brideshead-revisited-1945__the-office-2005",
+  "a": "brideshead-revisited-1945",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Brideshead's elegiac look back at a vanishing aristocratic house shares no specific idea with The Office's deadpan cringe comedy in a drab paper branch, so only broad notions of longing and disappointment overlap.",
+    "evidence_a": "The requisitioned great house and its chapel",
+    "evidence_b": "Scranton-style paper branch with direct glances at the camera",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve yearning and disappointment, but that is generic and the tone, setting and structure differ completely.",
+    "spoiler": false
+  }
+}

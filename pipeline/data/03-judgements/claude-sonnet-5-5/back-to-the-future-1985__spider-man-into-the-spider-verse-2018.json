@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__spider-man-into-the-spider-verse-2018",
+  "a": "back-to-the-future-1985",
+  "b": "spider-man-into-the-spider-verse-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a teenager and an upbeat, triumphant arc, but Marty's time-travel fix of his parents' past and Miles's inherited Spider-Man mantle are different ideas, so the link stays at generic teen-hero uplift.",
+    "evidence_a": "Marty engineering his parents' first kiss",
+    "evidence_b": "Miles making his own costume",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared triumphant mood and teen protagonists are true of countless adventure films, so the line tells nobody anything specific.",
+    "spoiler": false
+  }
+}

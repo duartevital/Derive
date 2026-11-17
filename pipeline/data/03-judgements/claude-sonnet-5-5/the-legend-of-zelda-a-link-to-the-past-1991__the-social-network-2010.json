@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-a-link-to-the-past-1991__the-social-network-2010",
+  "a": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose motifs like betrayal from within and a loss-undoing ending, with no comparable handling, so the link would hold for many fantasy quests and many founder dramas.",
+    "evidence_a": "The wizard who usurps the throne",
+    "evidence_b": "The founding friendship betrayed",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Betrayal by a trusted insider is too generic a motif to distinguish these two works from countless others.",
+    "spoiler": false
+  }
+}

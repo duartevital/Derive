@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-world-1990__the-legend-of-zelda-1986",
+  "a": "super-mario-world-1990",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Poking at every corner is the real reward. Super Mario World hides keys and secret exits that skip whole regions. The Legend of Zelda hides passages behind rocks and trees, with no one telling you where.",
+    "evidence_a": "Keys and secret exits that skip regions",
+    "evidence_b": "Secret passages behind rocks and trees",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Hidden secrets are common to many Nintendo and other adventure games, and Mario's are optional shortcuts while Zelda's are needed to progress.",
+    "spoiler": false
+  }
+}

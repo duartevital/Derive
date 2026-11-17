@@ -1,0 +1,25 @@
+{
+  "pair": "the-age-of-innocence-1920__the-last-unicorn-1968",
+  "a": "the-age-of-innocence-1920",
+  "b": "the-last-unicorn-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared elegiac ache over an unfulfilled love is real but generic, and the settings, tone and handling differ too much for a specific link.",
+    "evidence_a": "Newland's refusal to climb the stairs",
+    "evidence_b": "the unicorn's regret after returning to her original form",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Unrequited longing with elegiac regret fits many romances and fantasies, so the swap test fails.",
+    "spoiler": false
+  }
+}

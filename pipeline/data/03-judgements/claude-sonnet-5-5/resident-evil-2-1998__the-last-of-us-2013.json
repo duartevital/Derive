@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-2-1998__the-last-of-us-2013",
+  "a": "resident-evil-2-1998",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared scarcity dread and the protector-of-a-stranger setup are common to survival horror, and the works differ in tone, since RE2 is pulpy conspiracy melodrama and The Last of Us is grief-driven moral tragedy.",
+    "evidence_a": "Limited ammunition forcing fight-or-flee choices",
+    "evidence_b": "Hushed scavenging broken by brutal violence",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any survival horror with scarce resources and an infected world would fit this same line.",
+    "spoiler": false
+  }
+}

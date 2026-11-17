@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__stardew-valley-2016",
+  "a": "final-fantasy-ix-2000",
+  "b": "stardew-valley-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are cozy and nostalgic with a thread of melancholy, but that is a broad comfort-game quality, and FFIX's manufactured souls and mortality have no counterpart in Stardew's farm-and-town loop.",
+    "evidence_a": "Warm, whimsical melancholy of the party and Vivi",
+    "evidence_b": "Cosy nostalgia with mild loneliness on the inherited farm",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared warmth-with-grief mood would fit many cozy or retro-styled games, so it fails the swap test.",
+    "spoiler": false
+  }
+}

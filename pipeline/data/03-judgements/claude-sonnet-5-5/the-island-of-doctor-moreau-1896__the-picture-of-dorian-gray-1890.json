@@ -1,0 +1,25 @@
+{
+  "pair": "the-island-of-doctor-moreau-1896__the-picture-of-dorian-gray-1890",
+  "a": "the-island-of-doctor-moreau-1896",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is conscience anything more than fear of consequences? The chanted Law on Moreau's island is enforced by the threat of the operating room. Dorian Gray's portrait carries his sins' marks, leaving him nothing to fear.",
+    "evidence_a": "The chanted Law enforced by threat of the operating room",
+    "evidence_b": "Dorian's portrait that absorbs his vices and ageing",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two set-ups differ: Moreau's creatures are policed by an external enforcer while Dorian's consequences are displaced onto an object, so the shared question is somewhat forced and the pairing is an obvious same-era one.",
+    "spoiler": false
+  }
+}

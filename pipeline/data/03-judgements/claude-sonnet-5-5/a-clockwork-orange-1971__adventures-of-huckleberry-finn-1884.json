@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__adventures-of-huckleberry-finn-1884",
+  "a": "a-clockwork-orange-1971",
+  "b": "adventures-of-huckleberry-finn-1884",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is goodness real when society installed it? Alex is forced into sickness at the thought of violence. Huck carries a taught conscience that tells him to betray Jim, and his own loyalty pulls the other way.",
+    "evidence_a": "Alex, made nauseous by forced-viewing conditioning",
+    "evidence_b": "Huck, torn between taught conscience and loyalty to Jim",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two run in opposite directions, since Alex's installed morality is a hollow good while Huck's installed conscience is a wrong one, so the shared question is loose.",
+    "spoiler": false
+  }
+}

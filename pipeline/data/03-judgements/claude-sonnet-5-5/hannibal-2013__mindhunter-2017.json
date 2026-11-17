@@ -1,0 +1,25 @@
+{
+  "pair": "hannibal-2013__mindhunter-2017",
+  "a": "hannibal-2013",
+  "b": "mindhunter-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you understand a killer's mind and stay unchanged? Will Graham, who mentally enacts each murder, sees his sanity fray. Holden Ford, who builds rapport with imprisoned killers, finds his judgment and arrogance distorted by the closeness.",
+    "evidence_a": "Will Graham mentally enacting killers' crimes",
+    "evidence_b": "Holden Ford's rapport with imprisoned killers",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing, and many crime dramas about profilers share the idea that empathy with killers corrodes the investigator.",
+    "spoiler": false
+  }
+}

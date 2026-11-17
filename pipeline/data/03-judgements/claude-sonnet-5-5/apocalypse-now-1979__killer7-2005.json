@@ -1,0 +1,25 @@
+{
+  "pair": "apocalypse-now-1979__killer7-2005",
+  "a": "apocalypse-now-1979",
+  "b": "killer7-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of states running covert killing behind a public spectacle is real but generic, and the spectacles point opposite ways (Wagner-scored air assault versus ceremonial nuclear disarmament), so the link is loose.",
+    "evidence_a": "Air assault staged with loudspeaker classical music",
+    "evidence_b": "Ceremonial destruction of nuclear weapons over covert election rigging",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any political conspiracy or war story pairs state spectacle with hidden violence, and here one spectacle celebrates war while the other celebrates peace.",
+    "spoiler": false
+  }
+}

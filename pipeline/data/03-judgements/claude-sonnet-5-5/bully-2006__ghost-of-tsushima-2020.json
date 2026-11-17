@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__ghost-of-tsushima-2020",
+  "a": "bully-2006",
+  "b": "ghost-of-tsushima-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both heroes protect the weak with methods their own side despises, but Bully's cartoon school-clique conquest and Tsushima's honor-versus-terror dilemma differ too much in what the methods cost, so the overlap is a generic anti-hero pattern.",
+    "evidence_a": "Jimmy beating clique leaders to stop bullying",
+    "evidence_b": "Jin using poison and terror against the Mongols",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fighting fire with fire and a betraying ally describe countless games, and Tsushima's issue is honor, not copying the enemy's cruelty.",
+    "spoiler": false
+  }
+}

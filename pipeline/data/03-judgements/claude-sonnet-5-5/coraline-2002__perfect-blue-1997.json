@@ -1,0 +1,25 @@
+{
+  "pair": "coraline-2002__perfect-blue-1997",
+  "a": "coraline-2002",
+  "b": "perfect-blue-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use a double, but Coraline's Other Mother is a lure that copies her parents, while Perfect Blue's double claims to be the authentic self, so the idea doesn't really match.",
+    "evidence_a": "The Other Mother, a button-eyed copy of Coraline's parents",
+    "evidence_b": "Mima's doppelgänger in an idol costume",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Doubles appear in many horror and thriller works, and here they serve different ideas: a seductive counterfeit home versus a fractured public identity.",
+    "spoiler": false
+  }
+}

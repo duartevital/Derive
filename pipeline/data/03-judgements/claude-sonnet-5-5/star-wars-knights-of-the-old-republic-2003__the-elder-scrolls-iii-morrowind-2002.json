@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-knights-of-the-old-republic-2003__the-elder-scrolls-iii-morrowind-2002",
+  "a": "star-wars-knights-of-the-old-republic-2003",
+  "b": "the-elder-scrolls-iii-morrowind-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a hero secretly used by an authority is real but generic for chosen-one RPGs, and it differs in kind (a wiped memory twist versus a openly suspected pawn), so it leans on a late reveal without enough specificity.",
+    "evidence_a": "The Jedi wiped the protagonist's memory and used them as a tracker",
+    "evidence_b": "The Emperor frees the prisoner as a possible pawn for the prophecy",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many chosen-one stories feature a hero manipulated by those in power, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

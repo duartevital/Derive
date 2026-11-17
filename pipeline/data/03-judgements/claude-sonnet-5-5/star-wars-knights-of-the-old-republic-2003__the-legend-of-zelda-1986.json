@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-knights-of-the-old-republic-2003__the-legend-of-zelda-1986",
+  "a": "star-wars-knights-of-the-old-republic-2003",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both quests gather scattered fragments, but this is a generic game structure, and the telling differs: Knights of the Old Republic is a guided story built on a reveal, while Zelda is an unguided open map.",
+    "evidence_a": "Star map fragments collected across worlds",
+    "evidence_b": "Eight scattered pieces of the sacred triangle",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Collecting fragments is a common quest device, and the two works differ in tone, guidance and what the collecting means.",
+    "spoiler": false
+  }
+}

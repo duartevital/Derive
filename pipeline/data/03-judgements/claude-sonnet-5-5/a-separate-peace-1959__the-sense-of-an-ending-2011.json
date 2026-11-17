@@ -1,0 +1,25 @@
+{
+  "pair": "a-separate-peace-1959__the-sense-of-an-ending-2011",
+  "a": "a-separate-peace-1959",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you trust your own account of a wrong done in youth? Gene, back at his school, can never confirm why he jounced the tree branch. Tony, retired and rereading his school years, suspects his memory has flattered him.",
+    "evidence_a": "Gene's ambiguous act at the tree over the river",
+    "evidence_b": "Tony's self-flattering memory of his school years and the bitter letter",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing of two English-language school-days retrospectives, and Gene knows he acted while Tony has actually forgotten what he did.",
+    "spoiler": true
+  }
+}

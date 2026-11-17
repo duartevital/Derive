@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__mirrors-edge-2008",
+  "a": "half-life-2-2004",
+  "b": "mirrors-edge-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a regime with a central tower and an ally who betrays the resistance, but that is shared dystopian setting and a late reveal, while the play, mood and look differ.",
+    "evidence_a": "The Citadel tower and the ally who spies for the occupiers",
+    "evidence_b": "The tallest tower as fortress and the betraying ally",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Totalitarian city, tower fortress and betrayal from within are stock dystopia elements that fit many other works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2-2010__mass-effect-3-2012",
+  "a": "mass-effect-2-2010",
+  "b": "mass-effect-3-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlap, imported choices that decide who lives, is just the shared series structure, so the link rests on the documented connection and adds nothing beyond it.",
+    "evidence_a": "Imported saves changing who is alive",
+    "evidence_b": "Choices carried over from earlier installments",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "These are consecutive entries in one series, so any shared idea is explained by the sequel relationship itself.",
+    "spoiler": false
+  }
+}

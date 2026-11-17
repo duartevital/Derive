@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__story-of-your-life-1998",
+  "a": "east-of-eden-1952",
+  "b": "story-of-your-life-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a fixed fate leave room to choose? Cal fears he inherited his mother Cathy's cruelty. The linguist narrator knows her daughter's life before conception and must decide how to act on it.",
+    "evidence_a": "Cal, who fears he inherited his mother Cathy's nature",
+    "evidence_b": "The linguist narrator who knows her daughter's life in advance",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Inherited nature and literal foreknowledge of the future are different kinds of fate, so the parallel is loose.",
+    "spoiler": false
+  }
+}

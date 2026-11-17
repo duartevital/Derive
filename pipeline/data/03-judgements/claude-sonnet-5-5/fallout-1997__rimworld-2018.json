@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__rimworld-2018",
+  "a": "fallout-1997",
+  "b": "rimworld-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Fallout's hard deadline for the failing water chip and RimWorld's escape ship countdown are both timers, but one drives an authored, branching quest and the other a random event generator, so the link is thin.",
+    "evidence_a": "Water chip deadline",
+    "evidence_b": "Escape ship countdown",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A countdown and a dark sense of humour are common to many survival games, so the pairing rests on genre overlap.",
+    "spoiler": false
+  }
+}

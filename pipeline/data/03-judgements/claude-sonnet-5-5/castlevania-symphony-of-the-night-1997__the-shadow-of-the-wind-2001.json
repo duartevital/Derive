@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__the-shadow-of-the-wind-2001",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are gothic and melancholy with a labyrinthine setting, but that is shared genre and setting, and the inheritance themes differ (cursed blood versus inherited stories).",
+    "evidence_a": "The castle and its upside-down twin",
+    "evidence_b": "The labyrinthine library of forgotten books",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gothic atmosphere and a maze-like building are common to many works, so the line would not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__system-shock-1994",
+  "a": "come-and-see-1985",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a protagonist's act triggering disaster, but one is a child's digging up a rifle and the other a coerced hack, and this is too loose and too different in handling to hold.",
+    "evidence_a": "Rifle dug from the ground",
+    "evidence_b": "Hacker stripping the AI's ethical constraints",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Guilt over a trigger act is a generic trope, and the works treat it oppositely: one as helpless victimhood, the other as a player's agency and defiance.",
+    "spoiler": false
+  }
+}

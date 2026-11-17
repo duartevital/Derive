@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__moon-2009",
+  "a": "dummy-1994",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.872,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a feeling less true when it is built from borrowed pieces? Dummy scuffs its new songs until they sound like salvaged old records, yet the ache feels real. Sam Bell's longing for his wife and daughter on the lunar base raises the same doubt.",
+    "evidence_a": "Original material pressed to vinyl, scuffed and sent through a broken amplifier to sound like salvaged recordings",
+    "evidence_b": "Sam Bell's longing for his wife and daughter, fed by recorded messages",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link is metaphorical, since Dummy's borrowing is a production technique while Moon's is a literal implanted past, so the shared question is stretched across very different things.",
+    "spoiler": true
+  }
+}

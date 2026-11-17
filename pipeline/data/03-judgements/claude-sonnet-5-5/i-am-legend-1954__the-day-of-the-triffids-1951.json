@@ -1,0 +1,25 @@
+{
+  "pair": "i-am-legend-1954__the-day-of-the-triffids-1951",
+  "a": "i-am-legend-1954",
+  "b": "the-day-of-the-triffids-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are 1950s post-catastrophe survival stories with a fortified refuge, but Neville's reversal into the new society's bogeyman and the sighted minority's duty to the blind are different ideas, so the link rests on genre.",
+    "evidence_a": "Neville's boarded-up house under nightly siege",
+    "evidence_b": "fenced refuges with plants massing outside",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "An obvious genre pairing: the minority-survivor and besieged-refuge parallels hold for most post-apocalyptic novels of the era.",
+    "spoiler": false
+  }
+}

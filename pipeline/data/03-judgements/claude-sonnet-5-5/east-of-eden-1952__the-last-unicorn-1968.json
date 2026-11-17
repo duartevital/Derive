@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__the-last-unicorn-1968",
+  "a": "east-of-eden-1952",
+  "b": "the-last-unicorn-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only broad elegiac tenderness and a bittersweet ending, while East of Eden's inherited sin and Cain and Abel brothers have no counterpart in The Last Unicorn's illusion, immortality and quest.",
+    "evidence_a": "The word 'thou mayest'",
+    "evidence_b": "The white mare mistaken for an ordinary animal",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are elegiac and end on fragile, bittersweet notes, but that is too generic to be a specific shared idea.",
+    "spoiler": false
+  }
+}

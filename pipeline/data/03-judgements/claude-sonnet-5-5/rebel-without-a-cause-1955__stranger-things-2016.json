@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__stranger-things-2016",
+  "a": "rebel-without-a-cause-1955",
+  "b": "stranger-things-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of outcast young people building a chosen family where adults fail them is common to many coming-of-age works, and the two handle it differently (a pretend household in a mansion versus a monster-fighting friend group).",
+    "evidence_a": "The pretend household of three misfits in the abandoned mansion",
+    "evidence_b": "The misfit friend group and Eleven's adoptive family",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Chosen family among outcasts is a generic coming-of-age pairing that fails the swap test.",
+    "spoiler": false
+  }
+}

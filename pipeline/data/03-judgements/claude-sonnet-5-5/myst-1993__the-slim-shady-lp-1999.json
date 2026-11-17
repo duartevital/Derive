@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__the-slim-shady-lp-1999",
+  "a": "myst-1993",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Myst is a hushed, solitary puzzle of trusting two captive brothers, while The Slim Shady LP is a loud, comic rant by an alter ego, so they share no specific idea in theme, mood or form.",
+    "evidence_a": "Red and blue prison books holding two captive brothers",
+    "evidence_b": "Slim Shady alter ego and the mock warning label",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as unreliable voices or moral choice left open, is too loose and applies to many works.",
+    "spoiler": false
+  }
+}

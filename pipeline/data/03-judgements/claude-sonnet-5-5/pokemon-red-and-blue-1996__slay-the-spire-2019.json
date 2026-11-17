@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-red-and-blue-1996__slay-the-spire-2019",
+  "a": "pokemon-red-and-blue-1996",
+  "b": "slay-the-spire-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are turn-based games with a compulsive pull, but Pokémon's collecting of all 151 creatures is opposite to Slay the Spire's building by subtraction, so no specific shared idea holds.",
+    "evidence_a": "Encyclopedia with empty entries",
+    "evidence_b": "Paying to remove weak cards at the campfire and merchant",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Calling both compulsive just-one-more-try games is true of most games and fails the swap test.",
+    "spoiler": false
+  }
+}

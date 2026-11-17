@@ -1,0 +1,25 @@
+{
+  "pair": "the-graduate-1967__the-postman-always-rings-twice-1934",
+  "a": "the-graduate-1967",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a drifting young man in a California affair with a married woman, but Benjamin's affair comes from boredom and Frank's comes from violent lust that leads to murder, so the shared idea is only setting and plot category.",
+    "evidence_a": "Benjamin's affair with Mrs. Robinson",
+    "evidence_b": "Frank, thrown off a truck at the roadside diner",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The affair with a married woman and the drifter motif are generic, and the moods and arcs differ sharply.",
+    "spoiler": false
+  }
+}

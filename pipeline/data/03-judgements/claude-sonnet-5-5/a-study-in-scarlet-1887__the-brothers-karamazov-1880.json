@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__the-brothers-karamazov-1880",
+  "a": "a-study-in-scarlet-1887",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only shared turn is that officials arrest the wrong man, which is a common crime-plot device, and the two works differ in tone, aim and structure.",
+    "evidence_a": "Police inspectors arresting the wrong suspect",
+    "evidence_b": "Wrong man arrested for the murder of the father",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Many crime stories share the wrongful arrest, and Karamazov's trial is about guilt and freedom, not deduction.",
+    "spoiler": false
+  }
+}

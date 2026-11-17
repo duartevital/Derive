@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-3-snake-eater-2004__the-americans-2013",
+  "a": "metal-gear-solid-3-snake-eater-2004",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are Cold War spy stories about duty to a state costing personal bonds, but that is mostly genre, and the Snake Eater link depends on a late reveal about the mentor.",
+    "evidence_a": "The mentor's staged defection",
+    "evidence_b": "The marriage that began as an assignment",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Loyalty versus personal ties under Cold War deception fits nearly any spy story, and the two works handle it differently (a one-off sacrifice versus a long domestic slow burn).",
+    "spoiler": false
+  }
+}

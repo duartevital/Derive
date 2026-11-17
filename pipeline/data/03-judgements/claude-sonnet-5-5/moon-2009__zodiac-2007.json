@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__zodiac-2007",
+  "a": "moon-2009",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry creeping dread, but Moon's cloned worker and corporate isolation have no real counterpart in Zodiac's obsessive hunt for an unconfirmed killer, so the link is only a shared general mood.",
+    "evidence_a": "Sam's glimpsed hallucinated girl and the impossible call",
+    "evidence_b": "Heavy breathing on the phone in Zodiac",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread is shared by countless thrillers, so the pairing says nothing specific about these two.",
+    "spoiler": false
+  }
+}

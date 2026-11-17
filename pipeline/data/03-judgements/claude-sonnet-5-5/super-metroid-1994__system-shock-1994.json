@@ -1,0 +1,25 @@
+{
+  "pair": "super-metroid-1994__system-shock-1994",
+  "a": "super-metroid-1994",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both put a lone hero in a ruined hostile base with a self-destruct finale, but that is shared genre and setting, and the stories, themes and ways of telling differ.",
+    "evidence_a": "Samus alone on Zebes",
+    "evidence_b": "The hacker on Citadel Station with logs of the dead",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Isolated dread and a self-destructing base appear in many sci-fi action games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

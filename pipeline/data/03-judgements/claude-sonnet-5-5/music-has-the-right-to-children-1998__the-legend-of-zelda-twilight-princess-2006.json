@@ -1,0 +1,25 @@
+{
+  "pair": "music-has-the-right-to-children-1998__the-legend-of-zelda-twilight-princess-2006",
+  "a": "music-has-the-right-to-children-1998",
+  "b": "the-legend-of-zelda-twilight-princess-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry wistful melancholy, but the album's faded, uncanny childhood nostalgia has no real counterpart in the game's questing about dusk, usurpation and a severed bond, so the link is only a generic mood.",
+    "evidence_a": "Looped child's voice and wobbling vintage synthesiser",
+    "evidence_b": "Creeping wall of twilight over Hyrule",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wistfulness and dusk-like tones are common to countless works, and nothing concrete ties the two together.",
+    "spoiler": false
+  }
+}

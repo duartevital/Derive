@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__gravitys-rainbow-1973",
+  "a": "foucaults-pendulum-1988",
+  "b": "gravitys-rainbow-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Where does interpretation end and delusion begin when everything connects? Casaubon's editors shuffle facts into an invented Plan. Slothrop, whose erections seem to predict rocket strikes, cannot tell if the plots around him are real.",
+    "evidence_a": "Casaubon and the editors' computer that shuffles facts into the Plan",
+    "evidence_b": "Slothrop, whose erections seem to predict rocket strikes",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing of two encyclopedic conspiracy novels, and the works answer differently, since one invents its conspiracy while the other lets many prove real.",
+    "spoiler": false
+  }
+}

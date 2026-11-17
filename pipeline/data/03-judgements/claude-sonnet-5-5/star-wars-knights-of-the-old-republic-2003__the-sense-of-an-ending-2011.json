@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-knights-of-the-old-republic-2003__the-sense-of-an-ending-2011",
+  "a": "star-wars-knights-of-the-old-republic-2003",
+  "b": "the-sense-of-an-ending-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.707,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does forgetting a past wrong excuse it? Tony Webster has edited his bitter letter out of memory. The hero who escapes the opening crash in the Old Republic has a past withheld. Each must answer for it.",
+    "evidence_a": "The crash-escape hero whose name and past are withheld",
+    "evidence_b": "Tony Webster's bitter letter erased from memory",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "One hero lost his memory by force while the other edited it himself, so the question of responsibility differs in kind.",
+    "spoiler": true
+  }
+}

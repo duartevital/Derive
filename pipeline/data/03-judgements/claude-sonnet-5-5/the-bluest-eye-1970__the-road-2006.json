@@ -1,0 +1,25 @@
+{
+  "pair": "the-bluest-eye-1970__the-road-2006",
+  "a": "the-bluest-eye-1970",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tie a father's love to harm, but Cholly's abuse of Pecola and the father's protective lesson with the two-round revolver differ in kind, so the link is only a loose echo.",
+    "evidence_a": "Cholly's love mixed with degradation",
+    "evidence_b": "the revolver with two rounds",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Equating a father's abuse of his daughter with a father's desperate protective mercy is a false parallel.",
+    "spoiler": false
+  }
+}

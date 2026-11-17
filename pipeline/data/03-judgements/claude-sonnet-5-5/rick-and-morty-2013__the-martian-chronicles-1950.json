@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__the-martian-chronicles-1950",
+  "a": "rick-and-morty-2013",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place suburban American life against an alien backdrop, but that is shared setting, and their concerns differ: cosmic nihilism and intimacy in one, colonial repetition and elegy in the other.",
+    "evidence_a": "Rick's flying saucer parked at a suburban home",
+    "evidence_b": "Americans settling Mars with hot dog stands",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link drawn here rests on suburban America meeting science fiction, which is only genre and setting.",
+    "spoiler": false
+  }
+}

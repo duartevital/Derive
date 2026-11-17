@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__coraline-2002",
+  "a": "beyond-good-and-evil-2003",
+  "b": "coraline-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have an enemy that consumes captured people, but the Beyond Good & Evil conspiracy exposed by a camera and the Coraline lure of a counterfeit family are handled too differently to share a specific idea.",
+    "evidence_a": "Alien threat feeding on abducted citizens",
+    "evidence_b": "Button-eyed other mother keeping children's souls",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Soul-eating villains and a young heroine in a fairy-tale-tinged world are common, so the link is only shared genre.",
+    "spoiler": false
+  }
+}

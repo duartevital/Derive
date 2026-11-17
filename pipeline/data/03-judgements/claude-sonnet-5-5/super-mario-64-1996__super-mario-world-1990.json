@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-64-1996__super-mario-world-1990",
+  "a": "super-mario-64-1996",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared hub of self-contained levels, thin rescue premise and optional secrets is the series' common template, so any other Mario platformer would fit the same line.",
+    "evidence_a": "The castle hub with paintings leading to fifteen worlds",
+    "evidence_b": "The overhead map with branching paths and secret exits",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an obvious same-franchise pairing, and the structural overlap is series convention rather than a distinct idea.",
+    "spoiler": false
+  }
+}

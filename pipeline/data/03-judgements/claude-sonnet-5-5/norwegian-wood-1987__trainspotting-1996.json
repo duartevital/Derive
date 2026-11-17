@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__trainspotting-1996",
+  "a": "norwegian-wood-1987",
+  "b": "trainspotting-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow young men through friends' deaths and a hollow society, but the tone, form and central concerns differ, so the overlap is only broad subject matter.",
+    "evidence_a": "Toru, who survives his friend Kizuki's suicide",
+    "evidence_b": "Renton, who steals the shared bag of money",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Death, wry first-person narration and rejecting conventional life appear in countless coming-of-age works, so the link would not hold under the swap test.",
+    "spoiler": false
+  }
+}

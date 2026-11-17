@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__spider-man-into-the-spider-verse-2018",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "spider-man-into-the-spider-verse-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.754,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared pieces are a young hero and grief over lost family, but that is generic across youth adventure, and the works handle it differently: the Mirror of Erised is a quiet temptation, while the Kingpin's collider is a plot engine.",
+    "evidence_a": "Mirror showing Harry his dead parents",
+    "evidence_b": "Kingpin's collider built to retrieve his dead wife and son",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grief and longing for dead family appear in countless youth stories, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

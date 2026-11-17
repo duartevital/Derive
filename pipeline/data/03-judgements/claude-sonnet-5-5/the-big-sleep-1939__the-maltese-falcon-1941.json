@@ -1,0 +1,25 @@
+{
+  "pair": "the-big-sleep-1939__the-maltese-falcon-1941",
+  "a": "the-big-sleep-1939",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared shape of a private eye whose small job spreads into lies and killings is core hardboiled genre, and the two diverge on integrity, ending and tone, so the link would hold for many other detective stories.",
+    "evidence_a": "Marlowe hired for a small blackmail job",
+    "evidence_b": "Sam Spade and the client's false name",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is the most obvious genre pairing and any hardboiled detective story would satisfy the same line.",
+    "spoiler": false
+  }
+}

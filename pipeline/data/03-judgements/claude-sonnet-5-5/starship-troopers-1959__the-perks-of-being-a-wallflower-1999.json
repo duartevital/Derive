@@ -1,0 +1,25 @@
+{
+  "pair": "starship-troopers-1959__the-perks-of-being-a-wallflower-1999",
+  "a": "starship-troopers-1959",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a plain, earnest first-person voice, but one sermonizes about militarized citizenship and the other confides a teenager's fragile inner life, so the shared idea is only generic narration style.",
+    "evidence_a": "Johnny Rico's calm, lecture-like first-person voice",
+    "evidence_b": "Charlie's confessional letters to an unknown friend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Earnest first-person narration is common, and the works differ in purpose, tone and subject.",
+    "spoiler": false
+  }
+}

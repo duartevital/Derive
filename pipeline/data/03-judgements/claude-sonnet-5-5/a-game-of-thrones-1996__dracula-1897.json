@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__dracula-1897",
+  "a": "a-game-of-thrones-1996",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.877,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell their story through several partial viewpoints and build creeping dread, but that is a common technique and mood, and their themes and worlds (succession war versus a vampire invasion) do not meet.",
+    "evidence_a": "Rotating limited viewpoints across three strands",
+    "evidence_b": "Letters, diaries and ship's log with no single protagonist",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Multiple narrators and creeping dread are shared by countless novels, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

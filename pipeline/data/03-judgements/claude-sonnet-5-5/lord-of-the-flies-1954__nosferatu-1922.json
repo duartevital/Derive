@@ -1,0 +1,25 @@
+{
+  "pair": "lord-of-the-flies-1954__nosferatu-1922",
+  "a": "lord-of-the-flies-1954",
+  "b": "nosferatu-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The beast that lives inside the boys is a projection, while Nosferatu's Orlok is a real monster the book confirms, so the shared \"where does the monster come from\" idea does not hold on both sides.",
+    "evidence_a": "The imagined beast on the island",
+    "evidence_b": "Count Orlok arriving by ship",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and fear of an outsider are common to many horror works and do not tie these two together specifically.",
+    "spoiler": false
+  }
+}

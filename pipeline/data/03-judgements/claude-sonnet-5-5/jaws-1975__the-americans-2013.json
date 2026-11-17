@@ -1,0 +1,25 @@
+{
+  "pair": "jaws-1975__the-americans-2013",
+  "a": "jaws-1975",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread, but Jaws releases it in a communal catharsis while The Americans lets it simmer in domestic secrecy, so the shared mood is only generic suspense.",
+    "evidence_a": "The two-note pulse and the crowded sunlit beach",
+    "evidence_b": "The suburban home as cover",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared tension and a family under threat are common to thrillers and do not make a specific connection.",
+    "spoiler": false
+  }
+}

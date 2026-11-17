@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__the-legend-of-zelda-ocarina-of-time-1998",
+  "a": "final-fantasy-ix-2000",
+  "b": "the-legend-of-zelda-ocarina-of-time-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are storybook fantasy, a disguised princess and melodies that matter, but these are genre staples, and the cores differ: FFIX is about manufactured lives and mortality, Ocarina is about stolen childhood and time travel.",
+    "evidence_a": "Recurring lullaby melody",
+    "evidence_b": "Ocarina melodies opening doors",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Music-as-motif and storybook fantasy tone are shared by many console RPGs and adventures, so the link would pass for almost any pair of them.",
+    "spoiler": false
+  }
+}

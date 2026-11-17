@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__star-wars-1977",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "star-wars-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a hero tied to a villainous father, but A New Hope only sketches that link, while Symphony of the Night builds on it, and the moods and structures differ.",
+    "evidence_a": "Alucard, son of Dracula",
+    "evidence_b": "Luke's father's laser sword",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The father-villain link in A New Hope is only a late hint, so the shared idea is thin and leans on a reveal.",
+    "spoiler": false
+  }
+}

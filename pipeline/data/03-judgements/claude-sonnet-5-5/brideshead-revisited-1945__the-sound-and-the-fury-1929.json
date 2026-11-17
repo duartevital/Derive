@@ -1,0 +1,25 @@
+{
+  "pair": "brideshead-revisited-1945__the-sound-and-the-fury-1929",
+  "a": "brideshead-revisited-1945",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a declining old family and touch faith, but the handling differs, with Waugh's elegiac grace-by-pursuit against Faulkner's fragmented, nihilistic collapse, so the link is mostly shared category.",
+    "evidence_a": "The great house and its private chapel",
+    "evidence_b": "The Compson household and the servant Dilsey's Easter worship",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Declining-dynasty stories with a pious or punitive mother are common, so the pairing would hold for many other family-decline novels.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "omori-2020__the-wind-in-the-willows-1908",
+  "a": "omori-2020",
+  "b": "the-wind-in-the-willows-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair cosy shelter with menace, but Omori's dread comes from buried guilt and Wind in the Willows' menace is a brief, kindly-world fright, so the link stays at genre-level cosiness.",
+    "evidence_a": "Picnic-blanket dreamscape beside red grotesque intrusions",
+    "evidence_b": "Firelit burrows against the snowy wild wood",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many cosy-but-threatened works share this contrast, and the two works treat home and retreat to opposite ends of tone and stakes.",
+    "spoiler": false
+  }
+}

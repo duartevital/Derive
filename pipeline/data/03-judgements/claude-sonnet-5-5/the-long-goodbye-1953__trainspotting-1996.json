@@ -1,0 +1,25 @@
+{
+  "pair": "the-long-goodbye-1953__trainspotting-1996",
+  "a": "the-long-goodbye-1953",
+  "b": "trainspotting-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve friends who betray, but Marlowe's costly loyalty to Terry Lennox and Renton's betrayal of his circle are opposite handlings, so the link is generic and fails the swap test.",
+    "evidence_a": "Marlowe's loyalty to Terry Lennox",
+    "evidence_b": "Renton stealing the bag of money",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Betrayal between friends is common to countless works, and the tone and stance on loyalty differ completely.",
+    "spoiler": false
+  }
+}

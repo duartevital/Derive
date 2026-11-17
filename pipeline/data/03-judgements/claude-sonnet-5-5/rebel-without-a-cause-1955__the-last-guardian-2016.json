@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__the-last-guardian-2016",
+  "a": "rebel-without-a-cause-1955",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a bond that replaces failed care, but Rebel Without a Cause is about teenage rebellion and absent parents, while The Last Guardian is about earning a captive animal's trust, so the link stays generic.",
+    "evidence_a": "Three misfits' pretend household in the abandoned mansion",
+    "evidence_b": "The boy earning the chained creature's trust",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Improvised family among outcasts and a boy-and-beast bond are different ideas, and joining them is a stretch.",
+    "spoiler": false
+  }
+}

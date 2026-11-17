@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__the-departed-2006",
+  "a": "life-is-strange-2015",
+  "b": "the-departed-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both end in grim choices and carry dread, but the rewind-power coming-of-age tale and the undercover-mole crime thriller share no specific idea beyond general tragedy and tension.",
+    "evidence_a": "Max's rewind power and the storm over the lighthouse",
+    "evidence_b": "Billy Costigan undercover in Costello's gang",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link such as dread or a bleak ending would fit many thrillers and dramas, so it fails the swap test.",
+    "spoiler": false
+  }
+}

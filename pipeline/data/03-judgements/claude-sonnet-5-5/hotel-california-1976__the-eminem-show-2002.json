@@ -1,0 +1,25 @@
+{
+  "pair": "hotel-california-1976__the-eminem-show-2002",
+  "a": "hotel-california-1976",
+  "b": "the-eminem-show-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.723,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Fame as a gilded trap that opens onto a verdict on America. The Eagles' luxurious hotel you cannot leave and Eminem's hall of mirrors both turn weary insider disgust at celebrity toward national affairs.",
+    "evidence_a": "The luxurious hotel you cannot leave in \"Hotel California\"",
+    "evidence_b": "The hall of mirrors and the life broadcast to an audience",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many albums about fame's cost also gesture at the nation, and the Eagles frame excess as a national allegory while Eminem frames it as personal grievance.",
+    "spoiler": false
+  }
+}

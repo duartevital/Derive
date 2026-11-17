@@ -1,0 +1,25 @@
+{
+  "pair": "nightcrawler-2014__the-social-network-2010",
+  "a": "nightcrawler-2014",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a cold, driven outsider whose success ignores the human cost, but that fits many rise-of-the-antihero stories and the specific engines (audience appetite for footage versus a rejected founder's resentment) differ.",
+    "evidence_a": "Lou Bloom, who treats self-help slogans as a complete ethic",
+    "evidence_b": "Mark Zuckerberg, who builds a network but cannot keep friends",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared amoral-ambition arc is generic and could be swapped for There Will Be Blood or Wall Street without becoming false.",
+    "spoiler": false
+  }
+}

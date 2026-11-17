@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__the-maltese-falcon-1941",
+  "a": "disco-elysium-2019",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are murder investigations through talky scenes with dark comedy, but that is shared detective-genre ground, and Disco Elysium's inner-voice amnesia has no real counterpart in Spade's guarded code.",
+    "evidence_a": "The amnesiac detective arguing with his inner voices",
+    "evidence_b": "Sam Spade's deadpan reactions to drawn guns",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any noir or detective story pairs with either work on investigation plus gallows humor, so the link adds nothing specific.",
+    "spoiler": false
+  }
+}

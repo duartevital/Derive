@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-new-vegas-2010__grand-theft-auto-san-andreas-2004",
+  "a": "fallout-new-vegas-2010",
+  "b": "grand-theft-auto-san-andreas-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are open-world games where a personal revenge errand widens into a regional conflict, but that is a common genre shape and the tone, politics and structure of choice differ.",
+    "evidence_a": "The courier's revenge errand that widens into a war over the dam",
+    "evidence_b": "Carl Johnson's revenge-and-rebuilding arc after his mother's murder",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared open-world revenge plots and sun-bleached Vegas-like settings are genre and setting overlap, not a specific shared idea.",
+    "spoiler": false
+  }
+}

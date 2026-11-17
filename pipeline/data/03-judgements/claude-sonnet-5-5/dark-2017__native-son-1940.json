@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__native-son-1940",
+  "a": "dark-2017",
+  "b": "native-son-1940",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask about choice under determinism, but Dark's causal time loop and Native Son's social conditioning in 1930s Chicago are different mechanisms, so the link stays at general fatalism and claustrophobic dread.",
+    "evidence_a": "Winden's time loop, where attempts to change the past cause the events",
+    "evidence_b": "Bigger Thomas, boxed in by poverty and the blank wall of possibility",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Calling both works stories about fate versus responsibility merges metaphysical determinism with social determinism, and that merge fits many other works.",
+    "spoiler": false
+  }
+}

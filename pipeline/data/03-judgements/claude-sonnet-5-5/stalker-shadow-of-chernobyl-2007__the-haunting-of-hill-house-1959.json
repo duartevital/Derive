@@ -1,0 +1,25 @@
+{
+  "pair": "stalker-shadow-of-chernobyl-2007__the-haunting-of-hill-house-1959",
+  "a": "stalker-shadow-of-chernobyl-2007",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a threat that turns out to come from the self, which in S.T.A.L.K.E.R. rests on a late reveal and in Hill House is a psychological ambiguity, so the handling and tone are too different to link.",
+    "evidence_a": "The amnesiac hunting a target who is himself",
+    "evidence_b": "Eleanor's possible telekinetic power feeding the haunting",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The link depends on S.T.A.L.K.E.R.'s twist, and the self-as-threat idea is loose and common in many psychological works.",
+    "spoiler": false
+  }
+}

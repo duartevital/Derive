@@ -1,0 +1,25 @@
+{
+  "pair": "little-nightmares-2017__the-tin-drum-1959",
+  "a": "little-nightmares-2017",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a child-sized figure stay innocent while others pay for it? Six, the starving girl in the yellow raincoat, walks past caged children. Oskar, who stops growing and drums from the margins, narrates as a bystander.",
+    "evidence_a": "Six in the yellow raincoat walking past other captive children",
+    "evidence_b": "Oskar, who refuses to grow, narrating as a bystander",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The complicity of Oskar is far more morally weighty and historical than Six's self-preservation, so the match is loose and rests on the profiles' framing.",
+    "spoiler": false
+  }
+}

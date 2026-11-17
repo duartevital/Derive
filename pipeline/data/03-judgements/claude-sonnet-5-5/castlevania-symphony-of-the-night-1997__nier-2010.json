@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__nier-2010",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "nier-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can love for one person excuse harm to everyone else? Dracula answers his wife's execution with war on humankind. The father in NieR, set on saving his sick daughter Yonah, leaves a trail of killing.",
+    "evidence_a": "Dracula's vengeance after his wife's execution",
+    "evidence_b": "The father's quest to cure his sick daughter Yonah",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Symphony of the Night treats the question as settled by calling vengeance a failure of love, while NieR keeps it open, and the protagonist's killing in NieR is not obviously the same as Dracula's wish to destroy humanity.",
+    "spoiler": false
+  }
+}

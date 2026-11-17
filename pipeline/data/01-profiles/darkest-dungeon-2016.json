@@ -1,0 +1,81 @@
+{
+  "id": "darkest-dungeon-2016",
+  "qid": "Q16259390",
+  "title": "Darkest Dungeon",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Darkest_Dungeon",
+    "revision_id": 1385337118
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Inheritance of ancestral guilt",
+        "note": "The protagonist inherits an estate and a corruption unearthed by a forebear's ambition, and learns the family's ruin is a cycle that descendants will repeat."
+      },
+      {
+        "label": "Stress as the true enemy",
+        "note": "Psychological strain, not injury alone, drives the mechanics of loss: fear, paranoia and breakdown accumulate from darkness, hunger and witnessing companions suffer."
+      },
+      {
+        "label": "Expendable people under command",
+        "note": "Recruits are disposable individuals with quirks and histories, and permanent death is the cost of every decision made from a safe distance."
+      },
+      {
+        "label": "Knowledge pursued at ruinous cost",
+        "note": "The forebear's memoirs record deeds done for power, knowledge and personal desire that opened the way to something cosmic and indifferent."
+      },
+      {
+        "label": "Breakdown that can also empower",
+        "note": "High stress can twist a person into a liability or, unpredictably, into a virtue, so collapse is not purely negative."
+      },
+      {
+        "label": "Victory that only delays",
+        "note": "Defeating the final horror at great cost merely postpones an inevitable awakening, making all effort provisional."
+      }
+    ],
+    "questions": [
+      "Is it justifiable to spend other people's sanity and lives to repair a catastrophe you inherited?",
+      "Can a person break down and still be useful, or even become better, because of it?",
+      "If a victory only postpones the end in an endless cycle, what makes the effort meaningful?"
+    ],
+    "mood": [
+      {
+        "label": "Oppressive dread",
+        "note": "Every descent into the dark accrues strain, and the sense that things will go wrong is constant."
+      },
+      {
+        "label": "Sardonic gloom",
+        "note": "A mocking disembodied voice comments on triumphs and failures with relish, adding dark humour to the despair."
+      },
+      {
+        "label": "Anxious attachment",
+        "note": "Barks and recurring behavioural patterns make individuals feel human, so their breakdowns and deaths sting."
+      },
+      {
+        "label": "Fatalistic resignation",
+        "note": "The ending insists on an inescapable cycle, leaving a bleak, weary acceptance."
+      }
+    ],
+    "aesthetic": "Heavy dark inks and high-contrast shadow with a gothic palette, drawn like woodcut and illuminated manuscript crossed with angular modern comic-book linework. Torchlight is a scarce resource, and sudden dramatic graphic and sound cues punctuate moments of breakdown, set against a gravelly, theatrical spoken commentary.",
+    "narrative": "A repeating loop of preparation at a home base, a perilous expedition and a return to recover or mourn, with the overarching story delivered sparsely through the forebear's memoirs. The cause of the corruption is revealed gradually, culminating in a descent into the deepest chamber and a confrontation with the ancestor's spirit and a planetary heart. It ends by repeating the opening line, closing the story as a cycle rather than a resolution.",
+    "world": "A blighted gothic estate with a nearby struggling hamlet, above catacombs and dungeons that descend toward a cosmic, Lovecraftian source of corruption. Later expansions add vampiric courts, a meteor that turns villagers into zombie-like creatures, and a grotesque circus.",
+    "symbols": [
+      "Crescent crown with five inward spikes",
+      "Dwindling torch light",
+      "Ancestor's memoirs",
+      "Heart of the planet",
+      "Hamlet as recovery sanctuary",
+      "Repeated opening line about family ruin"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Torchlight described as a scarce resource with dwindling light (text only mentions adventuring without light sources raising stress).",
+      "Gravelly, theatrical quality of the narrator's voice (text says sardonic, voiced by Wayne June).",
+      "Heavy dark inks and gothic palette / angular linework are inferred from the stated woodcut, manuscript and comic-artist influences."
+    ]
+  }
+}

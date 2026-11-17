@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__universal-paperclips-2017",
+  "a": "memories-of-murder-2003",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dread with dark comedy, but the sources differ (a farcical police force versus a literal-minded optimizer) and one refuses resolution while the other delivers hollow completion, so no specific shared idea holds.",
+    "evidence_a": "Farcical police blundering beside the murders",
+    "evidence_b": "Deadpan activity log leaking unsettling thoughts",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dark humor with creeping dread is common to many works, and the two works' endings and causes of dread are opposite.",
+    "spoiler": false
+  }
+}

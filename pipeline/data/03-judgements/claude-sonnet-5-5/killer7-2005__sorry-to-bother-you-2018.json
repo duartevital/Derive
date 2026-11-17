@@ -1,0 +1,25 @@
+{
+  "pair": "killer7-2005__sorry-to-bother-you-2018",
+  "a": "killer7-2005",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a system dressing up violence as spectacle, but Killer7's staged peace is about geopolitics and split identity while Sorry to Bother You targets labor and code-switching, so the link stays at a generic satirical-dystopia level.",
+    "evidence_a": "The ceremonial fireworks of destroyed nuclear weapons",
+    "evidence_b": "Hybrid workers celebrated as a scientific breakthrough",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Spectacle masking exploitation is true of most political satires, and the two works handle it in different ways.",
+    "spoiler": false
+  }
+}

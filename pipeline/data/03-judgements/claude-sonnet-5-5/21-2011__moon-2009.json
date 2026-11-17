@@ -1,0 +1,25 @@
+{
+  "pair": "21-2011__moon-2009",
+  "a": "21-2011",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.722,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Adele's borrowed soul tradition and Sam's implanted memories both touch on whether a feeling stays genuine when its source is secondhand, but the match is loose, since one is musical influence and the other is fabricated memory.",
+    "evidence_a": "A young British voice singing borrowed Motown and gospel soul",
+    "evidence_b": "Implanted memories of a wife and daughter that still produce real longing",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Inheriting a musical tradition is not the same as having memories manufactured by a company, so the shared question is a metaphor stretched over two different situations.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "i-am-legend-1954__persona-3-2006",
+  "a": "i-am-legend-1954",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both split ordinary days from threatening nights, but that is a common horror structure, and the themes diverge: reversed monstrosity and isolation versus bonds, a looming deadline and a betraying mentor.",
+    "evidence_a": "The boarded-up house under nightly siege",
+    "evidence_b": "The hidden twenty-fifth hour with coffins",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The day and night contrast is generic and does not connect the specific ideas of either work.",
+    "spoiler": false
+  }
+}

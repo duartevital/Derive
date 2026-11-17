@@ -1,0 +1,25 @@
+{
+  "pair": "black-swan-2010__coraline-2002",
+  "a": "black-swan-2010",
+  "b": "coraline-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use doubles and body-horror details, but Nina's hallucinated rival is a split of her own self, while Coraline's Other Mother is an external copy lure, so the doubling does different work and the link stays generic.",
+    "evidence_a": "Nina's hallucinated twin rival",
+    "evidence_b": "The button-eyed Other Mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Doubles, mirrors and uncanny bodily details are common to many horror and fairy-tale works, so the link would fit many other pairs.",
+    "spoiler": false
+  }
+}

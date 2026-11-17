@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__the-dark-knight-2008",
+  "a": "neuromancer-1984",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both involve heists and a lost lover, but Neuromancer's hidden-AI patron and data-space merger have no real counterpart in the Joker's escalating schemes, so the link is only genre-level crime plotting.",
+    "evidence_a": "Case's heist crew and the hidden-AI patron",
+    "evidence_b": "The opening bank heist and the Joker's chain of schemes",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Heists and lost lovers are common crime-story elements, so the pairing rests on shared category and nothing more specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-life-of-pablo-2016",
+  "a": "siamese-dream-1993",
+  "b": "the-life-of-pablo-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair swagger with confessed fragility, but that is common to confessional star albums, and their textures are opposites: Siamese Dream's polished wall of guitars versus The Life of Pablo's patchy, unfinished collage.",
+    "evidence_a": "Defiant swagger beside fragile tenderness, layered guitar walls",
+    "evidence_b": "Exultant swagger and jittery insecurity, sketchbook collage",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Swagger undercut by insecurity and fame as pressure describe many confessional albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

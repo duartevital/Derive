@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__final-fantasy-ix-2000",
+  "a": "american-psycho-1991",
+  "b": "final-fantasy-ix-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch on selfhood and disposable people, but Bateman's hollow surface self and Zidane's built-then-chosen identity are opposite treatments in opposite tones, so no specific shared idea holds.",
+    "evidence_a": "Patrick Bateman's grooming regimen and mistaken identities",
+    "evidence_b": "Black-mage drones who learn they were made for another's purpose",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Interchangeable, disposable people appear in both, but one is satire of consumerism and the other a tender fable, so the link is only a loose category.",
+    "spoiler": false
+  }
+}

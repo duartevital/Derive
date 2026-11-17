@@ -1,0 +1,25 @@
+{
+  "pair": "atliens-1996__the-eminem-show-2002",
+  "a": "atliens-1996",
+  "b": "the-eminem-show-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.695,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have rappers stepping back from earlier personas after success, but that is a common mid-career rap arc, and the sounds, moods and motives (fatherhood and regional pride versus surveillance and rivalry) differ too much for a specific shared idea.",
+    "evidence_a": "Dropping party-and-brag personas after fatherhood",
+    "evidence_b": "Retreat from the Slim Shady shock persona",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Persona shedding after fame is true of many rap albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

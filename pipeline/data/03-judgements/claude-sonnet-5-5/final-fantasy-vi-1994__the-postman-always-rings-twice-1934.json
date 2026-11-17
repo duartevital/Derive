@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vi-1994__the-postman-always-rings-twice-1934",
+  "a": "final-fantasy-vi-1994",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose overlaps such as tragedy and guilt, and no concrete idea holds on both sides, since an operatic fantasy ensemble and a compressed noir confession differ in theme, mood, aesthetic and structure.",
+    "evidence_a": "Slave crown controlling the mind",
+    "evidence_b": "A confession dictated under false pretenses",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link drawn here would rest on generic tragedy or fatalism, which fits countless works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "thief-the-dark-project-1998__treasure-island-1883",
+  "a": "thief-the-dark-project-1998",
+  "b": "treasure-island-1883",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve treasure, hidden agendas and betrayal, but these are genre-level overlaps, and the specific mechanics (a stealth thief used by a hidden patron versus a boy befriending a pirate cook) do not share a distinct idea.",
+    "evidence_a": "Garrett, hired through jobs by a hidden patron",
+    "evidence_b": "Long John Silver, the affectionate cook who leads the mutiny",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deceptive employers and treasure hunts appear in countless adventure stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

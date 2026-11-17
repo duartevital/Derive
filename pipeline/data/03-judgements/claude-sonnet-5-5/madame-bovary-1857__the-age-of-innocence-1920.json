@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-age-of-innocence-1920",
+  "a": "madame-bovary-1857",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair ironic narration with a stifling society and longing, but this fits any novel of social entrapment, and the two handle desire in opposite ways, with Emma pursuing it through debt and Archer refusing it.",
+    "evidence_a": "Emma Bovary's affairs and credit-funded shopping in provincial Normandy",
+    "evidence_b": "Newland Archer's unacted longing in 1870s New York drawing rooms",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are canonical novels of adultery and social conformity, so the pairing is obvious and the shared tone also describes Anna Karenina or Middlemarch.",
+    "spoiler": false
+  }
+}

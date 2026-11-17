@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__the-haunting-of-hill-house-1959",
+  "a": "pedro-paramo-1955",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.882,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Hauntings that answer a child's family guilt. In Comala the dead take Juan Preciado's trembling as payment for his father's sins. In Hill House, Eleanor's buried anger at her mother seems to feed the disturbances.",
+    "evidence_a": "Juan Preciado, whose trembling the spirits of Comala read as payment for his father's sins",
+    "evidence_b": "Eleanor, whose resentment of her invalid mother seems to feed Hill House's disturbances",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Juan carries guilt inherited from his father while Eleanor carries her own resentment, so the parent-guilt parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

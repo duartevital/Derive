@@ -1,0 +1,25 @@
+{
+  "pair": "a-separate-peace-1959__alien-isolation-2014",
+  "a": "a-separate-peace-1959",
+  "b": "alien-isolation-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry claustrophobic tension in an enclosed place, but a boarding school's rivalries and an alien-hunted station share only that generic quality, and nothing specific ties the two.",
+    "evidence_a": "The boarding school's marble stairs and mock trial at night",
+    "evidence_b": "Hiding in a locker from the creature on the station",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Claustrophobia and dread are shared by countless enclosed-setting works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

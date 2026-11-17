@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__the-haunting-of-hill-house-2018",
+  "a": "heavy-rain-2010",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tie childhood trauma and grief to adult damage such as addiction, but this fits many grief-driven thrillers and the two works handle it differently, one as a ticking-clock ordeal and the other as a slow family haunting.",
+    "evidence_a": "Ethan's guilt and blackouts after his son's death",
+    "evidence_b": "The siblings' grief-shaped damage, including Luke's heroin addiction",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Trauma shaping adults and withheld backstory revealed through flashbacks describes countless dramas and thrillers, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-departed-2006__the-picture-of-dorian-gray-1890",
+  "a": "the-departed-2006",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a man with a clean public face over a hidden rot, but that is generic double-life territory, and the mechanisms differ (deliberate mole work against a supernatural portrait absorbing sin).",
+    "evidence_a": "Colin Sullivan, the criminal planted in the state police",
+    "evidence_b": "Dorian Gray's portrait locked in the upstairs room",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any double-life story would fit this line, and the ironic endings only match through spoilers.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "her-2013__moon-2009",
+  "a": "her-2013",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a feeling any less real when its source is artificial? Theodore loves Samantha, a voice with no body. Sam Bell longs for a wife he knows only through memories he never lived. Both feelings are treated as sincere.",
+    "evidence_a": "Theodore's romance with Samantha, a voice in the ear",
+    "evidence_b": "Sam Bell's longing for his wife and daughter from implanted memories",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Her asks whether love for an artificial partner is real, while Moon asks whether implanted memories make a person's own feelings less theirs, so the questions differ in kind.",
+    "spoiler": true
+  }
+}

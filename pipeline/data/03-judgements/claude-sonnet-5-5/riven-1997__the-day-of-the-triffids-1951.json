@@ -1,0 +1,25 @@
+{
+  "pair": "riven-1997__the-day-of-the-triffids-1951",
+  "a": "riven-1997",
+  "b": "the-day-of-the-triffids-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Riven's collapse comes from one tyrant's authorship of a world, while the Triffids' collapse comes from careless commercial invention, so the overlap is only a generic empty, decaying setting.",
+    "evidence_a": "Gehn's rule over a fracturing Riven",
+    "evidence_b": "Farmed triffids and orbiting weapons",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Man-made ruin and solitary wandering through a silent world are shared by many post-collapse works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

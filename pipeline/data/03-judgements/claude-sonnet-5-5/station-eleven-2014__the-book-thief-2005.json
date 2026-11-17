@@ -1,0 +1,25 @@
+{
+  "pair": "station-eleven-2014__the-book-thief-2005",
+  "a": "station-eleven-2014",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Kirsten's troupe carries Shakespeare through emptied towns. Liesel rescues a book from a Nazi bonfire. Stories here are something people need to stay human when catastrophe has taken nearly everything else.",
+    "evidence_a": "The Traveling Symphony performing Shakespeare on the road",
+    "evidence_b": "Liesel's book stolen from the bonfire",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Art or words as a necessity amid catastrophe is a common theme, and works like Fahrenheit 451 fit it as well.",
+    "spoiler": false
+  }
+}

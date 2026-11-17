@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__les-miserables-1862",
+  "a": "east-of-eden-1952",
+  "b": "les-miserables-1862",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone marked by a past choose to be someone else? Valjean, hardened by nineteen years as a convict, must decide what to make of a bishop's kindness. Cal fears he inherited his mother Cathy's cruelty.",
+    "evidence_a": "Cal, who fears he inherited his mother Cathy's nature",
+    "evidence_b": "Valjean, the hardened convict given the silver candlesticks",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Inherited nature and a convict's hardening are different pressures, so the shared question about choosing to change is fairly broad for moral novels.",
+    "spoiler": false
+  }
+}

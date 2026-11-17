@@ -1,0 +1,25 @@
+{
+  "pair": "brideshead-revisited-1945__in-search-of-lost-time-1913",
+  "a": "brideshead-revisited-1945",
+  "b": "in-search-of-lost-time-1913",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Charles Ryder looks back from wartime on the Brideshead house and his failed loves. Proust's narrator, long unable to begin writing, looks back on fading salons. The telling in each recasts years that seemed wasted as part of a purpose.",
+    "evidence_a": "Charles Ryder's wartime return to Brideshead and the reopened chapel",
+    "evidence_b": "The narrator's long failure to begin writing, resolved in wartime Paris",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many nostalgic first-person retrospectives of declining aristocracies share this frame, and the vindication in each is of a very different kind, religious in one and artistic in the other.",
+    "spoiler": true
+  }
+}

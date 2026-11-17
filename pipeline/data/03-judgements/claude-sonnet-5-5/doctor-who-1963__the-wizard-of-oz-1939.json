@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__the-wizard-of-oz-1939",
+  "a": "doctor-who-1963",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Fear pitched for children who know they are safe. The Daleks, plunger-armed pepper-pots, send them behind the sofa. The Wicked Witch cackles and sends flying monkeys, yet slapstick companions keep her theatrical and survivable.",
+    "evidence_a": "The Daleks, plunger-armed pepper-pot enemies, and hiding behind the sofa",
+    "evidence_b": "The cackling Wicked Witch and her flying monkeys",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Safe, camp scares for children are common to much family fantasy, so the link is closer to a shared audience category than a specific idea.",
+    "spoiler": false
+  }
+}

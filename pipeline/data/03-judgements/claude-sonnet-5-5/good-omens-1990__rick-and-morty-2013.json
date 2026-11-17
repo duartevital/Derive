@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__rick-and-morty-2013",
+  "a": "good-omens-1990",
+  "b": "rick-and-morty-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both deflate cosmic stakes with comedy, but Good Omens is cozy and affectionate about a divine order while Rick and Morty denies any order, so the link stays at the level of genre.",
+    "evidence_a": "Aziraphale and Crowley sabotaging the Apocalypse",
+    "evidence_b": "Morty valuing his life despite cosmic meaninglessness",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Preferring particular loved people over cosmic stakes is common to many comic fantasy and science fiction works, and the tones and premises differ.",
+    "spoiler": false
+  }
+}

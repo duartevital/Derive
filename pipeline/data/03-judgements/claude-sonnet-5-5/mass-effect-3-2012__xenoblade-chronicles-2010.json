@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-3-2012__xenoblade-chronicles-2010",
+  "a": "mass-effect-3-2012",
+  "b": "xenoblade-chronicles-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a choice free when the enemy designed the options? Shepard's final choice comes from a childlike entity behind the Reapers' 50,000-year harvest cycle. Shulk's future-seeing Monado turns out to serve a god's design.",
+    "evidence_a": "The childlike entity offering Shepard three options at the end, behind the Reapers' harvest cycle",
+    "evidence_b": "Shulk's Monado, a sword that shows the future, bound up with the god's design",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The link rests on late reveals, and the two works answer the question oppositely, since one protagonist refuses the offer while the other picks from a menu.",
+    "spoiler": true
+  }
+}

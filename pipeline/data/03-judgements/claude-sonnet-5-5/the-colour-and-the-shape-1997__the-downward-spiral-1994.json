@@ -1,0 +1,25 @@
+{
+  "pair": "the-colour-and-the-shape-1997__the-downward-spiral-1994",
+  "a": "the-colour-and-the-shape-1997",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are 1990s rock albums sequenced as one person's emotional arc, but that is a common concept-album shape and their sounds, moods and directions of travel differ too much for a specific shared idea.",
+    "evidence_a": "Songs ordered like a therapy session after a divorce",
+    "evidence_b": "Sequence following one figure down the downward spiral",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any personal-crisis concept album is sequenced as an arc, so this would fit many pairs, and these two arcs run in opposite directions.",
+    "spoiler": false
+  }
+}

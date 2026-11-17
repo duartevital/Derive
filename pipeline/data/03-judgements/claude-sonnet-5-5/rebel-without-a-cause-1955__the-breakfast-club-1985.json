@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__the-breakfast-club-1985",
+  "a": "rebel-without-a-cause-1955",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Jim, Judy and Plato meet in custody and play house in an abandoned mansion. Bender and four classmates trade confessions in Saturday detention. Neglectful parents drive both groups to find family in each other.",
+    "evidence_a": "Jim, Judy and Plato's pretend household in the abandoned mansion",
+    "evidence_b": "Bender and four classmates confessing in Saturday detention in the library",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Teen films about failing parents and found family are common, and this is the obvious pairing since The Breakfast Club descends from the genre Rebel Without a Cause founded.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "neverwhere-1996__the-legend-of-zelda-twilight-princess-2006",
+  "a": "neverwhere-1996",
+  "b": "the-legend-of-zelda-twilight-princess-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Richard helps a stranger and becomes unseen by London, able to perceive the hidden city below. Link, as a wolf, perceives villagers turned into invisible spirits by the creeping dusk. Being overlooked becomes a literal second world.",
+    "evidence_a": "Richard, erased from London after helping Door, entering London Below",
+    "evidence_b": "Link as a wolf seeing villagers turned into invisible spirits by the twilight",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Invisibility works differently in each: Richard is the one unseen, while Link sees others who are unseen, so the parallel is loose and portal fantasy in general offers similar hidden worlds.",
+    "spoiler": false
+  }
+}

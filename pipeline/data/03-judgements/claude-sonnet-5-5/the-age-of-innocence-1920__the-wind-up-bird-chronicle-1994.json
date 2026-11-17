@@ -1,0 +1,25 @@
+{
+  "pair": "the-age-of-innocence-1920__the-wind-up-bird-chronicle-1994",
+  "a": "the-age-of-innocence-1920",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is a spouse who turns out to be unknowable, which in Wharton's book rests on a late reveal, while the tone, world and method (polite social irony versus surreal drift) share nothing else.",
+    "evidence_a": "May, the seemingly guileless fiancée",
+    "evidence_b": "Toru, who barely knows his wife Kumiko",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Hidden spouses and unknowable partners appear in countless marriage stories, and this link depends on a late reveal in one work.",
+    "spoiler": false
+  }
+}

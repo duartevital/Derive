@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__omori-2020",
+  "a": "adventure-time-2010",
+  "b": "omori-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Bright play grows on top of a buried loss. Ooo's candy-coloured quests unfold over nuclear ruins, with the Ice King's grief and lost memory underneath. Omori's pastel dreamland sits above a white void, and its party forgets the missing friend.",
+    "evidence_a": "Ooo's candy-coloured quests over nuclear ruins and the Ice King's memory loss",
+    "evidence_b": "Omori's pastel dreamland above the white void, with the party forgetting the missing friend",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Adventure Time treats its buried past as lingering backstory and gentle melancholy, while Omori's dream is built as active repression of guilt, so the match is looser than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__zodiac-2007",
+  "a": "a-study-in-scarlet-1887",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The amateur outsider who outthinks the police is a stock detective trope, and the works differ sharply: Holmes solves his case with confident deduction, while Zodiac's investigators never get an answer.",
+    "evidence_a": "Holmes, the amateur consultant outpacing the police inspectors",
+    "evidence_b": "Robert Graysmith, the cartoonist who ends up knowing the case best",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any detective story pairs a gifted outsider with failing professionals, so the link is only genre.",
+    "spoiler": false
+  }
+}

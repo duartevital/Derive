@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__trainspotting-1996",
+  "a": "cats-cradle-1963",
+  "b": "trainspotting-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Gallows humour beside dread is the only shared quality, and it fits many black comedies, while the deadpan resignation of Cat's Cradle differs from the manic energy of Trainspotting.",
+    "evidence_a": "Jokes keep coming as the world ends",
+    "evidence_b": "The toilet ordeal played as a comic set piece",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gallows humour is a generic quality of black comedy, and the two works deliver it in opposite registers, flat and dry against frantic and jittery.",
+    "spoiler": false
+  }
+}

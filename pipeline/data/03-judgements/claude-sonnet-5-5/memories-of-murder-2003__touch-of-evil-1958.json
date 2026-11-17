@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__touch-of-evil-1958",
+  "a": "memories-of-murder-2003",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Detective Park Doo-man's police beat a confession out of a disabled young man because they need a culprit. Captain Hank Quinlan plants dynamite on suspects he is sure are guilty. Certainty replaces proof, and the law does the damage.",
+    "evidence_a": "Park Doo-man's police beating a false confession out of a disabled young man",
+    "evidence_b": "Hank Quinlan planting dynamite evidence on suspects",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Corrupt lawmen fabricating evidence is a common trope in crime stories, and the two handle it differently, since one force is clumsy and farcical while the other is a baroque noir figure.",
+    "spoiler": false
+  }
+}

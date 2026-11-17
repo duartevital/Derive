@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__sherlock-2010",
+  "a": "good-omens-1990",
+  "b": "sherlock-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are British, irreverent and built on a mismatched pair, but that is shared tone and genre, and the pair's concrete situations (an angel and demon dodging the apocalypse, a detective and his doctor solving cases) do not share a specific idea.",
+    "evidence_a": "Aziraphale and Crowley, the angel and demon",
+    "evidence_b": "Sherlock and Watson sharing 221B",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Odd-couple warmth with playful irreverence would fit many British comedies and buddy stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

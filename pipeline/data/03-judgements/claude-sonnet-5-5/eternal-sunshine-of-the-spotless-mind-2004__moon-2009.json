@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__moon-2009",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a feeling stay real when the memory behind it can't be trusted? Joel and Clementine, each erased from the other's mind, still gravitate together. Sam's longing for the wife in his recorded messages feels just as true.",
+    "evidence_a": "Joel and Clementine drawn together with no memory of why",
+    "evidence_b": "Sam Bell's longing for the wife in his recorded messages",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "In one work feeling survives deleted memory and in the other it survives fabricated memory, so the two cases are not really the same question.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__twin-peaks-1990",
+  "a": "a-study-in-scarlet-1887",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both open on a murder and later reveal a hidden past behind it, but that is generic mystery structure, and their tones, concerns and shapes of telling otherwise differ.",
+    "evidence_a": "The blood-written word on the wall",
+    "evidence_b": "The body wrapped in plastic",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared murder-then-hidden-backstory pattern fits countless detective stories and does not pass the swap test.",
+    "spoiler": false
+  }
+}

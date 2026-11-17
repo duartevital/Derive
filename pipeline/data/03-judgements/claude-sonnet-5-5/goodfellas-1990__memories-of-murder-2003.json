@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__memories-of-murder-2003",
+  "a": "goodfellas-1990",
+  "b": "memories-of-murder-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Laughter that curdles into dread. In Goodfellas a joke among the crew turns into a fatal beating. In Memories of Murder the police's slapstick blundering stops being funny once its cost to a vulnerable young man shows.",
+    "evidence_a": "A joke or insult turning into a fatal beating among the crew",
+    "evidence_b": "Farcical police blundering and the disabled young man beaten into a confession",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Dark comedy beside violence is common in crime cinema, and the two works use it for different ends, glamour in one and institutional failure in the other.",
+    "spoiler": false
+  }
+}

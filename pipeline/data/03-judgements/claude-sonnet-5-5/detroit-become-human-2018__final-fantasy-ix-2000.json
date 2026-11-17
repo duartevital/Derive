@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__final-fantasy-ix-2000",
+  "a": "detroit-become-human-2018",
+  "b": "final-fantasy-ix-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "If you were made for someone else's purpose, does your life still belong to you? Kara, a housekeeper android, breaks her programming to protect a child. The black mage drones of Final Fantasy IX are built as disposable soldiers.",
+    "evidence_a": "Kara, a manufactured housekeeper who bypasses her programming",
+    "evidence_b": "Black mage drones with glowing eyes, built as disposable soldiers",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Manufactured beings questioning their purpose is a common trope, and the Final Fantasy IX side is a gentle fantasy treatment very unlike the civil-rights framing of Detroit.",
+    "spoiler": false
+  }
+}

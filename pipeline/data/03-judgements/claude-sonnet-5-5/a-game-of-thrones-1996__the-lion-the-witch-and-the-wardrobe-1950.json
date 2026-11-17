@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a frozen northern setting, a contested throne and a fairy-tale magic return, which is shared genre and setting, while the treatment of honour, law and sacrifice is opposite in tone and logic.",
+    "evidence_a": "The Wall of ice and wolf pups in summer snow",
+    "evidence_b": "Narnia's hundred-year winter and the lamp-post in snow",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both use cold-versus-fire imagery and a rightful ruler's contested return, but this is common fantasy territory and the works treat it in opposite ways.",
+    "spoiler": false
+  }
+}

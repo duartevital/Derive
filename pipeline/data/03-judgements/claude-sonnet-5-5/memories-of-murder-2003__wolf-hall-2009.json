@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__wolf-hall-2009",
+  "a": "memories-of-murder-2003",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show institutions bending people toward cruelty, but one is a modern unsolved-murder procedural and the other a Tudor court rise story, so the link stays generic and fails the swap test.",
+    "evidence_a": "The provincial police who beat a confession out of a disabled young man",
+    "evidence_b": "Cromwell serving a ruler's court",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared creeping dread and dark humour are only surface similarities, since one dread comes from an unseen killer and the other from political precarity.",
+    "spoiler": false
+  }
+}

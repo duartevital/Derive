@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__the-stanley-parable-2013",
+  "a": "a-clockwork-orange-1971",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a choice still count when someone else has written it? Alex is conditioned to recoil from violence. Stanley's defiance of the narrator's voice was planned in advance. Freedom is hollowed out by design.",
+    "evidence_a": "Alex, conditioned with eyes clamped open to feel nausea at violence",
+    "evidence_b": "Stanley, employee 427, whose disobedience of the narrator is pre-written",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Compulsion by conditioning and authored branching are different mechanisms, so the shared question may be stretched across a loose analogy.",
+    "spoiler": false
+  }
+}

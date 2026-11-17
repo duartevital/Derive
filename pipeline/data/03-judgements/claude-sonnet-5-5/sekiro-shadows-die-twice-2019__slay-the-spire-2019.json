@@ -1,0 +1,25 @@
+{
+  "pair": "sekiro-shadows-die-twice-2019__slay-the-spire-2019",
+  "a": "sekiro-shadows-die-twice-2019",
+  "b": "slay-the-spire-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared tension and retry-after-death loop is generic to hard games, and Sekiro's real-time duels and mournful sacrifice have no true counterpart in Slay the Spire's card-calculation puzzle.",
+    "evidence_a": "Sekiro's duels and on-the-spot resurrection",
+    "evidence_b": "Slay the Spire's reset climb up the spire",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dying and retrying with tension describes most difficult games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

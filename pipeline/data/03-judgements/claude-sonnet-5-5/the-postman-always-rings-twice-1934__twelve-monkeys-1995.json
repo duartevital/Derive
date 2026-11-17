@@ -1,0 +1,25 @@
+{
+  "pair": "the-postman-always-rings-twice-1934__twelve-monkeys-1995",
+  "a": "the-postman-always-rings-twice-1934",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are fatalistic, but one is a roadside crime tale of lust and accounts settled, the other a time-loop about prophecy and madness, so the shared doom is generic and the concrete elements do not line up.",
+    "evidence_a": "Near-misses like the power cut that feel like postponements",
+    "evidence_b": "Doomed romance between the time traveler and Kathryn Railly",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Fatalistic dread and a doomed couple describe much of noir and science fiction, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "deltarune-2018__rabbit-run-1960",
+  "a": "deltarune-2018",
+  "b": "rabbit-run-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Kris, whom you steer through goofy suburban errands, quietly does sinister things. Rabbit Angstrom, the former basketball star who walks out on his wife, tests sympathy with selfish acts. Staying close to either feels compromising.",
+    "evidence_a": "Kris, the silent protagonist who quietly does sinister things under your control",
+    "evidence_b": "Rabbit Angstrom, the former basketball star who flees his marriage",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Complicity works through direct control in Deltarune but only through narrative sympathy in Rabbit, Run, so the shared mood rests on different mechanisms.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rabbit-run-1960__year-zero-2007",
+  "a": "rabbit-run-1960",
+  "b": "year-zero-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a private portrait of a man fleeing his marriage and the other is a collective political dystopia, so they share only a general restlessness and unease.",
+    "evidence_a": "Rabbit, who flees his marriage and job",
+    "evidence_b": "The Bureau of Morality and the chorus of voices",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unsettled mood is too generic to link a domestic novel and a noise-driven concept album.",
+    "spoiler": false
+  }
+}

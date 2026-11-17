@@ -1,0 +1,25 @@
+{
+  "pair": "1989-2014__moon-2009",
+  "a": "1989-2014",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest overlap is sincerity of feeling from artificial sources, but 1989 asks about processed delivery of real emotion while Moon asks about implanted origins of feeling, so the link is a loose analogy.",
+    "evidence_a": "The processed, synthesizer-layered voice",
+    "evidence_b": "Sam's implanted memories of a wife and daughter",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Synthetic production style and fabricated memory are different kinds of artificiality, so the shared question is forced.",
+    "spoiler": false
+  }
+}

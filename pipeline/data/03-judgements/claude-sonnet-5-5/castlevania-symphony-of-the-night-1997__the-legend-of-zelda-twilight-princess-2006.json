@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__the-legend-of-zelda-twilight-princess-2006",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "the-legend-of-zelda-twilight-princess-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The upside-down castle is a late structural reveal that doubles the same space, while the Twilight realm is a parallel dimension met early, and the shared quiet-departure ending is too generic and a spoiler.",
+    "evidence_a": "Upside-down castle",
+    "evidence_b": "Creeping wall of twilight",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Mirrored worlds and a hero wandering off alone appear in many adventure games, so the link is only loose genre resemblance.",
+    "spoiler": false
+  }
+}

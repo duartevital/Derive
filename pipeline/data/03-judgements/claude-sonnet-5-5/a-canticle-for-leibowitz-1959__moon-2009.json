@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__moon-2009",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.745,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Canticle's monks copying relics without understanding and Moon's cloned worker with implanted memories only meet at a loose idea of copies, and the two handle it in unrelated ways.",
+    "evidence_a": "Monks copying the Leibowitz blueprint without understanding it",
+    "evidence_b": "Sam Bell's implanted memories of a wife and daughter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Copying an object faithfully and manufacturing a person's memories are different ideas, so the link is only a metaphor.",
+    "spoiler": false
+  }
+}

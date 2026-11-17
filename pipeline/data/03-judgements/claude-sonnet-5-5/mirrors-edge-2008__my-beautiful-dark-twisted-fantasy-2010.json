@@ -1,0 +1,25 @@
+{
+  "pair": "mirrors-edge-2008__my-beautiful-dark-twisted-fantasy-2010",
+  "a": "mirrors-edge-2008",
+  "b": "my-beautiful-dark-twisted-fantasy-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Mirror's Edge's sterile, surveilled city and lone runner share no specific idea with the album's gaudy, maximalist self-portrait of a disgraced celebrity, and their looks and sounds are opposites.",
+    "evidence_a": "Faith's rooftop runs through the white, sterile city",
+    "evidence_b": "Kanye West's maximalist, gilded wall of sound on Runaway",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both feature an isolated figure defying a system, but that is too generic to separate these two from many other works.",
+    "spoiler": false
+  }
+}

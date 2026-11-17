@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__no-mans-sky-2016",
+  "a": "fallout-1997",
+  "b": "no-mans-sky-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are lonely retro-futurist journeys with scarcity and a late-game choice, but this is shared genre and structure, and the specific ideas (exile after a rescue, simulation restart) do not meet.",
+    "evidence_a": "The lone Vault dweller under a water-chip deadline",
+    "evidence_b": "The amnesiac explorer beside a crashed starship",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Lonely retro-futurist exploration with scarcity fits many open-world games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

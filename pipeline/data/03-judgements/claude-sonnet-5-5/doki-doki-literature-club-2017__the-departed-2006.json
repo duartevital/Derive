@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__the-departed-2006",
+  "a": "doki-doki-literature-club-2017",
+  "b": "the-departed-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and end in deaths, but the cosy-romance betrayal and self-aware code in one and the mole paranoia in the other share no specific idea beyond general darkness.",
+    "evidence_a": "The club's cheerful pastel routine collapsing into corruption",
+    "evidence_b": "Costigan and Sullivan's double lives",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve hidden manipulators and sudden deaths, but this is too generic to pass the swap test.",
+    "spoiler": false
+  }
+}

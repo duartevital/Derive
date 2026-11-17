@@ -1,0 +1,25 @@
+{
+  "pair": "stand-by-me-1986__the-book-thief-2005",
+  "a": "stand-by-me-1986",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A grown writer opens on news of Chris's death, so the boys' weekend walk is told as grief already known. Death, narrating Liesel's story, names deaths early too, so her childhood is told the same way.",
+    "evidence_a": "The adult writer's framing narration opening on a friend's death, then the flashback walk to the corpse",
+    "evidence_b": "Death as narrator announcing key deaths ahead of time in Liesel's story",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Retrospective narration that reveals loss up front is common in coming-of-age stories, and Death as a literal narrator is far more extreme than a memoirist's frame.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-murder-of-roger-ackroyd-1926__the-postman-always-rings-twice-1934",
+  "a": "the-murder-of-roger-ackroyd-1926",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Dr. Sheppard's tidy account of a village murder inquiry and Frank Chambers's feverish diner story share a frame. The teller turns out to be writing a confession, so the voice itself becomes the evidence.",
+    "evidence_a": "Dr. Sheppard's first-person account that doubles as his confession",
+    "evidence_b": "Frank Chambers's death-row statement about the roadside diner",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The confession frame is a known device, and the two narrators work oppositely: Sheppard conceals by omission while Frank justifies himself openly.",
+    "spoiler": true
+  }
+}

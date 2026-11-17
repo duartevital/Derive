@@ -1,0 +1,25 @@
+{
+  "pair": "the-house-of-the-spirits-1982__the-shining-1980",
+  "a": "the-house-of-the-spirits-1982",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat violence as recurring, but in one it passes through bloodline and politics while in the other a building imposes it, so the shared idea is only generic inherited violence.",
+    "evidence_a": "Esteban's rape of a peasant girl returning in his grandson",
+    "evidence_b": "Jack's rage pulled out of him by the hotel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The mechanisms of inheritance differ (family history versus haunted place), and mood and aesthetic diverge completely, so the link rests on a broad category.",
+    "spoiler": false
+  }
+}

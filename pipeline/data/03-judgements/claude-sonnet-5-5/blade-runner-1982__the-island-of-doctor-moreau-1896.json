@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__the-island-of-doctor-moreau-1896",
+  "a": "blade-runner-1982",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Deckard gives an empathy test to the made beings he hunts, yet he is the cold one. Moreau cuts his own thigh without a flinch and calls that true humanity, while his creatures suffer and show loyalty.",
+    "evidence_a": "Deckard and the empathy interview",
+    "evidence_b": "Moreau's penknife cut to his own thigh",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Deckard's coldness is a weary detachment while Moreau's is a deliberate doctrine, so the inversion is looser than it sounds.",
+    "spoiler": false
+  }
+}

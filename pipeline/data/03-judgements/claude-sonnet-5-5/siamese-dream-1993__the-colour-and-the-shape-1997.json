@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__the-colour-and-the-shape-1997",
+  "a": "siamese-dream-1993",
+  "b": "the-colour-and-the-shape-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Billy Corgan turns therapy and a breakdown into Siamese Dream, with a day of suicidal depression under lush guitars. Dave Grohl orders The Colour and the Shape like a weekly therapy session after his divorce.",
+    "evidence_a": "Siamese Dream's piece built around a day of suicidal depression, written after therapy began",
+    "evidence_b": "The Colour and the Shape sequenced like a weekly therapy session after the divorce",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are polished 1990s alt-rock records about personal crisis, so the pairing is an obvious one, and therapy plays a different role in each (content versus structure).",
+    "spoiler": false
+  }
+}

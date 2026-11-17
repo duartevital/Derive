@@ -1,0 +1,25 @@
+{
+  "pair": "nightcrawler-2014__stankonia-2000",
+  "a": "nightcrawler-2014",
+  "b": "stankonia-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Nightcrawler's critique of ambition and audience appetite and Stankonia's attack on materialist aspiration share only a loose anti-materialist tone, and the two are handled in opposite ways, so no specific shared idea holds.",
+    "evidence_a": "Lou Bloom's self-help slogans and the newsroom's appetite for graphic footage",
+    "evidence_b": "Stankonia's attack on bling-bling ambition",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The materialism critique is too generic, and the moods and forms (cold, deadpan thriller versus manic, funky, playful album) differ completely.",
+    "spoiler": false
+  }
+}

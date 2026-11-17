@@ -1,0 +1,25 @@
+{
+  "pair": "coraline-2002__doki-doki-literature-club-2017",
+  "a": "coraline-2002",
+  "b": "doki-doki-literature-club-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both turn a tempting, cheerful world into rot, but that is a common horror pattern, and Coraline's Other Mother is a predatory copy while the club's harm comes from archetypes and a meta-fictional frame.",
+    "evidence_a": "The Other Mother's bright mirror-world that decays",
+    "evidence_b": "The pastel literature club that glitches",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pairing of a cozy-turned-sinister story would fit this link, so it fails the swap test.",
+    "spoiler": false
+  }
+}

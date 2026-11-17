@@ -1,0 +1,25 @@
+{
+  "pair": "divinity-original-sin-2-2017__the-legend-of-zelda-a-link-to-the-past-1991",
+  "a": "divinity-original-sin-2-2017",
+  "b": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature usurpers and a midgame reversal, but these are common fantasy conventions, and the tone, the questions and the endings differ too much for a specific shared idea.",
+    "evidence_a": "Gods revealed as usurpers",
+    "evidence_b": "The wizard who seizes the throne",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Usurpation and a midgame twist describe countless fantasy quests, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

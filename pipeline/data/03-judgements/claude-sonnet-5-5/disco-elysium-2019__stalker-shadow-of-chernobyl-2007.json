@@ -1,0 +1,25 @@
+{
+  "pair": "disco-elysium-2019__stalker-shadow-of-chernobyl-2007",
+  "a": "disco-elysium-2019",
+  "b": "stalker-shadow-of-chernobyl-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a man with no memory answerable for who he was? Harry Du Bois pieces himself together through a murder case. The Marked One, carrying a note reading 'Kill', does it through a hunt.",
+    "evidence_a": "Harry Du Bois, the amnesiac detective whose murder case reveals his own past",
+    "evidence_b": "The Marked One, amnesiac with a tattoo and a note reading 'Kill'",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Amnesiac protagonists who investigate their own past are a common game trope, and the tones and settings of the two works differ greatly.",
+    "spoiler": false
+  }
+}

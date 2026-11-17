@@ -1,0 +1,25 @@
+{
+  "pair": "3-feet-high-and-rising-1989__london-calling-1979",
+  "a": "3-feet-high-and-rising-1989",
+  "b": "london-calling-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only shared idea is stylistic eclecticism, and many sprawling albums mix old genres. Their moods, aims and methods differ: De La Soul's sample collage is playful, The Clash's genre-hopping is angry and political.",
+    "evidence_a": "Sampled children's music and old records",
+    "evidence_b": "Brass and reggae, rockabilly and lounge detours",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Mixing many genres is common to countless albums, and here it serves opposite purposes.",
+    "spoiler": false
+  }
+}

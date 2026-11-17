@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__mindhunter-2017",
+  "a": "chinatown-1974",
+  "b": "mindhunter-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have investigators who fail to get justice, but that is shared genre. Jake's failure comes from a powerful tycoon, while Holden's comes from his own empathy and an unproven method.",
+    "evidence_a": "Jake Gittes, the detective who sees the truth too late",
+    "evidence_b": "Holden Ford, who interviews imprisoned killers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Unresolved justice and period-exact detective stories link countless crime works, and the sources of failure differ.",
+    "spoiler": false
+  }
+}

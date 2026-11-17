@@ -1,0 +1,25 @@
+{
+  "pair": "the-eminem-show-2002__the-prestige-2006",
+  "a": "the-eminem-show-2002",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Must the act cost the performer a private life? Eminem names his turmoil as raw material and expects more of it. Angier and Borden, rival magicians, spend marriages and friendship on a better trick.",
+    "evidence_a": "Eminem naming personal turmoil as the raw material for the next record",
+    "evidence_b": "Angier and Borden sacrificing spouses and friendship for the act",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The idea that artists pay for their art with their private lives is common, and Eminem's turmoil is figurative while the magicians' sacrifice is literal.",
+    "spoiler": false
+  }
+}

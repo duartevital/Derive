@@ -1,0 +1,25 @@
+{
+  "pair": "band-of-brothers-2001__ghost-of-tsushima-2020",
+  "a": "band-of-brothers-2001",
+  "b": "ghost-of-tsushima-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are war stories about loyalty and the cost of fighting, but Easy Company's bond under shared danger and Jin's disgrace for abandoning the samurai code share no specific idea beyond the war genre.",
+    "evidence_a": "Easy Company's bond among its men",
+    "evidence_b": "Jin abandoning the samurai code",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The pairing rests on generic war-story traits such as loss, duty and quiet interludes, and the two works handle honor, command and legend in opposite ways.",
+    "spoiler": false
+  }
+}

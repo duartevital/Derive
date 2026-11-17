@@ -1,0 +1,25 @@
+{
+  "pair": "21-2011__lost-in-translation-2003",
+  "a": "21-2011",
+  "b": "lost-in-translation-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "One is raw, belted, defiant heartbreak and the other is hushed, deadpan drift, so the only overlap is a generic wistful sadness that fits many works.",
+    "evidence_a": "The raspy lone voice singing one relationship's aftermath",
+    "evidence_b": "Bob and Charlotte in the Tokyo hotel bar",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are melancholic, but the emotional registers (belted catharsis versus muted ambiguity) are opposite, and an episodic structure is too common to link them.",
+    "spoiler": false
+  }
+}

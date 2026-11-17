@@ -1,0 +1,25 @@
+{
+  "pair": "band-of-brothers-2001__princess-mononoke-1997",
+  "a": "band-of-brothers-2001",
+  "b": "princess-mononoke-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is the cost of violence and a muted ending, which fits most war stories, while Easy Company's loyalty and Ashitaka's cursed wound with no villain do not meet.",
+    "evidence_a": "Easy Company's bond under fire",
+    "evidence_b": "Ashitaka's cursed arm",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show war's cost and an unglamorous ending, but that is generic and the structures and questions differ.",
+    "spoiler": false
+  }
+}

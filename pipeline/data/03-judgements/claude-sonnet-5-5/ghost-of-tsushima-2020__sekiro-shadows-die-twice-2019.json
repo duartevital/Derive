@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-of-tsushima-2020__sekiro-shadows-die-twice-2019",
+  "a": "ghost-of-tsushima-2020",
+  "b": "sekiro-shadows-die-twice-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Must you defy the person who raised you to do what is right? Jin Sakai's uncle Lord Shimura embodies the code Jin must break to save Tsushima. Wolf's adoptive father Owl clashes with Wolf's vow to Kuro.",
+    "evidence_a": "Jin's guardian-uncle Lord Shimura, who embodies the warrior code",
+    "evidence_b": "Wolf's surrogate father Owl opposing his devotion to young lord Kuro",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are samurai-era games in which a mentor figure opposes the hero, so the pairing is close to expected and the two conflicts differ in cause (methods versus devotion to a lord).",
+    "spoiler": false
+  }
+}

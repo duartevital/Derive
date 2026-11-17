@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__great-expectations-1861",
+  "a": "a-game-of-thrones-1996",
+  "b": "great-expectations-1861",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Secret parentage matters in both, but it is a common plot device and the works differ in what they do with it: a war over succession versus one man's shame about a tainted benefactor.",
+    "evidence_a": "Hidden parentage and a bastard's status deciding who may rule",
+    "evidence_b": "Pip's unknown benefactor and Estella's concealed parentage",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Concealed lineage is a stock device in many novels, so the link would hold for plenty of other pairs.",
+    "spoiler": false
+  }
+}

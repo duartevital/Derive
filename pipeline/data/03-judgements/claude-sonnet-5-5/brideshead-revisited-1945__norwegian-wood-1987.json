@@ -1,0 +1,25 @@
+{
+  "pair": "brideshead-revisited-1945__norwegian-wood-1987",
+  "a": "brideshead-revisited-1945",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Charles reaches the requisitioned Brideshead in wartime. Toru hears an orchestral \"Norwegian Wood\" on an aircraft. Each chance trigger releases a long first-person memory of student years, told as loss from a bleaker present.",
+    "evidence_a": "Charles arriving at the requisitioned Brideshead house in wartime",
+    "evidence_b": "Toru hearing an orchestral Norwegian Wood tune on an aircraft",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Memory-triggered retrospective narration is a common device in first-person novels, and the two books differ greatly in style and subject.",
+    "spoiler": false
+  }
+}
