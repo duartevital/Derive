@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a world more meaningful when it leaves you to decide what matters? Morrowind frees its prisoner after a questionnaire and lets the main tasks be done in any order. Link wakes in a chamber and fills his own map.",
+    "evidence_a": "The freed prisoner's opening questionnaire and seven main tasks doable in any order",
+    "evidence_b": "Link waking in a closed chamber, then a map filled only by his own discoveries",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many open-world games, such as Skyrim, also open with minimal guidance and nonlinear tasks, so the link leans on a common genre trait.",
+    "spoiler": false
+  }
+}

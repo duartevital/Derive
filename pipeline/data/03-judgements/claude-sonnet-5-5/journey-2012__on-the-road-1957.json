@@ -1,0 +1,25 @@
+{
+  "pair": "journey-2012__on-the-road-1957",
+  "a": "journey-2012",
+  "b": "on-the-road-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are travel stories with companions, but Journey's wordless anonymous solidarity and hushed pilgrimage are opposite in kind to On the Road's feverish, unequal friendship, so only the road-trip category is shared.",
+    "evidence_a": "The anonymous fellow traveler who can only chime",
+    "evidence_b": "Sal's devotion to the careless Dean",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a quest for something larger than the self, but this is a generic journey trope and the tone and companionship differ completely.",
+    "spoiler": false
+  }
+}

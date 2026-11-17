@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__the-house-on-mango-street-1984",
+  "a": "moonlight-2016",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Neighbourhood codes of gender hand each young protagonist a costume that estranges them from their own body. Chiron's muscles and gold grill cover a tender self. Esperanza's borrowed high heels make her own foot feel like someone else's.",
+    "evidence_a": "Chiron's muscled body and gold-toothed grill as armor",
+    "evidence_b": "Esperanza's borrowed high heels and feet that no longer feel her own",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Chiron's armor is a self-chosen defense against abuse while Esperanza's heels are a trap imposed on her, so the two costumes work in opposite ways.",
+    "spoiler": false
+  }
+}

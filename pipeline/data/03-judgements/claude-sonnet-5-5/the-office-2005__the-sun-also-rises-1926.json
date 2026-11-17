@@ -1,0 +1,25 @@
+{
+  "pair": "the-office-2005__the-sun-also-rises-1926",
+  "a": "the-office-2005",
+  "b": "the-sun-also-rises-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry quiet longing beneath surface talk, but this is a generic trait, and the work settings, comic cringe versus numbed postwar ache, share no specific idea.",
+    "evidence_a": "Michael Scott's cringe-inducing attempts at closeness",
+    "evidence_b": "Jake Barnes's unnamed war wound",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Unspoken longing and an unresolved romance appear in countless works, so the link would not survive swapping either one.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "pride-and-prejudice-1813__the-color-purple-1982",
+  "a": "pride-and-prejudice-1813",
+  "b": "the-color-purple-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Elizabeth Bennet judges from a limited viewpoint, and Darcy's long letter overturns what she believed. Celie's story is told wholly in letters, and what she learns from her sister Nettie's pages changes her picture of her life.",
+    "evidence_a": "Darcy's long letter to Elizabeth Bennet, reread until known by heart",
+    "evidence_b": "Celie's letters and her sister Nettie's hidden letters",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Letters that reverse a character's understanding are a common device, and in Pride and Prejudice it is one letter while in The Color Purple it is the whole form.",
+    "spoiler": true
+  }
+}

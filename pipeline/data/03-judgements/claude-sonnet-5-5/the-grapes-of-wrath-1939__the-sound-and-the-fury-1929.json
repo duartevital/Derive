@@ -1,0 +1,25 @@
+{
+  "pair": "the-grapes-of-wrath-1939__the-sound-and-the-fury-1929",
+  "a": "the-grapes-of-wrath-1939",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a family unravelling in the American South and Midwest between the wars, but the causes, forms and moods differ, and the closest overlap (a woman's embodied faith as a counterweight) is too general to hold up.",
+    "evidence_a": "Ma Joad's widening loyalty",
+    "evidence_b": "Dilsey's Easter worship and routine",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many novels about declining families have a steadfast woman as moral anchor, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

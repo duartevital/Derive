@@ -1,0 +1,25 @@
+{
+  "pair": "amnesiac-2001__everywhere-at-the-end-of-time-2016",
+  "a": "amnesiac-2001",
+  "b": "everywhere-at-the-end-of-time-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Old-fashioned warmth that turns queasy. The swung, drifting \"Pyramid Song\" wraps its foggy comfort in unease. The Caretaker's 1920s ballroom records open cosy and sentimental, then curdle into something that never feels safe.",
+    "evidence_a": "\"Pyramid Song\" swung, foggy jazz-tinged ballad with cosy nausea",
+    "evidence_b": "1920s ballroom dance-band records that curdle from cosy to haunted",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Unease is only a layer in Amnesiac, while in Everywhere at the End of Time the curdling of nostalgia is the whole structure, so the match is lopsided.",
+    "spoiler": false
+  }
+}

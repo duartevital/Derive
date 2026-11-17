@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__stalker-1979",
+  "a": "born-in-the-usa-1984",
+  "b": "stalker-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show worn industrial decline and weary people, but that is shared setting and tone, and the loud anthem-over-bleakness idea and the slow search for faith have nothing concrete in common.",
+    "evidence_a": "Bright anthem over abandoned veterans",
+    "evidence_b": "The Zone and the unentered Room",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a decaying industrial backdrop and tired characters, which fits many works.",
+    "spoiler": false
+  }
+}

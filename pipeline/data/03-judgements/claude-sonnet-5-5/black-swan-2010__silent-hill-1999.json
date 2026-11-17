@@ -1,0 +1,25 @@
+{
+  "pair": "black-swan-2010__silent-hill-1999",
+  "a": "black-swan-2010",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared split-self and unreliable-reality material is typical of psychological horror, and the concrete links (the rival double, the girl's divided soul) rest on late reveals.",
+    "evidence_a": "Nina's hallucinated twin rival",
+    "evidence_b": "Silent Hill's slip into a rusted alternate reality",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any psychological horror about a fractured mind and slipping reality would fit this line equally well.",
+    "spoiler": false
+  }
+}

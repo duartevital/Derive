@@ -1,0 +1,25 @@
+{
+  "pair": "deltarune-2018__the-elder-scrolls-iii-morrowind-2002",
+  "a": "deltarune-2018",
+  "b": "the-elder-scrolls-iii-morrowind-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared chosen-one prophecy is a common fantasy setup, and the two handle it differently, with Deltarune hiding the ending and Morrowind's pawn reveal being a midgame twist.",
+    "evidence_a": "The prophecy images that must not be seen",
+    "evidence_b": "The freed prisoner recruited as a possible impostor chosen one",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many role-playing games cast a hero under a prophecy, so this link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

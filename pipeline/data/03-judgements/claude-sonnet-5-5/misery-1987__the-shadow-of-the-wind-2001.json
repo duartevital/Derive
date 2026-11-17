@@ -1,0 +1,25 @@
+{
+  "pair": "misery-1987__the-shadow-of-the-wind-2001",
+  "a": "misery-1987",
+  "b": "the-shadow-of-the-wind-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a reader obsessed with an author, but Annie Wilkes imprisons a living writer in a claustrophobic thriller while Daniel's search for a vanished author is a gothic romance mystery, so the shared idea stays at subject matter.",
+    "evidence_a": "Annie Wilkes, the fan who holds the author captive",
+    "evidence_b": "Daniel, obsessed with the vanished author's book",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fan obsession and burned manuscripts are shared motifs, but the tone, stakes and handling of the obsession differ too much to form one idea.",
+    "spoiler": false
+  }
+}

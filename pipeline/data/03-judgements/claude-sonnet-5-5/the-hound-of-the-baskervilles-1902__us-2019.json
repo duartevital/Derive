@@ -1,0 +1,25 @@
+{
+  "pair": "the-hound-of-the-baskervilles-1902__us-2019",
+  "a": "the-hound-of-the-baskervilles-1902",
+  "b": "us-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a hidden relative or double behind a menace plus creeping dread, which is too generic, and the Baskerville's rational debunking of a curse has no counterpart in Us.",
+    "evidence_a": "The hidden heir who resembles his ancestor's portrait",
+    "evidence_b": "The red-jumpsuited mirror doubles",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Calling a secret kinsman and a literal duplicate the same idea stretches both works, since one is a scheme of greed and the other is an allegory of class guilt.",
+    "spoiler": false
+  }
+}

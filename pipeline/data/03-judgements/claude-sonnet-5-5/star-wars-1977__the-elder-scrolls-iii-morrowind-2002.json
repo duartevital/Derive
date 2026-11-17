@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-1977__the-elder-scrolls-iii-morrowind-2002",
+  "a": "star-wars-1977",
+  "b": "the-elder-scrolls-iii-morrowind-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The chosen-one setup is common to many fantasy and science fiction works, and the two handle it in opposite ways: Luke's destiny is sincere and buoyant, while the Nerevarine's prophecy is a doubtful political tool.",
+    "evidence_a": "Luke, the farm boy drawn into a mystical calling",
+    "evidence_b": "The freed prisoner recruited as a possible reincarnated hero",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The chosen-one shape is generic, and the doubt about the prophecy in Morrowind only appears midway, so it would need a spoiler.",
+    "spoiler": false
+  }
+}

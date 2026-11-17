@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__close-encounters-of-the-third-kind-1977",
+  "a": "a-clockwork-orange-1962",
+  "b": "close-encounters-of-the-third-kind-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Music is central to both, but Alex's love of symphonies is a pleasure tied to violence while the five-tone phrase is a shared language, so no specific idea connects them.",
+    "evidence_a": "Alex's love of symphonic music at full volume",
+    "evidence_b": "The five-tone phrase",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Music plays a big role in both, but it does different work in each, and the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

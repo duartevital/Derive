@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__the-legend-of-zelda-1986",
+  "a": "kingdom-hearts-2002",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are adventure quests with a young hero, a sword and hearts, but Kingdom Hearts is a linear tour of sealed fairy-tale worlds about friendship, while Zelda is an open, self-reliant exploration about hidden secrets, so no specific shared idea holds.",
+    "evidence_a": "Sora's key-shaped sword and hearts as souls",
+    "evidence_b": "Hearts as a life meter and the old man's sword",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "The overlap is only genre, a young hero with a sword and a heart motif, which holds for many fantasy adventures.",
+    "spoiler": false
+  }
+}

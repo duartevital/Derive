@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__the-elder-scrolls-iii-morrowind-2002",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "the-elder-scrolls-iii-morrowind-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a chosen-one figure under an empire, but Aang's destiny is a burden he reshapes while Morrowind's prophecy is a political pretext, so the overlap is only genre-level.",
+    "evidence_a": "Aang, the Avatar frozen in an iceberg",
+    "evidence_b": "the freed prisoner recruited as a possible Nerevarine",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Chosen-one and empire premises are common to many fantasy works, and the two works treat them in different ways.",
+    "spoiler": false
+  }
+}

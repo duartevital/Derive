@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__misery-1987",
+  "a": "half-life-1998",
+  "b": "misery-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in a sealed place, but that is generic, and the captivity, the creator-and-fan theme and the sci-fi disaster share no specific idea.",
+    "evidence_a": "Black Mesa facility corridors",
+    "evidence_b": "Annie Wilkes's farmhouse bedroom",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobia and a threatening authority figure are true of many thrillers, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

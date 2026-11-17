@@ -1,0 +1,25 @@
+{
+  "pair": "the-war-of-the-worlds-1898__wall-e-2008",
+  "a": "the-war-of-the-worlds-1898",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Martians are brains without feeling and WALL-E's passengers are bodies without effort, so the evolution-by-technology echo is loose and the works differ in tone, stakes and what they criticise.",
+    "evidence_a": "The Martians, all brain, tentacle and machine",
+    "evidence_b": "The hoverchair passengers on the starliner",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The Martians are hostile aliens, not a warning about human comfort, so the shared idea is stretched.",
+    "spoiler": false
+  }
+}

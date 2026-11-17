@@ -1,0 +1,25 @@
+{
+  "pair": "casablanca-1942__grace-1994",
+  "a": "casablanca-1942",
+  "b": "grace-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only concrete overlap is a farewell at a departure point and bittersweet longing, which is generic romantic regret, and Casablanca's plane is an ending, so nothing specific connects its wry, suspenseful tone to Grace's hymn-like ecstasy.",
+    "evidence_a": "The plane departing into fog",
+    "evidence_b": "The airport farewell behind the title piece",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Longing and a farewell at a departure point are shared by countless romances and love albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

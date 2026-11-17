@@ -1,0 +1,25 @@
+{
+  "pair": "the-house-on-mango-street-1984__the-woman-in-white-1859",
+  "a": "the-house-on-mango-street-1984",
+  "b": "the-woman-in-white-1859",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show women constrained by men, but Esperanza's coming-of-age longing for a house and a voice is handled in a different way from the legal identity-swap thriller of Laura and the woman in white.",
+    "evidence_a": "Esperanza's run-down house versus the dreamed white house",
+    "evidence_b": "Laura's legal erasure and asylum confinement",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared patriarchal confinement of women is a broad category, and the tone, form and stakes of the two works differ completely.",
+    "spoiler": false
+  }
+}

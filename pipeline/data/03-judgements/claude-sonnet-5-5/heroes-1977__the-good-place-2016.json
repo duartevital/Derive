@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__the-good-place-2016",
+  "a": "heroes-1977",
+  "b": "the-good-place-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both lean toward hopeful optimism in bleak settings, but that is a generic mood, and Heroes' cold wall and ambient emptiness have no concrete counterpart in the sunlit, pun-filled afterlife of The Good Place.",
+    "evidence_a": "Heroes' kiss at the foot of the wall",
+    "evidence_b": "The Good Place's disguised paradise neighborhood",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Weary optimism in the album and buoyant optimism in the series differ in tone, and the link rests on a generic hopeful mood.",
+    "spoiler": false
+  }
+}

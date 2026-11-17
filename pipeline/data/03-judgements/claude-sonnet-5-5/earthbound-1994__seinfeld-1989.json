@@ -1,0 +1,25 @@
+{
+  "pair": "earthbound-1994__seinfeld-1989",
+  "a": "earthbound-1994",
+  "b": "seinfeld-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both lean on everyday American trivia and winking self-awareness, but EarthBound's warmth and sincere love-conquers-evil arc oppose Seinfeld's cynicism and no-hugging rule, so the shared idea is only category-level.",
+    "evidence_a": "Ness's suburban 1990s world of payphones and hippies",
+    "evidence_b": "Jerry's Upper West Side apartment and petty grievances",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared ordinary-life humor and self-awareness are generic comedy traits, and the emotional stances are opposite.",
+    "spoiler": false
+  }
+}

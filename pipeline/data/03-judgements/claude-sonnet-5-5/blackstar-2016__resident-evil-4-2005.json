@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__resident-evil-4-2005",
+  "a": "blackstar-2016",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Blackstar's staged death, withheld confession and cold nocturnal art-rock share no specific idea with Resident Evil 4's parasite-infected mob and escort mission beyond generic dark pulp menace.",
+    "evidence_a": "The black star and 'I can't give everything away' refrain",
+    "evidence_b": "Ashley and the parasite-controlled villagers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both have noir or pulp menace and betrayal, but that is category-level and fails the swap test.",
+    "spoiler": false
+  }
+}

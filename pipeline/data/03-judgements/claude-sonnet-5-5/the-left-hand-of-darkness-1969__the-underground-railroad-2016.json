@@ -1,0 +1,25 @@
+{
+  "pair": "the-left-hand-of-darkness-1969__the-underground-railroad-2016",
+  "a": "the-left-hand-of-darkness-1969",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a hard journey and divided loyalties, but Le Guin's study of gender and trust between two guarded people shares no specific idea with Whitehead's state-by-state traps of false freedom.",
+    "evidence_a": "Genly Ai and Estraven's trek across the ice sheet",
+    "evidence_b": "Cora's state-by-state flight on the underground railroad",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Any shared point, such as a perilous journey or betrayal, is generic and fails the swap test.",
+    "spoiler": false
+  }
+}

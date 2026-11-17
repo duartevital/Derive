@@ -1,0 +1,25 @@
+{
+  "pair": "the-grapes-of-wrath-1939__whiplash-2014",
+  "a": "the-grapes-of-wrath-1939",
+  "b": "whiplash-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is an abrupt ending on a gesture, which is an ending-based link too thin to earn a spoiler, while the themes (collective dispossession versus individual abusive mentorship) and moods differ.",
+    "evidence_a": "Abrupt closing gesture of generosity",
+    "evidence_b": "Ending mid-performance on a wordless exchange of looks",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Many works end without resolution, so this shared abruptness says nothing particular about these two.",
+    "spoiler": false
+  }
+}

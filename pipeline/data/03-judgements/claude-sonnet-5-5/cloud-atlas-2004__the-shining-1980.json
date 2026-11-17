@@ -1,0 +1,25 @@
+{
+  "pair": "cloud-atlas-2004__the-shining-1980",
+  "a": "cloud-atlas-2004",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a recurring self across time, which is a loose echo (the comet birthmark versus the old photograph), but the works treat it differently, with predation and testimony on one side and haunting and ambiguity on the other.",
+    "evidence_a": "the comet-shaped birthmark",
+    "evidence_b": "the old photograph with the protagonist's face",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Reincarnation is only one open reading in The Shining, and the photograph is a late image, so the link is thin and leans on the ending.",
+    "spoiler": false
+  }
+}

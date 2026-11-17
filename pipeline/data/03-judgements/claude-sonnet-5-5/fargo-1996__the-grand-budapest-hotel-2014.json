@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__the-grand-budapest-hotel-2014",
+  "a": "fargo-1996",
+  "b": "the-grand-budapest-hotel-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is good manners a moral stand or a way of not looking? Gustave H. clings to concierge ritual as soldiers take over his hotel. Marge Gunderson's polite Minnesota calm meets killings over money.",
+    "evidence_a": "Marge Gunderson, the polite pregnant investigator in snowbound Minnesota",
+    "evidence_b": "Gustave H., the fastidious concierge of the Grand Budapest Hotel",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Fargo uses courtesy mostly as a mask for desperation while Grand Budapest Hotel treats it as defiance, so the two handle the question from different angles.",
+    "spoiler": false
+  }
+}

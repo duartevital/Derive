@@ -1,0 +1,25 @@
+{
+  "pair": "the-godfather-part-ii-1974__the-picture-of-dorian-gray-1890",
+  "a": "the-godfather-part-ii-1974",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both show a protagonist's moral hollowing met with coldness, but that is a generic shared tone, and the mechanisms differ (enforced loyalty and power versus a hedonist's hidden portrait).",
+    "evidence_a": "Michael, shut away from his wife behind a closed door",
+    "evidence_b": "Dorian's locked upstairs room with the portrait",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cold moral vertigo and a corrupted protagonist fit many tragedies of decline, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

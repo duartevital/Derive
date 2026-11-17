@@ -1,0 +1,25 @@
+{
+  "pair": "being-john-malkovich-1999__gullivers-travels-1726",
+  "a": "being-john-malkovich-1999",
+  "b": "gullivers-travels-1726",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Absurd premises are reported in a flat, orderly voice until the comedy turns bitter. Craig's cramped hidden office floor with its ticketed portal plays like Gulliver's ship's log of measured Lilliputian egg wars.",
+    "evidence_a": "Craig's half height office floor and ticketed portal, treated with bureaucratic calm",
+    "evidence_b": "Gulliver's ship's log reporting the big end and little end egg war",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan satire that sours into bitterness describes many satires, so the link rests on a fairly common register.",
+    "spoiler": false
+  }
+}

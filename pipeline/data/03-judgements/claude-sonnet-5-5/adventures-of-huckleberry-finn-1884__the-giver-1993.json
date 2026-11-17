@@ -1,0 +1,25 @@
+{
+  "pair": "adventures-of-huckleberry-finn-1884__the-giver-1993",
+  "a": "adventures-of-huckleberry-finn-1884",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A child breaking from his society's moral blind spot is a broad coming-of-age pattern. Huck's trained conscience and Jonas's euphemism-shielded community work differently, and the link relies on the late reveal of what release means.",
+    "evidence_a": "Huck, whose taught conscience says helping Jim is wrong",
+    "evidence_b": "The word 'released' in Jonas's community",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories show a child outgrowing the moral blindness of his society, so the pairing does not pass the swap test.",
+    "spoiler": false
+  }
+}

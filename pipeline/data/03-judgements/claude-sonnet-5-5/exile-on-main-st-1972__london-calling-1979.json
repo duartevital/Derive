@@ -1,0 +1,25 @@
+{
+  "pair": "exile-on-main-st-1972__london-calling-1979",
+  "a": "exile-on-main-st-1972",
+  "b": "london-calling-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can rebellion outlast youth? Exile on Main St. has men pushing thirty, weary in a rented French villa, still playing a youth music. London Calling has a narrator weighing adult duty while it borrows old rockabilly and reggae.",
+    "evidence_a": "Men pushing thirty at the rented villa, still committed to a youth music",
+    "evidence_b": "The narrator scolded to act responsible, over borrowed rockabilly and reggae",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Rock acts aging and borrowing from roots styles is common, and the two albums answer the question in very different tones, weary versus urgent.",
+    "spoiler": false
+  }
+}

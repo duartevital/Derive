@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__the-scarlet-letter-1850",
+  "a": "roadside-picnic-1972",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A parent's forbidden act marks the beloved child. Redrick Schuhart's daughter Monkey slowly turns animal from his trips into the Zone. Hester Prynne's daughter Pearl grows up wild beside the scarlet letter.",
+    "evidence_a": "Redrick Schuhart's daughter Monkey turning animal after his Zone exposure",
+    "evidence_b": "Hester Prynne's wild child Pearl and the scarlet letter",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Monkey's change is literal physical mutation from contamination, while Pearl's wildness is symbolic, so the parallel stretches the idea of inherited sin.",
+    "spoiler": false
+  }
+}

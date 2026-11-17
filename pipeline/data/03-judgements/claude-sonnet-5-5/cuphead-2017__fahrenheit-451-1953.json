@@ -1,0 +1,25 @@
+{
+  "pair": "cuphead-2017__fahrenheit-451-1953",
+  "a": "cuphead-2017",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a tempting offer from an authority and an enforcer role, which is too generic, and the tones, forms and questions otherwise diverge.",
+    "evidence_a": "The Devil's casino and soul contracts",
+    "evidence_b": "Montag, a fireman who burns books",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cuphead's brothers enforcing the Devil's debts and Montag enforcing book burning is a loose parallel that fits many stories about complicit enforcers.",
+    "spoiler": false
+  }
+}

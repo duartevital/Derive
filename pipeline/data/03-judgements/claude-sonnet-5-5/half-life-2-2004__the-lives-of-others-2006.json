@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__the-lives-of-others-2006",
+  "a": "half-life-2-2004",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The link rests on a grey, Eastern-bloc-style police state with informers and collaborators, which is shared setting and genre, while Half-Life 2 is about a voiceless instrument and The Lives of Others about a watcher's conscience.",
+    "evidence_a": "City 17 under the puppet ruler",
+    "evidence_b": "East Berlin surveillance state",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both depict totalitarian surveillance and collaboration, but this is setting similarity and does not reflect a shared handled idea.",
+    "spoiler": false
+  }
+}

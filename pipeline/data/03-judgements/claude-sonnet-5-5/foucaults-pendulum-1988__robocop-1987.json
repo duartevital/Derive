@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__robocop-1987",
+  "a": "foucaults-pendulum-1988",
+  "b": "robocop-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is about interpretation sliding into delusion among occult-obsessed editors, the other is about corporate ownership of a resurrected body, so they share only a loose satirical cynicism toward institutions.",
+    "evidence_a": "The vanity press selling flattery to occult cranks",
+    "evidence_b": "OCP owning the resurrected Murphy through signed waivers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a generic satire of profit-driven institutions, which fits countless works.",
+    "spoiler": false
+  }
+}

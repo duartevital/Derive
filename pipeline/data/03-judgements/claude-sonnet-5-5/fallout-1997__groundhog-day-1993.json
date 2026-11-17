@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__groundhog-day-1993",
+  "a": "fallout-1997",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both lean on gallows humour, but Fallout's cheerful mascot over a nuclear wasteland and Groundhog Day's jokes about repeated suicides are different kinds of dark comedy, so the link rests on a generic tone.",
+    "evidence_a": "Smiling vault mascot over a ruined world",
+    "evidence_b": "Repeated suicides played lightly in Punxsutawney",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Gallows humour is shared by countless comedies and satires, so the line would hold for many other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__the-zone-of-interest-2023",
+  "a": "attack-on-titan-2013",
+  "b": "the-zone-of-interest-2023",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a wall dividing a sheltered life from atrocity, but in Attack on Titan the ignorance is imposed and the walls guard against giants, while in The Zone of Interest it is a chosen blindness of perpetrators, so the shared idea is only the wall image.",
+    "evidence_a": "Massive walls keeping humanity ignorant of the outside",
+    "evidence_b": "Garden wall with sounds of the camp behind it",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The wall motif is shared, but the moral positions are opposite: the walled people in Attack on Titan are victims of enforced ignorance, not complicit beneficiaries.",
+    "spoiler": false
+  }
+}

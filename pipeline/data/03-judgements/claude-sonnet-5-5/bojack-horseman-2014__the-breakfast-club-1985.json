@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__the-breakfast-club-1985",
+  "a": "bojack-horseman-2014",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Parental damage behind bad behavior appears in both, but BoJack refuses to excuse his cruelty while The Breakfast Club blames the adults, so the shared idea is generic and the handling differs.",
+    "evidence_a": "BoJack's abusive, alcoholic parents",
+    "evidence_b": "The students' offences traced to parents, such as the cigar burns",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many dramas and comedies trace a character's flaws to bad parenting, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

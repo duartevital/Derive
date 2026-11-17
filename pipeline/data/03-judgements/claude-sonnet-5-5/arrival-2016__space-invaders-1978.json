@@ -1,0 +1,25 @@
+{
+  "pair": "arrival-2016__space-invaders-1978",
+  "a": "arrival-2016",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Arrival embraces a foreseen loss as a chosen life, while Space Invaders is an unwinnable loop of postponed defeat, so the shared idea of inevitable loss is too loose and the handling differs completely.",
+    "evidence_a": "Louise choosing a life with foreseen loss",
+    "evidence_b": "the descending grid that can never be permanently beaten",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Alien visitors and inevitable loss are generic, and the two works treat that loss in opposite ways.",
+    "spoiler": false
+  }
+}

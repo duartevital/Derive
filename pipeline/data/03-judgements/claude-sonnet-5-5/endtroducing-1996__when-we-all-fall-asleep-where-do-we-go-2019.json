@@ -1,0 +1,25 @@
+{
+  "pair": "endtroducing-1996__when-we-all-fall-asleep-where-do-we-go-2019",
+  "a": "endtroducing-1996",
+  "b": "when-we-all-fall-asleep-where-do-we-go-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Endtroducing ends on a warm piece, then a spoken voice saying \"It is happening again\". When We All Fall Asleep ends by replaying earlier lines backward. Both finales send the night back toward its start.",
+    "evidence_a": "Final spoken interlude \"It is happening again\"",
+    "evidence_b": "Closing piece quoting earlier lines in reverse, like a tape rewinding",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Looping or circular album endings are a common device, and the two mechanisms differ: a spoken warning versus a reversed replay.",
+    "spoiler": true
+  }
+}

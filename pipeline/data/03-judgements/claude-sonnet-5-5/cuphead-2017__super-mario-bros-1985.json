@@ -1,0 +1,25 @@
+{
+  "pair": "cuphead-2017__super-mario-bros-1985",
+  "a": "cuphead-2017",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Cheerful cartoon visuals over punishing difficulty and stage-by-stage mastery describe much of the action-game genre, so the link is category rather than a specific shared idea.",
+    "evidence_a": "Cuphead's swing-scored, rubber-hose menace",
+    "evidence_b": "Mario's bouncy, one-hit-penalty dashes",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any colourful, difficult side-scrolling action game would fit the same description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

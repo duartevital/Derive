@@ -1,0 +1,25 @@
+{
+  "pair": "phoenix-wright-ace-attorney-2001__sekiro-shadows-die-twice-2019",
+  "a": "phoenix-wright-ace-attorney-2001",
+  "b": "sekiro-shadows-die-twice-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only shared idea is high-stakes confrontation framed as a duel with costly mistakes, which fits many challenge-driven games and differs sharply in tone, look and subject here.",
+    "evidence_a": "Exclamation marks as a dwindling life gauge in courtroom showdowns",
+    "evidence_b": "Sekiro's sword duels where one mistake is costly",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any punishing boss-fight game shares this duel tension, so the link rests on a generic metaphor rather than a shared idea.",
+    "spoiler": false
+  }
+}

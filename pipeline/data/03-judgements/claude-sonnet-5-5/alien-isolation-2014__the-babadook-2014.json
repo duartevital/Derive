@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__the-babadook-2014",
+  "a": "alien-isolation-2014",
+  "b": "the-babadook-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in dark, confined spaces, but that is shared horror genre, and Alien: Isolation's corporate neglect and Babadook's grief and maternal resentment have nothing in common.",
+    "evidence_a": "Hiding in a locker from the Alien",
+    "evidence_b": "The cramped, dim house and the Babadook",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any two horror works with a stalking monster in tight spaces would fit this line equally well.",
+    "spoiler": false
+  }
+}

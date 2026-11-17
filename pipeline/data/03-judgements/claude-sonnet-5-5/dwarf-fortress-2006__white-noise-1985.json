@@ -1,0 +1,25 @@
+{
+  "pair": "dwarf-fortress-2006__white-noise-1985",
+  "a": "dwarf-fortress-2006",
+  "b": "white-noise-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comedy with dread, but that blend is common, and the sources of fear differ (emergent colony collapse versus fear of death in a media-saturated town), so no specific shared idea survives the swap test.",
+    "evidence_a": "Darkly comic catastrophe, such as the executioner with broken arms",
+    "evidence_b": "Absurd comedy edged with terror, such as rehearsing a murder while driving",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Darkly funny doom is shared by many works, and the two handle it through very different means.",
+    "spoiler": false
+  }
+}

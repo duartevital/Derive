@@ -1,0 +1,25 @@
+{
+  "pair": "mafia-2002__the-godfather-1972",
+  "a": "mafia-2002",
+  "b": "the-godfather-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The reluctant entry into the mob and the patron's one-way loyalty are stock gangster-story beats, and the two arcs diverge (a driver stripped of everything versus an heir who gains the throne), so the link is mostly genre.",
+    "evidence_a": "Tommy, the taxi driver pulled in after a rival's hit",
+    "evidence_b": "Michael, the reluctant youngest son drawn in by protective violence",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any mob story such as Goodfellas or Scarface would fit the same reluctant-entry and loyalty description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

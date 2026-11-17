@@ -1,0 +1,25 @@
+{
+  "pair": "atonement-2001__the-sound-and-the-fury-1929",
+  "a": "atonement-2001",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use shifting perspectives and slowed interior perception on a declining family house, but that is shared technique and setting, and Atonement's invented-ending reveal has no counterpart in Faulkner's out-of-order retelling.",
+    "evidence_a": "Briony's three sections and final first-person reveal",
+    "evidence_b": "Four day-sections by Benjy, Quentin, Jason and an outside observer",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any modernist or literary novel with multiple viewpoints and a fallen house would fit this link equally well.",
+    "spoiler": false
+  }
+}

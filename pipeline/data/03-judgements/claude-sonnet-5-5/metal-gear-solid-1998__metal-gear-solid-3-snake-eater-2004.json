@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__metal-gear-solid-3-snake-eater-2004",
+  "a": "metal-gear-solid-1998",
+  "b": "metal-gear-solid-3-snake-eater-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Solid Snake is sent into Shadow Moses by a support team that withholds what the mission really is. Naked Snake is sent after The Boss's apparent defection, on orders hiding a purpose his government will never admit.",
+    "evidence_a": "Solid Snake sent in by a support team withholding the real mission",
+    "evidence_b": "Naked Snake's mission over The Boss's apparent defection",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is an obvious link between two entries of one series, and many spy stories have handlers who hide the true mission.",
+    "spoiler": true
+  }
+}

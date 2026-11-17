@@ -1,0 +1,25 @@
+{
+  "pair": "magnolia-1999__the-sun-also-rises-1926",
+  "a": "magnolia-1999",
+  "b": "the-sun-also-rises-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Magnolia's inherited damage from abusive fathers and the war wound of Jake Barnes in The Sun Also Rises are different kinds of injury, and their moods and styles are opposite (operatic excess versus clipped restraint).",
+    "evidence_a": "Dying fathers and the broken former child champion",
+    "evidence_b": "Jake Barnes's unnamed war wound",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both treat private damage as a wider generational ruin, but this is too broad and each handles it in opposite ways.",
+    "spoiler": false
+  }
+}

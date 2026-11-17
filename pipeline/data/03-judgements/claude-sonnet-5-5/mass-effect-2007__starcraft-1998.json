@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2007__starcraft-1998",
+  "a": "mass-effect-2007",
+  "b": "starcraft-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are shared genre material (hostile machine or hive enemy, fragile human standing, sacrifice choices), and the two handle them differently, so the swap test fails.",
+    "evidence_a": "Mind control by the machine intelligence",
+    "evidence_b": "The hive that assimilates and remakes species",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Indoctrination by a vast enemy intelligence is common to many space operas and the works use it to different ends.",
+    "spoiler": false
+  }
+}

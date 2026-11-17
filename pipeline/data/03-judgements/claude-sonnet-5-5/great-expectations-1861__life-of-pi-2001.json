@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__life-of-pi-2001",
+  "a": "great-expectations-1861",
+  "b": "life-of-pi-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use an older narrator looking back and withholding a key truth, but this is a common structure, and the themes and moods (class shame versus faith and storytelling) do not meet.",
+    "evidence_a": "Pip's retrospective narration hiding the benefactor",
+    "evidence_b": "Pi's retelling of the lifeboat ordeal with two accounts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Retrospective narration with a withheld truth fits countless first-person novels, so the line tells nobody anything specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "strange-case-of-dr-jekyll-and-mr-hyde-1886__the-woman-in-white-1859",
+  "a": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "b": "the-woman-in-white-1859",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both assemble a hidden truth from letters and testimony, but this is a common Victorian sensation-fiction device (Dracula, The Moonstone would fit equally), and one uses a single observer while the other uses many narrators.",
+    "evidence_a": "Utterson gathering a will, a forged note and sealed letters",
+    "evidence_b": "Sworn-testimony narration by several narrators",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared documentary structure is a genre convention of Victorian fiction, so it does not tie these two books together specifically.",
+    "spoiler": false
+  }
+}

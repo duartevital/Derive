@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__riven-1997",
+  "a": "metroid-prime-2002",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a lone explorer piecing fragmentary backstory from the ruins of a lost culture, but that is true of most gated exploration games, and Metroid Prime's scanning and combat loop differs from Riven's puzzle-solving.",
+    "evidence_a": "Scanning ruins of the vanished bird-like civilization",
+    "evidence_b": "Coded symbols and mechanisms on Riven's islands",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea of reading a lost culture through fragments while exploring alone fits many exploration games, so it fails the swap test.",
+    "spoiler": false
+  }
+}

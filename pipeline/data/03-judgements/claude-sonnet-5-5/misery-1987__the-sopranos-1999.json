@@ -1,0 +1,25 @@
+{
+  "pair": "misery-1987__the-sopranos-1999",
+  "a": "misery-1987",
+  "b": "the-sopranos-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is dark comedy beside sudden violence in domestic settings, which fits many crime and thriller works, and the captivity of Annie Wilkes's farmhouse has no counterpart in Tony Soprano's suburban mob life.",
+    "evidence_a": "Annie's folksy politeness beside amputation",
+    "evidence_b": "Tony's petty mob business undercutting menace",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Tonal blend of humor and brutality is shared by countless crime stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

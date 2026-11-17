@@ -1,0 +1,25 @@
+{
+  "pair": "the-sopranos-1999__ubik-1969",
+  "a": "the-sopranos-1999",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark comedy with dread and end ambiguously, but that is a broad tonal overlap, and the worlds, concerns and ways of building unease share no specific concrete idea.",
+    "evidence_a": "Tony Soprano's darkly comic suburban mob life",
+    "evidence_b": "Ubik spray can and sales-pitch section openers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy alongside dread and an open ending are common to many works, so the link says nothing specific to these two.",
+    "spoiler": false
+  }
+}

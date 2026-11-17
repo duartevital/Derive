@@ -1,0 +1,25 @@
+{
+  "pair": "on-the-road-1957__the-graduate-1967",
+  "a": "on-the-road-1957",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature young men fleeing a conventional path, but Sal's feverish, appetite-driven motion and Benjamin's numb pool-side inertia are opposite experiences, and the shared \"escape curdles\" idea is generic and rests on endings.",
+    "evidence_a": "Sal's repeated cross-country trips chasing 'IT'",
+    "evidence_b": "Benjamin floating in the family swimming pool",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The pairing rests on a generic restless-youth-rejects-the-script theme, and the moods and structures differ sharply.",
+    "spoiler": false
+  }
+}

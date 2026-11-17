@@ -1,0 +1,25 @@
+{
+  "pair": "it-follows-2014__war-and-peace-1869",
+  "a": "it-follows-2014",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only broad ideas about mortality and indifference, and nothing specific links the entity that follows Jay to Tolstoy's essays on history and free will.",
+    "evidence_a": "The slow walking entity that pursues Jay",
+    "evidence_b": "Tolstoy's essays on free will and historical necessity",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link drawn here would stretch loose parallels about fate and indifference into a connection the profiles do not support.",
+    "spoiler": false
+  }
+}

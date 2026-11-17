@@ -1,0 +1,25 @@
+{
+  "pair": "black-swan-2010__p-t-2014",
+  "a": "black-swan-2010",
+  "b": "p-t-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use a split self and a claustrophobic home, but Nina's hallucinated rival twin and P.T.'s corridor loop with a possible killer-father double work differently, so the link is generic psychological horror.",
+    "evidence_a": "Nina's hallucinated twin rival",
+    "evidence_b": "The looping L-shaped corridor",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The doubling in each is a different device, one a rival and the other a possible perpetrator, so the shared idea is only the broad psychological horror trope of a divided self.",
+    "spoiler": false
+  }
+}

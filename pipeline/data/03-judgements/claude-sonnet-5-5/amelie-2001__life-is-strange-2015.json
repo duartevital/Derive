@@ -1,0 +1,25 @@
+{
+  "pair": "amelie-2001__life-is-strange-2015",
+  "a": "amelie-2001",
+  "b": "life-is-strange-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both heroines secretly fix other people's lives, but Amélie's meddling is about hiding from her own life while Max's rewinds are about the cost of undoing harm, so the shared idea is only a loose premise match.",
+    "evidence_a": "Amélie's anonymous schemes, like the travelling garden gnome",
+    "evidence_b": "Max's rewind power fixing a death and a suicide attempt",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The moods, tones and questions diverge, and the profile of Life Is Strange never frames Max's interventions as avoidance of her own life.",
+    "spoiler": false
+  }
+}

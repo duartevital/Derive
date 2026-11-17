@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-martian-chronicles-1950",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend deadpan humour with melancholy and dreamlike strangeness, but this is a loose tonal overlap, and their themes, structures and central questions do not meet on a concrete shared element.",
+    "evidence_a": "Fish raining from the sky amid dreamlike unease",
+    "evidence_b": "Martians' telepathic illusions and wry satire of settlers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared mood of deadpan humour over elegiac unease fits many surreal or speculative works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

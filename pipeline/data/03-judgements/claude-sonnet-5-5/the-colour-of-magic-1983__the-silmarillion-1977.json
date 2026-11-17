@@ -1,0 +1,25 @@
+{
+  "pair": "the-colour-of-magic-1983__the-silmarillion-1977",
+  "a": "the-colour-of-magic-1983",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have meddling gods and an invented cosmos, but one treats fate as a comic tabletop game and the other as solemn elegiac doom, so the shared idea is only genre-level.",
+    "evidence_a": "The gods' board game over Rincewind and Twoflower",
+    "evidence_b": "The curse and oath-driven doom of the jewels",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Opposite tones and structures make any shared idea about divine meddling too generic to be a real link.",
+    "spoiler": false
+  }
+}

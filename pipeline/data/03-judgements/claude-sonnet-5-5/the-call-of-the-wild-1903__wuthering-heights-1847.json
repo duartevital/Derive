@@ -1,0 +1,25 @@
+{
+  "pair": "the-call-of-the-wild-1903__wuthering-heights-1847",
+  "a": "the-call-of-the-wild-1903",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the move between wild freedom and refined comfort a gain or a loss of self? Buck, taken from a sunlit southern ranch into the far north, goes one way. Catherine, choosing Thrushcross Grange, goes the other.",
+    "evidence_a": "Buck leaving the sunlit southern ranch for the frozen north",
+    "evidence_b": "Catherine choosing genteel Thrushcross Grange over Wuthering Heights",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Buck's story is about instinct and survival while Catherine's is about love and possession, so the shared wild versus refined axis may be only a loose parallel.",
+    "spoiler": false
+  }
+}

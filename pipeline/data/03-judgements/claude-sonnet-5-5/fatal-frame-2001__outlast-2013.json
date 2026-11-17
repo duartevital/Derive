@@ -1,0 +1,25 @@
+{
+  "pair": "fatal-frame-2001__outlast-2013",
+  "a": "fatal-frame-2001",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Miku fights ghosts through an antique camera lens, while Miles sees the asylum only through a night vision camcorder. The dark can only be faced by staring through a narrow beam. Only Miku can strike back with it.",
+    "evidence_a": "Miku's antique camera lens, the only way to hurt spirits",
+    "evidence_b": "Miles's night vision camcorder lens and draining batteries",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Camera-as-light-source horror is a recognizable trope, and the mechanics differ enough (weapon versus only sight) that the shared look may be shallow.",
+    "spoiler": false
+  }
+}

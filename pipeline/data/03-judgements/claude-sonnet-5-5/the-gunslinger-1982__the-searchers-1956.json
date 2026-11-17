@@ -1,0 +1,25 @@
+{
+  "pair": "the-gunslinger-1982__the-searchers-1956",
+  "a": "the-gunslinger-1982",
+  "b": "the-searchers-1956",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Roland trails the man in black across a desert for decades. Ethan Edwards rides for years after an abducted girl. In each, the grim fixation on the chase outweighs the goal it claims to serve.",
+    "evidence_a": "Roland's decades-long pursuit of the man in black across the desert",
+    "evidence_b": "Ethan Edwards' years-long hunt for the abducted girl",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Obsessive pursuit across a western landscape is a common archetype, and Roland's quest is about reaching the Tower, not a motive that drifts from a rescue.",
+    "spoiler": false
+  }
+}

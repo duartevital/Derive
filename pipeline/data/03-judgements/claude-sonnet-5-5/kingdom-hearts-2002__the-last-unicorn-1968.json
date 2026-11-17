@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__the-last-unicorn-1968",
+  "a": "kingdom-hearts-2002",
+  "b": "the-last-unicorn-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is disguise (costumes in Kingdom Hearts, the unicorn's borrowed human body), but the purposes differ and the rest is generic fairy-tale quest structure.",
+    "evidence_a": "Costumes that let outsiders blend in",
+    "evidence_b": "The unicorn's borrowed human body",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Disguise appears in countless fantasy quests, and here it serves unrelated ends (non-interference versus self-forgetting).",
+    "spoiler": false
+  }
+}

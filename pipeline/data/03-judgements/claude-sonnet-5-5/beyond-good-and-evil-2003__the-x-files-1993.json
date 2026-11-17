@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__the-x-files-1993",
+  "a": "beyond-good-and-evil-2003",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Jade fights an alien invasion by photographing evidence that her protective regime is lying. Mulder fights the same way from his basement office, chasing a government faction that hides its dealings with the aliens.",
+    "evidence_a": "Jade's camera used to document the regime's concealed collusion",
+    "evidence_b": "Mulder's basement X-Files office and the shadow faction's secret alien deal",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Government conspiracy around aliens is a common trope, and the pairing leans on the concealment reveal in both works.",
+    "spoiler": true
+  }
+}

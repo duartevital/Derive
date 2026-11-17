@@ -1,0 +1,25 @@
+{
+  "pair": "a-little-life-2015__of-mice-and-men-1937",
+  "a": "a-little-life-2015",
+  "b": "of-mice-and-men-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is it ever kinder to release someone than to insist they endure? George, who guards the childlike giant Lennie, and Jude, whom devoted friends cannot repair, each bring a loved one's care up against that question.",
+    "evidence_a": "Jude, whom devoted friends and adoptive parents cannot repair",
+    "evidence_b": "George, guardian of the childlike giant Lennie",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The shared question only fully lands through both endings, and the two works differ greatly in tone, class setting and in who takes the decision.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-colour-of-magic-1983__the-matrix-1999",
+  "a": "the-colour-of-magic-1983",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hidden powers steering the heroes' world is the only overlap, and it is a broad trope, while the comic picaresque of Rincewind and Twoflower and the paranoid, sleek rebellion of Neo are opposite in mood, aesthetic and structure.",
+    "evidence_a": "The gods' board game over Rincewind and Twoflower",
+    "evidence_b": "The machines' simulation around Neo",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn on protagonists discovering their reality is manipulated by unseen controllers, but this fits many works and the treatments are opposite.",
+    "spoiler": false
+  }
+}

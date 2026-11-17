@@ -1,0 +1,25 @@
+{
+  "pair": "normal-people-2018__the-left-hand-of-darkness-1969",
+  "a": "normal-people-2018",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have restrained, slowly built intimacy through misreadings, but that fits many literary love stories, and the causes differ (class shame versus cultural and gender difference on an alien world).",
+    "evidence_a": "Connell and Marianne's unspoken feelings and misread questions",
+    "evidence_b": "Genly Ai misreading Estraven before the ice trek",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared restraint and misreading is generic to slow-burn romance and would hold for many other pairings.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__dummy-1994",
+  "a": "demons-souls-2009",
+  "b": "dummy-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are bleak, sparse and lonely, but that is a general shared tone, and the specific elements (fog and bloodstains versus scuffed vinyl and a wounded voice) do not carry one precise shared idea.",
+    "evidence_a": "Deep Fog and ghostly phantoms in Boletaria",
+    "evidence_b": "wide silence and wounded sparrow voice",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Lonely, austere dread with faint signs of others is true of many dark games and trip-hop records, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

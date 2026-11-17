@@ -1,0 +1,25 @@
+{
+  "pair": "don-quixote-1605__wall-e-2008",
+  "a": "don-quixote-1605",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can an irrational devotion be more alive than sane routine? Don Quixote, who sees giants in windmills, is bolder than the people mocking him. WALL-E, who copies hand-holding from an old musical, is more alive than the programmed passengers.",
+    "evidence_a": "Don Quixote mistaking windmills for giants",
+    "evidence_b": "WALL-E copying hands clasping from an old recorded musical",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Quixote misreads the world through fiction and causes harm, while WALL-E imitates a musical knowingly and to good effect, so the parallel flatters the comparison.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-night-at-the-opera-1975__space-invaders-1978",
+  "a": "a-night-at-the-opera-1975",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The two share only a loose playfulness, and the album's lavish genre-hopping excess has no real counterpart in the game's austere, single-loop, doomed defense.",
+    "evidence_a": "Opening invective and layered voices on A Night at the Opera",
+    "evidence_b": "The lone cannon facing the descending grid",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The pairing rests on vague playfulness, and the works contrast in almost every respect, from maximal to minimal.",
+    "spoiler": false
+  }
+}

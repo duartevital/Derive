@@ -1,0 +1,25 @@
+{
+  "pair": "fez-2012__tunic-2022",
+  "a": "fez-2012",
+  "b": "tunic-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you understand a script nobody teaches you? Fez's obelisks carry a ciphered alphabet with no translator. Tunic's manual pages are written in an invented script the little fox must piece together from drawings.",
+    "evidence_a": "Fez's obelisks and ciphered alphabet with no translator",
+    "evidence_b": "Tunic's manual pages in an invented script",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "It is a well-known pairing, since both are indie exploration games famous for undecipherable in-world languages and unsignposted secrets.",
+    "spoiler": false
+  }
+}

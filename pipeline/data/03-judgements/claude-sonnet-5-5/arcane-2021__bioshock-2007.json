@@ -1,0 +1,25 @@
+{
+  "pair": "arcane-2021__bioshock-2007",
+  "a": "arcane-2021",
+  "b": "bioshock-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Zaun's Shimmer and Rapture's ADAM promise to improve people. Each becomes an addictive drug that deforms a proud, unequal city and drives it toward war.",
+    "evidence_a": "Shimmer, the purple chemical and crystal technology of Zaun and Piltover",
+    "evidence_b": "ADAM, the glowing genetic substance in syringes in Rapture",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Enhancement drugs and class-divided dystopian cities are a common pairing, so the link may be closer to shared genre tropes than a distinct idea.",
+    "spoiler": false
+  }
+}

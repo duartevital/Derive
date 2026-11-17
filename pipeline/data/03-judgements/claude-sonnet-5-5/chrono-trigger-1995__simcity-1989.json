@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-trigger-1995__simcity-1989",
+  "a": "chrono-trigger-1995",
+  "b": "simcity-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Chrono Trigger is a bright, scripted time-travel quest with a fixed doom, while SimCity is a plotless top-down management toy, so they share only the medium and loose ideas of consequence and disaster.",
+    "evidence_a": "The party's rescues across seven eras",
+    "evidence_b": "The colour-coded zoning grid and the Sims",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show small choices compounding over time, but that is true of countless games and fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "eraserhead-1977__ubik-1969",
+  "a": "eraserhead-1977",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan absurdity with dread and an unstable reality, but this is a general kind of unease, not a specific shared idea, and the concrete elements (the bleeding roast bird, the aerosol spray can) do not meet on one point.",
+    "evidence_a": "Roast bird that bleeds at an awkward dinner",
+    "evidence_b": "Aerosol spray can sold with mock-advertising slogans",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan dark comedy beside dread and blurred reality fits many surreal or paranoid works, so the swap test fails.",
+    "spoiler": false
+  }
+}

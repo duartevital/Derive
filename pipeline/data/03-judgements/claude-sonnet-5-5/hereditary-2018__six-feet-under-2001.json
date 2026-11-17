@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__six-feet-under-2001",
+  "a": "hereditary-2018",
+  "b": "six-feet-under-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a grieving family in muted domestic interiors, but that is shared subject matter, and the handling differs: occult predestination and shock in one, sardonic fatalism and a death-trade comedy in the other.",
+    "evidence_a": "Annie, who builds miniatures of her family's grief",
+    "evidence_b": "The Fisher family funeral home beneath the family home",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Family grief around death in a house is a broad category, and the miniatures and embalming are only loosely parallel crafts.",
+    "spoiler": false
+  }
+}

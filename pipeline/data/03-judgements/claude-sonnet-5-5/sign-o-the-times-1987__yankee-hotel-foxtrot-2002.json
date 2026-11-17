@@ -1,0 +1,25 @@
+{
+  "pair": "sign-o-the-times-1987__yankee-hotel-foxtrot-2002",
+  "a": "sign-o-the-times-1987",
+  "b": "yankee-hotel-foxtrot-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is mostly off-stage history (a dismissed bandmate, label interference), while the sounds and moods differ: Prince's defiant dance grooves against Wilco's frayed, dissonant foreboding.",
+    "evidence_a": "Prince's near one-man recording after dismissing his band",
+    "evidence_b": "Wilco's dismissal over the ten-second transition",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many albums have label disputes and lineup conflicts, so this link is production trivia and not a shared idea in the music.",
+    "spoiler": false
+  }
+}

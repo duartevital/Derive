@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__everything-everywhere-all-at-once-2022",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "everything-everywhere-all-at-once-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlap is choosing a flawed bond over an alternative, but it rests on both endings and fits many high-concept romances and family dramas, so it fails the swap test.",
+    "evidence_a": "Joel and Clementine choosing to try again after hearing their tapes",
+    "evidence_b": "Evelyn choosing her daughter Joy over infinite other lives",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both films use a sci-fi device to dramatize regret, but so do many others, and the shared resolution is an ending reveal.",
+    "spoiler": false
+  }
+}

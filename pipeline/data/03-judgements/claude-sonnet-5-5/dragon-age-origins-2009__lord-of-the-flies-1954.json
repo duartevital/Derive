@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__lord-of-the-flies-1954",
+  "a": "dragon-age-origins-2009",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a leader's betrayal splitting a group and a shared sense of dread, which is too general, since Dragon Age's fantasy war politics and the boys' slide into tribal savagery work differently.",
+    "evidence_a": "Loghain abandoning the army mid-battle",
+    "evidence_b": "Jack seizing control through the invented beast",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both show a leader exploiting a crisis to take power, but this fits many stories and the profiles show different causes and stakes.",
+    "spoiler": false
+  }
+}

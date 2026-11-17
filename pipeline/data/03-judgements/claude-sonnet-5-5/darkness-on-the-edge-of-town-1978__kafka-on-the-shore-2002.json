@@ -1,0 +1,25 @@
+{
+  "pair": "darkness-on-the-edge-of-town-1978__kafka-on-the-shore-2002",
+  "a": "darkness-on-the-edge-of-town-1978",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Fathers and sons appear in both, but the album's blue-collar burden and biblical inheritance differ from the book's dreamlike prophecy, so the link is only a shared subject.",
+    "evidence_a": "\"Adam Raised a Cain\", sons paying for fathers' sins",
+    "evidence_b": "Kafka Tamura fleeing his father's curse",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Both involve a son marked by a father's fate, but that is a common motif and the tone, mechanism and form are unrelated.",
+    "spoiler": false
+  }
+}

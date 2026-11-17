@@ -1,0 +1,25 @@
+{
+  "pair": "hannibal-2013__thief-the-dark-project-1998",
+  "a": "hannibal-2013",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both feature a manipulator steering the protagonist, but the works differ in tone, structure and stakes, so the link rests on a generic shared trope rather than a specific idea.",
+    "evidence_a": "Hannibal's therapist manipulating Will",
+    "evidence_b": "Thief's hidden patron manipulating Garrett through jobs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The hidden patron in Thief is revealed only late and is a plot device, whereas Hannibal's manipulator is known to the audience, so the structures actually differ.",
+    "spoiler": false
+  }
+}

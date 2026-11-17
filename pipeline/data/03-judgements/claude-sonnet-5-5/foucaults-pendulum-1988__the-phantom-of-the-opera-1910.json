@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__the-phantom-of-the-opera-1910",
+  "a": "foucaults-pendulum-1988",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a supposed hidden supernatural order resolving into mundane human causes, which is a common mystery trope, and the works treat it differently (invented delusion versus tragic romance built by a craftsman).",
+    "evidence_a": "The Plan built from a laundry list",
+    "evidence_b": "The ghost's trapdoors and ventriloquism under the opera house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works unmask a seeming supernatural secret as human or mundane, and here the unmasking works to opposite ends: one mocks belief, the other mourns a lonely man.",
+    "spoiler": false
+  }
+}

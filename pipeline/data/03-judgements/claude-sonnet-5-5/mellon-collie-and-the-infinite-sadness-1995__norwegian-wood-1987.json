@@ -1,0 +1,25 @@
+{
+  "pair": "mellon-collie-and-the-infinite-sadness-1995__norwegian-wood-1987",
+  "a": "mellon-collie-and-the-infinite-sadness-1995",
+  "b": "norwegian-wood-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both look back on youth with sorrow, but that is generic coming-of-age melancholy, and the loud, self-dramatizing excess of one clashes with the quiet restraint of the other.",
+    "evidence_a": "The knot tied around youth under the bed",
+    "evidence_b": "The older narrator's recollection of his student years",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nostalgic youth and mortal sorrow fit countless works, and the opposing moods undercut any shared feeling.",
+    "spoiler": false
+  }
+}

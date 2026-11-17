@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__the-matrix-1999",
+  "a": "fallout-1997",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap of a sheltered protagonist meeting a ruined outside world, or of pacifying control, is shared post-apocalyptic and cyberpunk territory, and the tone, structure and look differ.",
+    "evidence_a": "Vault dweller leaving the sealed vault",
+    "evidence_b": "Neo waking in a pod to a blackened world",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea is broad genre territory, and the Master's forced unity is not the same as the machines' simulation.",
+    "spoiler": false
+  }
+}

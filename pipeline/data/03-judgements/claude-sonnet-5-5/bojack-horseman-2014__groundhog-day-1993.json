@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__groundhog-day-1993",
+  "a": "bojack-horseman-2014",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Jokes sit on top of despair. BoJack's hilltop mansion parties leave him lonely. Phil Connors's endless day of binges and seductions leaves him suicidal. Both treat a vain TV man's emptiness as comedy first.",
+    "evidence_a": "BoJack in his hilltop mansion, comic surface over isolation",
+    "evidence_b": "Phil Connors's repeated day of hedonism turning to despair, played as gallows humor",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Groundhog Day rewards Phil's change with release while BoJack denies tidy redemption, so the works part ways on what the despair means.",
+    "spoiler": false
+  }
+}

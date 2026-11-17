@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__normal-people-2018",
+  "a": "moonlight-2016",
+  "b": "normal-people-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.892,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Does fear of the group's verdict decide who a boy dares to love? Chiron buries his desire under the codes of his peers. Connell hides his bond with Marianne from his school friends.",
+    "evidence_a": "Chiron's desire buried under peer hazing and community codes",
+    "evidence_b": "Connell's secret relationship with Marianne hidden from school friends",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Hidden love under peer pressure is common in coming-of-age stories, and Connell's motive is class standing while Chiron's is homophobic hazing and survival.",
+    "spoiler": false
+  }
+}

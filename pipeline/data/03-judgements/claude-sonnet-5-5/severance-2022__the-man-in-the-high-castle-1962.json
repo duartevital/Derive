@@ -1,0 +1,25 @@
+{
+  "pair": "severance-2022__the-man-in-the-high-castle-1962",
+  "a": "severance-2022",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Polite, absurd menace under ordinary routine fits many dystopias, and the works differ in core ideas, one about split selves and the other about forgery and alternate history.",
+    "evidence_a": "Severance's sterile, politely corporate office",
+    "evidence_b": "Ceremonial politeness and trinket reverence in the occupied Pacific States",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dry, polite menace with petty absurdity is a generic dystopian tone and does not show a specific shared idea.",
+    "spoiler": false
+  }
+}

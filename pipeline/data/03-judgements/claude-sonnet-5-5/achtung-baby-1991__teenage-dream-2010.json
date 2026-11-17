@@ -1,0 +1,25 @@
+{
+  "pair": "achtung-baby-1991__teenage-dream-2010",
+  "a": "achtung-baby-1991",
+  "b": "teenage-dream-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both move from a night of indulgence to failing love under a glossy surface, but Achtung Baby's masked irony and cold menace differ from Teenage Dream's sincere sugar-rush nostalgia, so the overlap is mostly generic party-then-heartbreak pop.",
+    "evidence_a": "Night-out arc ending in a failing romance",
+    "evidence_b": "Weekend-bender songs turning to breakup ballads",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any album that pairs party songs with breakup songs would fit this line, and the two albums treat irony and sincerity in opposite ways.",
+    "spoiler": false
+  }
+}

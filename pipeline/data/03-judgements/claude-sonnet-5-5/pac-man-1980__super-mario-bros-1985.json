@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__super-mario-bros-1985",
+  "a": "pac-man-1980",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Playful menace through bright cartoon figures and bleepy sound is shared by most early arcade and console games, and the structures differ (looping maze versus rightward stages with a goal).",
+    "evidence_a": "Blinky and the other ghosts, comic and rounded",
+    "evidence_b": "Cartoonish turtle-soldier enemies in the Mushroom Kingdom",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "The shared cute-danger tone and primary colours are just the look of early video games, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-sixth-sense-1999",
+  "a": "majoras-mask-2000",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Dread softening into tender pity for grieving people is a loose shared tone, and the profiles show no concrete matching element beyond that, since the loop, moon and masks have no counterpart in the ghost-and-therapist story.",
+    "evidence_a": "Melancholy tenderness of side characters' sorrows under the moon",
+    "evidence_b": "Cole's frightening encounters resolving into pity for the dead",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many ghost stories and melancholic games share dread turning to tenderness, so the link does not rest on anything unique to these two.",
+    "spoiler": false
+  }
+}

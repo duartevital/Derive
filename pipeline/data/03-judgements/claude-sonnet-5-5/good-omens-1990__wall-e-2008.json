@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__wall-e-2008",
+  "a": "good-omens-1990",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of small human attachments defeating a rigid higher plan is too general, and the works handle it in very different registers, a farcical cosmic bureaucracy against a wordless machine romance.",
+    "evidence_a": "Aziraphale and Crowley sabotaging the Apocalypse",
+    "evidence_b": "The autopilot's no-return directive",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories pit affection for ordinary things against an inflexible plan, so this pairing would fit countless other works.",
+    "spoiler": false
+  }
+}

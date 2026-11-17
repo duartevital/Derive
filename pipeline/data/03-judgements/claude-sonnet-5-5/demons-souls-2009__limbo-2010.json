@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__limbo-2010",
+  "a": "demons-souls-2009",
+  "b": "limbo-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlap is learning each hazard through repeated death, which many trial-and-error games share, and the two otherwise differ in lore, tone, visuals and structure.",
+    "evidence_a": "Dying costs souls and teaches enemy patterns",
+    "evidence_b": "Unlimited deaths reveal each trap",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Death as a learning method is a genre convention of hard games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "cloud-atlas-2004__cyberpunk-2077-2020",
+  "a": "cloud-atlas-2004",
+  "b": "cyberpunk-2077-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are corporate predation and preserved lives, but these are genre-level, and Cloud Atlas's passed-down testimony differs from Cyberpunk 2077's mind overwriting the protagonist.",
+    "evidence_a": "recording device that preserves a life",
+    "evidence_b": "Johnny Silverhand's engram in V's head",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any dystopian work with corporate exploitation and stored memories would fit this link equally well.",
+    "spoiler": false
+  }
+}

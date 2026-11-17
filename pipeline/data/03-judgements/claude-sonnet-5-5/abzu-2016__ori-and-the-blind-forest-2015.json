@@ -1,0 +1,25 @@
+{
+  "pair": "abzu-2016__ori-and-the-blind-forest-2015",
+  "a": "abzu-2016",
+  "b": "ori-and-the-blind-forest-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a small glowing hero reviving a withered natural world, but that is a common genre pattern, and the deeper links (guilt of the healer, death feeding renewal) differ in kind and rely on late reveals.",
+    "evidence_a": "Wells revived by energy from the protagonist",
+    "evidence_b": "Returning the glowing core to the spirit tree",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Many restoration-of-nature games with luminous protagonists would fit this line equally well.",
+    "spoiler": false
+  }
+}

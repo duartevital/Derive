@@ -1,0 +1,25 @@
+{
+  "pair": "okami-2006__xenoblade-chronicles-2010",
+  "a": "okami-2006",
+  "b": "xenoblade-chronicles-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Okami's goddess draws strength from mortal belief, while Xenoblade's god fears being forgotten, but the link rests on a late reveal and the two handle divinity in opposite ways, so it is mostly shared gods and a loose echo.",
+    "evidence_a": "The white wolf Amaterasu, restored by people's prayers",
+    "evidence_b": "The tyrannical god who dreads being forgotten",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Belief-powered gods and gods who fear oblivion are different ideas, and the Xenoblade side only appears late.",
+    "spoiler": false
+  }
+}

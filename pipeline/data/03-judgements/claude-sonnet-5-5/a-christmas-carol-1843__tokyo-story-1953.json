@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__tokyo-story-1953",
+  "a": "a-christmas-carol-1843",
+  "b": "tokyo-story-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch on neglect and loneliness, but A Christmas Carol uses moral shock, ghosts and a sudden reform, while Tokyo Story treats neglect as ordinary and accepted, so no shared handling holds.",
+    "evidence_a": "Scrooge's counting-house and neglected grave",
+    "evidence_b": "The aging parents' visit to their busy children in Tokyo",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea of being neglected or unmourned is too general, and the tone and resolution of the two works are opposite.",
+    "spoiler": false
+  }
+}

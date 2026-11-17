@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__the-brothers-karamazov-1880",
+  "a": "born-in-the-usa-1984",
+  "b": "the-brothers-karamazov-1880",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are loose ones, like unresolved endings and moral unease, and nothing concrete in the album's working-class sketches matches the novel's argued faith and doubt.",
+    "evidence_a": "The title track's anthem set against a veteran's neglect",
+    "evidence_b": "Ivan handing back his ticket over children's suffering",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Pairing a pop-rock album about deindustrialized America with a metaphysical novel forces a similarity in tormented unresolved mood that fits many works.",
+    "spoiler": false
+  }
+}

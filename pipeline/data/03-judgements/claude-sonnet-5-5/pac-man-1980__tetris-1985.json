@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__tetris-1985",
+  "a": "pac-man-1980",
+  "b": "tetris-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a contest you can never finally win still worth winning? Pac-Man's pursuers keep speeding up until a broken stage blocks progress. Tetris's stack creeps toward the top, so every cleared row only delays the loss.",
+    "evidence_a": "Pac-Man's speeding ghosts and the overflow stage that cannot be completed",
+    "evidence_b": "Tetris's stack creeping toward the top, with cleared rows only buying time",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many arcade games escalate toward an unavoidable loss, and the moods differ, since Pac-Man is cheerful and Tetris is tense.",
+    "spoiler": false
+  }
+}

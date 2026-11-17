@@ -1,0 +1,25 @@
+{
+  "pair": "the-god-of-small-things-1997__the-grapes-of-wrath-1939",
+  "a": "the-god-of-small-things-1997",
+  "b": "the-grapes-of-wrath-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask who is to blame when a system rather than a person causes suffering, but that is common to social-protest novels, and the intimate looping family tragedy and the panoramic linear road story share no distinctive handling.",
+    "evidence_a": "The web of caste, fear and spite behind Velutha's fate in Ayemenem",
+    "evidence_b": "Banks and land companies evicting the Joads with no identifiable villain",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Diffuse responsibility for injustice appears in nearly every social-realist novel, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

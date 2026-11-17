@@ -1,0 +1,25 @@
+{
+  "pair": "rain-dogs-1985__the-last-unicorn-1968",
+  "a": "rain-dogs-1985",
+  "b": "the-last-unicorn-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a shabby carnival tone with tenderness underneath, but Rain Dogs' grimy nocturnal New York and The Last Unicorn's luminous storybook lyricism are otherwise far apart, so the link is too thin.",
+    "evidence_a": "Rain Dogs' carnivalesque shabbiness beside warm tenderness",
+    "evidence_b": "The second-rate carnival of Mommy Fortuna",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The carnival is one episode in the book and a pervasive texture in the album, so the shared mood is overstated.",
+    "spoiler": false
+  }
+}

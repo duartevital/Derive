@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__rear-window-1954",
+  "a": "p-t-2014",
+  "b": "rear-window-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does witnessing a household's violence make you complicit or merely trapped? Jeff, immobilized in his flat and watching his neighbors' windows, shares that bind with P.T.'s looping hallway, where a radio relays a family's murder.",
+    "evidence_a": "The looping corridor with the radio relaying a family's murder",
+    "evidence_b": "Jeff, wheelchair-bound, watching the courtyard windows",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Rear Window's complicity is about voyeurism by choice, while P.T. traps the player in a loop with no chosen gaze, so the match is loose.",
+    "spoiler": false
+  }
+}

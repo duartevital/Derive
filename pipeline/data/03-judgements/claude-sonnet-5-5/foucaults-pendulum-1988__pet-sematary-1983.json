@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__pet-sematary-1983",
+  "a": "foucaults-pendulum-1988",
+  "b": "pet-sematary-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a rational person pulled into belief in something irrational, which fits many works, and the causes differ: Foucault's Pendulum is about interpretive games and the editors' invented Plan, Pet Sematary about grief and a malign burial ground.",
+    "evidence_a": "The editors' invented Plan",
+    "evidence_b": "The physician Louis Creed burying the dead",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Skeptics turning believers is too generic a pattern, and the mechanisms (wordplay paranoia versus grief and supernatural fact) are unrelated.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "doolittle-1989__resident-evil-4-2005",
+  "a": "doolittle-1989",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix grotesque menace with campy humor, but that is a broad tonal overlap, and nothing concrete ties Doolittle's quiet-to-loud songs to Resident Evil 4's swarming villagers.",
+    "evidence_a": "Gleeful perversity of gore and sex jokes",
+    "evidence_b": "Pulpy, campy bravado beside grotesque parasites",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Grotesque-yet-silly tone is shared by countless horror comedies and punk records, so the link tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

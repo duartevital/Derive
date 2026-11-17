@@ -1,0 +1,25 @@
+{
+  "pair": "darkness-on-the-edge-of-town-1978__space-invaders-1978",
+  "a": "darkness-on-the-edge-of-town-1978",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve fighting rigged odds, but the album is about class, fathers and dignity while the game is about an abstract loop of escalating waves, so the overlap is only a loose similarity.",
+    "evidence_a": "The album's closing figure who stands tall after losing everything",
+    "evidence_b": "The lone cannon facing a descending grid of aliens",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unwinnable struggle is a generic idea, and the game's mechanical loop says nothing about human dignity or class.",
+    "spoiler": false
+  }
+}

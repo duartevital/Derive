@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__cloud-atlas-2004",
+  "a": "citizen-kane-1941",
+  "b": "cloud-atlas-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a life be known only through other people's retelling? Kane is rebuilt from the clashing memories of aged associates. In Cloud Atlas, Adam Ewing's diary survives only because the next protagonist reads it.",
+    "evidence_a": "Kane reconstructed from interviews with aged, biased associates",
+    "evidence_b": "Adam Ewing's diary, read by the next protagonist in the chain",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Kane's witnesses are rival accounts of one man, while Cloud Atlas passes different lives down a chain, so the shared mediation is looser than it sounds.",
+    "spoiler": false
+  }
+}

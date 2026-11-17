@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-lord-of-the-rings-1954",
+  "a": "majoras-mask-2000",
+  "b": "the-lord-of-the-rings-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The corrupting mask and the corrupting ring are a familiar trope, and the works differ in what matters most, since one centres on looping time and side-character schedules and the other on a long quest and a fading age.",
+    "evidence_a": "Majora's Mask amplifying the lonely villain's resentment",
+    "evidence_b": "The One Ring corrupting its wielders",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any story with a cursed object could be swapped in, and the shared bittersweet departure only holds through the endings.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__snow-crash-1992",
+  "a": "portal-2-2011",
+  "b": "snow-crash-1992",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan comedy with collapse and corporate satire, but that is a broad tonal category, and the puzzle-ruin solitude of Portal 2 and the manic franchised chase of Snow Crash feel very different.",
+    "evidence_a": "Portal 2's potato-powered overlord and cheerful menace",
+    "evidence_b": "Snow Crash's franchised nations and pizza-delivering hacker",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan corporate satire over collapse fits many works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

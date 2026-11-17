@@ -1,0 +1,25 @@
+{
+  "pair": "castle-in-the-sky-1986__grave-of-the-fireflies-1988",
+  "a": "castle-in-the-sky-1986",
+  "b": "grave-of-the-fireflies-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow orphaned children on their own, but Castle in the Sky is a buoyant adventure where poor communities shelter them, while Grave of the Fireflies shows a society letting them starve, so the handling is opposite.",
+    "evidence_a": "Pazu and Sheeta, orphans sheltered by miners and raiders",
+    "evidence_b": "Seita and Setsuko, orphans left to starve",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared orphan premise and studio origin make this a category link, not a shared idea handled comparably.",
+    "spoiler": false
+  }
+}

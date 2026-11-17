@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-name-of-the-wind-2007",
+  "a": "jane-eyre-1847",
+  "b": "the-name-of-the-wind-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are first-person life recountings of a poor, gifted orphan facing petty authority, but that is a general bildungsroman pattern and the tones, frames and central concerns differ.",
+    "evidence_a": "Jane's first-person account in five stages",
+    "evidence_b": "Kvothe's recounting to the scribe at the inn",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared first-person bildungsroman structure and class struggle apply to many novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__the-lighthouse-2019",
+  "a": "alien-isolation-2014",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread in a cut-off, decaying outpost is shared, but it is a generic isolation-horror quality, and the works diverge in cause (an external hunter versus a psychological unravelling of two men).",
+    "evidence_a": "Sevastopol station and the ticking motion tracker",
+    "evidence_b": "The storm-battered lighthouse rock and cottage",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any isolation horror pair would fit the same claim about claustrophobic dread, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "charlie-and-the-chocolate-factory-1964__the-lion-the-witch-and-the-wardrobe-1950",
+  "a": "charlie-and-the-chocolate-factory-1964",
+  "b": "the-lion-the-witch-and-the-wardrobe-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Sweets work as a test of character. Edmund gives up his siblings for the White Witch's enchanted sweets. The children touring Willy Wonka's factory, like gluttonous Augustus Gloop, are each undone by a single craving.",
+    "evidence_a": "Augustus Gloop and the other children undone by one craving in Wonka's factory",
+    "evidence_b": "Edmund and the White Witch's enchanted sweets",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Sweets as temptation in children's fables is a common trope, and the two books use it for very different ends, comic punishment versus betrayal and redemption.",
+    "spoiler": false
+  }
+}

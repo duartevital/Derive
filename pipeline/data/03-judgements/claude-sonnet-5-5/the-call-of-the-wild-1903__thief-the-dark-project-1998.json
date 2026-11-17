@@ -1,0 +1,25 @@
+{
+  "pair": "the-call-of-the-wild-1903__thief-the-dark-project-1998",
+  "a": "the-call-of-the-wild-1903",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch civilization versus wildness, but Buck's slide into instinct and the Thief's balance between builders and pagans are handled in unrelated ways, so the link is only a shared label.",
+    "evidence_a": "Buck's return to ancestral instinct",
+    "evidence_b": "Garrett and the Hammerites versus Pagans",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wildness appears in one as personal transformation and in the other as a faction's cosmic plan, so they do not share an idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__casablanca-1942",
+  "a": "blue-1971",
+  "b": "casablanca-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix wry detachment with bittersweet longing for a lost love, but that blend is common to many romantic works, and the concrete elements (the dulcimer vignettes, the nightclub and its forbidden tune) share no specific idea beyond it.",
+    "evidence_a": "The title piece's list of coping options, with wry self-scrutiny",
+    "evidence_b": "Rick's cynical pose and the tune the pianist is forbidden to play",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry-but-tender romantic regret fits countless pairings, so the line would not tell anyone anything specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__the-chronic-1992",
+  "a": "beyond-good-and-evil-2003",
+  "b": "the-chronic-1992",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "A sci-fi conspiracy adventure about a camera-wielding reporter and a laid-back gangsta rap album share no specific idea beyond a loose underdog crew vibe, which fits countless works.",
+    "evidence_a": "Jade's lighthouse household of orphans and freelancers",
+    "evidence_b": "The crew gathered in a studio all night",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A communal underdog crew is generic, and the moods (paranoid defiance versus lazy swagger) are opposite.",
+    "spoiler": false
+  }
+}

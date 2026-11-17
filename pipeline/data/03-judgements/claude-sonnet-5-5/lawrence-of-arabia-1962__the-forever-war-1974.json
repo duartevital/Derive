@@ -1,0 +1,25 @@
+{
+  "pair": "lawrence-of-arabia-1962__the-forever-war-1974",
+  "a": "lawrence-of-arabia-1962",
+  "b": "the-forever-war-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a soldier betrayed by the institution he serves and left belonging nowhere, but that fits many anti-war stories, and the specifics (borrowed identity and legend versus time dilation and a pointless war) do not meet.",
+    "evidence_a": "Lawrence's borrowed robes and the secret imperial agreement",
+    "evidence_b": "Mandella's returns to an unrecognisable Earth",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Alienated soldiers and deceitful command appear in nearly every disillusioned war story, so the link is only shared genre.",
+    "spoiler": false
+  }
+}

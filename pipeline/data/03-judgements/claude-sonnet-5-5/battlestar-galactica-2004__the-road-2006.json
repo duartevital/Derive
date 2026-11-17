@@ -1,0 +1,25 @@
+{
+  "pair": "battlestar-galactica-2004__the-road-2006",
+  "a": "battlestar-galactica-2004",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared idea of keeping decency while surviving is generic to post-apocalyptic stories, and the handling differs: a fleet's politics and occupation versus one father and son's creed.",
+    "evidence_a": "The fleet's ban on abortion to repopulate",
+    "evidence_b": "The father and boy as 'good guys' carrying 'the fire'",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any survival story after a catastrophe, such as The Walking Dead, would fit the same line about morality under extreme survival pressure.",
+    "spoiler": false
+  }
+}

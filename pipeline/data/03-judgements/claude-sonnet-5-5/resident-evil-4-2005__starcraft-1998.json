@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-4-2005__starcraft-1998",
+  "a": "resident-evil-4-2005",
+  "b": "starcraft-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Parasite-controlled hosts and ally betrayal appear in both, but that is shared trope and genre, and the StarCraft version of remade people rests on a mid-story twist, so the link is not specific enough.",
+    "evidence_a": "Mind-controlled villagers with parasites",
+    "evidence_b": "The Zerg hive remaking people",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any infection or hive story pairs the same way, and the strongest StarCraft link depends on a betrayal reveal.",
+    "spoiler": false
+  }
+}

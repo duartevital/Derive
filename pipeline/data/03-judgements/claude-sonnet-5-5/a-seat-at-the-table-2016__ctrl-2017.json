@@ -1,0 +1,25 @@
+{
+  "pair": "a-seat-at-the-table-2016__ctrl-2017",
+  "a": "a-seat-at-the-table-2016",
+  "b": "ctrl-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel like overheard diaries with languid, warm textures, but that fits many soul and R&B albums, and their emotional stances differ: A's controlled, consoling anger versus B's wry, insecure romantic ache.",
+    "evidence_a": "Parents' spoken interludes and diary-like address",
+    "evidence_b": "Dry, close voice like a diary read aloud",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared intimacy and languid tempo are genre conventions of contemporary R&B and do not tie these two albums together specifically.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__sekiro-shadows-die-twice-2019",
+  "a": "dark-souls-2011",
+  "b": "sekiro-shadows-die-twice-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Dark Souls' fading First Flame asks its undead hero to prolong a dying age. Sekiro's Wolf defends the besieged Ashina clan, whose survival rests on a cursed immortal bloodline. Each leaves open whether saving a decaying order is worth it.",
+    "evidence_a": "The fading First Flame the hero is asked to sustain",
+    "evidence_b": "The besieged Ashina clan and its immortal bloodline",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "This is a recurring FromSoftware motif, so it leans on the shared creator, and the two works treat the sacrifice differently.",
+    "spoiler": false
+  }
+}

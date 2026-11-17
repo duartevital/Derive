@@ -1,0 +1,25 @@
+{
+  "pair": "the-long-goodbye-1953__the-scarlet-letter-1850",
+  "a": "the-long-goodbye-1953",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Marlowe's loyalty to an unworthy friend and Hester's reshaping of her shame share only loose moral seriousness, and no specific idea ties them together.",
+    "evidence_a": "Marlowe's loyalty to Terry Lennox, who deceived him",
+    "evidence_b": "Hester Prynne's scarlet letter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve hidden guilt and a man living under a changed identity, but that overlap is generic and the tone, setting and moral questions differ.",
+    "spoiler": false
+  }
+}

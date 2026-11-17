@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__the-longest-journey-1999",
+  "a": "the-green-knight-2021",
+  "b": "the-longest-journey-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have dreamlike unease, a talking animal companion and a reluctant hero, but these are genre-level overlaps, and the works differ in what they ask of that hero.",
+    "evidence_a": "The fox companion",
+    "evidence_b": "The talking crow companion",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dreamlike unease and animal guides appear across many fantasy works, so the link would pass the swap test with other fantasy pairs.",
+    "spoiler": false
+  }
+}

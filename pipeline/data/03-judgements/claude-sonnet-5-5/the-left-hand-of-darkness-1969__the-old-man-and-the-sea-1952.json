@@ -1,0 +1,25 @@
+{
+  "pair": "the-left-hand-of-darkness-1969__the-old-man-and-the-sea-1952",
+  "a": "the-left-hand-of-darkness-1969",
+  "b": "the-old-man-and-the-sea-1952",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve bleak physical endurance and restrained prose, but this fits many survival stories, and the cores differ: Genly Ai and Estraven's growing trust versus Santiago's solitary struggle with the marlin.",
+    "evidence_a": "The ice sheet trek of Genly Ai and Estraven",
+    "evidence_b": "Santiago's three days towed by the marlin",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Endurance and spare style are generic to survival fiction, and the works differ in what the ordeal means.",
+    "spoiler": false
+  }
+}

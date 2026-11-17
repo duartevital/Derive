@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__the-man-in-the-high-castle-1962",
+  "a": "foucaults-pendulum-1988",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What makes a history genuine once a fake carries more weight? Casaubon and his friends invent a conspiracy called the Plan as a game. Childan sells forged Americana to buyers who prize it as real.",
+    "evidence_a": "Casaubon, Belbo and Diotallevi inventing the Plan from randomly linked facts",
+    "evidence_b": "Childan's counterfeit antiques sold as genuine Americana",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The fakes work differently: one is a fabricated conspiracy that spreads into belief, the other is a trade in forged objects, so the link may be looser than it sounds.",
+    "spoiler": false
+  }
+}

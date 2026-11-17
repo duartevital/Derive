@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2-2010__system-shock-2-1999",
+  "a": "mass-effect-2-2010",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The closest idea, relying on an ally whose aims oppose yours, reaches System Shock 2 only through its mid-game reveal about Polito, while Mass Effect 2's open work for Cerberus and its squad-based, warm mood differ from the lone, paranoid tone there.",
+    "evidence_a": "Working for Cerberus and distrusting the Illusive Man",
+    "evidence_b": "The voice of Dr. Polito guiding the amnesiac soldier",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea of an untrustworthy ally is common to many sci-fi works, and in System Shock 2 it depends on a twist.",
+    "spoiler": false
+  }
+}

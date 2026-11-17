@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__persona-3-2006",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A school sitting over a hidden supernatural threat with teens fighting it is shared genre and setup, and the tones differ (quippy dread versus quiet melancholy), so no specific shared idea survives the swap test.",
+    "evidence_a": "Sunnydale High built over the Hellmouth",
+    "evidence_b": "Gekkoukan school turning into the tower Tartarus",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many teen supernatural stories pair a school with a hidden threat, so the link is genre, not a shared idea.",
+    "spoiler": false
+  }
+}

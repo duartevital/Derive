@@ -1,0 +1,25 @@
+{
+  "pair": "planescape-torment-1999__the-world-ends-with-you-2007",
+  "a": "planescape-torment-1999",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A second chance at life is bought with loss. The Nameless One's resurrections cost other people their lives. Neku and the other dead contestants must surrender their most treasured possession to enter the contest.",
+    "evidence_a": "The Nameless One, whose each resurrection kills someone else",
+    "evidence_b": "Neku and the entry fee of a most treasured possession",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The costs differ in kind, since one is a hidden moral debt and the other a transparent entry fee, and many afterlife stories price resurrection.",
+    "spoiler": false
+  }
+}

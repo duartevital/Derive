@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__persona-4-2008",
+  "a": "memento-2000",
+  "b": "persona-4-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The comfort-versus-truth question is real in both, but Persona 4 settles it firmly for truth and Memento's version rests on a late reveal, so the shared idea is too generic and spoiler-bound.",
+    "evidence_a": "Leonard burning the evidence to keep hunting",
+    "evidence_b": "Antagonists' fog of wished-for illusion",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works pit comforting illusion against truth, and Persona 4 does not keep the question open the way Memento does.",
+    "spoiler": false
+  }
+}

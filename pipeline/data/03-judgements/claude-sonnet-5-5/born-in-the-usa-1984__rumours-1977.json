@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__rumours-1977",
+  "a": "born-in-the-usa-1984",
+  "b": "rumours-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Glossy, singalong hooks carry stories of loss. The title track of Born in the U.S.A. sets a neglected veteran's homecoming to a stadium chorus. Go Your Own Way sets a breakup accusation to a brisk, sunlit beat.",
+    "evidence_a": "Title track \"Born in the U.S.A.\", chant refrain over a veteran's neglect",
+    "evidence_b": "\"Go Your Own Way\", driving beat carrying accusation",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Pleasant pop over painful lyrics is common, so the link is close to a general pop habit and an obvious pairing.",
+    "spoiler": false
+  }
+}

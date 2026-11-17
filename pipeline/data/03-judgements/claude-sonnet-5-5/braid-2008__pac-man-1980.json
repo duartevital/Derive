@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__pac-man-1980",
+  "a": "braid-2008",
+  "b": "pac-man-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Pursuer and pursued swapping roles appears in both, but Pac-Man does it as a temporary power-up mechanic and Braid as a late moral reveal, so the shared idea is only loose and depends on a spoiler.",
+    "evidence_a": "the knight pursuing the princess, revealed as the monster",
+    "evidence_b": "flashing corner pellets turning the ghosts blue",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A temporary arcade power-up and a story-level revelation of guilt are different kinds of reversal, so the link is a pun on pursuit.",
+    "spoiler": false
+  }
+}

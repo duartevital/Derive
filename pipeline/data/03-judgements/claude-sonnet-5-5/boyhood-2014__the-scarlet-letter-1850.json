@@ -1,0 +1,25 @@
+{
+  "pair": "boyhood-2014__the-scarlet-letter-1850",
+  "a": "boyhood-2014",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Boyhood's year-by-year drift of ordinary growth and The Scarlet Letter's public punishment and concealed guilt share no specific idea beyond a child watching flawed parents.",
+    "evidence_a": "The forced haircut and the passing years",
+    "evidence_b": "The scarlet letter on Hester's chest",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link would be forced, since the works differ in era, tone, structure and central concern.",
+    "spoiler": false
+  }
+}

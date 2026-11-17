@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__the-master-and-margarita-1967",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic satirical farces with converging subplots and humiliated petty officials, but that is shared genre and comic mode, and Ignatius's self-deluded retreat has no real counterpart in the Moscow devil's retinue.",
+    "evidence_a": "Ignatius's job misadventures converging on one chaotic night",
+    "evidence_b": "Woland's pranks on Moscow officials",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many satirical comic novels use episodic pranks and converging subplots, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

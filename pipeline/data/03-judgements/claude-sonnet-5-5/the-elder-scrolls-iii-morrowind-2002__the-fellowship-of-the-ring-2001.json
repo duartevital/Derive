@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__the-fellowship-of-the-ring-2001",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a corrupting power source destroyed in a volcano is a common fantasy pattern, and for Morrowind it rests on the late reveal about the heart.",
+    "evidence_a": "The stolen divine heart",
+    "evidence_b": "The ring and the volcano of unmaking",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any high fantasy with a corrupting artifact and a volcanic climax would fit equally well, so the link is only shared genre.",
+    "spoiler": false
+  }
+}

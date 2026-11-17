@@ -1,0 +1,25 @@
+{
+  "pair": "up-2009__what-remains-of-edith-finch-2017",
+  "a": "up-2009",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does keeping a dead person's space intact honor them or trap the living? Carl hauls his late wife's house toward a promised destination. Edith Finch's mother seals the family's bedrooms as shrines.",
+    "evidence_a": "Carl's house carried by balloons as the vessel of his vow to his late wife",
+    "evidence_b": "The sealed memorial bedrooms in the Finch house",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Up resolves the question with a clear answer while Edith Finch keeps it ambiguous, and the shrines there are kept by the mother for a different motive, protecting her children.",
+    "spoiler": false
+  }
+}

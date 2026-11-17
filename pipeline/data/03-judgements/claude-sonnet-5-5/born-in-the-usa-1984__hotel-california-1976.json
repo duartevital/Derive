@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__hotel-california-1976",
+  "a": "born-in-the-usa-1984",
+  "b": "hotel-california-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "The big chanting chorus of \"Born in the U.S.A.\" covers a veteran's neglect. The lush, sunlit harmonies of \"Hotel California\" welcome you into a trap. A polished arena sound carries a bleak view of America.",
+    "evidence_a": "The \"Born in the U.S.A.\" title chorus set against a neglected veteran",
+    "evidence_b": "The title track's welcoming hotel you cannot leave",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are obvious American 1970s and 80s rock albums, and a glossy sound over dark lyrics is common in mainstream rock.",
+    "spoiler": false
+  }
+}

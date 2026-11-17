@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__world-of-warcraft-2004",
+  "a": "pac-man-1980",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only real overlap is compulsive momentum from short reward loops, which describes most games and fails the swap test.",
+    "evidence_a": "Short repeating rounds at rising speed",
+    "evidence_b": "Short loops of task, reward and upgrade",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Any score-chasing or progression game would fit this link equally well, so it tells a reader nothing specific about these two.",
+    "spoiler": false
+  }
+}

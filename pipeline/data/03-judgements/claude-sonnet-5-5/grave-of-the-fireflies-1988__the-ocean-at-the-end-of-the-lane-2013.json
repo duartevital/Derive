@@ -1,0 +1,25 @@
+{
+  "pair": "grave-of-the-fireflies-1988__the-ocean-at-the-end-of-the-lane-2013",
+  "a": "grave-of-the-fireflies-1988",
+  "b": "the-ocean-at-the-end-of-the-lane-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both wrap a remembered childhood episode in a present-day frame, but that is a common structure, and the adult failures differ: Seita's society fails through ordinary limits while Ursula's charm turns the adults into tools.",
+    "evidence_a": "Opening frame of the two spirits on the ghostly train",
+    "evidence_b": "Funeral frame and the lane back to the farm",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared frame-and-flashback shape and the elegiac ache are generic to many memory stories, and the underlying tragedies are unrelated.",
+    "spoiler": false
+  }
+}

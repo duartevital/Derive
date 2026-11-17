@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__there-will-be-blood-2007",
+  "a": "majoras-mask-2000",
+  "b": "there-will-be-blood-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is isolation turning destructive, but Majora's Mask treats it as grief resolved by reconciliation while There Will Be Blood treats it as chosen contempt, so the handling and mood differ.",
+    "evidence_a": "The lonely masked trickster abandoned by his friends",
+    "evidence_b": "Daniel Plainview alone in his mansion",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Loneliness feeding destruction is a common trope, and the two works treat its cause and its resolution in opposite ways.",
+    "spoiler": false
+  }
+}

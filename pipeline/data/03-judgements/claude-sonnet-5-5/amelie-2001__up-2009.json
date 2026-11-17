@@ -1,0 +1,25 @@
+{
+  "pair": "amelie-2001__up-2009",
+  "a": "amelie-2001",
+  "b": "up-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair buoyant whimsy with underlying loneliness and open on a quick childhood or life sketch, but this is shared tone and style, and the avoidance of life differs (scheming for others versus clinging to a house).",
+    "evidence_a": "Amélie's storybook Paris and her anonymous schemes",
+    "evidence_b": "Carl's balloon-lifted house",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared whimsy-over-sadness mood fits many quirky tragicomedies, so the link does not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

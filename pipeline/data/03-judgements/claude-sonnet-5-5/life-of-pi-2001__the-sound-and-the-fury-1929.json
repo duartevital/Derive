@@ -1,0 +1,25 @@
+{
+  "pair": "life-of-pi-2001__the-sound-and-the-fury-1929",
+  "a": "life-of-pi-2001",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Pi's two rival accounts of one ordeal and Faulkner's four fragmentary voices both destabilise a single truth, but one offers a deliberate choice between stories and the other a puzzle of distorted memory, so the link is loose.",
+    "evidence_a": "Pi's two competing stories, with and without animals",
+    "evidence_b": "Four sections told by three brothers and an outside observer",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unreliable or multiple narration is common, and the two works use it for opposite purposes: a chosen faith versus a family's fragmented decay.",
+    "spoiler": false
+  }
+}

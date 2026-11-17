@@ -1,0 +1,25 @@
+{
+  "pair": "close-encounters-of-the-third-kind-1977__neon-genesis-evangelion-1995",
+  "a": "close-encounters-of-the-third-kind-1977",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use religious imagery and strained families, but Roy's obsessive pull toward the mountain and Shinji's conscription by his father lead to opposite moods and ideas, so no specific shared idea holds.",
+    "evidence_a": "Roy Neary sculpting the mountain shape in his living room",
+    "evidence_b": "Shinji summoned by his father to pilot the giant machine",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared religious imagery and fractured families are broad categories that fit many works, and the two treat contact with the unknown in opposite ways.",
+    "spoiler": false
+  }
+}

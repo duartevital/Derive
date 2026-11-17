@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__silent-hill-1999",
+  "a": "alien-isolation-2014",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.882,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Amanda's ticking motion tracker and Harry's hissing radio static give the only warning of danger. Each is paired with a narrow flashlight beam in the dark, so sound guides the way more than sight.",
+    "evidence_a": "Amanda's motion tracker blip and flickering flashlight",
+    "evidence_b": "Harry's radio static and narrow flashlight beam in fog",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Warning gadgets and flashlights are common survival horror conventions, so this is close to a shared genre trait and an obvious pairing.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__spirited-away-2001",
+  "a": "born-in-the-usa-1984",
+  "b": "spirited-away-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch economic decline and lost heritage, but the album's laid-off veterans and the film's name-stealing bathhouse share only a broad social-critique category, not a specific comparable idea.",
+    "evidence_a": "Laid-off factory workers and the returned veteran",
+    "evidence_b": "Bathhouse and the parents turned into pigs",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nostalgia and economic critique are far too generic, and the two handle them in opposite ways.",
+    "spoiler": false
+  }
+}

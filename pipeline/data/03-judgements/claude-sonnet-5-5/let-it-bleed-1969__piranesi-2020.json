@@ -1,0 +1,25 @@
+{
+  "pair": "let-it-bleed-1969__piranesi-2020",
+  "a": "let-it-bleed-1969",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Menace under warm surfaces appears in both, but Let It Bleed's gritty, earthy dread and Piranesi's cool, serene, tender unease differ in texture, so the overlap stays generic.",
+    "evidence_a": "Gospel-like choir swell over apocalyptic dread",
+    "evidence_b": "Piranesi's calm routines in the marble halls hiding captivity",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dread beneath comfort is common to many works, and these two feel nothing alike in sound or texture.",
+    "spoiler": false
+  }
+}

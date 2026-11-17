@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__flower-2009",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "flower-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both drift slowly to music with little speech, but 2001's cold dread and unexplained transcendence differ from Flower's gentle, threat-free uplift, so the overlap is only a general meditative pace.",
+    "evidence_a": "Hypnotic slowness of the spacecraft ballet set to orchestral music",
+    "evidence_b": "Drifting petal carried on wind through the fields",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Slow, wordless, music-led drift is shared by many contemplative works, and the two works' moods and views of technology are opposed.",
+    "spoiler": false
+  }
+}

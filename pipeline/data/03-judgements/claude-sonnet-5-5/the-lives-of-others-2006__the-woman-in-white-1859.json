@@ -1,0 +1,25 @@
+{
+  "pair": "the-lives-of-others-2006__the-woman-in-white-1859",
+  "a": "the-lives-of-others-2006",
+  "b": "the-woman-in-white-1859",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can official paper ever be the truth of a life? Wiesler's surveillance file claims to know everything yet misses what matters. In The Woman in White, a forged register entry buries one woman as another.",
+    "evidence_a": "Wiesler's surveillance file on the playwright",
+    "evidence_b": "forged parish register entry and the gravestone with the wrong name",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The file in one work is incomplete while the register in the other is deliberately forged, so the records fail in different ways and the link is loose.",
+    "spoiler": false
+  }
+}

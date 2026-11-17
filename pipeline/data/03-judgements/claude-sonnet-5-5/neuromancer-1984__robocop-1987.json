@@ -1,0 +1,25 @@
+{
+  "pair": "neuromancer-1984__robocop-1987",
+  "a": "neuromancer-1984",
+  "b": "robocop-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "If employers can use a dead man's mind on demand, what is left of him? Neuromancer's Dixie Flatline is a dead hacker's skill kept in read-only memory for hire. RoboCop's Murphy is a dead cop rebuilt as company property.",
+    "evidence_a": "Dixie Flatline, a dead hacker's mind saved to read-only memory",
+    "evidence_b": "Murphy, resurrected as a product owned by the corporation",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The ROM construct is a side element of Neuromancer and RoboCop's central question is identity recovery, so the match is partial.",
+    "spoiler": false
+  }
+}

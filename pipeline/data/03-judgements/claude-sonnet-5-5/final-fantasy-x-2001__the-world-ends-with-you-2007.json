@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__the-world-ends-with-you-2007",
+  "a": "final-fantasy-x-2001",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve the dead and sacrifice, but Spira's ritual sending of spirits and Shibuya's pay-to-compete contest handle them differently, so the link is only a shared afterlife subject.",
+    "evidence_a": "Sending the dead onward in Spira",
+    "evidence_b": "Neku's week-long Reaper's Game",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pair of games about the dead and sacrifice would fit this loose description.",
+    "spoiler": false
+  }
+}

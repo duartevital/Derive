@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__the-forever-war-1974",
+  "a": "mulholland-drive-2001",
+  "b": "the-forever-war-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Mulholland Drive's fantasy built to escape guilt and merging identities have no real counterpart in The Forever War's time-dilation exile and manufactured war, so any link would be only a vague shared sense of dislocation.",
+    "evidence_a": "Betty and Rita's doubled, merging identities",
+    "evidence_b": "The protagonist returning to an unrecognisable Earth",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Disorientation and alienation are generic feelings, and the two works produce them by unrelated means.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__ubik-1969",
+  "a": "blue-velvet-1986",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.868,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix deadpan absurdity with dread, but this is a broad tonal overlap, and the sources of unease differ: Blue Velvet's hidden suburban evil and voyeurism versus Ubik's decaying reality and commodified afterlife.",
+    "evidence_a": "Gangster weeping at a lip-synced ballad before violence",
+    "evidence_b": "Ubik aerosol spray and the sales-pitch section openings",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan absurdity alongside dread is shared by many darkly comic works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

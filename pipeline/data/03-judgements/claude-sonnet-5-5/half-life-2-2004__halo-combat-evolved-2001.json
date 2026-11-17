@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__halo-combat-evolved-2001",
+  "a": "half-life-2-2004",
+  "b": "halo-combat-evolved-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a near-silent soldier resisting an alien empire in a first-person shooter, which is genre and setup, while the steering patron in one and the guiding AI in the other work differently.",
+    "evidence_a": "The silent Gordon Freeman steered by the stasis-freezing stranger",
+    "evidence_b": "Master Chief with the captive AI Cortana in his head",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both feature a voiceless hero guided by an outside intelligence, but this is a common shooter convention and the guidance serves opposite purposes.",
+    "spoiler": false
+  }
+}

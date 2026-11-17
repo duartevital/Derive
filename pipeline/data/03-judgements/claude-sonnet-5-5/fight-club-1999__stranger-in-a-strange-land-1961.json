@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__stranger-in-a-strange-land-1961",
+  "a": "fight-club-1999",
+  "b": "stranger-in-a-strange-land-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does the leader who frees you from a hollow life become your new master? Tyler Durden turns basement fistfights into an obedient movement. Valentine Michael Smith turns shared water and \"Thou art God\" into a church.",
+    "evidence_a": "Tyler Durden's fight clubs growing into a uniformed, obedient movement",
+    "evidence_b": "Valentine Michael Smith's church built on shared water and 'Thou art God'",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The tone and handling differ: Fight Club is a bleak warning about fascism while Stranger is largely sympathetic to its prophet, so the question is open far more firmly in one than the other.",
+    "spoiler": false
+  }
+}

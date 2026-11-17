@@ -1,0 +1,25 @@
+{
+  "pair": "riven-1997__the-plague-1947",
+  "a": "riven-1997",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a sealed place in decline and an outsider stuck inside, but Riven is about a creator's tyranny over a written world while The Plague is about collective endurance, so the overlap is only a general setting.",
+    "evidence_a": "The outsider sent into Riven with a disguised prison as his only way out",
+    "evidence_b": "Rambert, the stranded outsider who plots escape from the sealed city",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The stranded-outsider parallel is real but shallow, since Riven's visitor is a sent agent and Rambert is an accidental exile with opposite stakes.",
+    "spoiler": false
+  }
+}

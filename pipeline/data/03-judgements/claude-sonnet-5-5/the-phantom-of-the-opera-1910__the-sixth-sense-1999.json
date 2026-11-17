@@ -1,0 +1,25 @@
+{
+  "pair": "the-phantom-of-the-opera-1910__the-sixth-sense-1999",
+  "a": "the-phantom-of-the-opera-1910",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared note of dread softening into pity is real, but it rests on the endings of both works and fits many ghost stories, and the Phantom's ghost is a living man while Cole's ghosts are truly dead.",
+    "evidence_a": "The Phantom's surrender after a kiss and 'poor, unhappy'",
+    "evidence_b": "Cole's fear easing as he helps the dead",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any ghost story that ends in pity for the haunting figure would fit this line equally well.",
+    "spoiler": false
+  }
+}

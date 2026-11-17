@@ -1,0 +1,25 @@
+{
+  "pair": "channel-orange-2012__ctrl-2017",
+  "a": "channel-orange-2012",
+  "b": "ctrl-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Hurt arrives through a joke. Channel Orange's deadpan take on bored, wealthy Californians hides real ache. Ctrl's blunt confessions about being the partner seen only on weekends mock the speaker while the longing stays.",
+    "evidence_a": "Deadpan humor about the ennui of wealthy young Californians",
+    "evidence_b": "Self-mocking confessions of being the partner seen only on weekends",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Wry humor over heartbreak is common in confessional R&B, and the two albums differ sharply in sound, with hazy reverb on one and dry, close voices on the other.",
+    "spoiler": false
+  }
+}

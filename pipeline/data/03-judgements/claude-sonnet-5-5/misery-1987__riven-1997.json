@@ -1,0 +1,25 @@
+{
+  "pair": "misery-1987__riven-1997",
+  "a": "misery-1987",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve writing and captivity, but Misery's writer is a prisoner of a fan's demands while Riven's writer is the tyrant of his own world, so the shared idea is only loose subject matter.",
+    "evidence_a": "Annie forcing the author to rewrite his novel",
+    "evidence_b": "Books that are portals to written worlds",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Writing as power appears in both, but the power runs in opposite directions and the moods and structures differ entirely.",
+    "spoiler": false
+  }
+}

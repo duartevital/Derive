@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__chernobyl-2019",
+  "a": "animal-farm-1945",
+  "b": "chernobyl-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The written record gets bent to suit those in power while ordinary workers pay. The pigs of Animal Farm repaint the commandments on the barn wall. Chernobyl's officials edit the numbers in their reports.",
+    "evidence_a": "Pigs repainting the commandments on the barn wall",
+    "evidence_b": "Official reports with edited numbers",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Falsified records under a Soviet-style state is a well-worn pairing, and the link could fit many works about totalitarian regimes.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__jagged-little-pill-1995",
+  "a": "american-idiot-2004",
+  "b": "jagged-little-pill-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair angry content with catchy, polished rock, but that is true of much 90s and 2000s alternative rock, and one is a political concept suite while the other is a set of private relationship confessions.",
+    "evidence_a": "Buoyant bitterness of catchy melodies over national despair",
+    "evidence_b": "Bruised wryness, a snarl alongside a smile",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Angry words over bright, radio-ready melodies describe countless rock albums, so the link would fit many other pairs.",
+    "spoiler": false
+  }
+}

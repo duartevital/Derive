@@ -1,0 +1,25 @@
+{
+  "pair": "succession-2018__wolf-hall-2009",
+  "a": "succession-2018",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show courtiers shifting loyalty toward whoever holds power, but that is generic court-intrigue and would hold for many dynastic dramas, while the heirs' inherited incompetence and Cromwell's self-made competence point in opposite directions.",
+    "evidence_a": "Loyalty as transaction among spouses, mentors and lieutenants",
+    "evidence_b": "Cromwell shifting service from Wolsey to the king",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any dynastic power drama, such as Game of Thrones or The Crown, would fit the same line equally well.",
+    "spoiler": false
+  }
+}

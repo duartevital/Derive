@@ -1,0 +1,25 @@
+{
+  "pair": "robocop-1987__yes-minister-1980",
+  "a": "robocop-1987",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both satirize institutions putting self-interest above public good, but that is a broad satirical category, and one is a profit-driven corporation seen through gore while the other is an unelected civil service seen through talk.",
+    "evidence_a": "OCP's underfunded, privatized Detroit police",
+    "evidence_b": "Sir Humphrey's stalling committees at the Department of Administrative Affairs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any political satire would fit the same line, and the mechanisms of power differ completely between a corporate takeover and bureaucratic obstruction.",
+    "spoiler": false
+  }
+}

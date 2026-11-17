@@ -1,0 +1,25 @@
+{
+  "pair": "normal-people-2018__the-last-guardian-2016",
+  "a": "normal-people-2018",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have restrained tenderness and a parting that preserves the bond, but one is a class-and-shame romance and the other a boy-and-creature trust story, so the overlap is only generic restraint and an ending-dependent link.",
+    "evidence_a": "Connell and Marianne's cycle of unspoken feelings",
+    "evidence_b": "The boy and Trico's slowly earned bond",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared restraint and hopeful parting fit many quiet works and rely on the endings.",
+    "spoiler": false
+  }
+}

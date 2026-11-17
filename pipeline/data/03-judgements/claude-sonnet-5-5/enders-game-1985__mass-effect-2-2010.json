@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__mass-effect-2-2010",
+  "a": "enders-game-1985",
+  "b": "mass-effect-2-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve a hero used by a morally compromised authority against an alien threat, but Ender's deception and preemptive genocide differ from Shepard's knowing alliance with Cerberus, so the link is only genre-level.",
+    "evidence_a": "Ender, a child commander manipulated into a war",
+    "evidence_b": "Shepard, revived by Cerberus to lead a suicide mission",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Ends-justify-means against an alien enemy is a staple of military science fiction, and the two works frame it differently (deceived innocence versus knowing complicity).",
+    "spoiler": false
+  }
+}

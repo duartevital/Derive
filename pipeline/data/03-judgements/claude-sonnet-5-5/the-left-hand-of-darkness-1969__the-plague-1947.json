@@ -1,0 +1,25 @@
+{
+  "pair": "the-left-hand-of-darkness-1969__the-plague-1947",
+  "a": "the-left-hand-of-darkness-1969",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a reportorial, restrained voice and endure hardship, but this is a loose tonal overlap, and the narrator-as-chronicler link would lean on The Plague's late reveal.",
+    "evidence_a": "Genly Ai's self-admittedly curated report",
+    "evidence_b": "The chronicle of Oran's plague",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many novels are framed as reports by a narrator claiming objectivity, so the shared structure does not pass the swap test.",
+    "spoiler": false
+  }
+}

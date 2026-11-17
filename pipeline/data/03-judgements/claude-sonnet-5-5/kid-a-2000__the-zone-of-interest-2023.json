@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__the-zone-of-interest-2023",
+  "a": "kid-a-2000",
+  "b": "the-zone-of-interest-2023",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A calm, cool surface holds down something unbearable and gives no cue how to feel. Kid A's vocoded mantra 'I'm not here, this isn't happening' shares that numbness with the Höss family's tidy garden beside the screaming wall.",
+    "evidence_a": "Kid A's vocoded refrain 'I'm not here, this isn't happening'",
+    "evidence_b": "The Höss family's garden beside the wall with the camp sounds behind it",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Kid A's numbness is personal burnout while the film's is willed complicity in genocide, so the shared mood may flatten very different causes.",
+    "spoiler": false
+  }
+}

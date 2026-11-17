@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__final-fantasy-tactics-1997",
+  "a": "dummy-1994",
+  "b": "final-fantasy-tactics-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are somber, but Dummy's cold, spare late-night loneliness has little in common with Final Fantasy Tactics' political dread and tactical planning, so the shared mood is only a generic melancholy.",
+    "evidence_a": "Chilled melancholy of the wounded sparrow voice",
+    "evidence_b": "Somber political dread of the succession war",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared sadness and grimness is generic and would hold for countless pairs of works.",
+    "spoiler": false
+  }
+}

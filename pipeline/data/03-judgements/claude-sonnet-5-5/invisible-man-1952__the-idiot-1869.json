@@ -1,0 +1,25 @@
+{
+  "pair": "invisible-man-1952__the-idiot-1869",
+  "a": "invisible-man-1952",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a self stay whole when others see only what they need? The unnamed narrator is used by a college and a political movement. Prince Myshkin is taken for an idiot in drawing rooms that cannot read his goodness.",
+    "evidence_a": "The unnamed narrator passing through a college, factory and movement that each project a role onto him",
+    "evidence_b": "Prince Myshkin, the innocent outsider from a Swiss clinic, called an idiot by drawing-room society",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Misrecognition of an outsider is a common device, and Myshkin is misread out of incomprehension of goodness while the narrator is erased by racial and ideological projection, so the parallel is loose.",
+    "spoiler": false
+  }
+}

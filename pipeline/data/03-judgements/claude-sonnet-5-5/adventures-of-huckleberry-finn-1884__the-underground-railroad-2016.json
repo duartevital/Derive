@@ -1,0 +1,25 @@
+{
+  "pair": "adventures-of-huckleberry-finn-1884__the-underground-railroad-2016",
+  "a": "adventures-of-huckleberry-finn-1884",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Huck's raft drifts from town to town, and each stop is a self-contained satire of a society that excuses cruelty. Cora's railroad moves state by state, and each stop runs its own regime of control over Black lives.",
+    "evidence_a": "Huck's raft passing through towns, each with its own con, feud or mob",
+    "evidence_b": "Cora's state-by-state stops on the underground railroad",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Episodic travel through distinct societies is a common structure, and the pairing is an obvious one for two American slavery journeys.",
+    "spoiler": false
+  }
+}

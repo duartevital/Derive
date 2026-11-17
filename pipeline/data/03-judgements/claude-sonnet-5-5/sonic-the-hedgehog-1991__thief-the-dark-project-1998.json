@@ -1,0 +1,25 @@
+{
+  "pair": "sonic-the-hedgehog-1991__thief-the-dark-project-1998",
+  "a": "sonic-the-hedgehog-1991",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Sonic's momentum-first design and Thief's patient stealth are near opposites, and the only overlap (a fragile hero with a protective resource, open routes) is generic to many games.",
+    "evidence_a": "Sonic's rings as a single-hit buffer",
+    "evidence_b": "Garrett's gem that dims with exposure",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The ring and the light gem are both on-screen vulnerability meters, but that is a common game interface trait and not a shared idea.",
+    "spoiler": false
+  }
+}

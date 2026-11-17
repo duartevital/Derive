@@ -1,0 +1,25 @@
+{
+  "pair": "the-terminator-1984__twelve-monkeys-1995",
+  "a": "the-terminator-1984",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does trying to stop a future only deliver it? Kyle Reese is sent back to protect Sarah Connor. James Cole is sent back to trace a plague. Each mission feeds the outcome it was meant to prevent.",
+    "evidence_a": "Kyle Reese, sent back to protect Sarah Connor, and the instant photograph",
+    "evidence_b": "James Cole, the convict sent back to trace the plague, and his recurring airport dream",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is the most obvious pairing for closed-loop time travel, and the loop itself is a late reveal in both, so the line says little a newcomer could not guess from the genre.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2-2018__red-dead-redemption-2010",
+  "a": "red-dead-redemption-2-2018",
+  "b": "red-dead-redemption-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared outlaw-era-ending and redemption themes mostly restate that these are prequel and sequel in one series by the same studio, and many westerns share them, so it adds nothing beyond the documented link.",
+    "evidence_a": "Arthur Morgan securing a younger family's escape",
+    "evidence_b": "John Marston earning a peaceful ranch life",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap is series continuity and genre convention, not a new idea a reader would learn from the line.",
+    "spoiler": false
+  }
+}

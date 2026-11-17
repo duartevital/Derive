@@ -1,0 +1,25 @@
+{
+  "pair": "grave-of-the-fireflies-1988__the-last-of-us-part-ii-2020",
+  "a": "grave-of-the-fireflies-1988",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The best overlap is small tender objects set against brutality, like the tin of fruit drops and the shared song, but that is a common trait of war and post-apocalypse stories and fails the swap test.",
+    "evidence_a": "the tin of fruit drops",
+    "evidence_b": "a shared song on the guitar",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fragile tenderness amid violence appears in most war and survival stories, and the two works differ in cause, structure and moral stance.",
+    "spoiler": false
+  }
+}

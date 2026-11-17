@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__resident-evil-4-2005",
+  "a": "dracula-1897",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve bodily infection by a foreign threat, but Dracula's slow, inferred contagion told through diaries differs from Resident Evil 4's swarming, mind-controlled villagers, so the link is only the shared horror category.",
+    "evidence_a": "Vampirism spreading like infection, Renfield",
+    "evidence_b": "Parasite-controlled villagers and Ashley",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Infection and possession of bodies is generic to horror, and the pacing, structure and mood of the two works differ.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-terminator-1984",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bartleby's passive refusal and the Terminator's relentless pursuit are opposite in tone and structure, so the shared idea of a figure who cannot be reasoned with is too generic to hold.",
+    "evidence_a": "Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "The Terminator, which cannot feel pity or be negotiated with",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "An immovable figure that cannot be bargained with describes countless works, and the two work in opposite ways, one by stillness and one by pursuit.",
+    "spoiler": false
+  }
+}

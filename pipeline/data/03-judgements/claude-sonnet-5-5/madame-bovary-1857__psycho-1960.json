@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__psycho-1960",
+  "a": "madame-bovary-1857",
+  "b": "psycho-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only real overlap is a heroine who dies before the story ends, which is a late reveal and too thin, while the tones, themes and looks differ.",
+    "evidence_a": "Emma's death by arsenic before the close",
+    "evidence_b": "Marion's death at the end of the first act",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Two women trapped by small-scale wrongdoing is a loose similarity, and the structural parallel depends on spoiling a death in each work.",
+    "spoiler": false
+  }
+}

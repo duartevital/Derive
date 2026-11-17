@@ -1,0 +1,25 @@
+{
+  "pair": "ori-and-the-blind-forest-2015__the-call-of-the-wild-1903",
+  "a": "ori-and-the-blind-forest-2015",
+  "b": "the-call-of-the-wild-1903",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an animal protagonist in a harsh natural world, but Ori's tender, painted grief over a protector's harm differs from Buck's brutal, stripped-down return to instinct, so no specific shared idea holds.",
+    "evidence_a": "Ori, the small white spirit against shadow",
+    "evidence_b": "Buck, the pampered dog stripped of comfort",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The only overlap is nature and a non-human protagonist, which is setting and category rather than a shared idea.",
+    "spoiler": false
+  }
+}

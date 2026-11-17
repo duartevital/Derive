@@ -1,0 +1,25 @@
+{
+  "pair": "la-la-land-2016__the-last-of-us-2013",
+  "a": "la-la-land-2016",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are divided into seasons, but that is a surface structural coincidence, and the love stories, moods and moral questions differ completely.",
+    "evidence_a": "Joel-less seasonal cycle of Mia and Sebastian's story",
+    "evidence_b": "Four-season cross-country journey of Joel and Ellie",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The seasonal framing does different work in each, so linking them tells a reader nothing true about the experience.",
+    "spoiler": false
+  }
+}

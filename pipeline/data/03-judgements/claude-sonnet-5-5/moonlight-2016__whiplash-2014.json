@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__whiplash-2014",
+  "a": "moonlight-2016",
+  "b": "whiplash-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a mentor who shapes a young man while causing harm, but Juan's gentle care and Fletcher's public cruelty make the handling, mood and structure too different to share one specific idea.",
+    "evidence_a": "Juan, who teaches the boy to swim while profiting from the drug trade",
+    "evidence_b": "Fletcher, who humiliates Andrew in rehearsal",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A mentor who both forms and harms a young man is a common trope, and the two works treat it in opposite registers.",
+    "spoiler": false
+  }
+}

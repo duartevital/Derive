@@ -1,0 +1,25 @@
+{
+  "pair": "american-beauty-1999__atlanta-2016",
+  "a": "american-beauty-1999",
+  "b": "atlanta-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dry comedy with unease, but American Beauty's suburban satire and foreboding narrator differ from Atlanta's Afro-Surrealist race themes, so the link rests on a generic dark-comedy tone.",
+    "evidence_a": "Acid domestic satire with a narrator announcing his own death",
+    "evidence_b": "Deadpan unease in Atlanta's surreal episodes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many dark comedies pair humour with dread, so the shared tone does not tie these two works together specifically.",
+    "spoiler": false
+  }
+}

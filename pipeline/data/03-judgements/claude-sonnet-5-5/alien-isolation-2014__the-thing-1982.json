@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__the-thing-1982",
+  "a": "alien-isolation-2014",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are isolated, cold-feeling stations with an alien threat and sparse sound, but that is shared setting and genre, while the dread differs: Isolation fears a hunter outside, The Thing fears imitation among the crew.",
+    "evidence_a": "Motion tracker blip and long silences on Sevastopol station",
+    "evidence_b": "Corrosive suspicion at the Antarctic base",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Pairing rests on sci-fi horror isolation, which fits many works, and the core fears (external hunter versus hidden imitation) do not match.",
+    "spoiler": false
+  }
+}

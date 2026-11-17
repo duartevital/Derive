@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__the-terminator-1984",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both feature a relentless pursuer, but the shadow is a projection of Ged's own transgression resolved by reconciliation, while the Terminator is an external machine, so the shared chase is only a generic structure.",
+    "evidence_a": "The nameless shadow pursuing Ged",
+    "evidence_b": "The Terminator hunting Sarah Connor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A pursuit plot is shared by countless works, and the two chases differ in nature and resolution.",
+    "spoiler": false
+  }
+}

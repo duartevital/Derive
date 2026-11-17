@@ -1,0 +1,25 @@
+{
+  "pair": "once-upon-a-time-in-the-west-1968__the-man-machine-1978",
+  "a": "once-upon-a-time-in-the-west-1968",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose link between machinery replacing people, but the western mourns the railroad's arrival while the album treats automation as a cool, already-arrived present, so no specific shared idea holds.",
+    "evidence_a": "The railway line advancing across the land",
+    "evidence_b": "The unmanned-factory sound and robot performers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The works share only a broad machines-versus-humans subject, and their moods (funeral calm versus chilled deadpan) differ.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "appetite-for-destruction-1987__ready-to-die-1994",
+  "a": "appetite-for-destruction-1987",
+  "b": "ready-to-die-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Street swagger that keeps showing its own cost. Guns N' Roses' \"Mr. Brownstone\" makes heroin both a rush and a trap. Biggie's \"Everyday Struggle\" makes dealing thrilling and exhausting in the same breath.",
+    "evidence_a": "\"Mr. Brownstone\", appetite as thrill and trap",
+    "evidence_b": "\"Everyday Struggle\", dealing as thrilling and exhausting",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many hard-living rock and rap debuts pair bravado with consequence, so the link is broad and rests on genre-adjacent vice storytelling.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__the-office-2005",
+  "a": "god-of-war-2018",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a father-figure bond with a naive junior, which is generic and sits at opposite tones in a mythic war saga and a cringe workplace comedy.",
+    "evidence_a": "Kratos and his son Atreus",
+    "evidence_b": "Michael Scott and the naive junior employee",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both pair a gruff or clumsy father figure with a naive younger charge, but this is too common a relationship to count as a shared idea.",
+    "spoiler": false
+  }
+}

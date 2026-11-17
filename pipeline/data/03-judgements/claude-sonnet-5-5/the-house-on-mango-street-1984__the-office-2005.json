@@ -1,0 +1,25 @@
+{
+  "pair": "the-house-on-mango-street-1984__the-office-2005",
+  "a": "the-house-on-mango-street-1984",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The works share only broad traits like affection for odd neighbours or coworkers and a humble setting, while Mango Street's coming-of-age, patriarchal violence and flat dread have no counterpart in the deadpan workplace comedy.",
+    "evidence_a": "Esperanza's cramped brick house on Mango Street",
+    "evidence_b": "Michael Scott's oblivious management at Dunder Mifflin Scranton",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both mix tenderness with discomfort in a vignette-like structure, but this is too generic to distinguish them from many other works.",
+    "spoiler": false
+  }
+}

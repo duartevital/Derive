@@ -1,0 +1,25 @@
+{
+  "pair": "outlast-2013__silent-hill-1999",
+  "a": "outlast-2013",
+  "b": "silent-hill-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Medical care becomes cover for hidden suffering. Mount Massive Asylum's corporation experiments on traumatised patients. Silent Hill's hospital staff, drug supply and cult keep one girl's torment secret. Each nightmare grows from institutional complicity.",
+    "evidence_a": "Mount Massive Asylum's corporate experiments on patients",
+    "evidence_b": "Silent Hill's hospital staff, drug supply and cult enabling a girl's suffering",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Institutional abuse in a hospital is a common horror trope, and the two differ in scale: a corporate experiment versus one child's ritual.",
+    "spoiler": false
+  }
+}

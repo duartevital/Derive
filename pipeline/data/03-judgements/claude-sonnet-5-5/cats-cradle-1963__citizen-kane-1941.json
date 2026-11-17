@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__citizen-kane-1941",
+  "a": "cats-cradle-1963",
+  "b": "citizen-kane-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A researcher interviews those left behind by a famous dead man and finds an emotional blank at the center. Cat's Cradle's narrator gathers stories about Felix Hoenikker. Kane's Thompson chases a dying word through aging witnesses.",
+    "evidence_a": "The narrator collecting stories about the dead physicist Felix Hoenikker",
+    "evidence_b": "Thompson interviewing witnesses about Kane and the word Rosebud",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The researcher-reconstructs-a-dead-man frame is a common device, and Cat's Cradle quickly drifts away from it into a different story.",
+    "spoiler": false
+  }
+}

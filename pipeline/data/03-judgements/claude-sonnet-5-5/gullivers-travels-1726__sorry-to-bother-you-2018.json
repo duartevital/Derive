@@ -1,0 +1,25 @@
+{
+  "pair": "gullivers-travels-1726__sorry-to-bother-you-2018",
+  "a": "gullivers-travels-1726",
+  "b": "sorry-to-bother-you-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are deadpan satires that sour into bitterness, and both feature horses, but that is shared genre and a coincidental image, since the rational Houyhnhnms and the engineered half-horse workers serve unrelated points.",
+    "evidence_a": "The rational horse-society of the Houyhnhnms",
+    "evidence_b": "The shackled half-horse workers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan satire of vanity and exploitation fits many satires, and the horse overlap is only surface.",
+    "spoiler": false
+  }
+}

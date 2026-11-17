@@ -1,0 +1,25 @@
+{
+  "pair": "world-of-warcraft-2004__xenoblade-chronicles-2010",
+  "a": "world-of-warcraft-2004",
+  "b": "xenoblade-chronicles-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The closest overlap is wandering through vast, saturated fantasy landscapes, which is true of most open-world fantasy games and does not tie these two together.",
+    "evidence_a": "Wandering awe across continuous landscapes",
+    "evidence_b": "Expansive wonder on the titans' bodies",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Any open-world fantasy game shares the same sense of seamless, wandering scale, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

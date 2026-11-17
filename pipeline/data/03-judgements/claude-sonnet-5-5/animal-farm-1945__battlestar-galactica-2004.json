@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__battlestar-galactica-2004",
+  "a": "animal-farm-1945",
+  "b": "battlestar-galactica-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is moral corruption of a cause, but Animal Farm is about leaders rewriting rules to seize power while Battlestar Galactica is about survivors compromising under existential threat, so the link stays too generic.",
+    "evidence_a": "Pigs walking upright with whips",
+    "evidence_b": "Humans becoming insurgents under occupation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many political allegories share the idea of a righteous cause turning brutal, and these two differ in motive and mechanism.",
+    "spoiler": false
+  }
+}

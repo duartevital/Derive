@@ -1,0 +1,25 @@
+{
+  "pair": "kindred-1979__the-forever-war-1974",
+  "a": "kindred-1979",
+  "b": "the-forever-war-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have flat reportorial voices and time displacement, but that is shared category and tone, while the concerns differ: Dana's forced complicity on a plantation versus a soldier's exile from a changing Earth.",
+    "evidence_a": "Dana's plain first-person reporting of brutality",
+    "evidence_b": "Mandella's detached, matter-of-fact tone through campaigns",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Time displacement and a deadpan narrator are common to many science fiction novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

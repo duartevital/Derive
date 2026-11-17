@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__the-wall-1979",
+  "a": "back-to-the-future-1985",
+  "b": "the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve parental legacy shaping a protagonist, but Marty's warm, wish-fulfilling rewrite of his parents' past shares no handling or mood with Pink's bricked-in isolation and cyclical trauma.",
+    "evidence_a": "Marty engineering his parents' first kiss",
+    "evidence_b": "The wall built brick by brick",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Inherited parental failure is a generic theme, and the two works treat it in opposite tones with different structures.",
+    "spoiler": false
+  }
+}

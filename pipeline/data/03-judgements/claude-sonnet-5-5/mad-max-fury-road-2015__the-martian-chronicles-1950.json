@@ -1,0 +1,25 @@
+{
+  "pair": "mad-max-fury-road-2015__the-martian-chronicles-1950",
+  "a": "mad-max-fury-road-2015",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a search for a new home, but Fury Road's dead green homeland is a mid-point reversal about reclaiming a tyrant's stronghold, while The Martian Chronicles satirizes colonists copying Earth, so the shared idea is only loose category.",
+    "evidence_a": "The green homeland that is now a swamp",
+    "evidence_b": "Settlers recreating American towns on Mars",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two works treat home in opposite ways, one as a place to reclaim and the other as something wrongly exported, so the link is forced.",
+    "spoiler": false
+  }
+}

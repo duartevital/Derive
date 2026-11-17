@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__of-mice-and-men-1937",
+  "a": "double-indemnity-1944",
+  "b": "of-mice-and-men-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both build tension from a known doomed outcome and close on a quiet exchange between men, but that is a general tragic pattern, and the tones differ (Walter's sardonic confession against George and Lennie's tender dread).",
+    "evidence_a": "Walter Neff's dictaphone confession told in flashback",
+    "evidence_b": "George and Lennie's retold farm dream and the riverside opening and closing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Foreordained doom with how-not-whether tension fits countless tragedies and noirs, so the link would not survive the swap test.",
+    "spoiler": false
+  }
+}

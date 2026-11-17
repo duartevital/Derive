@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-martian-chronicles-1950",
+  "a": "blackstar-2016",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry elegiac dread, but Blackstar's staged, ambiguous farewell and Bradbury's colonial satire about recreating home share no specific idea beyond a general mood.",
+    "evidence_a": "Blackstar's closing piece of acceptance with harmonica",
+    "evidence_b": "The empty automated house still serving breakfast",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegy and unease are generic moods, so the swap test fails for almost any dark work.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-64-1996__super-mario-galaxy-2007",
+  "a": "super-mario-64-1996",
+  "b": "super-mario-galaxy-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared hub of self-contained worlds opened by collected stars is a series template and a common 3D platformer structure, so it comes from the documented link and is not a distinct idea.",
+    "evidence_a": "The castle hub with painting portals and collectible stars",
+    "evidence_b": "The domed observatory ship hub opening onto miniature worlds",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any other hub-based 3D platformer would fit the same description, and these two are simply a sequel pair.",
+    "spoiler": false
+  }
+}

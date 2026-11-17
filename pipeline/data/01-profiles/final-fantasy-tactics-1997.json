@@ -1,0 +1,80 @@
+{
+  "id": "final-fantasy-tactics-1997",
+  "qid": "Q591378",
+  "title": "Final Fantasy Tactics",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics",
+    "revision_id": 1381471482
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Class war behind noble feuding",
+        "note": "Nobles and commoners despise each other, and the succession conflict is revealed as a manufactured pretext, with commoner-born allies and rivals shaped by that divide."
+      },
+      {
+        "label": "History rewritten by institutions",
+        "note": "The whole story is framed as a recovered account of a hero erased as a heretic, whose chronicler was burned and papers confiscated."
+      },
+      {
+        "label": "Faith as a tool of control",
+        "note": "A dominant church fabricates sacred legend, engineers a war and harvests relics, while demons wear the clergy's soldiers."
+      },
+      {
+        "label": "Friendship split by ambition",
+        "note": "Two childhood friends from different classes diverge after a shared trauma, one rejecting nobility and the other climbing toward the throne."
+      },
+      {
+        "label": "Unrewarded heroism",
+        "note": "The protagonist saves the day yet must fake his death and vanish, while the ruler's fate ends in a mutual stabbing left unresolved."
+      },
+      {
+        "label": "Bloodshed as ritual fuel",
+        "note": "Demonic powers need mass killing and a suitable human host to resurrect their leader, so the war itself is the sacrifice."
+      }
+    ],
+    "questions": [
+      "Who gets remembered when those in power control the record?",
+      "Is it justified to abandon your class and loyalty when your own institutions are corrupt?",
+      "Can seizing power through compromise ever serve the people it claims to protect?"
+    ],
+    "mood": [
+      {
+        "label": "Somber political dread",
+        "note": "Betrayals, murders and manipulated factions make the conflict feel grim and fated, deliberately avoiding an upbeat register."
+      },
+      {
+        "label": "Cold calculation",
+        "note": "Turn-based, terrain-aware engagements reward careful planning and give each skirmish a deliberate weight."
+      },
+      {
+        "label": "Bitter ambiguity",
+        "note": "The ending leaves the fates of the main figures uncertain and withholds a clean triumph."
+      },
+      {
+        "label": "Tragic intimacy",
+        "note": "The central friendship and the sibling bond carry the personal cost of a vast conspiracy."
+      }
+    ],
+    "aesthetic": "Medieval-styled, pre-rendered-looking tilted battlefields built from square tiles, viewed from a rotatable and zoomable angle, with sprite-like figures set against detailed terrain and spell effects. Music is orchestral-leaning and serious rather than bright, tempo measured, with stately tension. Texture is dense with menus, statistics and numbers alongside heraldic, church and military iconography.",
+    "narrative": "Told as a posthumous historical report, the work follows one cadre's perspective through alternating map travel and discrete tactical clashes. Layers of conspiracy peel back gradually, from a succession fight to church manipulation to a demonic resurrection, with twists withheld until late. It ends in epilogue with the ruler's rise, the hero's disappearance, and a closing note that restores the suppressed record.",
+    "world": "A medieval-style peninsular kingdom recovering from a fifty-year war, with powerful magic, intelligent monsters and ruins of lost machinery such as airships and robots. A dominant church and neighbouring kingdoms sharing royal bloodlines frame a succession crisis between two ducal houses.",
+    "symbols": [
+      "Two rival lions, black and white",
+      "Glowing zodiac stones",
+      "Burned papers of a heretic chronicler",
+      "Demon transformation of clergy",
+      "Faked deaths and hiding",
+      "Squares of a tiled battlefield"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Orchestral-leaning, stately music character is inferred loosely; the text only says it avoided upbeat style while the composer called it bright and hopeful",
+      "Sprite-like figures and pre-rendered look are from general knowledge"
+    ]
+  }
+}

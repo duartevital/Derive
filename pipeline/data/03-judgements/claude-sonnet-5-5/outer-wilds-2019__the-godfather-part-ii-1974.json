@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__the-godfather-part-ii-1974",
+  "a": "outer-wilds-2019",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have an elegiac tone, but the Outer Wilds cozy campfire dread about cosmic curiosity and the Godfather Part II cold dread about power and betrayal share only a general melancholy.",
+    "evidence_a": "Bittersweet elegy of reading a dead species' final messages",
+    "evidence_b": "Elegiac melancholy of the family gathering against a final image of solitude",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegy and dread appear in countless works, and the sources of those feelings here have nothing in common.",
+    "spoiler": false
+  }
+}

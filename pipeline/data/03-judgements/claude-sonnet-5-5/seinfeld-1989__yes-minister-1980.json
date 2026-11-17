@@ -1,0 +1,25 @@
+{
+  "pair": "seinfeld-1989__yes-minister-1980",
+  "a": "seinfeld-1989",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are cynical sitcoms about self-interested people, but Seinfeld's petty social grievances and refusal to grow differ from Yes Minister's bureaucratic obstruction and a minister who changes, so only a generic cynicism is shared.",
+    "evidence_a": "Cheerful cynicism of the four friends",
+    "evidence_b": "Dry, knowing cynicism of the department",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Cynical comedy about selfish people is a broad category, and the two works differ on growth, setting and what drives the humour.",
+    "spoiler": false
+  }
+}

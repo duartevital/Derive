@@ -1,0 +1,25 @@
+{
+  "pair": "the-matrix-1999__xenogears-1998",
+  "a": "the-matrix-1999",
+  "b": "xenogears-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A comforting order hides that people are livestock. The Matrix's simulated 1999 city keeps farmed humans docile in pods. Xenogears' church keeps the land-dwellers as \"Lambs\" for the sky-nation that rules them.",
+    "evidence_a": "The simulated city pacifying humans farmed in pods",
+    "evidence_b": "The church herding land-dwellers as \"Lambs\"",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Humans-as-resource under a pacifying system is a common dystopian trope, and the two differ in mechanism (digital illusion versus religious institution).",
+    "spoiler": false
+  }
+}

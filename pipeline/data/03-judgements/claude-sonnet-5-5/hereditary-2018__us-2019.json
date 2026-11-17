@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__us-2019",
+  "a": "hereditary-2018",
+  "b": "us-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end on a reveal that recasts a family's story as someone else's plan, but that is a common horror pattern and the concrete elements (Hereditary's coven, Us's underground doubles) differ too much to share one specific idea.",
+    "evidence_a": "Annie's family arranged like miniatures by the coven",
+    "evidence_b": "Adelaide's family hunted by the red-jumpsuited doubles",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing rests on the shared genre of recent family-centred horror and a late-reveal structure, which fails the swap test.",
+    "spoiler": false
+  }
+}

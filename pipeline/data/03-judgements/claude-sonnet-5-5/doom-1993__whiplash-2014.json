@@ -1,0 +1,25 @@
+{
+  "pair": "doom-1993__whiplash-2014",
+  "a": "doom-1993",
+  "b": "whiplash-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Relentless, claustrophobic pressure is the only overlap, and it is true of many action and thriller works, so the link names no idea specific to these two.",
+    "evidence_a": "Labyrinthine corridors and swarming enemies",
+    "evidence_b": "Cramped rehearsal rooms and Fletcher's humiliations",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are tense and physical, but that holds for countless works and the stakes, structure and questions differ entirely.",
+    "spoiler": false
+  }
+}

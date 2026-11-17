@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__the-underground-railroad-2016",
+  "a": "la-dolce-vita-1960",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic with a protagonist moving through self-contained episodes, but that structure is common, and the subjects (hollow pleasure in Rome versus slavery's traps) share no specific idea.",
+    "evidence_a": "Seven night-to-dawn episodes following the reporter Marcello",
+    "evidence_b": "State-by-state stops on Cora's underground railroad",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Episodic structure and weary protagonists describe countless works, so the link is only generic form.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__enders-game-1985",
+  "a": "attack-on-titan-2013",
+  "b": "enders-game-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can young fighters be blamed for violence done while their leaders hide what the enemy really is? Ender is drilled in Battle School's zero-gravity arena. Eren's Survey Corps offers its hearts to a cause whose truth stays hidden.",
+    "evidence_a": "Eren and the Survey Corps offering hearts for a cause whose full truth is hidden",
+    "evidence_b": "Ender in Battle School's zero-gravity arena, trained by commanders who withhold the real purpose",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many war stories feature soldiers kept ignorant by command, and the sharpest overlap in both works depends on late reveals about the enemy.",
+    "spoiler": true
+  }
+}

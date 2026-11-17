@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__gullivers-travels-1726",
+  "a": "atlanta-2016",
+  "b": "gullivers-travels-1726",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both deliver absurdity in a flat voice that sours, but that deadpan satirical tone is common to many satires, and the works differ in target (race and fame versus European politics and human nature).",
+    "evidence_a": "Deadpan handling of the bleached-skin recluse episode",
+    "evidence_b": "Gulliver's straight-faced report of the Big-Endian egg war",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Deadpan absurdism that curdles is a generic satirical register and does not tie these two works together specifically.",
+    "spoiler": false
+  }
+}

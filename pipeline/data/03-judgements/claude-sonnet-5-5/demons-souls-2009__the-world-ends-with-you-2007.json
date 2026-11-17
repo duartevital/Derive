@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__the-world-ends-with-you-2007",
+  "a": "demons-souls-2009",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve loss as a cost and reliance on others, but Demon's Souls offers anonymous ghosts and bloodstains while The World Ends with You forces a shared-health partner, so the ideas stay on different ground.",
+    "evidence_a": "Ghosts, bloodstains and scrawled messages from strangers",
+    "evidence_b": "Neku's forced partner sharing one health bar",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Loss as currency and dependence on others are generic to many games with death and cooperation.",
+    "spoiler": false
+  }
+}

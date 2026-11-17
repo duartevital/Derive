@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__the-underground-railroad-2016",
+  "a": "fallout-3-2008",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared parent-who-left premise is too generic, and the two journeys differ in tone, structure and what the parent means to the protagonist.",
+    "evidence_a": "The Lone Wanderer's search for their father",
+    "evidence_b": "Cora's resentment of her mother Mabel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many journey stories involve a missing parent, and here one is a quest for the father's mission while the other is anger at an abandoning mother.",
+    "spoiler": false
+  }
+}

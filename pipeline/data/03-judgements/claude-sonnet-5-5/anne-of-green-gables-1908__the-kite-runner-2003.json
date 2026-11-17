@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__the-kite-runner-2003",
+  "a": "anne-of-green-gables-1908",
+  "b": "the-kite-runner-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Anne's years-long grudge against Gilbert and Amir's betrayal of Hassan both involve childhood wrongs, but the stakes, tone and handling are too different to share a specific idea.",
+    "evidence_a": "Anne's silence toward Gilbert after the hair-colour slight",
+    "evidence_b": "Amir's betrayal of Hassan",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Pairing a comic schoolyard feud with a story of sexual violence and atonement trivializes the second and stretches the first.",
+    "spoiler": false
+  }
+}

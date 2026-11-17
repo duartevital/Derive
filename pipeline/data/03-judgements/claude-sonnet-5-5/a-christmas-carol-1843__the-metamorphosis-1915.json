@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__the-metamorphosis-1915",
+  "a": "a-christmas-carol-1843",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is a person's worth tied to money and a death met without grief, but Scrooge's unmourned death is a warning that leads to reform while Gregor's ends in family relief, so the handling is opposite and the link rests on endings.",
+    "evidence_a": "Scrooge's neglected grave and chains of money boxes",
+    "evidence_b": "Gregor's family treating him as a source of income",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Money-and-worth is a common theme in Victorian and modernist fiction, and the two works resolve it in opposite ways, so the pairing is a contrast rather than a shared idea.",
+    "spoiler": false
+  }
+}

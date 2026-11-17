@@ -1,0 +1,25 @@
+{
+  "pair": "illmatic-1994__xenoblade-chronicles-2010",
+  "a": "illmatic-1994",
+  "b": "xenoblade-chronicles-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.729,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Illmatic's gritty, compressed, first-person documentation of a housing project shares no specific idea with Xenoblade's sweeping cosmic revenge quest, and the only overlap (defiance, inheritance) is generic.",
+    "evidence_a": "Nas's notebook scribbles in the projects",
+    "evidence_b": "Shulk refusing godhood",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as defiant hope or rejecting inherited fate, is too abstract and would fit many works.",
+    "spoiler": false
+  }
+}

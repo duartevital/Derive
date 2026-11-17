@@ -1,0 +1,25 @@
+{
+  "pair": "brat-2024__whatever-people-say-i-am-thats-what-im-not-2006",
+  "a": "brat-2024",
+  "b": "whatever-people-say-i-am-thats-what-im-not-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair brash nightlife swagger with undercurrent sadness, but Brat is an inward confession of a pop star's insecurities and Arctic Monkeys' album is outward observation of a town's clubgoers, so the shared mood is too generic.",
+    "evidence_a": "Brat's abrasive swagger over exposed tenderness",
+    "evidence_b": "Whatever People Say's cocky detachment and bored-town grit",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Raw, fast, club-night albums made of short vignettes are common, so the link rests on shared setting and sound rather than a distinct idea.",
+    "spoiler": false
+  }
+}

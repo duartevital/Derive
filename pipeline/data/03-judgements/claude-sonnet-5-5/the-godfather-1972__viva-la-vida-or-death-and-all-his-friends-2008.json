@@ -1,0 +1,25 @@
+{
+  "pair": "the-godfather-1972__viva-la-vida-or-death-and-all-his-friends-2008",
+  "a": "the-godfather-1972",
+  "b": "viva-la-vida-or-death-and-all-his-friends-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry an elegiac, ceremonial tone around power, but that is a loose overlap, and the album's revolution and self-correction themes have no real counterpart in the crime family saga.",
+    "evidence_a": "Elegiac Italian theme and ritual violence",
+    "evidence_b": "Elegiac grandeur of death songs",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegiac ceremony around power fits many epics, so it fails the swap test.",
+    "spoiler": false
+  }
+}

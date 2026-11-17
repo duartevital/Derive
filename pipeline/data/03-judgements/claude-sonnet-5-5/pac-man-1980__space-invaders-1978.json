@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__space-invaders-1978",
+  "a": "pac-man-1980",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are arcade loops that speed up toward an unwinnable end, which is true of most games of that era, and the mechanics differ (Pac-Man's role reversal and cute chase versus Space Invaders' descending grid and lone defender).",
+    "evidence_a": "Pac-Man's ghosts speeding up until the kill screen",
+    "evidence_b": "Space Invaders' formation speeding up as it thins",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared escalation and unwinnable loop is a hallmark of the whole early arcade genre, so it fails the swap test.",
+    "spoiler": false
+  }
+}

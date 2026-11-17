@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__foucaults-pendulum-1988",
+  "a": "alan-wake-2010",
+  "b": "foucaults-pendulum-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for a story once it starts coming true? Alan Wake finds pages he cannot remember writing that predict and shape events. Casaubon and his fellow editors invent a conspiracy for fun. Others soon need it to be true.",
+    "evidence_a": "Alan Wake's manuscript pages that predict and cause events",
+    "evidence_b": "Casaubon and the editors' invented conspiracy, the Plan",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Alan Wake's authorship is literally supernatural, while the book's invention only becomes real through human belief, so the responsibility question is framed differently.",
+    "spoiler": false
+  }
+}

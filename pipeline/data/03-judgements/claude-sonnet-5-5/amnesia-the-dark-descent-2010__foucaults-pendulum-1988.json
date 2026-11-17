@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__foucaults-pendulum-1988",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "foucaults-pendulum-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is that scholarly curiosity or a hidden self-made truth leads to harm, which is too general, and the tone, form and concrete anchors (Daniel's amnesia potion versus the editors' invented Plan) do not match.",
+    "evidence_a": "Daniel's amnesia potion and self-written notes",
+    "evidence_b": "The editors' invented Plan built from a laundry list",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any story where knowledge or guilt turns destructive would fit this link equally well.",
+    "spoiler": false
+  }
+}

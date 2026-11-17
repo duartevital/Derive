@@ -1,0 +1,25 @@
+{
+  "pair": "inception-2010__total-recall-1990",
+  "a": "inception-2010",
+  "b": "total-recall-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a belief any less yours if someone else put it there? Cobb's team plants an idea in the heir Fischer so it feels self-made. Quaid's Rekall implant gives him a fabricated adventure that feels like his own memory.",
+    "evidence_a": "Cobb's team implanting an idea in Fischer so it feels self-generated",
+    "evidence_b": "Quaid's Rekall memory implant chair",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are well-known reality-doubt thrillers, so the pairing is obvious, and Inception's idea is planted for a heist while Total Recall's implant is a consumer product.",
+    "spoiler": false
+  }
+}

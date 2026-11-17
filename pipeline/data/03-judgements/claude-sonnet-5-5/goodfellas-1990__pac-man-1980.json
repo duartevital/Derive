@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__pac-man-1980",
+  "a": "goodfellas-1990",
+  "b": "pac-man-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build momentum and a sense of being hunted, but Goodfellas' darkly comic paranoia and moral deflation share nothing specific with Pac-Man's cheerful, abstract futility loop.",
+    "evidence_a": "Henry's drug-fuelled paranoia",
+    "evidence_b": "Pac-Man's ghosts and flashing power pellets",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The overlap is a generic feeling of pursuit and escalation, and it would fit many chase stories and arcade games.",
+    "spoiler": false
+  }
+}

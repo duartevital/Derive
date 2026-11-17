@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__mass-effect-2-2010",
+  "a": "catch-22-1961",
+  "b": "mass-effect-2-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Yossarian's fear of his own commanders and the Cerberus alliance both involve a distrusted institution, but one is deadpan farce about circular rules and the other is a grim recruitment mission, so the shared idea stays too generic.",
+    "evidence_a": "Yossarian and the rising mission quota",
+    "evidence_b": "Cerberus and its leader the Illusive Man",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Distrusting your own side is a common war-story trope, and the two works treat it in opposite tones and with opposite stakes.",
+    "spoiler": false
+  }
+}

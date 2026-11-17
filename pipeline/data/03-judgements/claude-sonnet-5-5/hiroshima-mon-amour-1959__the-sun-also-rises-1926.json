@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__the-sun-also-rises-1926",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "the-sun-also-rises-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both use a private wound to stand for war's damage, but this fits many postwar works, and the handling differs: the woman's confessional, incantatory memory against the narrator's clipped, unspoken wound.",
+    "evidence_a": "The woman's lost German lover set against Hiroshima's annihilation",
+    "evidence_b": "Jake's war wound that cannot be named",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any postwar story of a damaged lover would match this, and the two works treat the wound in opposite ways.",
+    "spoiler": false
+  }
+}

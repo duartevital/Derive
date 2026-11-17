@@ -1,0 +1,25 @@
+{
+  "pair": "nier-2010__to-kill-a-mockingbird-1960",
+  "a": "nier-2010",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Scout is taught to walk around in another's skin, and the feared Radley house is finally seen from inside. NieR's hero kills Shades whose garbled speech later becomes understandable and shows their own beliefs.",
+    "evidence_a": "The Shades whose garbled speech becomes understandable",
+    "evidence_b": "The Radley house and Scout seeing from the recluse's porch",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two reveals work differently: one is a child's moral education about a rumored neighbor, the other a game mechanic that recasts killing as murder, so the parallel is loose.",
+    "spoiler": true
+  }
+}

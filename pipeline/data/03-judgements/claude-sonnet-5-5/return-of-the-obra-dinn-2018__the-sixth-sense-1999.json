@@ -1,0 +1,25 @@
+{
+  "pair": "return-of-the-obra-dinn-2018__the-sixth-sense-1999",
+  "a": "return-of-the-obra-dinn-2018",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve someone perceiving the dead as they died and acting on it, but that is a ghost-story category, and the tone, purpose (insurance ledger versus release of ghosts) and structure differ.",
+    "evidence_a": "The pocket watch replaying frozen final moments of the Obra Dinn's crew",
+    "evidence_b": "Cole, who sees the dead still bearing their wounds",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any ghost story where the living witness a death and settle its aftermath would fit this line equally well.",
+    "spoiler": false
+  }
+}

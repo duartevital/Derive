@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-red-and-blue-1996__world-of-warcraft-2004",
+  "a": "pokemon-red-and-blue-1996",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can the whole be finished alone? Pokémon's 151-creature encyclopedia needs a friend, because version exclusives and trade evolutions force a cable swap. World of Warcraft's solo journey hits raids that need groups.",
+    "evidence_a": "Encyclopedia of 151 creatures with version exclusives and trade evolutions via the link cable",
+    "evidence_b": "Solo questing that meets raids requiring groups with specialised roles",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many multiplayer games gate content behind other players, and Pokémon's trading is optional social warmth while WoW's raids are the intended endgame.",
+    "spoiler": false
+  }
+}

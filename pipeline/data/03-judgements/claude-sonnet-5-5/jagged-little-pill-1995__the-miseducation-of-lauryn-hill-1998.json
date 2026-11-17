@@ -1,0 +1,25 @@
+{
+  "pair": "jagged-little-pill-1995__the-miseducation-of-lauryn-hill-1998",
+  "a": "jagged-little-pill-1995",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Heartbreak is a curriculum. Alanis Morissette's jagged pill is swallowed as a lesson learned the hard way. Lauryn Hill makes the idea literal with a classroom roll call and spoken lessons on love.",
+    "evidence_a": "The title line about learning the hard way (the jagged pill)",
+    "evidence_b": "The classroom roll call and children answering a teacher about love",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Failed love as a lesson is a common confessional trope, and the pairing is an obvious one given the era and the education-themed titles.",
+    "spoiler": false
+  }
+}

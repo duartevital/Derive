@@ -1,0 +1,25 @@
+{
+  "pair": "bridge-over-troubled-water-1970__once-upon-a-time-in-the-west-1968",
+  "a": "bridge-over-troubled-water-1970",
+  "b": "once-upon-a-time-in-the-west-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry an elegiac sense of an ending era, but that is a broad shared mood, and the album's polished warmth and the film's austere tension share no specific, concrete idea.",
+    "evidence_a": "The title piece's swelling orchestral crescendo",
+    "evidence_b": "The railroad replacing the gunman's age",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegy for a passing era fits countless works, and the two differ sharply in texture, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

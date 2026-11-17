@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__flower-2009",
+  "a": "blue-velvet-1986",
+  "b": "flower-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Blue Velvet's rot under bright lawns and Flower's gray fields turning green share only a nature-versus-menace palette contrast, while their moods, questions and arcs point in opposite directions.",
+    "evidence_a": "Insects beneath the over-clean lawn",
+    "evidence_b": "Dead gray grass turning bright green",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a loose color and nature imagery contrast, and it says nothing true about how either work feels or is structured.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "back-in-black-1980__dirty-computer-2018",
+  "a": "back-in-black-1980",
+  "b": "dirty-computer-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Swagger with grief running underneath. AC/DC's tolling bell and all-black cover mark a dead singer inside brash rock. Janelle Monáe's synth grooves, inherited from the late Prince, give her defiant funk a tender undertow.",
+    "evidence_a": "The tolling bell and all-black cover on Back in Black",
+    "evidence_b": "Synth groove inherited from Prince on Dirty Computer",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Grief is central to Back in Black but only a minor undertow in Dirty Computer, which is mainly about identity, so the shared mood is lopsided.",
+    "spoiler": false
+  }
+}

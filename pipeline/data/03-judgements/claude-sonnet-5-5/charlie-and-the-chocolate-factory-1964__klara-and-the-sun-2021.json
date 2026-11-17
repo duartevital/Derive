@@ -1,0 +1,25 @@
+{
+  "pair": "charlie-and-the-chocolate-factory-1964__klara-and-the-sun-2021",
+  "a": "charlie-and-the-chocolate-factory-1964",
+  "b": "klara-and-the-sun-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold a hidden adult purpose, but Wonka's staged test is a comic moral fable, while Klara's naive narrator and quiet dread work very differently, so the overlap is only loose.",
+    "evidence_a": "Wonka's secretly staged tour as a test for an heir",
+    "evidence_b": "Adults' undisclosed plans for Josie and Klara",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared hidden purpose is generic, and the tones, narrators and stakes are almost opposite.",
+    "spoiler": false
+  }
+}

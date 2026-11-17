@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__xenoblade-chronicles-2010",
+  "a": "final-fantasy-x-2001",
+  "b": "xenoblade-chronicles-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Should a world's saving order be trusted when it rests on a repeating cycle? Tidus joins the Yevon pilgrimage against Sin. Shulk fights across the Bionis with the Monado. Each ends up refusing the sanctioned answer.",
+    "evidence_a": "Yevon's pilgrimage against Sin",
+    "evidence_b": "Shulk and the Monado on the Bionis",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are Japanese RPGs with a similar twist structure, so the pairing is obvious, and the shared refusal is only clear through late reveals.",
+    "spoiler": true
+  }
+}

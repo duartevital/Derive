@@ -1,0 +1,25 @@
+{
+  "pair": "la-la-land-2016__the-name-of-the-wind-2007",
+  "a": "la-la-land-2016",
+  "b": "the-name-of-the-wind-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry wistful retrospection, but one grieves an imagined romance and the other a diminished hero's past, so the link is a generic mood label with no shared concrete mechanism.",
+    "evidence_a": "The closing imagined alternate-history sequence",
+    "evidence_b": "The aging innkeeper narrator recounting his youth",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wistful looking back is shared by countless works, and the sources of the feeling here are unrelated.",
+    "spoiler": false
+  }
+}

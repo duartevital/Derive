@@ -1,0 +1,25 @@
+{
+  "pair": "the-beginners-guide-2015__the-hobbit-1937",
+  "a": "the-beginners-guide-2015",
+  "b": "the-hobbit-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Beginner's Guide is about misreading an absent friend through his unfinished work, while The Hobbit is a cosy quest about greed and a homebody's growth, so no specific shared idea connects them.",
+    "evidence_a": "The narrator's guided tour of Coda's abandoned prototypes",
+    "evidence_b": "Bilbo's journey and the Arkenstone",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both have a chatty narrator who comments on the journey, but that is a surface device and not a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "once-upon-a-time-in-the-west-1968__the-disintegration-loops-2002",
+  "a": "once-upon-a-time-in-the-west-1968",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and elegiac, but that is a broad shared mood, and the Western's tense waiting before sudden killing has no counterpart in the album's gradual, climax-free tape decay.",
+    "evidence_a": "The long silent wait at the station",
+    "evidence_b": "Tape loops shedding oxide",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Elegy for a passing age is shared only at a generic level, and the pacing, tension and structure differ completely.",
+    "spoiler": false
+  }
+}

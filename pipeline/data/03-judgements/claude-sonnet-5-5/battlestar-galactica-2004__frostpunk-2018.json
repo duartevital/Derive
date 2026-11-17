@@ -1,0 +1,25 @@
+{
+  "pair": "battlestar-galactica-2004__frostpunk-2018",
+  "a": "battlestar-galactica-2004",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "How much decency can a society give up to stay alive? President Roslin bans abortion across the fleet to repopulate. Frostpunk's leader is offered child labour and forced shifts around the clock, each with a practical excuse.",
+    "evidence_a": "President Roslin's fleet-wide abortion ban to repopulate the 50,000 survivors",
+    "evidence_b": "Frostpunk's child labour and forced 24-hour shift laws in the freezing city",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Survival-versus-decency is a common question in post-apocalyptic stories, so the link is broader than these two works.",
+    "spoiler": false
+  }
+}

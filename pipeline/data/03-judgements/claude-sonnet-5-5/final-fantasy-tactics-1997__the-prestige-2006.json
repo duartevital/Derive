@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-tactics-1997__the-prestige-2006",
+  "a": "final-fantasy-tactics-1997",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The class-divided friendship and the recovered-document framing loosely echo each other, but they differ in kind and stakes, so the link is thin and would fit many tragic rivalry stories.",
+    "evidence_a": "Ramza and Delita, childhood friends of different classes who diverge",
+    "evidence_b": "Borden the working-class maker versus Angier the refined showman",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The class divide drives a political war in one work and a personal obsession in the other, so the shared idea is only superficial.",
+    "spoiler": false
+  }
+}

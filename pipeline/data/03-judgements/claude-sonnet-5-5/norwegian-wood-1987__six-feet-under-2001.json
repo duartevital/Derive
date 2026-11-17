@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__six-feet-under-2001",
+  "a": "norwegian-wood-1987",
+  "b": "six-feet-under-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat death as something that keeps arriving in ordinary life, but that is shared subject matter, and the tones differ (quiet reminiscent melancholy versus sardonic funeral-home comedy), so no specific shared idea holds.",
+    "evidence_a": "The narrator's friend's suicide and further deaths in ordinary life",
+    "evidence_b": "The opening death of each episode at the family funeral home",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any grief-centered drama pairs with these two the same way, and the mood and structure are very different.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-galaxy-2007__the-stand-1978",
+  "a": "super-mario-galaxy-2007",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is that a catastrophe is resolved by something other than the heroes' strength, which rests on late reveals and is handled in opposite registers, so it is too generic to earn a line.",
+    "evidence_a": "Star-shaped Lumas who leap into the black hole",
+    "evidence_b": "The giant glowing hand and the doomed mission",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Rebirth after cosmic collapse and rescue by a power beyond the heroes appears in many works, and here it depends on endings.",
+    "spoiler": false
+  }
+}

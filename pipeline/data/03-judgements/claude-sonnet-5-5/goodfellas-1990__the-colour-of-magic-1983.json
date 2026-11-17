@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__the-colour-of-magic-1983",
+  "a": "goodfellas-1990",
+  "b": "the-colour-of-magic-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both move fast and mix comedy with danger, but the mob memoir's dread and the fantasy parody's affectionate zaniness are opposite in effect, so only generic momentum is shared.",
+    "evidence_a": "Freeze frames and darkly comic menace",
+    "evidence_b": "Rincewind's breathless picaresque escapes",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Fast pace and comic tone are shared by countless works, and the two tones differ in kind.",
+    "spoiler": false
+  }
+}

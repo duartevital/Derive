@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__rebecca-1938",
+  "a": "foucaults-pendulum-1988",
+  "b": "rebecca-1938",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open near the end and loop back through first-person recollection, but that is a common structure, and the themes (conspiracy delusion versus a dead wife's hold on a house) do not meet.",
+    "evidence_a": "Opening with the narrator hiding in the museum before the long recollection",
+    "evidence_b": "Opening dream of returning to Manderley before the retrospective telling",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Frame-narrative openings and unreliable first-person retrospection are shared by countless novels, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

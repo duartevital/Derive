@@ -1,0 +1,25 @@
+{
+  "pair": "cloud-atlas-2004__ulysses-1922",
+  "a": "cloud-atlas-2004",
+  "b": "ulysses-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Style changes with every section. Cloud Atlas moves from a Pacific ship's diary to a pulp thriller and a ruined island's warped dialect. Ulysses shifts from newspaper headlines to a catechism and a play script.",
+    "evidence_a": "Shifts from antique diary to pulp thriller to phonetic island dialect",
+    "evidence_b": "Episodes in newspaper headlines, catechism and play script",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Register-hopping is a well-known trait of postmodern and modernist showpieces, and in Ulysses the shifts serve one day's psychology while in Cloud Atlas they separate six eras.",
+    "spoiler": false
+  }
+}

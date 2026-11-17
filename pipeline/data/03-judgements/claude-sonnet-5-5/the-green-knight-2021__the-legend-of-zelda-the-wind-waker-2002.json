@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__the-legend-of-zelda-the-wind-waker-2002",
+  "a": "the-green-knight-2021",
+  "b": "the-legend-of-zelda-the-wind-waker-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can courage be borrowed from a costume or a charm? Link wears the green of a vanished legendary hero on his coming-of-age day. Gawain carries a protective girdle his mother gave him.",
+    "evidence_a": "Gawain's protective green girdle from his mother",
+    "evidence_b": "Link's green coming-of-age clothes imitating the legendary hero",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The tones differ sharply, and Wind Waker treats the costume as a light ritual rather than a protection against death.",
+    "spoiler": false
+  }
+}

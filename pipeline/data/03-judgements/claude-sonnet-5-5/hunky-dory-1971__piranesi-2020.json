@@ -1,0 +1,25 @@
+{
+  "pair": "hunky-dory-1971__piranesi-2020",
+  "a": "hunky-dory-1971",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Hunky Dory's self-reinvention is a chosen, playful urge, while Piranesi's new identity is imposed by erasure and captivity, so the shared identity question is only a loose category match.",
+    "evidence_a": "Opening statement on change and shifting personas",
+    "evidence_b": "Piranesi's rebuilt identity and the mockingly given new name",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Voluntary self-invention and forced memory loss are opposite situations, so the identity link would fit many other works.",
+    "spoiler": false
+  }
+}

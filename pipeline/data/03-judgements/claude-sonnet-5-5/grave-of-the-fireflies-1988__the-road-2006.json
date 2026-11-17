@@ -1,0 +1,25 @@
+{
+  "pair": "grave-of-the-fireflies-1988__the-road-2006",
+  "a": "grave-of-the-fireflies-1988",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Small kindnesses glow against steady hunger. Seita doles out a tin of fruit drops to his four-year-old sister Setsuko. The father in The Road shares scarce food and reassurance with his son while the cold tightens.",
+    "evidence_a": "Seita giving Setsuko the tin of fruit drops",
+    "evidence_b": "the father sharing food and reassurance with the boy on the road",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Tender care for a child amid scarcity is common to many war and apocalypse stories, so the link is close to a genre trait.",
+    "spoiler": false
+  }
+}

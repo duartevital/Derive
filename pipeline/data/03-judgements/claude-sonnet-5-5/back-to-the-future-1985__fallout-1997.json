@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__fallout-1997",
+  "a": "back-to-the-future-1985",
+  "b": "fallout-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both lean on 1950s Americana and a ticking deadline, but one sincerely celebrates that era while the other satirises it over nuclear ruin, so the link is era and setting, not a shared idea.",
+    "evidence_a": "Sunny 1955 small town with picket fences",
+    "evidence_b": "Smiling vault mascot over a ruined 2161 California",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The 1950s optimism is treated in opposite ways, so calling it shared would be misleading.",
+    "spoiler": false
+  }
+}

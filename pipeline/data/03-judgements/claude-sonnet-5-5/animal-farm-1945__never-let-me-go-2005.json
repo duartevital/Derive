@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__never-let-me-go-2005",
+  "a": "animal-farm-1945",
+  "b": "never-let-me-go-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Kathy in Never Let Me Go says \"donate\" and \"complete\" in a calm, chatty voice. In Animal Farm, Squealer's repainted barn wall commandments do the same job. Softened language lets the victims accept what they should fear.",
+    "evidence_a": "Squealer and the repainted commandments on the barn wall",
+    "evidence_b": "Kathy's euphemisms \"complete\", \"donate\" and \"carer\"",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Squealer's language is deliberate propaganda imposed from above, while Kathy's euphemisms are an inherited, half-unconscious habit, so the mechanisms differ.",
+    "spoiler": false
+  }
+}

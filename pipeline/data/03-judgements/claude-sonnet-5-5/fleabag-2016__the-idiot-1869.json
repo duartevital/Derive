@@ -1,0 +1,25 @@
+{
+  "pair": "fleabag-2016__the-idiot-1869",
+  "a": "fleabag-2016",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Mortification turns funny, then turns wounding. Fleabag's family dinners with barbed toasts and Prince Myshkin's drawing rooms, where a priceless vase gets smashed, make laughter curdle into discomfort and a sense that something painful is coming.",
+    "evidence_a": "Fleabag's family dinners with barbed toasts",
+    "evidence_b": "Myshkin's drawing-room scandals and the smashed priceless vase",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Social embarrassment comedy that sours into sorrow is common, and the Dostoevsky scenes are far more public and catastrophic than Fleabag's domestic cringe.",
+    "spoiler": false
+  }
+}

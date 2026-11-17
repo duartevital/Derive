@@ -1,0 +1,25 @@
+{
+  "pair": "les-miserables-1862__the-world-ends-with-you-2007",
+  "a": "les-miserables-1862",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Valjean is changed by an unearned gift of mercy, while Neku is changed by a forced partnership, so the shared idea of a hardened person softened by others is too generic and the mechanisms differ.",
+    "evidence_a": "Valjean and the silver candlesticks",
+    "evidence_b": "Neku and the paired-partner rule",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any redemption story about a closed-off person would fit this line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

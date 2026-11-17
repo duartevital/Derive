@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-tactics-1997__seven-samurai-1954",
+  "a": "final-fantasy-tactics-1997",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The class divide between nobles and commoners in Final Fantasy Tactics and between samurai and farmers in Seven Samurai is mostly shared feudal setting, and the matching bleak endings can only be named by revealing them.",
+    "evidence_a": "Ramza and the noble-commoner divide",
+    "evidence_b": "Kikuchiyo's outburst about farmers and samurai",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many feudal-era stories pair class resentment with a hollow victory, so the link would hold for other works too.",
+    "spoiler": false
+  }
+}

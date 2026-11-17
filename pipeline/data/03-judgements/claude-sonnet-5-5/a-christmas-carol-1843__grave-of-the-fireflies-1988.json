@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__grave-of-the-fireflies-1988",
+  "a": "a-christmas-carol-1843",
+  "b": "grave-of-the-fireflies-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Scrooge is led by spirits to watch his own past as an unseen witness, with frail Tiny Tim's fate hanging over it. Seita does the same from a ghostly train, replaying his last months beside his sister Setsuko.",
+    "evidence_a": "Scrooge's guided visits with the three spirits, with Tiny Tim's threatened death",
+    "evidence_b": "Seita and Setsuko as ghosts on the ghostly train watching their final months",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Scrooge's visions are a warning that can be changed, while Seita's replay is a fixed fate, so the shared frame device may be superficial.",
+    "spoiler": false
+  }
+}

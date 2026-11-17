@@ -1,0 +1,25 @@
+{
+  "pair": "the-downward-spiral-1994__the-phantom-of-the-opera-1910",
+  "a": "the-downward-spiral-1994",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread is the only overlap, and it comes from different sources (a closed psyche versus a hidden lair), so it is a generic mood match with no specific shared idea.",
+    "evidence_a": "The closed, tightening mind of the protagonist",
+    "evidence_b": "The lair under the lake beneath the opera house",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread fits countless dark works, and the two works treat it in unrelated ways.",
+    "spoiler": false
+  }
+}

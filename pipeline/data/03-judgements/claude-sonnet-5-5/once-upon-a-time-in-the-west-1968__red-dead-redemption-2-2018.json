@@ -1,0 +1,25 @@
+{
+  "pair": "once-upon-a-time-in-the-west-1968__red-dead-redemption-2-2018",
+  "a": "once-upon-a-time-in-the-west-1968",
+  "b": "red-dead-redemption-2-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gunmen made obsolete by railroads and industry is the standard late-frontier Western premise, so it would hold for The Wild Bunch or Unforgiven just as well.",
+    "evidence_a": "Railroad advancing on the land, gunmen obsolete",
+    "evidence_b": "Van der Linde gang squeezed by railroads and detectives",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is only shared Western genre and era, and the endings and tone differ in how each treats the outlaw's fate.",
+    "spoiler": false
+  }
+}

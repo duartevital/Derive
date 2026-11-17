@@ -1,0 +1,25 @@
+{
+  "pair": "quadrophenia-1973__the-scarlet-letter-1850",
+  "a": "quadrophenia-1973",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve an outcast and an ambiguous ending, but Jimmy's fractured self and failed tribe differ from Hester's public brand and conscience, so the link is only generic alienation.",
+    "evidence_a": "Jimmy, the mod with four split selves",
+    "evidence_b": "Hester Prynne's scarlet letter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Rejection by a group and an open ending describe countless stories, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

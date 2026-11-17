@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__dark-souls-2011",
+  "a": "bojack-horseman-2014",
+  "b": "dark-souls-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether going on matters without promised reward, but that is a broad existential question that fits many bleak works, and the comic Hollywoo satire and the ruined Lordran fire quest share no specific handling.",
+    "evidence_a": "BoJack, who must keep living forward without closure",
+    "evidence_b": "The Chosen Undead facing the fading First Flame",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Perseverance without reward is generic, and the two works differ in tone, medium and what drives the persistence.",
+    "spoiler": false
+  }
+}

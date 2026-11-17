@@ -1,0 +1,25 @@
+{
+  "pair": "fullmetal-alchemist-brotherhood-2009__the-matrix-1999",
+  "a": "fullmetal-alchemist-brotherhood-2009",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is humans used as a power source, but that is shared subject matter, and the works handle it differently: one refuses a costly shortcut, the other rejects a comfortable illusion.",
+    "evidence_a": "Philosopher's Stone made of human lives",
+    "evidence_b": "Humans farmed for bioelectric energy in pods",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn on refusing an easy path that exploits people, but the moral questions differ: restoring a loss versus escaping deception.",
+    "spoiler": false
+  }
+}

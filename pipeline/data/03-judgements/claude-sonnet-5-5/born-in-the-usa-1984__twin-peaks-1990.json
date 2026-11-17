@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__twin-peaks-1990",
+  "a": "born-in-the-usa-1984",
+  "b": "twin-peaks-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a pleasant surface over hidden damage in a small American town, which fits many works, and the albums's working-class decline and the show's abuse and supernatural evil are different concerns.",
+    "evidence_a": "Cheerful anthem chorus over the abandoned veteran's story",
+    "evidence_b": "Twin Peaks' wholesome logging town hiding Laura Palmer's double life",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Surface-versus-rot in small-town America is a generic trope, and the two works use it for unrelated ends (economic neglect versus hidden abuse and evil).",
+    "spoiler": false
+  }
+}

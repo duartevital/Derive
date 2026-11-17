@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__dracula-1897",
+  "a": "attack-on-titan-2013",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both feature a besieged community fighting a monstrous enemy with grim resolve, but that is shared genre and premise, and the profiles show no comparable handling of a specific idea.",
+    "evidence_a": "The walls and the giants",
+    "evidence_b": "Count Dracula's invasion of London",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any monster story asks how far defenders may go, so the swap test fails.",
+    "spoiler": false
+  }
+}

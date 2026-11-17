@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__the-freewheelin-bob-dylan-1963",
+  "a": "fahrenheit-451-1953",
+  "b": "the-freewheelin-bob-dylan-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both carry Cold War nuclear dread and a protest tone, but that is shared era and subject matter, and the memorized books of the exiles are preserved while Dylan's borrowed ballad melodies are reworked, so the link does not hold.",
+    "evidence_a": "the exiles who memorize books",
+    "evidence_b": "old ballad melodies with new topical words",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Oral carrying of old material is only a loose analogy, since one work preserves texts and the other repurposes tunes.",
+    "spoiler": false
+  }
+}

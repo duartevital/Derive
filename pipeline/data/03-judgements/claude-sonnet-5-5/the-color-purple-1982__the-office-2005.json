@@ -1,0 +1,25 @@
+{
+  "pair": "the-color-purple-1982__the-office-2005",
+  "a": "the-color-purple-1982",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Celie's letters to God and the office's to-camera glances both address an unseen listener, but one builds a self out of silence and the other performs for a crew, so the link is only a loose formal echo.",
+    "evidence_a": "Celie's letters addressed to God",
+    "evidence_b": "Direct glances and confessional asides to the documentary camera",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The two address an unseen audience for opposite reasons and with opposite tone, so the shared device says nothing true about both.",
+    "spoiler": false
+  }
+}

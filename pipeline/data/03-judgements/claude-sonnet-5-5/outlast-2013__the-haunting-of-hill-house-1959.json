@@ -1,0 +1,25 @@
+{
+  "pair": "outlast-2013__the-haunting-of-hill-house-1959",
+  "a": "outlast-2013",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are horror set in an isolated, decaying building, but Outlast relies on graphic gore and fleeing while Hill House relies on withheld, ambiguous terror and a doomed bond with the house, so the overlap is mostly genre and setting.",
+    "evidence_a": "Mount Massive Asylum, night-vision camcorder",
+    "evidence_b": "Hill House, Eleanor's belonging",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared dread of an isolated haunted building is generic horror and the two works handle visibility and ambiguity in opposite ways.",
+    "spoiler": false
+  }
+}

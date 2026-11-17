@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__rear-window-1954",
+  "a": "metal-gear-solid-1998",
+  "b": "rear-window-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build suspense around staying unseen, but Snake's mobile infiltration with unreliable radio allies and Jeff's immobile window-watching share only a generic stealth and surveillance tension, not a specific idea.",
+    "evidence_a": "Snake's hidden radio voices and avoidance of detection",
+    "evidence_b": "Jeff's binoculars and fear of being seen back",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Being hunted while hiding and being a hidden watcher who is spotted are different experiences, so the pairing rests on a loose analogy.",
+    "spoiler": false
+  }
+}

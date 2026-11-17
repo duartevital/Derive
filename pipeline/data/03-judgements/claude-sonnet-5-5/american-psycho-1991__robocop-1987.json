@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__robocop-1987",
+  "a": "american-psycho-1991",
+  "b": "robocop-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Carnage sits beside commercial chatter with no change in temperature. Patrick Bateman lists grooming products and brands in the same flat voice as his torture. RoboCop's cheerful parody ads and news breaks play over Detroit's collapse.",
+    "evidence_a": "Patrick Bateman's grooming and brand inventories told in the same tone as his cruelty",
+    "evidence_b": "RoboCop's parody news and advertisement breaks beside gore",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The tones differ, since Bateman's voice is affectless while RoboCop's satire is gleeful, and both are broadly just 1980s anti-capitalist satire.",
+    "spoiler": false
+  }
+}

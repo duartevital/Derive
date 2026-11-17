@@ -1,0 +1,25 @@
+{
+  "pair": "hannibal-2013__the-bloody-chamber-1979",
+  "a": "hannibal-2013",
+  "b": "the-bloody-chamber-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Dr. Hannibal Lecter dresses murder in gourmet dinners and cultured manners. The Marquis in the title tale courts his young bride with jewels and art. Each makes refinement the lure that hides a predator's appetite.",
+    "evidence_a": "Hannibal Lecter's gourmet human-flesh dinners and cultured manners",
+    "evidence_b": "The Marquis in the title tale, collector of art who courts his young bride with jewels",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cultured villains who hide savagery behind elegance are a common gothic trope, and the Marquis's cruelty is sexual ownership while Lecter's is manipulation and cannibal feasting.",
+    "spoiler": false
+  }
+}

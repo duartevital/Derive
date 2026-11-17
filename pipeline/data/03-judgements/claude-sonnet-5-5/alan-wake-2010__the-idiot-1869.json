@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__the-idiot-1869",
+  "a": "alan-wake-2010",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Alan Wake's cursed authorship and shadow-fighting horror share no specific idea with Myshkin's goodness tested in Russian drawing rooms beyond generic dread and a divided mind.",
+    "evidence_a": "Alan, who finds manuscript pages he cannot remember writing",
+    "evidence_b": "Prince Myshkin, whose epilepsy brings luminous joy before collapse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Myshkin's illness as source of insight and ruin loosely echoes Alan's creative gift as curse, but the parallel is too thin and differs in kind.",
+    "spoiler": false
+  }
+}

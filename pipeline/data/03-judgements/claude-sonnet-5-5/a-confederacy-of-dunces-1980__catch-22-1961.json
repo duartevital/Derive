@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__catch-22-1961",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "catch-22-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are episodic farces about absurd petty authority, but Ignatius's fortune-blaming self-delusion and Yossarian's sane flight from a closed system are opposite ideas, so the overlap stays at genre-level comic satire.",
+    "evidence_a": "Ignatius blaming the Wheel of Fortune",
+    "evidence_b": "Yossarian's argument that God is bungling",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Blaming a cosmic power is used as self-excuse in one and as sane protest in the other, so the shared idea does not hold.",
+    "spoiler": false
+  }
+}

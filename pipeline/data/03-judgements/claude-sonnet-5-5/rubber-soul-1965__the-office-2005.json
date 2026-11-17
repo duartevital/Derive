@@ -1,0 +1,25 @@
+{
+  "pair": "rubber-soul-1965__the-office-2005",
+  "a": "rubber-soul-1965",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Rubber Soul's languid, bittersweet introspection and The Office's cringe with warmth share only a loose wry, affectionate tone, which would fit many unrelated works.",
+    "evidence_a": "Rubber Soul's slowed tempos and wry satire",
+    "evidence_b": "The Office's boss Michael Scott and his cringe-inducing humor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wry detachment and affection are generic tonal qualities, and nothing concrete ties the two works together.",
+    "spoiler": false
+  }
+}

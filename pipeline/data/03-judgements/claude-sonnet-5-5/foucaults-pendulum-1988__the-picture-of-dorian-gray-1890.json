@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__the-picture-of-dorian-gray-1890",
+  "a": "foucaults-pendulum-1988",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a clever game with ideas stay harmless once someone takes it literally? Lord Henry's witty doctrine of pure sensation is idle talk until Dorian lives it. The editors' Plan in Foucault's Pendulum begins as a joke too.",
+    "evidence_a": "The editors' invented conspiracy, the Plan, begun as a game",
+    "evidence_b": "Lord Henry's epigrammatic doctrine of beauty and sensation, acted out by Dorian",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Lord Henry never believes his own paradoxes while the editors come to half-believe their Plan, and the harm in each comes from a different mechanism.",
+    "spoiler": false
+  }
+}

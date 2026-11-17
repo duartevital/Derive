@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__arcane-2021",
+  "a": "american-idiot-2004",
+  "b": "arcane-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a volatile second persona, but St. Jimmy is a swaggering rival who pulls the hero, while Jinx's persona grows from childhood guilt, and the rest is genre and tone mismatch.",
+    "evidence_a": "St. Jimmy, the swaggering punk saint alter ego",
+    "evidence_b": "Jinx's volatile second persona born of childhood guilt",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A destructive alter ego is a common trope, and the two handle it differently, one as a rival figure and the other as trauma response.",
+    "spoiler": false
+  }
+}

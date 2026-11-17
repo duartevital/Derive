@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__no-country-for-old-men-2007",
+  "a": "attack-on-titan-2013",
+  "b": "no-country-for-old-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve pursuit and arbitrary violence, but the handling is opposite: operatic and explanatory in one, spare and unexplained in the other, so no specific shared idea survives the swap test.",
+    "evidence_a": "The giants breaching the wall",
+    "evidence_b": "Chigurh's coin toss",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both works feature unstoppable killers and a world that outruns its protectors, but that is generic to violent thrillers.",
+    "spoiler": false
+  }
+}

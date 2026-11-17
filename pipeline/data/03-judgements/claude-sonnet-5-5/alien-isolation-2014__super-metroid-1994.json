@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__super-metroid-1994",
+  "a": "alien-isolation-2014",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share lonely dread in a ruined alien-haunted place, but Isolation's helplessness against an unkillable hunter is the opposite of Super Metroid's growing power, so the link is mostly genre and setting.",
+    "evidence_a": "Sebastopol station and the motion tracker blip",
+    "evidence_b": "Samus alone in the ruined caverns of Zebes",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared dread is generic sci-fi horror, and the works diverge on vulnerability versus mastery.",
+    "spoiler": false
+  }
+}

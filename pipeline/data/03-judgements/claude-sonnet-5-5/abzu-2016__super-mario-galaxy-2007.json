@@ -1,0 +1,25 @@
+{
+  "pair": "abzu-2016__super-mario-galaxy-2007",
+  "a": "abzu-2016",
+  "b": "super-mario-galaxy-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is an ending a loss if what ends returns? Abzû's great white shark guide and Rosalina, who tells of dying stars being reborn, both turn sorrow into consolation by framing death as one turn of a cycle.",
+    "evidence_a": "The great white shark guide who returns as a spirit",
+    "evidence_b": "Rosalina's storybook of dying stars being reborn",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cyclical rebirth is a common consoling trope, and the two games differ sharply in mood, serene against buoyant, so the link rests mostly on late-game material.",
+    "spoiler": true
+  }
+}

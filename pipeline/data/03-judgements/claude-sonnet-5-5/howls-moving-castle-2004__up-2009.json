@@ -1,0 +1,25 @@
+{
+  "pair": "howls-moving-castle-2004__up-2009",
+  "a": "howls-moving-castle-2004",
+  "b": "up-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The traveling house and the makeshift family are shared surface features, but the house means opposite things: Up's house is a grief anchor to be shed, while Howl's castle is a living shelter to be kept.",
+    "evidence_a": "Howl's walking house of scrap",
+    "evidence_b": "Carl's house lifted by balloons",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is an obvious pairing built on a shared image of a dwelling in motion, with no shared idea beneath it.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "amnesiac-2001__the-wind-up-bird-chronicle-1994",
+  "a": "amnesiac-2001",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Amnesiac wraps its warm, foggy arrangements in a low queasiness. Toru Okada in The Wind-Up Bird Chronicle cooks pasta and runs errands while calm voices tell of a man skinned alive. Comfort never feels safe in either.",
+    "evidence_a": "Warm, foggy arrangements tainted by queasiness (\"cosy nausea\")",
+    "evidence_b": "Toru's pasta and errands beside calm testimonies of flaying",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Domestic calm tainted by dread is a common mood, and the dread in each comes from different sources (political paranoia versus wartime memory).",
+    "spoiler": false
+  }
+}

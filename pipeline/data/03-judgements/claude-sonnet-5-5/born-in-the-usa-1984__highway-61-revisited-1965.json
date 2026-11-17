@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__highway-61-revisited-1965",
+  "a": "born-in-the-usa-1984",
+  "b": "highway-61-revisited-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open with their loudest track and close on a quiet piece, but that is a common album shape, and the glossy, mournful working-class sketches differ from the rough, surreal, sneering carnival.",
+    "evidence_a": "The loud title opener and quiet reflective close",
+    "evidence_b": "The explosive opener and the eleven-minute acoustic closer",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Opening loud and ending quiet is true of countless rock albums, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

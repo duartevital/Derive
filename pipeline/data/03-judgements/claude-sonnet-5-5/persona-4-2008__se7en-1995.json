@@ -1,0 +1,25 @@
+{
+  "pair": "persona-4-2008__se7en-1995",
+  "a": "persona-4-2008",
+  "b": "se7en-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Rain, a countdown and posed bodies are shared genre trappings of serial-killer mysteries, and the tones differ completely, cozy and warm versus oppressive and final.",
+    "evidence_a": "Bodies hung from antennas and rain-triggered deadlines",
+    "evidence_b": "Week-long countdown with posed sin murders in constant rain",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both are rainy countdown killer hunts with staged bodies, but that is a genre match and their moods and ideas diverge.",
+    "spoiler": false
+  }
+}

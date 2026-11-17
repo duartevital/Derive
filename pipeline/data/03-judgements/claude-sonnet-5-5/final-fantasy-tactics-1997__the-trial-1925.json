@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-tactics-1997__the-trial-1925",
+  "a": "final-fantasy-tactics-1997",
+  "b": "the-trial-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show corrupt institutions crushing an individual, but that is generic, and the specifics diverge: a manufactured war and erased history versus an unnamed charge and an opaque court.",
+    "evidence_a": "The church's manufactured succession war and burned chronicler's papers",
+    "evidence_b": "The shadow court in the tenement attic",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Institutional corruption and an unrewarded individual describe countless works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

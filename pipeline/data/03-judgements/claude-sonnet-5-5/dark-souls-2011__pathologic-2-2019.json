@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__pathologic-2-2019",
+  "a": "dark-souls-2011",
+  "b": "pathologic-2-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Dying never resets the slate. In Dark Souls, the Undead drops their wealth at a bloodstain and loses it for good on a second death. In Pathologic 2, Artemy's failures leave permanent penalties and wound the town.",
+    "evidence_a": "Bloodstain where accumulated wealth is lost forever after a second death",
+    "evidence_b": "Artemy's failures leaving permanent penalties and wounding the world",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Punishing death mechanics are common in hard games, and the two penalties differ in kind: one is a retrievable loss, the other a lasting wound on the world.",
+    "spoiler": false
+  }
+}

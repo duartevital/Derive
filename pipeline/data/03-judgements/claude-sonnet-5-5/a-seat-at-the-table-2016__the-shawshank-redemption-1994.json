@@ -1,0 +1,25 @@
+{
+  "pair": "a-seat-at-the-table-2016__the-shawshank-redemption-1994",
+  "a": "a-seat-at-the-table-2016",
+  "b": "the-shawshank-redemption-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on resilience under oppression, but that is a broad category, and the concrete elements (inherited anger and self-care versus a tunnel dug over years) do not share a specific handled idea.",
+    "evidence_a": "Parents' spoken testimony and 'don't let anybody steal your magic'",
+    "evidence_b": "Rock hammer and the tunnel hidden behind posters",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Endurance and hope under oppression fit countless works, so the link would pass for any pair of resilience stories.",
+    "spoiler": false
+  }
+}

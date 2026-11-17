@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__snow-crash-1992",
+  "a": "catch-22-1961",
+  "b": "snow-crash-1992",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Milo's syndicate treats war as a business line and hires enemy pilots to bomb its own camp. In the franchise nations of Los Angeles, mercenary armies and gated enclaves are sold as ordinary commerce, with the same deadpan glee.",
+    "evidence_a": "Milo's syndicate hiring enemy pilots to bomb its own base",
+    "evidence_b": "Franchise nations and mercenary armies in near-future Los Angeles",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many satires pair commerce with violence, and Snow Crash is about privatized government and language-as-code, not profit driving war.",
+    "spoiler": false
+  }
+}

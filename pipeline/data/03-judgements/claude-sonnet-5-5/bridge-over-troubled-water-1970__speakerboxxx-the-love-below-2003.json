@@ -1,0 +1,25 @@
+{
+  "pair": "bridge-over-troubled-water-1970__speakerboxxx-the-love-below-2003",
+  "a": "bridge-over-troubled-water-1970",
+  "b": "speakerboxxx-the-love-below-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a duo still be one act once its members work apart? Simon and Garfunkel's Bridge Over Troubled Water was assembled while Garfunkel was away elsewhere. OutKast's two discs, Speakerboxxx and The Love Below, hand each member a half.",
+    "evidence_a": "Bridge Over Troubled Water assembled while one partner was away on another project",
+    "evidence_b": "Speakerboxxx and The Love Below, two discs under one name",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The two handle it oppositely, since one stitches a seamless polished whole while the other openly splits in two, and plenty of duo albums were made apart.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "nebraska-1982__the-house-on-mango-street-1984",
+  "a": "nebraska-1982",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are sparse collections of short self-contained pieces about poor Americans, but that is a shared form and setting, and any vignette collection of the era would fit just as well.",
+    "evidence_a": "Run of short first-person case-study songs",
+    "evidence_b": "Forty-four short pieces on Mango Street",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared vignette structure and working-class poverty are generic, and the two moods and endings differ (violence and fatalism versus defiant escape).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-longest-journey-1999__the-witcher-3-wild-hunt-2015",
+  "a": "the-longest-journey-1999",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a young woman with a world-crossing inheritance, but April Ryan is the player's protagonist assembling her identity while Ciri is the hunted object of the search, so the handling differs and the link is mostly genre convention.",
+    "evidence_a": "April Ryan, art student who can shift between worlds",
+    "evidence_b": "Ciri, girl with space-time powers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Chosen-one heroines with dimension-crossing powers are a common fantasy trope, so the pairing rests on category rather than a shared way of handling it.",
+    "spoiler": false
+  }
+}

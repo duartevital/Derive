@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__final-fantasy-tactics-1997",
+  "a": "dragon-age-origins-2009",
+  "b": "final-fantasy-tactics-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature caste and class tension and political betrayal in a medieval fantasy setting, but that is genre-level overlap, and their handling differs (birth-based origins and approval-driven companions versus a hidden church conspiracy and suppressed history).",
+    "evidence_a": "Origin prologues fixed by birth",
+    "evidence_b": "Noble and commoner divide in the succession war",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Class conflict and corrupt institutions appear in most medieval fantasy, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

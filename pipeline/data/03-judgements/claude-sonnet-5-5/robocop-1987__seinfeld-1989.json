@@ -1,0 +1,25 @@
+{
+  "pair": "robocop-1987__seinfeld-1989",
+  "a": "robocop-1987",
+  "b": "seinfeld-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A bright, deadpan cheer sits on top of ugly things. RoboCop's mock news breaks and ads chirp over a collapsing Detroit. Seinfeld's Jerry and George meet their own petty cruelty with the same brisk amusement.",
+    "evidence_a": "RoboCop's parody news and advertisement breaks over a collapsing Detroit",
+    "evidence_b": "Jerry and George's cheerful, unmoralising selfishness under the no hugging, no learning rule",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The cynicism targets very different things, social collapse versus social etiquette, and plenty of satires share a cheerful deadpan tone.",
+    "spoiler": false
+  }
+}

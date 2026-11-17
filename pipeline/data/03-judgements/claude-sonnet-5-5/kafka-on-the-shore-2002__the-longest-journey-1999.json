@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-longest-journey-1999",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-longest-journey-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What is left of someone cut in two? Nakata, who talks to cats, is hollow because part of him stayed in another reality. The guardian's successor is split into a cold logical man and his chaotic half.",
+    "evidence_a": "Nakata, hollow with an irregular shadow after leaving part of himself in another reality",
+    "evidence_b": "The guardian's successor split into a cold logical self and a chaotic half that hounds April Ryan",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The splits have different causes, one a wish for lasting happiness and the other an experiment, so the shared question may be only a loose resemblance.",
+    "spoiler": false
+  }
+}

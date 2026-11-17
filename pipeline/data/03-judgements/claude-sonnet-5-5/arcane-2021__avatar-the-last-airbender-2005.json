@@ -1,0 +1,25 @@
+{
+  "pair": "arcane-2021__avatar-the-last-airbender-2005",
+  "a": "arcane-2021",
+  "b": "avatar-the-last-airbender-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (class divides, war, redemption of wrongdoers, an invasion uniting factions) are shared genre territory, and the works handle them in different ways, with no single concrete idea tying them.",
+    "evidence_a": "Piltover's gold upper city above Zaun's undercity",
+    "evidence_b": "Ba Sing Se, the walled city hiding inequality",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many animated fantasy series pair a divided society with redeemable antagonists, so the link would hold for other works.",
+    "spoiler": false
+  }
+}

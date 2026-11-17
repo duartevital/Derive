@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__robocop-1987",
+  "a": "cyberpunk-2077-2020",
+  "b": "robocop-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Whose self is it when a dead man lives on inside you? Johnny Silverhand's engram crowds V's head. Murphy, rebuilt as RoboCop, recovers his past through nightmares and gestures, and both are left unsure who they are.",
+    "evidence_a": "Johnny Silverhand's engram in V's head",
+    "evidence_b": "Murphy rebuilt as RoboCop, recovering fragments through nightmares",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The mechanisms differ, since V hosts a foreign mind while Murphy recovers his own, and many cyberpunk works ask about a divided self.",
+    "spoiler": false
+  }
+}

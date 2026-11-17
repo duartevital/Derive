@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__the-great-gatsby-1925",
+  "a": "citizen-kane-1941",
+  "b": "the-great-gatsby-1925",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Kane fills his vast estate with statuary while Gatsby throws lavish parties for one lost romance. Each fortune is an attempt to buy back the past, and an outsider pieces the man together afterward.",
+    "evidence_a": "Kane's vast mansion filled with collected statuary",
+    "evidence_b": "Gatsby's lavish parties built around recovering one lost romance",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is a fairly familiar pairing, and Kane's lost thing is childhood while Gatsby's is a lover, so the shared idea is looser than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__the-good-place-2016",
+  "a": "good-omens-1990",
+  "b": "the-good-place-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Cosmic order is shown as a badly run office. In Good Omens a fumbling satanic nun's hospital baby swap derails the Apocalypse. In The Good Place a rigid numerical moral score leaves nobody admitted for centuries.",
+    "evidence_a": "The satanic nun's baby mix-up at the hospital",
+    "evidence_b": "The numerical moral score that admits nobody for centuries",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "This is a fairly obvious pairing of two comic afterlife satires, and the mechanisms differ: human error in one, a flawed scoring system in the other.",
+    "spoiler": false
+  }
+}

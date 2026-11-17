@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__vampire-the-masquerade-bloodlines-2004",
+  "a": "deus-ex-2000",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a corrupt order worth keeping if it holds something worse at bay? JC Denton serves UNATCO while learning it is compromised. Bloodlines' newly made vampire is courted by Los Angeles factions that all lie.",
+    "evidence_a": "JC Denton, agent of UNATCO, serving an institution that proves compromised",
+    "evidence_b": "The newly made vampire courted by rival Los Angeles factions, each lying",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are conspiracy RPGs with faction choices, so the pairing is fairly obvious and the question could fit other conspiracy games.",
+    "spoiler": false
+  }
+}

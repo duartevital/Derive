@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__wall-e-2008",
+  "a": "la-dolce-vita-1960",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show comfort or pleasure emptying out life, but this is a broad critique of consumer culture, and the tone, structure and outcomes differ, so the link is only a general one.",
+    "evidence_a": "Marcello's nightly rounds of clubs and parties in Rome",
+    "evidence_b": "The passengers in hoverchairs on the starliner",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Hollow pleasure versus hollow comfort is a generic satire of consumerism, and WALL-E's hopeful romance has little in common with La Dolce Vita's weary drift.",
+    "spoiler": false
+  }
+}

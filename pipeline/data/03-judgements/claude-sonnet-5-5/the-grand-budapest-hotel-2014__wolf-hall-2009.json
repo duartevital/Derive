@@ -1,0 +1,25 @@
+{
+  "pair": "the-grand-budapest-hotel-2014__wolf-hall-2009",
+  "a": "the-grand-budapest-hotel-2014",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gustave's courtesy as defiance of an encroaching regime and Cromwell's pragmatic service to a king are opposite stances, and the shared creeping dread and period ornament are too generic to carry a specific line.",
+    "evidence_a": "Gustave, the concierge whose manners defy the soldiers",
+    "evidence_b": "Cromwell, the outsider fixer who serves the king",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Mentor-protégé loyalty and grief under competence appear in both, but they are common patterns and treated in opposite tones.",
+    "spoiler": false
+  }
+}

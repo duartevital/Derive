@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__wolf-hall-2009",
+  "a": "annie-hall-1977",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Alvy's neurotic romantic self-analysis and Cromwell's guarded political rise share only an outsider protagonist and some memory framing, which fits many works.",
+    "evidence_a": "Alvy Singer replaying his breakup",
+    "evidence_b": "Thomas Cromwell's rise at court",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Outsider protagonists and memory-folded narration are too generic, and the tone and subject of the two works differ completely.",
+    "spoiler": false
+  }
+}

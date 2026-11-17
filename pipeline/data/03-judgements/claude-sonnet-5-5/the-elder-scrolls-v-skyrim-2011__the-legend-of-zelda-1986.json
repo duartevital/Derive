@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-v-skyrim-2011__the-legend-of-zelda-1986",
+  "a": "the-elder-scrolls-v-skyrim-2011",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared idea is an open map with a main quest that can be left alone, which is a genre convention of open-world games and fails the swap test.",
+    "evidence_a": "Open map where the prophecy quest can be shelved indefinitely",
+    "evidence_b": "Open map with almost no direction and eight hidden labyrinths",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any open-world adventure pairs with these two the same way, and the tones differ: Skyrim's mythic dread against Zelda's fairy-tale clarity.",
+    "spoiler": false
+  }
+}

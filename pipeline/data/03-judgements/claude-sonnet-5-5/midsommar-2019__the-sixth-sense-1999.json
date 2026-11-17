@@ -1,0 +1,25 @@
+{
+  "pair": "midsommar-2019__the-sixth-sense-1999",
+  "a": "midsommar-2019",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch grief and a strained relationship, but Midsommar's sunlit commune and Sixth Sense's dim, hushed ghost-therapy handle them in opposite ways, so the overlap is only generic horror-drama grief.",
+    "evidence_a": "Dani's grief and Christian's neglect",
+    "evidence_b": "Malcolm's frozen marriage",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Grief and a failing marriage appear in countless horror dramas, and the tone and structure here differ sharply.",
+    "spoiler": false
+  }
+}

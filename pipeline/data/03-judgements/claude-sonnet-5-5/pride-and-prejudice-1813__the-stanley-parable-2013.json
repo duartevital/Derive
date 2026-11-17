@@ -1,0 +1,25 @@
+{
+  "pair": "pride-and-prejudice-1813__the-stanley-parable-2013",
+  "a": "pride-and-prejudice-1813",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a dry, teasing narrating voice, but that is a shared tone of irony and not a specific idea, since Elizabeth's biased viewpoint and the Narrator's control over Stanley do different things.",
+    "evidence_a": "The dry, teasing narrating voice",
+    "evidence_b": "The Narrator's deadpan commentary on Stanley",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Ironic narrators are common to many comic works, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

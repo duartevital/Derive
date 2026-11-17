@@ -1,0 +1,25 @@
+{
+  "pair": "abzu-2016__final-fantasy-vii-1997",
+  "a": "abzu-2016",
+  "b": "final-fantasy-vii-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The living world itself is the power source. Shinra's reactors in Midgar burn the planet's green lifeforce as electricity. Abzû's robotic pyramids pull energy out of the sea and leave whole regions barren.",
+    "evidence_a": "Abzû's pyramid-shaped robotic harvesting machines draining the ocean's energy",
+    "evidence_b": "Shinra's Midgar reactors turning the planet's green life-energy into electric power",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Planet-as-fuel ecological critique is a common trope, and the two works treat it in very different tones, one serene and wordless, the other operatic and talky.",
+    "spoiler": false
+  }
+}

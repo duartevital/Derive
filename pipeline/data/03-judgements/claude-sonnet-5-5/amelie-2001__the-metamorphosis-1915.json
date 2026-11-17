@@ -1,0 +1,25 @@
+{
+  "pair": "amelie-2001__the-metamorphosis-1915",
+  "a": "amelie-2001",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Amélie's covert kindness is a chosen way to defer her own life, while Gregor's self-erasure is forced duty inside a family that discards him, so the shared \"living for others\" is only a loose surface echo with opposite handling and mood.",
+    "evidence_a": "Amélie's anonymous schemes for strangers",
+    "evidence_b": "Gregor's self-sacrifice for his family",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both protagonists shrink their own lives for others, but the tone, motive and outcome are so opposed that the link would mislead readers.",
+    "spoiler": false
+  }
+}

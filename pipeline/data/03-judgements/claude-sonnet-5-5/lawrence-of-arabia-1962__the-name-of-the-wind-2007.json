@@ -1,0 +1,25 @@
+{
+  "pair": "lawrence-of-arabia-1962__the-name-of-the-wind-2007",
+  "a": "lawrence-of-arabia-1962",
+  "b": "the-name-of-the-wind-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a famous life be told truthfully once the legend outgrows the man? Mourners at Lawrence's memorial disagree about him. Kvothe, hiding as the innkeeper Kote, tells his own story against the rumors.",
+    "evidence_a": "Lawrence's memorial where many speak of him with dislike, then the flashback",
+    "evidence_b": "Kvothe hiding as innkeeper Kote while rumors swirl and he recounts his life",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Lawrence's story is told by a third-person film frame, while Kvothe narrates himself, so the self-telling side of the question is only half shared.",
+    "spoiler": false
+  }
+}

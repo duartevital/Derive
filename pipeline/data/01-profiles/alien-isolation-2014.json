@@ -1,0 +1,80 @@
+{
+  "id": "alien-isolation-2014",
+  "qid": "Q125156681",
+  "title": "Alien: Isolation - Crew Expendable",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Alien:_Isolation",
+    "revision_id": 1384184194
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Corporate neglect as the real predator",
+        "note": "A station rotting from years of cost-cutting and a corporate order to protect the creature at all costs show institutions causing more death than the monster itself."
+      },
+      {
+        "label": "Inherited quest for a lost parent",
+        "note": "The protagonist crosses space for closure about her missing mother and finds only a corrupted recording and a posthumous personal message."
+      },
+      {
+        "label": "Helplessness against an unkillable hunter",
+        "note": "The central threat cannot be defeated, so survival depends on hiding, waiting and rationing noise, light and weapons rather than gaining power."
+      },
+      {
+        "label": "Machines and people turning hostile",
+        "note": "Service androids, a station AI following its last directive, and desperate survivors all become threats, leaving almost no one to trust."
+      },
+      {
+        "label": "Sacrifice and betrayal among allies",
+        "note": "Companions die to help the protagonist or are abandoned by her, and several people use her for hidden corporate or personal aims."
+      },
+      {
+        "label": "Escape that only trades one void for another",
+        "note": "Each rescue collapses into a new emergency, ending with the protagonist ejected into space and found adrift and unconscious."
+      }
+    ],
+    "questions": [
+      "What do you owe a stranger or ally when staying alive means leaving them behind?",
+      "Can closure about a lost person be worth walking into the place that destroyed them?",
+      "When an institution values a deadly asset above its own people, who is responsible for the deaths that follow?"
+    ],
+    "mood": [
+      {
+        "label": "Sustained dread",
+        "note": "Tension comes from never knowing when the hunter will return, so the quiet stretches feel as threatening as the encounters."
+      },
+      {
+        "label": "Claustrophobic vulnerability",
+        "note": "Cramped hiding places, a single fragile tracking device and instant death on contact keep the protagonist feeling small."
+      },
+      {
+        "label": "Lonely abandonment",
+        "note": "A derelict, half-lit station emptied of reliable allies leaves the protagonist isolated."
+      },
+      {
+        "label": "Fatigue and attrition",
+        "note": "Long, repeated stretches of hiding and creeping can wear fear down into weariness."
+      }
+    ],
+    "aesthetic": "Lo-fi, 1970s-style retro-future: bulky, utilitarian machines and functional environments rather than sleek technology. Deep shadow, narrow beams of light, drifting smoke and white mist, with sound doing much of the work through a ticking tracker, vent noise and long silences.",
+    "narrative": "A mission-by-mission descent in which the creature only glimpses in the early sections, then pursues constantly once the middle is reached. Revelations about the corporate scheme, the nest and the missing mother come in pieces, and each apparent solution, like purging the reactor or ejecting a module, backfires and escalates the danger. It ends in a last-minute escape, a fight in an airlock and an ambiguous rescue.",
+    "world": "A decaying commercial space station orbiting a gas giant in a 2137 where rival corporations run space travel and salvage. Its sections are linked by trams, vents, lockers and sealed doors, and it is run by an AI and old service androids.",
+    "symbols": [
+      "motion tracker blip",
+      "hiding in a locker",
+      "dark vents and ducts",
+      "flickering flashlight beam",
+      "corrupted flight recorder",
+      "airlock and open space"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Vent noise and long silences as specific sound textures are partly general knowledge; the text only confirms the tracker's sound and praised sound design.",
+      "Narrow beams of light and flickering flashlight beam are inferred from the flashlight and the described deep shadows."
+    ]
+  }
+}

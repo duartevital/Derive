@@ -1,0 +1,25 @@
+{
+  "pair": "adventures-of-huckleberry-finn-1884__yes-minister-1980",
+  "a": "adventures-of-huckleberry-finn-1884",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both satirize respectable institutions, but Huck's slavery-era moral conflict and Yes Minister's bureaucratic obstruction are different targets handled in different ways, so the link stays at general satire.",
+    "evidence_a": "Huck's deadpan reports of feuds and con men posing as royalty",
+    "evidence_b": "Sir Humphrey's circular speeches that bury Hacker's reforms",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Satire of hypocritical institutions is shared by countless works, so the line tells nobody anything specific.",
+    "spoiler": false
+  }
+}

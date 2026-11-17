@@ -1,0 +1,25 @@
+{
+  "pair": "mafia-2002__roadside-picnic-1972",
+  "a": "mafia-2002",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Tommy Angelo's rise through a mob patron and Redrick Schuhart's stalker smuggling both involve a family man losing everything, but that is a generic crime-protagonist arc and the profiles show different engines (patron loyalty versus alien indifference).",
+    "evidence_a": "Tommy Angelo, a driver who joins a criminal patron for the good life",
+    "evidence_b": "Redrick Schuhart, a stalker who sells artifacts to provide for his family",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any crime story with a family man who ends in loss would fit this line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

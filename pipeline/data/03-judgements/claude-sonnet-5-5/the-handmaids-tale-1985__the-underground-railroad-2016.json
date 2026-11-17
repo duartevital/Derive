@@ -1,0 +1,25 @@
+{
+  "pair": "the-handmaids-tale-1985__the-underground-railroad-2016",
+  "a": "the-handmaids-tale-1985",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Gilead reduces fertile women to handmaids, walking wombs, in the name of scripture. South Carolina's kindly state houses and treats freed Black people while planning to sterilize the women. Piety and care mask control of reproduction.",
+    "evidence_a": "Gilead's handmaids, called tools and two-legged wombs under scriptural justification",
+    "evidence_b": "South Carolina's paternalistic state that houses freedpeople and plans to sterilize the women",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Reproductive control by an oppressive state is a common theme, and the two regimes differ in motive: Gilead wants births, South Carolina wants none.",
+    "spoiler": false
+  }
+}

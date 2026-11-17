@@ -1,0 +1,83 @@
+{
+  "id": "sonic-the-hedgehog-1991",
+  "qid": "Q37123",
+  "title": "Sonic the Hedgehog",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+    "revision_id": 1381638800
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Speed as the core value",
+        "note": "Movement is tuned to be faster than the genre's established pace, and the whole design (loops, slopes, springs) exists to reward momentum over careful inspection."
+      },
+      {
+        "label": "Rivalry with an incumbent",
+        "note": "The work was conceived as a deliberate answer to a dominant competitor, shaping its protagonist, tone and one-button simplicity as a counter-image."
+      },
+      {
+        "label": "Liberation of captive creatures",
+        "note": "A scientist has sealed small animals inside machines, and the hero's attacks free them, though freeing them is optional for finishing."
+      },
+      {
+        "label": "Fragile protection through collected gold",
+        "note": "Scattered rings act as a single-hit buffer; losing them all leaves the protagonist exposed, so wealth is both shield and burden."
+      },
+      {
+        "label": "Simplicity within complexity",
+        "note": "A single button and a directional control are set against elaborate terrain, hidden rooms and set pieces that serve both casual and expert approaches."
+      },
+      {
+        "label": "Nature versus machine",
+        "note": "Bright, organic landscapes give way to industrial environments, ending inside a vast machine with a mechanical antagonist."
+      }
+    ],
+    "questions": [
+      "Is going fast a form of mastery, or a way of not really seeing the world you pass through?",
+      "Does freedom come from reflexive momentum or from careful understanding of the terrain?",
+      "What is it worth to rescue others when rescue is not required to win?"
+    ],
+    "mood": [
+      {
+        "label": "Exhilarating momentum",
+        "note": "Sustained runs through curves and loops produce a flowing rush that peaks when everything lines up."
+      },
+      {
+        "label": "Cheerful defiance",
+        "note": "A confident, bright, cocky tone frames the struggle against a mocking, egg-shaped villain."
+      },
+      {
+        "label": "Jolting vulnerability",
+        "note": "A sudden spray of lost gold or a hazard punishes carelessness and breaks the flow."
+      },
+      {
+        "label": "Teasing reward",
+        "note": "Hidden rooms, bonus mazes and a taunting alternate ending dangle completion just out of reach."
+      }
+    ],
+    "aesthetic": "Saturated, bright colour with a cheerful pop-art palette, checkered ground and layered backgrounds that shift per region, with a bold blue figure standing out against them. Sound is a catchy, bouncy pop score built from very few simultaneous voices, with crisp chimes and bleeps, and a vocal chant at the start. Tempo is brisk and kinetic, with rolling curves and rotating mazes.",
+    "narrative": "Structured as six themed regions, each with three stages ending in a confrontation with the same inventor in a differently armed vehicle, then a short final machine-bound showdown. The plot is minimal, a thin premise of captured animals and six gems, with the real pacing carried by repetition and learning stages by memory. It ends with a short sequence returning to the first region, or if gems are missing, with the villain taunting by juggling them.",
+    "world": "A sunlit island of distinct zones, from green hills to industrial interiors, populated by robots built around trapped animals and ruled over by a scheming scientist hunting six powerful gems.",
+    "symbols": [
+      "Gold rings",
+      "Curled spinning ball",
+      "Loops and curved tracks",
+      "Six glowing gems",
+      "Egg-shaped scientist's machine",
+      "Freed animals",
+      "Checkered green hills"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The villain is described as egg-shaped; the text only gives the name Eggman and a Humpty Dumpty basis.",
+      "Zones moving from organic to industrial landscapes beyond Green Hill and a machine final zone is inferred from general knowledge.",
+      "Chime and bleep sound effects and a bouncy tone are from general knowledge.",
+      "Losing all rings scattering gold is from general knowledge."
+    ]
+  }
+}

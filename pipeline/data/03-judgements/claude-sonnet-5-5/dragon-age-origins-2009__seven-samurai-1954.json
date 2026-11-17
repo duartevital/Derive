@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__seven-samurai-1954",
+  "a": "dragon-age-origins-2009",
+  "b": "seven-samurai-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The strongest overlap is assembling a band to face a coming invasion, which is a common trope, and the games' faction diplomacy and the film's recruiting of seven individual warriors differ in purpose and tone.",
+    "evidence_a": "Gathering four factions' support, campfire companions",
+    "evidence_b": "Recruiting the seven warriors one by one",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Team-assembly before a looming threat fits countless quest stories, so it fails the swap test.",
+    "spoiler": false
+  }
+}

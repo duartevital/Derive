@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__uncharted-2-among-thieves-2009",
+  "a": "fallout-1997",
+  "b": "uncharted-2-among-thieves-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a quest that ends in destroying a power that mutates people, but that is a loose plot parallel, and the tone, structure and look differ completely (dry satire and lonely dread versus breathless pulp banter).",
+    "evidence_a": "Vats of mutagenic virus and the Master's fused body",
+    "evidence_b": "Tree sap that turns seekers into monstrous guardians",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many adventure or science fiction games feature a corrupting substance that creates monsters, so the link is generic.",
+    "spoiler": false
+  }
+}

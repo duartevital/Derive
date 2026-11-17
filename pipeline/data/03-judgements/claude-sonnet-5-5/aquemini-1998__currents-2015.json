@@ -1,0 +1,25 @@
+{
+  "pair": "aquemini-1998__currents-2015",
+  "a": "aquemini-1998",
+  "b": "currents-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Aquemini's player and poet are two coexisting temperaments, while Currents stages one self arguing with an older self over change, so the shared \"divided self\" is only loose and the albums' stances differ.",
+    "evidence_a": "The player and poet pairing",
+    "evidence_b": "A self talking to an older self",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Two selves living side by side and a self resisting its own change are different ideas, and many albums have an inner split.",
+    "spoiler": false
+  }
+}

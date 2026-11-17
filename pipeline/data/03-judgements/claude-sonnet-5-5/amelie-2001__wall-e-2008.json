@@ -1,0 +1,25 @@
+{
+  "pair": "amelie-2001__wall-e-2008",
+  "a": "amelie-2001",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Castoff objects become a lonely person's way toward other people. Amélie returns a box of childhood keepsakes and finds courtship in discarded photo-booth portraits. WALL-E treasures lighters and hubcaps salvaged from towers of trash.",
+    "evidence_a": "Hidden box of keepsakes and the album of discarded photo-booth portraits",
+    "evidence_b": "WALL-E's collection of lighters and hubcaps from the trash towers",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The objects play different roles: Amélie uses them to help others, while WALL-E hoards them as relics, so the shared idea is loose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "in-search-of-lost-time-1913__stranger-in-a-strange-land-1961",
+  "a": "in-search-of-lost-time-1913",
+  "b": "stranger-in-a-strange-land-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The two share only loose questions about knowing another person, and they differ in tone, form and subject, so no specific shared idea survives the swap test.",
+    "evidence_a": "The narrator's jealous interrogation of a lover's hidden life",
+    "evidence_b": "Mike's Martian word \"grok\", which merges drinking, understanding and love",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Knowing through intimacy versus detached observation is thin, because the first work is about jealousy and memory and the second is about a religion.",
+    "spoiler": false
+  }
+}

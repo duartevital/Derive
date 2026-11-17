@@ -1,0 +1,25 @@
+{
+  "pair": "portrait-of-a-lady-on-fire-2019__the-house-on-mango-street-1984",
+  "a": "portrait-of-a-lady-on-fire-2019",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve women under patriarchal constraint and acts of observing or making images, but the handling differs, since one is about mutual looking and a brief love and the other about a girl's escape and debt to her neighbourhood.",
+    "evidence_a": "Marianne painting Héloïse",
+    "evidence_b": "Esperanza's writing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea is generic feminist confinement and artistry, and would fit many other works about women artists.",
+    "spoiler": false
+  }
+}

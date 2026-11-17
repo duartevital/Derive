@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__world-of-warcraft-2004",
+  "a": "dark-souls-2011",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The bloodstain retrieval and the ghost corpse run share a game mechanic, but the works treat death in opposite ways (punishing versus trivial), and their moods and aesthetics diverge, so no shared idea holds.",
+    "evidence_a": "Bloodstain where lost souls must be retrieved",
+    "evidence_b": "Ghost running back to its corpse",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Returning to the place of death is a common genre mechanic, and these two works use it to opposite effect, so linking them says little.",
+    "spoiler": false
+  }
+}

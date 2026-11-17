@@ -1,0 +1,25 @@
+{
+  "pair": "the-longest-journey-1999__the-wire-2002",
+  "a": "the-longest-journey-1999",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and attentive, but that is generic pacing, and the fantasy-science split of The Longest Journey has no real counterpart in The Wire's institutional realism.",
+    "evidence_a": "April's unhurried exploration and long optional conversations",
+    "evidence_b": "The Wire's dense, unhurried, cumulative storytelling",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Slow pacing and attentive engagement are shared by many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

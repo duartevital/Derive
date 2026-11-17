@@ -1,0 +1,25 @@
+{
+  "pair": "labyrinth-1986__the-last-unicorn-1968",
+  "a": "labyrinth-1986",
+  "b": "the-last-unicorn-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are fantasy quests that gather odd companions and mix comedy with menace, but that is shared genre, and no specific idea ties Sarah's maze to the unicorn's road.",
+    "evidence_a": "Sarah gathering companions in the maze",
+    "evidence_b": "the unicorn gathering companions on the road",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any fantasy quest with comic allies and a feared antagonist fits this description equally well.",
+    "spoiler": false
+  }
+}

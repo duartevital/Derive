@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__xenoblade-chronicles-2010",
+  "a": "donnie-darko-2001",
+  "b": "xenoblade-chronicles-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a glimpse of the future leave you free to choose? Donnie follows Frank, the skull-faced rabbit who counts down to the world's end. Shulk wields the Monado, a sword that shows harm before it lands.",
+    "evidence_a": "Donnie and Frank, the skull-faced rabbit who prompts his deeds",
+    "evidence_b": "Shulk and the Monado, the sword that shows the future",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The tie rests on late reveals in Xenoblade, and the two foresight devices differ, since Donnie is prompted by a voice while Shulk holds a weapon.",
+    "spoiler": true
+  }
+}

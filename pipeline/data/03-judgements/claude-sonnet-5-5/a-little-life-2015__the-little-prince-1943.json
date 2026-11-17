@@ -1,0 +1,25 @@
+{
+  "pair": "a-little-life-2015__the-little-prince-1943",
+  "a": "a-little-life-2015",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve devoted love and a loss, but the works treat it in opposite ways (a fable of consoling tenderness against unrelenting trauma), so no specific shared idea survives the swap test.",
+    "evidence_a": "Jude, who believes he does not deserve his friends' care",
+    "evidence_b": "The Little Prince's rose under a glass globe",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both ask whether care makes a person irreplaceable, but one answers yes and the other refuses repair, so they are contrasts rather than a shared idea.",
+    "spoiler": false
+  }
+}

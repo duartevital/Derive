@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__sonic-the-hedgehog-1991",
+  "a": "metal-gear-solid-1998",
+  "b": "sonic-the-hedgehog-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Metal Gear Solid rewards patient hiding and distrust of voices, while Sonic rewards reckless speed and cheerful momentum, so they share only the medium and a villain-with-machine setup.",
+    "evidence_a": "Snake sneaking past guards in Shadow Moses",
+    "evidence_b": "Sonic running through loops, losing rings",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both end inside or against a machine-like antagonist and feature freed or exploited captives, but this is generic game fare and the tone and play are opposite.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__halo-combat-evolved-2001",
+  "a": "alien-1979",
+  "b": "halo-combat-evolved-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "An ancient alien object gets read as something it is not. The Nostromo crew treats a warning beacon as a distress call. The Covenant and humans fight over Halo's ring without grasping what it is for.",
+    "evidence_a": "The warning beacon on the derelict, misread as a distress call",
+    "evidence_b": "The ring-shaped Halo, seized as a prize and misread as a weapon",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Misread alien artifacts are a common science fiction device, and the two misreadings differ in kind, one a mistaken signal and the other a mistaken purpose.",
+    "spoiler": true
+  }
+}

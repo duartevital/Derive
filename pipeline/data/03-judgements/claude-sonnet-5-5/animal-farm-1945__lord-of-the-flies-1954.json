@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__lord-of-the-flies-1954",
+  "a": "animal-farm-1945",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Who gains when a self-governing group learns to fear an enemy that isn't there? Napoleon turns the banished Snowball into a standing menace. Jack feeds the boys' fear of an imagined beast to win their loyalty.",
+    "evidence_a": "Napoleon recasting Snowball as a traitor and manufactured enemy",
+    "evidence_b": "Jack exploiting the imaginary beast to seize leadership",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Invented enemies as a tool of control is a common trope of political allegory, and the pairing is a standard school-syllabus one.",
+    "spoiler": false
+  }
+}

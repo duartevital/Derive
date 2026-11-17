@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__the-hound-of-the-baskervilles-1902",
+  "a": "alien-isolation-2014",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread around an unseen predator in an isolated place, but that is generic horror, and the Alien creature hunts constantly while the hound stays mostly unseen and is explained away.",
+    "evidence_a": "The Alien stalking the station, ticking motion tracker",
+    "evidence_b": "The baying hound on the foggy Devon moor",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Creeping dread from a monster in an isolated setting fits countless horror works, so the link says nothing specific to these two.",
+    "spoiler": false
+  }
+}

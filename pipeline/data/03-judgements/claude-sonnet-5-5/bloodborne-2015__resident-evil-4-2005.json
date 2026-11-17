@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__resident-evil-4-2005",
+  "a": "bloodborne-2015",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have infected locals and fast, aggressive combat, but that is shared genre and setting, and the profiles show different engines: a cosmic blood-medicine plague against a cult parasite with a rescue plot.",
+    "evidence_a": "Bloodborne's beast-infected townsfolk and rush-forward combat",
+    "evidence_b": "Resident Evil 4's parasite-controlled villagers swarming Leon",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Infected locals and aggressive action are common to many horror games, so the line would pass the swap test for other titles.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__subnautica-2018",
+  "a": "back-to-the-future-1985",
+  "b": "subnautica-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a sunny comedy about rewriting a family's past, the other a lonely survival story about inheriting an ancient civilization's mistake, and no specific shared idea survives the swap test.",
+    "evidence_a": "Marty engineering his parents' first kiss in 1955",
+    "evidence_b": "Ancient quarantine system and its abandoned facilities",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve consequences of past actions shaping the present, but that is too general to count as a shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__the-old-man-and-the-sea-1952",
+  "a": "dark-souls-2011",
+  "b": "the-old-man-and-the-sea-1952",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can effort mean anything when no reward is promised? The old man sets out on day 85 after 84 empty ones. The Chosen Undead keeps returning to the bloodstain of the last death, learning only through loss.",
+    "evidence_a": "The Chosen Undead returning to the bloodstain, mastery through repeated failure",
+    "evidence_b": "The old man going out on the eighty-fifth day after an eighty-four-day drought",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Perseverance against odds is a common theme, and the two ordeals differ: one is a looped game mechanic, the other a single three-day ordeal.",
+    "spoiler": false
+  }
+}

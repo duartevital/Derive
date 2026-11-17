@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__xenoblade-chronicles-2010",
+  "a": "final-fantasy-vii-1997",
+  "b": "xenoblade-chronicles-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlap is a hero whose power or mind serves the enemy's design, but it only appears through late reveals and otherwise rests on shared JRPG staples like glowing life-energy orbs and a revenge quest that grows cosmic.",
+    "evidence_a": "Cloud, whose memories are a false persona",
+    "evidence_b": "Shulk, whose future-sight sword is bound to the god's design",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The two heroes are manipulated in different ways, and the parallel depends on spoilers and on genre conventions.",
+    "spoiler": false
+  }
+}

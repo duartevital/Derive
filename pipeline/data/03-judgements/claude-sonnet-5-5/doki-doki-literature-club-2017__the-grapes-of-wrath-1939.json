@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__the-grapes-of-wrath-1939",
+  "a": "doki-doki-literature-club-2017",
+  "b": "the-grapes-of-wrath-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is broad (cheerful or hopeful beginnings curdling into loss), which fits many works, and no concrete element on one side meaningfully matches the other.",
+    "evidence_a": "The cheerful literature club collapsing into death",
+    "evidence_b": "The Joad family's thinning journey west",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Hope curdling into loss is generic, and the two works differ in cause, scale and purpose.",
+    "spoiler": false
+  }
+}

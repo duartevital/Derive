@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__war-and-peace-1869",
+  "a": "blue-velvet-1986",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blue Velvet's hidden rot under a suburban lawn and War and Peace's critique of great men and free will share no specific idea beyond a loose contrast of surface and depth.",
+    "evidence_a": "The insect nest beneath the lawn",
+    "evidence_b": "The aristocratic salon and its artifice",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Salon artifice hiding self-interest is not the same as suburban evil hiding a criminal underworld, and the tones and aims differ entirely.",
+    "spoiler": false
+  }
+}

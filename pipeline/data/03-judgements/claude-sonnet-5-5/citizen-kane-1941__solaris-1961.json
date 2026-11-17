@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__solaris-1961",
+  "a": "citizen-kane-1941",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve investigators failing to grasp a subject, but Kane's witnesses are biased humans reconstructing a life while Solaris's scientists face an alien ocean, so the shared \"unknowable other\" idea is too loose and mostly generic.",
+    "evidence_a": "The researcher's hunt for a dying word through biased witnesses",
+    "evidence_b": "Solaristics' catalogue of phenomena about the black ocean",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The mirror idea is a stretch: the witnesses reveal themselves by bias, while the ocean forces buried guilt into physical form, and the Kane answer relies on its ending.",
+    "spoiler": false
+  }
+}

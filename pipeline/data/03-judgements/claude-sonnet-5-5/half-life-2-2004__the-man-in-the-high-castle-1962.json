@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-2-2004__the-man-in-the-high-castle-1962",
+  "a": "half-life-2-2004",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both depict life under a conquering empire with a collaborator class and creeping dread, but that is shared setting and genre, and the tone, structure and concerns differ.",
+    "evidence_a": "City 17 under the puppet ruler",
+    "evidence_b": "Japanese and Nazi occupied North America",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any occupation story would fit this link, so it fails the swap test.",
+    "spoiler": false
+  }
+}

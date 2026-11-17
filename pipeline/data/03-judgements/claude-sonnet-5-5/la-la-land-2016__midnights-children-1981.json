@@ -1,0 +1,25 @@
+{
+  "pair": "la-la-land-2016__midnights-children-1981",
+  "a": "la-la-land-2016",
+  "b": "midnights-children-1981",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both move from exuberant promise to wistful disillusion, but that arc is common, and the personal love story and the national allegory of a country's founding share no specific idea.",
+    "evidence_a": "The traffic jam turned into a dance floor",
+    "evidence_b": "The telepathic conference of midnight's children",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Saturated, exuberant crowd scenes and a bright-then-bitter arc are generic and do not tie these two works together.",
+    "spoiler": false
+  }
+}

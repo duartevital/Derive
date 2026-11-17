@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-woman-in-white-1859",
+  "a": "madame-bovary-1857",
+  "b": "the-woman-in-white-1859",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show paperwork ruining a wife, but Emma's debts come from her own longing while Laura is stripped by a schemer, so the shared idea is only the era's marriage and property setting.",
+    "evidence_a": "Lheureux, the merchant who gets power of attorney over the household estate",
+    "evidence_b": "Laura's fortune passing to her husband and the forged parish register",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The legal and financial vulnerability of married women is a common nineteenth-century novel subject, and the two books treat it with opposite causes and tones.",
+    "spoiler": false
+  }
+}

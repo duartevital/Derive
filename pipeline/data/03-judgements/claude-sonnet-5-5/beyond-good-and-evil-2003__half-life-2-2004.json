@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__half-life-2-2004",
+  "a": "beyond-good-and-evil-2003",
+  "b": "half-life-2-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature alien-backed dictatorships with human collaborators and a protagonist steered by others, but that is shared genre, and the strongest link, the borrowed agency, rests on a late reveal in Beyond Good & Evil.",
+    "evidence_a": "Jade's camera exposing the regime's collusion",
+    "evidence_b": "Gordon Freeman placed in stasis by the G-Man",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any alien-occupation dystopia with a collaborator regime would fit the same sentence, and the distinctive overlap depends on a twist.",
+    "spoiler": false
+  }
+}

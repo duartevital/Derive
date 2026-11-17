@@ -1,0 +1,25 @@
+{
+  "pair": "mad-max-fury-road-2015__the-grapes-of-wrath-1939",
+  "a": "mad-max-fury-road-2015",
+  "b": "the-grapes-of-wrath-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A rumored refuge proves worse than promised. The Joads follow handbills promising work in California. Furiosa drives her rig toward the green homeland she remembers.",
+    "evidence_a": "Furiosa's rig heading for the green homeland that is now a swamp",
+    "evidence_b": "The Joads following handbills promising work in California",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many migration and road stories have a false promised land, and the link rests on Fury Road's midpoint reveal.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "blood-on-the-tracks-1975__the-sun-also-rises-1926",
+  "a": "blood-on-the-tracks-1975",
+  "b": "the-sun-also-rises-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a bitter ache over a failed love, but the album lays its pain bare in a close voice while the novel buries it under clipped talk, so no specific shared idea holds.",
+    "evidence_a": "Intimate exposure of the bare, close voice",
+    "evidence_b": "Jake's unnamed war wound and clipped, deflecting dialogue",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Heartbreak plus unresolved endings and a stripped-down style is true of many works, and the two handle expression of pain in opposite ways.",
+    "spoiler": false
+  }
+}

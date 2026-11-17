@@ -1,0 +1,25 @@
+{
+  "pair": "for-emma-forever-ago-2007__the-hound-of-the-baskervilles-1902",
+  "a": "for-emma-forever-ago-2007",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.744,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are isolated and wintry, but the cabin's warm, consoling desolation differs from the moor's creeping dread and mystery plot, so only a shared setting type remains.",
+    "evidence_a": "The remote winter cabin",
+    "evidence_b": "The fog-bound Devon moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Remote, cold settings are common to many works, and the moods and structures are opposed.",
+    "spoiler": false
+  }
+}

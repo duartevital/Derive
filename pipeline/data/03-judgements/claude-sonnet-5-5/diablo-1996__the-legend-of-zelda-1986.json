@@ -1,0 +1,25 @@
+{
+  "pair": "diablo-1996__the-legend-of-zelda-1986",
+  "a": "diablo-1996",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared lonely outsider with a little help from locals is common to many adventure games, and the endings and designs (descent into dread versus open-map discovery) point in opposite directions.",
+    "evidence_a": "Nameless hero aided by a few townsfolk",
+    "evidence_b": "Old man in a cave offering a sword",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Lone-hero-with-minimal-help is a genre staple and fails the swap test.",
+    "spoiler": false
+  }
+}

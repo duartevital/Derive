@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-breath-of-the-wild-2017__tunic-2022",
+  "a": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "b": "tunic-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Link wakes in a closed chamber and recovers his lost past only through memories he may choose to seek out. Tunic's fox wakes on a shore and assembles its past from manual pages found in no set order.",
+    "evidence_a": "Link waking in a closed chamber and recovering optional memories",
+    "evidence_b": "The fox waking on a shore and finding scattered manual pages",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Tunic is openly modeled on Zelda, and withheld backstory recovered in fragments is common in exploration games.",
+    "spoiler": false
+  }
+}

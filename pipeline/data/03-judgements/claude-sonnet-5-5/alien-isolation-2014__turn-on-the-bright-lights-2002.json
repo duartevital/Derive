@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__turn-on-the-bright-lights-2002",
+  "a": "alien-isolation-2014",
+  "b": "turn-on-the-bright-lights-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and bleak, but the dread of a hunter in Sevastopol station and the cool, controlled melancholy of a post-9/11 New York album are different experiences, so the link is only a loose shared tone.",
+    "evidence_a": "Sevastopol station, hiding in a locker",
+    "evidence_b": "Pinched, tightly wound openings in the songs",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic tension is a generic label and the two works produce it through unrelated means: a stalking creature versus restrained post-punk arrangements.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "american-beauty-1999__pure-heroine-2013",
+  "a": "american-beauty-1999",
+  "b": "pure-heroine-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Suburban dullness is treated as worth close attention. Ricky films a plastic bag blown against a wall as something sacred. The watchful narrator of Pure Heroine documents idle nights on empty streets the same way.",
+    "evidence_a": "Ricky filming the plastic bag blown against a wall",
+    "evidence_b": "Narrator documenting idle suburban nights and empty streets",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The tones differ sharply, since American Beauty is acid satire with a spiritual turn while Pure Heroine is deadpan ennui, so the shared idea may be thinner than the pairing suggests.",
+    "spoiler": false
+  }
+}

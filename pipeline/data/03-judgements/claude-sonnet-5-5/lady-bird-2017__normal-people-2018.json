@@ -1,0 +1,25 @@
+{
+  "pair": "lady-bird-2017__normal-people-2018",
+  "a": "lady-bird-2017",
+  "b": "normal-people-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Lady Bird lies about her house to join a richer crowd and drops her loyal friend Julie. Connell hides his bond with Marianne to protect his standing at school. Each teenager pays for status with the person who matters.",
+    "evidence_a": "Lady Bird lying about her family's house and dropping her loyal best friend",
+    "evidence_b": "Connell hiding his secret relationship with Marianne from friends",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Teenage status betrayal is a common coming-of-age trope, and Connell's motive is reputation more than the class shame that drives Lady Bird's lies.",
+    "spoiler": false
+  }
+}

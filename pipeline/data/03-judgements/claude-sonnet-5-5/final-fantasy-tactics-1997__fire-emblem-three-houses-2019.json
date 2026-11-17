@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-tactics-1997__fire-emblem-three-houses-2019",
+  "a": "final-fantasy-tactics-1997",
+  "b": "fire-emblem-three-houses-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is it right to turn on the order that raised you when it ranks people by birth? Ramza, a noble, breaks with his own class to stand with commoners. Edelgard, an imperial heir, wants to overturn rule by bloodline crest.",
+    "evidence_a": "Ramza abandoning noble class and loyalty amid a succession war",
+    "evidence_b": "Edelgard seeking to end inequality built on birth and crests",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are tactical fantasy games about noble houses, so the class-betrayal question is partly genre baggage, and Ramza's and Edelgard's stances differ in kind.",
+    "spoiler": false
+  }
+}

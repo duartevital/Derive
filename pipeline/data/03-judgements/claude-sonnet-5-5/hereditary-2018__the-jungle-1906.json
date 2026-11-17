@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__the-jungle-1906",
+  "a": "hereditary-2018",
+  "b": "the-jungle-1906",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a family ground down by forces it cannot resist, but that is a broad tragic frame, and the causes differ completely (an occult plan versus economic exploitation), so no specific shared idea holds.",
+    "evidence_a": "Annie's family and the dead matriarch's plan",
+    "evidence_b": "Jurgis's family and the Chicago meatpacking system",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Calling both stories of a family undone by a rigged system stretches a literal occult conspiracy and a social critique into one theme.",
+    "spoiler": false
+  }
+}

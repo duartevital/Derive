@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-black-2006__la-la-land-2016",
+  "a": "back-to-black-2006",
+  "b": "la-la-land-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Back to Black wraps a modern breakup in 1960s girl-group and Motown brass, handclaps and spring reverb. La La Land tells a modern romantic loss through old studio-musical conventions and brassy swing. Borrowed nostalgia carries present hurt.",
+    "evidence_a": "Spring-reverbed, brass-and-handclap 1960s soul arrangements",
+    "evidence_b": "Studio-era musical conventions and brassy swinging numbers in Los Angeles",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Retro pastiche is common, and the two eras and moods differ, since one is smoky and defiant while the other is saturated and dreamy.",
+    "spoiler": false
+  }
+}

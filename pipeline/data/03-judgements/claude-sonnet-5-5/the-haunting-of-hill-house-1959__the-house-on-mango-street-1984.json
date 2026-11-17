@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__the-house-on-mango-street-1984",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a young woman's longing for a house to call home, but that is shared subject matter, and the works handle it in opposite ways: a gothic ambiguous haunting versus a realist vignette collection about class and gender.",
+    "evidence_a": "Eleanor finding belonging in Hill House",
+    "evidence_b": "Esperanza's run-down house versus the dreamed white house",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A longing for a home of one's own is common to many coming-of-age and domestic works, and the two books treat it with different aims and tones.",
+    "spoiler": false
+  }
+}

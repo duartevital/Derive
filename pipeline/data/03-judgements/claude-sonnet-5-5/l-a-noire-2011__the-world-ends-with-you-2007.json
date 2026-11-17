@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__the-world-ends-with-you-2007",
+  "a": "l-a-noire-2011",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is partners who turn out to hide their true selves, which depends on late reveals and fits many mystery and conspiracy stories, while the settings, tones and mechanics differ completely.",
+    "evidence_a": "Cole Phelps's corrupt partner",
+    "evidence_b": "Neku's trusted ally revealed as the cause of his death",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Betrayal by a partner is a common trope and the link rests on spoilers.",
+    "spoiler": false
+  }
+}

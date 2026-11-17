@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__mulholland-drive-2001",
+  "a": "a-christmas-carol-1843",
+  "b": "mulholland-drive-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve guilt and visions, but Scrooge's spirits force him to face guilt and reform, while Mulholland Drive's fantasy is built to escape guilt, so they share no handled-alike idea.",
+    "evidence_a": "Scrooge shown his unmourned grave by the spirits",
+    "evidence_b": "Diane's idealized double Betty and amnesiac Rita",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The guilt-and-vision overlap is real but the two works treat it in opposite ways, so it reads as a forced contrast.",
+    "spoiler": false
+  }
+}

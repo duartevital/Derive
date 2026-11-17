@@ -1,0 +1,25 @@
+{
+  "pair": "rubber-soul-1965__screamadelica-1991",
+  "a": "rubber-soul-1965",
+  "b": "screamadelica-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can borrowed styles become one's own if the borrowing is admitted? The Beatles name it in the \"Rubber Soul\" pun and add a sitar. Primal Scream hand their songs to DJ Andrew Weatherall to rebuild as dance music.",
+    "evidence_a": "The \"plastic soul\" pun in the title and the sitar",
+    "evidence_b": "Andrew Weatherall remixing Primal Scream's songs into dance-floor pieces",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two borrow in different ways (open homage versus handing authorship to a remixer), so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

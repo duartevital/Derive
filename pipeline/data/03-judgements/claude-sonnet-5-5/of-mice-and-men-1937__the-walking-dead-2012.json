@@ -1,0 +1,25 @@
+{
+  "pair": "of-mice-and-men-1937__the-walking-dead-2012",
+  "a": "of-mice-and-men-1937",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a man with a vulnerable companion inside a bleak world, but George guards a dangerous man while Lee guards an endangered child, so the shared idea stays at the level of a protector bond in hard times.",
+    "evidence_a": "George and Lennie's companionship",
+    "evidence_b": "Lee and Clementine's bond",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The guardian-ward bond in a hostile world is common, and the two works handle the protected person's role in opposite ways.",
+    "spoiler": false
+  }
+}

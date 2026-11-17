@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__things-fall-apart-1958",
+  "a": "madame-bovary-1857",
+  "b": "things-fall-apart-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only sharp link is a bitter closing turn after the protagonist's death, which rests on the ending, and otherwise one is a provincial ennui tragedy and the other a colonial-erosion tragedy with different drivers and textures.",
+    "evidence_a": "The pharmacist's ribbon of honour",
+    "evidence_b": "The commissioner's planned book",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many tragic novels end on an ironic coda, and the two protagonists' downfalls (romantic fantasy and debt versus rigid masculinity and colonial change) are not comparable.",
+    "spoiler": false
+  }
+}

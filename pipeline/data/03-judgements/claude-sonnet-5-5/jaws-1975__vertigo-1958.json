@@ -1,0 +1,25 @@
+{
+  "pair": "jaws-1975__vertigo-1958",
+  "a": "jaws-1975",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Brody's fear of the sea and Scottie's fear of heights are both protagonist phobias, but in Jaws it is a minor trait while in Vertigo it drives the whole story, so the shared idea is too thin.",
+    "evidence_a": "Brody, afraid of the sea yet pushed offshore",
+    "evidence_b": "Scottie's fear of heights",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A phobic hero is a common device, and the two films treat it with different weight and different outcomes.",
+    "spoiler": false
+  }
+}

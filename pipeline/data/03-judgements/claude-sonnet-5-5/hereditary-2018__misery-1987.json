@@ -1,0 +1,25 @@
+{
+  "pair": "hereditary-2018__misery-1987",
+  "a": "hereditary-2018",
+  "b": "misery-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build domestic dread and bleak aftermath, but that fits many horror works, and Annie's miniatures and Paul Sheldon's captivity as a writer serve different ideas.",
+    "evidence_a": "Annie's dollhouse miniatures",
+    "evidence_b": "Paul Sheldon held in Annie Wilkes's farmhouse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared claustrophobic domestic dread is just genre horror, and the creator-as-controller echo is superficial.",
+    "spoiler": false
+  }
+}

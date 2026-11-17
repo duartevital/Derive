@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__deltarune-2018",
+  "a": "bioshock-infinite-2013",
+  "b": "deltarune-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Fate versus free choice appears in both, but in BioShock Infinite it rests on a late reveal and in Deltarune on a prophecy, so the shared idea is generic and the handling differs.",
+    "evidence_a": "Infinite's alternate worlds converging on fixed constants",
+    "evidence_b": "Deltarune's prophecy that companions urge defying",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many stories pair predestination with defiance, and these two treat it in different ways with different tones.",
+    "spoiler": false
+  }
+}

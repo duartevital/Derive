@@ -1,0 +1,25 @@
+{
+  "pair": "fire-emblem-three-houses-2019__the-left-hand-of-darkness-1969",
+  "a": "fire-emblem-three-houses-2019",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Loyalty versus a larger cause appears in both, but it is generic political-fantasy and science-fiction territory, and the concrete elements (a teacher's students at war, a two-person ice trek) do not meet.",
+    "evidence_a": "The protagonist's choice of one of three houses",
+    "evidence_b": "Genly Ai's loyalty to Estraven versus his mission",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of loyalty against duty is too broad and would fit many political stories.",
+    "spoiler": false
+  }
+}

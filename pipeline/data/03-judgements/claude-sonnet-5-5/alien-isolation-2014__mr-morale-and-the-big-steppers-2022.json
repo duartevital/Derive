@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__mr-morale-and-the-big-steppers-2022",
+  "a": "alien-isolation-2014",
+  "b": "mr-morale-and-the-big-steppers-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose family-wound theme (Amanda Ripley's search for her missing mother versus the album's inherited trauma from fathers), which differs completely in handling and fails the swap test.",
+    "evidence_a": "Ripley's search for her missing mother",
+    "evidence_b": "Generational trauma traced through fathers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A parent-shaped wound appears in countless works, and here it is handled as an external survival hunt versus internal therapy, so nothing specific connects them.",
+    "spoiler": false
+  }
+}

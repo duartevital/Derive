@@ -1,0 +1,25 @@
+{
+  "pair": "howls-moving-castle-2004__the-forever-war-1974",
+  "a": "howls-moving-castle-2004",
+  "b": "the-forever-war-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are anti-war, but Howl's pacifist wizard eroding into a monster and Haldeman's time-dilated conscript facing a pointless war are different ideas, with opposite moods and looks, so the link is only a general anti-war stance.",
+    "evidence_a": "Howl, who refuses to fight yet turns into a winged monster",
+    "evidence_b": "Time-dilated tours of duty in the thousand-year war",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any anti-war story would fit this pairing, so it fails the swap test.",
+    "spoiler": false
+  }
+}

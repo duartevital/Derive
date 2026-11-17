@@ -1,0 +1,25 @@
+{
+  "pair": "past-lives-2023__the-legend-of-zelda-the-wind-waker-2002",
+  "a": "past-lives-2023",
+  "b": "the-legend-of-zelda-the-wind-waker-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.743,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The nearest idea is letting a lost past go to move forward, but Nora's private grief over a childhood bond and the king's wish to drown a kingdom are different kinds of letting go, and the moods and forms share nothing.",
+    "evidence_a": "Nora's unresolved childhood bond with Hae Sung",
+    "evidence_b": "The drowned kingdom of Hyrule and its king's wish",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Moving on from a lost past is too generic a theme, and the two handle it at completely different scales and tones.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "born-in-the-usa-1984",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch memory and loss, but the album's pitied small-town nostalgia and the film's erased lover share no specific handling, so the link is only a broad category.",
+    "evidence_a": "Bar reunions with old classmates",
+    "evidence_b": "Memory erasure procedure",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Memory and loss appear in countless works, so naming them says nothing particular about these two.",
+    "spoiler": false
+  }
+}

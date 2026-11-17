@@ -1,0 +1,25 @@
+{
+  "pair": "midnights-children-1981__stand-by-me-1986",
+  "a": "midnights-children-1981",
+  "b": "stand-by-me-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a narrator recounting his past as a memoir, which is a common frame, and the works differ sharply in scale, tone and purpose.",
+    "evidence_a": "Saleem dictating his life story to a listener",
+    "evidence_b": "The adult writer's memoir of one 1959 weekend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any retrospective first-person narrative fits this, so it fails the swap test.",
+    "spoiler": false
+  }
+}

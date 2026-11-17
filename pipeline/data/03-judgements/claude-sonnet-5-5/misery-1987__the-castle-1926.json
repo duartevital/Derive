@@ -1,0 +1,25 @@
+{
+  "pair": "misery-1987__the-castle-1926",
+  "a": "misery-1987",
+  "b": "the-castle-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are snowbound and claustrophobic, but Misery is a violent captivity thriller with a clear captor and escape, while The Castle is an opaque bureaucratic maze, so the overlap is setting and general mood.",
+    "evidence_a": "Annie's snowed-in farmhouse bedroom",
+    "evidence_b": "the snowbound village below the castle",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Snow, isolation and a trapped outsider are surface shared traits, and the underlying dynamics of control (personal obsession versus impersonal system) are opposite.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "deltarune-2018__twelve-monkeys-1995",
+  "a": "deltarune-2018",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve fate, but Deltarune's hidden prophecy and defiance of it differs from 12 Monkeys' closed time loop, so the link stays at the generic level of predetermination.",
+    "evidence_a": "The prophecy images that must not be seen",
+    "evidence_b": "James Cole's recurring airport dream",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fate versus free will appears in countless works, and the two handle it differently, one as a defiable prophecy and the other as an unchangeable loop.",
+    "spoiler": false
+  }
+}

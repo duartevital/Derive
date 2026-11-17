@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__grace-1994",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "grace-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The film's cold, clinical awe and the album's warm, candlelit, pleading intensity are opposites, and the only overlap, withheld resolution, is too generic to carry a line.",
+    "evidence_a": "The monolith and the unexplained ending",
+    "evidence_b": "The unresolved, pleading posture of the title piece",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hushed reverence and transcendence appear in both, but they feel completely different, so the link would be forced.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "city-of-god-2002__the-seventh-seal-1957",
+  "a": "city-of-god-2002",
+  "b": "the-seventh-seal-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Gallows humour beside dread appears in both, but it is a common tonal trait, and the settings, questions and structures (favela cycle of violence versus a doubter's game with Death) otherwise diverge.",
+    "evidence_a": "The escaped chicken beside the massacres",
+    "evidence_b": "The squire's bitter jokes about mortality",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Dark humour next to death is shared by countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

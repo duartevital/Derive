@@ -1,0 +1,25 @@
+{
+  "pair": "are-you-experienced-1967__born-in-the-usa-1984",
+  "a": "are-you-experienced-1967",
+  "b": "born-in-the-usa-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a piece keep its meaning once the crowd hears only the simple version? \"Purple Haze\" grew from a sea dream but reads as a drug trip. \"Born in the U.S.A.\" sets a pride chorus against a neglected veteran.",
+    "evidence_a": "\"Purple Haze\", born from a dream of walking under the sea, taken as a drug trip",
+    "evidence_b": "\"Born in the U.S.A.\" title refrain set against the neglected veteran",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The profile of Born in the U.S.A. frames the issue as volume drowning protest, not explicitly as public misreading, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

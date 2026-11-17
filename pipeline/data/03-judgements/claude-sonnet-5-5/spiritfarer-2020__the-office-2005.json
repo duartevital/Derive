@@ -1,0 +1,25 @@
+{
+  "pair": "spiritfarer-2020__the-office-2005",
+  "a": "spiritfarer-2020",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat a close community as a kind of family, but Spiritfarer's ritual of farewells and dying has no counterpart in The Office's deadpan workplace cringe, so the link stays at a generic shared theme.",
+    "evidence_a": "Stella's ship that expands with rooms and gardens for her passengers",
+    "evidence_b": "Michael Scott's paper-sales office as a family substitute",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Chosen community as family is common to countless works, and the moods, aesthetics and structures of these two differ sharply.",
+    "spoiler": false
+  }
+}

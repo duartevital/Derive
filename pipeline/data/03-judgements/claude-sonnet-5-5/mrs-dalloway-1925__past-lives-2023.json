@@ -1,0 +1,25 @@
+{
+  "pair": "mrs-dalloway-1925__past-lives-2023",
+  "a": "mrs-dalloway-1925",
+  "b": "past-lives-2023",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a chosen life hold a lost love without betraying it? Clarissa Dalloway keeps a decades-old kiss from Sally as her most precious moment. Nora keeps the childhood bond with Hae Sung beside her husband Arthur.",
+    "evidence_a": "Clarissa's kiss with Sally, and her choice of the reliable marriage over Peter",
+    "evidence_b": "Nora's childhood bond with Hae Sung, set beside her husband Arthur",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The road-not-taken regret is a common romantic theme, and Clarissa's lost love is a past moment while Nora's is a living reunion, so the two situations differ.",
+    "spoiler": false
+  }
+}

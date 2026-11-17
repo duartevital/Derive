@@ -1,0 +1,25 @@
+{
+  "pair": "sign-o-the-times-1987__ziggy-stardust-1972",
+  "a": "sign-o-the-times-1987",
+  "b": "ziggy-stardust-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Sign o' the Times opens with a plain report on gang violence and drugs, then answers with sex and dancing. Ziggy Stardust opens on a broadcast that Earth has five years left, then lives out hedonism under it.",
+    "evidence_a": "The opening social report on gang violence and a drug epidemic, followed by dancing as survival",
+    "evidence_b": "The \"Five Years\" news broadcast countdown and the hedonism lived out under it",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Apocalyptic dread met with pleasure is a common rock trope, and the two albums differ in that one is a literal sci-fi countdown and the other is real social crisis.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__the-terminator-1984",
+  "a": "cyberpunk-2077-2020",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is neon-lit night cities and a fatalistic countdown, which is shared genre texture, and the central ideas (a borrowed mind versus a time-loop and a relentless machine hunter) do not match.",
+    "evidence_a": "Johnny Silverhand's voice in V's head",
+    "evidence_b": "The Terminator's relentless pursuit of Sarah Connor",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Neon night cityscapes and fatalism are common to most cyberpunk and sci-fi thrillers, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

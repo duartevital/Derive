@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-forever-war-1974",
+  "a": "madame-bovary-1857",
+  "b": "the-forever-war-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Emma's fantasies learned from sentimental novels and the deflated heroic war clichés in Haldeman's tale both puncture romantic scripts, but the settings, targets and tones are too different for a specific shared idea.",
+    "evidence_a": "Emma's sentimental novels",
+    "evidence_b": "Mandella's war without heroics",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Debunking a genre's myths is common to many works, and here the myths (romance versus heroic war) differ in kind.",
+    "spoiler": false
+  }
+}

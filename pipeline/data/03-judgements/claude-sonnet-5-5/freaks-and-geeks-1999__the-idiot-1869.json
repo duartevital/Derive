@@ -1,0 +1,25 @@
+{
+  "pair": "freaks-and-geeks-1999__the-idiot-1869",
+  "a": "freaks-and-geeks-1999",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comic humiliation with sadness, but that is common to many tragicomedies, and the settings, stakes and the doom of The Idiot's Myshkin have little in common with Lindsay Weir's school-year slackers.",
+    "evidence_a": "Affectionate cringe of the geeks' humiliations",
+    "evidence_b": "Tragicomic embarrassment of the smashed vase and drawing-room scandals",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Embarrassment-as-comedy is too generic, and the tone of tender nostalgia differs from dread and catastrophe.",
+    "spoiler": false
+  }
+}

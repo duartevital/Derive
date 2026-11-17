@@ -1,0 +1,25 @@
+{
+  "pair": "abzu-2016__flower-2009",
+  "a": "abzu-2016",
+  "b": "flower-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Renewal comes without a fight. Abzû's diver wakes barren seas at energy wells. Flower's petal turns gray fields green by drifting past. Each gesture releases a surge of life against cold machinery.",
+    "evidence_a": "The diver reviving barren seas at energy wells while pyramid machines drain them",
+    "evidence_b": "The petal on the wind turning dead gray fields and lifeless machinery bright",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is an obvious one between two calm, wordless games with a shared design lineage, and the machines are treated differently in each.",
+    "spoiler": false
+  }
+}

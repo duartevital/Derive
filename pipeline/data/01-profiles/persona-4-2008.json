@@ -1,0 +1,80 @@
+{
+  "id": "persona-4-2008",
+  "qid": "Q568609",
+  "title": "Persona 4",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Persona_4",
+    "revision_id": 1383455593
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Accepting the rejected self",
+        "note": "Each companion confronts a giant double built from the traits they deny, and can only wield power once they say 'that is also me'."
+      },
+      {
+        "label": "Truth versus comfortable illusion",
+        "note": "The final antagonists want to merge two worlds into a fog of illusion 'for humanity's sake', because people prefer believing what they want over seeing clearly."
+      },
+      {
+        "label": "Bonds as literal power",
+        "note": "Friendships are ranked, tied to tarot-like archetypes, and convert directly into stronger abilities, and the protagonist's last victory comes from the strength of those ties."
+      },
+      {
+        "label": "Gender and identity masks",
+        "note": "Characters hide or struggle with gender and sexuality, such as a detective passing as male to avoid sexism and a delinquent with feminine hobbies who fears rejection."
+      },
+      {
+        "label": "Boredom as motive for killing",
+        "note": "The real culprit kills out of boredom and cynicism, treating rescues as entertainment, while a decoy culprit's good intentions caused deaths."
+      },
+      {
+        "label": "Small-town year of belonging",
+        "note": "A year-long stay in a deliberately 'nowhere' rural town turns an outsider into someone who is welcomed back as 'home'."
+      }
+    ],
+    "questions": [
+      "If you accept the parts of yourself you reject, does that make you stronger or only more honest?",
+      "Is a world of comforting illusion that people wished for worth preserving over a painful truth?",
+      "When a grieving group has someone to blame, what stops them from turning vengeance into another killing?"
+    ],
+    "mood": [
+      {
+        "label": "Cozy dread",
+        "note": "Ordinary school days, shopping and family dinners sit beside bodies hung from antennas and rain-triggered deadlines."
+      },
+      {
+        "label": "Warm camaraderie",
+        "note": "Time spent building friendships is rewarded with a bright, affectionate tone that peaks in joyful reunions and group photos."
+      },
+      {
+        "label": "Urgent deduction",
+        "note": "A ticking clock of fog after consecutive rainy days pushes the group to piece together evidence before the next victim dies."
+      },
+      {
+        "label": "Bittersweet departure",
+        "note": "The fixed one-year span makes every friendship feel finite, ending on a farewell or a homecoming."
+      }
+    ],
+    "aesthetic": "Two contrasting palettes: a mundane, rainy rural town of floodplains, shopping districts and school corridors, and a fog-shrouded realm of lurid, warped interiors. The sound is upbeat, jazzy and pop-tinged, with vocal themes that carry emotional range, and it cuts to driving, urgent music in confrontations. The surface is stylish and busy, with menus and calendars layered over everyday routine.",
+    "narrative": "The work follows a calendar year day by day, alternating routine life (school, jobs, friendships) with timed rescues of kidnapped victims, each ending in a confrontation with a person's repressed double. The mystery misleads twice: a false confessor and a sympathetic captive are blamed before the real culprit is named, and the person experiencing it must argue the group out of a wrong, lethal conclusion. Failing to deduce the truth leads to bad endings, while the best ending needs a late choice to keep investigating, and ends on a group photograph.",
+    "world": "A fictional rural Japanese town in 2011, on floodplains with one high school and a department store, where bodies appear on antennas. A fog-filled realm entered only through television sets holds monsters made from repressed emotion.",
+    "symbols": [
+      "Television screens as portals",
+      "Fog and rain",
+      "Hollow bear costume",
+      "Bodies hung from antennas",
+      "Tarot-like archetype cards",
+      "Group photograph"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The aesthetic description of lurid warped interiors, jazzy pop sound and busy menus is general knowledge, not in the text.",
+      "The mundane town having a rainy palette is inferred from the rain mechanic."
+    ]
+  }
+}

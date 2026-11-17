@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__fullmetal-alchemist-brotherhood-2009",
+  "a": "final-fantasy-vii-1997",
+  "b": "fullmetal-alchemist-brotherhood-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Shinra turns the planet's green life-energy into electric power. Amestris's state hides a Philosopher's Stone made of human lives. In these stories, the heroes' quest leads them to see that a nation's power is built on drained life.",
+    "evidence_a": "Shinra turning the planet's glowing green life-energy into electric power",
+    "evidence_b": "The Philosopher's Stone as concentrated human lives behind Amestris's state",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The match is loose, since one drains a planet and the other drains people, and the Stone's makeup is a mid-story reveal in Brotherhood.",
+    "spoiler": false
+  }
+}

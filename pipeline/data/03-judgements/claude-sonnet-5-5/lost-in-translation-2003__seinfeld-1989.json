@@ -1,0 +1,25 @@
+{
+  "pair": "lost-in-translation-2003__seinfeld-1989",
+  "a": "lost-in-translation-2003",
+  "b": "seinfeld-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Lost in Translation is tender, hushed melancholy about a bond that matters, while Seinfeld withholds sentiment and refuses connection, so the only overlap is dry humor, which is too generic.",
+    "evidence_a": "Bob and Charlotte's whispered, inaudible closeness",
+    "evidence_b": "Jerry's apartment with its no hugging, no learning rule",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both treat a self-playing celebrity persona and deadpan comedy next to sadness, but this is too thin and Seinfeld explicitly rejects the pathos that defines the other work.",
+    "spoiler": false
+  }
+}

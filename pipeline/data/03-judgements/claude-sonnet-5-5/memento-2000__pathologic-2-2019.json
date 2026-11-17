@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__pathologic-2-2019",
+  "a": "memento-2000",
+  "b": "pathologic-2-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open on an outcome and then rewind, but Memento's interlocking backward strands differ structurally from Pathologic 2's one-time framing of a failed first attempt, and the shared paranoia and disorientation are generic.",
+    "evidence_a": "Reverse-played opening killing",
+    "evidence_b": "Opening at the failed end of a previous attempt",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many works open on a result and rewind, and the two uses of reversal serve unrelated purposes.",
+    "spoiler": false
+  }
+}

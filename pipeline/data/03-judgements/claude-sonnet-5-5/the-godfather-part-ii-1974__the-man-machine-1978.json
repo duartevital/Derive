@@ -1,0 +1,25 @@
+{
+  "pair": "the-godfather-part-ii-1974__the-man-machine-1978",
+  "a": "the-godfather-part-ii-1974",
+  "b": "the-man-machine-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a cold, restrained surface with some elegiac melancholy underneath, which is too generic to tie Michael's hollow isolation to the album's robotic deadpan precision.",
+    "evidence_a": "Michael alone by the lake",
+    "evidence_b": "The impersonal calm of the robot performers",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Emotional coldness in a gangster epic comes from human moral decay, while the album's coldness is a stylised celebration of machines, so the shared mood is only superficial.",
+    "spoiler": false
+  }
+}

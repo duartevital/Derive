@@ -1,0 +1,25 @@
+{
+  "pair": "seinfeld-1989__the-wire-2002",
+  "a": "seinfeld-1989",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are ensemble TV with no growth and a bleak view of people, but Seinfeld's cheerful, self-contained comedy and The Wire's serialized, institutional anger share no specific idea beyond that.",
+    "evidence_a": "Seinfeld's no hugging, no learning rule",
+    "evidence_b": "The Wire's ending with the same patterns and new people in old roles",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both refuse redemption and let characters repeat their mistakes, but this is a thin overlap given opposite moods, scales and purposes.",
+    "spoiler": false
+  }
+}

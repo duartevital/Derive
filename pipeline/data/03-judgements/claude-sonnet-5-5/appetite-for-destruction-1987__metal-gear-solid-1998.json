@@ -1,0 +1,25 @@
+{
+  "pair": "appetite-for-destruction-1987__metal-gear-solid-1998",
+  "a": "appetite-for-destruction-1987",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Appetite for Destruction is about street-level vice and fleeing oneself, while Metal Gear Solid is about cloning, deception and state secrets, so no shared idea survives the swap test.",
+    "evidence_a": "Paradise City just out of reach",
+    "evidence_b": "Snake's hidden virus and cloned origins",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only link is a loose echo of being unable to escape oneself, which is too thin and differently handled to support a line.",
+    "spoiler": false
+  }
+}

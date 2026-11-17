@@ -1,0 +1,25 @@
+{
+  "pair": "battlestar-galactica-2004__the-terminator-1984",
+  "a": "battlestar-galactica-2004",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is machines built by humans that turn on them, which is shared subject matter, and the tone, structure and look differ (serialized political drama versus a single relentless chase).",
+    "evidence_a": "The Cylons, android race built by humans",
+    "evidence_b": "The defense network that sends the Terminator",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an obvious genre pairing of machine-uprising stories with no idea beyond the premise.",
+    "spoiler": false
+  }
+}

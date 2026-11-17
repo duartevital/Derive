@@ -1,0 +1,25 @@
+{
+  "pair": "the-gunslinger-1982__the-last-unicorn-1968",
+  "a": "the-gunslinger-1982",
+  "b": "the-last-unicorn-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are linear fantasy quests that cost the hero something, but the Gunslinger's cold obsession and the Unicorn's wry, elegiac change share no specific idea beyond the quest genre.",
+    "evidence_a": "The gunslinger's pursuit of the man in black",
+    "evidence_b": "The unicorn's quest to find her kind",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Quest-with-cost is generic to fantasy, and the moods and tones are opposites.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "casablanca-1942__nineteen-eighty-four-1949",
+  "a": "casablanca-1942",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both set a private love affair against an authoritarian power, but Rick's chosen renunciation for a cause and Winston's love broken by torture are opposite treatments, so the shared idea is only the broad category of love under oppression.",
+    "evidence_a": "Rick giving up Ilsa at the airfield",
+    "evidence_b": "Winston and Julia's rented room",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Love under totalitarian pressure fits many wartime and dystopian works, and these two resolve it in opposite ways.",
+    "spoiler": false
+  }
+}

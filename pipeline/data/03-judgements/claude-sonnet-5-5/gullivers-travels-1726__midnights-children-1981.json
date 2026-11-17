@@ -1,0 +1,25 @@
+{
+  "pair": "gullivers-travels-1726__midnights-children-1981",
+  "a": "gullivers-travels-1726",
+  "b": "midnights-children-1981",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both use a flawed first-person narrator and national allegory, but Gulliver's deadpan, logbook disgust and Saleem's garrulous, magical, nation-fused confession handle it too differently to share one specific idea.",
+    "evidence_a": "Gulliver's disgust at humanity",
+    "evidence_b": "Saleem dictating his story to a listener",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "An unreliable narrator and a society mirrored in allegory are common to many satirical novels, so the link is only category.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-freewheelin-bob-dylan-1963",
+  "a": "dracula-1897",
+  "b": "the-freewheelin-bob-dylan-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A Victorian gothic novel told through pooled diaries and a 1963 acoustic folk record share no specific idea beyond loose dread, so any pairing of a horror novel and a protest album would fit equally well.",
+    "evidence_a": "Dracula's assembled letters, diaries and ship's log",
+    "evidence_b": "Dylan's borrowed ballad tunes with topical words",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both fuse old forms with modern anxieties, but that is too general to anchor a line.",
+    "spoiler": false
+  }
+}

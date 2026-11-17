@@ -1,0 +1,25 @@
+{
+  "pair": "ctrl-2017__the-colour-of-magic-1983",
+  "a": "ctrl-2017",
+  "b": "the-colour-of-magic-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a confessional diary of dating insecurity and the other is a comic fantasy parody, and they share no specific idea beyond a loose concern with who holds control.",
+    "evidence_a": "Weekend-only secondary partner",
+    "evidence_b": "Rincewind, the cowardly failed wizard",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only link is a vague notion of lacking control, which fits countless works and is handled in opposite tones.",
+    "spoiler": false
+  }
+}

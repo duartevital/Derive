@@ -1,0 +1,25 @@
+{
+  "pair": "amelie-2001__bioshock-infinite-2013",
+  "a": "amelie-2001",
+  "b": "bioshock-infinite-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have bright, idealised settings, but Amélie's storybook whimsy and BioShock Infinite's sunlit dread are opposite feelings, and no specific idea links the two.",
+    "evidence_a": "Amélie's storybook Parisian neighbourhood",
+    "evidence_b": "Columbia's sunlit floating city",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A bright, idealised surface is common to many works, and here it hides opposite moods.",
+    "spoiler": false
+  }
+}

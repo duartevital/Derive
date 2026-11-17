@@ -1,0 +1,25 @@
+{
+  "pair": "celeste-2018__sonic-the-hedgehog-1991",
+  "a": "celeste-2018",
+  "b": "sonic-the-hedgehog-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlap is that both are platformers built on repeated retries and learning stages, which is genre, while Celeste's inner struggle and Sonnic's speed and rivalry do not share a specific idea.",
+    "evidence_a": "Celeste's instant-retry single-screen challenges",
+    "evidence_b": "Sonic's stages learned by memory and repetition",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Retry-and-learn structure is common to nearly every platformer, so it names a genre trait rather than a shared idea.",
+    "spoiler": false
+  }
+}

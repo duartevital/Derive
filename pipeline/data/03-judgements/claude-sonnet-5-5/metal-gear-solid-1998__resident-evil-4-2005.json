@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__resident-evil-4-2005",
+  "a": "metal-gear-solid-1998",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is a hero with something hostile hidden in his body, but in Metal Gear Solid that is a late reveal and it works as a state's weapon, while in Resident Evil 4 it is a known parasite, so the rest is shared genre.",
+    "evidence_a": "Snake's hidden virus",
+    "evidence_b": "Leon and Ashley's parasite",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea is thin because the two bodily threats differ in kind, in when they are revealed, and in what they mean for the story.",
+    "spoiler": false
+  }
+}

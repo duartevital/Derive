@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__starcraft-1998",
+  "a": "bloodborne-2015",
+  "b": "starcraft-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve people being remade into monsters, but this is a shared genre trope, and the tone, structure and central questions differ (Bloodborne's cursed cure and cosmic insight against StarCraft's political betrayal and faction war).",
+    "evidence_a": "Blood-based medicine turning people into beasts",
+    "evidence_b": "Abandoned lieutenant infested by the swarm",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Being transformed into a monster is a common trope, and the two works treat it for different ends, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

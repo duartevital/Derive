@@ -1,0 +1,25 @@
+{
+  "pair": "six-feet-under-2001__the-left-hand-of-darkness-1969",
+  "a": "six-feet-under-2001",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are restraint, grief and dead voices, which are too loose, and the dead-voice link rests on a late reveal in the book.",
+    "evidence_a": "Conversations with the dead father",
+    "evidence_b": "Mindspeech in a dead lover's voice",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any family drama and any science fiction novel about an outsider could be swapped in and the shared mood of restrained grief would still hold.",
+    "spoiler": false
+  }
+}

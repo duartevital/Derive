@@ -1,0 +1,25 @@
+{
+  "pair": "the-color-purple-1982__the-kite-runner-2003",
+  "a": "the-color-purple-1982",
+  "b": "the-kite-runner-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a plain first-person voice and a late-revealed family secret, but that fits many novels of trauma, and the epistolary letters to God and the retrospective confession are different tellings with different moral centres.",
+    "evidence_a": "Celie's hidden letters from her sister",
+    "evidence_b": "Amir's secret half-brother revelation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden paternity and withheld information appear in countless family sagas, and the link would also depend on late reveals.",
+    "spoiler": false
+  }
+}

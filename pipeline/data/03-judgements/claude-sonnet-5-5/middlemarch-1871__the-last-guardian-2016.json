@@ -1,0 +1,25 @@
+{
+  "pair": "middlemarch-1871__the-last-guardian-2016",
+  "a": "middlemarch-1871",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Middlemarch's thwarted idealism in a gossiping provincial town has no real counterpart in The Last Guardian's wordless bond between a boy and a captive creature, so only loose shared melancholy remains.",
+    "evidence_a": "Dorothea's thwarted vocation",
+    "evidence_b": "The boy and the chained creature",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both close with a quiet, partial, melancholy note, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

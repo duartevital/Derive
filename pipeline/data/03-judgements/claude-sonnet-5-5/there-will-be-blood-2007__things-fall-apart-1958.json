@@ -1,0 +1,25 @@
+{
+  "pair": "there-will-be-blood-2007__things-fall-apart-1958",
+  "a": "there-will-be-blood-2007",
+  "b": "things-fall-apart-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a hard, isolated man undone by his own hardness, but Plainview's contempt-driven ambition and Okonkwo's fear of resembling his father are different engines, so the shared idea is a generic tragic-hero pattern.",
+    "evidence_a": "Daniel Plainview, whose wealth is driven by contempt for others",
+    "evidence_b": "Okonkwo, who defines himself against his idle flute-playing father",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many tragedies of proud, isolated men fit this description equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

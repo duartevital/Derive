@@ -1,0 +1,25 @@
+{
+  "pair": "ctrl-2017__folklore-2020",
+  "a": "ctrl-2017",
+  "b": "folklore-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are hushed, close-voiced albums about romantic regret, but Ctrl is a single confessional diary and Folklore deliberately replaces confession with invented speakers, so the shared idea stays generic.",
+    "evidence_a": "Dry, close, diary-like voice",
+    "evidence_b": "Hushed voice in invented vignettes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Intimate, slow, regretful pop albums about love are common, and the two differ on the key point of confession versus invention.",
+    "spoiler": false
+  }
+}

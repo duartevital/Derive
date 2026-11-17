@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2010__sgt-peppers-lonely-hearts-club-band-1967",
+  "a": "red-dead-redemption-2010",
+  "b": "sgt-peppers-lonely-hearts-club-band-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:aesthetic",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The two share only a loose nostalgia for a vanished era, and their moods, structures and questions differ: John Marston's fatalistic frontier errands against Sgt. Pepper's carnivalesque fictional bandstand show.",
+    "evidence_a": "John Marston's hunts across the closing 1911 frontier",
+    "evidence_b": "The fictional Sgt. Pepper band and its bandstand show",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Era-ending nostalgia and a framed structure are generic, and the two works feel opposite, one grim and fated, the other playful and open.",
+    "spoiler": false
+  }
+}

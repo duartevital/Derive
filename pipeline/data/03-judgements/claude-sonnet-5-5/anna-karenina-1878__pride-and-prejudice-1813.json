@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__pride-and-prejudice-1813",
+  "a": "anna-karenina-1878",
+  "b": "pride-and-prejudice-1813",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both set contrasting marriages side by side and punish scandal socially, but this is common to realist marriage novels, and the tones (unsparing tragedy versus dry irony) differ too much for a specific shared idea.",
+    "evidence_a": "Anna and Vronsky's affair beside Levin and Kitty's marriage",
+    "evidence_b": "Mr and Mrs Bennet's decayed marriage beside Elizabeth and Darcy",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any 19th-century marriage novel contrasts good and bad unions, so the link is genre-level.",
+    "spoiler": false
+  }
+}

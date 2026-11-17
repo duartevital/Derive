@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__total-recall-1990",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "total-recall-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a self shaped by what others say you are, or by what you choose to do? Morrowind's freed prisoner is sorted by a clerk's questions and cast as a prophesied hero. Quaid in Total Recall buys installed memories.",
+    "evidence_a": "The freed prisoner defined by the arrival questionnaire and cast as a possible reincarnated hero",
+    "evidence_b": "Quaid's memory-implant visit at Rekall",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Morrowind treats the question as quiet role-play freedom while Total Recall treats it as paranoid thriller, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

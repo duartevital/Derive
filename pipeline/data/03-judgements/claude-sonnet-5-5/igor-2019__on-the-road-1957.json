@@ -1,0 +1,25 @@
+{
+  "pair": "igor-2019__on-the-road-1957",
+  "a": "igor-2019",
+  "b": "on-the-road-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Devotion to a careless, unavailable person is a common pattern, and the romantic triangle with its dreamy synth mood differs from the road-trip friendship and its feverish momentum.",
+    "evidence_a": "The protagonist devoted to a man fixated on his ex",
+    "evidence_b": "The narrator orbiting the magnetic friend Dean",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unequal devotion to an unreliable person appears in countless love and friendship stories, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

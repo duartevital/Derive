@@ -1,0 +1,25 @@
+{
+  "pair": "inside-2016__outlast-2013",
+  "a": "inside-2016",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.877,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Who is steering the one who runs? INSIDE's boy commands slack bodies with a helmet while his own path may be guided. Outlast's Miles takes each promised exit, like the elevator, that someone else built to draw him deeper.",
+    "evidence_a": "The boy steering mind-controlled bodies with a helmet while possibly being steered himself",
+    "evidence_b": "Miles following exits such as the elevator that are engineered by others",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is the obvious one for two powerless-flight horror games set in experimenting facilities, and INSIDE's hidden puppeteer is a late reveal while Outlast's engineered exits are a different kind of manipulation.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "stankonia-2000__the-moon-is-a-harsh-mistress-1966",
+  "a": "stankonia-2000",
+  "b": "the-moon-is-a-harsh-mistress-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Stankonia's critique of protest and materialism and the novel's managed revolution share only a loose political-freedom flavor, with no comparable handling of one concrete idea.",
+    "evidence_a": "Stankonia, the invented land of expressive freedom",
+    "evidence_b": "Mike, the self-aware computer, and the free lunch slogan",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both treat a fictional free place and political change, but that is a generic overlap and the works handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

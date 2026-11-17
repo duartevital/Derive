@@ -1,0 +1,81 @@
+{
+  "id": "casablanca-1942",
+  "qid": "Q132689",
+  "title": "Casablanca",
+  "medium": "film",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+    "revision_id": 1386087029
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Cynical neutrality giving way",
+        "note": "The protagonist insists he sticks his neck out for nobody, yet his past (gun-running, fighting on the losing side of a civil war) and his final choices show the pose was a shell over commitment."
+      },
+      {
+        "label": "Love surrendered for a cause",
+        "note": "The protagonist gives up the woman he has just regained, forcing her onto the departing plane, because the larger fight outweighs the couple; the work frames this renunciation as romantic."
+      },
+      {
+        "label": "Corruption as survival in occupation",
+        "note": "A city of refugees, extortion, forged exit papers and a flexibly corrupt police chief shows ordinary people bargaining with power, with the officials' compromises played for dry comedy."
+      },
+      {
+        "label": "Goodness arrived at gradually",
+        "note": "Characters who begin as collaborators, opportunists or bystanders drift into sacrifice by the end, so moral allegiance emerges from circumstance rather than being fixed at the start."
+      },
+      {
+        "label": "Music as national and private memory",
+        "note": "A sentimental tune triggers a ruined love affair, and rival national anthems sung across a crowded room turn a private grievance into collective defiance."
+      },
+      {
+        "label": "Unexplained abandonment and its reason",
+        "note": "A lover vanished without explanation, and the bitterness it caused dissolves only when the hidden reason (a husband believed dead who turned out alive) is revealed."
+      }
+    ],
+    "questions": [
+      "When is staying neutral itself a choice that you will regret?",
+      "Is giving up the person you love for a larger cause an act of love or of self-denial?",
+      "Can a man who has made his living from corruption still turn out to be decent?"
+    ],
+    "mood": [
+      {
+        "label": "Wry world-weariness",
+        "note": "Spare, sardonic dialogue and a lazily corrupt official keep the tone dry even in the midst of danger."
+      },
+      {
+        "label": "Bittersweet longing",
+        "note": "A recurring tune and a flashback to a lost romance make regret hang over every encounter."
+      },
+      {
+        "label": "Swelling collective defiance",
+        "note": "The singing of an anthem in a crowded room turns tension into an uplifting surge of solidarity."
+      },
+      {
+        "label": "Taut suspense",
+        "note": "Stolen papers, informers and police raids keep a ticking pressure under the romance until the last-minute departure."
+      }
+    ],
+    "aesthetic": "Monochrome, shadowy interiors of a smoky nightclub and a foggy airfield, with studio-built, artificial elegance rather than real locations. Sound is dense with live-sounding piano and band numbers and a full orchestral score built from a few recurring melodies, shifting between major and minor key. Dialogue is spare, quotable and clipped.",
+    "narrative": "Most of the action takes place in one hub location over a few days, with a single flashback revealing the lovers' past. Information is withheld in stages: who holds the stolen papers, why the woman left, and what the protagonist intends are all revealed late, and the last intention only at the airfield. It ends with a sacrifice, a killing and a walk into the fog that points toward a new alliance.",
+    "world": "Casablanca in December 1941: a Vichy-controlled, nominally neutral city in French Morocco where refugees wait for exit visas to Lisbon and America. A nightclub and gambling den serves as the crossroads where officials, criminals, and fugitives mix.",
+    "symbols": [
+      "A tune the pianist is forbidden to play",
+      "Letters of transit",
+      "Rival anthems sung across a room",
+      "A plane departing into fog",
+      "A nightclub as crossroads",
+      "A flashback to Paris before occupation"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Black-and-white look with shadowy lighting and fog described from general knowledge of the visuals (text mentions black-and-white only via a critic and the foggy ending)",
+      "Smoky atmosphere of the nightclub and studio-built artificial elegance partly inferred (text says shot entirely at a studio)",
+      "The airfield being foggy at the end of the plane scene is supported only by the final line about fog"
+    ]
+  }
+}

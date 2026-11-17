@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__majoras-mask-2000",
+  "a": "attack-on-titan-2013",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread around a looming catastrophe, but that is generic, and the loop-driven, small-lives structure of Majora's Mask has no counterpart in the vengeance and history-revealing arcs of Attack on Titan.",
+    "evidence_a": "Wall breached by giants",
+    "evidence_b": "Grimacing moon and 72-hour countdown",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dread under an approaching apocalypse is shared by many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__world-of-warcraft-2004",
+  "a": "demons-souls-2009",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat death as a recoverable run back to a corpse or bloodstain, but they handle it in opposite ways (costly teacher versus minor setback), so there is no shared idea beyond a common game mechanic.",
+    "evidence_a": "Bloodstain marking a last death",
+    "evidence_b": "Ghost running back to its corpse",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The corpse-run parallel is a genre mechanic, and the works use it to opposite effect, with grim dread on one side and playful lightness on the other.",
+    "spoiler": false
+  }
+}

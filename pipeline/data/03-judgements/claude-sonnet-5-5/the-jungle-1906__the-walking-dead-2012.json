@@ -1,0 +1,25 @@
+{
+  "pair": "the-jungle-1906__the-walking-dead-2012",
+  "a": "the-jungle-1906",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Relief followed by worse loss and desperation breeding cruelty fit many bleak survival or social-realist stories, and the two works handle them for different ends.",
+    "evidence_a": "Wedding feast followed by successive losses",
+    "evidence_b": "Calm hours followed by betrayal at the farm that hides cannibals",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared dread pattern is generic tragedy structure, and one is social critique while the other is a guardianship story about moral choice.",
+    "spoiler": false
+  }
+}

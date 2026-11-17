@@ -1,0 +1,81 @@
+{
+  "id": "super-mario-bros-1985",
+  "qid": "Q11168",
+  "title": "Super Mario Bros.",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+    "revision_id": 1385486970
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Rescue as rightward momentum",
+        "note": "The whole quest is a single push toward the right edge of each stage, so rescuing the captive is expressed as constant forward motion rather than dialogue or deliberation."
+      },
+      {
+        "label": "Mastery through tactile precision",
+        "note": "Control over jump height, distance and running speed is the core pleasure, so every hazard is a test of the body's timing rather than of strategy or story."
+      },
+      {
+        "label": "Deferred goal, repeated disappointment",
+        "note": "Seven decoy rulers are beaten and each time a helper announces the captive is elsewhere, so victory is repeatedly revealed as false until the eighth."
+      },
+      {
+        "label": "Fragile growth and loss",
+        "note": "Doubling in size and gaining powers buys protection from only one hit, and a single fall into a pit erases everything regardless of power."
+      },
+      {
+        "label": "Hidden worlds beneath the surface",
+        "note": "Invisible blocks, secret pipes and warp shortcuts reward curiosity and suggest the visible route is only one layer of the place."
+      },
+      {
+        "label": "Transformation of people into matter",
+        "note": "A conquering tribe's magic turns the kingdom's inhabitants into bricks, stones and plants, so the terrain itself is the victims."
+      }
+    ],
+    "questions": [
+      "Is a goal worth reaching if each apparent victory only shows it was a stand-in for the real one?",
+      "How much of a hero's power is real when one mistake can strip it away or end everything?",
+      "Does a world feel richer when its secrets are found by curiosity rather than handed over?"
+    ],
+    "mood": [
+      {
+        "label": "Buoyant urgency",
+        "note": "Quick tempo and constant forward pull make every stretch feel like a bright, bouncy dash against a clock."
+      },
+      {
+        "label": "Playful menace",
+        "note": "Threats are cartoonish and comic, so danger reads as teasing rather than dread."
+      },
+      {
+        "label": "Taut concentration",
+        "note": "Pits, timers and one-hit penalties keep attention narrowed on the next jump."
+      },
+      {
+        "label": "Delight in discovery",
+        "note": "Stumbling on a hidden block or shortcut produces a small thrill of getting away with something."
+      }
+    ],
+    "aesthetic": "Saturated, flat primary colours against open sky-blue backdrops, with chunky, large-sprited characters and simple blocky terrain, alternating with dark underground and underwater palettes and a red-orange lava-lit fortress. Sound is a small set of bright, bouncy melodic loops in a fast tempo, synchronised with the characters' motion, and punctuated by crisp chirps and blips for every jump, coin and stomp; there is no silence or ornament beyond these.",
+    "narrative": "A sequence of thirty-two short stages grouped into eight worlds, each ending in a fortress confrontation, with almost no spoken story beyond a brief premise and the repeated line that the captive is elsewhere. Difficulty is taught early in an opening stretch that introduces its rules without text, then escalates through new enemy types and environments. The ending frees the captive and the kingdom, then offers a harder replay of the same route.",
+    "world": "A bright fantasy kingdom of mushroom-folk, brick blocks, green pipes, castles and underground caverns, invaded by a tribe of turtle-like soldiers whose king is a fire-breathing tyrant. The protagonists arrived from another place through a clay pipe.",
+    "symbols": [
+      "question-marked blocks",
+      "green warp pipes",
+      "flagpole at the end of each stage",
+      "bridge over lava with an axe",
+      "growing mushroom",
+      "decoy tyrants in castles"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Invisible-block secret and bright saturated colour palette details (sky-blue backdrops, red-orange lava) are partly from general knowledge of the look.",
+      "Description of the sound effects as chirps and blips and the 'thirty-two stages' arithmetic (8 worlds x 4) is inferred; the text gives eight worlds of four stages.",
+      "The claim that the opening stretch teaches rules without text relies on general knowledge beyond the stated tutorial purpose."
+    ]
+  }
+}

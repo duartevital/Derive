@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__the-godfather-part-ii-1974",
+  "a": "dummy-1994",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry cold, patient dread and melancholy, but that is a broad noir-adjacent mood, and the album's isolation is stylistic while the film's is the cost of a character's choices.",
+    "evidence_a": "Spare, silence-filled spy-thriller textures under a fragile voice",
+    "evidence_b": "Michael alone by the lake after cutting away his family",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared cold melancholy is generic, and many noir-flavored works would fit just as well.",
+    "spoiler": false
+  }
+}

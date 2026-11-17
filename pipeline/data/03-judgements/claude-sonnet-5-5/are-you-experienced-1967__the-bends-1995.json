@@ -1,0 +1,25 @@
+{
+  "pair": "are-you-experienced-1967__the-bends-1995",
+  "a": "are-you-experienced-1967",
+  "b": "the-bends-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Dark lyrics carried by energetic, lifting guitar rock is shared, but it describes much of loud rock, and the albums' concerns (refusing commitment versus recovering from fame) are unrelated.",
+    "evidence_a": "Ebullient menace of the fuzz-driven rockers",
+    "evidence_b": "Uplifting despair of the anthemic songs about illness",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Guitar-driven rock albums with grim words and big sound are everywhere, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

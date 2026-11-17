@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__wuthering-heights-1847",
+  "a": "chernobyl-2019",
+  "b": "wuthering-heights-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are airless and grim, but the causes differ completely (state concealment versus obsessive love and revenge), so the overlap is only a generic bleak, claustrophobic tone.",
+    "evidence_a": "Bureaucratic suffocation in Moscow ministries",
+    "evidence_b": "Snowed-in rooms at Wuthering Heights",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and grief are shared by countless works, and nothing concrete ties these two together.",
+    "spoiler": false
+  }
+}

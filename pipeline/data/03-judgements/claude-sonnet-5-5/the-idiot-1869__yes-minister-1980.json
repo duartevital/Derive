@@ -1,0 +1,25 @@
+{
+  "pair": "the-idiot-1869__yes-minister-1980",
+  "a": "the-idiot-1869",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show an outsider entering a society run by self-interest, but one is a tragic study of saintly goodness and the other a dry satire of bureaucracy, so the overlap is only generic and no specific shared idea holds.",
+    "evidence_a": "Prince Myshkin, the innocent arriving from a Swiss clinic",
+    "evidence_b": "Jim Hacker, the naive minister learning the officials' tricks",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both show a naive newcomer changed by a cynical establishment, but the tone, stakes and outcome differ so much that the parallel is superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1972__the-scarlet-letter-1850",
+  "a": "solaris-1972",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Guilt takes a visible form that cannot be shed. Kelvin's dead wife returns as a replica built from his memory. Hester must wear the scarlet letter while Dimmesdale's hidden sin wastes his body.",
+    "evidence_a": "Hari, the replica of Kelvin's dead wife built from his memory",
+    "evidence_b": "Hester's scarlet letter and Dimmesdale's wasting body",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hari is a private torment only Kelvin faces, while the letter is a public punishment imposed by a community, so the externalized guilt works in opposite ways.",
+    "spoiler": false
+  }
+}

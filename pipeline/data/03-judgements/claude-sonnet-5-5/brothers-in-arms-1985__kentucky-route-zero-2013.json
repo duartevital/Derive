@@ -1,0 +1,25 @@
+{
+  "pair": "brothers-in-arms-1985__kentucky-route-zero-2013",
+  "a": "brothers-in-arms-1985",
+  "b": "kentucky-route-zero-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a hushed, wry melancholy, but that is a broad mood shared by many works, and the concrete elements (the war songs, the unreachable address) do not meet on a specific shared idea.",
+    "evidence_a": "The hushed title piece about war's waste",
+    "evidence_b": "Deadpan courtesy amid decline on the underground road",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hushed, wry melancholy fits countless albums and games, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

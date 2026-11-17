@@ -1,0 +1,25 @@
+{
+  "pair": "better-call-saul-2015__madame-bovary-1857",
+  "a": "better-call-saul-2015",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a person's ruin their own fault or the doing of whatever shaped their hopes? Jimmy McGill is written off as a shortcut-taker by his brother Chuck. Emma Bovary measures her life against the sentimental novels of her convent school.",
+    "evidence_a": "Jimmy McGill, doubted by his brother Chuck and the legal establishment",
+    "evidence_b": "Emma Bovary and the sentimental novels from convent school",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The causes differ, since one is other people's contempt and the other is cultural fantasy, and many tragedies of decline ask whether fate or character is to blame.",
+    "spoiler": false
+  }
+}

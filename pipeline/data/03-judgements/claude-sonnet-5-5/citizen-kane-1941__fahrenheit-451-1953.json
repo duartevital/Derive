@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__fahrenheit-451-1953",
+  "a": "citizen-kane-1941",
+  "b": "fahrenheit-451-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is mass media shaping public mood, which is broad subject matter, since Kane's press empire and the wall screens of Fahrenheit 451 do different things in structurally different stories.",
+    "evidence_a": "Kane's sensational newspaper empire",
+    "evidence_b": "Wall-sized screens and the book-burning spectacle",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Media critique is a shared topic, but Kane is about one man's unknowable inner life and Fahrenheit 451 is about a society's voluntary numbness, so the treatments do not match.",
+    "spoiler": false
+  }
+}

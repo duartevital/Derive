@@ -1,0 +1,25 @@
+{
+  "pair": "great-expectations-1861__middlemarch-1871",
+  "a": "great-expectations-1861",
+  "b": "middlemarch-1871",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A respectable standing rests on money with a hidden, shameful source. Pip's rise in Great Expectations is paid for by a secret patron. Bulstrode's piety in Middlemarch rests on a concealed early profit.",
+    "evidence_a": "Pip's fortune secretly funded by a hunted outcast",
+    "evidence_b": "Bulstrode, the pious banker with a concealed early profit",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The two handle it differently, since Pip suffers private shame while Bulstrode faces public exposure, and Bulstrode is a secondary figure in Middlemarch.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "magnolia-1999__the-shining-1980",
+  "a": "magnolia-1999",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve fathers whose damage falls on their children, but that is a common subject, and the works handle it differently: Magnolia as ruin handed down through many families, The Shining as rage drawn out of one man by a building.",
+    "evidence_a": "Children's debts to abusive fathers in the quiz-programme families",
+    "evidence_b": "Jack's rage at his family, drawn out by the Overlook Hotel",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Abusive fathers and inherited violence appear in countless dramas, so the line would hold for many other pairings.",
+    "spoiler": false
+  }
+}

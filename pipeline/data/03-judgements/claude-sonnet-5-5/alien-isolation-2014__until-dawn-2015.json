@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__until-dawn-2015",
+  "a": "alien-isolation-2014",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is flashlight-lit dread and long silences, which is shared survival-horror genre texture, while the helpless hiding in Alien: Isolation and the guilt-laden choices in Until Dawn are different experiences.",
+    "evidence_a": "motion tracker blip and long silences",
+    "evidence_b": "flashlight beams and quiet stretches before violence",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are just horror games with flashlights, silence and a hidden threat, so the link is genre.",
+    "spoiler": false
+  }
+}

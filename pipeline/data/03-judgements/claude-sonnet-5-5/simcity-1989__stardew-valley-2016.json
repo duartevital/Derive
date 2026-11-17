@@ -1,0 +1,25 @@
+{
+  "pair": "simcity-1989__stardew-valley-2016",
+  "a": "simcity-1989",
+  "b": "stardew-valley-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are open-ended sandbox games with no fixed plot or ending, which is shared genre structure, while their moods differ (SimCity's anxious godlike oversight against Stardew's gentle, personal contentment).",
+    "evidence_a": "Blank territory with no required objective",
+    "evidence_b": "Open-ended loop of days and seasons on the inherited farm",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Open-ended, self-directed play with no ending is true of most sandbox and management games, so the line fails the swap test.",
+    "spoiler": false
+  }
+}

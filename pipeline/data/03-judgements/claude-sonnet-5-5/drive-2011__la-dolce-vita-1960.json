@@ -1,0 +1,25 @@
+{
+  "pair": "drive-2011__la-dolce-vita-1960",
+  "a": "drive-2011",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both cut a nocturnal calm with sudden shock, but Drive's yearning restraint and revenge plot differ from La Dolce Vita's episodic, satirical drift, so the overlap stays generic.",
+    "evidence_a": "Driver's quiet bond with Irene and Benicio broken by sudden killings",
+    "evidence_b": "Marcello's tender calm cut by news of a family's death",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Night settings and abrupt violence appear in countless films, and the two works treat them to opposite ends.",
+    "spoiler": false
+  }
+}

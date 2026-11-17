@@ -1,0 +1,25 @@
+{
+  "pair": "highway-61-revisited-1965__pauls-boutique-1989",
+  "a": "highway-61-revisited-1965",
+  "b": "pauls-boutique-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Highway 61 Revisited follows the highway down through Delta blues country and swaps folk for an electric band. Paul's Boutique builds its voice from a wall of stacked funk and soul samples. Each makes inherited American music into a new, loud identity.",
+    "evidence_a": "The title highway running north to south, and electric guitar replacing acoustic",
+    "evidence_b": "The wall of stacked samples from funk, soul and rock",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many albums draw on musical ancestry, and electric blues playing is a very different act from sampling.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "grave-of-the-fireflies-1988__the-disintegration-loops-2002",
+  "a": "grave-of-the-fireflies-1988",
+  "b": "the-disintegration-loops-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Warm comforts are shown while their loss is already certain. Seita's tin of fruit drops and shelter fireflies sit beside a known fate, as Basinski's soft horn loops do while the tape starts to fray.",
+    "evidence_a": "Seita's tin of fruit drops and the fireflies in the shelter",
+    "evidence_b": "the soft horn loops beginning to fray as tape sheds its coating",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Grave of the Fireflies states its ending outright while the loops only imply decay, and the shared mood of tender mourning is a fairly common one.",
+    "spoiler": false
+  }
+}

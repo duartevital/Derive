@@ -1,0 +1,25 @@
+{
+  "pair": "the-office-2005__the-old-man-and-the-sea-1952",
+  "a": "the-office-2005",
+  "b": "the-old-man-and-the-sea-1952",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.722,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A cringe workplace comedy and a stoic solitary ordeal share no specific idea beyond loose notions of dignity and endurance, which fit countless works.",
+    "evidence_a": "Michael Scott's failed attempts at closeness",
+    "evidence_b": "The old man's three-day struggle with the marlin",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The mentor-and-naive-junior bond could be linked to the old man and the boy, but that is a generic pairing.",
+    "spoiler": false
+  }
+}

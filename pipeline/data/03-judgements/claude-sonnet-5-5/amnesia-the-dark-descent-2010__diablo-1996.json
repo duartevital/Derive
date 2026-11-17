@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__diablo-1996",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "diablo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use dark gothic stone interiors lit in small pools of light and descend toward a central evil, but that is shared genre and setting, and the stronger link, evil ending up inside the hero, depends on endings.",
+    "evidence_a": "Flickering lantern and dwindling oil in Brennenburg Castle",
+    "evidence_b": "Stone corridors lit in small pools against blackness beneath the cathedral",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any dark gothic dungeon game would fit this description equally well, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

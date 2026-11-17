@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__the-scarlet-letter-1850",
+  "a": "born-in-the-usa-1984",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a community failing an individual, but the album's economic decline and veteran neglect have no real counterpart to the Puritan code of public sin and private conscience, so the link stays generic.",
+    "evidence_a": "The veteran returned to indifference in the title song",
+    "evidence_b": "Hester Prynne branded with the scarlet letter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Society shunning or neglecting a person is true of countless works, so the pairing is category-level and forced.",
+    "spoiler": false
+  }
+}

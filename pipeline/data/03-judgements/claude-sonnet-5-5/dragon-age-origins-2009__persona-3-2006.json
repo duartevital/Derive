@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__persona-3-2006",
+  "a": "dragon-age-origins-2009",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is friendship tracked as a number that can be lost, but that is a common RPG mechanic, and the trusted-leader betrayal and sacrifice links only hold through late reveals.",
+    "evidence_a": "Companion approval shifting with gifts and choices",
+    "evidence_b": "Social bonds that strengthen the protagonist's abilities",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many role-playing games tie companion relationships to mechanics, so the link would hold for almost any pair in the genre.",
+    "spoiler": false
+  }
+}

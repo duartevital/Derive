@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2010__the-name-of-the-rose-1980",
+  "a": "red-dead-redemption-2010",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared elegiac defeat and the coda that jumps years ahead rest on endings, and the settings, methods and central concerns (outlaw frontier versus monastic detection) share no specific idea.",
+    "evidence_a": "John Marston's hunts and the years-later duel coda",
+    "evidence_b": "William of Baskerville's failed investigation and the burning library",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegiac endings and a time-skip coda are common to many tragedies, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

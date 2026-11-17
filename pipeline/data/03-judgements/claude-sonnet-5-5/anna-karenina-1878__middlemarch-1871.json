@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__middlemarch-1871",
+  "a": "anna-karenina-1878",
+  "b": "middlemarch-1871",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Anna's passion for Vronsky is interleaved with Kitty and Levin's rocky marriage. Dorothea's union with Casaubon is braided with Lydgate and Rosamond's. Both let paired marriages judge one another across eight parts.",
+    "evidence_a": "Anna and Vronsky's affair interleaved with Kitty and Levin's marriage",
+    "evidence_b": "Dorothea and Casaubon braided with Lydgate and Rosamond's marriage",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Interleaved plots across several households are common to long nineteenth-century realist novels, and this is an obvious pairing.",
+    "spoiler": false
+  }
+}

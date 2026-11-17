@@ -1,0 +1,25 @@
+{
+  "pair": "the-giver-1993__the-man-in-the-high-castle-1962",
+  "a": "the-giver-1993",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is generic dystopian unease and tentative hope, and the Giver's drained sameness and mentor apprenticeship have no real counterpart in the High Castle's forgeries, divination and occupied alternate history.",
+    "evidence_a": "The community's calm routines and the word 'released'",
+    "evidence_b": "Secret police closing in under ordinary shop-counter life",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Creeping dread and fragile hope fit most dystopian fiction, so the line would pass the swap test for many other pairs.",
+    "spoiler": false
+  }
+}

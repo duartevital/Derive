@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__the-silence-of-the-lambs-1991",
+  "a": "chernobyl-2019",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have dread and institutional settings, but Chernobyl's dread comes from invisible contamination and state lies, while Clarice's comes from predators and riddle duels, so no specific shared idea holds.",
+    "evidence_a": "Crackling dosimeter in bureaucratic rooms",
+    "evidence_b": "Glass-walled cell of Hannibal Lecter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and cold institutional look is generic category overlap, and the causes of the tension differ completely.",
+    "spoiler": false
+  }
+}

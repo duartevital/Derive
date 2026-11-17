@@ -1,0 +1,25 @@
+{
+  "pair": "charlie-and-the-chocolate-factory-1964__if-on-a-winters-night-a-traveller-1979",
+  "a": "charlie-and-the-chocolate-factory-1964",
+  "b": "if-on-a-winters-night-a-traveller-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a giddy, playful tone and some withholding of payoff, which is too loose, since Charlie's repeating punishment cycle and Calvino's cut-off fragments work in unrelated ways.",
+    "evidence_a": "Charlie's tour through the chocolate factory",
+    "evidence_b": "The interrupted first pages in the second-person frame",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Giddy wonder and playful teasing describe countless comic works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

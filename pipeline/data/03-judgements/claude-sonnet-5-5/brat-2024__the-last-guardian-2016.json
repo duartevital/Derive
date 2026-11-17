@@ -1,0 +1,25 @@
+{
+  "pair": "brat-2024__the-last-guardian-2016",
+  "a": "brat-2024",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Brat's abrasive club swagger over exposed grief shares almost nothing with The Last Guardian's patient, muted tenderness, so only a loose \"vulnerability under a surface\" overlap remains.",
+    "evidence_a": "Brat's loud confrontational club sound carrying grief",
+    "evidence_b": "Trico's slowly earned trust with the boy",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Vulnerability is present in nearly any work, and the two differ in tone, sound and structure.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "beloved-1987__misery-1987",
+  "a": "beloved-1987",
+  "b": "misery-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.882,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tie love to violence, but Sethe's protective love and Annie Wilkes's possessive fandom work in opposite ways, and the shared claustrophobic house is setting and mood, not a shared idea.",
+    "evidence_a": "Sethe's love that kills",
+    "evidence_b": "Annie Wilkes's devotion that mutilates",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Love curdling into violence in an isolated house is broad enough to fit many domestic horror works, and the Beloved side depends on a withheld act.",
+    "spoiler": false
+  }
+}

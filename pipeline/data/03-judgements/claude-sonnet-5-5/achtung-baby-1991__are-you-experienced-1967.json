@@ -1,0 +1,25 @@
+{
+  "pair": "achtung-baby-1991__are-you-experienced-1967",
+  "a": "achtung-baby-1991",
+  "b": "are-you-experienced-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both open with noise and carry menace under a playful surface, but the noise means different things (a staged \"broken recording\" versus feedback swelling from silence) and the shared mood is too general to pass the swap test.",
+    "evidence_a": "Distorted static opening",
+    "evidence_b": "Feedback swelling from silence",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "An opening burst of noise is a common rock device, and the two albums use it for opposite purposes: one demolishes an identity, the other builds a showcase.",
+    "spoiler": false
+  }
+}

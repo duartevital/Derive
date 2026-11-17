@@ -1,0 +1,25 @@
+{
+  "pair": "halo-combat-evolved-2001__misery-1987",
+  "a": "halo-combat-evolved-2001",
+  "b": "misery-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Halo's sci-fi war over a ring and Misery's single-room captivity of an author share only a loose sense of dread and a crash opening, and no specific idea survives the swap test.",
+    "evidence_a": "The ring-shaped artificial world",
+    "evidence_b": "Annie's snowbound farmhouse and Paul's typewriter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both open with a crash and build creeping dread, but that is too generic to anchor a line.",
+    "spoiler": false
+  }
+}

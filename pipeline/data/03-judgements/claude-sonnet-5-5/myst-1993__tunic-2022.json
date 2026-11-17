@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__tunic-2022",
+  "a": "myst-1993",
+  "b": "tunic-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Myst's stranger lands on an island with no stated goal and must gather torn journal pages. Tunic's fox wakes on a shore and gathers scattered manual pages. In both, how many pages you find decides how much truth you get.",
+    "evidence_a": "Myst's torn journal pages and the withheld central mystery",
+    "evidence_b": "Tunic's scattered manual pages and the fox waking on a shore",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Collecting scattered documents for backstory is common in exploration games, and the pairing between two puzzle-adventure games is fairly obvious.",
+    "spoiler": false
+  }
+}

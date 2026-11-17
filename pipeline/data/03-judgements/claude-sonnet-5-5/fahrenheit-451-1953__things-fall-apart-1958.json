@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__things-fall-apart-1958",
+  "a": "fahrenheit-451-1953",
+  "b": "things-fall-apart-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Fahrenheit 451's self-inflicted loss of books and Things Fall Apart's colonial erosion of Igbo custom share only a loose idea of a culture lost, and the causes, tone and protagonists' arcs differ.",
+    "evidence_a": "Montag, the fireman who burns books",
+    "evidence_b": "Okonkwo and the arrival of the missionaries",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Memory as preservation and who tells the story are different concerns, so the link is a vague gesture at cultural loss.",
+    "spoiler": false
+  }
+}

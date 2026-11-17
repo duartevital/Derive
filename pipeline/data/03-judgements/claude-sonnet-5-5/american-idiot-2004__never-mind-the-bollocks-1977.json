@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__never-mind-the-bollocks-1977",
+  "a": "american-idiot-2004",
+  "b": "never-mind-the-bollocks-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is loud, angry punk aimed at a national mood, which any punk pair would share, while the profiles diverge on staged rock-opera storytelling versus raw, storyless amateurism.",
+    "evidence_a": "Buoyant, snarling anger in American Idiot's suites",
+    "evidence_b": "The jackboot rhythm and sneering voice of Never Mind the Bollocks",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is the most obvious punk pairing, and any punk album would fit the same line.",
+    "spoiler": false
+  }
+}

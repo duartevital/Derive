@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-moon-is-a-harsh-mistress-1966",
+  "a": "madame-bovary-1857",
+  "b": "the-moon-is-a-harsh-mistress-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Madame Bovary's provincial boredom and debt-driven ruin share no specific idea with the lunar revolution's managed deception and hollow victory, so any link would be only generic bleakness or disillusion.",
+    "evidence_a": "Emma's credit-funded shopping and the merchant's power of attorney",
+    "evidence_b": "The fabricated chairman and the free lunch slogan",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both end in disillusion after a deception-laden pursuit, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

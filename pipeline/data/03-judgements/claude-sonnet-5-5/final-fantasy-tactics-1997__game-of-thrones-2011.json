@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-tactics-1997__game-of-thrones-2011",
+  "a": "final-fantasy-tactics-1997",
+  "b": "game-of-thrones-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether rulers can seize a throne without betraying the people, but that is the standard question of any medieval-style succession war, and the older-threat parallel only holds through FFT's late demon reveal.",
+    "evidence_a": "The black and white lions' succession war",
+    "evidence_b": "The Iron Throne contest between noble houses",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any grim feudal fantasy about a succession crisis would fit this line equally well.",
+    "spoiler": false
+  }
+}

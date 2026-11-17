@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__the-legend-of-zelda-the-wind-waker-2002",
+  "a": "kafka-on-the-shore-2002",
+  "b": "the-legend-of-zelda-the-wind-waker-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a boy and a place where time is suspended, but the Shikoku forest realm and the drowned castle serve different ideas, so the link rests on shared quest-fantasy setup.",
+    "evidence_a": "Forest village beyond the entrance stone",
+    "evidence_b": "Drowned castle suspended in time",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A frozen-time realm that a young hero must leave is a common fantasy device, and the two works use it for different purposes.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "her-2013__the-scarlet-letter-1850",
+  "a": "her-2013",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose threads, such as an unconventional love judged by others and a quiet ending, which fit many romances and neither work's specific handling.",
+    "evidence_a": "Theodore, who writes letters for strangers",
+    "evidence_b": "Hester Prynne's scarlet letter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Letters appear in both, but as a job in one and a brand of shame in the other, so the overlap is only a word.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-man-machine-1978__viva-la-vida-or-death-and-all-his-friends-2008",
+  "a": "the-man-machine-1978",
+  "b": "viva-la-vida-or-death-and-all-his-friends-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Kraftwerk's cool, repetitive robot satire and Coldplay's warm, communal revolutionary pageantry share only a loose political turn and a compact album form, and their moods and aesthetics point in opposite directions.",
+    "evidence_a": "Robots and the unmanned factory sound",
+    "evidence_b": "Flag-bearing crowd on a barricade",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both albums fold Cold War or war-era politics into accessible pop, but that is true of many albums.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "heroes-1977__of-mice-and-men-1937",
+  "a": "heroes-1977",
+  "b": "of-mice-and-men-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.749,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Heroes finds fragile joy beside a wall through oblique, improvised sound, while Of Mice and Men builds tender dread around an impossible dream, so the shared ideas of hope amid hardship stay generic.",
+    "evidence_a": "The wall and a kiss at its foot",
+    "evidence_b": "Rabbits and the small farm dream",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hope held against a barrier is too broad, and the moods differ: weary optimism against foreclosed inevitability.",
+    "spoiler": false
+  }
+}

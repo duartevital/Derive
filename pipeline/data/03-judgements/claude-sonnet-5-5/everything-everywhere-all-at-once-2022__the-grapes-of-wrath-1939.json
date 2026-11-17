@@ -1,0 +1,25 @@
+{
+  "pair": "everything-everywhere-all-at-once-2022__the-grapes-of-wrath-1939",
+  "a": "everything-everywhere-all-at-once-2022",
+  "b": "the-grapes-of-wrath-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a resilient mother and small acts of kindness amid hardship, but one is a frantic multiverse comedy about meaninglessness and the other a social-realist protest about economic dispossession, so no specific shared idea survives the swap test.",
+    "evidence_a": "Evelyn choosing her daughter Joy over infinite alternate lives",
+    "evidence_b": "Ma Joad's widening loyalty from kin to strangers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Immigrant and migrant families under economic pressure with a matriarch holding the family together is a common pairing and too generic to justify a line.",
+    "spoiler": false
+  }
+}

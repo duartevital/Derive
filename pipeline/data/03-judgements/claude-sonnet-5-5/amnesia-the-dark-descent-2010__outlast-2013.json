@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__outlast-2013",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.87,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared dwindling light source and helpless hide-and-flee play is the defining pattern of first-person survival horror, so another game of that kind would fit equally well.",
+    "evidence_a": "Flickering lantern and dwindling oil",
+    "evidence_b": "Night-vision camcorder with draining batteries",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Outlast is widely seen as a direct descendant of Amnesia's formula, so the link is an obvious genre lineage, not a fresh insight.",
+    "spoiler": false
+  }
+}

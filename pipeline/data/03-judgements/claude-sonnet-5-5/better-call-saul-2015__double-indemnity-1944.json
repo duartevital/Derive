@@ -1,0 +1,25 @@
+{
+  "pair": "better-call-saul-2015__double-indemnity-1944",
+  "a": "better-call-saul-2015",
+  "b": "double-indemnity-1944",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Walter Neff opens already wounded, confessing into a dictaphone. Jimmy McGill's story opens on monochrome scenes of Gene, hiding in a mall bakery. The ruin is shown first, so the suspense lies in how the fall happens.",
+    "evidence_a": "Black-and-white flash-forwards of Gene in the mall bakery",
+    "evidence_b": "Neff's wounded dictaphone confession that opens the story",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Opening on the aftermath is a common device, and the two frames differ since Neff's confession narrates the whole story while Gene's scenes are a separate timeline.",
+    "spoiler": false
+  }
+}

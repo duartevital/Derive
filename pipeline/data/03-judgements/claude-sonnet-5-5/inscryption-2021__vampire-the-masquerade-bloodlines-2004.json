@@ -1,0 +1,25 @@
+{
+  "pair": "inscryption-2021__vampire-the-masquerade-bloodlines-2004",
+  "a": "inscryption-2021",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn a cost into a game mechanic, but Inscryption's sacrificed cards and Bloodlines' humanity meter work differently, and the link is mostly shared genre-level game design plus dark tone.",
+    "evidence_a": "Sacrificing creatures to summon stronger ones",
+    "evidence_b": "The humanity meter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many dark games make power cost something, so the pairing is too loose to tell a reader anything specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "american-beauty-1999__yes-minister-1980",
+  "a": "american-beauty-1999",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are dry satires of respectable institutions, but American Beauty's suburban imprisonment and Yes Minister's bureaucratic obstruction share only a general tone of cynicism, not a specific idea.",
+    "evidence_a": "The suburban street with bars and frames boxing in the protagonist",
+    "evidence_b": "Closed office doors and circular jargon-laden speeches",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Acid satire and false fronts describe countless comedies, so the link is generic and would hold for many other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__psycho-1960",
+  "a": "chinatown-1974",
+  "b": "psycho-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Their shared family-secret and late-reveal structure is generic to mystery thrillers, and the specifics diverge: Chinatown is about civic corruption and powerless competence, Psycho about a divided self and voyeurism.",
+    "evidence_a": "Noah Cross and the hidden parentage of the girl",
+    "evidence_b": "Norman Bates and the house on the hill",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both films hinge on a corrupted parent-child bond hidden behind a respectable surface, but this is too loose to pass the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "matilda-1988__robocop-1987",
+  "a": "matilda-1988",
+  "b": "robocop-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both deliver cartoonish cruelty with a straight face and a satisfying comeuppance, but that is a common comic-revenge pattern and the tones differ too much (children's fable versus gory satire) for a specific shared idea.",
+    "evidence_a": "Miss Trunchbull's absurd punishments such as the nail-lined closet",
+    "evidence_b": "RoboCop's gory, deadpan satire of corporate Detroit",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared gleeful-vengeance mood fits many revenge comedies and would hold for swapped works of the same type.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "gullivers-travels-1726__the-stanley-parable-2013",
+  "a": "gullivers-travels-1726",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan delivery of absurdity is the only real overlap, and it is shared with countless satires, while the structures, targets and questions differ.",
+    "evidence_a": "Gulliver's straight-faced ship's-log narration",
+    "evidence_b": "The Narrator's dry commentary on Stanley, employee 427",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan tone is generic to satire, and the satirical targets (human vice versus authored choice) do not match.",
+    "spoiler": false
+  }
+}

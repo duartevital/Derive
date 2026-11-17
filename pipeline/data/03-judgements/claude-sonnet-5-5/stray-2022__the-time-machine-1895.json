@@ -1,0 +1,25 @@
+{
+  "pair": "stray-2022__the-time-machine-1895",
+  "a": "stray-2022",
+  "b": "the-time-machine-1895",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a far-future world left over from humanity, with a small lost companion, which is shared setting and genre. The handling differs: one is a tender inheritance by machines, the other a class parable about idle people and underground labor.",
+    "evidence_a": "Robots rebuilding human slums in the walled city",
+    "evidence_b": "Eloi and Morlocks in the year 802,701",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Any post-human or post-apocalyptic pair would match this description equally well.",
+    "spoiler": false
+  }
+}

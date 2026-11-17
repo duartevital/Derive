@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-unicorn-1968__the-office-2005",
+  "a": "the-last-unicorn-1968",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Comic bumbling with an undercurrent of ache is the closest overlap, but it is a broad tonal category and the two sets of concrete elements (a bumbling conjurer, an oblivious boss) do not share a specific idea.",
+    "evidence_a": "Schmendrick, the bumbling conjurer",
+    "evidence_b": "Michael Scott, the oblivious boss",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Tender comedy with an undercurrent of sadness fits many works, so naming a failed magician and a clueless boss does not make the link specific.",
+    "spoiler": false
+  }
+}

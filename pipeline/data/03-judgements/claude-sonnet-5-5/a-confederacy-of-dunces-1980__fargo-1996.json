@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__fargo-1996",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "fargo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are regional comedies of petty chaos with local speech, but Ignatius's florid, self-deluded farce and Fargo's deadpan dread over a failing kidnapping scheme differ in tone and structure, so the link stays at genre and setting.",
+    "evidence_a": "Ignatius's ornate declamation in New Orleans",
+    "evidence_b": "Deadpan Midwestern understatement around the woodchipper",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pair of regional dark comedies with incompetent characters would fit this link equally well.",
+    "spoiler": false
+  }
+}

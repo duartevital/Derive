@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__the-good-place-2016",
+  "a": "brave-new-world-1932",
+  "b": "the-good-place-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a life with every wish granted and no suffering still worth having? The World State calms its citizens with soma. The afterlife neighborhood has Janet, a guide who can produce anything.",
+    "evidence_a": "The soothing drug soma in the World State",
+    "evidence_b": "Janet, the artificial guide who can produce anything, in the afterlife neighborhood",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The Good Place only reaches its doubts about paradise late and treats them gently, while Brave New World treats comfort as chilling from the start, so the shared question is handled in different registers.",
+    "spoiler": false
+  }
+}

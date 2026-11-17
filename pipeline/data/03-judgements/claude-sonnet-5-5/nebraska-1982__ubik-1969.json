@@ -1,0 +1,25 @@
+{
+  "pair": "nebraska-1982__ubik-1969",
+  "a": "nebraska-1982",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Faith against the evidence appears in both, but Nebraska's closing vignettes of hedged belief and Ubik's spray can sold on a promise are handled in opposite ways, so the link is too loose to hold.",
+    "evidence_a": "The closing vignettes of small, hedged faith",
+    "evidence_b": "The Ubik aerosol spray can",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Nebraska's faith is sincere and human while Ubik's is satirical and commercial, so the shared idea only exists at the level of the word faith.",
+    "spoiler": false
+  }
+}

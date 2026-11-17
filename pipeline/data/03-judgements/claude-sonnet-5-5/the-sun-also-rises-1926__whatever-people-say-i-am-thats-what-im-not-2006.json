@@ -1,0 +1,25 @@
+{
+  "pair": "the-sun-also-rises-1926__whatever-people-say-i-am-thats-what-im-not-2006",
+  "a": "the-sun-also-rises-1926",
+  "b": "whatever-people-say-i-am-thats-what-im-not-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow nightlife and scorn for posers, but Jake's numbed, restrained ache and the album's cocky, jittery, detail-packed swagger differ in mood and style, so the overlap is only a shared subject of night-out drifting.",
+    "evidence_a": "Jake's café-and-drinking nights in Paris",
+    "evidence_b": "The taxi-and-dance-floor night out in the northern city",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared nightlife setting and loose, unresolved structure fit many works, and the tones are opposed.",
+    "spoiler": false
+  }
+}

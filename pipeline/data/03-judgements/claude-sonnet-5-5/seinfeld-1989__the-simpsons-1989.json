@@ -1,0 +1,25 @@
+{
+  "pair": "seinfeld-1989__the-simpsons-1989",
+  "a": "seinfeld-1989",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both reset to a status quo each episode, but that is standard sitcom structure, and the tone differs: Seinfeld refuses sentiment on principle while The Simpsons keeps affection beneath the satire.",
+    "evidence_a": "Seinfeld's no hugging, no learning rule",
+    "evidence_b": "The Simpsons' floating timeline and reset to status quo",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Episodic reset and non-aging characters describe nearly every long-running sitcom, so the link is only genre and shared 1989 launch.",
+    "spoiler": false
+  }
+}

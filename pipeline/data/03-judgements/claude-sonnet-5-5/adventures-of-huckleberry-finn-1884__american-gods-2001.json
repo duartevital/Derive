@@ -1,0 +1,25 @@
+{
+  "pair": "adventures-of-huckleberry-finn-1884__american-gods-2001",
+  "a": "adventures-of-huckleberry-finn-1884",
+  "b": "american-gods-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Huck drifts downriver beside the con men posing as the Duke and the King. Shadow drifts the winter highways beside Wednesday, a grifting god. Deadpan humor and quiet stretches get broken by sudden violence.",
+    "evidence_a": "Huck on the raft with the false Duke and King",
+    "evidence_b": "Shadow travelling with the con-running Wednesday",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many American road stories pair a drifting protagonist with a charming grifter, so the link leans on a common picaresque pattern.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-office-2005__the-stanley-parable-2013",
+  "a": "the-office-2005",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared beige fluorescent office and deadpan silence is setting and genre, and the real ideas differ: The Office is about bonds that make dull work bearable, while The Stanley Parable is about authored choice.",
+    "evidence_a": "Beige cubicles and fluorescent light at Dunder Mifflin Scranton",
+    "evidence_b": "Employee 427's sterile office with identical corridors",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any office comedy or office-set satire would match the same look and deadpan tone, so the link rests on setting alone.",
+    "spoiler": false
+  }
+}

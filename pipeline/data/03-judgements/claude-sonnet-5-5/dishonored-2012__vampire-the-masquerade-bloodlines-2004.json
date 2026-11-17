@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__vampire-the-masquerade-bloodlines-2004",
+  "a": "dishonored-2012",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Corvo's kills in Dishonored quietly feed the city's plague and sway his allies, with no one calling them wrong. Bloodlines shows the same cost in a Humanity meter that changes what the vampire can say.",
+    "evidence_a": "Corvo's tracked killing and disruption tally that changes infestation and allies' loyalty",
+    "evidence_b": "the Humanity meter that alters dialogue and risks frenzy",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Morality meters that shape endings are common in games, so this is close to a shared mechanic rather than a shared idea, and Bloodlines' meter is explicit while Dishonored's is hidden.",
+    "spoiler": false
+  }
+}

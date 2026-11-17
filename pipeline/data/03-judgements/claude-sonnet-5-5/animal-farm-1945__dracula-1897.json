@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__dracula-1897",
+  "a": "animal-farm-1945",
+  "b": "dracula-1897",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread built from small accumulating signs is the only real overlap, and it is common to many slow-burn horror and fable stories, while the other ideas (altered records versus pooled records, revolution versus invasion) point in opposite directions.",
+    "evidence_a": "Painted commandments on the barn wall, repeatedly altered",
+    "evidence_b": "Dracula's letters, diaries and ship's log pooled against him",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Documents serve as tools of truth in one work and of control in the other, so the contrast is real but does not make a shared idea.",
+    "spoiler": false
+  }
+}

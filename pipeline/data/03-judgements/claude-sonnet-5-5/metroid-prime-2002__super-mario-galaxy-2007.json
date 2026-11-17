@@ -1,0 +1,25 @@
+{
+  "pair": "metroid-prime-2002__super-mario-galaxy-2007",
+  "a": "metroid-prime-2002",
+  "b": "super-mario-galaxy-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both gate progress behind collected items across a connected set of worlds, but that is a common game structure, and their moods (solitary unease versus buoyant whimsy) pull apart.",
+    "evidence_a": "Twelve scattered keys gating regions",
+    "evidence_b": "Hub ship gated by collected stars",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Collectible-gated progression is generic to many adventure games and says nothing distinctive about these two.",
+    "spoiler": false
+  }
+}

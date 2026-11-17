@@ -1,0 +1,25 @@
+{
+  "pair": "doki-doki-literature-club-2017__the-scarlet-letter-1850",
+  "a": "doki-doki-literature-club-2017",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hidden suffering behind a respectable or cheerful surface appears in both, but it is too generic, and the works differ in handling, since one is a meta-fictional trap and the other a public-shame allegory.",
+    "evidence_a": "Bubbly best friend's concealed depression",
+    "evidence_b": "The minister's unconfessed sin",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Concealed pain under a pleasant surface is true of many works, and the two treat it in unrelated ways.",
+    "spoiler": false
+  }
+}

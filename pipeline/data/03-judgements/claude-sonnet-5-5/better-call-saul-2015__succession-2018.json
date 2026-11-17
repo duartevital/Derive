@@ -1,0 +1,25 @@
+{
+  "pair": "better-call-saul-2015__succession-2018",
+  "a": "better-call-saul-2015",
+  "b": "succession-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ambition here is a plea for approval from someone who withholds it. Jimmy McGill keeps chasing the respect of his older brother Chuck. Logan Roy's children compete for a father who prizes his company over them.",
+    "evidence_a": "Jimmy McGill seeking respect from his older brother Chuck",
+    "evidence_b": "Logan Roy's children competing for a father who prizes the company over them",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Chuck is a brother and Logan is a father, and many family dramas tie ambition to unmet need for approval, so the link is fairly generic.",
+    "spoiler": false
+  }
+}

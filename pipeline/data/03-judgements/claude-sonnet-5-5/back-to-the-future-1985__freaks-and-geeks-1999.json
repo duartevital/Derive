@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__freaks-and-geeks-1999",
+  "a": "back-to-the-future-1985",
+  "b": "freaks-and-geeks-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both revisit a past decade in a small American town, but one idealises it with triumphant wish fulfilment and the other strips it of wins, so the shared idea is only setting and era.",
+    "evidence_a": "Marty's 1955 small town with its picket fences",
+    "evidence_b": "Lindsay and Sam's 1980 Michigan high school",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The pairing rests on period nostalgia and teenage protagonists, which many works share, and their tones and treatment of the past are opposite.",
+    "spoiler": false
+  }
+}

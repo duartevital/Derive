@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__the-jungle-1906",
+  "a": "chernobyl-2019",
+  "b": "the-jungle-1906",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Concealment makes ordinary workers pay with their bodies. At Chernobyl, firefighters are sent onto the reactor roof without being told about the radiation. In Packingtown, Jurgis and his fellow packers process diseased meat sold as pure.",
+    "evidence_a": "Firefighters exposed to invisible radiation on the reactor roof",
+    "evidence_b": "Jurgis and the Packingtown workers, diseased meat sold as pure",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Institutional corruption harming workers is a common theme, and the radiation and diseased meat are different kinds of hidden danger.",
+    "spoiler": false
+  }
+}

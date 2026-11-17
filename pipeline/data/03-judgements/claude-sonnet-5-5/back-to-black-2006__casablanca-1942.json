@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-black-2006__casablanca-1942",
+  "a": "back-to-black-2006",
+  "b": "casablanca-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair dry, sardonic wit with heartache in a smoky nocturnal bar setting, but that is a generic torch-song and noir register, and the self-destructive refusal of rescue in one has no counterpart in the other's sacrifice for a cause.",
+    "evidence_a": "Rueful, defiant narrator of \"Rehab\" and \"Back to Black\"",
+    "evidence_b": "Rick's cynical pose in his Casablanca nightclub",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry swagger over a lost love in a smoky bar would fit many noir films and torch albums, so the link is atmosphere only.",
+    "spoiler": false
+  }
+}

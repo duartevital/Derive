@@ -1,0 +1,25 @@
+{
+  "pair": "the-stranger-1942__war-and-peace-1869",
+  "a": "the-stranger-1942",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest idea is a calm indifferent universe putting human judgment in perspective, but it rests on Meursault's ending and differs in kind from Andrei's sky, and the styles and aims diverge too much.",
+    "evidence_a": "Meursault's final acceptance of the universe's indifference",
+    "evidence_b": "Andrei's vast calm sky above the battlefield",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Andrei's sky humbles ambition while Meursault's indifference is a hard-won freedom, so the shared idea is only superficial and depends on an ending.",
+    "spoiler": false
+  }
+}

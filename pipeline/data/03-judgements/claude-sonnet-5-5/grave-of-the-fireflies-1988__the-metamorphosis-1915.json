@@ -1,0 +1,25 @@
+{
+  "pair": "grave-of-the-fireflies-1988__the-metamorphosis-1915",
+  "a": "grave-of-the-fireflies-1988",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The aunt who resents two orphans as rice runs short turns cold without being a villain. Gregor's family does the same once he stops earning. Their care shrinks as his usefulness ends.",
+    "evidence_a": "The aunt's growing resentment as food runs short",
+    "evidence_b": "Gregor's family's fading affection once he can no longer earn",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The aunt is a relative resenting outsiders under wartime scarcity, while Gregor's family turns on its own provider, so the cause of the coldness differs.",
+    "spoiler": false
+  }
+}

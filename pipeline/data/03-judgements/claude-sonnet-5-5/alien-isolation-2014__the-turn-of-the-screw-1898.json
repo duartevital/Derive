@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__the-turn-of-the-screw-1898",
+  "a": "alien-isolation-2014",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow dread in an isolated, claustrophobic place, but that is generic horror, and one has a real unkillable hunter while the other turns on unverifiable perception.",
+    "evidence_a": "The motion tracker blip and hiding in a locker on Sevastopol station",
+    "evidence_b": "The governess seeing figures on the tower at Bly",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shared creeping dread and isolation fail the swap test, since any haunted house or stalker horror would fit equally well.",
+    "spoiler": false
+  }
+}

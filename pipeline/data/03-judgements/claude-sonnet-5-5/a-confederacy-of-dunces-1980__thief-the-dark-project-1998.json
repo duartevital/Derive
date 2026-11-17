@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__thief-the-dark-project-1998",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ignatius's farcical, florid medieval nostalgia in New Orleans and Garrett's wry, silent stealth in the City share only loose echoes of medieval imagery and cynicism, with no specific shared idea.",
+    "evidence_a": "Ignatius, who condemns the modern age while enjoying its comforts",
+    "evidence_b": "Garrett, the thief who steals only for loot",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap is surface-level, since a comic picaresque and a stealth heist sequence differ in mood, structure and aesthetic.",
+    "spoiler": false
+  }
+}

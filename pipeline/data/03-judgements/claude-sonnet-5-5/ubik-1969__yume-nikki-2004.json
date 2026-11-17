@@ -1,0 +1,25 @@
+{
+  "pair": "ubik-1969__yume-nikki-2004",
+  "a": "ubik-1969",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end on a brief ambiguous final image, but Ubik's decaying commercial reality and paranoia over who is dead differ in kind from Yume Nikki's withheld meaning and silent solitary wandering.",
+    "evidence_a": "Ubik's very short final section with one small object",
+    "evidence_b": "Yume Nikki's balcony-jump ending image",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "A short ambiguous ending is common, and it is the only point of contact between a plotted satire and a plotless exploration game.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "do-androids-dream-of-electric-sheep-1968__hannibal-2013",
+  "a": "do-androids-dream-of-electric-sheep-1968",
+  "b": "hannibal-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a hunter stay unlike the people he hunts? Deckard retires androids in a world that defines humans by empathy. Will Graham mentally enacts killers' crimes. That gift wears him down.",
+    "evidence_a": "Deckard, the bounty hunter who retires androids and relies on the empathy test",
+    "evidence_b": "Will Graham, who mentally enacts each killer's crimes",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Empathy plays opposite roles: in Dick's novel it separates human from machine, in Hannibal it is a psychological wound, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

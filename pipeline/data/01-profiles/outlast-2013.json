@@ -1,0 +1,81 @@
+{
+  "id": "outlast-2013",
+  "qid": "Q14838050",
+  "title": "Outlast",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Outlast",
+    "revision_id": 1385006768
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Witness without power",
+        "note": "The protagonist is a reporter who can only record, hide and run, so gathering evidence replaces any ability to fight back."
+      },
+      {
+        "label": "Institutional abuse of the vulnerable",
+        "note": "A private corporation's experiments on traumatised and comatose patients, descended from Cold War mind-control research, are the root of the carnage."
+      },
+      {
+        "label": "Truth costs the one who carries it",
+        "note": "Exposing the secret ends in the protagonist's possession and in a second witness uploading footage while warned of retaliation against his family."
+      },
+      {
+        "label": "Madness as both victim and threat",
+        "note": "The inmates are brutalised survivors of the experiments and also sadistic predators, including a self-appointed priest and a killer seeking a 'perfect bride'."
+      },
+      {
+        "label": "Religion and science as twin delusions",
+        "note": "A mad priest's apostle-and-salvation talk runs alongside a scientist's nanite creation born of dream therapy, and both lead the protagonist toward a false exit."
+      },
+      {
+        "label": "Escape that deepens the trap",
+        "note": "Each promised way out, such as the entrance, the elevator and the life-support shutdown, is engineered by someone else and drives the protagonist further in."
+      }
+    ],
+    "questions": [
+      "How far should someone go to expose a wrong when they cannot protect themselves from it?",
+      "Is the person who records atrocity complicit in it, or only a conduit for it?",
+      "When the people who suffered abuse become monstrous, who is responsible for what they do?"
+    ],
+    "mood": [
+      {
+        "label": "Helpless dread",
+        "note": "With no means of attack and almost no visibility, every dark corridor feels like a threat that can only be fled."
+      },
+      {
+        "label": "Sustained panic",
+        "note": "Pursuit, sudden shocks and audio warnings that an enemy has spotted the protagonist keep the nerves raw."
+      },
+      {
+        "label": "Revulsion",
+        "note": "Mutilated corpses, amputation and sexual violence make the atmosphere physically sickening."
+      },
+      {
+        "label": "Bleak futility",
+        "note": "Survival and discovery are repeatedly turned against the protagonist, and the ending is a black-out of screams."
+      }
+    ],
+    "aesthetic": "By default almost everything is pitch black, and the only sight comes from a narrow, grainy, green-tinted night-vision lens that drains a scarce battery. The setting is a decaying institution of stained walls, ransacked rooms, sewers and a sterile subterranean laboratory. Silence, laboured breathing and sudden loud stings alternate, and gore is close and graphic.",
+    "narrative": "A single night's descent runs from a tip-off through a sequence of captures, escapes and chases by distinct killers, with exposition delivered by scattered documents, recorded footage and the protagonist's brief notes. Answers about the corporation, the experiments and the ghost-like entity arrive late, and the guide figures are unreliable. It ends abruptly in a fade to black over screams and gunfire, and an overlapping prequel strand shows the tipster's own flight and the aftermath.",
+    "world": "A remote, derelict psychiatric hospital in the Colorado mountains, owned by an unethical corporation and overrun by escaped inmates after secret dream-therapy and nanotechnology experiments. Its corridors, cell blocks, sewers, chapel and hidden laboratory form a layered descent.",
+    "symbols": [
+      "Night-vision camcorder lens",
+      "Draining batteries",
+      "Hiding in lockers",
+      "Locked doors and elevators that descend",
+      "Crucified priest",
+      "Swarm-like ghost entity"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Night-vision image described as green-tinted and grainy (general knowledge of the look)",
+      "Sensory details such as laboured breathing and silence between stings, stained walls, and graphic gore described close up are inferred rather than stated",
+      "The 'sterile' look of the laboratory is inferred"
+    ]
+  }
+}

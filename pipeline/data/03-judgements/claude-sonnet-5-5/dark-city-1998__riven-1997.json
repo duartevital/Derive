@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__riven-1997",
+  "a": "dark-city-1998",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a made world with an edge, but Dark City is about identity and memory under alien keepers, while Riven is about a creator's tyranny and authorship, so the shared idea stays at the level of setting.",
+    "evidence_a": "The nightly rearranged city and the beach poster at the world's edge",
+    "evidence_b": "Gehn's decaying island world and the rift onto a starry void",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A constructed, bounded world run by a controlling maker is a common premise, and the works treat it very differently, one through memory and the other through authorship.",
+    "spoiler": false
+  }
+}

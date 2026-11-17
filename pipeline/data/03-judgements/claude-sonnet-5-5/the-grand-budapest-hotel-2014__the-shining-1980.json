@@ -1,0 +1,25 @@
+{
+  "pair": "the-grand-budapest-hotel-2014__the-shining-1980",
+  "a": "the-grand-budapest-hotel-2014",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use symmetrical interiors in a remote alpine hotel, but this is mostly shared setting and a famous stylistic lineage, and their moods, questions and purposes about the hotel diverge.",
+    "evidence_a": "The pink Grand Budapest Hotel's dollhouse symmetry",
+    "evidence_b": "The Overlook Hotel's symmetrical corridors and hedge maze",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing rests on a shared hotel setting and symmetry, which any reader would already assume, and offers no deeper shared idea.",
+    "spoiler": false
+  }
+}

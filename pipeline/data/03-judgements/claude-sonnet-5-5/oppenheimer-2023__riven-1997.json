@@ -1,0 +1,25 @@
+{
+  "pair": "oppenheimer-2023__riven-1997",
+  "a": "oppenheimer-2023",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The creator-responsibility overlap is generic to any maker-and-creation story, and the works differ sharply in mood, form and handling (a tense hearing drama versus a solitary puzzle exploration).",
+    "evidence_a": "Oppenheimer, builder of the bomb, asking whether a maker keeps a say over its use",
+    "evidence_b": "Gehn, who writes worlds into being and rules one by decree",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Gehn's tyranny over a world he authored is not the same moral position as Oppenheimer's remorse over a weapon used by the state, so the parallel is forced.",
+    "spoiler": false
+  }
+}

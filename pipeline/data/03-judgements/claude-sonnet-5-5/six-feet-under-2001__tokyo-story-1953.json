@@ -1,0 +1,25 @@
+{
+  "pair": "six-feet-under-2001__tokyo-story-1953",
+  "a": "six-feet-under-2001",
+  "b": "tokyo-story-1953",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a family around a death, but Six Feet Under chases intensity against mortality while Tokyo Story accepts drift and loss with restraint, so the handling differs.",
+    "evidence_a": "The Fisher family funeral home",
+    "evidence_b": "The mother's death in Tokyo Story",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared family and death subject matter is only a category, and the tone and approach are opposite.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "klara-and-the-sun-2021__life-of-pi-2001",
+  "a": "klara-and-the-sun-2021",
+  "b": "life-of-pi-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a faith need to be true to be worth holding? Klara, who knows little, makes the Sun her benefactor and bargains with it. Pi Patel practises three religions at once and treats belief as choosing the richer account.",
+    "evidence_a": "Klara treating the Sun as a living benefactor and bargaining with it",
+    "evidence_b": "Pi adopting three religions at once and framing faith as choosing the richer story",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Klara's faith is a naive inference from limited observation while Pi's is a deliberate preference between stories, so the two kinds of belief differ.",
+    "spoiler": false
+  }
+}

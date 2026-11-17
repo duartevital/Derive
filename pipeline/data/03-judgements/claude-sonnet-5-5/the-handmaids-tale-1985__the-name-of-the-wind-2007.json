@@ -1,0 +1,25 @@
+{
+  "pair": "the-handmaids-tale-1985__the-name-of-the-wind-2007",
+  "a": "the-handmaids-tale-1985",
+  "b": "the-name-of-the-wind-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Offred carries a name that marks her owner and hides her real one. Kote the innkeeper hides behind a false name. Each tells a first-person account of a past self that nobody can check.",
+    "evidence_a": "Offred, whose assigned name marks ownership and hides her real name",
+    "evidence_b": "Kote, the innkeeper's false name",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The names are hidden for opposite reasons, one imposed by a regime and one chosen for self-protection, so the parallel is thin.",
+    "spoiler": false
+  }
+}

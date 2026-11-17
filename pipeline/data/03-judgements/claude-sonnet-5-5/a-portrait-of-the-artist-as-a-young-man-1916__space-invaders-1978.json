@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__space-invaders-1978",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A coming-of-age novel about escaping institutions and an arcade shooter about an unwinnable siege share no specific idea, only loose echoes such as an open ending and a lone figure.",
+    "evidence_a": "Stephen's exile and vow at the close",
+    "evidence_b": "The lone cannon under the descending grid",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link, such as solitude against a looming mass, is metaphorical and would fit many works.",
+    "spoiler": false
+  }
+}

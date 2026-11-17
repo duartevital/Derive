@@ -1,0 +1,25 @@
+{
+  "pair": "the-forever-war-1974__the-left-hand-of-darkness-1969",
+  "a": "the-forever-war-1974",
+  "b": "the-left-hand-of-darkness-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mandella, a soldier whose heterosexuality slides from norm to marginal trait across centuries, is disliked for it. Genly Ai, the lone male envoy among ambisexual people, is called a pervert. The majority position becomes the oddity.",
+    "evidence_a": "Mandella disliked as heterosexuality becomes marginal over centuries",
+    "evidence_b": "Genly Ai, the lone permanently male envoy called a pervert",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are famous New Wave science fiction about sexuality, so the pairing is obvious and the mechanisms differ (social drift over time versus an alien biology).",
+    "spoiler": false
+  }
+}

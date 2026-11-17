@@ -1,0 +1,80 @@
+{
+  "id": "diablo-1996",
+  "qid": "Q220960",
+  "title": "Diablo",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Diablo_(video_game)",
+    "revision_id": 1384321888
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Containing evil inside yourself",
+        "note": "The protagonist ends by driving the captured essence of the Lord of Terror into their own forehead, so victory is a transfer of the threat into the victor rather than its removal."
+      },
+      {
+        "label": "Corruption of rulers and faith",
+        "note": "A king is possessed and sent to wage war, an archbishop is manipulated into freeing the prisoner, and a prince's nightmares populate the catacombs, so evil enters through trusted authority and family."
+      },
+      {
+        "label": "Forgotten vigilance",
+        "note": "A prison for a demon is built, its purpose is forgotten over generations, a town grows beside it, and rebuilding the monastery as a cathedral releases what was sealed."
+      },
+      {
+        "label": "Descent through layered underworld",
+        "note": "The lone hero moves downward from church to catacombs to caves to Hell, each tier with its own creatures and spatial character."
+      },
+      {
+        "label": "Abandoned community under siege",
+        "note": "With no king, law or army, a town of fear and nighttime abductions is left to a few remaining villagers who offer help to one outsider."
+      },
+      {
+        "label": "Scarcity, gambling and accumulation",
+        "note": "Power comes from unidentified magical objects, rare unique drops and decaying equipment, so the loop is hunting, repairing and recharging."
+      }
+    ],
+    "questions": [
+      "Can evil be defeated by someone who must absorb it to end it?",
+      "What happens when the guardians of a prison forget why it was built?",
+      "Is a lone outsider's victory worth the cost when the community has already collapsed?"
+    ],
+    "mood": [
+      {
+        "label": "Oppressive dread",
+        "note": "A fearful town, a descent into ever deeper tiers and a hostile moody score keep the atmosphere threatening and claustrophobic."
+      },
+      {
+        "label": "Compulsive acquisitiveness",
+        "note": "Randomised rewards and rare gold-marked objects pull the experience toward one more descent for a better find."
+      },
+      {
+        "label": "Lonely resolve",
+        "note": "A single nameless hero faces the horror alone, with only a few townsfolk offering support."
+      },
+      {
+        "label": "Tragic fatalism",
+        "note": "The ending turns the triumphant act into a possession, and the slain demon reverts to a lifeless prince."
+      }
+    ],
+    "aesthetic": "Dark, gothic-medieval interiors of stone corridors, closed chambers and cave systems, lit in small pools against heavy blackness. Colour is used functionally, with white, blue and gold marking the rarity of objects, and a restrained, moody, ambient score underlies the tense, clicking pace of combat. Density is high in clutter and monsters but sparse in warmth, and Hell is the final palette shift.",
+    "narrative": "The work begins with arrival at a besieged town and proceeds as a single steady descent through four themed tiers, with the backstory revealed gradually through optional quests and the few remaining townsfolk. The layout and the set of tasks are reshuffled on each attempt, so the path varies while the destination stays fixed. It ends with confrontation with a possessed king, a corrupt archbishop and finally the demon, then a grim act of self-binding.",
+    "world": "A fictional medieval kingdom whose small town sits above a buried monastery-cathedral and a labyrinth leading to Hell, within a larger cosmos of eternal war between angels and demons and the human world caught between.",
+    "symbols": [
+      "Crystal prison holding a demon",
+      "Stone cathedral over a buried prison",
+      "Stairs descending into labyrinths",
+      "Gold-marked rare items",
+      "Forehead embedded with a gem",
+      "Skeletal king reanimated"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Hell's palette shift as the final visual change is inferred, not stated.",
+      "Lighting in small pools against blackness and the clicking combat pace come from general knowledge of the work's look."
+    ]
+  }
+}

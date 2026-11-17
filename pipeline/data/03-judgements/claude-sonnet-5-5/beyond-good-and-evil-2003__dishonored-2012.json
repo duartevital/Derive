@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__dishonored-2012",
+  "a": "beyond-good-and-evil-2003",
+  "b": "dishonored-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature corrupt regimes, stealth infiltration and extracted energy, but these are genre and setting overlaps, and the specific mechanisms differ (alien possession versus a deliberately imported plague).",
+    "evidence_a": "Alpha Sections regime feeding abducted citizens to the aliens",
+    "evidence_b": "Plague imported to thin the poor, whale oil extraction",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many dystopian stealth games pair a lying regime with a resource drawn from living things, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "highway-61-revisited-1965__never-mind-the-bollocks-1977",
+  "a": "highway-61-revisited-1965",
+  "b": "never-mind-the-bollocks-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Dylan's cawing voice in \"Like a Rolling Stone\" asks a fallen person how it feels. Rotten's snarl over the jackboot rhythm of \"Holidays in the Sun\" sneers at the world. Rough, loose playing is the point in both.",
+    "evidence_a": "The jeering voice of \"Like a Rolling Stone\" asking the fallen person how it feels",
+    "evidence_b": "Rotten's sneering half-sung voice over the jackboot rhythm of \"Holidays in the Sun\"",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is the familiar folk-rock to punk lineage, and Dylan's break was with folk tradition while the Pistols defied institutions, so the sneer is a thin common ground.",
+    "spoiler": false
+  }
+}

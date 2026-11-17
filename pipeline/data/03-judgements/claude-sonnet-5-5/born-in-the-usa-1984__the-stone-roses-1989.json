@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__the-stone-roses-1989",
+  "a": "born-in-the-usa-1984",
+  "b": "the-stone-roses-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair bright, anthemic music with an undertone of ache, but Springsteen's gloss carries bleak stories of layoffs and veterans while the Stone Roses' sunlit swagger is about self-belief, so the shared idea stays generic.",
+    "evidence_a": "Bright synth anthems over lyrics about layoffs and abandoned veterans",
+    "evidence_b": "Chiming guitars and deadpan swagger with pastoral wistfulness",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Joyful sound over sadness, or anthem craft, describes many rock albums, and the two diverge on theme, sound and ending.",
+    "spoiler": false
+  }
+}

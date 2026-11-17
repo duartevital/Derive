@@ -1,0 +1,25 @@
+{
+  "pair": "battlestar-galactica-2004__gone-girl-2012",
+  "a": "battlestar-galactica-2004",
+  "b": "gone-girl-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Paranoia and shifting sympathy appear in both, but Galactica's hidden Cylon enemies and Gone Girl's curated marriage narrators are different mechanisms, so the overlap is only a generic mood.",
+    "evidence_a": "Sleeper agent who does not know she is one",
+    "evidence_b": "Forged diary and unreliable narrators",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Many thrillers share paranoia and shifting sympathy, so this link would hold for countless other pairings.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__things-fall-apart-1958",
+  "a": "a-christmas-carol-1843",
+  "b": "things-fall-apart-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Scrooge's greed and Okonkwo's fear of weakness are both self-defeating compulsions, but the handling, the tone and the stakes differ so much that the link is only a loose resemblance.",
+    "evidence_a": "Scrooge, who hoards gold and is shown his unmourned grave",
+    "evidence_b": "Okonkwo, whose hardness is built as the inverse of his idle father",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many tragedies and moral tales show a man ruined by a defining flaw, and here one work offers redemption while the other denies it.",
+    "spoiler": false
+  }
+}

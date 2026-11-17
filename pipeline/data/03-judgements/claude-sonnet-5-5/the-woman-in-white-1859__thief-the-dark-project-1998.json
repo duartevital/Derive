@@ -1,0 +1,25 @@
+{
+  "pair": "the-woman-in-white-1859__thief-the-dark-project-1998",
+  "a": "the-woman-in-white-1859",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Only a generic shared creeping dread links a Victorian testimony-driven legal mystery with a stealth heist game about factions, so the connection is category-level and fails the swap test.",
+    "evidence_a": "The woman in white and the anonymous warning letter",
+    "evidence_b": "Garrett's shadowed City and haunted districts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread appears in countless gothic and horror works, and nothing concrete ties these two mechanisms of dread together.",
+    "spoiler": false
+  }
+}

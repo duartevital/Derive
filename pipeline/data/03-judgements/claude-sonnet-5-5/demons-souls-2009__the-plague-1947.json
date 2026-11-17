@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__the-plague-1947",
+  "a": "demons-souls-2009",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a stoic, grim endurance, but this is a general tone. Demon's Souls drives it with repeated death and mastery. The Plague drives it with routine duty in a sealed town. The two share no specific idea.",
+    "evidence_a": "Stoic austerity of Boletaria's fog",
+    "evidence_b": "Dr. Rieux's dutiful grinding work in sealed Oran",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Stoic grimness in the face of overwhelming catastrophe fits many bleak works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

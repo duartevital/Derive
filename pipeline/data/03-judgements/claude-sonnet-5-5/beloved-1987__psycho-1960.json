@@ -1,0 +1,25 @@
+{
+  "pair": "beloved-1987__psycho-1960",
+  "a": "beloved-1987",
+  "b": "psycho-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a house where the past occupies the living is common to haunted-house stories, and the Psycho side of it rests on a late reveal.",
+    "evidence_a": "124, the house where Beloved's presence swells",
+    "evidence_b": "The Bates house above the motel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any haunted-house or possessive-parent story would fit the same line, and Psycho's dead parent is only revealed at the end.",
+    "spoiler": false
+  }
+}

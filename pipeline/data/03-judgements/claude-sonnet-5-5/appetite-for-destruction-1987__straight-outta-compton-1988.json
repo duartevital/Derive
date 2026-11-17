@@ -1,0 +1,25 @@
+{
+  "pair": "appetite-for-destruction-1987__straight-outta-compton-1988",
+  "a": "appetite-for-destruction-1987",
+  "b": "straight-outta-compton-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Raw Los Angeles street life becomes testimony aimed against a polished scene. Appetite for Destruction sets its drink and needle grit against bland, commercial rock. Straight Outta Compton sets Compton, claimed as a threat, against dance rap.",
+    "evidence_a": "The band's drink and needle street testimony against bland commercial rock",
+    "evidence_b": "Compton claimed as a threat, turning away from dance oriented rap",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Raw street authenticity against a polished mainstream is a common pose in rock and rap, and the two albums differ in genre, subject and politics, since one is about self-destruction and the other about police and territory.",
+    "spoiler": false
+  }
+}

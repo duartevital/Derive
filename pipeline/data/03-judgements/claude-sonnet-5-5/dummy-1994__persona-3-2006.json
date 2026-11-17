@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__persona-3-2006",
+  "a": "dummy-1994",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread and melancholy are the only overlap, and they are too generic, since Dummy's cold, empty isolation differs from Persona 3's warm school-life bonds and plot-driven countdown.",
+    "evidence_a": "Dummy's spy-film dread and wide silence",
+    "evidence_b": "Persona 3's full-moon calendar and the tower climb",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Shared dread and melancholy would fit countless works, and the two differ in warmth, structure and plot.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-unicorn-1968__the-wonderful-wizard-of-oz-1900",
+  "a": "the-last-unicorn-1968",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a road quest gathering companions and a stage-trick magician, but Schmendrick finds real power while Oz's wizard stays a humbug, and the moods (elegiac ache versus plain homecoming) diverge, so no specific shared idea holds.",
+    "evidence_a": "Schmendrick, the bumbling conjurer with cheap tricks",
+    "evidence_b": "The Wizard behind the screen using illusions",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fake magicians and companion-gathering quests are common fairy-tale staples, and the Oz wizard's exposure is a mid-book reveal.",
+    "spoiler": false
+  }
+}

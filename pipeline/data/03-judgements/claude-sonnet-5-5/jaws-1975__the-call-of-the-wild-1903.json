@@ -1,0 +1,25 @@
+{
+  "pair": "jaws-1975__the-call-of-the-wild-1903",
+  "a": "jaws-1975",
+  "b": "the-call-of-the-wild-1903",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both put humans against a hostile natural setting, but Jaws is about a town suppressing a danger while The Call of the Wild is about a dog shedding civilization, so no specific shared idea holds.",
+    "evidence_a": "Mayor suppressing the shark danger to protect summer tourism",
+    "evidence_b": "Buck stripped of domestication on the Klondike trail",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nature versus man is generic and the two works treat it in opposite directions.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mafia-2002__yakuza-0-2015",
+  "a": "mafia-2002",
+  "b": "yakuza-0-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is loyalty to a criminal patron in a period-styled underworld, which fits most organised crime stories, and the tones differ sharply (fatalistic confession against operatic comic excess).",
+    "evidence_a": "Tommy's patron Salieri ordering his own men killed",
+    "evidence_b": "Oath brotherhood and the fight over the empty lot",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any crime saga about loyalty and betrayal in a nostalgic era would fit this link equally well.",
+    "spoiler": false
+  }
+}

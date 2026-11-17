@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__the-good-place-2016",
+  "a": "demons-souls-2009",
+  "b": "the-good-place-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Demon's Souls tying conduct to world difficulty and The Good Place's moral score both quantify morality, but one treats it as a mechanic and the other satirizes it, so the shared idea is too thin.",
+    "evidence_a": "World tendency shifting with kindness and cruelty",
+    "evidence_b": "Numerical moral score",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The moral tally in Demon's Souls is a hidden game mechanic, while The Good Place interrogates scoring itself, so the handling is not comparable.",
+    "spoiler": false
+  }
+}

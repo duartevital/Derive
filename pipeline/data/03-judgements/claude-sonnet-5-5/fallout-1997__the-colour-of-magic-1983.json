@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__the-colour-of-magic-1983",
+  "a": "fallout-1997",
+  "b": "the-colour-of-magic-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Fallout's cheerful mascot satire over a ruined world and the Discworld's affectionate genre parody share only a comic register, while their structure, stakes and tone of dread versus zaniness differ.",
+    "evidence_a": "smiling vault mascot over nuclear ruin",
+    "evidence_b": "Rincewind and Twoflower's parodic quest",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Satire of genre or era is common, and the two works pursue it in opposite moods, grim dread versus breathless zaniness.",
+    "spoiler": false
+  }
+}

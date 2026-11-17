@@ -1,0 +1,25 @@
+{
+  "pair": "the-good-place-2016__the-idiot-1869",
+  "a": "the-good-place-2016",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve testing goodness among flawed people, but The Good Place treats morality as learnable and optimistic while The Idiot's Prince Myshkin is a doomed innocent, so the shared idea is only a broad moral-testing category.",
+    "evidence_a": "Eleanor and the numerical moral score",
+    "evidence_b": "Prince Myshkin among egoistic society",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two reach opposite conclusions about whether goodness can work, in opposite moods, so the link is superficial.",
+    "spoiler": false
+  }
+}

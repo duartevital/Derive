@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__system-shock-2-1999",
+  "a": "alien-isolation-2014",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.877,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is derelict-station survival horror with scarce resources and corporate neglect, which is genre, while Isolation's unkillable hunter and SS2's betraying guide and hive differ in how they work.",
+    "evidence_a": "Rotting Sevastopol station and the motion tracker",
+    "evidence_b": "Derelict ship overrun by biomass, with rationed ammunition",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Another sci-fi survival horror on a derelict station would fit the same description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

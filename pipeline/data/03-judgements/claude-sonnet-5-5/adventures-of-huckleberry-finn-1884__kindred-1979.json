@@ -1,0 +1,25 @@
+{
+  "pair": "adventures-of-huckleberry-finn-1884__kindred-1979",
+  "a": "adventures-of-huckleberry-finn-1884",
+  "b": "kindred-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use a plain first-person voice to report slavery's cruelty, but Huck's naive irony and Dana's reportorial calm do different work, so the link is mostly shared subject matter.",
+    "evidence_a": "Huck's naive, deadpan first-person voice",
+    "evidence_b": "Dana's plain, reportorial first-person voice",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Plain narration of slavery is common to many works, and the two voices differ in kind: comic and unknowing in one, grim and fully aware in the other.",
+    "spoiler": false
+  }
+}

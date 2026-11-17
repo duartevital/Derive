@@ -1,0 +1,82 @@
+{
+  "id": "space-invaders-1978",
+  "qid": "Q220665",
+  "title": "Space Invaders",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Space_Invaders",
+    "revision_id": 1385967090
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Defeat is built in",
+        "note": "The descending formation can never be permanently beaten: clearing it only brings a new wave that starts lower, so the best outcome is a postponed loss measured in points."
+      },
+      {
+        "label": "Kill or be killed",
+        "note": "Targets fire back and advance, so survival depends on shooting everything that moves rather than racing a clock."
+      },
+      {
+        "label": "Fragile cover erodes",
+        "note": "Stationary shelters protect the lone defender but are worn away from above, and the defender can also damage them from beneath by firing."
+      },
+      {
+        "label": "Faceless mass with quirks",
+        "note": "The enemy is a uniform grid moving as one body, yet the small rows of pixelated figures carry a rudimentary personality."
+      },
+      {
+        "label": "Escalation through reduction",
+        "note": "As the formation is thinned it speeds up, so each success makes the next moments more dangerous."
+      },
+      {
+        "label": "Compulsion and the score",
+        "note": "A single abstract number is the only reward, which keeps people returning for one more attempt."
+      }
+    ],
+    "questions": [
+      "If a struggle cannot be won, only prolonged, what is the point of fighting it well?",
+      "Does each success against a mass threat make the next danger worse?",
+      "Is a lone defender behind eroding cover protected or merely delayed?"
+    ],
+    "mood": [
+      {
+        "label": "Mounting panic",
+        "note": "A steady pulse quickens as the enemy thins and closes in, producing a heartbeat-like dread."
+      },
+      {
+        "label": "Tense compulsion",
+        "note": "Short, sharp rounds ending in failure create a pull to try again immediately."
+      },
+      {
+        "label": "Stark solitude",
+        "note": "One small figure at the bottom faces a looming, relentless mass above with no dialogue or reprieve."
+      },
+      {
+        "label": "Austere playfulness",
+        "note": "The tiny, comical figures lend a cheerful oddness to an otherwise grim contest."
+      }
+    ],
+    "aesthetic": "Bright, blocky, low-resolution shapes glow against a black void, arranged in rigid grids with sparse empty space. The sound is a short four-note bass loop that accelerates, punctuated by blips and bursts of effects, with no silence-filling ornament beyond that.",
+    "narrative": "There is no story beyond a repeating situation: a rigid formation steps sideways, drops a row at each edge, and shoots back. Each cleared wave resets lower and harder in a loop with no ending, so the arc is a rising curve of tempo and pressure that terminates only when the invaders reach the bottom or the defender's lives run out. A rare bonus craft crossing the top is the only interruption.",
+    "world": "A bare black field with a lone cannon sliding along the bottom edge beneath a descending alien armada, with a few crumbling shelters between them. It is an abstract, sealed arena of invasion drawn from science-fiction tales of alien attack.",
+    "symbols": [
+      "descending grid of aliens",
+      "lone horizontal cannon",
+      "crumbling shelters",
+      "accelerating four-note pulse",
+      "bonus craft crossing the top",
+      "pixelated alien silhouette"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Black background and bright, blocky colour/glow of the visuals",
+      "The four-note loop being a bass line and the specific sound effects like blips and bursts",
+      "No dialogue or story text",
+      "Rounds ending quickly in failure producing urge to retry (partly implied by ending-faster-than-timer text)"
+    ]
+  }
+}

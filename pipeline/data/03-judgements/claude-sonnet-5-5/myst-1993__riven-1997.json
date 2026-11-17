@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__riven-1997",
+  "a": "myst-1993",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does writing a world make you answerable for the people inside it? Myst leaves two brothers trapped in the red and blue prison books. Riven shows Gehn ruling a world he wrote by decree.",
+    "evidence_a": "The red and blue prison books holding the two brothers",
+    "evidence_b": "Gehn, who rules a world he wrote into being by decree",
+    "specificity": 4,
+    "surprise": 1,
+    "critic_objection": "These are two games from the same series and studio, so the shared question of creator responsibility follows from the shared setting more than from an independent idea.",
+    "spoiler": false
+  }
+}

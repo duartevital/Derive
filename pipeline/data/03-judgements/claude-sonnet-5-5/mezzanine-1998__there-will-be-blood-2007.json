@@ -1,0 +1,25 @@
+{
+  "pair": "mezzanine-1998__there-will-be-blood-2007",
+  "a": "mezzanine-1998",
+  "b": "there-will-be-blood-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Mezzanine's sealed, bass-heavy dread and the film's dissonant-string menace are both ominous, but that is a generic shared unease, and nothing concrete links an album of sampled fragments to a story of oil and ambition.",
+    "evidence_a": "Heavy bass and murky enclosed textures",
+    "evidence_b": "Dissonant orchestral strings under the oil-boom setting",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread is shared by countless dark works, and the sources of it (sampled bass versus orchestral strings) are quite different.",
+    "spoiler": false
+  }
+}

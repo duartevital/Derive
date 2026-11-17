@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__breaking-bad-2008",
+  "a": "bojack-horseman-2014",
+  "b": "breaking-bad-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does having a reason excuse the harm? BoJack, whose abusive parents explain his self-destruction, is still held to account. Walter White keeps pointing to his family as his motive. The story keeps testing that claim.",
+    "evidence_a": "BoJack, whose abusive, alcoholic parents explain his self-destruction without excusing it",
+    "evidence_b": "Walter White citing his family as the motive for cooking meth",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two excuses differ in kind (inherited trauma versus provision for family), and many antihero dramas test their lead's self-justification in the same way.",
+    "spoiler": false
+  }
+}

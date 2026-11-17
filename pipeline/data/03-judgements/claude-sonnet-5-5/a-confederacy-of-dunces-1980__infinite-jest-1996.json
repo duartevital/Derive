@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__infinite-jest-1996",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "infinite-jest-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is standing back from your age wisdom or a defense? Ignatius condemns modern life while gorging on its doughnuts and hot dogs. The Boston recovery house asks ironic minds to accept worn slogans sincerely.",
+    "evidence_a": "Ignatius, who condemns the present while gorging on its doughnuts and hot dogs",
+    "evidence_b": "The Boston recovery house asking ironic minds to accept worn slogans sincerely",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Ignatius's scorn is pompous medieval moralizing, not the self-aware irony of Infinite Jest, so the shared question is a loose fit.",
+    "spoiler": false
+  }
+}

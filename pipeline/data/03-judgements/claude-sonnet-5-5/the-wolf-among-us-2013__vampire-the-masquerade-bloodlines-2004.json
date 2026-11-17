@@ -1,0 +1,25 @@
+{
+  "pair": "the-wolf-among-us-2013__vampire-the-masquerade-bloodlines-2004",
+  "a": "the-wolf-among-us-2013",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Bigby Wolf, a former predator now serving as sheriff, is judged by neighbors for every act of force. Bloodlines turns the same pressure into a humanity meter that changes what the vampire newcomer can say.",
+    "evidence_a": "Bigby Wolf, ex-predator turned law officer, judged by his community",
+    "evidence_b": "The humanity meter that limits dialogue and risks frenzy",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Hidden monster societies in a noir city are a shared setting, and the two handle the beast differently: one is about reputation, the other a tracked resource.",
+    "spoiler": false
+  }
+}

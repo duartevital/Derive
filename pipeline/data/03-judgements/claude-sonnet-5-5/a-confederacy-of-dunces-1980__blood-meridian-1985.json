@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__blood-meridian-1985",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "blood-meridian-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic picaresques with a learned, grandiloquent figure, but one is farce about a deluded slacker and the other is cosmic carnage, so the overlap is only genre and shape.",
+    "evidence_a": "Ignatius's pompous medievalist declamations",
+    "evidence_b": "The judge's set-piece speeches on war",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The erudite blowhard and the picaresque form are shared, but the tone, stakes and handling of the philosophy are opposite, so no specific idea connects them.",
+    "spoiler": false
+  }
+}

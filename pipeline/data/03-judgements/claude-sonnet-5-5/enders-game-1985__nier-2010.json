@@ -1,0 +1,25 @@
+{
+  "pair": "enders-game-1985__nier-2010",
+  "a": "enders-game-1985",
+  "b": "nier-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does understanding an enemy make beating it more monstrous? Ender wins by learning how his opponents think. NieR's Shades speak in garbled voices that later turn clear, which recasts earlier kills as murder.",
+    "evidence_a": "Ender, who defeats enemies by understanding them completely",
+    "evidence_b": "The Shades' garbled speech becoming understandable on later passes",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The link rests on a late reveal in each work, and Ender's empathy is a tactic while NieR's is a replay mechanic, so the handling differs.",
+    "spoiler": true
+  }
+}

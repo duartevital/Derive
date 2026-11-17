@@ -1,0 +1,25 @@
+{
+  "pair": "papers-please-2013__pathologic-2-2019",
+  "a": "papers-please-2013",
+  "b": "pathologic-2-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone who only fills an assigned role be blamed for what it demands? The Arstotzkan border inspector stamps away strangers to keep his family fed. Artemy Burakh, the healer, must abandon townspeople to the plague's clock.",
+    "evidence_a": "The Arstotzkan border inspector choosing approve or deny stamps to pay for his family's rent, food and heat",
+    "evidence_b": "Artemy Burakh, cast as healer in a staged play, forced to abandon people under scarcity and a fixed day count",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many grim survival games force triage under scarcity, and Pathologic 2 frames its role-playing through theater rather than bureaucracy, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

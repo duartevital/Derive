@@ -1,0 +1,25 @@
+{
+  "pair": "lost-in-translation-2003__tetris-1985",
+  "a": "lost-in-translation-2003",
+  "b": "tetris-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a loose dry-humor and absorbed-drift mood, and the works share no specific idea beyond that, so swapping either for another quiet drama or puzzle game would leave the claim intact.",
+    "evidence_a": "Jet-lagged drift in the Tokyo hotel",
+    "evidence_b": "Trance-like absorption of falling shapes",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Drifting through sleepless hours and being absorbed in a repetitive task are different experiences that only look similar in the abstract.",
+    "spoiler": false
+  }
+}

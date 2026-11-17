@@ -1,0 +1,25 @@
+{
+  "pair": "abzu-2016__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "abzu-2016",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Shared ruins of a vanished technological people and a quiet, unguided mood are common to exploration games, and the structures differ (Abzû is linear and about extraction, Breath of the Wild is open and about lost memory).",
+    "evidence_a": "Pyramid-shaped harvesting machines",
+    "evidence_b": "Giant dormant animal-shaped machines",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The link rests on genre-level setting overlap, an ancient machine civilization in ruins, and not on a shared handling of an idea.",
+    "spoiler": false
+  }
+}

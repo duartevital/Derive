@@ -1,0 +1,25 @@
+{
+  "pair": "hunky-dory-1971__mad-men-2007",
+  "a": "hunky-dory-1971",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a self that keeps remaking itself a person or a pitch? Hunky Dory shifts persona from one piece to the next, while Don Draper sells desirable images by day and guards a hidden past.",
+    "evidence_a": "Opening statement on change and shifting personas, masks and changing faces",
+    "evidence_b": "Don Draper, the ad man who builds desirable images and hides his past",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hunky Dory treats reinvention as playful and exhilarating, while Mad Men treats it as a burden to be paid for, so the tone of the question differs.",
+    "spoiler": false
+  }
+}

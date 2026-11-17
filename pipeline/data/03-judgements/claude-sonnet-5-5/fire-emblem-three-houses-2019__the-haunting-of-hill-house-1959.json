@@ -1,0 +1,25 @@
+{
+  "pair": "fire-emblem-three-houses-2019__the-haunting-of-hill-house-1959",
+  "a": "fire-emblem-three-houses-2019",
+  "b": "the-haunting-of-hill-house-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a sense of tragic inevitability and intimate bonds turning bitter, but the causes, tone and structure differ too much for a specific shared idea beyond generic tragedy.",
+    "evidence_a": "Garreg Mach Monastery school days turning to war",
+    "evidence_b": "Eleanor's longing for belonging in Hill House",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tragic inevitability and warm groups turning on someone is true of many tragedies, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

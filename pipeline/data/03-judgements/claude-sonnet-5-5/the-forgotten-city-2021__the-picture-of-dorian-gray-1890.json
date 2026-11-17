@@ -1,0 +1,25 @@
+{
+  "pair": "the-forgotten-city-2021__the-picture-of-dorian-gray-1890",
+  "a": "the-forgotten-city-2021",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is goodness real if only consequences enforce it? In the Forgotten City, residents behave under the threat of turning to gold. Dorian's portrait absorbs his sins and ageing, so nothing visible restrains him.",
+    "evidence_a": "The rule that turns every resident to gold after one person's sin",
+    "evidence_b": "Dorian's portrait that ages and decays in his place",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two works pose the question from opposite sides, since one imposes consequences and the other removes them, so the link is a mirror and not a shared handling.",
+    "spoiler": false
+  }
+}

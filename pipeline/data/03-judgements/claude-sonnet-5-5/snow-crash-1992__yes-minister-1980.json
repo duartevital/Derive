@@ -1,0 +1,25 @@
+{
+  "pair": "snow-crash-1992__yes-minister-1980",
+  "a": "snow-crash-1992",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both satirize governance, but Snow Crash's franchised private sovereignties and language-as-virus differ from Yes Minister's entrenched civil service and verbal obstruction, so the link is only a loose satirical-politics category.",
+    "evidence_a": "Franchise nations replacing the state",
+    "evidence_b": "Sir Humphrey's circular jargon-laden speeches",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Eloquence that conceals in Yes Minister is social manipulation, while Snow Crash's language is literal code, so the parallel is a pun.",
+    "spoiler": false
+  }
+}

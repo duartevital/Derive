@@ -1,0 +1,25 @@
+{
+  "pair": "a-seat-at-the-table-2016__jane-eyre-1847",
+  "a": "a-seat-at-the-table-2016",
+  "b": "jane-eyre-1847",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can anger turn into a steady claim of worth? Solange's parents speak of years of anger, and the line \"don't let anybody steal your magic\" answers it. Jane, a poor, plain governess, tells Rochester she is his equal.",
+    "evidence_a": "Parents' spoken testimony and \"don't let anybody steal your magic\"",
+    "evidence_b": "Jane, a poor plain governess, insisting on spiritual equality with Rochester",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The shared idea of dignity under prejudice is broad, and the album's racial context differs sharply from Jane's class and gender hierarchy.",
+    "spoiler": false
+  }
+}
