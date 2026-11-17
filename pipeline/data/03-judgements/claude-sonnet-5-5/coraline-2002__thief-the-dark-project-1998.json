@@ -1,0 +1,25 @@
+{
+  "pair": "coraline-2002__thief-the-dark-project-1998",
+  "a": "coraline-2002",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have creeping dread and wry humour, but that is generic gothic mood, and the concrete elements (button-eyed Other Mother versus stealth heists in the City) share no specific idea.",
+    "evidence_a": "Creeping domestic dread in the doubled house",
+    "evidence_b": "Haunted-house unease in abandoned districts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dread and dry wit are true of countless gothic works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

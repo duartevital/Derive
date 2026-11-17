@@ -1,0 +1,25 @@
+{
+  "pair": "katamari-damacy-2004__rick-and-morty-2013",
+  "a": "katamari-damacy-2004",
+  "b": "rick-and-morty-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a comic surface with a wistful undertone and a drinking cosmic figure, but this fits many absurdist comedies, and Katamari's goofy joy and Rick and Morty's disturbed nihilism feel quite different.",
+    "evidence_a": "The drunken King of All Cosmos and the vanished stars",
+    "evidence_b": "Rick's flask and the suburban kitchen",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Melancholy under absurd comedy and a drunk powerful figure are surface parallels, and the tones differ in kind.",
+    "spoiler": false
+  }
+}

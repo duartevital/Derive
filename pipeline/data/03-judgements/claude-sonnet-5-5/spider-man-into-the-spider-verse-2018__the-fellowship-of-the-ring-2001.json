@@ -1,0 +1,25 @@
+{
+  "pair": "spider-man-into-the-spider-verse-2018__the-fellowship-of-the-ring-2001",
+  "a": "spider-man-into-the-spider-verse-2018",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.738,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlap is an unready young hero and a mentor's death midway, which fits many hero's-journey stories, and the tones and aesthetics differ sharply.",
+    "evidence_a": "Miles Morales, told he lacks experience",
+    "evidence_b": "Frodo, the sheltered hobbit given the Ring",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any chosen-one story with a fallen mentor would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

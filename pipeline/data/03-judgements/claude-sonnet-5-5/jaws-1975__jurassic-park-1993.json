@@ -1,0 +1,25 @@
+{
+  "pair": "jaws-1975__jurassic-park-1993",
+  "a": "jaws-1975",
+  "b": "jurassic-park-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A leader of a paying attraction waves off experts after an early death. Mayor Vaughn keeps Amity's beaches open for summer tourists. John Hammond dismisses the doubts of his invited scientists so Jurassic Park can open.",
+    "evidence_a": "Mayor Vaughn keeping Amity's beaches open for the summer economy",
+    "evidence_b": "John Hammond dismissing the scientists' doubts over lunch",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Vaughn actively conceals a known danger while Hammond sincerely believes in his park, and the pairing is the obvious one for two Spielberg creature thrillers.",
+    "spoiler": false
+  }
+}

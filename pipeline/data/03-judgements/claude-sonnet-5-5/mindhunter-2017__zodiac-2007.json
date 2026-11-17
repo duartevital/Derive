@@ -1,0 +1,25 @@
+{
+  "pair": "mindhunter-2017__zodiac-2007",
+  "a": "mindhunter-2017",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Obsession with a killer hollows out the hunters' own lives. Holden Ford's rapport with imprisoned killers distorts his judgment and strains his relationships. Paul Avery sinks into drink and paranoia after the Zodiac mails him a threat.",
+    "evidence_a": "Holden Ford, whose rapport with imprisoned killers distorts his judgment",
+    "evidence_b": "Paul Avery, driven to drink and paranoia by the Zodiac's threat letter",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Investigators consumed by their cases are a common trope, and the pair is an obvious one because the same director made both.",
+    "spoiler": false
+  }
+}

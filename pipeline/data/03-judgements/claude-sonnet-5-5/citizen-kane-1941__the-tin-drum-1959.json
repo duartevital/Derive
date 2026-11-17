@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__the-tin-drum-1959",
+  "a": "citizen-kane-1941",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a life be known from an account that reveals the teller as much as the subject? Kane's life comes from conflicting interviews with aged associates. Oskar's comes from his own contradictory confession in an asylum.",
+    "evidence_a": "Kane's life reconstructed from interviews with biased, aged witnesses",
+    "evidence_b": "Oskar's contradictory confession written in an asylum",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Kane spreads the telling across many witnesses while Oskar is one self-serving narrator, so the shared question is handled through quite different structures.",
+    "spoiler": false
+  }
+}

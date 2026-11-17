@@ -1,0 +1,25 @@
+{
+  "pair": "rimworld-2018__the-third-man-1949",
+  "a": "rimworld-2018",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is grim events sitting beside dark humour, which fits many works, and the stranded-colony survival story and the occupied-city betrayal mystery share no concrete idea.",
+    "evidence_a": "Mundane causes cascading into farcical disasters",
+    "evidence_b": "Plucked zither tune against grim events",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Dark comedy beside menace is generic, and the two works produce it by entirely different means.",
+    "spoiler": false
+  }
+}

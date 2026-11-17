@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__psycho-1960",
+  "a": "a-study-in-scarlet-1887",
+  "b": "psycho-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold the full truth until a late explanation, but that is generic to mysteries, and the structural breaks differ: a flashback to the killer's past versus the heroine's sudden death.",
+    "evidence_a": "Part two's flashback to the Utah backstory",
+    "evidence_b": "Marion's death at the end of the first act",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared late expert explanation is a stock feature of detective and thriller stories, so it fails the swap test.",
+    "spoiler": false
+  }
+}

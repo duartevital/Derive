@@ -1,0 +1,25 @@
+{
+  "pair": "shadow-of-the-colossus-2005__stalker-shadow-of-chernobyl-2007",
+  "a": "shadow-of-the-colossus-2005",
+  "b": "stalker-shadow-of-chernobyl-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lone traveler in a forbidden, emptied land with a hidden truth behind the quest, but this is shared setting and mood, and the concrete mechanisms (sixteen giants and a bodily bargain versus amnesia and a hivemind) do not connect on one idea.",
+    "evidence_a": "Protagonist whose skin pales with each giant slain",
+    "evidence_b": "Amnesiac with a tattoo and a note reading 'Kill'",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap in hidden bargains and bodily costs is too loose, since the artifacts in the second work are optional gear and not a concealed price of the quest.",
+    "spoiler": false
+  }
+}

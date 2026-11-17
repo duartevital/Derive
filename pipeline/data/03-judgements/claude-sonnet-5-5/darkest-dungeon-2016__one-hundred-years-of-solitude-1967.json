@@ -1,0 +1,25 @@
+{
+  "pair": "darkest-dungeon-2016__one-hundred-years-of-solitude-1967",
+  "a": "darkest-dungeon-2016",
+  "b": "one-hundred-years-of-solitude-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ruin passes down a bloodline as a cycle that descendants keep repeating. The Ancestor's memoirs shape the heir's blighted estate in Darkest Dungeon. The Buendías of Macondo re-enact their forebears' fates, down to recurring names.",
+    "evidence_a": "The heir inheriting the Ancestor's blighted estate and memoirs",
+    "evidence_b": "The Buendía family's recurring names and repeated fates in Macondo",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Inherited family doom is a common gothic motif, and the two works differ sharply in tone, with dread and command on one side and deadpan wonder on the other.",
+    "spoiler": false
+  }
+}

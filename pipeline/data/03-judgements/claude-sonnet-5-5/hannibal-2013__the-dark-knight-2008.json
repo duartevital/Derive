@@ -1,0 +1,25 @@
+{
+  "pair": "hannibal-2013__the-dark-knight-2008",
+  "a": "hannibal-2013",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a brilliant antagonist who steers a good man toward violence, but that is a common thriller pattern, and Hannibal's intimate duel and opulent look differ from the Joker's anarchic city-wide schemes and sober, gritty style.",
+    "evidence_a": "Hannibal steering Will Graham's fragile mind",
+    "evidence_b": "The Joker pushing Harvey Dent toward his fall",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The corruption of an idealist by a villain appears in countless thrillers, and Dent's fall is a late event that cannot be named without a spoiler.",
+    "spoiler": false
+  }
+}

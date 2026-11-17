@@ -1,0 +1,25 @@
+{
+  "pair": "the-handmaids-tale-1985__the-tin-drum-1959",
+  "a": "the-handmaids-tale-1985",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can an account from someone confined be trusted? Offred, who withholds her real name under constant watch, tells her story in flat, wry detail. Oskar Matzerath narrates from an asylum, contradicting himself about his own life.",
+    "evidence_a": "Offred, narrating under total surveillance and withholding her real name",
+    "evidence_b": "Oskar Matzerath's contradictory confession from the asylum",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Offred's reliability is only mildly in doubt, while Oskar's contradictions are deliberate and central, so the shared question is weighted unevenly.",
+    "spoiler": false
+  }
+}

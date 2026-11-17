@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__the-marshall-mathers-lp-2000",
+  "a": "rebel-without-a-cause-1955",
+  "b": "the-marshall-mathers-lp-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve angry youth and failed parents, but the album is about a persona and fame while the film is about a chosen family and risk rituals, so the overlap is only generic youth rage.",
+    "evidence_a": "Jim Stark, begging a timid father to stand up",
+    "evidence_b": "Marshall Mathers' estrangement from his mother",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any teen-rebellion work with bad parents would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-knights-of-the-old-republic-2003__stray-2022",
+  "a": "star-wars-knights-of-the-old-republic-2003",
+  "b": "stray-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are companions met along a journey and a late reveal about the past, which are generic game traits and not a shared specific idea.",
+    "evidence_a": "The freighter crew of companions",
+    "evidence_b": "The drone companion B-12 and the robots of the walled city",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both turn on a companion or self tied to a hidden past revealed late, but the stakes and handling differ too much to hold up.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mirrors-edge-2008__super-metroid-1994",
+  "a": "mirrors-edge-2008",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature a lone heroine and fluid movement, but Faith's fixed momentum in a sterile surveilled city and Samus's accumulating abilities in a dim hostile ruin differ in tone, structure and stakes, so the link is only a shared genre feel.",
+    "evidence_a": "Faith's momentum-based running",
+    "evidence_b": "Samus's ability-gated exploration",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Movement fluency as reward is true of many platformers, and the two games frame it very differently.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__the-wizard-of-oz-1939",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Meg Murry resents her faults, then is told they are her gift. Dorothy's three companions in Oz each set out to get a quality they believe they lack. Each story places strength inside the supposed shortcoming.",
+    "evidence_a": "Meg Murry given her own faults as a gift",
+    "evidence_b": "Scarecrow, Tin Man and Lion seeking a brain, heart and courage",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Oz frames the missing qualities as already possessed, while Wrinkle turns flaws into tools, so the two ideas are adjacent rather than identical.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bad-1987__the-perks-of-being-a-wallflower-1999",
+  "a": "bad-1987",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Bad's armoured swagger and Charlie's withdrawn, guileless observing share only a loose idea of a fragile self, with no comparable structure, tone or question in common.",
+    "evidence_a": "The swagger and paranoia of the title piece",
+    "evidence_b": "Charlie, the wallflower writing letters",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only link is a vague vulnerability under a surface, which fits countless works.",
+    "spoiler": false
+  }
+}

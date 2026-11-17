@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-3-2012__the-murder-of-roger-ackroyd-1926",
+  "a": "mass-effect-3-2012",
+  "b": "the-murder-of-roger-ackroyd-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is hidden guilt and sacrifice at a loose level, and a galactic war campaign with branching choices shares no specific idea with a cosy first-person puzzle whose narrator conceals his crime.",
+    "evidence_a": "The imposed three-way choice at the finale",
+    "evidence_b": "Dr. Sheppard's technically truthful account",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve withheld or constrained information, but this is too generic and the mechanisms differ entirely.",
+    "spoiler": false
+  }
+}

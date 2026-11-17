@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__wall-e-2008",
+  "a": "adventure-time-2010",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Wonder grows out of a wrecked past. Finn and Jake treat nuclear-ravaged Ooo as a playground for quests. WALL-E treasures discarded lighters and hubcaps as relics. Catastrophe stays in the background while gentle curiosity leads.",
+    "evidence_a": "Finn and Jake playing through Ooo, a land wrecked by nuclear war",
+    "evidence_b": "WALL-E collecting lighters and hubcaps in the trash wasteland",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cheerful or tender tone set in a post-apocalyptic world is close to shared setting, and the two treat the ruins differently (play versus nostalgic collecting).",
+    "spoiler": false
+  }
+}

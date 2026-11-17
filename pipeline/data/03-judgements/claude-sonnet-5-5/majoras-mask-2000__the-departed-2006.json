@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__the-departed-2006",
+  "a": "majoras-mask-2000",
+  "b": "the-departed-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is borrowed identities, but Majora's Mask uses masks as a tool for access while The Departed is about undercover lives eroding the self, so the link is too loose to hold.",
+    "evidence_a": "Masks that turn the hero into other creatures",
+    "evidence_b": "Costigan and Sullivan, moles in opposing camps",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Wearing a mask to gain access is not the same as losing yourself in a double life, so the connection is only verbal.",
+    "spoiler": false
+  }
+}

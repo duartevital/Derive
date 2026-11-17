@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__citizen-kane-1941",
+  "a": "a-clockwork-orange-1971",
+  "b": "citizen-kane-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared ironic detachment and satire of institutions is generic, and the narratives are opposed, since Alex's single confiding voice differs from Kane's many conflicting witnesses.",
+    "evidence_a": "Alex's deadpan, confiding narration",
+    "evidence_b": "Newsreel bombast and mock-opera parody",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both are stylised, ironic films about powerful men used by institutions, but that is too broad to hold a specific shared idea.",
+    "spoiler": false
+  }
+}

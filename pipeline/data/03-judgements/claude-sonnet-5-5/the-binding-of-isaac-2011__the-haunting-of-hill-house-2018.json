@@ -1,0 +1,25 @@
+{
+  "pair": "the-binding-of-isaac-2011__the-haunting-of-hill-house-2018",
+  "a": "the-binding-of-isaac-2011",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A mother's devotion becomes the danger her child must escape. Isaac's mother obeys a voice from above and reaches for a butcher's knife. Olivia Crain loves the dream house she designed while it consumes her.",
+    "evidence_a": "Isaac's mother obeying the voice from above and taking up the butcher's knife",
+    "evidence_b": "Olivia Crain's devotion to the dream house she designed",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mothers' situations differ, since one acts from religious obedience and the other is entangled with a haunting, so the shared idea of dangerous parental love is fairly broad.",
+    "spoiler": false
+  }
+}

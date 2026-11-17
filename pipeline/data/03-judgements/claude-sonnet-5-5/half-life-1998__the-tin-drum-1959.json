@@ -1,0 +1,25 @@
+{
+  "pair": "half-life-1998__the-tin-drum-1959",
+  "a": "half-life-1998",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Half-Life is a mute-everyman survival story of an institutional cover-up, while The Tin Drum is a contradictory confession by a complicit child narrator, so the only overlap is a wordless or marginal observer in history's chaos.",
+    "evidence_a": "Gordon Freeman, the silent theorist in the Black Mesa complex",
+    "evidence_b": "Oskar, the narrator who stopped growing and beats his tin drum",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The works share no handled idea, since a silent player-avatar and a garrulous unreliable narrator are opposites in how they treat responsibility and testimony.",
+    "spoiler": false
+  }
+}

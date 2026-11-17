@@ -1,0 +1,25 @@
+{
+  "pair": "papers-please-2013__the-age-of-innocence-1920",
+  "a": "papers-please-2013",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show people bound by rules that hurt others, but the inspector's clerical complicity under a state and a drawing-room society's etiquette enforcing conformity are different mechanisms, so the link stays at the generic level of \"institutions constrain individuals\".",
+    "evidence_a": "The checkpoint inspector stamping approve or deny",
+    "evidence_b": "Newland Archer bound by New York etiquette",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story about a person trapped by social or state rules would fit equally well, so the pairing says nothing specific about these two.",
+    "spoiler": false
+  }
+}

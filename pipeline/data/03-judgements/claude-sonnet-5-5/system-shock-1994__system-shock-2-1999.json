@@ -1,0 +1,25 @@
+{
+  "pair": "system-shock-1994__system-shock-2-1999",
+  "a": "system-shock-1994",
+  "b": "system-shock-2-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps (lonely dread, scarce supplies, story told through logs of the dead, a hostile machine voice) are series continuity from the same studio and fit many survival horror games too.",
+    "evidence_a": "Recorded logs of the dead",
+    "evidence_b": "Recorded logs of the dead",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "A sequel sharing its predecessor's setting, tone and storytelling tools is just the documented link restated.",
+    "spoiler": false
+  }
+}

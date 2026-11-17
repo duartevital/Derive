@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__the-americans-2013",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow dread and some sympathy for the hunted side, but one is cosmic horror in Antarctic ruins and the other is domestic espionage, so the overlap is only generic tone.",
+    "evidence_a": "Creeping dread of the mutilated camp and empty tunnel",
+    "evidence_b": "Slow-burning dread of exposure in the suburban home",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Slow dread and divided sympathy fit countless thrillers and horror stories, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

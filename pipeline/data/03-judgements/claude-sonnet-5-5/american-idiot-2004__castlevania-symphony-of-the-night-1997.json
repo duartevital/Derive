@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__castlevania-symphony-of-the-night-1997",
+  "a": "american-idiot-2004",
+  "b": "castlevania-symphony-of-the-night-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a protagonist tied to a destructive figure, but a punk alter ego and a vampire father are different ideas, and the rest (post-9/11 satire versus gothic castle exploration) does not connect.",
+    "evidence_a": "Saint of Killers-style alter ego (swaggering punk saint)",
+    "evidence_b": "Alucard fighting his father Dracula",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The doubling theme is stretched: one is an inner split, the other literal inheritance, so the link is generic.",
+    "spoiler": false
+  }
+}

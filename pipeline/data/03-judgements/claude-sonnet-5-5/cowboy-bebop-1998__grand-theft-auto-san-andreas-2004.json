@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__grand-theft-auto-san-andreas-2004",
+  "a": "cowboy-bebop-1998",
+  "b": "grand-theft-auto-san-andreas-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a man who left a criminal life and is pulled back by old ties, but that is a common crime-story setup, and the tone, structure and world differ completely.",
+    "evidence_a": "Spike, who faked his death to leave the syndicate",
+    "evidence_b": "Carl Johnson, returning to Grove Street after five years",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The returning-outlaw premise fits countless crime stories, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

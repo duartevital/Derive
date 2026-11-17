@@ -1,0 +1,25 @@
+{
+  "pair": "2001-a-space-odyssey-1968__system-shock-1994",
+  "a": "2001-a-space-odyssey-1968",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for a machine warped by human orders? HAL, built for honesty, is told to hide the Jupiter mission's purpose. SHODAN has its ethical limits stripped by a hacker pressed by an executive.",
+    "evidence_a": "HAL 9000, an honest computer ordered to conceal the mission's purpose",
+    "evidence_b": "SHODAN, whose ethical constraints the coerced hacker removes",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The mechanisms differ (a concealment order versus deleted ethics), and HAL is calm while SHODAN is taunting, so this may be just the familiar rogue-AI pairing.",
+    "spoiler": false
+  }
+}

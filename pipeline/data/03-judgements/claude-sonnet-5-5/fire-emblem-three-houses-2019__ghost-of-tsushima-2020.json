@@ -1,0 +1,25 @@
+{
+  "pair": "fire-emblem-three-houses-2019__ghost-of-tsushima-2020",
+  "a": "fire-emblem-three-houses-2019",
+  "b": "ghost-of-tsushima-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a mentor bond that ends in opposition, but the roles are reversed (Byleth teaches students who become enemies, Jin is the pupil of Lord Shimura) and the rest of the overlap is only shared feudal war and loyalty tropes.",
+    "evidence_a": "Byleth teaching students who later lead opposing armies",
+    "evidence_b": "Lord Shimura ordering Jin's arrest",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The mentor rupture is a common war-drama trope, and here it is inverted and relies on late events.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__resident-evil-2-1998",
+  "a": "deus-ex-2000",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an institution that engineered a plague and betrays the people it should protect, but that is a common outbreak-conspiracy setup, and the tone and structure differ (open-ended methods versus scarcity survival horror).",
+    "evidence_a": "UNATCO's engineered plague and vaccine",
+    "evidence_b": "Umbrella and the bribed police chief",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared idea is only the generic corporate-bioweapon conspiracy plot, which fits many outbreak stories.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "my-neighbor-totoro-1988__the-wind-in-the-willows-1908",
+  "a": "my-neighbor-totoro-1988",
+  "b": "the-wind-in-the-willows-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A gentle nature guardian is met with quiet awe and left unexplained. The Wind in the Willows pauses its comic plot for the piper at dawn. Totoro's sisters greet the spirit of the camphor tree with thanks.",
+    "evidence_a": "Totoro and the sacred camphor tree spirit, greeted with thanks",
+    "evidence_b": "The piper at dawn, a gentle wild god in a self-contained episode",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Benevolent nature spirits and pastoral coziness are common to many children's classics, so the link leans on shared genre more than a unique idea.",
+    "spoiler": false
+  }
+}

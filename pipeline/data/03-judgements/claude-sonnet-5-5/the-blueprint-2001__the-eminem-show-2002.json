@@ -1,0 +1,25 @@
+{
+  "pair": "the-blueprint-2001__the-eminem-show-2002",
+  "a": "the-blueprint-2001",
+  "b": "the-eminem-show-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Jay-Z boasts on The Blueprint while awaiting two criminal trials. Eminem's swagger on The Eminem Show comes from a man cornered by constant public watch. In each, the bravado reads as armor around real exposure.",
+    "evidence_a": "Jay-Z's swagger while awaiting two criminal trials",
+    "evidence_b": "Eminem's defensive bravado inside the hall of mirrors",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Bravado as armor is common to many rap albums, and the two pressures (courts versus fame's surveillance) differ in kind.",
+    "spoiler": false
+  }
+}

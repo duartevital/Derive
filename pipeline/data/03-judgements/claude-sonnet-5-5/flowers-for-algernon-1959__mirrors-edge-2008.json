@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__mirrors-edge-2008",
+  "a": "flowers-for-algernon-1959",
+  "b": "mirrors-edge-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Flowers for Algernon is an intimate tragedy of a mind rising and fading, while Mirror's Edge is a kinetic resistance thriller, so they share only loose isolation and alienation.",
+    "evidence_a": "Charlie's progress reports",
+    "evidence_b": "Faith, the courier running across rooftops",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Isolation of a lone protagonist is common to countless works and the profiles show no deeper shared idea.",
+    "spoiler": false
+  }
+}

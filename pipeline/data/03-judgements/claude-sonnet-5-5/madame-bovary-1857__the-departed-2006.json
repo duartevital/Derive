@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-departed-2006",
+  "a": "madame-bovary-1857",
+  "b": "the-departed-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only close overlap is an undeserving person being honoured at the close, which is an ending reveal, and The Departed then undoes that honour, so the two arcs differ.",
+    "evidence_a": "Homais the pharmacist receiving the ribbon of honour",
+    "evidence_b": "Colin Sullivan honoured as a police hero",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Rewarded fraud is a common ironic ending, and the link only works through the endings, which the two works handle in opposite ways.",
+    "spoiler": false
+  }
+}

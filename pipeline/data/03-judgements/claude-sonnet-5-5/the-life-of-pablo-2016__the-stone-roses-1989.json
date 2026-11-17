@@ -1,0 +1,25 @@
+{
+  "pair": "the-life-of-pablo-2016__the-stone-roses-1989",
+  "a": "the-life-of-pablo-2016",
+  "b": "the-stone-roses-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair boasting with religious language, but one is jittery and unfinished while the other is cool and polished, so the shared idea is only generic swagger.",
+    "evidence_a": "The gospel-and-swagger voice over choir and organ",
+    "evidence_b": "Resurrection and adoration declared in a deadpan voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Boastful religious imagery is common in pop music, and the two albums treat revision and confidence in opposite ways.",
+    "spoiler": false
+  }
+}

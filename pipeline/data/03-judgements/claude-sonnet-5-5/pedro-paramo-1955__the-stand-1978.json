@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__the-stand-1978",
+  "a": "pedro-paramo-1955",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread is the only real overlap, and it is too generic, since Comala's gradual revelation of ghosts and the quiet spread of a flu share nothing specific in how they build it.",
+    "evidence_a": "Juan Preciado slowly realizing Comala's people are dead",
+    "evidence_b": "The flu's quiet contagion and the watching dark man",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared dread label would fit most horror and ghost stories, and the two works differ in tone, structure and treatment of faith.",
+    "spoiler": false
+  }
+}

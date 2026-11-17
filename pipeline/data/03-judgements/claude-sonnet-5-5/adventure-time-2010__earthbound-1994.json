@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__earthbound-1994",
+  "a": "adventure-time-2010",
+  "b": "earthbound-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Silly adventures turn sad without warning. Finn and Jake's quests in Ooo slip into the Ice King's lost memory and loneliness. Ness's trip through Onett, full of puns and walking nooses, brings loss that lands harder after the jokes.",
+    "evidence_a": "Finn and Jake's quests and the Ice King's lost memory",
+    "evidence_b": "Ness in Onett with puns and walking nooses",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Humor that swerves into sadness is common to many cartoons and games, so the link rests on a widely shared tonal habit.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chungking-express-1994__eternal-sunshine-of-the-spotless-mind-2004",
+  "a": "chungking-express-1994",
+  "b": "eternal-sunshine-of-the-spotless-mind-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can heartbreak be ended by procedure? Cop 223 sets the expiry date on his tins of pineapple as the deadline for his love. Joel pays a clinic to erase Clementine from memory.",
+    "evidence_a": "Cop 223's pineapple tins expiring on his birthday as a countdown for love",
+    "evidence_b": "Joel's clinic procedure that erases Clementine",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious as both are wistful breakup films, and the shelf-life joke is whimsical while the erasure is a sci-fi device, so the methods are only loosely comparable.",
+    "spoiler": false
+  }
+}

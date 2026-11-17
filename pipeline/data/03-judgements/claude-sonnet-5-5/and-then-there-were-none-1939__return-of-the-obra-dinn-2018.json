@@ -1,0 +1,25 @@
+{
+  "pair": "and-then-there-were-none-1939__return-of-the-obra-dinn-2018",
+  "a": "and-then-there-were-none-1939",
+  "b": "return-of-the-obra-dinn-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a cut-off group dying and a final accounting of guilt, but one is a countdown whodunit and the other a forensic reconstruction, so the shared idea is mostly genre and setting overlap.",
+    "evidence_a": "The gramophone accusation of the ten guests",
+    "evidence_b": "The ledger of sketched faces and fates on the Obra Dinn",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The judgment of conduct in Obra Dinn's final report is a bureaucratic ledger, unlike a private killer's staged justice, so the parallel is superficial.",
+    "spoiler": false
+  }
+}

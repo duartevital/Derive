@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__battlestar-galactica-2004",
+  "a": "a-game-of-thrones-1996",
+  "b": "battlestar-galactica-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared moral unease and shifting sympathy is common to grim political dramas, and the concrete elements (the Wall, the Iron Throne, the Cylons, the fleet) do not meet on one specific idea.",
+    "evidence_a": "Sympathy spread across rivals in the war for the Iron Throne",
+    "evidence_b": "Sympathy shifting between humans and Cylons, such as the suicide bomber",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both show decent people being compromised by power, but so do countless war and politics dramas.",
+    "spoiler": false
+  }
+}

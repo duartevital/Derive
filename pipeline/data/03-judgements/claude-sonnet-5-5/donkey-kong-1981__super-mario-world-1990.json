@@ -1,0 +1,25 @@
+{
+  "pair": "donkey-kong-1981__super-mario-world-1990",
+  "a": "donkey-kong-1981",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.757,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both frame play as a kidnap rescue, but that is shared premise and franchise lineage, while Donkey Kong's endless futile climb and Super Mario World's branching, completable map are opposite structures.",
+    "evidence_a": "Ape carrying off the woman, repeating four-screen cycle",
+    "evidence_b": "Princess seized, overhead map with fortress bosses",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The kidnapped-princess setup is a generic platformer trope and the obvious Mario-series connection, not a distinct shared idea.",
+    "spoiler": false
+  }
+}

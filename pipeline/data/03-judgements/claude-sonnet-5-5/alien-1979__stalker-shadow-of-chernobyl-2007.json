@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__stalker-shadow-of-chernobyl-2007",
+  "a": "alien-1979",
+  "b": "stalker-shadow-of-chernobyl-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.861,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share sparse sound and lonely dread in hostile places, but that is generic genre mood, and no concrete element on one side pairs specifically with an element on the other.",
+    "evidence_a": "Nostromo's murky ducts and long silences",
+    "evidence_b": "The Zone's wind and detector clicks",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Dread and sparse sound describe most sci-fi horror and survival games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

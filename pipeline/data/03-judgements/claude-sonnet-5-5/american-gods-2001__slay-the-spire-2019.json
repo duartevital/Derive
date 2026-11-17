@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__slay-the-spire-2019",
+  "a": "american-gods-2001",
+  "b": "slay-the-spire-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.744,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share no specific idea. American Gods is about fading belief and a drifting, grieving man, while Slay the Spire is about deckbuilding, resets and risk, so any link would be forced.",
+    "evidence_a": "Shadow's road trip among faded gods",
+    "evidence_b": "Climbing the Spire floor by floor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a journey through chosen encounters, but that is a generic structure shared by many works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "labyrinth-1986__star-wars-knights-of-the-old-republic-2003",
+  "a": "labyrinth-1986",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both gather odd companions on a quest, but that is generic quest structure, and the coming-of-age wish story and the amnesiac-villain identity story share no specific idea.",
+    "evidence_a": "Sarah collecting Hoggle, Ludo and Sir Didymus in the maze",
+    "evidence_b": "The party of companions on the freighter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Collecting companions on a quest is true of countless fantasy works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

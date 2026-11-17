@@ -1,0 +1,25 @@
+{
+  "pair": "succession-2018__the-haunting-of-hill-house-2018",
+  "a": "succession-2018",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show adult siblings damaged by childhood, but that is generic family-trauma ground, and Succession's love withheld for an empire differs from Hill House's haunted home.",
+    "evidence_a": "The Roy siblings competing for their father's approval",
+    "evidence_b": "The Crain siblings shaped by Hill House",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Inherited childhood damage in a sibling group fits countless family dramas, so the line tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__the-maltese-falcon-1941",
+  "a": "a-clockwork-orange-1962",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are a dry, sardonic tone and drugged drinks, which are shared tone and props rather than one specific idea, since Alex's seductive menace and Sam Spade's brittle suspicion are different experiences.",
+    "evidence_a": "Alex's drugged milk and sardonic black comedy",
+    "evidence_b": "Sam Spade's wry deadpan reactions and drugged drink",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both pair a morally compromised protagonist with dark comedy, but this is too generic to hold as a specific shared idea.",
+    "spoiler": false
+  }
+}

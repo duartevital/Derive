@@ -1,0 +1,25 @@
+{
+  "pair": "mindhunter-2017__the-girl-with-the-dragon-tattoo-2005",
+  "a": "mindhunter-2017",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is creeping dread and slow procedural absorption in crime stories, which is genre territory, while Mindhunter's killer interviews and Dragon Tattoo's cold-case files and vigilante hacking differ in concrete idea.",
+    "evidence_a": "Tape recorder at a prison table",
+    "evidence_b": "forty years of obsessive case files",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared dread and slow-burn sleuthing is true of most serial-killer crime dramas, so it fails the swap test.",
+    "spoiler": false
+  }
+}

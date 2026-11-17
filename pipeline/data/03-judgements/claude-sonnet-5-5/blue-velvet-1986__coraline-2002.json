@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__coraline-2002",
+  "a": "blue-velvet-1986",
+  "b": "coraline-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Curiosity pulls a young person from a safe home into a hidden underside that tempts them. Jeffrey follows a severed ear into Dorothy's apartment. Coraline opens a locked door onto the Other Mother's copy of home.",
+    "evidence_a": "Jeffrey following the severed ear into Dorothy's apartment",
+    "evidence_b": "Coraline opening the locked door to the Other Mother's world",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The curious-youth-enters-a-hidden-sinister-world shape fits many suburban gothic and portal stories, and Blue Velvet's erotic complicity is far from Coraline's children's-fantasy peril.",
+    "spoiler": false
+  }
+}

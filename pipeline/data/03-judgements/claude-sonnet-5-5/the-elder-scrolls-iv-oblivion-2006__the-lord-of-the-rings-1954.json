@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iv-oblivion-2006__the-lord-of-the-rings-1954",
+  "a": "the-elder-scrolls-iv-oblivion-2006",
+  "b": "the-lord-of-the-rings-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (an unlikely bearer of a world-saving relic, a lush countryside against a fiery enemy realm, a lost heir) are shared high fantasy conventions, and the works handle them in different ways.",
+    "evidence_a": "The prisoner handed the emperor's amulet",
+    "evidence_b": "Frodo, the hobbit who carries the ring",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any epic fantasy with a reluctant hero and a dark lord would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

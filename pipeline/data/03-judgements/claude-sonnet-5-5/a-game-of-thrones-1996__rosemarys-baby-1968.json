@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__rosemarys-baby-1968",
+  "a": "a-game-of-thrones-1996",
+  "b": "rosemarys-baby-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread through courtesy that hides betrayal, but one is a political war across a continent and the other a domestic paranoia story, so the overlap is generic.",
+    "evidence_a": "Scheming under courtesy in the southern court",
+    "evidence_b": "Kindly elderly neighbors offering food and advice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden menace behind politeness appears in countless thrillers and court dramas, and the two works handle it in very different ways.",
+    "spoiler": false
+  }
+}

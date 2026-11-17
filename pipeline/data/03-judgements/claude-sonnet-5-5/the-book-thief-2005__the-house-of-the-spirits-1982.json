@@ -1,0 +1,25 @@
+{
+  "pair": "the-book-thief-2005__the-house-of-the-spirits-1982",
+  "a": "the-book-thief-2005",
+  "b": "the-house-of-the-spirits-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Death, the narrator who announces deaths in advance, makes dread a matter of how and why. Clara's prophecies do the same in the Trueba family saga, tinting each loss with tender inevitability.",
+    "evidence_a": "Death narrating and announcing deaths early",
+    "evidence_b": "Clara's prophecies flagging events before they arrive",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "A supernatural narrator and a clairvoyant character are different devices, and foreshadowing is common in many sagas.",
+    "spoiler": false
+  }
+}

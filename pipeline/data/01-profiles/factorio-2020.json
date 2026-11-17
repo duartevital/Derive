@@ -1,0 +1,80 @@
+{
+  "id": "factorio-2020",
+  "qid": "Q16972008",
+  "title": "Factorio",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Factorio",
+    "revision_id": 1382864559
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Automation as the real goal",
+        "note": "The protagonist's progress comes from replacing hand labour with self-running chains of mining, transport, processing and assembly, so the work is about building systems rather than performing tasks."
+      },
+      {
+        "label": "Growth provokes retaliation",
+        "note": "The factory's pollution makes the native fauna more hostile, tying production directly to the aggression it must then defend against."
+      },
+      {
+        "label": "Escape that never closes",
+        "note": "A stranded engineer's goal is to build a rocket off the planet, yet the work lets the factory keep growing after launch and later extends the goal to interstellar travel."
+      },
+      {
+        "label": "Scaling and refining complexity",
+        "note": "Each tier of technology demands larger throughput, pushing the builder to redesign, reuse blueprints and wire logic networks to handle ever more automation."
+      },
+      {
+        "label": "Colonising alien ecologies",
+        "note": "Each new planet imposes its own resources and hazards (lava, lightning, spoiling life, frozen oceans), so the same industrial logic has to be re-engineered for every environment."
+      },
+      {
+        "label": "Shared labour, shared knowledge",
+        "note": "Cooperative groups pool research and blueprints by default, while friendly fire stays on, making collaboration both efficient and risky."
+      }
+    ],
+    "questions": [
+      "When does optimising a system become an end in itself, replacing the goal it was built to reach?",
+      "What do you owe a living environment that you are consuming in order to leave it?",
+      "Is a task finished when the objective is met, or only when the system running it needs no further tending?"
+    ],
+    "mood": [
+      {
+        "label": "Compulsive absorption",
+        "note": "The loop of one more fix and one more expansion is habit-forming enough that it has earned a nickname for addiction."
+      },
+      {
+        "label": "Methodical satisfaction",
+        "note": "Pleasure comes from watching a messy hand-fed process turn into a smoothly running machine of your own design."
+      },
+      {
+        "label": "Creeping pressure",
+        "note": "Rising pollution and evolving enemies keep a low threat hanging over every expansion."
+      },
+      {
+        "label": "Solitary stranded purpose",
+        "note": "A lone engineer on an alien world works toward leaving it with little but their own designs for company."
+      }
+    ],
+    "aesthetic": "Dense, top-down industrial clutter: belts, pipes, rails and machines packed into sprawling grids, with simple, functional graphics rather than ornament. Tempo is steady and self-paced, with long stretches of quiet building punctuated by raids. The later planets add stark contrasts of molten, stormy, overgrown and frozen palettes.",
+    "narrative": "There is no scripted plot: the arc is a tech-tree climb from hand-mining to oil, robots and a rocket launch, with the goal stated at the start and its demands revealed gradually. The ending is open, since play continues after launch, and an expansion adds further planets and a new final aim of interstellar travel. Pacing is set by the builder, with enemy pressure growing in the background.",
+    "world": "An alien planet where a crash-landed engineer starts with nothing and must exploit its ores and oil while indigenous biters, spitters and worms nest in colonies. The expansion adds four other planets reached by space platforms: volcanic, storm-struck ruin desert, lush jungle, and ammonia-frozen.",
+    "symbols": [
+      "conveyor belts of goods",
+      "a rocket launching",
+      "clouds of pollution",
+      "enemy nests",
+      "blueprints",
+      "ruins of an alien civilisation"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Top-down viewpoint and the look of belts and pipes come from general knowledge, not the text",
+      "Solitary tone is inferred; the text only says a lone engineer crash lands"
+    ]
+  }
+}

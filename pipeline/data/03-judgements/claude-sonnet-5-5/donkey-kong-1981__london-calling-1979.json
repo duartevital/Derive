@@ -1,0 +1,25 @@
+{
+  "pair": "donkey-kong-1981__london-calling-1979",
+  "a": "donkey-kong-1981",
+  "b": "london-calling-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.746,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Donkey Kong is a looping single-screen rescue with a cartoon ape, and London Calling is a sprawling city mosaic of songs, so they share no specific idea beyond loose urban setting.",
+    "evidence_a": "Donkey Kong's construction site of crooked girders",
+    "evidence_b": "London Calling's late-1970s London sketches",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a vague urban-precarity setting, which is category rather than a shared idea.",
+    "spoiler": false
+  }
+}

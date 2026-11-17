@@ -1,0 +1,25 @@
+{
+  "pair": "portrait-of-a-lady-on-fire-2019__the-age-of-innocence-1920",
+  "a": "portrait-of-a-lady-on-fire-2019",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a love kept as memory truer than one lived out? Marianne's days with Héloïse are capped by an arranged marriage. Newland Archer's longing for Ellen Olenska is boxed in by his engagement to May.",
+    "evidence_a": "Marianne and Héloïse's affair capped by an approaching arranged marriage",
+    "evidence_b": "Newland Archer's unfulfilled love for Ellen Olenska while engaged to May",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The shared question is only fully answered in the endings, and the film frames the choice as a gift while the novel frames it as regret, so the two are not handled comparably.",
+    "spoiler": true
+  }
+}

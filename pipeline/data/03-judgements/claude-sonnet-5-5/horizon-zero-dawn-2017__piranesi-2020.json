@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__piranesi-2020",
+  "a": "horizon-zero-dawn-2017",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Piranesi patiently records his halls while the Other hunts a Great and Secret Knowledge. Aloy's secretive guide Sylens is that same seeker, so hungry for answers from an artificial intelligence that the hunger steers him.",
+    "evidence_a": "Sylens, the secretive guide who trusts an AI's promised answers",
+    "evidence_b": "The Other's hunt for the Great and Secret Knowledge",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Other is a captor and Sylens is an ambiguous ally, so the shared obsession with secret knowledge may be a loose parallel rather than a comparable treatment.",
+    "spoiler": false
+  }
+}

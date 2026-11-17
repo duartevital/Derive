@@ -1,0 +1,25 @@
+{
+  "pair": "the-lamb-lies-down-on-broadway-1974__the-tin-drum-1959",
+  "a": "the-lamb-lies-down-on-broadway-1974",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix grotesque bodily comedy with disorientation, but that is a broad shared tone, and the works differ in structure and purpose: a dream allegory of a split self versus an unreliable historical confession.",
+    "evidence_a": "Rael's castration and the Slippermen",
+    "evidence_b": "Oskar's severed ring finger and farcical episodes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Grotesque dark comedy with bodily mutilation fits many surreal or satirical works, so the link is only a shared tone.",
+    "spoiler": false
+  }
+}

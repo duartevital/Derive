@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__the-legend-of-zelda-twilight-princess-2006",
+  "a": "kingdom-hearts-2002",
+  "b": "the-legend-of-zelda-twilight-princess-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a bond survive when the worlds it joins must be sealed apart? Sora's door of light in Kingdom Hearts and Midna's portal in Twilight Princess both make farewell the price of keeping each world safe.",
+    "evidence_a": "Sora closing the door between worlds and parting from the girl he rescued",
+    "evidence_b": "Midna and the portal between the light world and the twilight realm",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The link rests only on the endings, and many adventure stories end with a hero parting from a companion.",
+    "spoiler": true
+  }
+}

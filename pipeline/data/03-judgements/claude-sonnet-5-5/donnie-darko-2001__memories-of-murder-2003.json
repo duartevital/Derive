@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__memories-of-murder-2003",
+  "a": "donnie-darko-2001",
+  "b": "memories-of-murder-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread in a late-1980s small community, but that is shared mood and era only, since Donnie's time-loop fate story and the unsolved murder procedural share no specific idea.",
+    "evidence_a": "Donnie's countdown to the world's end",
+    "evidence_b": "Rainy murder nights in the farming town",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and a late-1980s setting are generic and do not pass the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "her-2013__the-book-thief-2005",
+  "a": "her-2013",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend wry tenderness with sorrow, but that is a broad tonal overlap, and the war setting, foretold deaths and rough humour of the Book Thief's Death narrator share little concrete with Her's soft-lit Samantha romance.",
+    "evidence_a": "Samantha's voice in the ear",
+    "evidence_b": "Death as narrator announcing deaths early",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Tender melancholy with dry humour fits many literary works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

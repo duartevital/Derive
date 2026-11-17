@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__darkest-dungeon-2016",
+  "a": "animal-farm-1945",
+  "b": "darkest-dungeon-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a general one about disposable subordinates and cyclical endings, but Animal Farm is about political power and rewritten language while Darkest Dungeon is about inherited guilt and stress, so no specific shared idea holds.",
+    "evidence_a": "Boxer, the loyal worker sold for slaughter",
+    "evidence_b": "Disposable recruits sent into the dungeon",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Exploited loyal workers and bleak cycles appear in many dark works, so the pairing is superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__the-americans-2013",
+  "a": "gattaca-1997",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Passing as someone else is a daily chore, with exposure always one routine check away. Vincent scrubs off his skin and swaps in borrowed samples. Philip and Elizabeth Jennings pull on wigs and play suburban parents.",
+    "evidence_a": "Vincent's nightly ritual of scrubbing his skin and swapping in another man's blood and urine samples",
+    "evidence_b": "Philip and Elizabeth Jennings' wigs and disguises as a suburban American family",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Impostor and deep-cover stories commonly share the idea of maintaining a false identity under threat of exposure, so the link leans on a familiar genre trope.",
+    "spoiler": false
+  }
+}

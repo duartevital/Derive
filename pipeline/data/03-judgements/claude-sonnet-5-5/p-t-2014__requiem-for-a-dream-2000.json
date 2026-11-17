@@ -1,0 +1,25 @@
+{
+  "pair": "p-t-2014__requiem-for-a-dream-2000",
+  "a": "p-t-2014",
+  "b": "requiem-for-a-dream-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Escalating dread and a menacing refrigerator are shared, but the dread comes from different sources (a looping haunted corridor versus addiction's spiral), so the link is surface resemblance and fits many bleak works.",
+    "evidence_a": "The looping L-shaped corridor and the bleeding fridge",
+    "evidence_b": "Sara's refrigerator that turns menacing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The fridge image and dread are coincidental motifs, and the works differ in cause, structure and handling of domestic collapse.",
+    "spoiler": false
+  }
+}

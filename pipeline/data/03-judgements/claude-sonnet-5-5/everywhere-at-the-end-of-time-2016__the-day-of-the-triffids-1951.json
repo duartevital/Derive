@@ -1,0 +1,25 @@
+{
+  "pair": "everywhere-at-the-end-of-time-2016__the-day-of-the-triffids-1951",
+  "a": "everywhere-at-the-end-of-time-2016",
+  "b": "the-day-of-the-triffids-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and emptiness, but one is a decaying ballroom loop of dementia and the other a calm, practical survival tale, so no specific shared idea holds beyond generic bleakness.",
+    "evidence_a": "The looping, decaying ballroom recordings",
+    "evidence_b": "The emptied, silent London with a single light",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Eerie emptiness and creeping dread are shared by countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__fetch-the-bolt-cutters-2020",
+  "a": "a-clockwork-orange-1971",
+  "b": "fetch-the-bolt-cutters-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Alex's forced conditioning and the album's self-made cage both involve confinement, but one is state control over choice and the other is personal liberation, so the shared idea is only a loose category.",
+    "evidence_a": "Alex, eyes clamped open during the conditioning treatment",
+    "evidence_b": "the bolt cutters as a tool for leaving a confining situation",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Confinement and compulsion appear in countless works, and the two treat them in opposite ways, as satire of control versus cathartic escape.",
+    "spoiler": false
+  }
+}

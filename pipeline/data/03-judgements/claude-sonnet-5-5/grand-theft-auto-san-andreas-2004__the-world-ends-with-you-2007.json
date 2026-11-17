@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-san-andreas-2004__the-world-ends-with-you-2007",
+  "a": "grand-theft-auto-san-andreas-2004",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a trusted friend's betrayal, which is a late reveal in both, and a busy saturated urban mood, which are too generic and differ in tone and structure.",
+    "evidence_a": "Grove Street home turf",
+    "evidence_b": "Countdown stamped on the hand",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Betrayal by an ally and restless city energy fit countless games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "gravitys-rainbow-1973__rebel-without-a-cause-1955",
+  "a": "gravitys-rainbow-1973",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Gravity's Rainbow is a sprawling postwar satire of conspiracy and conditioning, while Rebel Without a Cause is a tight domestic drama about failing parents, so they share no specific idea beyond broad social alienation.",
+    "evidence_a": "The Zone and the conditioned infant",
+    "evidence_b": "Jim Stark's failing parents",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve systems failing the young, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

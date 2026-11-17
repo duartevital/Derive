@@ -1,0 +1,25 @@
+{
+  "pair": "moby-dick-1851__the-island-of-doctor-moreau-1896",
+  "a": "moby-dick-1851",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both feature a domineering man ruling an isolated world and a lone survivor narrator, but Ahab's vengeance and Moreau's vivisection answer different questions, so the link is only shared structure and setting.",
+    "evidence_a": "Ahab's monomaniacal hunt aboard the Pequod",
+    "evidence_b": "Moreau's compound and his hybrid creatures",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared sole-survivor narrator and drifting boat are late-ending details and common to many sea and island tales.",
+    "spoiler": false
+  }
+}

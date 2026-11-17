@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__the-sirens-of-titan-1959",
+  "a": "a-clockwork-orange-1962",
+  "b": "the-sirens-of-titan-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a choice still count when someone else engineered it? Alex is conditioned so he physically cannot choose violence. Malachi Constant is stripped of memory and moved across planets by a hidden design.",
+    "evidence_a": "Alex, conditioned so he cannot choose violence",
+    "evidence_b": "Malachi Constant, stripped of wealth and memory and exiled across planets",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Free will under control is a common theme in satirical fiction, and the two books treat it differently, one through a single state procedure and the other through cosmic manipulation.",
+    "spoiler": true
+  }
+}

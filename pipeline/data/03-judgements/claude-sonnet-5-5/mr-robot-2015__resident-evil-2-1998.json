@@ -1,0 +1,25 @@
+{
+  "pair": "mr-robot-2015__resident-evil-2-1998",
+  "a": "mr-robot-2015",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a villainous corporation hiding behind institutions, which is a genre staple, and the two works handle it in very different ways (hacktivist revolution versus survival horror).",
+    "evidence_a": "E Corp, the conglomerate the hackers target",
+    "evidence_b": "The pharmaceutical company behind the outbreak",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Evil corporations that conceal their wrongdoing appear in countless thrillers, so the link tells a newcomer nothing specific about either work.",
+    "spoiler": false
+  }
+}

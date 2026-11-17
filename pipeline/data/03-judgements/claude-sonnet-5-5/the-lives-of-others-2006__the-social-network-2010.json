@@ -1,0 +1,25 @@
+{
+  "pair": "the-lives-of-others-2006__the-social-network-2010",
+  "a": "the-lives-of-others-2006",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only shared idea is that a partial record or testimony stands in for the truth, which fits many films, and the two works handle it for opposite purposes (moral awakening versus founder rivalry).",
+    "evidence_a": "The Stasi file and red fingerprint reconstructing the record",
+    "evidence_b": "The two depositions framing the founding",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Contested records are a loose bridge between a tender story of conscience and a cold story of ambition, so the line would not tell anyone anything specific.",
+    "spoiler": false
+  }
+}

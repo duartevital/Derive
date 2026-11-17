@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__the-postman-always-rings-twice-1934",
+  "a": "double-indemnity-1944",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Walter Neff dictates his confession into a dictaphone for his boss. Frank Chambers tells his roadside story in the same flat, self-justifying voice. Each frame makes the doom feel fixed before the plot starts.",
+    "evidence_a": "Walter Neff's recorded dictaphone confession",
+    "evidence_b": "Frank Chambers's guilty first-person account",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are by Cain and the confession frame is the documented house style, and Postman's frame is only fully revealed at the end, so the link leans on creator and a late reveal.",
+    "spoiler": true
+  }
+}

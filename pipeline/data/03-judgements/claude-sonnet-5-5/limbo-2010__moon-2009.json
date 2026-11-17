@@ -1,0 +1,25 @@
+{
+  "pair": "limbo-2010__moon-2009",
+  "a": "limbo-2010",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread and lonely isolation are the only overlap, and many solitary horror or science fiction works share them, so nothing ties the nameless child's wordless search to Sam's cloned labor.",
+    "evidence_a": "The boy's lonely second half",
+    "evidence_b": "Sam's isolated moon base contract",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared dread and solitude are generic mood labels, and the works differ in cause, tone and meaning.",
+    "spoiler": false
+  }
+}

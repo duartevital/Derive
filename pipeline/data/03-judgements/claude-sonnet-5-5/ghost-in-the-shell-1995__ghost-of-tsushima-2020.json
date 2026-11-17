@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__ghost-of-tsushima-2020",
+  "a": "ghost-in-the-shell-1995",
+  "b": "ghost-of-tsushima-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both pair quiet, ritual-like sound with brief abrupt violence, but this is a common Japan-flavored pacing habit, and the themes of selfhood versus honor and legend do not meet.",
+    "evidence_a": "Ritual choral score and silences between gunfire",
+    "evidence_b": "Silence before a duel and traditional-instrument textures",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared stillness-then-sudden-violence texture fits many works with Japanese settings or influences, so it does not tie these two together.",
+    "spoiler": false
+  }
+}

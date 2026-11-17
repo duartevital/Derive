@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__the-office-2005",
+  "a": "final-fantasy-ix-2000",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend warmth with quiet sadness and end by gathering an ensemble, but that is a generic comfort-ensemble overlap, and nothing concrete ties the Final Fantasy IX troupe or drones to Dunder Mifflin's office.",
+    "evidence_a": "Zidane's theater troupe party",
+    "evidence_b": "Michael Scott's paper-sales office",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Warm ensemble comedy with a farewell reunion describes countless works, so the swap test fails.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-3-2012__of-mice-and-men-1937",
+  "a": "mass-effect-3-2012",
+  "b": "of-mice-and-men-1937",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are only broad ones such as sacrifice, grief and a doomed hope, and nothing concrete ties Shepard's galaxy-wide war effort to George and Lennie's small farm dream.",
+    "evidence_a": "Shepard's war effort and the final three options",
+    "evidence_b": "George and Lennie's farm dream and the mercy killing",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Sacrifice and mourning appear in countless works, and the two stories differ in scale, structure and tone.",
+    "spoiler": false
+  }
+}

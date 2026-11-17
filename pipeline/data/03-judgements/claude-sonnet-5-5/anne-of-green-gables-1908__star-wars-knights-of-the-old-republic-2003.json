@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__star-wars-knights-of-the-old-republic-2003",
+  "a": "anne-of-green-gables-1908",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a found family gathering around a protagonist, which fits countless stories, and the tones, structures and central questions otherwise diverge completely.",
+    "evidence_a": "Anne, the unwanted orphan who becomes indispensable at Green Gables",
+    "evidence_b": "The mismatched party aboard the freighter in Knights of the Old Republic",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Found family and belonging are generic themes that pass no swap test.",
+    "spoiler": false
+  }
+}

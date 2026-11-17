@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__factorio-2020",
+  "a": "civilization-1991",
+  "b": "factorio-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "The story is a tech tree climb with no script, aimed at leaving the planet. Civilization's spacecraft bound for Alpha Centauri and the stranded engineer's rocket in Factorio are the goals that every research choice serves.",
+    "evidence_a": "Spacecraft bound for Alpha Centauri at the top of the technology tree",
+    "evidence_b": "The stranded engineer's rocket launch at the end of the tech-tree climb",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are strategy games with tech trees, so the shared arc is close to genre convention and an obvious pairing.",
+    "spoiler": false
+  }
+}

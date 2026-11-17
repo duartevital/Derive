@@ -1,0 +1,25 @@
+{
+  "pair": "automatic-for-the-people-1992__brideshead-revisited-1945",
+  "a": "automatic-for-the-people-1992",
+  "b": "brideshead-revisited-1945",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both look back warmly on a lost world, but that elegiac nostalgia is common to many works and the concrete elements (night swimming, the Wiltshire house) do not meet in a shared specific idea.",
+    "evidence_a": "Elegiac, amber-lit songs about turning thirty",
+    "evidence_b": "Brideshead house remembered from wartime",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Golden-lit nostalgia tinged with decline fits countless memory-driven works, so the link tells a reader nothing specific.",
+    "spoiler": false
+  }
+}

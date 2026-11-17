@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__starship-troopers-1959",
+  "a": "beyond-good-and-evil-2003",
+  "b": "starship-troopers-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.763,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a militarized state fighting alien invaders, but that is shared setting, and the works treat the state in opposite ways: one exposes its lies, the other earnestly defends it.",
+    "evidence_a": "The Hillyan regime's propaganda masking collusion with the aliens",
+    "evidence_b": "Veterans-only franchise taught in classroom lectures",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The only overlap is a generic alien-war premise, and the stance toward authority is inverted, so there is no shared idea to follow.",
+    "spoiler": false
+  }
+}

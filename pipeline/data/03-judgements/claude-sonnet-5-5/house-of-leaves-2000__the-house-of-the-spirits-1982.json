@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__the-house-of-the-spirits-1982",
+  "a": "house-of-leaves-2000",
+  "b": "the-house-of-the-spirits-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.761,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both frame a family house story as a written record, but one treats recording as evasion that consumes its editor and the other as a witness that saves its writer, so the shared idea is only the generic house and manuscript frame.",
+    "evidence_a": "Johnny Truant editing Zampanò's manuscript from the trunk",
+    "evidence_b": "Clara's notebooks and Alba composing the family history",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The manuscript-frame overlap is common to many books and the two works use it for opposite purposes, and Alba's writing is a late reveal.",
+    "spoiler": false
+  }
+}

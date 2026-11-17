@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-san-andreas-2004__grand-theft-auto-v-2013",
+  "a": "grand-theft-auto-san-andreas-2004",
+  "b": "grand-theft-auto-v-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlap is corrupt authorities acting as the real gang, but that fits most crime stories and mostly reflects the shared series and creator.",
+    "evidence_a": "The corrupt police unit that blackmails and exiles the protagonist",
+    "evidence_b": "Federal agencies and a private army using the leads as disposable tools",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Corrupt law as the true predator is a stock crime-genre theme, and these two are an obvious same-series pairing.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-2018__the-turn-of-the-screw-1898",
+  "a": "the-haunting-of-hill-house-2018",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the haunted person ill, or is the haunting real? At Hill House, some Crain siblings see the bowler-hatted figure while others deny it. At Bly, the governess alone sees figures on the tower.",
+    "evidence_a": "Crain siblings who perceive the tall figure in a bowler hat while others deny it",
+    "evidence_b": "The governess, who alone sees apparitions on the tower and at the window",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Hill House ultimately makes its ghosts plainly real, so the question is only truly open in The Turn of the Screw, and the pairing is a familiar haunted-house one.",
+    "spoiler": false
+  }
+}

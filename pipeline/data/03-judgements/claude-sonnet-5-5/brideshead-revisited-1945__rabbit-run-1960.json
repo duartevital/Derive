@@ -1,0 +1,25 @@
+{
+  "pair": "brideshead-revisited-1945__rabbit-run-1960",
+  "a": "brideshead-revisited-1945",
+  "b": "rabbit-run-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does grace follow the people who flee it? Sebastian drinks to escape his devout family, yet the thread and hook of faith still tugs. Rabbit Angstrom keeps driving away, yet senses something behind things that wants him to find it.",
+    "evidence_a": "Sebastian Flyte fleeing his devout family; the thread and hook of divine pursuit",
+    "evidence_b": "Rabbit Angstrom sensing something behind things that \"wants me to find it\"",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Rabbit's faith is a vague restless intuition rather than Catholic grace, so the pairing may flatten a real difference in how each book treats belief.",
+    "spoiler": false
+  }
+}

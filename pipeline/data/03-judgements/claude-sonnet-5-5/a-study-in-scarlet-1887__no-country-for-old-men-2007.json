@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__no-country-for-old-men-2007",
+  "a": "a-study-in-scarlet-1887",
+  "b": "no-country-for-old-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does leaving a victim's life to chance make the killer any less guilty? Jefferson Hope offers his victims a harmless pill or a poisoned one. Anton Chigurh flips a coin over strangers' lives.",
+    "evidence_a": "Jefferson Hope's pair of pills, one harmless and one poison",
+    "evidence_b": "Anton Chigurh's coin toss",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The two works frame the device differently, since the book treats the killer's motive as sympathetic while the film treats his appeal to fate as evasion, so they may not keep the question open in the same way.",
+    "spoiler": true
+  }
+}

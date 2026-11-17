@@ -1,0 +1,25 @@
+{
+  "pair": "princess-mononoke-1997__the-departed-2006",
+  "a": "princess-mononoke-1997",
+  "b": "the-departed-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Violence breeding more violence appears in both, but it is too generic a link, and the works differ in tone, structure and concern (ecological tragedy without a villain versus a double-agent thriller).",
+    "evidence_a": "Iron bullet lodged in a god spreading hatred",
+    "evidence_b": "Mole hunts on both sides feeding each other's distrust",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Hatred spreading through violence and corrosive distrust are different ideas, and the link would fit many violent dramas.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-social-network-2010__zodiac-2007",
+  "a": "the-social-network-2010",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlaps are dense dialogue, unresolved endings with a text epilogue, and a shared director, which is a documented link and not a distinct idea, since the obsessive hunt for a culprit and the contested ownership of an idea are different concerns.",
+    "evidence_a": "Two depositions intercut with the rise, ending on Mark refreshing a page",
+    "evidence_b": "Dated chronicle of the Zodiac case ending with a text epilogue that the case is open",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are meticulous, information-dense Fincher films that end without clean resolution, so a line could be argued, but it rests mostly on the shared creator and a late ending.",
+    "spoiler": false
+  }
+}

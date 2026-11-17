@@ -1,0 +1,25 @@
+{
+  "pair": "purple-rain-1984__the-slim-shady-lp-1999",
+  "a": "purple-rain-1984",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.709,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does an oversized persona hide the wound or confess it? Prince's ruffled shirt and purple jacket frame his longing and despair. Slim Shady's cartoon violence frames a minimum wage life with little hope.",
+    "evidence_a": "Prince's ruffled shirt and purple jacket persona wrapped around longing and despair",
+    "evidence_b": "Slim Shady, the alter ego born from failure, voicing minimum wage misery",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many pop and rap records use a persona to carry real pain, and the two personas work very differently, one swaggering and romantic, the other grotesque and comic.",
+    "spoiler": false
+  }
+}

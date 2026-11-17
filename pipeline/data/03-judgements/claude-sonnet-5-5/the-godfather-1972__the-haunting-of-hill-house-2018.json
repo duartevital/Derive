@@ -1,0 +1,25 @@
+{
+  "pair": "the-godfather-1972__the-haunting-of-hill-house-2018",
+  "a": "the-godfather-1972",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.738,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve protecting family by hiding the truth, but one is a crime dynasty and the other a ghost story, and the link rests on a generic family-secrecy theme, with the Godfather side relying on its ending.",
+    "evidence_a": "Michael's comforting lie to Kay",
+    "evidence_b": "The father hiding the truth from his children",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Protective concealment inside a family is common to countless dramas, and the moods and forms here are unrelated.",
+    "spoiler": false
+  }
+}

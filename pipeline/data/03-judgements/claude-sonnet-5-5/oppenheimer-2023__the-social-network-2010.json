@@ -1,0 +1,25 @@
+{
+  "pair": "oppenheimer-2023__the-social-network-2010",
+  "a": "oppenheimer-2023",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A great founding is intercut with the hearings that judge it. Oppenheimer's security hearing cuts against the rise of Los Alamos. Mark Zuckerberg's two depositions cut against the start of Facebook. Every triumph arrives already accused.",
+    "evidence_a": "Oppenheimer's security hearing intercut with the rise of the project",
+    "evidence_b": "The two depositions intercut with Zuckerberg's chronological rise",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Intercutting a legal frame with flashbacks is a common biopic device, and the two films differ in tone and scale.",
+    "spoiler": false
+  }
+}

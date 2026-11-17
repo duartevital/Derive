@@ -1,0 +1,25 @@
+{
+  "pair": "the-grapes-of-wrath-1939__the-wizard-of-oz-1939",
+  "a": "the-grapes-of-wrath-1939",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow a journey down one road from a farm, but the Joad family thins out under grinding dread while Dorothy's band grows in comic reassurance, so the shared shape is only genre and era.",
+    "evidence_a": "The Joads' long highway west",
+    "evidence_b": "Dorothy's yellow road",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both are 1939 road journeys that start from a ruined farm, but the tone, the politics and the group dynamics are opposite.",
+    "spoiler": false
+  }
+}

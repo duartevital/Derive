@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__touch-of-evil-1958",
+  "a": "double-indemnity-1944",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The overlaps are noir genre traits (high-contrast black and white, recorded confession device, corrupt-man collapse), and the dictaphone frame and Quinlan's hidden wire serve different functions, so no specific shared idea survives the swap test.",
+    "evidence_a": "Walter Neff's dictaphone confession",
+    "evidence_b": "Quinlan's friend Menzies wearing a hidden wire",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "A recording device figures in both, but one is a narrative frame and the other a late plot device, and both pairings rest on genre convention.",
+    "spoiler": false
+  }
+}

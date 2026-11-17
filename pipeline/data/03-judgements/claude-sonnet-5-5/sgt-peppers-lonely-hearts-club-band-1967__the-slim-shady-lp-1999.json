@@ -1,0 +1,25 @@
+{
+  "pair": "sgt-peppers-lonely-hearts-club-band-1967__the-slim-shady-lp-1999",
+  "a": "sgt-peppers-lonely-hearts-club-band-1967",
+  "b": "the-slim-shady-lp-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.733,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does an invented persona free an artist to be more honest? Sgt. Pepper's fictional band lets the Beatles try anything. Slim Shady lets Eminem say monstrous things at a deniable distance.",
+    "evidence_a": "The fictional Sgt. Pepper's Lonely Hearts Club Band as a hiding place",
+    "evidence_b": "Slim Shady, the alter ego born from failure",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Alter egos are common in pop and rap, and the two personas work very differently, one festive and one violent.",
+    "spoiler": false
+  }
+}

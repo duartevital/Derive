@@ -1,0 +1,25 @@
+{
+  "pair": "lord-of-the-flies-1954__the-haunting-of-hill-house-2018",
+  "a": "lord-of-the-flies-1954",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread, but that is a genre trait, and the sources of fear differ: a mob of boys on an island versus a family's inherited grief in a haunted house.",
+    "evidence_a": "Creeping dread from the beast and the signal fire lapsing",
+    "evidence_b": "Creeping dread in Hill House's hidden rooms",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread is shared by countless horror works, and the two works differ in cause, setting and emotional core.",
+    "spoiler": false
+  }
+}

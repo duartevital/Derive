@@ -71,7 +71,7 @@ One vector per facet per work: themes+questions, mood, aesthetic, narrative. Fou
 
 ### Step 4: Candidate pairs
 
-For each work, per facet, take the top 3 nearest works, plus works sharing a concept, plus one deliberately distant pick: high similarity on one facet and low on the rest, different medium. That last pick is where the surprising edges come from. Deduplicate and keep at most 8 per work (measured best in Milestone 2 step 12).
+For each work, per facet, take the top 3 nearest works, plus works sharing a concept, plus one deliberately distant pick: high similarity on one facet and low on the rest, different medium. That last pick is where the surprising edges come from. One work can be the distant pick of at most 4 others (more-works-7.md D5: a work with generic moods and specific themes otherwise wins the gap against almost everything). Deduplicate and keep at most 8 per work (measured best in Milestone 2 step 12).
 
 Embeddings choose candidates; they cannot replace the judge (`pipeline/similarity-check.ts`, 2026-11-13, measured against the judge's verdicts). On all 406 pairs of Milestone 0's 29 works, similarity gives some signal (AUC 0.71; bottom fifth 14% accepted, top fifth 60%), but each work's closest works are accepted only 52% of the time, the same at top 1 as at top 8. Within the candidates the signal nearly vanishes (AUC 0.57), similarity does not track surprise (r = −0.07), and the best-matching facet sentences make poor explanations (often surface coincidences the judge rejected).
 

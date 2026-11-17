@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__the-green-knight-2021",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "the-green-knight-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a melancholy, quiet ending, but this is a loose mood match, and the themes and structures differ (Alucard's cursed blood and mirrored castle versus Gawain's beheading bargain and honour).",
+    "evidence_a": "Alucard's quiet farewell and self-chosen exile",
+    "evidence_b": "Gawain's quiet acceptance of the axe blow",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Melancholy and a quiet ending are common to many gothic and medieval works, so the link passes the swap test poorly.",
+    "spoiler": false
+  }
+}

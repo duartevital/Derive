@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-2-1998__the-master-and-margarita-1967",
+  "a": "resident-evil-2-1998",
+  "b": "the-master-and-margarita-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is institutional corruption and a doubled telling, but one is a survival horror about scarcity and the other a satirical fantasy about censorship, so the link would hold for many unrelated pairs.",
+    "evidence_a": "Umbrella-protected police chief and the two parallel campaigns",
+    "evidence_b": "Soviet bureaucracy punished by Woland's retinue",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Corrupt institutions and parallel storylines are generic, and the tones and purposes of the two works are opposite.",
+    "spoiler": false
+  }
+}

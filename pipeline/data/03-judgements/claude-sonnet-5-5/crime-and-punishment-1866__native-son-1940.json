@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__native-son-1940",
+  "a": "crime-and-punishment-1866",
+  "b": "native-son-1940",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Raskolnikov kills an old pawnbroker to prove he is more than a poor nobody. Bigger Thomas, boxed in by poverty, finds in a killing the one act that makes him feel real. The aftermath is the plot.",
+    "evidence_a": "Raskolnikov killing the old pawnbroker with an axe to prove he is an extraordinary man",
+    "evidence_b": "Bigger Thomas, for whom violence is the one act through which he feels he exists",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The motives differ, since Raskolnikov acts from an abstract theory and Bigger from panic and social confinement, so the shared idea of killing as selfhood is stretched.",
+    "spoiler": false
+  }
+}

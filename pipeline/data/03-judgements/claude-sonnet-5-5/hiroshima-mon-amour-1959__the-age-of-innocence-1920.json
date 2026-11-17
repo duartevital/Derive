@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__the-age-of-innocence-1920",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a love that survives only as memory, but Hiroshima's lovers confess everything and fear forgetting, while Wharton's protagonist suppresses feeling and chooses to preserve it, and that link rests on the ending.",
+    "evidence_a": "The woman anguished that her first love is fading from memory",
+    "evidence_b": "Newland Archer declining to climb the stairs to see Ellen",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared idea of love kept as memory is superficial, since the works treat memory in opposite ways, one as loss to resist and the other as a chosen refuge.",
+    "spoiler": false
+  }
+}

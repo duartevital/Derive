@@ -1,0 +1,25 @@
+{
+  "pair": "rimworld-2018__the-queen-is-dead-1986",
+  "a": "rimworld-2018",
+  "b": "the-queen-is-dead-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is dark comedy beside grim material, which is common, and the colony-management systems game and the confessional Smiths album share no concrete idea beyond that.",
+    "evidence_a": "Colonist breakdowns cascading into farcical disasters",
+    "evidence_b": "Wry gallows humour beside talk of death",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Gallows humour next to tragedy is true of countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

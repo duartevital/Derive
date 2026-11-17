@@ -1,0 +1,25 @@
+{
+  "pair": "playtime-1967__the-tin-drum-1959",
+  "a": "playtime-1967",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Playtime's gentle satire of sterile modern glass interiors and Tati's tour group has no comparable handling in The Tin Drum's grotesque confession of complicity, so only loose overlaps in glass and noise remain.",
+    "evidence_a": "The tour group lined up and counted",
+    "evidence_b": "Oskar's tin drum and glass-shattering scream",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both use noise and glass as motifs, but for opposite purposes, so the link is surface-level.",
+    "spoiler": false
+  }
+}

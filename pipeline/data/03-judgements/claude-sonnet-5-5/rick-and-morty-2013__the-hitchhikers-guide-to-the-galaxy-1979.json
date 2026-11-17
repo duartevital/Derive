@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "rick-and-morty-2013",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.873,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Arthur Dent worries about his house while a whole planet is demolished around him. Rick's portals keep returning from infinite realities to the Smith family kitchen. Small domestic concerns stay the comic anchor against cosmic indifference.",
+    "evidence_a": "The Smith suburban kitchen and strained marriage as the hub for Rick's portals",
+    "evidence_b": "Arthur Dent's house in the path of the bulldozer as Earth is demolished",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious comic sci-fi pairing, and Rick and Morty adds real emotional hurt that Hitchhiker's Guide deliberately avoids.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-girl-with-the-dragon-tattoo-2005__whats-the-story-morning-glory-1995",
+  "a": "the-girl-with-the-dragon-tattoo-2005",
+  "b": "whats-the-story-morning-glory-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.711,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A Swedish crime novel about a cold case and an English Britpop album share no specific idea, and any overlap such as working-class grit or a sense of the ordinary is too loose to hold.",
+    "evidence_a": "Blomkvist's libel conviction and the Vanger island investigation",
+    "evidence_b": "Anthemic compressed choruses and the Wonderwall refrain",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link drawn here would be forced, since the two works differ in subject, mood and form.",
+    "spoiler": false
+  }
+}

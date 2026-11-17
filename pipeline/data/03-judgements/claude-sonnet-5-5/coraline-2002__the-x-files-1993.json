@@ -1,0 +1,25 @@
+{
+  "pair": "coraline-2002__the-x-files-1993",
+  "a": "coraline-2002",
+  "b": "the-x-files-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix creeping dread with dry humor, but that is a common horror blend, and Coraline's counterfeit-parent lure has no counterpart in the X-Files conspiracy and partnership.",
+    "evidence_a": "Coraline's sarcastic black cat amid domestic dread",
+    "evidence_b": "Mulder and Scully's satirical standalone cases",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared mood of dread plus wry humor fits countless horror works and fails the swap test.",
+    "spoiler": false
+  }
+}

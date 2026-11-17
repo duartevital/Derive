@@ -1,0 +1,25 @@
+{
+  "pair": "and-then-there-were-none-1939__the-postman-always-rings-twice-1934",
+  "a": "and-then-there-were-none-1939",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve unpunished guilt catching up, but one asks who may punish what the law missed and the other asks whether a penalty for the wrong death is fair, and the link rests on B's ending.",
+    "evidence_a": "The ten guests accused by the gramophone voice",
+    "evidence_b": "Frank's execution for a death he did not cause",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Comeuppance for escaped crimes is a common crime-fiction trope, and the two works treat it differently, so the pairing is category-level.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "misery-1987__the-book-thief-2005",
+  "a": "misery-1987",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tie writing to survival and use snowy confinement, but Paul's forced writing for a captor and Liesel's stolen books as resistance to a regime are different ideas, and the shared link rests on Liesel's late survival.",
+    "evidence_a": "Paul Sheldon writing to order for Annie",
+    "evidence_b": "Liesel writing in the basement",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Writing as survival is a loose category match, and the two works treat words in opposite ways, one as bondage and one as liberation.",
+    "spoiler": false
+  }
+}

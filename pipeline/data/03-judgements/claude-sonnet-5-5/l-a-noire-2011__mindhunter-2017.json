@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__mindhunter-2017",
+  "a": "l-a-noire-2011",
+  "b": "mindhunter-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on interviews as investigative method, but Cole Phelps judging lies from faces and Holden Ford building rapport with imprisoned killers are different ideas, so the link is mostly shared procedural crime genre and period setting.",
+    "evidence_a": "Cole Phelps reading suspects' faces in interviews",
+    "evidence_b": "Holden Ford interviewing killers at a prison table",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Interrogation-driven investigation and institutional unease are common to most period crime procedurals, so the pairing says little that is specific.",
+    "spoiler": false
+  }
+}

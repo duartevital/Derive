@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__the-hound-of-the-baskervilles-1902",
+  "a": "moon-2009",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share creeping dread and isolation, but that is generic suspense mood, and the concrete elements (clones and a corporate lie versus a hound and a murderous heir) do not connect in any specific way.",
+    "evidence_a": "Sam Bell's lonely station with a jamming antenna",
+    "evidence_b": "The fog-bound moor and the Grimpen mire",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and isolation fit countless thrillers and horror works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

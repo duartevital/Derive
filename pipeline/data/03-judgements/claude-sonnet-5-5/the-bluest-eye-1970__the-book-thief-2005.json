@@ -1,0 +1,25 @@
+{
+  "pair": "the-bluest-eye-1970__the-book-thief-2005",
+  "a": "the-bluest-eye-1970",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Claudia, looking back from adulthood, tells of Pecola's ruin after giving its outline away at the start. Death does the same with Liesel's losses. Suspense becomes how and why, held by a narrator with a stake.",
+    "evidence_a": "Claudia, the adult narrator, revealing Pecola's tragedy early in outline",
+    "evidence_b": "Death as narrator announcing deaths ahead of time in Liesel's story",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Early reveal of the outcome and a personal narrator are fairly common devices, and the narrators differ in kind (a guilty participant versus a detached supernatural witness).",
+    "spoiler": false
+  }
+}

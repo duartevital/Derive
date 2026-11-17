@@ -1,0 +1,25 @@
+{
+  "pair": "the-departed-2006__the-maltese-falcon-1941",
+  "a": "the-departed-2006",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Pervasive lying and brittle distrust define most crime thrillers, and the concrete elements differ: Costigan's identity erosion as an undercover mole versus Spade's wry, code-driven bargaining over a fake falcon.",
+    "evidence_a": "Costigan and Sullivan, moles in opposing camps",
+    "evidence_b": "Sam Spade sorting lies in confined rooms",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared distrust and deceit is generic crime and noir territory, and the two works handle it in opposite tones, tragic dread versus sardonic comedy.",
+    "spoiler": false
+  }
+}

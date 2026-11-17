@@ -1,0 +1,25 @@
+{
+  "pair": "mirror-1975__the-bluest-eye-1970",
+  "a": "mirror-1975",
+  "b": "the-bluest-eye-1970",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both look back on childhood with guilt and use fragments, but the guilt differs (a son's inherited failure versus a community's scapegoating), so the overlap is generic memory-narrative territory.",
+    "evidence_a": "The protagonist's remorseful confession",
+    "evidence_b": "Claudia's admission of complicity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any retrospective memoir-like work pairs with these on guilt and fragmentation, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

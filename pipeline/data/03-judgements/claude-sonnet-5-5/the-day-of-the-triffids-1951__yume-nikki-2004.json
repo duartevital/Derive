@@ -1,0 +1,25 @@
+{
+  "pair": "the-day-of-the-triffids-1951__yume-nikki-2004",
+  "a": "the-day-of-the-triffids-1951",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a quiet, eerie solitude, but one is a practical survival story about collapse and rival social orders and the other is a plotless dream-wandering piece, so the shared mood is too general.",
+    "evidence_a": "Emptied, silent London lit by a single lamp",
+    "evidence_b": "Silent protagonist wandering empty dream realms",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Eerie emptiness and loneliness appear in countless works, and the calm practical tone of one clashes with the surreal drift of the other.",
+    "spoiler": false
+  }
+}

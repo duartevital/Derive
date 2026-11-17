@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pull players into exploring a map, but that is shared genre, and the gated castle with permanent power gains is the opposite of the open field with breakable gear.",
+    "evidence_a": "Map filling in room by room",
+    "evidence_b": "Towers that unveil the map",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Exploration-driven curiosity is common to the whole genre, and the two games structure it in opposite ways.",
+    "spoiler": false
+  }
+}

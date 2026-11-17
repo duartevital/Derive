@@ -1,0 +1,25 @@
+{
+  "pair": "blood-on-the-tracks-1975__rebel-without-a-cause-1955",
+  "a": "blood-on-the-tracks-1975",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blood on the Tracks is about an adult marriage ending told through coded, shifting narration, while Rebel Without a Cause is about teenage rebellion and failing parents, so only loose emotional overlap remains.",
+    "evidence_a": "Blood on the Tracks, an estranged marriage told in coded songs",
+    "evidence_b": "Rebel Without a Cause, Jim's pleading with his parents",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared note of raw hurt mixed with tenderness is generic, and the two works differ in subject, structure and texture.",
+    "spoiler": false
+  }
+}

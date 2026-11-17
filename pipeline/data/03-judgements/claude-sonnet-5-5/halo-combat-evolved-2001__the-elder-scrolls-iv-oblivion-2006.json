@@ -1,0 +1,25 @@
+{
+  "pair": "halo-combat-evolved-2001__the-elder-scrolls-iv-oblivion-2006",
+  "a": "halo-combat-evolved-2001",
+  "b": "the-elder-scrolls-iv-oblivion-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a religious fanatic enemy and a costly sacrifice to stop an apocalypse, but that is genre-level shared ground, and the tone, structure and agency differ sharply.",
+    "evidence_a": "The Covenant's holy war",
+    "evidence_b": "The Mythic Dawn cult's purification",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fanatical cults and sacrificial endings appear in countless fantasy and science fiction works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

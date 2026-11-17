@@ -1,0 +1,25 @@
+{
+  "pair": "darkest-dungeon-2016__hereditary-2018",
+  "a": "darkest-dungeon-2016",
+  "b": "hereditary-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea is a dead forebear's hidden ambition dooming descendants, which is a common gothic horror setup, and in Hereditary it only emerges through a late reveal.",
+    "evidence_a": "The ancestor's memoirs and the inherited estate",
+    "evidence_b": "Annie's dead mother and her hidden plan",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Inherited ancestral doom is shared by countless gothic and occult horror works, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

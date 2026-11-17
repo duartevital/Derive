@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__ori-and-the-blind-forest-2015",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "ori-and-the-blind-forest-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does understanding an enemy's grief change what we owe them? Dracula's war on humankind and the owl Kuro's theft of the tree's core both grow from love for a lost family, so each last fight turns on recognition.",
+    "evidence_a": "Dracula, whose wish to destroy humankind traces to his executed wife",
+    "evidence_b": "Kuro, the giant owl who took the tree's core to protect her unborn child",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The sympathetic grieving villain is a common trope, and both games are also metroidvanias, so the pairing may rest on familiar genre ground.",
+    "spoiler": true
+  }
+}

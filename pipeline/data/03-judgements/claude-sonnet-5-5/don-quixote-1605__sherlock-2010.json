@@ -1,0 +1,25 @@
+{
+  "pair": "don-quixote-1605__sherlock-2010",
+  "a": "don-quixote-1605",
+  "b": "sherlock-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is a mismatched pair or a hero known through written accounts, but that is a common buddy-story pattern, and the tone and purpose differ (a mocked delusion versus a celebrated deducer).",
+    "evidence_a": "Don Quixote and his earthy squire Sancho",
+    "evidence_b": "Sherlock and John Watson's blog",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Odd-couple pairings and heroes famous through a chronicle appear in countless works, and here one hero is ridiculed while the other is admired.",
+    "spoiler": false
+  }
+}

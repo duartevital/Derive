@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__pedro-paramo-1955",
+  "a": "donnie-darko-2001",
+  "b": "pedro-paramo-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Creeping dread and disorientation are shared, but they are generic to uncanny fiction, and the sources differ: a time-loop countdown in suburban 1988 versus a ghost town of murmuring dead.",
+    "evidence_a": "Donnie and the skull-faced rabbit",
+    "evidence_b": "Comala's murmuring dead",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any pairing of two eerie, non-linear stories could claim the same dread and disorientation.",
+    "spoiler": false
+  }
+}

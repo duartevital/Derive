@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__touch-of-evil-1958",
+  "a": "fight-club-1999",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.882,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a feverish, sweaty mood and a fall of a charismatic mentor, which are too loose and differ in handling, since Fight Club is about a split self and Touch of Evil about a lawman's corrupt method.",
+    "evidence_a": "Tyler Durden, the charismatic double",
+    "evidence_b": "Hank Quinlan planting evidence",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Feverish unease and a toppled mentor figure appear in many thrillers, so the link would fail the swap test.",
+    "spoiler": false
+  }
+}

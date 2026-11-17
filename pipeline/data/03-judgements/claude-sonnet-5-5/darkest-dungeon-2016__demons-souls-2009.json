@@ -1,0 +1,25 @@
+{
+  "pair": "darkest-dungeon-2016__demons-souls-2009",
+  "a": "darkest-dungeon-2016",
+  "b": "demons-souls-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can repairing a ruin avoid repeating the appetite that caused it? The Ancestor's ambition opened the catacombs. His heir spends expendable recruits to fix it. Demon's Souls' hero grows strong absorbing fallen rulers' souls.",
+    "evidence_a": "The heir spending recruits' lives to undo the Ancestor's ambition",
+    "evidence_b": "The hero absorbing souls of fallen rulers after the king's forbidden magic",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are dark fantasy games with a forbidden-power backstory, so the pairing is expected and the shared question is somewhat broad.",
+    "spoiler": false
+  }
+}

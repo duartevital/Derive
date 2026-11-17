@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-cross-1999__soma-2015",
+  "a": "chrono-cross-1999",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who are you once your own death has already happened elsewhere? Serge finds a parallel world where he drowned as a child. Simon wakes in 2104 in a new body, and his old life ended long ago.",
+    "evidence_a": "Serge discovering the parallel world where he drowned as a child",
+    "evidence_b": "Simon waking in 2104 in a new body after his own death",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two deaths work differently, one a branching timeline and the other a copied mind, so the shared question is looser than the surface parallel suggests.",
+    "spoiler": false
+  }
+}

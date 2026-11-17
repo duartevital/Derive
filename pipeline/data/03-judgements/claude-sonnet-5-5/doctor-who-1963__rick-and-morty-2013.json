@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__rick-and-morty-2013",
+  "a": "doctor-who-1963",
+  "b": "rick-and-morty-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a time-travelling genius with a young companion in a portal vehicle, which is shared premise and genre, while the Doctor's warm compassion and Rick's nihilism pull in opposite directions.",
+    "evidence_a": "The Doctor and the police box",
+    "evidence_b": "Rick and Morty with the portal and flying saucer",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Rick and Morty openly parodies Doctor Who-style pairs, so the link is an obvious homage and not a distinct shared idea.",
+    "spoiler": false
+  }
+}

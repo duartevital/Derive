@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__the-thing-1982",
+  "a": "moon-2009",
+  "b": "the-thing-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does it matter if a copy never knew it was one? Sam Bell in Moon aches for a wife whose memory was handed to him. The Thing's Antarctic crew fear imitations that may feel fully human from inside.",
+    "evidence_a": "Sam Bell's implanted memories of his wife and daughter",
+    "evidence_b": "The imitations at the Antarctic station who may not know they are copies",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Moon treats the copy's feelings as real and moving, while The Thing treats the same idea as pure paranoia, so the shared question is answered in opposite tones.",
+    "spoiler": true
+  }
+}

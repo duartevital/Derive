@@ -1,0 +1,25 @@
+{
+  "pair": "is-this-it-2001__off-the-wall-1979",
+  "a": "is-this-it-2001",
+  "b": "off-the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both place a late sad slow track among upbeat songs, but that is common album sequencing, and the sounds are opposites: Is This It is dry, thin and detached, while Off the Wall is warm, lush and exuberant.",
+    "evidence_a": "The mellow, melancholic low point beneath the cool of Is This It",
+    "evidence_b": "The slow ballad of loss in Off the Wall",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared wistful undertone beneath a confident surface is generic and the two albums contrast far more than they connect.",
+    "spoiler": false
+  }
+}

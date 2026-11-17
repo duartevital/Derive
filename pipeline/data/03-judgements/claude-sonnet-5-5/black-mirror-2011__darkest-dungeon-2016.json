@@ -1,0 +1,25 @@
+{
+  "pair": "black-mirror-2011__darkest-dungeon-2016",
+  "a": "black-mirror-2011",
+  "b": "darkest-dungeon-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dread with sardonic humour, but that is a broad tonal overlap, and the premises, structures and concerns (technology amplifying flaws versus ancestral guilt and stress mechanics) do not meet on a concrete shared idea.",
+    "evidence_a": "Sardonic unease of the satirical episodes",
+    "evidence_b": "The mocking narrator's voice commenting on failures",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dark humour alongside dread is common to much horror and satire, so it does not justify a line.",
+    "spoiler": false
+  }
+}

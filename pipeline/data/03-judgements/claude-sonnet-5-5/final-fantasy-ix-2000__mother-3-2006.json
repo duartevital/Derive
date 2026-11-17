@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__mother-3-2006",
+  "a": "final-fantasy-ix-2000",
+  "b": "mother-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Silly comedy sits beside grief without breaking the gentle tone. Final Fantasy IX has the Tantalus bandits playing a theater troupe near quiet sorrow over disposable lives. Mother 3 sets puns and costumed frogs beside Lucas's family loss.",
+    "evidence_a": "Tantalus bandits posing as a theater troupe amid quiet grief over disposability",
+    "evidence_b": "Puns and costumed frogs beside the mother's death and Lucas's loss",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Comedy beside sadness is common in Japanese RPGs, and the pairing is an obvious one for two storybook-styled games.",
+    "spoiler": false
+  }
+}

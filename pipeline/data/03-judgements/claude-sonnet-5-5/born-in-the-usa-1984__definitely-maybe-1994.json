@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__definitely-maybe-1994",
+  "a": "born-in-the-usa-1984",
+  "b": "definitely-maybe-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair big singalong choruses with working-class life, but Born in the U.S.A. sets them over layoffs and neglect while Definitely Maybe uses them for swaggering certainty, so the shared idea is mostly loud anthem rock.",
+    "evidence_a": "The chant-ready title refrain set against the veteran's neglect",
+    "evidence_b": "Big shared choruses announcing stardom as certain",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The moods are opposites, since one is exuberance masking loss and the other is unironic swagger, so the link reduces to shared genre.",
+    "spoiler": false
+  }
+}

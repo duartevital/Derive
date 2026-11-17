@@ -1,0 +1,25 @@
+{
+  "pair": "metropolis-1927__the-wonderful-wizard-of-oz-1900",
+  "a": "metropolis-1927",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The false Maria is a weaponized copy that drives a mob to self-destruction, while the Wizard is a harmless humbug whose stagecraft is deflated, so the shared idea of staged authority is too loose and the tones and aims differ.",
+    "evidence_a": "The false Maria, a machine with a saintly woman's face",
+    "evidence_b": "The Wizard behind the screen, using shifting terrifying shapes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fraudulent spectacle as authority appears in many fables, and here it is menace in one work and gentle comedy in the other.",
+    "spoiler": false
+  }
+}

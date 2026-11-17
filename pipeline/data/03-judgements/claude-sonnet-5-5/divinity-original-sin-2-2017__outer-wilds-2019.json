@@ -1,0 +1,25 @@
+{
+  "pair": "divinity-original-sin-2-2017__outer-wilds-2019",
+  "a": "divinity-original-sin-2-2017",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both reveal a hidden history of a vanished people in stages, but this is common to mystery-driven games, and the tones, structures (loop versus branching quest choice) and central questions differ.",
+    "evidence_a": "Hidden history of the banished gods and exiles revealed in stages",
+    "evidence_b": "Nowhere-ordered clues from the dead species' spiral wall-writing",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared revelation of a hidden past is generic, and the games differ in how they handle it, with Divinity relying on a late choice and Outer Wilds on a loop of exploration.",
+    "spoiler": false
+  }
+}

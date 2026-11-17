@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__the-maltese-falcon-1941",
+  "a": "fight-club-1999",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.858,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan humor over menace and a hollow prize are loose overlaps, since Fight Club's catalogue living and the Falcon's fake statuette serve different ideas and the match would fit many noirs and satires.",
+    "evidence_a": "Tyler's deadpan, seductive menace",
+    "evidence_b": "Sam Spade's wry reactions to drawn guns",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Sardonic tone over violence is common to many crime films and does not link these two specifically.",
+    "spoiler": false
+  }
+}

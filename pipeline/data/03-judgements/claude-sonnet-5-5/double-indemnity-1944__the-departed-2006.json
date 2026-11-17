@@ -1,0 +1,25 @@
+{
+  "pair": "double-indemnity-1944__the-departed-2006",
+  "a": "double-indemnity-1944",
+  "b": "the-departed-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature insiders betraying an institution and a father figure, but that is shared crime-genre territory, and the structures differ: a single confession frame versus two parallel moles.",
+    "evidence_a": "Walter Neff deceiving his older boss Keyes",
+    "evidence_b": "Colin Sullivan and Billy Costigan seeking approval from father figures",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The father-figure betrayal is a common crime-story trope and the two works handle it very differently.",
+    "spoiler": false
+  }
+}

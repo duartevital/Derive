@@ -1,0 +1,25 @@
+{
+  "pair": "reasonable-doubt-1996__the-perks-of-being-a-wallflower-1999",
+  "a": "reasonable-doubt-1996",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a confessional voice, but the album's cool, nocturnal, swaggering candor on the psychiatrist's couch differs from the book's guileless, childlike vulnerability, so the link is only a loose shared confessional frame.",
+    "evidence_a": "Psychiatrist's couch confessional voice",
+    "evidence_b": "Charlie's letters to an unknown friend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Confessional first-person address is common to countless works, and the tones differ sharply.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-3-2008__metropolis-1927",
+  "a": "fallout-3-2008",
+  "b": "metropolis-1927",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are broad ones such as fathers and sons, machines and dystopia, and they fail the swap test. Fallout 3's search for a missing father and its water purifier have no real counterpart in Metropolis's class split and false robot woman.",
+    "evidence_a": "The Lone Wanderer searching for their father",
+    "evidence_b": "Freder pulled underground to the workers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both open with a sheltered young person leaving a protected home and meeting a harsher world, but that is a common story shape.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-trigger-1995__the-legend-of-zelda-a-link-to-the-past-1991",
+  "a": "chrono-trigger-1995",
+  "b": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is undoing a death a rescue or a refusal to pay what it cost? Chrono Trigger offers an optional double swapped in before Crono's death. A Link to the Past dangles the Triforce wish that can restore the lost.",
+    "evidence_a": "The device that swaps in an identical double before Crono's death",
+    "evidence_b": "The Triforce wish that restores the dead and returns the captives",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two mechanisms differ greatly, a single optional rescue versus a final wish, and many fantasy stories ask whether resurrection cheapens loss.",
+    "spoiler": true
+  }
+}

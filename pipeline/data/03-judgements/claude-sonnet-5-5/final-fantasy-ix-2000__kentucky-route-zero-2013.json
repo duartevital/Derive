@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__kentucky-route-zero-2013",
+  "a": "final-fantasy-ix-2000",
+  "b": "kentucky-route-zero-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair gentle, tender melancholy with a traveling company, but that is a broad mood shared by many ensemble stories, and their looks, sounds and concerns (fairytale whimsy versus debt and bureaucracy) differ too much.",
+    "evidence_a": "Warm, whimsical melancholy of the party",
+    "evidence_b": "Communal tenderness of the traveling company",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Gentle melancholy around a mismatched traveling group describes countless ensemble journeys, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

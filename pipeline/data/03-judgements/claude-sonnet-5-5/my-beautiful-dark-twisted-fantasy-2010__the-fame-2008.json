@@ -1,0 +1,25 @@
+{
+  "pair": "my-beautiful-dark-twisted-fantasy-2010__the-fame-2008",
+  "a": "my-beautiful-dark-twisted-fantasy-2010",
+  "b": "the-fame-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are glossy albums about fame and excess, but one is fatigued, confessional despair and the other is ironic, inclusive party pop, so the overlap is mostly the shared celebrity subject.",
+    "evidence_a": "The monster, excess as cover for insecurity",
+    "evidence_b": "The poker face, glitter and stainless steel",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Many albums about fame pair glossy excess with hidden vulnerability, and these two treat fame in opposite tones.",
+    "spoiler": false
+  }
+}

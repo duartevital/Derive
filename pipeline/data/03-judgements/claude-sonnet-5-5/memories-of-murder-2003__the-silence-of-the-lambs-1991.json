@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__the-silence-of-the-lambs-1991",
+  "a": "memories-of-murder-2003",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are late-1980s serial-killer investigations with dread, but one is about proof failing against a faceless culprit and the other about decoding a charming captive, so the overlap is genre and era.",
+    "evidence_a": "Seoul detective's deduction yielding no proof",
+    "evidence_b": "Clarice's trades with Hannibal Lecter in the glass cell",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "An open ending in both could be linked, but it relies on the endings and Lambs resolves its main case.",
+    "spoiler": false
+  }
+}

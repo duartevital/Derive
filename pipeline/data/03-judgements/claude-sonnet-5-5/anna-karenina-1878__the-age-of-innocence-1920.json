@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__the-age-of-innocence-1920",
+  "a": "anna-karenina-1878",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Society forgives the man and shuts out the woman. Anna is barred from salons while Vronsky moves freely. Ellen Olenska is pressed by New York's old families to return to her cruel husband rather than divorce.",
+    "evidence_a": "Anna snubbed and barred from society while Vronsky moves freely",
+    "evidence_b": "Ellen Olenska pressured to return to her husband, divorce forbidden",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many novels of 19th-century adultery and social propriety share this gendered double standard, and both are set in 1870s high society, so the pairing is fairly obvious.",
+    "spoiler": false
+  }
+}

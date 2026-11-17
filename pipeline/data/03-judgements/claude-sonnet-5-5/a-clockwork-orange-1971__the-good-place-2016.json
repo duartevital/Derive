@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__the-good-place-2016",
+  "a": "a-clockwork-orange-1971",
+  "b": "the-good-place-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does goodness count if fear or reward produced it? Alex is made harmless by the Ludovico treatment's forced nausea. The Good Place scores every soul's conduct with a numerical tally that promises reward or torment.",
+    "evidence_a": "Alex and the Ludovico treatment's forced aversion",
+    "evidence_b": "The numerical moral score in the afterlife",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Good Place treats the question comically and answers it optimistically, while A Clockwork Orange keeps it bleakly open, and the score is a reward system rather than coercive conditioning.",
+    "spoiler": false
+  }
+}

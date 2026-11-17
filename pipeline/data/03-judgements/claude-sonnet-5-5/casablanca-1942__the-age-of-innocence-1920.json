@@ -1,0 +1,25 @@
+{
+  "pair": "casablanca-1942__the-age-of-innocence-1920",
+  "a": "casablanca-1942",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is renouncing the person you love an act of love or of self-denial? Rick, a cynic with Ilsa walking back into his club, and Newland Archer, torn between Ellen Olenska and his engagement, both face that choice.",
+    "evidence_a": "Rick, who gives up Ilsa for the larger fight",
+    "evidence_b": "Newland Archer, who gives up Ellen Olenska out of duty to his marriage",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Renunciation of a lover for duty is a common romantic trope, and Casablanca treats it as a settled romantic gesture while Wharton questions it.",
+    "spoiler": true
+  }
+}

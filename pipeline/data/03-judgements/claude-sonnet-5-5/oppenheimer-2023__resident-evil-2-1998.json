@@ -1,0 +1,25 @@
+{
+  "pair": "oppenheimer-2023__resident-evil-2-1998",
+  "a": "oppenheimer-2023",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is two perspectives on one event, but Oppenheimer's colour and black-and-white strands serve a late reveal while Resident Evil 2's two campaigns are a replay structure, and the thematic links stay at generic institutional blame.",
+    "evidence_a": "Colour and black-and-white timelines",
+    "evidence_b": "Two parallel campaigns through the same night",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Two viewpoints on one event is common, and the purposes of the structures differ completely.",
+    "spoiler": false
+  }
+}

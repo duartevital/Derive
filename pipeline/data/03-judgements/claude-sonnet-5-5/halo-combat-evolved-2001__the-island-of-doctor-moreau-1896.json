@@ -1,0 +1,25 @@
+{
+  "pair": "halo-combat-evolved-2001__the-island-of-doctor-moreau-1896",
+  "a": "halo-combat-evolved-2001",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose motifs such as a faithful keeper turned threat and a midpoint reveal, which fit many science fiction stories and have no specific concrete match between the ring and the island.",
+    "evidence_a": "The ring's floating robotic caretaker",
+    "evidence_b": "Dr Moreau's chanted Law",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creator-and-creation tensions and a midpoint reveal appear in countless works, so the pairing rests on genre-level resemblance.",
+    "spoiler": false
+  }
+}

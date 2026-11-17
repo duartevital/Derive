@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-bluest-eye-1970",
+  "a": "madame-bovary-1857",
+  "b": "the-bluest-eye-1970",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a private longing ever really private? Emma Bovary's dreams of passion come from the sentimental novels she read at convent school. Pecola's wish for blue eyes comes from white dolls and candy wrappers.",
+    "evidence_a": "Emma's longing learned from sentimental novels at convent school",
+    "evidence_b": "Pecola's wish for blue eyes shaped by white dolls and candy wrappers",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The stakes differ sharply, since Emma's scripts are romantic fantasies she chases while Pecola's is a racial beauty ideal that damages her, so the parallel risks flattening them.",
+    "spoiler": false
+  }
+}

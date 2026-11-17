@@ -1,0 +1,25 @@
+{
+  "pair": "rimworld-2018__simcity-1989",
+  "a": "rimworld-2018",
+  "b": "simcity-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are top-down management sims with no fixed plot and random disasters, but that describes the whole genre, and RimWorld's storyteller and stranded colonists differ from SimCity's invisible Sims and open-ended city planning.",
+    "evidence_a": "Storyteller algorithm feeding events to stranded colonists",
+    "evidence_b": "Invisible Sims and random disasters in an open-ended city",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap is genre convention: any colony or city builder has emergent stories, systems pressure and disasters.",
+    "spoiler": false
+  }
+}

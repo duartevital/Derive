@@ -1,0 +1,25 @@
+{
+  "pair": "starship-troopers-1959__the-jungle-1906",
+  "a": "starship-troopers-1959",
+  "b": "the-jungle-1906",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Starship Troopers pauses Johnny Rico's army career for classroom lectures that argue its politics. The Jungle lets speeches and organizers crowd out Jurgis's story. The politics are opposed, but both hand the plot over to argument.",
+    "evidence_a": "Classroom lectures interrupting Johnny Rico's training and war",
+    "evidence_b": "Lectures and organizers taking over from Jurgis's plot at the close",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many political novels let argument displace plot, and in The Jungle this happens only at the end while in Starship Troopers it recurs throughout.",
+    "spoiler": true
+  }
+}

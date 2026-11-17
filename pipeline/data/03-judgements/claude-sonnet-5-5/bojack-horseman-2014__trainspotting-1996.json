@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__trainspotting-1996",
+  "a": "bojack-horseman-2014",
+  "b": "trainspotting-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Renton's toilet ordeal in Trainspotting is played as a comic set piece right beside real horror. BoJack's puns and background animal gags in his Hollywoo mansion work the same way, keeping addiction funny until the sadness lands.",
+    "evidence_a": "BoJack's animal puns and visual gags around the Hollywoo mansion, giving way to unsentimental sadness",
+    "evidence_b": "Renton's toilet ordeal played as a comic set piece",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Jokes over despair is common in addiction stories, and Trainspotting's manic energy is far from BoJack's quiet, isolated sadness.",
+    "spoiler": false
+  }
+}

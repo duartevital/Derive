@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__the-tin-drum-1959",
+  "a": "braid-2008",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.739,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a story told by the person who caused the harm be trusted? Braid's Tim narrates his quest in fragmentary texts that colour events. Oskar narrates from an asylum, contradicting himself about his own past.",
+    "evidence_a": "Tim's fragmentary text passages narrating the quest",
+    "evidence_b": "Oskar's confession written in the asylum",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Unreliable narrators are common, and the two differ in kind, since Braid's distortion is wistful self-deception while Oskar's is a deliberate, contradictory performance.",
+    "spoiler": true
+  }
+}

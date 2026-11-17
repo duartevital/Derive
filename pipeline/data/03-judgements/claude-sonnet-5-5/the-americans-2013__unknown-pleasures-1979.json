@@ -1,0 +1,25 @@
+{
+  "pair": "the-americans-2013__unknown-pleasures-1979",
+  "a": "the-americans-2013",
+  "b": "unknown-pleasures-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry restrained, cool dread, but that is a loose shared gloom, and Unknown Pleasures has no domestic or marital situation to match The Americans' covert marriage.",
+    "evidence_a": "Slow-burning dread in the suburban home",
+    "evidence_b": "Claustrophobic dread of the pulsar-plot album",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Cold, restrained dread is a generic quality shared by many works, and nothing concrete ties the two together.",
+    "spoiler": false
+  }
+}

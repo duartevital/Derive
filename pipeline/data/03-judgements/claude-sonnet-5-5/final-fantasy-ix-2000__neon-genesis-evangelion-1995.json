@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-ix-2000__neon-genesis-evangelion-1995",
+  "a": "final-fantasy-ix-2000",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.748,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a life made for someone else's purpose still belong to you? Vivi, a black mage built for war, and Shinji, summoned by his father to pilot Unit 01, must find worth beyond their use.",
+    "evidence_a": "Vivi, the black-mage drone built as a weapon",
+    "evidence_b": "Shinji, conscripted by his father to pilot Unit 01",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The moods are opposite, and Vivi's made-for-war origin is a reveal while Shinji's use by his father is plain from the start, so the parallel is looser than it sounds.",
+    "spoiler": true
+  }
+}

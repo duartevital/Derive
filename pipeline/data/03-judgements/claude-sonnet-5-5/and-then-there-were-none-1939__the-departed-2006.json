@@ -1,0 +1,25 @@
+{
+  "pair": "and-then-there-were-none-1939__the-departed-2006",
+  "a": "and-then-there-were-none-1939",
+  "b": "the-departed-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared tightening dread and paranoia is generic to thrillers, and the concrete elements differ: a closed island of strangers picked off by a rhyme versus two moles in opposing camps.",
+    "evidence_a": "Ten figurines vanishing one by one",
+    "evidence_b": "Costello's gang and the state police hunting each other's moles",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any suspense thriller with a hidden betrayer produces the same paranoid, tightening mood, so the line tells nobody anything specific.",
+    "spoiler": false
+  }
+}

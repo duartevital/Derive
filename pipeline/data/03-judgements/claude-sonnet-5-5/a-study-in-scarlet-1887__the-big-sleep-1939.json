@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__the-big-sleep-1939",
+  "a": "a-study-in-scarlet-1887",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are first-person detective novels with a lone investigator, but Holmes's tidy deduction and cool puzzle mood contrast with Marlowe's loose plot and weary cynicism, so the link is genre only.",
+    "evidence_a": "Holmes, the amateur consultant who reads small clues",
+    "evidence_b": "Marlowe, the laconic investigator in corrupt Los Angeles",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Any two detective novels would share a lone investigator and a hidden past, so the pairing says nothing specific.",
+    "spoiler": false
+  }
+}

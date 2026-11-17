@@ -1,0 +1,25 @@
+{
+  "pair": "no-mans-sky-2016__the-matrix-1999",
+  "a": "no-mans-sky-2016",
+  "b": "the-matrix-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared simulation reveal is subject matter that many works have, and the handling differs: the Matrix's paranoid, defiant awakening against No Man's Sky's lonely, melancholy exploration of a creator's restart.",
+    "evidence_a": "The amnesiac explorer learns the galaxy is a simulation run by a dying machine",
+    "evidence_b": "Neo's red-or-blue pill choice to leave the simulation",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both end on a choice about the simulation's fate, but this rests on a late reveal and the choices point in different directions.",
+    "spoiler": false
+  }
+}

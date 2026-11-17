@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__i-am-legend-1954",
+  "a": "dead-space-2008",
+  "b": "i-am-legend-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Grief and isolation appear in both, but Dead Space uses grief as an alien lure revealed late, while Neville buries his loss in research, so the shared idea is only generic lone-survivor horror.",
+    "evidence_a": "Isaac searching for his lost partner Nicole",
+    "evidence_b": "Neville's research over flashbacks of his family",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any lone-survivor horror story pairs grief with isolation, and the Dead Space grief angle depends on a late twist.",
+    "spoiler": false
+  }
+}

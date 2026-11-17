@@ -1,0 +1,25 @@
+{
+  "pair": "the-sound-and-the-fury-1929__the-tin-drum-1959",
+  "a": "the-sound-and-the-fury-1929",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "A stunted mind narrates a family's history out of order. Benjy cannot tell past from present. Oskar, who stopped growing at three, tells his life from an asylum. Events must be pieced together from their skewed telling.",
+    "evidence_a": "Benjy's opening section, unable to separate past from present",
+    "evidence_b": "Oskar's confession from the asylum, a boy who stopped growing",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Unreliable or distorted first-person narration is common in modernist and postwar fiction, and Benjy is innocent while Oskar is knowingly evasive.",
+    "spoiler": false
+  }
+}

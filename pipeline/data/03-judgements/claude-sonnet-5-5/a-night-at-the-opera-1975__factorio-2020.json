@@ -1,0 +1,25 @@
+{
+  "pair": "a-night-at-the-opera-1975__factorio-2020",
+  "a": "a-night-at-the-opera-1975",
+  "b": "factorio-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A Night at the Opera is about showy excess as liberation from a contract, while Factorio is about automation and scaling, and no specific shared idea survives the swap test.",
+    "evidence_a": "Lavish layered voices bought after escaping a contract",
+    "evidence_b": "Factory automation and rocket launch",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Stacking layers of sound and stacking layers of production are only a loose metaphor, not a shared idea.",
+    "spoiler": false
+  }
+}

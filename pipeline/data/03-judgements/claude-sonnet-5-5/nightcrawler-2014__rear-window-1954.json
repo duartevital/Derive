@@ -1,0 +1,25 @@
+{
+  "pair": "nightcrawler-2014__rear-window-1954",
+  "a": "nightcrawler-2014",
+  "b": "rear-window-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Jeff, laid up with a telephoto lens, starts craving a crime across the courtyard. Lou, filming crashes for a newsroom hungry for gore, turns that craving into a trade. Watching tragedy becomes appetite. The camera makes us share it.",
+    "evidence_a": "Lou Bloom filming crashes for a newsroom hungry for graphic footage",
+    "evidence_b": "Jeff watching neighbors through a telephoto lens, wanting something terrible to have happened",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious, since voyeurism and filming are the stock link between the two, and Jeff only watches while Lou stages and profits.",
+    "spoiler": false
+  }
+}

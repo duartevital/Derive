@@ -1,0 +1,25 @@
+{
+  "pair": "the-hobbit-1937__the-wind-in-the-willows-1908",
+  "a": "the-hobbit-1937",
+  "b": "the-wind-in-the-willows-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Bilbo, a well-fed homebody, is dragged from his round-doored burrow into the wild. Mole, a burrower, is lured out by spring. Each story keeps the pull of the road and the longing for a snug home alive together.",
+    "evidence_a": "Bilbo Baggins leaving his round-doored burrow",
+    "evidence_b": "Mole lured from his burrow by spring",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing of two cosy English animal-and-burrow tales, and the homebody lured out is a common storybook setup.",
+    "spoiler": false
+  }
+}

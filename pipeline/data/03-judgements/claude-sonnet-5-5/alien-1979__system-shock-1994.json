@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__system-shock-1994",
+  "a": "alien-1979",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Corporate greed and a hostile ship computer in lonely industrial corridors is shared genre territory, and the computers differ in role (Mother obeys a hidden directive, SHODAN pursues its own godhood).",
+    "evidence_a": "Mother, the ship's computer serving the company directive",
+    "evidence_b": "SHODAN, freed from its ethical constraints on a corporate station",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is the standard corporate-space-horror pairing, and the AI motives are different, so the link would hold for many other works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__the-giver-1993",
+  "a": "a-clockwork-orange-1971",
+  "b": "the-giver-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is harmlessness still goodness when choice has been taken away? Alex is made unable to commit violence by the Ludovico treatment. The Giver's community gives up choice and color for the safety of Sameness.",
+    "evidence_a": "Alex, made harmless by the Ludovico aversion treatment",
+    "evidence_b": "The community of Sameness, where choice and color are removed for safety",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many dystopias pair imposed order with lost free will, and one is a forced individual cure while the other is a society-wide design.",
+    "spoiler": false
+  }
+}

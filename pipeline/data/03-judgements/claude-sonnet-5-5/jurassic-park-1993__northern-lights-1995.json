@@ -1,0 +1,25 @@
+{
+  "pair": "jurassic-park-1993__northern-lights-1995",
+  "a": "jurassic-park-1993",
+  "b": "northern-lights-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are brisk adventures with an ethical undertone, but Jurassic Park's cloned dinosaurs and failing safeguards share no specific idea with Northern Lights' soul-severing church and quest, so any link would be generic.",
+    "evidence_a": "Cloned dinosaurs escaping the park's fences",
+    "evidence_b": "Lyra's quest and the severing of children from their daemons",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any pairing here, such as science overreaching ethics, would apply to many adventure stories and fails the swap test.",
+    "spoiler": false
+  }
+}

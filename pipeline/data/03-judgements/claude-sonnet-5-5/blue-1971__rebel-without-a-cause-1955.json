@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__rebel-without-a-cause-1955",
+  "a": "blue-1971",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Raw emotional exposure is the only overlap, and it fits many confessional albums and teen dramas, while the sparse acoustic vignettes and the compressed, violent single night share no structure or idea.",
+    "evidence_a": "Raw, exposed tenderness of the close-miked voice",
+    "evidence_b": "Raw adolescent agitation in the arguments",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both pair tenderness with damage and a longing for home, but the link is too generic to survive the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-of-tsushima-2020__vampire-the-masquerade-bloodlines-2004",
+  "a": "ghost-of-tsushima-2020",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Jin's disgrace for using stealth and poison and the Bloodlines humanity meter both tie survival to moral cost, but that is a broad pattern in many dark games, and the two differ in setting, mood and structure.",
+    "evidence_a": "Jin's dishonorable stealth and poison methods",
+    "evidence_b": "The humanity meter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many ruthless-survival stories fit this link equally well, and Ghost of Tsushima has no mechanic or loss of self comparable to the humanity meter.",
+    "spoiler": false
+  }
+}

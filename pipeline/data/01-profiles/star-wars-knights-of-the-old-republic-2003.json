@@ -1,0 +1,83 @@
+{
+  "id": "star-wars-knights-of-the-old-republic-2003",
+  "qid": "Q725902",
+  "title": "Star Wars: Knights of the Old Republic",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Star_Wars:_Knights_of_the_Old_Republic_(video_game)",
+    "revision_id": 1384348513
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Identity erased and rediscovered",
+        "note": "The protagonist, whose name and background are self-chosen, learns midway that they were the conquering villain whose memory was wiped by their former allies, so the self they've built is a replacement for the one they must now answer to."
+      },
+      {
+        "label": "Morality as accumulated small choices",
+        "note": "Every word choice and plot decision is tallied toward generosity or selfishness, and the tally visibly changes the body (pale skin, yellow eyes) and what options remain open."
+      },
+      {
+        "label": "Redemption versus reclaiming power",
+        "note": "The ending offers a real fork: destroy the source of the enemy's power and be hailed as a savior, or seize it and rule as the new Dark Lord."
+      },
+      {
+        "label": "Institutions manipulating their own heroes",
+        "note": "The order that claims the light erased a person's mind and used them as a tracking device to reach a hidden weapon, without telling them."
+      },
+      {
+        "label": "Fellowship built from the broken",
+        "note": "A party of a pilot, a street kid, a mercenary, a murderous droid and a fallen order's survivors forms around the protagonist, and their banter and side-quests carry much of the emotional weight."
+      },
+      {
+        "label": "War's aftermath and corrupted heroes",
+        "note": "The antagonist and the protagonist both rose as heroes of an earlier war before turning on the society they saved."
+      }
+    ],
+    "questions": [
+      "If your past self was a monster and you have no memory of it, are you responsible for what that person did?",
+      "Is goodness a matter of intent, or of the accumulated pattern of choices, including cheap ones made without thinking?",
+      "When those who claim to protect the good deceive and use you, what do you owe them?"
+    ],
+    "mood": [
+      {
+        "label": "Dread beneath adventure",
+        "note": "A galaxy-wide invasion and a planet bombarded from orbit sit under what is otherwise a swashbuckling quest."
+      },
+      {
+        "label": "Vertigo of revelation",
+        "note": "The discovery about the protagonist's own past reframes everything experienced so far."
+      },
+      {
+        "label": "Warm camaraderie",
+        "note": "Companions interrupt the journey with banter, confessions and personal quests that build affection."
+      },
+      {
+        "label": "Temptation",
+        "note": "Selfish or cruel options are always available and often pay off in the short term, making cruelty feel like a real choice."
+      }
+    ],
+    "aesthetic": "Ancient-feeling space opera: worn freighters, dusty desert and swamp worlds, dense city towers, sleek enemy flagships, and a vast glowing forge-station. Light and dark are literal: a warm, open palette for the good path and pale, yellow-eyed faces for the corrupted one. The score is sweeping and orchestral, the pace is deliberate and menu-driven, and dice-like calculations run beneath the surface of every clash.",
+    "narrative": "A crash-and-escape opening gives way to a hub-and-spoke quest: the protagonist visits several worlds to collect map fragments, picking up companions and side stories along the way. The central secret, who the protagonist truly is, is withheld until about three-quarters through, then reverses the meaning of the whole journey. The final act splits into light or dark endings that mirror each other, with the same villain defeated and the same weapon either destroyed or claimed.",
+    "world": "A mythic galaxy about four thousand years before the familiar empire, where an ancient republic and a scattered order of mystic warriors face a Sith armada led by a fallen former hero. Worlds range from a bombed-out city planet to a tribal forest world, an ocean world of neutral trade, and desert outposts run by exploitative corporations.",
+    "symbols": [
+      "Yellow eyes and pale skin of corruption",
+      "A star map fragment leading to a forge",
+      "The freighter as home and hub",
+      "A planet burned from orbit",
+      "A mask and robe hiding a former self",
+      "Light and dark path tallies"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Orchestral character of the score is general knowledge; the text only says a composer wrote it.",
+      "Specific visual palette and worn, lived-in look of the worlds comes from general knowledge of the franchise.",
+      "The ending being framed as a bright-versus-dark mirrored contrast and the warm/open palette for light-side play are inferred.",
+      "Companion banter tone and personal quests' emotional weight are partly inferred from the dialogue and party description.",
+      "The framing of the Jedi order as manipulative is an interpretation of the described memory wipe."
+    ]
+  }
+}

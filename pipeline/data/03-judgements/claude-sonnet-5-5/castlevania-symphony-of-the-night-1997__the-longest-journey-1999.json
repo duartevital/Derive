@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__the-longest-journey-1999",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "the-longest-journey-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The overlap of a hero with a non-human parent is a common trope, and in The Longest Journey that parentage is a mid-story reveal, while the two works otherwise differ in mood and structure.",
+    "evidence_a": "Alucard, half-human son of Dracula",
+    "evidence_b": "April Ryder, child of a dragon-like being",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Inherited monstrous parentage is a stock fantasy device, so the link adds little beyond shared genre.",
+    "spoiler": false
+  }
+}

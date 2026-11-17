@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__the-walking-dead-2012",
+  "a": "rebel-without-a-cause-1955",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a makeshift family replacing absent parents, but this is a common theme, and the handling differs: teens playing house in a mansion versus a convict guarding an orphan through a zombie collapse.",
+    "evidence_a": "The pretend household in the abandoned mansion",
+    "evidence_b": "Lee protecting the orphaned Clementine",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Surrogate family is a shared category, and the two works pursue different concerns (adolescent rebellion versus survival and hardening a child).",
+    "spoiler": false
+  }
+}

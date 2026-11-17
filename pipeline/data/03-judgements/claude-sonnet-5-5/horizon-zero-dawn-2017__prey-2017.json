@@ -1,0 +1,25 @@
+{
+  "pair": "horizon-zero-dawn-2017__prey-2017",
+  "a": "horizon-zero-dawn-2017",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a protagonist piecing together a lost past from recordings, but that is common in story-driven games, and the identity questions differ: Aloy is a designed clone, while Prey's hero has a wiped memory.",
+    "evidence_a": "Aloy recovering the ancients' recordings and ruins",
+    "evidence_b": "Recorded voices of the dead station crew",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Recovered recordings as a way to learn a lost past appear in a great many games, so the link is generic.",
+    "spoiler": false
+  }
+}

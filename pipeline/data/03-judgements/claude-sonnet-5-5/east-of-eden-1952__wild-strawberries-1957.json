@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__wild-strawberries-1957",
+  "a": "east-of-eden-1952",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a temperament be handed down and still be escaped? Cal Trask fears he inherited his mother Cathy's cruelty. Isak Borg, on his day's drive, sees his own coldness repeated in his son Evald.",
+    "evidence_a": "Cal Trask fearing he inherited his mother Cathy's nature",
+    "evidence_b": "Isak Borg seeing his coldness echoed in his son Evald",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Inherited trait in East of Eden is innate evil, while in Wild Strawberries it is learned emotional distance, so the two inheritances are not really the same kind.",
+    "spoiler": false
+  }
+}

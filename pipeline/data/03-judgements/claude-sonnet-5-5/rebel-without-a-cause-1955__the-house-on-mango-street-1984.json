@@ -1,0 +1,25 @@
+{
+  "pair": "rebel-without-a-cause-1955__the-house-on-mango-street-1984",
+  "a": "rebel-without-a-cause-1955",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature adolescents failed by their homes, but one is about parental weakness and male risk rituals in comfortable suburbia, the other about poverty, gender and escape, so the overlap stays at the level of coming-of-age category.",
+    "evidence_a": "The abandoned mansion used as a pretend home",
+    "evidence_b": "The run-down brick house versus the dreamed white house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A house standing for unmet belonging is real on both sides, but the causes and the characters' responses differ too much for one specific shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "norwegian-wood-1987__the-book-thief-2005",
+  "a": "norwegian-wood-1987",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both tell grief in a calm retrospective voice, but that fits many elegiac novels, and the settings, stakes and narrators (a drifting student versus Death amid war) share no specific mechanism.",
+    "evidence_a": "Narrator's quiet, reminiscent grief after his friend's suicide",
+    "evidence_b": "Death's wry, gentle narration that announces deaths early",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Calm, retrospective grief is a generic trait of literary fiction and does not tie these two works together specifically.",
+    "spoiler": false
+  }
+}

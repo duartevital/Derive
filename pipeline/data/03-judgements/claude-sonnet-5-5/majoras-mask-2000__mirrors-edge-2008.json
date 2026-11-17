@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__mirrors-edge-2008",
+  "a": "majoras-mask-2000",
+  "b": "mirrors-edge-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Majora's Mask is about a looping countdown to doom and lonely grief, while Mirror's Edge is about surveillance and speed, so they share only the loose idea of a threatened, uneasy world.",
+    "evidence_a": "The grimacing moon and the seventy-two-hour loop",
+    "evidence_b": "Faith, a courier running across rooftops",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unease and a looming threat describe countless games, and no concrete element links the two.",
+    "spoiler": false
+  }
+}

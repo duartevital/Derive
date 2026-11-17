@@ -1,0 +1,25 @@
+{
+  "pair": "the-wizard-of-oz-1939__ubik-1969",
+  "a": "the-wizard-of-oz-1939",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.723,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a token still work if belief in it is what does the work? The Wizard hands out a diploma, a medal and a heart-shaped watch. Ubik's aerosol can comes with a sales pitch promising to halt decay.",
+    "evidence_a": "The Wizard's tokens given to the Scarecrow, Lion and Tin Man",
+    "evidence_b": "The Ubik aerosol spray can and its sales pitches",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "The tone and purpose differ sharply, since Oz treats belief as gentle reassurance while Ubik treats it as cosmic commerce, and the Oz tokens only confirm existing qualities rather than protect anyone.",
+    "spoiler": false
+  }
+}

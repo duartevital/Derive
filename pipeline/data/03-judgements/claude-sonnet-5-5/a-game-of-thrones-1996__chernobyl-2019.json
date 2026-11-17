@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__chernobyl-2019",
+  "a": "a-game-of-thrones-1996",
+  "b": "chernobyl-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Ned's rigid honour at a deceitful court and Legasov's truth-telling against state concealment both show a principled person in a corrupt system, but that is true of countless political dramas and the two principles differ.",
+    "evidence_a": "Ned Stark, who holds to strict honour",
+    "evidence_b": "Legasov, pushed to expose what the authorities hide",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Honour in a feudal power game and scientific truth against state denial are different problems, and the link also leans on Ned's fate.",
+    "spoiler": false
+  }
+}

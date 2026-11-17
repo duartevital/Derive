@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__the-postman-always-rings-twice-1934",
+  "a": "no-country-for-old-men-2007",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve fate and chance in crime stories, but Chigurh's coin toss as abdicated responsibility differs from Cora and Frank's delayed, ironic justice, so the link rests on shared genre and a sun-bleached roadside setting.",
+    "evidence_a": "the coin toss",
+    "evidence_b": "a messenger ringing twice",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fate in a crime story and a dusty roadside setting describe much of noir and neo-noir.",
+    "spoiler": false
+  }
+}

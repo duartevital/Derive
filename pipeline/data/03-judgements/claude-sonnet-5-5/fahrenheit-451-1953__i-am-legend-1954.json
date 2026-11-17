@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__i-am-legend-1954",
+  "a": "fahrenheit-451-1953",
+  "b": "i-am-legend-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Montag's burning job and Neville's staking of sleepers both start as routine violence, but the link rests on Neville's late reversal and the works' central concerns (a society choosing comfort versus a lone man outnumbered) differ.",
+    "evidence_a": "Montag, the fireman who burns books",
+    "evidence_b": "Neville, who stakes sleeping infected",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea only holds through Neville's ending, and many 1950s post-war novels pair a routine enforcer with a late change of view.",
+    "spoiler": false
+  }
+}

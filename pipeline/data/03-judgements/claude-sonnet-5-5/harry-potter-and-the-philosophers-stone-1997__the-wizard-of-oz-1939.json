@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__the-wizard-of-oz-1939",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared shape of a drab home giving way to a vivid hidden world is generic portal fantasy, and the works differ on what they do with it (inherited fame versus a home-is-best lesson).",
+    "evidence_a": "Harry's cold suburban home before the owl letters",
+    "evidence_b": "Dorothy's drab farm before the yellow road",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any portal fantasy such as Narnia or Alice would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-twilight-princess-2006__the-witcher-3-wild-hunt-2015",
+  "a": "the-legend-of-zelda-twilight-princess-2006",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.86,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps (a horse companion, a parallel realm, a humble hero pulled into a larger fate) are genre staples, and the tones differ: Twilight Princess is earnest and dutiful, The Witcher 3 is morally uneasy.",
+    "evidence_a": "Link's wolf form and the twilight realm",
+    "evidence_b": "Geralt's search for Ciri",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Both pair a hero with a horse and a shadow-world threat, but that is shared fantasy genre, not a shared idea.",
+    "spoiler": false
+  }
+}

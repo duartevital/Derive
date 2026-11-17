@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__the-book-thief-2005",
+  "a": "anne-of-green-gables-1908",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a fostered girl who wins over a gruff household through words, but that fits many foster-child stories, and the tone, stakes and handling of loss are very different.",
+    "evidence_a": "Anne, who talks and imagines her way into the Green Gables household",
+    "evidence_b": "Liesel, who steals books and learns to read in the Hubermanns' basement",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared foster-child-and-words setup is a genre convention, and the works use words for opposite purposes (comic charm versus resistance to tyranny).",
+    "spoiler": false
+  }
+}

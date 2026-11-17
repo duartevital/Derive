@@ -1,0 +1,25 @@
+{
+  "pair": "never-let-me-go-2005__the-day-of-the-triffids-1951",
+  "a": "never-let-me-go-2005",
+  "b": "the-day-of-the-triffids-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared calm, matter-of-fact first-person voice delivering dread is a common trait of British speculative fiction, and the works differ in what the voice does (consoling evasion versus logistical problem-solving).",
+    "evidence_a": "Kathy's chatty, euphemistic recollection",
+    "evidence_b": "Bill Masen's plain, practical narration of the catastrophe",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many understated English first-person narrators would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rabbit-run-1960__the-graduate-1967",
+  "a": "rabbit-run-1960",
+  "b": "the-graduate-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Rabbit Angstrom, a former basketball star selling kitchen gadgets, and Benjamin, floating in his parents' pool, cannot name what they want in prosperous suburbs. Each grabs at an escape on impulse. It empties out once lived in.",
+    "evidence_a": "Rabbit Angstrom, ex-basketball star leaving his wife and gadget-selling job",
+    "evidence_b": "Benjamin floating in the family pool, drifting into the affair under a hotel alias",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Rabbit's flight does real moral harm to others and is tragic, while Benjamin's drift is largely comic, so the shared frame may flatten a big difference in tone and stakes.",
+    "spoiler": false
+  }
+}

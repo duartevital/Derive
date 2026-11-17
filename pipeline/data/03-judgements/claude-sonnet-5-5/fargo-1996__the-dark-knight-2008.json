@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__the-dark-knight-2008",
+  "a": "fargo-1996",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature crime with seemingly motiveless violence, but Fargo's is petty incompetence met with bewildered decency, while The Dark Knight's is orchestrated anarchy met with moral compromise, so the shared idea is only genre.",
+    "evidence_a": "Marge's bewilderment that anyone would kill over money",
+    "evidence_b": "The Joker's burning pile of cash",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Money-driven crime versus an enemy who burns money shares no handled-alike idea, and the tones and responses to violence are opposite.",
+    "spoiler": false
+  }
+}

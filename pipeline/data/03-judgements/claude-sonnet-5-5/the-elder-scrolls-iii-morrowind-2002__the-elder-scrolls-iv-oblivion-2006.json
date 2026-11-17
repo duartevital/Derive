@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__the-elder-scrolls-iv-oblivion-2006",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "the-elder-scrolls-iv-oblivion-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Morrowind frees a prisoner because the Emperor hopes they fit a prophecy. Oblivion pardons a prisoner whose cell happened to hide the Emperor's escape route. Neither is chosen for merit. Each hero may then ignore the crisis.",
+    "evidence_a": "Morrowind's freed prisoner recruited as a possible reincarnated hero",
+    "evidence_b": "Oblivion's prisoner whose cell hides the Emperor's secret passage",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is a shared series template, since other Elder Scrolls games also open with a pardoned prisoner, so it is an obvious pairing within the same franchise.",
+    "spoiler": false
+  }
+}

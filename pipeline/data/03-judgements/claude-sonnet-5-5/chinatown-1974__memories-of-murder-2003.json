@@ -1,0 +1,25 @@
+{
+  "pair": "chinatown-1974__memories-of-murder-2003",
+  "a": "chinatown-1974",
+  "b": "memories-of-murder-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both show a detective whose careful reasoning cannot deliver justice, but the causes differ (a powerful cabal versus missing forensic proof), so the link is generic bleak crime-story fatalism that many noirs and procedurals share.",
+    "evidence_a": "Jake Gittes, whose clear sight comes too late",
+    "evidence_b": "The Seoul detective's deduction with no proof",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any downbeat detective story about an unsolved or unpunished crime would fit this line equally well.",
+    "spoiler": false
+  }
+}

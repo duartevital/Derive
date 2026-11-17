@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-2018__the-leftovers-2014",
+  "a": "the-haunting-of-hill-house-2018",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Grief hardens into personality inside a family. In Hill House, Luke turns to heroin and Shirley to mortuary work. In The Leftovers, Laurie Garvey joins a silent cult and her son Tom follows a guru.",
+    "evidence_a": "Luke's heroin and Shirley's mortuary work after the family loss",
+    "evidence_b": "Laurie joining the silent white-clad cult and Tom following a guru",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Relatives coping with one loss in divergent ways is a common pattern in family grief dramas, and the supernatural causes differ greatly.",
+    "spoiler": false
+  }
+}

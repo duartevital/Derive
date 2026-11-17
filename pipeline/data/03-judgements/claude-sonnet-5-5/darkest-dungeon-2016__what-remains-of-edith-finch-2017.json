@@ -1,0 +1,25 @@
+{
+  "pair": "darkest-dungeon-2016__what-remains-of-edith-finch-2017",
+  "a": "darkest-dungeon-2016",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A descendant takes over a doomed family house and pieces the ruin together from the dead's own writing. Darkest Dungeon has the ancestor's memoirs. Edith Finch has Edith's journal and the sealed bedrooms of her relatives.",
+    "evidence_a": "The ancestor's memoirs found in the blighted estate",
+    "evidence_b": "Edith's journal and the sealed memorial bedrooms of the Finch house",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Darkest Dungeon treats the family curse as a real cosmic cause, while Edith Finch keeps it open as possible coincidence, so the shared frame of an heir reading a family's doom is fairly generic gothic ground.",
+    "spoiler": false
+  }
+}

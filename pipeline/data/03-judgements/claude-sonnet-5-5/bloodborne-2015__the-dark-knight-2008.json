@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__the-dark-knight-2008",
+  "a": "bloodborne-2015",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The \"what separates the hunter from the hunted\" overlap is generic to monster-slayer and vigilante stories, and the works differ in mood, aesthetic and kind of threat (cosmic plague versus realistic crime).",
+    "evidence_a": "Yharnam's hunters consumed by bloodlust",
+    "evidence_b": "Batman's drift into torture and surveillance",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many hunter and vigilante stories ask whether the slayer becomes the monster, so the link does not single out these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "flowers-for-algernon-1959__the-island-of-doctor-moreau-1896",
+  "a": "flowers-for-algernon-1959",
+  "b": "the-island-of-doctor-moreau-1896",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What does a maker owe the mind he engineered? Dr Moreau cuts animals into near humans and punishes their flaws. Charlie Gordon, lifted to genius by surgery, is studied by scientists as a specimen.",
+    "evidence_a": "Charlie Gordon, whose mind was engineered by scientists who treat him as an experiment",
+    "evidence_b": "Dr Moreau, who surgically remakes animals into near-people and punishes them for failing",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Any Frankenstein-style story about a scientist and his creation raises the same question of a maker's duty.",
+    "spoiler": false
+  }
+}

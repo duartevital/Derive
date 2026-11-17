@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__we-1924",
+  "a": "fahrenheit-451-1953",
+  "b": "we-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a loyal state servant, Montag or D-503, shaken by a free-spirited outsider and by a society that trades freedom for comfort fits most classic dystopias, so it fails the swap test.",
+    "evidence_a": "Montag, the fireman awakened by Clarisse's questions",
+    "evidence_b": "D-503, the loyal engineer in the glass city",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Brave New World or 1984 would fit the same sentence equally well, and the two works differ on whether comfort is imposed or chosen.",
+    "spoiler": false
+  }
+}

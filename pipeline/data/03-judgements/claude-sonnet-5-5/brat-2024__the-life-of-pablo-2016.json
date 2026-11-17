@@ -1,0 +1,25 @@
+{
+  "pair": "brat-2024__the-life-of-pablo-2016",
+  "a": "brat-2024",
+  "b": "the-life-of-pablo-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Swagger undercut by insecurity and rivalry-laced fame confessions fit many celebrity confessional albums, and the sounds differ sharply (stripped rave pulse against patchy gospel collage).",
+    "evidence_a": "Brat's bratty bravado carrying grief and self-doubt",
+    "evidence_b": "The Life of Pablo's boasting undercut by paranoia",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared swagger-plus-insecurity mood is generic to pop and rap confessionals and fails the swap test.",
+    "spoiler": false
+  }
+}

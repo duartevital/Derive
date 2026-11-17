@@ -1,0 +1,25 @@
+{
+  "pair": "killer7-2005__portal-2-2011",
+  "a": "killer7-2005",
+  "b": "portal-2-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Whose guilt is it when one body holds many minds? Killer7's wheelchair-bound old man becomes seven assassins. Portal 2's GLaDOS is a vengeful overseer whose cruelty may belong to a mind not her own.",
+    "evidence_a": "The wheelchair-bound old man who becomes seven killer personae",
+    "evidence_b": "GLaDOS, the controlling intelligence built from a mind forced into a machine",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Portal 2 side only works through the late reveal of GLaDOS's origin, and the two works answer the responsibility question in very different tones.",
+    "spoiler": true
+  }
+}

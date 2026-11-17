@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__rick-and-morty-2013",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "rick-and-morty-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dizzy comic disorientation with menace and a wistful note, but that fits most absurdist fantasy, and their cores differ: Alice's identity and rules versus Rick's nihilism and family.",
+    "evidence_a": "Alice's shifting size and the Queen's beheading orders",
+    "evidence_b": "Rick's portal escapades and the suburban family dinner table",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared mood of funny disorientation over dread is generic to nonsense and absurdist comedy, so the line would hold for many other pairs.",
+    "spoiler": false
+  }
+}

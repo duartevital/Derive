@@ -1,0 +1,25 @@
+{
+  "pair": "nosferatu-1922__pet-sematary-1983",
+  "a": "nosferatu-1922",
+  "b": "pet-sematary-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hutter scoffs at the vampire book from disbelief, while Louis Creed ignores Jud's warning out of grief, so the shared rationalist-meets-uncanny idea is generic horror and the motives differ.",
+    "evidence_a": "Hutter dismissing the book of vampires as superstition",
+    "evidence_b": "Louis Creed, a physician, ignoring Jud's warning",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many horror stories pair a skeptic with ignored warnings, so the link would fit nearly any supernatural tale.",
+    "spoiler": false
+  }
+}

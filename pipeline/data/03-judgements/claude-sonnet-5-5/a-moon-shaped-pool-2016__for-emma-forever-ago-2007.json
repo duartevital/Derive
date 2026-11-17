@@ -1,0 +1,25 @@
+{
+  "pair": "a-moon-shaped-pool-2016__for-emma-forever-ago-2007",
+  "a": "a-moon-shaped-pool-2016",
+  "b": "for-emma-forever-ago-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are restrained, hushed breakup albums, but that is shared genre and subject, and the specifics (political dread and orchestral strings versus cabin isolation and a falsetto choir) do not meet in one idea.",
+    "evidence_a": "Reversed voice revealing 'half of my life'",
+    "evidence_b": "Falsetto multiplied into a choir in the cabin",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Another understated, grief-struck breakup album would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

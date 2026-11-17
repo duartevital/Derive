@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__killer7-2005",
+  "a": "blue-velvet-1986",
+  "b": "killer7-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A peaceful surface hides something rotten. Blue Velvet's clean lawn gives way to a nest of insects. Killer7's ceremony of destroyed nuclear weapons covers election rigging and engineered terror. In both, the pleasant picture is the cover.",
+    "evidence_a": "The manicured lawn with insects swarming beneath it",
+    "evidence_b": "The ceremonial destruction of nuclear weapons masking election rigging",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Hidden rot under a pleasant surface is a common trope, and one is a small-town allegory while the other is global geopolitics.",
+    "spoiler": false
+  }
+}

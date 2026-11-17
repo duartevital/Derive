@@ -1,0 +1,25 @@
+{
+  "pair": "american-gods-2001__brideshead-revisited-1945",
+  "a": "american-gods-2001",
+  "b": "brideshead-revisited-1945",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both touch belief and faded grandeur, but American Gods treats belief as a power that dies without worshippers while Brideshead treats faith as a grace that pursues the unwilling, so the overlap is only a loose topical match.",
+    "evidence_a": "Gods starved by fading belief, running funeral parlors",
+    "evidence_b": "The great house and its private chapel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea is just religion and decline, and the two works take opposite stances on what belief is.",
+    "spoiler": false
+  }
+}

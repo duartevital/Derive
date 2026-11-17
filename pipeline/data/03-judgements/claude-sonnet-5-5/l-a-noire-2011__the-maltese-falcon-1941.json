@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__the-maltese-falcon-1941",
+  "a": "l-a-noire-2011",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you tell a lie by watching the person telling it? Cole Phelps judges suspects by reading their faces. Sam Spade sorts truth from performance in every talk, starting with a client who gives a false name.",
+    "evidence_a": "Cole Phelps reading suspects' faces in interrogations",
+    "evidence_b": "Sam Spade and the client's false name",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Detecting lies in interviews is standard for any detective story, and the pairing is an obvious noir one.",
+    "spoiler": false
+  }
+}

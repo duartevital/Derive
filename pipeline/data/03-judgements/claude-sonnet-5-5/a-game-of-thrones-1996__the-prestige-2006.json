@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-prestige-2006",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Escalating vengeance and creeping dread appear in both, but they are generic to rivalry stories, and the court power struggle and the magicians' obsession with a trick share no specific structure.",
+    "evidence_a": "Ned Stark's rigid honour in a court of deceit",
+    "evidence_b": "Angier and Borden's escalating sabotage",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Revenge spirals and dread are found in countless works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

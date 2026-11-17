@@ -1,0 +1,25 @@
+{
+  "pair": "back-in-black-1980__life-after-death-1997",
+  "a": "back-in-black-1980",
+  "b": "life-after-death-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Back in Black opens on a tolling bell, then bursts into brash swagger. Life After Death frames its lavish boasts as an afterlife, with fear underneath. Each buries a death shadow beneath bravado.",
+    "evidence_a": "The tolling bell opening and all-black sleeve under Back in Black's swagger",
+    "evidence_b": "Life After Death's afterlife-as-sequel framing and fatalistic shadow beneath the crowded studio party",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Bravado masking fear or loss is common in both hard rock and hip-hop, and the two sounds are very different, so the mood match is looser than the titles suggest.",
+    "spoiler": false
+  }
+}

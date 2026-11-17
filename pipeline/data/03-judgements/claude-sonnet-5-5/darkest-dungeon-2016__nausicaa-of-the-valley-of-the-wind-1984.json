@@ -1,0 +1,25 @@
+{
+  "pair": "darkest-dungeon-2016__nausicaa-of-the-valley-of-the-wind-1984",
+  "a": "darkest-dungeon-2016",
+  "b": "nausicaa-of-the-valley-of-the-wind-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both inherit a catastrophe from ancestors, but the handling differs: the Darkest Dungeon heir is locked into a fatalistic cycle, while Nausicaä's pacifism breaks the cycle, so the shared idea stays at the generic level of inherited ruin.",
+    "evidence_a": "The heir's ancestor's memoirs and the family ruin",
+    "evidence_b": "The thousand-year-old war that left the toxic jungle",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Inherited ruin and cyclical repetition appear in many post-catastrophe and gothic works, and the two works answer the cycle in opposite ways.",
+    "spoiler": false
+  }
+}

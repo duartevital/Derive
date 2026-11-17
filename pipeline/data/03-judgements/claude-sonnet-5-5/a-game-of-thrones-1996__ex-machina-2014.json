@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__ex-machina-2014",
+  "a": "a-game-of-thrones-1996",
+  "b": "ex-machina-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.88,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a decent person punished in a scheming system, which fits countless thrillers and dramas, and the two works differ in setting, stakes and what the deceit is about.",
+    "evidence_a": "Ned Stark, whose rigid honour gets him arrested",
+    "evidence_b": "Caleb, whose empathy is used and repaid with indifference",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Naive virtue losing to calculated deceit is a generic trope, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

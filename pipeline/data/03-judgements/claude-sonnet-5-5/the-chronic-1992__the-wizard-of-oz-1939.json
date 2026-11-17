@@ -1,0 +1,25 @@
+{
+  "pair": "the-chronic-1992__the-wizard-of-oz-1939",
+  "a": "the-chronic-1992",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share no specific idea. The Chronic's swaggering, hazy street boasts and The Wizard of Oz's gentle, reassuring quest differ in theme, mood, sound and structure, so any link would be forced.",
+    "evidence_a": "The Chronic's lazy-menace, crew-as-author hangout",
+    "evidence_b": "Oz's yellow road and curtain hiding the ruler's machinery",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a gathered group of companions, but that is generic and unsupported by shared meaning.",
+    "spoiler": false
+  }
+}

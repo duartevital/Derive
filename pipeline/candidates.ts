@@ -23,6 +23,7 @@ import { PER_CALL, quote } from "./lib/skip.ts";
 const DATA_DIR = join(dirname(fileURLToPath(import.meta.url)), "data");
 export const MAX_PER_WORK = 8; // D10 said 12; 8 at K = 3 measured best (step 12). `--cap` overrides
 export const MIN_OLD = 5; // more-works-1.md D5: old-work candidates guaranteed to each new work
+export const MAX_DISTANT_USES = 4; // more-works-7.md D5: one work is the distant pick of at most 4 others (Moon was 431)
 export const OLD_PICKS = 1; // D5: new-work candidates an old work adds itself (8 gave 416 pairs for 30 new works, 1 gives 272)
 
 export type Trigger = Facet | "concept" | `distant:${Facet}`;
@@ -51,17 +52,19 @@ export function topK(work: string, others: string[], facet: Facet, k: number, si
 }
 
 // The work in another medium whose closeness on one facet most exceeds its closeness on the other three.
-export function distantPick(work: string, others: string[], medium: Record<string, string>, sim: ReturnType<typeof similarities>): { other: string; facet: Facet; score: number } | null {
+// With `used`, works already picked `maxUses` times are passed over, and the pick is counted (more-works-7.md D5).
+export function distantPick(work: string, others: string[], medium: Record<string, string>, sim: ReturnType<typeof similarities>, used?: Map<string, number>, maxUses = MAX_DISTANT_USES): { other: string; facet: Facet; score: number } | null {
   let best: { other: string; facet: Facet; score: number; gap: number } | null = null;
   const sameMedium = (a: string, b: string) => (medium[a] === "tv" ? "film" : medium[a]) === (medium[b] === "tv" ? "film" : medium[b]);
   for (const o of others) {
-    if (o === work || sameMedium(work, o)) continue;
+    if (o === work || sameMedium(work, o) || (used?.get(o) ?? 0) >= maxUses) continue;
     for (const f of FACETS) {
       const rest = FACETS.filter((g) => g !== f).map((g) => sim(work, o, g));
       const gap = sim(work, o, f) - rest.reduce((s, x) => s + x, 0) / rest.length;
       if (!best || gap > best.gap) best = { other: o, facet: f, score: sim(work, o, f), gap };
     }
   }
+  if (best && used) used.set(best.other, (used.get(best.other) ?? 0) + 1);
   return best && { other: best.other, facet: best.facet, score: best.score };
 }
 
@@ -73,7 +76,7 @@ export interface Ranked {
 
 // One work's candidates, best first by triggering similarity, with the distant pick third: early enough to
 // survive the cap, late enough that a judge run stopped early has judged each work's two closest pairs.
-export function rankFor(work: string, works: string[], k: number, conceptsOf: Map<string, Set<string>>, medium: Record<string, string>, sim: ReturnType<typeof similarities>): Ranked[] {
+export function rankFor(work: string, works: string[], k: number, conceptsOf: Map<string, Set<string>>, medium: Record<string, string>, sim: ReturnType<typeof similarities>, used?: Map<string, number>): Ranked[] {
   const found = new Map<string, Ranked>();
   for (const f of FACETS)
     for (const o of topK(work, works, f, k, sim)) {
@@ -86,7 +89,7 @@ export function rankFor(work: string, works: string[], k: number, conceptsOf: Ma
     found.set(o, { other: o, trigger: "concept", score: Math.max(...FACETS.map((f) => sim(work, o, f))) });
   }
   const ranked = [...found.values()].sort((x, y) => y.score - x.score);
-  const far = distantPick(work, works.filter((o) => !found.has(o)), medium, sim);
+  const far = distantPick(work, works.filter((o) => !found.has(o)), medium, sim, used);
   if (!far) return ranked;
   return [...ranked.slice(0, 2), { other: far.other, trigger: `distant:${far.facet}`, score: far.score }, ...ranked.slice(2)];
 }
@@ -188,7 +191,8 @@ function write(k: number, cap = MAX_PER_WORK) {
     console.log("No new works: nothing to judge. 02-candidates.json left as it is.");
     return;
   }
-  const lists = new Map(works.map((w) => [w, addOnlyList(w, rankFor(w, works, k, conceptsOf, medium, sim), isNew, isNew.has(w) ? nearestOld(w, works, isNew, sim) : [], MIN_OLD, cap)]));
+  const used = new Map<string, number>();
+  const lists = new Map(works.map((w) => [w, addOnlyList(w, rankFor(w, works, k, conceptsOf, medium, sim, used), isNew, isNew.has(w) ? nearestOld(w, works, isNew, sim) : [], MIN_OLD, cap)]));
   const picked = roundRobin(lists, judgedIds, cap);
   const candidates: Candidate[] = picked.map((c) => ({ id: pairId(c.a, c.b), a: c.a, b: c.b, facts: facts(raws[c.a], raws[c.b]), trigger: c.trigger, score: Math.round(c.score * 1000) / 1000 }));
   writeFileSync(join(DATA_DIR, "02-candidates.json"), JSON.stringify(candidates, null, 2) + "\n");

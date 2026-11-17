@@ -1,0 +1,25 @@
+{
+  "pair": "castle-in-the-sky-1986__super-mario-world-1990",
+  "a": "castle-in-the-sky-1986",
+  "b": "super-mario-world-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are buoyant adventures with flight and a rescued princess figure, but that is genre-level overlap, and Castle in the Sky's wistful dread and moral weight have no counterpart in Mario's light, childlike tone.",
+    "evidence_a": "Chases and aerial escapes around Sheeta's pendant",
+    "evidence_b": "Cape gliding and upbeat momentum across the island",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Buoyant adventure with flight is shared by countless adventure films and platformers, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "no-mans-sky-2016__portal-2007",
+  "a": "no-mans-sky-2016",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.724,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a lone protagonist inside a machine-run system, which is generic, and the tones differ: No Man's Sky is lonely wonder and Portal is deadpan menace under a hostile voice.",
+    "evidence_a": "The amnesiac explorer in a simulation kept by a failing supercomputer",
+    "evidence_b": "The silent test subject supervised by a deadpan machine voice",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared machine-run-system premise is a genre commonplace and the late reveals are the only real match.",
+    "spoiler": false
+  }
+}

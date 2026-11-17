@@ -1,0 +1,25 @@
+{
+  "pair": "pans-labyrinth-2006__starship-troopers-1959",
+  "a": "pans-labyrinth-2006",
+  "b": "starship-troopers-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.742,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both deal with obedience to a harsh authority, but Starship Troopers answers the question with sermonizing certainty while Pan's Labyrinth treats defiance as virtue, so no open shared question or comparable handling connects them.",
+    "evidence_a": "Ofelia refusing the Captain's order to harm an infant",
+    "evidence_b": "Boot camp flogging and hanging presented as just",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link is an opposition on authority and obedience, which fits many military or fascist-themed works, and neither work keeps the question open in the same way.",
+    "spoiler": false
+  }
+}

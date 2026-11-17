@@ -1,0 +1,25 @@
+{
+  "pair": "pokemon-gold-and-silver-1999__pokemon-red-and-blue-1996",
+  "a": "pokemon-gold-and-silver-1999",
+  "b": "pokemon-red-and-blue-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a full catalogue be finished by one person alone? Red and Blue split their 151 creatures across two versions and need the link cable. Gold and Silver grow the catalogue to 251 and still need other people's copies.",
+    "evidence_a": "Gold and Silver's 251-creature catalogue that needs trades with other copies",
+    "evidence_b": "Red and Blue's 151 creatures split into version exclusives, with the link cable",
+    "specificity": 4,
+    "surprise": 1,
+    "critic_objection": "This is the obvious sequel continuity of one franchise, so it is a shared mechanic more than a surprising shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-in-the-willows-1908__watership-down-1972",
+  "a": "the-wind-in-the-willows-1908",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both pair English pastoral animals with mythic interludes, but the piper episode is a self-contained visit while El-ahrairah's tales are inset stories, and the comfort themes differ (cosy refuge versus a hidden snare), so the link stays at genre.",
+    "evidence_a": "The piper at dawn episode",
+    "evidence_b": "El-ahrairah trickster tales",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Shared talking-animal English pastoral setting is just category, and the mythic interludes work differently in each.",
+    "spoiler": false
+  }
+}

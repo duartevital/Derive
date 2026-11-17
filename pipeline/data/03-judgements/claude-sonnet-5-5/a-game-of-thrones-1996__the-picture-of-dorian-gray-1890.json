@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-picture-of-dorian-gray-1890",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread under courteous surfaces, but that is a broad mood shared by many intrigue stories, and the concrete anchors (Ned Stark's honour versus Dorian's hidden portrait) point to different ideas.",
+    "evidence_a": "Cold political tension in the southern court",
+    "evidence_b": "Dorian's hidden portrait behind drawing-room civility",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread behind politeness fits countless works, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

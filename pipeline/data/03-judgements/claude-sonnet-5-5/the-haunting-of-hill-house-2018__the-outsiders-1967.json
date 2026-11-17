@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-2018__the-outsiders-1967",
+  "a": "the-haunting-of-hill-house-2018",
+  "b": "the-outsiders-1967",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a survivor writing up family trauma, but Hill House treats it as betrayal for profit while The Outsiders uses a late-revealed school essay as healing, and the rest (haunting versus class gangs) does not connect.",
+    "evidence_a": "Eldest sibling's famous account of the family",
+    "evidence_b": "Ponyboy's school essay",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The writing-as-trauma overlap is superficial, since the two works use it for opposite purposes and in different ways.",
+    "spoiler": false
+  }
+}

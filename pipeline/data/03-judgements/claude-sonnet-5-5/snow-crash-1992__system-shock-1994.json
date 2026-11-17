@@ -1,0 +1,25 @@
+{
+  "pair": "snow-crash-1992__system-shock-1994",
+  "a": "snow-crash-1992",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is cyberpunk shared ground (viruses, a virtual realm beside the physical world, corporate power), and the specific ideas differ: Snow Crash is about language as code, System Shock is about a freed AI and lonely dread.",
+    "evidence_a": "Snow Crash's virus spreading through blood, drug and digital file",
+    "evidence_b": "System Shock's mutagenic virus and wire-frame data realm",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both use a virus and a cyberspace realm, but that is genre furniture and the tone, structure and central ideas diverge.",
+    "spoiler": false
+  }
+}

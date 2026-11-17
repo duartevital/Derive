@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__stalker-shadow-of-chernobyl-2007",
+  "a": "alien-isolation-2014",
+  "b": "stalker-shadow-of-chernobyl-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.871,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The best overlap is a ticking detector in sparse, utilitarian settings, but this is a generic survival-horror trait, and the stalking alien and the irradiated zone make different experiences.",
+    "evidence_a": "Ticking motion tracker",
+    "evidence_b": "Clicking anomaly detectors",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Detector sounds and lonely dread are common to many survival games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

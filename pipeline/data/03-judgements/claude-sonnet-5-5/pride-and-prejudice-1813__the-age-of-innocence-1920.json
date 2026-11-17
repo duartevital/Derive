@@ -1,0 +1,25 @@
+{
+  "pair": "pride-and-prejudice-1813__the-age-of-innocence-1920",
+  "a": "pride-and-prejudice-1813",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is the shared novel-of-manners setting of drawing rooms, marriage markets and scandal, and the handling diverges, with a comic double engagement against an elegiac renunciation.",
+    "evidence_a": "Lydia's elopement threatening the Bennet family",
+    "evidence_b": "Ellen Olenska pressured to avoid divorce",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any novel of manners about marriage and reputation would fit this link equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

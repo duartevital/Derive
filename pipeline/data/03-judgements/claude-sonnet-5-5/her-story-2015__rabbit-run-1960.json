@@ -1,0 +1,25 @@
+{
+  "pair": "her-story-2015__rabbit-run-1960",
+  "a": "her-story-2015",
+  "b": "rabbit-run-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.755,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both unsettle through complicity, but Her Story's fragmentary interview search and Rabbit's flight-and-return loop share no specific idea beyond a generic uneasy closeness to a questionable figure.",
+    "evidence_a": "The suspect's interview clips with an off-screen interrogator",
+    "evidence_b": "Rabbit Angstrom's repeated flights and returns",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Complicit unease is too broad a mood to tie these two works together.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-wizard-of-oz-1939__the-wonderful-wizard-of-oz-1900",
+  "a": "the-wizard-of-oz-1939",
+  "b": "the-wonderful-wizard-of-oz-1900",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.879,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Every shared idea, such as the companions already having what they seek or the Wizard's curtain, comes straight from the adaptation, so nothing beyond the documented link remains.",
+    "evidence_a": "The Wizard behind the curtain",
+    "evidence_b": "The ruler behind the screen",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap is only the film faithfully reusing the book's plot, so the line tells no one anything new.",
+    "spoiler": false
+  }
+}

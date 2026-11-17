@@ -1,0 +1,25 @@
+{
+  "pair": "brave-new-world-1932__rick-and-morty-2013",
+  "a": "brave-new-world-1932",
+  "b": "rick-and-morty-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The nearest link is numbing escape (soma against Rick's flask), but the first is a state-installed contentment and the second a personal nihilist's self-destruction, so the shared idea stays too loose to hold.",
+    "evidence_a": "The soothing drug soma",
+    "evidence_b": "Rick's flask of alcohol",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Substance use as escape appears in countless works, and the two handle meaning and happiness in opposite ways.",
+    "spoiler": false
+  }
+}

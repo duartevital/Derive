@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__atonement-2001",
+  "a": "a-game-of-thrones-1996",
+  "b": "atonement-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show an innocent punished by those in power, but this is generic, and the political war of succession and the self-absolving fiction of Atonement share no specific mechanism.",
+    "evidence_a": "Ned Stark, the honourable man arrested and executed",
+    "evidence_b": "Robbie, condemned on Briony's word",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "An innocent man ruined by a false accusation is a common plot, and the causes and tones differ completely.",
+    "spoiler": false
+  }
+}

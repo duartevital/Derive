@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__memories-of-murder-2003",
+  "a": "bloodborne-2015",
+  "b": "memories-of-murder-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Hunters turning into the beasts they hunt and detectives absorbing each other's worst habits both show pursuers corroding, but this is a generic pursuer-becomes-quarry pattern, and the works differ in cause, tone and treatment.",
+    "evidence_a": "Hunters consumed by bloodlust",
+    "evidence_b": "Detectives drifting toward each other's habits",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap holds for many crime and horror stories about pursuers, and the supernatural plague and the realist procedural corrode their pursuers in unrelated ways.",
+    "spoiler": false
+  }
+}

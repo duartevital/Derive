@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__the-postman-always-rings-twice-1934",
+  "a": "fahrenheit-451-1953",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Apart from a loose shared feverish pace, the works share no specific idea, since one is a social satire of voluntary censorship and the other a compressed noir about a murderous affair.",
+    "evidence_a": "Montag's flight with helicopters tracking him",
+    "evidence_b": "The drifter's feverish lust and greed at the roadside diner",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a spouse's betrayal and a fugitive's pace, but that is too generic and relies on late plot turns.",
+    "spoiler": false
+  }
+}

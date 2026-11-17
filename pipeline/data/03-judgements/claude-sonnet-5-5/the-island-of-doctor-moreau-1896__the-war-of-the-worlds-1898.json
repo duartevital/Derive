@@ -1,0 +1,25 @@
+{
+  "pair": "the-island-of-doctor-moreau-1896__the-war-of-the-worlds-1898",
+  "a": "the-island-of-doctor-moreau-1896",
+  "b": "the-war-of-the-worlds-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Intellect without feeling treats lesser creatures as material. Moreau waves off pain as a side effect and cuts his own thigh without reacting. The Martians, all brain and machine, study humans like microbes under a lens.",
+    "evidence_a": "Moreau cutting his own thigh with a penknife, calling pain negligible",
+    "evidence_b": "The Martians, all brain and machine, viewing humans like microbes",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are Wells books on evolution and the link is close to a shared authorial preoccupation, and Moreau is a human scientist while the Martians are aliens.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "slay-the-spire-2019__star-wars-knights-of-the-old-republic-2003",
+  "a": "slay-the-spire-2019",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are games with branching choices and tallied consequences, but Slay the Spire's resettable card climb and Knights of the Old Republic's one-pass story of lost identity and moral alignment share no specific idea.",
+    "evidence_a": "Campfire choice between rest and upgrade",
+    "evidence_b": "Light and dark path tallies",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is that choices have consequences, which is true of most games with branching decisions.",
+    "spoiler": false
+  }
+}

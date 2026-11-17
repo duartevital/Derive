@@ -1,0 +1,25 @@
+{
+  "pair": "east-of-eden-1952__the-god-of-small-things-1997",
+  "a": "east-of-eden-1952",
+  "b": "the-god-of-small-things-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are family sagas with dark, lush rural settings and inherited damage, but East of Eden's debate over choosing against inherited evil has no real counterpart in the caste-driven catastrophe of Ayemenem.",
+    "evidence_a": "The word 'thou mayest'",
+    "evidence_b": "The twins' coerced lie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The overlap is only generic family-saga damage passed to children, which fits many novels.",
+    "spoiler": false
+  }
+}

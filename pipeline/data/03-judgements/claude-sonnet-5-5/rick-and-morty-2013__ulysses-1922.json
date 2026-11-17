@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__ulysses-1922",
+  "a": "rick-and-morty-2013",
+  "b": "ulysses-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Irreverent comedy over buried grief and a mix of bodily humour with sincere ache fits many works, and the epic-versus-ordinary framing runs in opposite directions here, so no specific shared idea survives the swap test.",
+    "evidence_a": "Sudden sincere loneliness amid the portal chaos",
+    "evidence_b": "Bloom's grief for his infant son under the jokes",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Comic tone over sorrow is common to countless comedies, and the cosmic-versus-mundane contrast is not the same move as mythic-mapped-onto-mundane.",
+    "spoiler": false
+  }
+}

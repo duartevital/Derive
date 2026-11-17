@@ -1,0 +1,25 @@
+{
+  "pair": "the-hitchhikers-guide-to-the-galaxy-1979__the-sirens-of-titan-1959",
+  "a": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "b": "the-sirens-of-titan-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Human history serves a petty hidden design, told in deadpan. Arthur Dent's Earth is demolished like a house in a bypass's path. Malachi Constant is moved from planet to planet by wills not his own.",
+    "evidence_a": "Arthur Dent's Earth demolished by civil servants, with mice as secret experimenters",
+    "evidence_b": "Malachi Constant's chain of exiles, steered by hidden aliens for a trivial end",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are satirical science fiction and Adams is widely seen as Vonnegut-adjacent, so the pairing is expected and the explanation stays fairly general.",
+    "spoiler": true
+  }
+}

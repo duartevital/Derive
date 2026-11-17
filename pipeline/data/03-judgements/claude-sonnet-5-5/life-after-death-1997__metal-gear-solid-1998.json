@@ -1,0 +1,25 @@
+{
+  "pair": "life-after-death-1997__metal-gear-solid-1998",
+  "a": "life-after-death-1997",
+  "b": "metal-gear-solid-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a loose echo of death and rebirth, and the game's faked death is a late reveal, so there is no concrete shared idea beyond genre-wide fatalism.",
+    "evidence_a": "Life After Death staged as an afterlife sequel",
+    "evidence_b": "Snake's faked death in the coda",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Mortality and a second life are too generic to link a rap double album with a stealth game.",
+    "spoiler": false
+  }
+}

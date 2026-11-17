@@ -1,0 +1,25 @@
+{
+  "pair": "persona-4-2008__star-wars-knights-of-the-old-republic-2003",
+  "a": "persona-4-2008",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is facing a disowned self, but Persona 4's denied traits differ from KOTOR's wiped memory, and KOTOR's side rests on a midgame reveal, so the match is loose and spoiler-bound.",
+    "evidence_a": "Giant doubles built from denied traits",
+    "evidence_b": "Protagonist's wiped past as the conquering villain",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Repressing traits you dislike and having your memory forcibly erased are different situations, so the shared idea is only a loose analogy.",
+    "spoiler": false
+  }
+}

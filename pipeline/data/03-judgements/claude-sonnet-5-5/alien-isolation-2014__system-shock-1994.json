@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__system-shock-1994",
+  "a": "alien-isolation-2014",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ground of a corporate-run derelict station, a hostile AI and logs of the dead is mostly genre, and the two handle helplessness versus power in opposite ways.",
+    "evidence_a": "Sevastopol Station's neglect and corporate order to protect the creature",
+    "evidence_b": "Citadel Station and the executive's mutagenic virus plan",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Corporate greed on a space station with recorded logs fits countless sci-fi horror games, so the link is only category.",
+    "spoiler": false
+  }
+}

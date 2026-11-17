@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__we-1924",
+  "a": "a-clockwork-orange-1971",
+  "b": "we-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is goodness still goodness when choice has been removed? Alex is conditioned in A Clockwork Orange to be sick at violence. The One State in We schedules every hour of its numbered citizens so that nobody must choose.",
+    "evidence_a": "Alex's aversion conditioning that makes him unable to choose violence",
+    "evidence_b": "The One State's Table of Hours that removes choice to produce contentment",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Free will versus engineered order is a staple of dystopian fiction, and this pairing is an obvious one.",
+    "spoiler": false
+  }
+}

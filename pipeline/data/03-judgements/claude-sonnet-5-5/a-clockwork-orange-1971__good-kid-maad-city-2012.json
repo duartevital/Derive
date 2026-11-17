@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__good-kid-maad-city-2012",
+  "a": "a-clockwork-orange-1971",
+  "b": "good-kid-maad-city-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both involve youth violence and questions of choice, but Alex's engineered conditioning and Kendrick's pull of the street differ in kind, and the mood, aesthetic and narrative do not match, so the link is only loose category.",
+    "evidence_a": "Alex's forced aversion treatment",
+    "evidence_b": "Kendrick's neighbourhood streets as a pull back",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Compulsion imposed by a state and influence from a neighbourhood are different questions, so the shared idea is stretched.",
+    "spoiler": false
+  }
+}

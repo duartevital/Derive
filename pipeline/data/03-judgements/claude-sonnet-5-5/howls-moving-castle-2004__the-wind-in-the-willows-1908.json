@@ -1,0 +1,25 @@
+{
+  "pair": "howls-moving-castle-2004__the-wind-in-the-willows-1908",
+  "a": "howls-moving-castle-2004",
+  "b": "the-wind-in-the-willows-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.767,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair cosy domestic shelter with an outside menace, but that is a common trait of gentle fantasy, and the specific elements (the walking house, Toad's motorcars) do not support a shared idea beyond it.",
+    "evidence_a": "The cluttered walking house under bomber skies",
+    "evidence_b": "Firelit burrows against the snowy wild wood",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Cosy home versus outside threat fits countless fantasies, so swapping either work for another would leave the line true.",
+    "spoiler": false
+  }
+}

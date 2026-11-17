@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__the-americans-2013",
+  "a": "no-country-for-old-men-2007",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread from quiet stretches broken by sudden violence, but that is shared by many thrillers, and the profiles show different engines: fate and arbitrary evil against divided loyalty and intimate deception.",
+    "evidence_a": "Long silences broken by sudden violence, Anton Chigurh's coin toss",
+    "evidence_b": "Quiet domestic tension in the Jennings household",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Quiet-then-sudden-violence pacing describes countless crime dramas and does not tie these two together.",
+    "spoiler": false
+  }
+}

@@ -24,6 +24,13 @@ test("distantPick finds another medium close on one facet and far on the rest", 
   assert.deepEqual(distantPick("a", works, medium, sim), { other: "c", facet: "aesthetic", score: 1 });
 });
 
+test("distantPick counts its picks and passes over works picked maxUses times", () => {
+  const used = new Map<string, number>();
+  assert.equal(distantPick("a", works, medium, sim, used, 1)?.other, "c");
+  assert.equal(used.get("c"), 1);
+  assert.equal(distantPick("a", works, medium, sim, used, 1), null); // c is the only other medium
+});
+
 test("rankFor keeps each work's best facet and orders by score", () => {
   // Top 1 per facet: themes and mood b (0.9), aesthetic c (1), narrative d (0.8).
   const ranked = rankFor("a", works, 1, new Map(), medium, sim);

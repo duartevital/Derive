@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__we-1924",
+  "a": "fight-club-1999",
+  "b": "we-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A feverish, untrustworthy narrator makes a menacing order feel absurd and seductive at once. Fight Club's sleepless narrator jokes his way through fake support groups. D-503 earnestly logs poetry at executions in his numbered journal.",
+    "evidence_a": "The sleepless, deadpan narrator in the support groups",
+    "evidence_b": "D-503's anxious journal entries, with poetry read at executions",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Deadpan humor and an unreliable narrator are common to many satires, and the two voices differ, since one is ironic and the other is earnestly self-justifying.",
+    "spoiler": false
+  }
+}

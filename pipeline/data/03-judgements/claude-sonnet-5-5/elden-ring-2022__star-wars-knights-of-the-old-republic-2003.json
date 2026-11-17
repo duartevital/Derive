@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__star-wars-knights-of-the-old-republic-2003",
+  "a": "elden-ring-2022",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only shared idea is a late choice between ruling and destroying a power source, which is common in branching RPGs and rests on endings, while the tone, structure and moral systems differ.",
+    "evidence_a": "Choice among six endings, including ruling or destroying the realm",
+    "evidence_b": "Destroy or seize the forge's power as the Dark Lord",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many branching RPGs end on a rule-or-destroy fork, and this one is an ending-based link that would spoil both works.",
+    "spoiler": false
+  }
+}

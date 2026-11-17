@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__slay-the-spire-2019",
+  "a": "demons-souls-2009",
+  "b": "slay-the-spire-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn repeated failure into progress, but that holds for most hard, retry-based games, and the specifics differ: Demon's Souls teaches enemy patterns through lost souls, while Slay the Spire shows enemy intentions and resets whole climbs.",
+    "evidence_a": "Bloodstain marking a last death, soul loss on dying",
+    "evidence_b": "Spire climb that resets on death and unlocks harder tiers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Failure as the engine of progress is a genre-wide trait of difficult games, so the line would fit many other pairings.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__rick-and-morty-2013",
+  "a": "atlanta-2016",
+  "b": "rick-and-morty-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Humour souring into dread and doubles of the self appear in both, but the handling differs (racialised deadpan surrealism versus frantic multiverse nihilism), so the link rests on generic dark comedy.",
+    "evidence_a": "Bleached-skin recluse double",
+    "evidence_b": "Alternate versions of the same family",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan unease and frantic gleeful nihilism are opposite textures, and doubles mean different things in each.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__matilda-1988",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "matilda-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a child at odds with a corrupt parent or authority figure, which is too generic, and the tones, structures and worlds differ completely.",
+    "evidence_a": "Alucard, the half-human son of the vampire lord",
+    "evidence_b": "Matilda, the neglected child of fraudulent parents",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Family-conflict themes appear in countless works, and here the handling is opposite: inherited guilt and exile against comic revenge and a found family.",
+    "spoiler": false
+  }
+}

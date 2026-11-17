@@ -1,0 +1,25 @@
+{
+  "pair": "a-separate-peace-1959__the-god-of-small-things-1997",
+  "a": "a-separate-peace-1959",
+  "b": "the-god-of-small-things-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Gene returns as an adult to the school where his friend Finny fell from the tree. Rahel returns to the decayed Ayemenem house of her childhood. Each telling carries the dread of a known catastrophe while it recounts the year behind it.",
+    "evidence_a": "Gene's adult return to the school and the tree over the river",
+    "evidence_b": "Rahel's return to the decayed Ayemenem house after twenty-four years",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Retrospective narration from a return to a fearful place is common, and the central betrayals differ in kind, one from envy and one from coercion.",
+    "spoiler": false
+  }
+}

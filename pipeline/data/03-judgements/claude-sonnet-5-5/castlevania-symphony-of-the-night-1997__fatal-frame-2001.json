@@ -1,0 +1,25 @@
+{
+  "pair": "castlevania-symphony-of-the-night-1997__fatal-frame-2001",
+  "a": "castlevania-symphony-of-the-night-1997",
+  "b": "fatal-frame-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Grief over a killed loved one turning destructive is the only real overlap, but it is a common gothic and ghost-story trope, and in Fatal Frame it is a late reveal.",
+    "evidence_a": "Dracula's vengeance after his wife's execution",
+    "evidence_b": "The maiden's attachment to her murdered lover",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many gothic and horror works trace a monstrous force to grief for a murdered beloved, so the link does not distinguish these two.",
+    "spoiler": false
+  }
+}

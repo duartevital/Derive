@@ -1,0 +1,25 @@
+{
+  "pair": "kingdom-hearts-2002__star-wars-knights-of-the-old-republic-2003",
+  "a": "kingdom-hearts-2002",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are quests across several worlds with companions and a withheld secret about the hero, but that is genre structure, and their themes and tones (earnest friendship versus tallied morality and guilt) do not meet.",
+    "evidence_a": "Linear quest through sealed realms",
+    "evidence_b": "Hub-and-spoke quest for star map fragments",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared mid-game secret about the hero is a generic RPG device and cannot be stated without a spoiler.",
+    "spoiler": false
+  }
+}

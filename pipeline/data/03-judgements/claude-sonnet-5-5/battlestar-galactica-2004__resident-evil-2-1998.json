@@ -1,0 +1,25 @@
+{
+  "pair": "battlestar-galactica-2004__resident-evil-2-1998",
+  "a": "battlestar-galactica-2004",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry survival desperation and some distrust, but that is generic to apocalypse stories and the concrete elements (hidden Cylons versus scarce ammo and one possible spy) do not make the same specific idea.",
+    "evidence_a": "Sleeper agent who does not know she is one",
+    "evidence_b": "Limited ammunition and carry slots",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Survival dread and trust under threat describe most apocalypse fiction, so the line fails the swap test.",
+    "spoiler": false
+  }
+}

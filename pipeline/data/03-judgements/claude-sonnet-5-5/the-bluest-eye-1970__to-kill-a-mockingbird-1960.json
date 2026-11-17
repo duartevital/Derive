@@ -1,0 +1,25 @@
+{
+  "pair": "the-bluest-eye-1970__to-kill-a-mockingbird-1960",
+  "a": "the-bluest-eye-1970",
+  "b": "to-kill-a-mockingbird-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a community sacrificing a powerless person, but the tone, the focus on beauty versus legal caste, and the narrator's complicity versus witness role differ, so the link reduces to racism in a small American town.",
+    "evidence_a": "Pecola, scapegoated by her community",
+    "evidence_b": "Tom Robinson convicted by Maycomb's jury",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an obvious pairing, and the shared idea is just American racism seen through a child's retrospective narration.",
+    "spoiler": false
+  }
+}

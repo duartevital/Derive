@@ -1,0 +1,25 @@
+{
+  "pair": "brideshead-revisited-1945__rebecca-1938",
+  "a": "brideshead-revisited-1945",
+  "b": "rebecca-1938",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Narrators look back at a lost great house from a bleaker present. Charles Ryder arrives at Brideshead, now requisitioned by soldiers. The unnamed wife dreams her way back to Manderley.",
+    "evidence_a": "Charles Ryder's wartime arrival at the requisitioned Brideshead",
+    "evidence_b": "The unnamed narrator's dream of returning to Manderley",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Retrospective narration from a house already lost is a common device in English country-house fiction, so the link is close to a shared category.",
+    "spoiler": false
+  }
+}

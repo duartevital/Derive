@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-a-link-to-the-past-1991__to-the-lighthouse-1927",
+  "a": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "b": "to-the-lighthouse-1927",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Only loose overlaps exist, such as a parent-figure's death and a restorative ending, and nothing specific ties Link's quest to the Ramsay family's summer house.",
+    "evidence_a": "The dying uncle handing over a sword",
+    "evidence_b": "The empty summer house decaying",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any quest fantasy and any elegiac family novel would share these loose points, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

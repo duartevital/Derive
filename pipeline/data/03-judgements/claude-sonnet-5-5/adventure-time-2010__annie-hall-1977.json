@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__annie-hall-1977",
+  "a": "adventure-time-2010",
+  "b": "annie-hall-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix jokes with sudden sadness and bend reality with cartoons or songs, but that is a loose tonal overlap and the concrete elements (Ooo's candy quests, Alvy's neurotic breakup memoir) do not share a specific idea.",
+    "evidence_a": "Cheerful quests turning into sudden melancholy in Ooo",
+    "evidence_b": "Alvy Singer's wry, joke-laced breakup memory",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Humor mixed with melancholy describes countless comedies, so the pairing would hold for almost any other work of either type.",
+    "spoiler": false
+  }
+}

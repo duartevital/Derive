@@ -1,0 +1,25 @@
+{
+  "pair": "star-wars-knights-of-the-old-republic-2003__to-the-moon-2011",
+  "a": "star-wars-knights-of-the-old-republic-2003",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.751,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve erased or rewritten memory, but KOTOR asks whether you answer for a past self, while To the Moon asks whether a false happy life is a gift, so the shared idea is only the memory-alteration premise.",
+    "evidence_a": "The protagonist whose memory was wiped by the Jedi",
+    "evidence_b": "The doctors implanting false memories in the dying man",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Memory manipulation is a common premise, and the moral questions each work asks about it differ.",
+    "spoiler": false
+  }
+}

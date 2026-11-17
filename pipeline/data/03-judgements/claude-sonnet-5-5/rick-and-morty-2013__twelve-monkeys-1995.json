@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__twelve-monkeys-1995",
+  "a": "rick-and-morty-2013",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both mix bleakness with dark comedy and touch on meaninglessness, but Rick's chosen nihilism in a multiverse differs from the fixed fate and doubted sanity of a time traveler, so no specific shared idea survives the swap test.",
+    "evidence_a": "Rick, the genius grandfather with a flask",
+    "evidence_b": "James Cole, the time traveler treated as delusional",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared dark humor and fatalism are generic to bleak science fiction and do not connect any concrete element on both sides.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "catch-22-1961__starship-troopers-1959",
+  "a": "catch-22-1961",
+  "b": "starship-troopers-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both concern military service and risking life for an institution, but Catch-22 satirizes that demand while Starship Troopers earnestly endorses it, so they share a subject rather than a question held open or a handled-alike idea.",
+    "evidence_a": "Yossarian, facing a mission quota that rises when reached",
+    "evidence_b": "Veterans-only franchise earned through federal service",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Pairing them as opposites is obvious, and opposition on war is shared subject matter, not a shared idea.",
+    "spoiler": false
+  }
+}

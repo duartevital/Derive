@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-cross-1999__the-witcher-3-wild-hunt-2015",
+  "a": "chrono-cross-1999",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are sprawling scale, multiple endings and parallel worlds, which are shared genre traits of large role-playing games and not a specific shared idea.",
+    "evidence_a": "Chrono Cross's parallel twin worlds",
+    "evidence_b": "The Witcher 3's chain of leads after Ciri",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Any pair of large role-playing games with branching endings would fit the same description.",
+    "spoiler": false
+  }
+}

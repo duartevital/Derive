@@ -1,0 +1,83 @@
+{
+  "id": "slay-the-spire-2019",
+  "qid": "Q48078440",
+  "title": "Slay the Spire",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Slay_the_Spire",
+    "revision_id": 1384347020
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Failure as the engine of progress",
+        "note": "Every death sends the climber back to the bottom, yet each attempt, successful or not, feeds points toward unlocking new options, so loss is the main way of advancing."
+      },
+      {
+        "label": "Building power by subtraction",
+        "note": "Strength comes as much from refusing offered rewards and paying to remove weak items as from collecting, so restraint is as important as acquisition."
+      },
+      {
+        "label": "Decisions under partial information",
+        "note": "Opponents openly announce their next move, so the difficulty lies in weighing known threats against a randomly dealt hand and a randomly offered set of three choices."
+      },
+      {
+        "label": "Risk versus recovery on a branching path",
+        "note": "Each route forces a trade between tougher enemies with richer rewards and safer stops to heal or improve, with no way to take all of them."
+      },
+      {
+        "label": "Improvisation within synergy",
+        "note": "A coherent strategy must be assembled on the fly from whatever random pieces appear, rewarding combinations that fit together over individually strong parts."
+      },
+      {
+        "label": "Voluntary escalation of difficulty",
+        "note": "Cumulative handicaps unlock after each success and a hidden extra final stage waits behind collected keys, inviting the climber to make the ordeal harder."
+      }
+    ],
+    "questions": [
+      "Is a stronger collection one that holds more, or one that has been pared down to what works?",
+      "How much of a loss is the fault of choices and how much of dealt chance, when the threat was visible all along?",
+      "Does a repeated climb that always resets still add up to progress?"
+    ],
+    "mood": [
+      {
+        "label": "Tense calculation",
+        "note": "Each turn is a compact puzzle of limited energy and incoming damage that can be seen but must still be survived."
+      },
+      {
+        "label": "Compulsive just-one-more-try",
+        "note": "Short, resettable ordeals with unlockable rewards and rising difficulty tiers pull the person back after every defeat."
+      },
+      {
+        "label": "Dread of overreaching",
+        "note": "Greed for another reward or tougher fight carries the constant risk of wrecking a promising build."
+      },
+      {
+        "label": "Satisfaction of emergent cleverness",
+        "note": "Pieces that seemed minor click into a combination that seems discovered rather than handed over."
+      }
+    ],
+    "aesthetic": "Hand-drawn, cartoonish cards and creature portraits set against a vertical tower of stacked zones, with readable icons and numbers dominating the frame. Dense with small symbols and text, laid out as tidy panels and branching maps rather than expansive space. Tempo alternates between quick, snappy turns and long pauses of deliberation.",
+    "narrative": "There is almost no story thread; the structure is a repeated ascent through three stages, each ending in a boss, with a branching map of encounters chosen by the climber. Information is withheld through random draws and offers, while enemy intentions are shown. A secret fourth stage, gated behind three collected keys, supplies the true final opponent, and every run ends in either death and a reset or a victory that unlocks harder variants.",
+    "world": "A towering spire of procedurally rearranged floors, each holding branching routes of monsters, elites, campfires, merchants, chests and odd choice-based events, ending in bosses. Four distinct characters climb it, each with their own starting gear and card pool.",
+    "symbols": [
+      "The spire itself, climbed floor by floor",
+      "Hand of cards dealt fresh each turn",
+      "Campfire as a choice between rest and upgrade",
+      "Three keys unlocking a hidden final stage",
+      "Unplayable curse and wound cards clogging a deck",
+      "Enemy intention shown before it strikes"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Hand-drawn, cartoonish art style of cards and creatures",
+      "Tempo alternating between snappy turns and long deliberation",
+      "Almost no story thread",
+      "Visual layout as tidy panels with dense icons",
+      "Four characters described as distinct beyond starting gear and card pool is from text, but the tone of the setting as monsters-and-events fantasy rests partly on general knowledge"
+    ]
+  }
+}

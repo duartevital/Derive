@@ -1,0 +1,25 @@
+{
+  "pair": "nosferatu-1922__the-witch-2015",
+  "a": "nosferatu-1922",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared creeping dread and solemn belief in real evil fit many period horror works, and the plots pull apart: a plague-bearing outsider saved by sacrifice versus a family that destroys itself.",
+    "evidence_a": "Count Orlok's slow approach by ship",
+    "evidence_b": "the family's dread of the forest edge",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any solemn folk-horror or gothic period piece shares creeping dread and literal belief in evil, so the link is only genre.",
+    "spoiler": false
+  }
+}

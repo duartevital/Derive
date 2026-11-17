@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__the-bell-jar-1963",
+  "a": "rick-and-morty-2013",
+  "b": "the-bell-jar-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Dark humour over depression and suicidal feeling is the only real overlap, and it is a broad tonal habit shared by many works, while Rick's cosmic nihilism and Esther's social entrapment are different problems.",
+    "evidence_a": "Rick's flask and flippant wit over depression",
+    "evidence_b": "Esther's sardonic narration of the food poisoning and awkward dates",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Comedy laid over mental illness describes countless works, so the line would not tell anyone anything specific about these two.",
+    "spoiler": false
+  }
+}

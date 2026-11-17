@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__moon-2009",
+  "a": "firewatch-2016",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.862,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a lone worker's creeping unease with a comforting disembodied voice, but this is generic to isolation stories, and Firewatch's paranoia is unfounded while Moon's is a real concealed system.",
+    "evidence_a": "Delilah's radio voice in the watchtower",
+    "evidence_b": "GERTY and the recorded messages from the wife",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any story of a lone worker with a remote companion would fit this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

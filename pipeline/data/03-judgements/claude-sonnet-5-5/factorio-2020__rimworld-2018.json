@@ -1,0 +1,25 @@
+{
+  "pair": "factorio-2020__rimworld-2018",
+  "a": "factorio-2020",
+  "b": "rimworld-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Neither has a scripted plot, only one fixed exit off an alien planet. Factorio's crash-landed engineer climbs the tech tree to a rocket launch. RimWorld's colonists build and defend an escape ship through a long countdown.",
+    "evidence_a": "Factorio's crash-landed engineer building a rocket launch",
+    "evidence_b": "RimWorld's escape ship countdown",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Stranded on a planet with a launch goal is mostly shared genre premise, and the two differ sharply in how drama is produced (storyteller events versus self-paced factory building).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-sirens-of-titan-1959__war-and-peace-1869",
+  "a": "the-sirens-of-titan-1959",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do people steer history, or only feel free while forces carry them? Malachi Constant reads his fortune as divine favor, yet others move him like a pawn. In War and Peace, Napoleon's genius is luck plus thousands of hands.",
+    "evidence_a": "Malachi Constant, the richest man who reads his fortune as divine favor",
+    "evidence_b": "Napoleon's apparent genius explained as luck plus the summed actions of thousands",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "One work answers with cosmic satire of design and the other with an argued theory of historical law, so the shared question is handled in very different ways.",
+    "spoiler": false
+  }
+}

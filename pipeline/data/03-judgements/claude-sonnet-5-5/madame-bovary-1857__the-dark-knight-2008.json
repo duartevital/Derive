@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-dark-knight-2008",
+  "a": "madame-bovary-1857",
+  "b": "the-dark-knight-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread toward a bleak close, but that is a generic tonal overlap, and their subjects (provincial boredom and debt versus vigilante escalation and a noble lie) share no specific idea.",
+    "evidence_a": "Emma Bovary's accumulating debts to the merchant",
+    "evidence_b": "The Joker's inverted plans",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and a bitter ending describe countless tragedies, so the line would be true of almost any pair of them.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-separate-peace-1959__in-the-mood-for-love-2000",
+  "a": "a-separate-peace-1959",
+  "b": "in-the-mood-for-love-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared nostalgic, claustrophobic grief is generic, and the works differ in what drives it: Gene's envy and guilt versus Chow and Su's restrained, unspoken desire.",
+    "evidence_a": "Gene's retrospective return to the school",
+    "evidence_b": "Chow's sealed secret in the ruined wall",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nostalgia and enclosed-community tension fit many period dramas, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

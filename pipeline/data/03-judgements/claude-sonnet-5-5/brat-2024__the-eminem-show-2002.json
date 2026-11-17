@@ -1,0 +1,25 @@
+{
+  "pair": "brat-2024__the-eminem-show-2002",
+  "a": "brat-2024",
+  "b": "the-eminem-show-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are famous artists mixing swagger, rival-baiting and self-doubt, but that fits many confessional star albums, and Brat withholds names while Eminem names peers.",
+    "evidence_a": "Brat's taunts at a rival female artist",
+    "evidence_b": "The Eminem Show's insults at named peers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Bravado over vulnerability and feuds with peers is a standard pop and rap trope, so the pairing says little that is particular to these two.",
+    "spoiler": false
+  }
+}

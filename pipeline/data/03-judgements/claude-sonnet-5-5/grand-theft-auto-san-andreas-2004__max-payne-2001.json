@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-san-andreas-2004__max-payne-2001",
+  "a": "grand-theft-auto-san-andreas-2004",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Family-murder revenge, corrupt police and betrayal by allies are common crime-game setups, and the tones differ (San Andreas is swaggering and communal, Max Payne is bleak and isolated).",
+    "evidence_a": "CJ's blackmail by the corrupt police unit",
+    "evidence_b": "Max Payne framed and hunted by police and mob",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared question about a violent hero staying decent is generic to action games, so the link would pass for many pairs.",
+    "spoiler": false
+  }
+}

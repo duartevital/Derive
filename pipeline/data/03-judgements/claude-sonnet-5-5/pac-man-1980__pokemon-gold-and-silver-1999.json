@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__pokemon-gold-and-silver-1999",
+  "a": "pac-man-1980",
+  "b": "pokemon-gold-and-silver-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Pac-Man's looping maze of dots and temporary power pellets has no real counterpart in Pokémon Gold and Silver's collecting, sequel return and real-time clock, so only the generic idea of completion links them.",
+    "evidence_a": "Flashing corner pellets that reverse the chase",
+    "evidence_b": "251-creature catalogue that needs trading",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both are about a compulsive drive to complete a set, but that is true of countless games and the two handle it in opposite ways, one futile and one open and social.",
+    "spoiler": false
+  }
+}

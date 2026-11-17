@@ -1,0 +1,25 @@
+{
+  "pair": "factorio-2020__pokemon-gold-and-silver-1999",
+  "a": "factorio-2020",
+  "b": "pokemon-gold-and-silver-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both keep playing after the stated goal is met, but a post-launch or post-league continuation is common to many open-ended games, and the tone and mechanics differ.",
+    "evidence_a": "The rocket launch after which the factory keeps growing",
+    "evidence_b": "The second act in the earlier region after the champion is beaten",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any game with a postgame or sandbox continuation shares this, so the swap test fails.",
+    "spoiler": false
+  }
+}

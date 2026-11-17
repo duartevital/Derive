@@ -1,0 +1,25 @@
+{
+  "pair": "invisible-man-1952__we-1924",
+  "a": "invisible-man-1952",
+  "b": "we-1924",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both feature a narrator who trusts an obedience-demanding system and is slowly disillusioned, but this fits most dystopias and institutional satires, so it fails the swap test.",
+    "evidence_a": "The unnamed narrator and his string of institutions",
+    "evidence_b": "D-503, loyal engineer of the One State",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared arc of a believer turned doubter under a controlling system is generic and could be swapped for 1984 or Brave New World.",
+    "spoiler": false
+  }
+}

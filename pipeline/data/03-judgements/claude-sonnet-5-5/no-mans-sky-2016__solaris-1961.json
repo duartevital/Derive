@@ -1,0 +1,25 @@
+{
+  "pair": "no-mans-sky-2016__solaris-1961",
+  "a": "no-mans-sky-2016",
+  "b": "solaris-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "In No Man's Sky, scanning creatures earns credit and puts the explorer's name on them. In Solaris, Solaristics has decades of named phenomena around the black ocean and no understanding. Naming stands in for knowing.",
+    "evidence_a": "Scanning and naming flora and fauna for credit, name attached to a discovery",
+    "evidence_b": "Solaristics and its catalogue of unexplained phenomena around the black ocean",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "No Man's Sky treats naming as a rewarding game loop and not as a critique, so the parallel may overstate the game's intent.",
+    "spoiler": false
+  }
+}

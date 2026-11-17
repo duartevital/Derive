@@ -1,0 +1,25 @@
+{
+  "pair": "heart-of-darkness-1899__the-bluest-eye-1970",
+  "a": "heart-of-darkness-1899",
+  "b": "the-bluest-eye-1970",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Marlow condemns the ivory enterprise yet admits he served its \"great cause\". Claudia, grown and looking back, admits she joined her neighbors in using Pecola. Their tellings pull the accuser into the guilt.",
+    "evidence_a": "Marlow, who condemns the ivory trade yet admits he was part of the \"great cause\"",
+    "evidence_b": "Claudia, the adult narrator who admits she took part in scapegoating Pecola",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Retrospective narrators who implicate themselves are common, and the two systems (colonial extraction and community scapegoating) differ greatly in scale and kind.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-2018__the-shining-1980",
+  "a": "the-haunting-of-hill-house-2018",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the haunted person ill, or is the haunting real? Hill House's sensitive siblings are doubted by the skeptics around them. Jack Torrance's visions at the Overlook come with unreliable witnesses and mirrors.",
+    "evidence_a": "Hill House's sensitive siblings doubted by skeptical family members",
+    "evidence_b": "Jack Torrance's apparitions at the Overlook paired with mirrors and unreliable witnesses",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Haunted-house stories commonly leave haunting versus madness open, so the pairing is obvious and the link is fairly generic to the subgenre.",
+    "spoiler": false
+  }
+}

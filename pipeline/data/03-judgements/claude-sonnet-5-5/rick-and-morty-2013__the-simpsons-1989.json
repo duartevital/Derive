@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__the-simpsons-1989",
+  "a": "rick-and-morty-2013",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are gag-dense animated family sitcoms with self-contained episodes, but that is genre shared by many works, and Rick and Morty's nihilism and multiverse differ from Springfield's reset-to-status-quo satire.",
+    "evidence_a": "Rick and Morty's suburban household hub for portals",
+    "evidence_b": "The Simpsons' Springfield family on the couch",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pairing rests on shared genre and format, and the two handle consequences and tone in opposite ways.",
+    "spoiler": false
+  }
+}

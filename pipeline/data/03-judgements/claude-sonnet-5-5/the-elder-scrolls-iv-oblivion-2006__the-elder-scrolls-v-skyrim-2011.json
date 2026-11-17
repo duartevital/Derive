@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iv-oblivion-2006__the-elder-scrolls-v-skyrim-2011",
+  "a": "the-elder-scrolls-iv-oblivion-2006",
+  "b": "the-elder-scrolls-v-skyrim-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Oblivion's prisoner is freed by chance and handed the emperor's amulet. Skyrim's prisoner is saved from the executioner's block by a dragon. Each then gets an open map where the apocalypse waits on whim.",
+    "evidence_a": "Prisoner handed the emperor's amulet because of where the cell was",
+    "evidence_b": "Prisoner at the executioner's block, saved by a dragon attack",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is the same studio's signature opening formula, so the pairing is obvious and the idea is largely the documented creator link.",
+    "spoiler": false
+  }
+}

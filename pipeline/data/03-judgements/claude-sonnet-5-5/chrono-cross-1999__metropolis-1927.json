@@ -1,0 +1,25 @@
+{
+  "pair": "chrono-cross-1999__metropolis-1927",
+  "a": "chrono-cross-1999",
+  "b": "metropolis-1927",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Do people trust a face over the person behind it? Serge is rejected by allies once an enemy swaps bodies with him. In Metropolis, workers follow a robot because it wears Maria's face.",
+    "evidence_a": "Serge rejected by allies after the body swap",
+    "evidence_b": "The robot given Maria's face",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The works use the idea differently, since one is about losing recognition and the other about a copy gaining trust, and Metropolis centres on class reconciliation instead.",
+    "spoiler": false
+  }
+}

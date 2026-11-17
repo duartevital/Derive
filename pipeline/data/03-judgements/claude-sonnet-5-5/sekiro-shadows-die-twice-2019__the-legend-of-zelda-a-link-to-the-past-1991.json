@@ -1,0 +1,25 @@
+{
+  "pair": "sekiro-shadows-die-twice-2019__the-legend-of-zelda-a-link-to-the-past-1991",
+  "a": "sekiro-shadows-die-twice-2019",
+  "b": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are an elder's charge, a restorative wish and a sacred sword, but these are genre staples handled very differently (loyalty versus a curse to sever, against a wish that undoes loss), so no specific shared idea holds.",
+    "evidence_a": "Wolf, who must choose between obeying his surrogate father and serving his young lord",
+    "evidence_b": "Link, handed a sword by his dying uncle",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn on whether undoing death or immortality is worth its cost, but the profiles frame the two questions too differently to call it one shared question.",
+    "spoiler": false
+  }
+}

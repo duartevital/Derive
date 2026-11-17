@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__the-house-of-the-spirits-1982",
+  "a": "alan-wake-2010",
+  "b": "the-house-of-the-spirits-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.731,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Foretelling devices (Alan Wake's scattered manuscript pages, Clara's prophecies) and writer-narrators overlap, but the effects differ: paranoid, causal trap versus tender, communal fatalism, so the link is thin.",
+    "evidence_a": "Alan Wake's manuscript pages found out of order",
+    "evidence_b": "Clara's prophecies and notebooks",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Prophecy and writing appear in many stories, and here one is a horror mechanism while the other is magical-realist texture.",
+    "spoiler": false
+  }
+}

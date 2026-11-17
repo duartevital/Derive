@@ -1,0 +1,25 @@
+{
+  "pair": "life-of-pi-2001__the-book-thief-2005",
+  "a": "life-of-pi-2001",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A gentle, joking voice makes dread bearable. Pi's humorous digressions on zoo animals and names cushion his ordeal beside a tiger. Death's dry, kindly announcements of who will die do the same for Liesel's war.",
+    "evidence_a": "Pi's wry, digressive narration on animals and names during the lifeboat ordeal",
+    "evidence_b": "Death's dry, almost kindly narration announcing deaths in advance",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many novels with a retrospective or quirky narrator pair humour with menace, so the shared tone is not unique to these two.",
+    "spoiler": false
+  }
+}

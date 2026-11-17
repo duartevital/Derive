@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__the-haunting-of-hill-house-2018",
+  "a": "pedro-paramo-1955",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Inherited family burden carried through a haunting is common to many ghost stories, and the profiles show different mechanisms: a father's unabsolved sins in a ghost town versus siblings' grief and trauma tied to a house.",
+    "evidence_a": "The son bearing his father's sins in Comala",
+    "evidence_b": "The siblings carrying Hill House into adulthood",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any ghost story about a family would fit this link, and the timeline structures and the causes of the haunting differ.",
+    "spoiler": false
+  }
+}

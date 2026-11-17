@@ -1,0 +1,25 @@
+{
+  "pair": "midnights-children-1981__the-tin-drum-1959",
+  "a": "midnights-children-1981",
+  "b": "the-tin-drum-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Saleem dictates his life to Padma, starting before his birth. Oskar writes his from an asylum, also starting before his birth. They slip between \"I\" and \"he\", so national history becomes one unreliable man's confession.",
+    "evidence_a": "Saleem dictating his story to Padma, looping back and shifting between first and third person",
+    "evidence_b": "Oskar's confession written in an asylum, starting with his grandparents and slipping between grammatical persons",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "This is a well-known pairing, since Rushdie openly drew on Grass, so the link is obvious to anyone who knows either book.",
+    "spoiler": false
+  }
+}

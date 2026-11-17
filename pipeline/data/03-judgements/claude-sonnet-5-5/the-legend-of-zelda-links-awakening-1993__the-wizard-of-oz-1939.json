@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-links-awakening-1993__the-wizard-of-oz-1939",
+  "a": "the-legend-of-zelda-links-awakening-1993",
+  "b": "the-wizard-of-oz-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have a stranded outsider seeking home in a possibly dreamed otherworld, but that is a broad fantasy pattern, and the dream is a twist in one and an ambiguity in the other, with opposite moral weight.",
+    "evidence_a": "Link stranded on Koholint Island, a sleeper's dream",
+    "evidence_b": "Dorothy's journey along the yellow road",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many dream-world and portal fantasies, such as Alice in Wonderland, would fit the same sentence equally well.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__tubular-bells-1973",
+  "a": "jane-eyre-1847",
+  "b": "tubular-bells-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Jane Eyre's gothic dread and confessional voice have no specific counterpart in Tubular Bells, whose gentle eeriness and hypnotic looping are a different quality of unease.",
+    "evidence_a": "Gothic dread of the locked attic room",
+    "evidence_b": "The rocking piano motif's gentle eeriness",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any eerie pairing could be forced here, but the unease in each comes from different sources and feels different.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__native-son-1940",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "native-son-1940",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a young man hemmed in by church, family and society, but Stephen escapes into art and exile while Bigger finds selfhood in violence, so the shared idea stays at the level of a generic coming-of-age pressure.",
+    "evidence_a": "Stephen Dedalus refusing church, school and nation",
+    "evidence_b": "Bigger Thomas boxed in by poverty and the blank wall",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Claustrophobic institutions and a close-focused young protagonist describe many novels of formation, and the two works answer that pressure in opposite ways.",
+    "spoiler": false
+  }
+}

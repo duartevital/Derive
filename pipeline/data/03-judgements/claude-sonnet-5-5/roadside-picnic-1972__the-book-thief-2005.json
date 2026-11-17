@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__the-book-thief-2005",
+  "a": "roadside-picnic-1972",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.872,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair domestic warmth with looming dread, but that is common to many grim stories, and the settings, themes and narrative shapes (an alien zone's black market versus a Death-narrated wartime childhood) otherwise diverge.",
+    "evidence_a": "Redrick Schuhart's love for his daughter, who is slowly changing",
+    "evidence_b": "Liesel's basement lessons beside constant menace",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Tender-amid-dread fits countless stories about families under threat, so the link would not be false for other pairs.",
+    "spoiler": false
+  }
+}

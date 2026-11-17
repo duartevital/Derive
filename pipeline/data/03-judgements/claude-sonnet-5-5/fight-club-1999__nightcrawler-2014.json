@@ -1,0 +1,25 @@
+{
+  "pair": "fight-club-1999__nightcrawler-2014",
+  "a": "fight-club-1999",
+  "b": "nightcrawler-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Lou Bloom lives by corporate self-help slogans as if they were an ethic. Fight Club's insomniac narrator takes his identity from a furniture catalogue. Each man's self is a borrowed commercial script, played deadpan until it turns uneasy.",
+    "evidence_a": "The narrator's catalogue-furnished apartment and brand-defined identity",
+    "evidence_b": "Lou Bloom's self-help slogans and video résumé",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Fight Club treats the borrowed script as something to escape, while Nightcrawler's Lou embraces it, so the shared idea is looser than it sounds.",
+    "spoiler": false
+  }
+}

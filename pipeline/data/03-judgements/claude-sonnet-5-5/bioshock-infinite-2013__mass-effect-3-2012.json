@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-infinite-2013__mass-effect-3-2012",
+  "a": "bioshock-infinite-2013",
+  "b": "mass-effect-3-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a choice free if every path ends in the same place? Booker's infinite worlds keep their fixed constants. Shepard's years of carried-over decisions narrow to a short menu of final options.",
+    "evidence_a": "Booker and the many worlds that converge on fixed constants",
+    "evidence_b": "Shepard's carried-over choices narrowing to the final few options",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two mechanisms differ, since one is a metaphysical convergence of parallel worlds and the other is a design choice about branching endings, so the shared question may be loosely matched.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "band-of-brothers-2001__the-good-the-bad-and-the-ugly-1966",
+  "a": "band-of-brothers-2001",
+  "b": "the-good-the-bad-and-the-ugly-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are set in wars and weigh loyalty, but Band of Brothers honors bonds forged under fire while the Western treats them as profit-bound and satirical, so they share setting and subject matter more than an idea.",
+    "evidence_a": "Easy Company's bond under shared danger",
+    "evidence_b": "Three gold-hunters' profit-bound partnerships",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The contrast between loyalty that survives war and loyalty that dissolves for gold is an inversion, not a shared idea, and would fit many war pairs.",
+    "spoiler": false
+  }
+}

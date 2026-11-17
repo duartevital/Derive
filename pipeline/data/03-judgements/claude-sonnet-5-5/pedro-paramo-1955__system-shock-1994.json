@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__system-shock-1994",
+  "a": "pedro-paramo-1955",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both assemble a ruined past from the voices of the dead, but System Shock's recorded logs are a common game device, and Pedro Páramo's talking spirits work very differently.",
+    "evidence_a": "Murmurs in the walls of the ghost town",
+    "evidence_b": "Recorded logs of the dead",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any horror work with audio logs or ghosts would match, and the dead here are live speakers in one and recordings in the other.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chungking-express-1994__e-t-the-extra-terrestrial-1982",
+  "a": "chungking-express-1994",
+  "b": "e-t-the-extra-terrestrial-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show lonely people filling an absence with a companion, but Chungking Express uses objects like the pineapple tins to avoid loss, while E.T. builds a mutual bond with a living creature, so the shared idea is too loose.",
+    "evidence_a": "Tins of pineapple standing in for a lost lover",
+    "evidence_b": "The boy bonding with the stranded alien after his father leaves",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Loneliness filled by a substitute companion fits countless works, and the two tones and structures differ greatly.",
+    "spoiler": false
+  }
+}

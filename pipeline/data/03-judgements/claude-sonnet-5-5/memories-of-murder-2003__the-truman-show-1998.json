@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__the-truman-show-1998",
+  "a": "memories-of-murder-2003",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a gaze that implicates the audience, which in Memories of Murder is a late coda and in The Truman Show is a central premise, so the shared idea is too thin and too different in handling.",
+    "evidence_a": "The closing direct stare out at the audience",
+    "evidence_b": "Truman's watching audience and hidden camera vignettes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Complicity of the watcher is handled in opposite ways, and the Memories of Murder side rests on its ending.",
+    "spoiler": false
+  }
+}

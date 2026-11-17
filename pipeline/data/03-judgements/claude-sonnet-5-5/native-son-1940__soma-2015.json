@@ -1,0 +1,25 @@
+{
+  "pair": "native-son-1940__soma-2015",
+  "a": "native-son-1940",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and end bleakly, but that is generic, and Bigger Thomas's social-determinism story shares no specific idea with SOMA's questions about copied minds.",
+    "evidence_a": "Bigger Thomas's cramped, rat-infested room",
+    "evidence_b": "SOMA's flooded undersea corridors",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and a late, bleak self-recognition are shared by many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

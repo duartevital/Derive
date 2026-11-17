@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iv-oblivion-2006__whatever-people-say-i-am-thats-what-im-not-2006",
+  "a": "the-elder-scrolls-iv-oblivion-2006",
+  "b": "whatever-people-say-i-am-thats-what-im-not-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.731,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Oblivion's unhurried wandering under a looming apocalypse and the Arctic Monkeys' jittery night-out vignettes share only the year 2006, with no common idea in theme, mood, or structure.",
+    "evidence_a": "Fast travel and side tasks while the Oblivion gates burn",
+    "evidence_b": "Taxi after closing time and the dance floor vignettes",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link, such as ignoring the main plot versus watching the night from the edge, is a forced analogy.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-wizard-of-oz-1939__up-2009",
+  "a": "the-wizard-of-oz-1939",
+  "b": "up-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Dorothy's farmhouse is swept up by a tornado and Carl's house is lifted by balloons. These flights out of a drab life into a bright, strange land end up pointing back to what was left behind.",
+    "evidence_a": "Dorothy's farmhouse carried off by the tornado to the colourful Oz",
+    "evidence_b": "Carl's house tethered to a cloud of balloons",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The flying house and the return to home are fairly common images, and the two homecomings differ, since Dorothy wants to return while Carl learns to let his house go.",
+    "spoiler": true
+  }
+}

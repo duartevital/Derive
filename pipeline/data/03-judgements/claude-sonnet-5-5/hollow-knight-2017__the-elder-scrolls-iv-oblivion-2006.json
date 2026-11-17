@@ -1,0 +1,25 @@
+{
+  "pair": "hollow-knight-2017__the-elder-scrolls-iv-oblivion-2006",
+  "a": "hollow-knight-2017",
+  "b": "the-elder-scrolls-iv-oblivion-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a sacred barrier tied to a single person, but the handling differs, with Hollow Knight about a failed containment and a collapse the ruler caused, and Oblivion about a bloodline barrier and a heir's sacrifice, so the link is mostly generic fantasy.",
+    "evidence_a": "The sealed hollow vessel",
+    "evidence_b": "The emperor's heir and the amulet",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any fantasy story with a chosen guardian and a seal would fit this description equally well.",
+    "spoiler": false
+  }
+}

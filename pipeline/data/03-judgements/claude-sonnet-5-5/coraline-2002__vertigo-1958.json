@@ -1,0 +1,25 @@
+{
+  "pair": "coraline-2002__vertigo-1958",
+  "a": "coraline-2002",
+  "b": "vertigo-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a lure built from a counterfeit, but Coraline's copy is a supernatural trap that she resists, while Vertigo's staged woman is a murder-plot device the hero obsesses over, and the link relies on Vertigo's midpoint reveal.",
+    "evidence_a": "The Other Mother and her doubled parents",
+    "evidence_b": "Madeleine staged for Scottie, later remade as Judy",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared idea of a fabricated double is generic, and the works treat it in opposite ways, rejection of the copy versus obsession with it.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "a": "a-study-in-scarlet-1887",
+  "b": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Watson narrates the hunt for a killer, then the story drops the detective for a long account of the culprit's own past that recasts the crime. Utterson's inquiry ends the same way, in Jekyll's written confession.",
+    "evidence_a": "Watson's account breaking away to the killer's decades-long Utah backstory",
+    "evidence_b": "Utterson's investigation closing with the sealed letters and Jekyll's confession",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Detective stories that hand the final word to the culprit's own account are common, and these two are an obvious pairing as near-contemporary Victorian London tales.",
+    "spoiler": false
+  }
+}

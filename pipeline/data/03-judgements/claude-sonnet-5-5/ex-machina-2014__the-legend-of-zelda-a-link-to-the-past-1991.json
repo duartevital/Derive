@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__the-legend-of-zelda-a-link-to-the-past-1991",
+  "a": "ex-machina-2014",
+  "b": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ex Machina's captive made minds and its test of a machine's feelings have no real counterpart in Zelda's rescue of captives and its mirror world, so the overlap stops at generic captivity and a powerful villain.",
+    "evidence_a": "Nathan's glass-walled compound",
+    "evidence_b": "Dark World mirror realm",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Captivity, a sealed domain and a usurping or controlling figure appear in many works, so the link adds nothing specific.",
+    "spoiler": false
+  }
+}

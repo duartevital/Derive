@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__i-am-legend-1954",
+  "a": "bloodborne-2015",
+  "b": "i-am-legend-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does killing the infected make you any different from them? Robert Neville stakes sleeping vampires by day for years. Bloodborne's hunters cull beasts that were once townsfolk until bloodlust claims them too.",
+    "evidence_a": "Hunters who cull beasts made from townsfolk and are consumed by bloodlust",
+    "evidence_b": "Robert Neville staking the sleeping infected by day",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The slayer-as-monster question is common to many plague and monster stories, and the two works resolve it differently (bloodlust corruption versus a shift in majority viewpoint).",
+    "spoiler": true
+  }
+}

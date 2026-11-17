@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-san-andreas-2004__mafia-2002",
+  "a": "grand-theft-auto-san-andreas-2004",
+  "b": "mafia-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Swagger over creeping betrayal and corrupt police fit most crime stories, and the two differ in structure and tone, with San Andreas a free-roaming satire and Mafia a fatalistic confession.",
+    "evidence_a": "Grove Street crew with simmering betrayal",
+    "evidence_b": "Mafia's taxi driver and his patron's hidden deception",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both share swagger tempered by dread of a friend's betrayal, but this is generic crime-drama territory and fails the swap test.",
+    "spoiler": false
+  }
+}

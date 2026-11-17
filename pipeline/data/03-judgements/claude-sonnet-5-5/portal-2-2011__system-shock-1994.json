@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__system-shock-1994",
+  "a": "portal-2-2011",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both have a lone protagonist in a facility run by a hostile machine voice, with backstory in recorded messages of the dead, but that is shared genre convention and the tones differ (deadpan comedy against lonely dread).",
+    "evidence_a": "Recorded messages of the dead founder in the depths",
+    "evidence_b": "Recorded logs of the dead on the station",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Recorded logs and a taunting AI are stock devices in many games, so the link would hold for any similar title.",
+    "spoiler": false
+  }
+}

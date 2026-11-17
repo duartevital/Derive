@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-beginners-guide-2015",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-beginners-guide-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is partial or concealing narrators, which is a generic device, while the themes, mood and questions of a feudal power struggle and a confessional tour of a friend's prototypes do not meet.",
+    "evidence_a": "Rotating limited viewpoints that sometimes conceal their thoughts",
+    "evidence_b": "The narrator's commentary on a friend's prototypes",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unreliable narration is too common a device to justify a line between two such different works.",
+    "spoiler": false
+  }
+}

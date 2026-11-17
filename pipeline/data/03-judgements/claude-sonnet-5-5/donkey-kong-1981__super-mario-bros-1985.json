@@ -1,0 +1,25 @@
+{
+  "pair": "donkey-kong-1981__super-mario-bros-1985",
+  "a": "donkey-kong-1981",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a rescue real if reaching the captive only sends you back? Donkey Kong's finished climb restarts at higher difficulty. Mario's first castle brings a helper saying the princess is in another one.",
+    "evidence_a": "Donkey Kong's climb to the top that restarts the cycle at higher difficulty",
+    "evidence_b": "Mario's decoy tyrants in castles and the helper saying the princess is elsewhere",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many arcade-era games defer their goal, and the two mechanisms differ: one loops the same climb, the other swaps in decoy castles.",
+    "spoiler": false
+  }
+}

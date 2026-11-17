@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__seinfeld-1989",
+  "a": "rick-and-morty-2013",
+  "b": "seinfeld-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair cynical comedy with self-awareness, but Rick and Morty keeps cutting to sincere family hurt while Seinfeld withholds sentiment on principle, so the shared tone is only generic dark-comedy category.",
+    "evidence_a": "Rick's nihilism interrupted by wistful family moments",
+    "evidence_b": "Seinfeld's no hugging, no learning rule",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both treat death and cruelty with flippant humor and wink at their own fictionality, but that applies to many comedies.",
+    "spoiler": false
+  }
+}

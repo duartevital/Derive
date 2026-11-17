@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__rimworld-2018",
+  "a": "dead-space-2008",
+  "b": "rimworld-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are far-future survival games with dread and isolation, but Dead Space is a scripted, linear descent into hallucination and RimWorld is an emergent colony sim, so no specific shared idea holds.",
+    "evidence_a": "The derelict mining ship Ishimura",
+    "evidence_b": "Stranded colonists on the frontier planet",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The overlap is only genre, setting and general survival dread, and the structures and moods differ sharply.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-study-in-scarlet-1887__the-maltese-falcon-1941",
+  "a": "a-study-in-scarlet-1887",
+  "b": "the-maltese-falcon-1941",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are detective stories with a murder and a rivalry with police, but that is genre, and their tones, moral concerns and structures differ (Victorian puzzle and revenge backstory versus noir lies and a fake prize).",
+    "evidence_a": "Holmes and the word written in blood",
+    "evidence_b": "Sam Spade and the black bird statuette",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "The link is only the shared detective genre, which would hold for almost any pair of mysteries.",
+    "spoiler": false
+  }
+}

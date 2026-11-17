@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__resident-evil-2-1998",
+  "a": "alien-isolation-2014",
+  "b": "resident-evil-2-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared corporate-neglect theme and the relentless pursuer are common survival horror staples, and the handling differs: Alien's creature forces hiding while Resident Evil 2's pursuer forces ammo calculations.",
+    "evidence_a": "Corporate order to protect the creature; the stalking alien",
+    "evidence_b": "Pharmaceutical company's bioweapon cover-up; the coat-wearing pursuer",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any survival horror with a villainous corporation and a stalker enemy would fit this line equally well.",
+    "spoiler": false
+  }
+}

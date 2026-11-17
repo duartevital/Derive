@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__the-age-of-innocence-1920",
+  "a": "ghost-in-the-shell-1995",
+  "b": "the-age-of-innocence-1920",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Any link between puppeted selves in the cyberpunk city and conformity-trained society people in Gilded Age New York is only a loose analogy, and the settings, tones and questions do not meet on a concrete shared idea.",
+    "evidence_a": "Puppeted suspects with implanted memories",
+    "evidence_b": "Women moulded by mothers into replicas",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Social conditioning and implanted memory are different things, so the comparison is metaphorical and fits many works.",
+    "spoiler": false
+  }
+}

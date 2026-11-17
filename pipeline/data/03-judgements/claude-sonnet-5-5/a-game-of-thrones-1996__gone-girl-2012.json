@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__gone-girl-2012",
+  "a": "a-game-of-thrones-1996",
+  "b": "gone-girl-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both unsettle by spreading sympathy across flawed people, but that is common to much dark fiction, and the concrete elements (Westeros court politics, a staged disappearance) do not meet on any specific shared idea.",
+    "evidence_a": "Ned Stark's honour punished in a court of scheming",
+    "evidence_b": "Amy's forged diary and staged disappearance",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Moral unease and partial narrators describe many thrillers and epics, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

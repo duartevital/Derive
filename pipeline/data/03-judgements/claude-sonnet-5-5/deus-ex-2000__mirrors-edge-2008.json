@@ -1,0 +1,25 @@
+{
+  "pair": "deus-ex-2000__mirrors-edge-2008",
+  "a": "deus-ex-2000",
+  "b": "mirrors-edge-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What do you owe a sibling who stands on the other side of the law? JC Denton, a UNATCO agent, has a brother who defected. Faith, an outlaw runner, has a twin who is an officer.",
+    "evidence_a": "JC Denton, a UNATCO agent whose brother Paul defected",
+    "evidence_b": "Faith, the outlaw runner, and her twin sister Kate, a police officer",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The sibling-versus-institution tension is a common thriller device, and the two games differ in who holds the badge and how central the family bond is.",
+    "spoiler": false
+  }
+}

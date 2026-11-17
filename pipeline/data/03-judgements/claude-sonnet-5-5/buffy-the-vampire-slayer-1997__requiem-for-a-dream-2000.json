@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__requiem-for-a-dream-2000",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "requiem-for-a-dream-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Willow's magic dependency is one subplot in Buffy, while addiction is the whole structure of Requiem for a Dream, and their moods and tellings (quippy found-family hope versus relentless despair) share nothing else.",
+    "evidence_a": "Willow's magic dependency",
+    "evidence_b": "Sara's diet pills and the four parallel declines",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Addiction appears in both, but in Buffy it is a side arc, so the link is only shared subject matter.",
+    "spoiler": false
+  }
+}

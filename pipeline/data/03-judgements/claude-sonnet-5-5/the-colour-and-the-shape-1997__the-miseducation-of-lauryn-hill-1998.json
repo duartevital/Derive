@@ -1,0 +1,25 @@
+{
+  "pair": "the-colour-and-the-shape-1997__the-miseducation-of-lauryn-hill-1998",
+  "a": "the-colour-and-the-shape-1997",
+  "b": "the-miseducation-of-lauryn-hill-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Heartbreak is arranged as an institutional routine. The Colour and the Shape orders its songs like a weekly therapy session, chaos first and calm last. Lauryn Hill's classroom roll call and interludes frame her anguish as a school day.",
+    "evidence_a": "Songs ordered like a weekly therapy session, from chaos to calm",
+    "evidence_b": "Classroom roll call with an absent student and spoken school interludes",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Many concept records impose a frame on their running order, and the two frames differ in tone and purpose, since one is therapy and the other is a school day.",
+    "spoiler": false
+  }
+}

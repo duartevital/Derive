@@ -1,0 +1,25 @@
+{
+  "pair": "hybrid-theory-2000__rebel-without-a-cause-1955",
+  "a": "hybrid-theory-2000",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both trace teenage rage to troubled homes, but that is generic adolescent angst and would hold for almost any teen-angst album or film, so it fails the swap test.",
+    "evidence_a": "Lead voice's childhood of parental fighting and divorce",
+    "evidence_b": "Jim begging his timid father to stand up",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Teen rebellion rooted in family failure is a shared subject, not a specific shared idea.",
+    "spoiler": false
+  }
+}

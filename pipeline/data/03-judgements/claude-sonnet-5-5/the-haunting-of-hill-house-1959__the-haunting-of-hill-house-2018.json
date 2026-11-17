@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__the-haunting-of-hill-house-2018",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.873,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared ideas, a house that singles out its most vulnerable member and a haunting that may be illness, come straight from the adaptation link, so nothing beyond the documented relationship remains.",
+    "evidence_a": "Eleanor, singled out by Hill House",
+    "evidence_b": "Hill House singling out the sensitive siblings",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap is only the adaptation relationship restated, so it adds no new insight for a reader.",
+    "spoiler": false
+  }
+}

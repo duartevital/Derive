@@ -1,0 +1,25 @@
+{
+  "pair": "a-moon-shaped-pool-2016__siamese-dream-1993",
+  "a": "a-moon-shaped-pool-2016",
+  "b": "siamese-dream-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair sad personal material with lush sound, but one is pared back and ambient while the other is a dense wall of guitars, so the shared idea is only a loose genre-level one.",
+    "evidence_a": "Strings swelling over drum machines",
+    "evidence_b": "Walls of layered guitars",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Beauty over despair describes countless albums, and the textures here are opposite: sparse and dissolving versus saturated and glossy.",
+    "spoiler": false
+  }
+}

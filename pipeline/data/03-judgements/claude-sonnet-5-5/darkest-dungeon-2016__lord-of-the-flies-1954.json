@@ -1,0 +1,25 @@
+{
+  "pair": "darkest-dungeon-2016__lord-of-the-flies-1954",
+  "a": "darkest-dungeon-2016",
+  "b": "lord-of-the-flies-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread, but Darkest Dungeon's dread comes from individual stress meters and inherited guilt, while Lord of the Flies' comes from a group turning savage, so the link is generic dread.",
+    "evidence_a": "Stress and breakdown from dwindling torch light",
+    "evidence_b": "The imagined beast and the boys' tribal slide",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared dread and fragile sanity is too broad, and the works differ in cause, scale and who suffers.",
+    "spoiler": false
+  }
+}

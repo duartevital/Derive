@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__kafka-on-the-shore-2002",
+  "a": "adventure-time-2010",
+  "b": "kafka-on-the-shore-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix whimsy with melancholy, but that blend is common in surreal fiction, and the textures differ: Adventure Time's candy-bright cuteness turning sad versus Kafka on the Shore's cool, hushed dread and erotic transgression.",
+    "evidence_a": "Ice King's lost memory and loneliness",
+    "evidence_b": "Nakata, the old man who talks to cats",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any whimsical-yet-sad surreal work could replace either one, and the tones are far apart.",
+    "spoiler": false
+  }
+}

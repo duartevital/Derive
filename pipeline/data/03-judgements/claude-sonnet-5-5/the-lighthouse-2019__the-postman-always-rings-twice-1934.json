@@ -1,0 +1,25 @@
+{
+  "pair": "the-lighthouse-2019__the-postman-always-rings-twice-1934",
+  "a": "the-lighthouse-2019",
+  "b": "the-postman-always-rings-twice-1934",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have fatalistic, claustrophobic dread around a volatile bond, but that is a broad noir and horror quality, and the sun-bleached roadside diner and the salt-crusted storm-bound rock share no concrete idea beyond it.",
+    "evidence_a": "The two keepers in the cottage",
+    "evidence_b": "The lovers at the roadside diner",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared dread and violent intimacy would fit many noir and horror pairs, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

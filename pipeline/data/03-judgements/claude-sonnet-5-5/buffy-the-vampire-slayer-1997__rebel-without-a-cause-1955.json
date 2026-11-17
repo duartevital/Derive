@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__rebel-without-a-cause-1955",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Chosen family and teen intensity appear in both, but Buffy's circle replaces an institution of trainers while Rebel's pretend household replaces failed parents, so the link is a generic teen-drama category.",
+    "evidence_a": "Buffy's circle of friends and Giles replacing the Watchers",
+    "evidence_b": "The abandoned mansion used as a pretend home",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Found family among teenagers is a common trope, so the line would fit many youth stories.",
+    "spoiler": false
+  }
+}

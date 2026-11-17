@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__animal-farm-1945",
+  "a": "a-game-of-thrones-1996",
+  "b": "animal-farm-1945",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.881,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show loyal, upright figures destroyed by corrupt rulers, but that fits many political stories, and the sharpest match (Ned's fate and Boxer's fate) depends on late reveals.",
+    "evidence_a": "Ned Stark, who holds to rigid honour",
+    "evidence_b": "Boxer, who answers every problem by working harder",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Ned is a politically naive noble and Boxer is an exploited laborer, so their situations and the books' tones (sprawling epic versus flat fable) differ too much for one shared idea.",
+    "spoiler": false
+  }
+}

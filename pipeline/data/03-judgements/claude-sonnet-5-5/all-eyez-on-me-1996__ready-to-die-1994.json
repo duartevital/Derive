@@ -1,0 +1,25 @@
+{
+  "pair": "all-eyez-on-me-1996__ready-to-die-1994",
+  "a": "all-eyez-on-me-1996",
+  "b": "ready-to-die-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Swagger over paranoia is true of both, but it describes most gangster rap albums of the era, and the structures differ sharply (a birth-to-death arc against a plotless sprawl).",
+    "evidence_a": "Party mood under the sense of being watched",
+    "evidence_b": "Charming swagger over menacing tension",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Bravado masking dread is a genre staple, so the link would hold for nearly any pair of gangster rap albums.",
+    "spoiler": false
+  }
+}

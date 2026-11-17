@@ -1,0 +1,25 @@
+{
+  "pair": "the-stone-roses-1989__whats-the-story-morning-glory-1995",
+  "a": "the-stone-roses-1989",
+  "b": "whats-the-story-morning-glory-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can borrowed tunes carry real feeling? The Stone Roses reuse a traditional ballad melody and make it sound new. Morning Glory's songs openly echo beloved older ones and treat that familiarity as comfort.",
+    "evidence_a": "The reused traditional ballad melody",
+    "evidence_b": "Morning Glory's open echoes of older beloved songs",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Borrowing from the past is routine in guitar pop, and the two works answer the question differently, one making it feel new and the other offering comfort.",
+    "spoiler": false
+  }
+}

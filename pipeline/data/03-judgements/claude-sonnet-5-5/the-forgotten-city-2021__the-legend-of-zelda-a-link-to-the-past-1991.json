@@ -1,0 +1,25 @@
+{
+  "pair": "the-forgotten-city-2021__the-legend-of-zelda-a-link-to-the-past-1991",
+  "a": "the-forgotten-city-2021",
+  "b": "the-legend-of-zelda-a-link-to-the-past-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve hidden parallel realms and captives, but those are generic fantasy structures, and the moral law, loop and afterlife in one share nothing specific with the other's deathbed quest and mirror world.",
+    "evidence_a": "Golden statues of past residents",
+    "evidence_b": "Captives freed in the mirror world",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared elements are only genre-level fantasy tropes like trapped people and a hidden world.",
+    "spoiler": false
+  }
+}

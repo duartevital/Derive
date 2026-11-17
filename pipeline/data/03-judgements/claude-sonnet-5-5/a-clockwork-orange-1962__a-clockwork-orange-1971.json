@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__a-clockwork-orange-1971",
+  "a": "a-clockwork-orange-1962",
+  "b": "a-clockwork-orange-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Every shared idea, such as Alex's conditioning and the forced-viewing chair, comes straight from the adaptation, and the endings differ (the book has him mature, the film does not), so nothing goes beyond the documented link.",
+    "evidence_a": "Alex conditioned to be unable to choose violence",
+    "evidence_b": "Alex's eyes clamped open before the screen",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The pair is only linked because one adapts the other, so the line tells a reader nothing they could not guess from the shared title.",
+    "spoiler": false
+  }
+}

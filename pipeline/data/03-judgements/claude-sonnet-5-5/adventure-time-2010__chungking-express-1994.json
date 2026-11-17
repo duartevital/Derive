@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__chungking-express-1994",
+  "a": "adventure-time-2010",
+  "b": "chungking-express-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix whimsy with sadness and use saturated colour, but that is a broad tonal overlap that fits many works, with no specific shared structure or idea between the pineapple tins and Ooo's quests.",
+    "evidence_a": "Cheerful adventures turning into sudden melancholy",
+    "evidence_b": "Tin of pineapple with an expiry date",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Whimsy laced with melancholy is a common tone, and the candy colours and neon share nothing beyond saturation.",
+    "spoiler": false
+  }
+}

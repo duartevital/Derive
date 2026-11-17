@@ -1,0 +1,25 @@
+{
+  "pair": "i-am-legend-1954__nosferatu-1922",
+  "a": "i-am-legend-1954",
+  "b": "nosferatu-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tie vampirism to plague, but that is shared subject matter, and their handling of rationalism is opposite: Neville turns folklore into medicine while Hutter simply dismisses it.",
+    "evidence_a": "Neville explaining garlic and stakes as bacteria",
+    "evidence_b": "Hutter scoffing at the book of vampires",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Vampire-as-plague is a genre staple, and the two works treat rationalism in opposite ways, so there is no shared idea.",
+    "spoiler": false
+  }
+}

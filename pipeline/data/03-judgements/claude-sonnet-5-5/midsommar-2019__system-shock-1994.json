@@ -1,0 +1,25 @@
+{
+  "pair": "midsommar-2019__system-shock-1994",
+  "a": "midsommar-2019",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Midsommar's sunlit communal dread and System Shock's cold, lonely station dread are opposites, and the only overlap is generic disorientation and a hostile setting.",
+    "evidence_a": "Dani in the Swedish commune under the never-setting sun",
+    "evidence_b": "The hacker waking on Citadel Station among recorded logs of the dead",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve outsiders trapped in an isolated place where things go wrong, but that is a category shared by most horror.",
+    "spoiler": false
+  }
+}

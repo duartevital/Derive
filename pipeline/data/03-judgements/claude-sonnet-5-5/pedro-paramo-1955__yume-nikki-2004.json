@@ -1,0 +1,25 @@
+{
+  "pair": "pedro-paramo-1955__yume-nikki-2004",
+  "a": "pedro-paramo-1955",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both produce uneasy disorientation in empty spaces, but that is generic surreal or ghostly mood, and the concrete elements (a ghost town of murmuring dead versus a dream hub of doors) do not share a specific idea.",
+    "evidence_a": "Comala's murmuring dead and shifting voices",
+    "evidence_b": "Hub of styled doors in the dream world",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Disorientation and loneliness are shared by countless surreal or ghost-story works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

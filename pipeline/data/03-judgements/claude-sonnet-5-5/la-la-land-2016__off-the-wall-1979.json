@@ -1,0 +1,25 @@
+{
+  "pair": "la-la-land-2016__off-the-wall-1979",
+  "a": "la-la-land-2016",
+  "b": "off-the-wall-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair buoyant exuberance with a wistful ache, but that is common to many musicals and pop records, and the structures differ: La La Land moves from joy to loss, while Off the Wall sets them side by side.",
+    "evidence_a": "The traffic jam dance number and the wordless imagined ending",
+    "evidence_b": "The tuxedo with mismatched socks and the ballad that ends with a crying voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Joy shadowed by heartbreak fits countless musicals and pop albums, so the line tells a newcomer nothing specific about either work.",
+    "spoiler": false
+  }
+}

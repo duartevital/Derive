@@ -1,0 +1,25 @@
+{
+  "pair": "normal-people-2018__the-social-network-2010",
+  "a": "normal-people-2018",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.758,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve class and status at elite universities, but that is shared setting and subject matter, and the handling differs: quiet romantic restraint against combative betrayal and litigation.",
+    "evidence_a": "Connell and Marianne's status flipping between school and Dublin university",
+    "evidence_b": "Mark Zuckerberg's wish to be admitted to Harvard's elite clubs",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Status as a property of the room appears in countless campus stories, so the link rests on setting rather than a shared idea.",
+    "spoiler": false
+  }
+}

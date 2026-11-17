@@ -1,0 +1,25 @@
+{
+  "pair": "mindhunter-2017__the-stranger-1942",
+  "a": "mindhunter-2017",
+  "b": "the-stranger-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both use flat, even-toned detachment around killing, but Mindhunter's detachment is procedural and its killers are explained, while Meursault's is existential and unexplained, so the link stays at a generic shared tone.",
+    "evidence_a": "Calm interview-room talks with imprisoned killers",
+    "evidence_b": "Meursault's flat first-person voice",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared detachment is a surface tone, and the works treat explaining a killer in opposite ways.",
+    "spoiler": false
+  }
+}

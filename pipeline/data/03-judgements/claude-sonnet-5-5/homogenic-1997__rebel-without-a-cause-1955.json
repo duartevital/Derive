@@ -1,0 +1,25 @@
+{
+  "pair": "homogenic-1997__rebel-without-a-cause-1955",
+  "a": "homogenic-1997",
+  "b": "rebel-without-a-cause-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry raw emotional agitation with flashes of tenderness, but Homogenic's icy volcanic homeland and tech-nature fusion share no concrete idea with Rebel Without a Cause's failing parents and chosen family.",
+    "evidence_a": "Björk's screams and half-spoken chant over cold strings",
+    "evidence_b": "Jim's shouting arguments and the pretend household in the mansion",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Raw vulnerability and fragile hope describe countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

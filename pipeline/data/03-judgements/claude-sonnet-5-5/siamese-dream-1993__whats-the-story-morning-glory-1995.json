@@ -1,0 +1,25 @@
+{
+  "pair": "siamese-dream-1993__whats-the-story-morning-glory-1995",
+  "a": "siamese-dream-1993",
+  "b": "whats-the-story-morning-glory-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both pair dense walls of layered guitar with a polished sheen, but that is a shared 1990s rock production style, and their moods diverge sharply, with despair under gloss against swaggering euphoria.",
+    "evidence_a": "Walls of layered guitars on Siamese Dream",
+    "evidence_b": "Compressed distorted guitar walls with strings on Morning Glory",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared guitar-wall sound is a genre and era trait that many 1990s rock albums would also fit.",
+    "spoiler": false
+  }
+}

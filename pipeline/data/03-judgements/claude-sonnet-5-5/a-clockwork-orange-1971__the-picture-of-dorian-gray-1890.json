@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__the-picture-of-dorian-gray-1890",
+  "a": "a-clockwork-orange-1971",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Alex's witty, confiding narration makes his gang's cruelty entertaining. Lord Henry's epigrams make Dorian's coldness toward Sibyl Vane sound attractive. Charm pulls us in, then leaves an unease at how much we enjoyed it.",
+    "evidence_a": "Alex's witty first-person narration of the gang's violence",
+    "evidence_b": "Lord Henry's epigrammatic talk and Dorian's discarding of Sibyl Vane",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Seductive charm around cruelty is shared by many works with charismatic villains, and the source of the charm differs (a narrator versus a mentor figure).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "adventure-time-2010__psychonauts-2005",
+  "a": "adventure-time-2010",
+  "b": "psychonauts-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Cute, cartoonish surfaces wrap real damage in gentle sympathy. The Ice King's menace turns out to be lost memory and loneliness. Psychonauts' asylum inmates get the same treatment, with Raz easing their pain instead of defeating them.",
+    "evidence_a": "The Ice King, whose crown and menace trace to memory loss and loneliness",
+    "evidence_b": "Raz entering the minds of the asylum inmates",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Other cartoons with a dark core under cute visuals, such as Gravity Falls, would fit the same mood claim, and Adventure Time never has anyone literally enter minds.",
+    "spoiler": false
+  }
+}

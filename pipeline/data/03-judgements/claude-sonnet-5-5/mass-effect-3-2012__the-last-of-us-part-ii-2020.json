@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-3-2012__the-last-of-us-part-ii-2020",
+  "a": "mass-effect-3-2012",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both make the player carry moral weight for brutal choices, but this is common in story-driven games, and the specifics differ: Mass Effect 3 is about choices carried over from earlier installments, while The Last of Us Part II is about revenge.",
+    "evidence_a": "Carried-over choices and compromised alliances",
+    "evidence_b": "Revenge hunt and the mirrored replay of three days",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared complicity idea fits many narrative-driven games, and the cure-versus-one-life link rests on Part I backstory.",
+    "spoiler": false
+  }
+}

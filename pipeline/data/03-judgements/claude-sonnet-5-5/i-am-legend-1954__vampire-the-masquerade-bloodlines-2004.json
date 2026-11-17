@@ -1,0 +1,25 @@
+{
+  "pair": "i-am-legend-1954__vampire-the-masquerade-bloodlines-2004",
+  "a": "i-am-legend-1954",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is vampires in Los Angeles, and the two treat monstrousness differently: one flips who counts as the monster through majority, the other tracks lost humanity through intrigue and lineage.",
+    "evidence_a": "Robert Neville, the last ordinary man in a city of infected",
+    "evidence_b": "The humanity meter and the masquerade",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared vampires and Los Angeles are category overlap, and the moods and structures (lone siege versus talkative factional intrigue) differ.",
+    "spoiler": false
+  }
+}

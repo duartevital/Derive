@@ -1,0 +1,25 @@
+{
+  "pair": "jurassic-park-1993__the-fellowship-of-the-ring-2001",
+  "a": "jurassic-park-1993",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both move from wonder or warmth into dread and both are big adventure spectacles, but that is shared genre shape, and the central ideas (engineered life escaping control versus a corrupting ring) do not meet.",
+    "evidence_a": "Awe turning to dread on the storm-soaked island",
+    "evidence_b": "The Shire's warmth giving way to cold, haunted places",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The mood arc of comfort turning to threat fits most adventure and horror-tinged blockbusters, so it fails the swap test.",
+    "spoiler": false
+  }
+}

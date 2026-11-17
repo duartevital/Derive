@@ -1,0 +1,25 @@
+{
+  "pair": "all-eyez-on-me-1996__the-road-2006",
+  "a": "all-eyez-on-me-1996",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.75,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general sense of being hunted, but one is glossy party swagger and the other is a bleak survival tale, so no specific shared idea holds.",
+    "evidence_a": "The album's paranoid pressure under party anthems",
+    "evidence_b": "The road's relentless dread of cannibals",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Paranoia in each work has a different cause and a different texture, so the link is only a loose analogy.",
+    "spoiler": false
+  }
+}

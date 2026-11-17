@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__slay-the-spire-2019",
+  "a": "elden-ring-2022",
+  "b": "slay-the-spire-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is that dying and retrying drives progress, which is true of many hard games, and the two differ in structure, mood and look.",
+    "evidence_a": "Death costs accumulated runes unless recovered",
+    "evidence_b": "Each death resets the climb but unlocks new options",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Failure as progress is a genre trait of difficult games, so it fails the swap test.",
+    "spoiler": false
+  }
+}

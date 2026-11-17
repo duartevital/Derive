@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__the-americans-2013",
+  "a": "a-game-of-thrones-1996",
+  "b": "the-americans-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Divided sympathy across rival sides and sudden brutality after slow tension is common to many prestige dramas, and the works share no specific premise or structure beyond that.",
+    "evidence_a": "Sympathy spread across rival houses",
+    "evidence_b": "Rooting for both the Soviet spies and the FBI hunters",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Divided sympathy and sudden violence describe countless serious dramas, so the link passes the swap test poorly.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-age-of-innocence-1920__the-remains-of-the-day-1989",
+  "a": "the-age-of-innocence-1920",
+  "b": "the-remains-of-the-day-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.874,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is restraint a virtue or a hiding place from one's own life? Newland Archer keeps his love for Ellen Olenska beneath drawing room manners. Stevens treats a butler's dignity as reason to bury his feelings for Miss Kenton.",
+    "evidence_a": "Newland Archer's unacted love for Ellen Olenska under polite New York manners",
+    "evidence_b": "Stevens suppressing feeling for Miss Kenton in the name of professional dignity",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is a fairly obvious pairing, since many novels of repressed longing in rigid class societies share this question.",
+    "spoiler": false
+  }
+}

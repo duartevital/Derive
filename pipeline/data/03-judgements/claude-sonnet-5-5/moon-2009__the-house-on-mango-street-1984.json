@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__the-house-on-mango-street-1984",
+  "a": "moon-2009",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Moon's manufactured clones and implanted memories share no concrete idea with Mango Street's poor neighbourhood and coming of age, apart from loose notions of confinement and identity.",
+    "evidence_a": "Sam, who has implanted memories of a family",
+    "evidence_b": "The run-down brick house on Mango Street",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both involve a person trapped in a place not of their choosing, but that is too generic to support a line.",
+    "spoiler": false
+  }
+}

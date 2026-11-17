@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__the-last-of-us-2013",
+  "a": "moon-2009",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.88,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Sam's implanted family memories and Joel's substitute daughter both involve love with an unusual source, but one is manufactured identity and the other is chosen surrogate grief, so the shared idea is too loose to hold.",
+    "evidence_a": "Sam's implanted memories of a wife and daughter",
+    "evidence_b": "Joel's grief redirected onto Ellie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Implanted feeling and surrogate parenthood are different ideas, and the lie in each work serves opposite purposes.",
+    "spoiler": false
+  }
+}

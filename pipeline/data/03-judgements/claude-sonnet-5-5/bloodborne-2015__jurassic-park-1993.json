@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__jurassic-park-1993",
+  "a": "bloodborne-2015",
+  "b": "jurassic-park-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a generic \"meddling with life backfires\" idea, and Bloodborne's blood medicine and cosmic insight differ from Jurassic Park's failed containment and corporate spectacle in both handling and mood.",
+    "evidence_a": "Blood transfusion medicine that turns people into beasts",
+    "evidence_b": "Amphibian DNA letting the engineered animals breed",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "This is the common science-hubris cautionary tale, and it fits many other pairs of works equally well.",
+    "spoiler": false
+  }
+}

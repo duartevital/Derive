@@ -1,0 +1,81 @@
+{
+  "id": "donkey-kong-1981",
+  "qid": "Q12384",
+  "title": "Donkey Kong",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Donkey_Kong_(1981_video_game)",
+    "revision_id": 1385482360
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Rescue as repeated ascent",
+        "note": "The goal is always to climb a crooked structure toward a captor, and reaching the top only restarts the climb at higher difficulty."
+      },
+      {
+        "label": "Damsel and giant captor",
+        "note": "A kidnapped woman and a monstrous ape frame a small everyman's rescue, drawing on beauty-and-beast and giant-ape stories."
+      },
+      {
+        "label": "Industrial site as hostile terrain",
+        "note": "Girders, rivets, conveyor belts, elevators and oil drums turn a construction site into a hazard course that the ape has already climbed and warped."
+      },
+      {
+        "label": "Character through minimal means",
+        "note": "Personality is conveyed by tiny figures: a mustache for a mouth, a cap for hair, a sneer at failure, a speech balloon crying for help."
+      },
+      {
+        "label": "Futile mastery and the cutoff",
+        "note": "Play escalates until a programming error kills the hero at the 22nd level, so the work cannot be fully completed, only survived longer."
+      },
+      {
+        "label": "Love broken and restored",
+        "note": "A heart appears between the couple and then breaks when the ape grabs her; the ending reunites them only for a moment."
+      }
+    ],
+    "questions": [
+      "Is a rescue meaningful if completing it only sends you back to the bottom to do it again, harder?",
+      "What do we owe a captor who is also the most vivid personality in the story?",
+      "How much of a hero can be drawn from a few pixels and a jump?"
+    ],
+    "mood": [
+      {
+        "label": "Jittery urgency",
+        "note": "A falling bonus counter and a steady stream of rolling hazards keep every second under pressure."
+      },
+      {
+        "label": "Cartoonish menace",
+        "note": "The ape's smirk and foot-stomping make the threat comic and theatrical rather than grim."
+      },
+      {
+        "label": "Stubborn compulsion",
+        "note": "Short, punishing, escalating attempts invite one more try and a chase after a higher score."
+      },
+      {
+        "label": "Brief relief",
+        "note": "A reunion jingle and a heart give a quick payoff before the cycle restarts."
+      }
+    ],
+    "aesthetic": "Flat, saturated primary colours on a black field: red overalls, a pink dress, slanted steel-blue girders, and small blocky figures with exaggerated expressions. The sound is sparse and chiptune-like, with a short looping theme, bleeps for each leap and a jaunty fanfare for success. Each single-screen space is dense, vertical and cramped, with no ornament beyond function.",
+    "narrative": "An opening sequence shows the ape climbing, dropping the woman, stomping the beams crooked and sneering, then hands over control. Four distinct screens repeat in a cycle with rising speed and a taller final tier, and the story advances only through short interludes between them, such as a heart that breaks. The cycle has no true ending: it runs to a glitch-induced death screen at the 22nd level.",
+    "world": "A New York City construction site rendered as stacked single screens of girders, ladders, conveyors, elevators and rivets, rising from 25 to 100 meters. A carpenter, a captive woman and a giant ape share it with barrels, fireballs and springs.",
+    "symbols": [
+      "rolling barrels",
+      "crooked girders and ladders",
+      "giant ape pounding his chest",
+      "breaking heart",
+      "red cap and overalls",
+      "speech balloon crying for help"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The soundtrack is described as chiptune-like with bleeps for each leap; the text mentions only the Dragnet variation, a melody and victory music.",
+      "The colour of the girders is described as steel-blue and the screen background as black, which the text does not say.",
+      "Fireballs and springs are named as hazards; fireballs are mentioned in the text, but their look is not described."
+    ]
+  }
+}

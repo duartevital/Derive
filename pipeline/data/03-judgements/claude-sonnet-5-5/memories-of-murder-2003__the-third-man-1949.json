@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__the-third-man-1949",
+  "a": "memories-of-murder-2003",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "What happens when detective-story confidence meets ground it doesn't fit? Seo Tae-yoon brings careful deduction from Seoul to a rural 1980s town. Holly Martins, a pulp adventure writer, plays sleuth in occupied Vienna. Neither can read the local rules.",
+    "evidence_a": "Seo Tae-yoon, the Seoul detective, deducing in a rural town under authoritarian rule",
+    "evidence_b": "Holly Martins, pulp adventure writer playing detective in occupied Vienna",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The outsider-detective in a place he can't read is a common setup, and Martins is a naive amateur while Seo is a trained professional.",
+    "spoiler": false
+  }
+}

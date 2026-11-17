@@ -1,0 +1,25 @@
+{
+  "pair": "memories-of-murder-2003__the-man-in-the-high-castle-1962",
+  "a": "memories-of-murder-2003",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.867,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both withhold resolution and share muted dread, but this is a generic overlap, and the one for Memories of Murder (a failed proof) has no specific match in The Man in the High Castle (an alternate-history mosaic).",
+    "evidence_a": "The inconclusive DNA result in the procedural",
+    "evidence_b": "The unresolved defector's warning and planned attack",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Unresolved endings and creeping dread are common to many works, and the two have different causes and effects here.",
+    "spoiler": false
+  }
+}

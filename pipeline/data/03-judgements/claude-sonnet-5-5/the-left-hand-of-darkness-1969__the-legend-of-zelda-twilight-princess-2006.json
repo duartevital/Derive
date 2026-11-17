@@ -1,0 +1,25 @@
+{
+  "pair": "the-left-hand-of-darkness-1969__the-legend-of-zelda-twilight-princess-2006",
+  "a": "the-left-hand-of-darkness-1969",
+  "b": "the-legend-of-zelda-twilight-princess-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Light and dark as interdependent halves is a common motif in fantasy and science fiction, and the two works handle it very differently (Taoist verse versus a literal twilight realm).",
+    "evidence_a": "The verse joining light and dark as one",
+    "evidence_b": "The realm of twilight bleeding into the homeland",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared balance of light and dark is a generic motif, and the works differ in tone, structure and purpose.",
+    "spoiler": false
+  }
+}

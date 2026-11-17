@@ -1,0 +1,25 @@
+{
+  "pair": "cyberpunk-2077-2020__moon-2009",
+  "a": "cyberpunk-2077-2020",
+  "b": "moon-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a self a corporation can copy or install still belong to the one living it? V carries the engram of Johnny Silverhand in their head. Sam Bell longs for a wife whose memory was implanted.",
+    "evidence_a": "Johnny Silverhand's engram in V's head",
+    "evidence_b": "Sam Bell's implanted memories of his wife and daughter",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The mechanisms differ, since V's mind is overwritten by an intruder while Sam's memories are fabricated, so the shared question is broader than the concrete setups.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__metropolis-1927",
+  "a": "citizen-kane-1941",
+  "b": "metropolis-1927",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Stark light and deep shadow in monumental halls shrink the people inside them. Kane's Xanadu crams statuary from clashing eras into cavernous rooms. Metropolis sets art deco towers beside Gothic catacombs and a cathedral.",
+    "evidence_a": "Xanadu's cavernous halls filled with mismatched statuary",
+    "evidence_b": "Art deco towers beside Gothic catacombs and a cathedral",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Monumental black and white spaces with hard contrast describe much of 1920s to 1940s cinema, so the link leans on a shared era look.",
+    "spoiler": false
+  }
+}

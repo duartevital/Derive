@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-san-andreas-2004__things-fall-apart-1958",
+  "a": "grand-theft-auto-san-andreas-2004",
+  "b": "things-fall-apart-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both protagonists return after years away to a community changed from within, but that homecoming shape is common, and the tones, stakes and treatment of the decay differ too much to give a specific shared idea.",
+    "evidence_a": "CJ returning to a hollowed-out Grove Street after five years",
+    "evidence_b": "Okonkwo returning from exile to a clan split by missionaries",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Returning to a changed home is a generic arc, and the cause of decay (gang greed versus colonial conquest) is not comparable.",
+    "spoiler": false
+  }
+}

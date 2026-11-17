@@ -1,0 +1,25 @@
+{
+  "pair": "band-of-brothers-2001__shadow-of-the-colossus-2005",
+  "a": "band-of-brothers-2001",
+  "b": "shadow-of-the-colossus-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry grief and quiet between violent set pieces, but that is generic, and one is about comradeship in a historical war while the other is about a lone man's hidden bargain.",
+    "evidence_a": "Stretches of cold quiet between combat in the frozen forest foxholes",
+    "evidence_b": "Wind and empty terrain between the giants' fights",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Alternating chaos and silence with solemn grief fits countless war and epic works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

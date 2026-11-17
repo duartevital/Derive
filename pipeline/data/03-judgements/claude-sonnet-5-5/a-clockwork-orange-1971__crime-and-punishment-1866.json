@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__crime-and-punishment-1866",
+  "a": "a-clockwork-orange-1971",
+  "b": "crime-and-punishment-1866",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does revulsion at violence prove a conscience, or is it only a reflex? Alex is made nauseous by the Ludovico treatment. Raskolnikov's nausea and fever rise unbidden after the axe murder. Each tests what sickness proves about goodness.",
+    "evidence_a": "Alex's forced-aversion nausea under the Ludovico treatment",
+    "evidence_b": "Raskolnikov's nausea and fever after the axe murder",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Crime and Punishment treats guilt as genuine conscience that leads to redemption, so it settles the question the film keeps open, and the parallel is more a contrast than a shared idea.",
+    "spoiler": false
+  }
+}

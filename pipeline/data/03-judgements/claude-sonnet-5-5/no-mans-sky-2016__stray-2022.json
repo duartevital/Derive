@@ -1,0 +1,25 @@
+{
+  "pair": "no-mans-sky-2016__stray-2022",
+  "a": "no-mans-sky-2016",
+  "b": "stray-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair lonely wonder with sudden threats from patrolling robots, but that is common to exploration games, and their worlds, tones and central questions differ too much.",
+    "evidence_a": "Sentinels patrolling alien worlds",
+    "evidence_b": "Guard drones and Zurks in the walled city",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared mood of quiet exploration broken by robot chases is generic to the genre and fails the swap test.",
+    "spoiler": false
+  }
+}

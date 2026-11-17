@@ -1,0 +1,25 @@
+{
+  "pair": "the-age-of-innocence-1920__wish-you-were-here-1975",
+  "a": "the-age-of-innocence-1920",
+  "b": "wish-you-were-here-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry elegiac longing for someone absent, but Newland's refusal to climb the stairs and the album's tribute to a lost friend are different kinds of loss, so the link stays at general mood.",
+    "evidence_a": "Newland Archer declining to climb the stairs",
+    "evidence_b": "the absent friend addressed directly",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Elegiac longing for an absent person is true of countless works, and the Archer ending is a late reveal.",
+    "spoiler": false
+  }
+}

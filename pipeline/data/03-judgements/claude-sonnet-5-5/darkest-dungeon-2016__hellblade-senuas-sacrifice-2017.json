@@ -1,0 +1,25 @@
+{
+  "pair": "darkest-dungeon-2016__hellblade-senuas-sacrifice-2017",
+  "a": "darkest-dungeon-2016",
+  "b": "hellblade-senuas-sacrifice-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A voice that comments on every move makes the dread feel watched. The Ancestor in Darkest Dungeon gloats over each triumph and failure. Senua's voices in Hellblade mock, warn and sometimes lie, so every choice feels doubted.",
+    "evidence_a": "The Ancestor's sardonic disembodied narration",
+    "evidence_b": "Senua's murmuring, mocking voices",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The Ancestor is a detached, amused narrator while Senua's voices are her own mind, so the felt experience differs a lot.",
+    "spoiler": false
+  }
+}

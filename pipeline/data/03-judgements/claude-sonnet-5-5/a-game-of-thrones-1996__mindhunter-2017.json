@@ -1,0 +1,25 @@
+{
+  "pair": "a-game-of-thrones-1996__mindhunter-2017",
+  "a": "a-game-of-thrones-1996",
+  "b": "mindhunter-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread and leave things unresolved, but one is a feudal power struggle and the other an FBI interview procedural, so the overlap is generic mood and not a shared specific idea.",
+    "evidence_a": "Scheming under courtesy at court",
+    "evidence_b": "Polite interviews with killers at a prison table",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread and an unresolved ending are common across many dark dramas, so the line says nothing specific.",
+    "spoiler": false
+  }
+}

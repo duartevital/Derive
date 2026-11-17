@@ -1,0 +1,25 @@
+{
+  "pair": "chungking-express-1994__if-on-a-winters-night-a-traveller-1979",
+  "a": "chungking-express-1994",
+  "b": "if-on-a-winters-night-a-traveller-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry wistful, playful longing and open endings, but the pineapple tins and the cut-off first chapters serve unrelated ideas, so the link is only a generic mood match.",
+    "evidence_a": "Tin of pineapple with an expiry date",
+    "evidence_b": "interrupted first pages",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Wistful longing and open endings fit countless works, and the episodic structures differ in kind.",
+    "spoiler": false
+  }
+}

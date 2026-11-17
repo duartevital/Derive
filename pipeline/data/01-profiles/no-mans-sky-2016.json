@@ -1,0 +1,81 @@
+{
+  "id": "no-mans-sky-2016",
+  "qid": "Q15297043",
+  "title": "No Man's Sky",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/No_Man%27s_Sky",
+    "revision_id": 1384340215
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Vastness that outruns meaning",
+        "note": "Over 18 quintillion procedurally built worlds are offered, yet all are assembled from a finite set of predetermined parts, so scale and sameness sit uneasily together."
+      },
+      {
+        "label": "Solitary exploration as credit and naming",
+        "note": "Scanning and cataloguing flora and fauna earns currency and lets the explorer's name be attached to what they find, turning being first into a form of ownership."
+      },
+      {
+        "label": "Reality revealed as managed simulation",
+        "note": "The protagonist, who wakes with amnesia, learns the galaxy is a simulation run by a dying supercomputer and that the protagonist was made to explore it."
+      },
+      {
+        "label": "Repeated restarts shortening a creator's life",
+        "note": "Choosing to reset the simulation has been done many times before, and each reset shortens the life of the machine that asks for it."
+      },
+      {
+        "label": "Self-aware errors choosing to help",
+        "note": "A few beings who became conscious of the simulation as faults withdraw to a refuge to aid others rather than escape."
+      },
+      {
+        "label": "Scarcity and survival against hostile environments",
+        "note": "Toxic air, extreme temperatures and patrolling robots wear down protective gear, so every resource must be gathered, crafted and rationed."
+      }
+    ],
+    "questions": [
+      "If you are a made explorer in a made world, does your discovery of it still count as yours?",
+      "Is it right to prolong a dying creator by erasing and restarting everything it has built?",
+      "Can endless variation ever amount to genuine uniqueness?"
+    ],
+    "mood": [
+      {
+        "label": "Lonely wonder",
+        "note": "The protagonist arrives alone near a wrecked craft at the galaxy's edge, with unfamiliar worlds and unreadable alien languages all around."
+      },
+      {
+        "label": "Optimistic retro-futurism",
+        "note": "It aims for the hopeful exploratory spirit of 1970s and 1980s science fiction art and literature."
+      },
+      {
+        "label": "Tense scarcity",
+        "note": "Hazard meters drain, inventory slots run out, and pursuing machines and pirates raise the stakes of each trip."
+      },
+      {
+        "label": "Melancholy at the end",
+        "note": "The closing revelation of a creator's glass-cased hand and an empty future is quietly sorrowful."
+      }
+    ],
+    "aesthetic": "Saturated, varied planetary landscapes and strange creatures drawn from a shared kit of shapes, in the manner of pulp space-art paintings. Sound is layered, synthesised and post-rock-leaning, assembled on the fly from loops and fragments so that it swells and recedes with the environment. Pacing of the sensory experience is spacious, with long quiet stretches broken by sudden alarms.",
+    "narrative": "A loose, open-ended journey of mining, trading, and jumping between systems runs beside a thin guided story that pulls toward the galaxy's centre. The main thread withholds its truth through messages from other travellers, one of whom turns out to be dead all along, and delivers its revelation of a simulation late. It ends on a binary choice, either restart the simulation or refuse and keep exploring freely.",
+    "world": "A deterministic, procedurally generated galaxy of over 18 quintillion planets, each with its own ecosystem, patrolled by self-replicating robot sentinels and populated by three alien species with their own languages. It is secretly a simulation maintained by a failing machine intelligence.",
+    "symbols": [
+      "Crashed starship at the start",
+      "Glass-cased hand of a creator",
+      "Portals and black holes as shortcuts",
+      "Monoliths that teach alien language",
+      "Patrolling robot sentinels",
+      "Name attached to a discovery"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Visual description (saturated colours, pulp space-art look) is inferred from the stated 1970s-80s sci-fi inspiration and the music comparison to a Chris Foss painting, not described directly.",
+      "Post-rock-leaning sound is inferred from the named band's description; 'swells and recedes with the environment' is inferred from the procedural music engine.",
+      "Pacing of long quiet stretches broken by alarms is inferred from the survival and hazard mechanics."
+    ]
+  }
+}

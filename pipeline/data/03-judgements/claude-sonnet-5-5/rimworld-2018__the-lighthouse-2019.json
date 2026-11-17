@@ -1,0 +1,25 @@
+{
+  "pair": "rimworld-2018__the-lighthouse-2019",
+  "a": "rimworld-2018",
+  "b": "the-lighthouse-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix grim isolation with dark comedy, but RimWorld's systemic colony management and The Lighthouse's two-man hallucinatory psychodrama share only a generic stranded-group-breaks-down pattern.",
+    "evidence_a": "Colonists' mood meter and breakdowns",
+    "evidence_b": "Two keepers' drunken flips into violence",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Any isolation story pairs with this, and the tones differ: RimWorld's absurdity is detached and systemic while The Lighthouse's is feverish and mythic.",
+    "spoiler": false
+  }
+}

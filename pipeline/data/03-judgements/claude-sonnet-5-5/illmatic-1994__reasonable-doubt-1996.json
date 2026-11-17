@@ -1,0 +1,25 @@
+{
+  "pair": "illmatic-1994__reasonable-doubt-1996",
+  "a": "illmatic-1994",
+  "b": "reasonable-doubt-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Their shared ambivalence about street glamour holds for most 1990s New York rap albums, so the link rests on genre, city and era rather than a specific idea.",
+    "evidence_a": "Illmatic's notebook scribbled in the margins",
+    "evidence_b": "Reasonable Doubt's psychiatrist's couch",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pair of 1990s New York street rap albums shares this wary-but-glamorous stance, so the line tells nobody anything new.",
+    "spoiler": false
+  }
+}

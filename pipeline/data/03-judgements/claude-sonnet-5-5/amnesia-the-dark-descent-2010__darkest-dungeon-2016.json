@@ -1,0 +1,25 @@
+{
+  "pair": "amnesia-the-dark-descent-2010__darkest-dungeon-2016",
+  "a": "amnesia-the-dark-descent-2010",
+  "b": "darkest-dungeon-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.859,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Does light keep the mind intact? Daniel's dwindling lantern oil in Amnesia and the dwindling torch in Darkest Dungeon turn darkness into a mental cost. Staying unlit erodes sanity or builds stress, so light works as a clock.",
+    "evidence_a": "Daniel's flickering lantern and dwindling oil, with sanity eroding in the dark",
+    "evidence_b": "The dwindling torch light, with stress accruing in the dark",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Sanity tied to light is a common horror game mechanic, and the two games are an obvious pairing as gothic horror.",
+    "spoiler": false
+  }
+}

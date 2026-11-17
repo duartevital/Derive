@@ -1,0 +1,25 @@
+{
+  "pair": "rick-and-morty-2013__slaughterhouse-five-1969",
+  "a": "rick-and-morty-2013",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Rick drinks his way through a universe where nothing matters. Billy Pilgrim answers every death with \"So it goes\". The stories ask whether that numbness is wisdom or a way of hiding from grief.",
+    "evidence_a": "Rick and his flask, knowing nothing matters",
+    "evidence_b": "Billy Pilgrim's \"So it goes\" refrain",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Rick's nihilism is self-chosen and Billy's fatalism comes from alien doctrine about time, so the shared \"numbness\" may flatten different causes.",
+    "spoiler": false
+  }
+}

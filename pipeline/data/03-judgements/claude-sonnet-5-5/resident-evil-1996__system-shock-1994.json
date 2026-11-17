@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-1996__system-shock-1994",
+  "a": "resident-evil-1996",
+  "b": "system-shock-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Nobody is left to explain the disaster, so the player pieces it together from what the dead left behind. The Spencer Mansion reveals its conspiracy through found documents and bodies. Citadel Station does it through recorded logs.",
+    "evidence_a": "Spencer Mansion's conspiracy revealed through discovered documents and bodies",
+    "evidence_b": "Citadel Station's recorded logs of the dead",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Found documents are a common device in survival horror, so this link is close to a genre convention.",
+    "spoiler": false
+  }
+}

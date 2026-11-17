@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__star-wars-knights-of-the-old-republic-2003",
+  "a": "dragon-age-origins-2009",
+  "b": "star-wars-knights-of-the-old-republic-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.837,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlap is the shared BioWare template of a hub quest, a campfire or freighter party and a choice-driven ending, which is creator and genre habit and not a specific shared idea.",
+    "evidence_a": "Four-faction alliance quest with campfire companions",
+    "evidence_b": "Star map fragment hunt from the freighter hub",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The structural match is just BioWare's standard formula, already implied by the documented shared creator.",
+    "spoiler": false
+  }
+}

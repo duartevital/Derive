@@ -1,0 +1,25 @@
+{
+  "pair": "anna-karenina-1878__the-social-network-2010",
+  "a": "anna-karenina-1878",
+  "b": "the-social-network-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Anna's affair and its social fallout in 1870s Russia and Mark's founding betrayal in a startup share only a loose idea of success costing others, which fits many dramas.",
+    "evidence_a": "Anna's affair wrecking her family",
+    "evidence_b": "The founder's betrayal of his friend",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The two parallel storylines versus two intercut depositions is only a superficial structural echo, and the tones and concerns differ completely.",
+    "spoiler": false
+  }
+}

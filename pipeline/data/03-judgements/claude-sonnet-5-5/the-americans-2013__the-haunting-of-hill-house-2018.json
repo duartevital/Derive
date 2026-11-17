@@ -1,0 +1,25 @@
+{
+  "pair": "the-americans-2013__the-haunting-of-hill-house-2018",
+  "a": "the-americans-2013",
+  "b": "the-haunting-of-hill-house-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.876,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is love still love when it protects by hiding the truth? Philip and Elizabeth raise Paige and Henry inside a cover story. Hugh, the father at Hill House, tries to shield his children and ends up estranged from them.",
+    "evidence_a": "Philip and Elizabeth raising Paige and Henry inside a lie",
+    "evidence_b": "Hugh's protective concealment that leaves him estranged",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Parents hiding hard truths from children to protect them is common in family dramas, and the two works treat it with very different stakes, one espionage and one supernatural.",
+    "spoiler": false
+  }
+}

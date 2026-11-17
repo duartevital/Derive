@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-in-the-willows-1908__we-have-always-lived-in-the-castle-1962",
+  "a": "the-wind-in-the-willows-1908",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a snug, sheltered life a refuge or a refusal of the world? The Water Rat is tempted by a seafarer's tales and has to be talked out of leaving. Merricat and Constance Blackwood stay walled in against a hostile village.",
+    "evidence_a": "The Water Rat tempted by the seafaring wanderer and talked out of leaving",
+    "evidence_b": "Merricat and Constance Blackwood sheltering in their house against the village",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Wind in the Willows treats home as plainly good and its temptation as brief, while the Blackwood house is a pathological hideout, so the shared question is kept open far more in one than the other.",
+    "spoiler": false
+  }
+}

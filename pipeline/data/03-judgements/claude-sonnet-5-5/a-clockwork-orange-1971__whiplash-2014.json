@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1971__whiplash-2014",
+  "a": "a-clockwork-orange-1971",
+  "b": "whiplash-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a quality forced into a person by someone else's methods still truly theirs? Alex is made harmless by the Ludovico treatment, eyes clamped open. Andrew is drilled by Fletcher until his hands bleed.",
+    "evidence_a": "Alex and the Ludovico treatment with eyes clamped open",
+    "evidence_b": "Andrew drilled by Fletcher until his hands bleed",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Alex's goodness is imposed against his will, while Andrew keeps choosing his ordeal, so the shared question is stretched across quite different situations.",
+    "spoiler": false
+  }
+}

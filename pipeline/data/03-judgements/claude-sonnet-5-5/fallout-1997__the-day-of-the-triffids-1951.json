@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__the-day-of-the-triffids-1951",
+  "a": "fallout-1997",
+  "b": "the-day-of-the-triffids-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are generic post-apocalyptic ones (man-made collapse, rival visions of rebuilding, an uneasy hero), and the tones differ, with Fallout's satirical gallows humour against Triffids' calm practical dread.",
+    "evidence_a": "The Master's forced unity in Fallout",
+    "evidence_b": "Rival schemes for rebuilding in The Day of the Triffids",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any post-apocalyptic work with competing factions and a morally uneasy protagonist would fit this link equally well.",
+    "spoiler": false
+  }
+}

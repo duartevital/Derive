@@ -1,0 +1,25 @@
+{
+  "pair": "the-call-of-the-wild-1903__the-wind-in-the-willows-1908",
+  "a": "the-call-of-the-wild-1903",
+  "b": "the-wind-in-the-willows-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.738,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both set a sunlit comfortable home against a snowy wild, but Buck's stripped veneer and the Wild Wood's menace are handled in opposite ways, so the link rests on shared animal-book setting and contrast, not a shared idea.",
+    "evidence_a": "Buck leaving the sun-kissed valley for white emptiness",
+    "evidence_b": "The snowy Wild Wood beyond the riverbank",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Civilization versus wilderness and sun versus snow are common to many animal stories of the era, and these two treat it in opposite spirits.",
+    "spoiler": false
+  }
+}

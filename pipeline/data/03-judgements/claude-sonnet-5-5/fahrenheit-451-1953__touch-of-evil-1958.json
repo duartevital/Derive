@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__touch-of-evil-1958",
+  "a": "fahrenheit-451-1953",
+  "b": "touch-of-evil-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show an enforcer serving a corrupt institution, but Fahrenheit 451 is about a public choosing comfort over thought while Touch of Evil is about planted evidence and border bigotry, so the shared idea stays at the level of a general corrupt lawman.",
+    "evidence_a": "Montag, the fireman who burns books",
+    "evidence_b": "Quinlan, the lawman who plants evidence",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story with a corrupt authority figure and a doubting subordinate would fit, and the only closer overlap depends on late betrayals.",
+    "spoiler": false
+  }
+}

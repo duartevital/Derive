@@ -1,0 +1,25 @@
+{
+  "pair": "the-day-of-the-triffids-1951__the-stand-1978",
+  "a": "the-day-of-the-triffids-1951",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The end of the world is a human product here. Triffids, venomous plants, are farmed worldwide for profit. The Stand's weaponized flu slips out of a military lab by accident.",
+    "evidence_a": "Triffids, venomous walking plants farmed worldwide for oil",
+    "evidence_b": "Weaponized flu escaping a secret military lab",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Man-made apocalypse is a common trope, and the two causes (profit farming versus a military accident) differ in kind.",
+    "spoiler": false
+  }
+}

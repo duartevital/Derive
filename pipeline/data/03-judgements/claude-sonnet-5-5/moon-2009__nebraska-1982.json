@@ -1,0 +1,25 @@
+{
+  "pair": "moon-2009__nebraska-1982",
+  "a": "moon-2009",
+  "b": "nebraska-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.896,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel lonely and quietly dreadful, but that mood is common to many isolation stories and bleak folk records, and Sam Bell's cloned worker has no concrete counterpart in Nebraska's killers and failed workers.",
+    "evidence_a": "Sam Bell's lonely tenderness with recorded messages from his wife",
+    "evidence_b": "Nebraska's hushed, one-voice-in-a-room intimacy",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared loneliness is generic, and the works differ in subject, structure and sense of agency.",
+    "spoiler": false
+  }
+}

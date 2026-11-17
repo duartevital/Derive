@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__the-book-thief-2005",
+  "a": "fahrenheit-451-1953",
+  "b": "the-book-thief-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Montag burns books for a living in a city that treats the fire as a spectacle. Liesel pulls a book from a state bonfire. Each story sets private reading against a crowd's ritual burning.",
+    "evidence_a": "Montag, the fireman who burns books and houses",
+    "evidence_b": "Liesel's book pulled from the state bonfire",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Book burning is shared subject matter and the pairing is obvious, and the two differ on who drives the suppression (a willing public versus a regime).",
+    "spoiler": false
+  }
+}
