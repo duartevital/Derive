@@ -1,0 +1,25 @@
+{
+  "pair": "doctor-who-1963__seinfeld-1989",
+  "a": "doctor-who-1963",
+  "b": "seinfeld-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are long-running episodic series that reset each week, but that is only a format trait, and the tone, themes and aesthetics have nothing specific in common.",
+    "evidence_a": "Episodic crises resolved by the Doctor",
+    "evidence_b": "Self-contained episodes where nothing carries over",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Episodic reset is shared by most serial television and says nothing particular about these two.",
+    "spoiler": false
+  }
+}

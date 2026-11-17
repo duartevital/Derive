@@ -1,0 +1,25 @@
+{
+  "pair": "brothers-in-arms-1985__lolita-1955",
+  "a": "brothers-in-arms-1985",
+  "b": "lolita-1955",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a wry, detached narrating voice, which is too generic, and the album's hushed war mourning has no real counterpart in the novel's seductive self-justifying confession.",
+    "evidence_a": "The laconic observer voice in the scenario-songs",
+    "evidence_b": "Humbert's wry, self-justifying confession",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wry detachment is shared by countless narrators, and the two works differ completely in subject, stakes and effect.",
+    "spoiler": false
+  }
+}

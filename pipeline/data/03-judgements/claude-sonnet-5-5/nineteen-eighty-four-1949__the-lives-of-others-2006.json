@@ -1,0 +1,25 @@
+{
+  "pair": "nineteen-eighty-four-1949__the-lives-of-others-2006",
+  "a": "nineteen-eighty-four-1949",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is the shared setting of a surveillance state with grey institutions, and the handling differs: Winston's rewritten records make truth editable, while the Stasi files in the other work are exhaustive but miss what matters.",
+    "evidence_a": "Winston rewriting records for the memory hole",
+    "evidence_b": "Stasi files and the listener's headphones",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pair of totalitarian surveillance stories would produce this same link, so it is category rather than a specific shared idea.",
+    "spoiler": false
+  }
+}

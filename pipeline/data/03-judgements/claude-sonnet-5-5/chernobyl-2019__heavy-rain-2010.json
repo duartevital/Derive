@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__heavy-rain-2010",
+  "a": "chernobyl-2019",
+  "b": "heavy-rain-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are grey, grief-heavy and dreadful, but Chernobyl's dread comes from institutional denial and an invisible threat while Heavy Rain's comes from a child-abduction clock, so no specific shared idea survives.",
+    "evidence_a": "The crackling dosimeter and bureaucratic denials",
+    "evidence_b": "Rain-soaked days counting down to a boy's drowning",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap is only a generic bleak, desaturated tone shared by many grim dramas.",
+    "spoiler": false
+  }
+}

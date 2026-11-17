@@ -1,0 +1,25 @@
+{
+  "pair": "close-encounters-of-the-third-kind-1977__fight-club-1999",
+  "a": "close-encounters-of-the-third-kind-1977",
+  "b": "fight-club-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Roy's mountain obsession and the narrator's insomniac unease are both feverish, but the shared quality is generic and the works point in opposite directions, awe versus nihilism.",
+    "evidence_a": "Roy sculpting the mountain shape in his living room",
+    "evidence_b": "The narrator's sleepless, feverish unease",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Feverish compulsion that wrecks a home is true of many obsession stories, and these two use it for opposite ends.",
+    "spoiler": false
+  }
+}

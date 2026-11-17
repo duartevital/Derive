@@ -1,0 +1,25 @@
+{
+  "pair": "midnights-children-1981__the-shining-1980",
+  "a": "midnights-children-1981",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Saleem's birth-fixed destiny and Jack's place-imposed violence both touch on determinism, but this is loose, and the telepathic children are a shared device, not a shared idea.",
+    "evidence_a": "Saleem, born at the stroke of midnight",
+    "evidence_b": "Jack Torrance and the Overlook Hotel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "History fixing a nation's fate and a haunted hotel pulling violence from a man are different kinds of determinism, so the link is only a loose analogy.",
+    "spoiler": false
+  }
+}

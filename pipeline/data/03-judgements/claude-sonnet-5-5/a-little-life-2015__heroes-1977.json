@@ -1,0 +1,25 @@
+{
+  "pair": "a-little-life-2015__heroes-1977",
+  "a": "a-little-life-2015",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.746,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "A Little Life is relentless dread and melodramatic excess around unresolved trauma, while Heroes is cold, weary optimism with evasive words, so no shared specific idea holds beyond loose overlap of addiction and damage.",
+    "evidence_a": "Jude's hidden abuse and self-harm",
+    "evidence_b": "The kiss at the foot of the wall",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve concealment and guarded intimacy, but that is too thin and the moods are opposed.",
+    "spoiler": false
+  }
+}

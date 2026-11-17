@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-sixth-sense-1999",
+  "a": "firewatch-2016",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a strained marriage and guilt over failing someone, but this is loose overlap, and Henry's flight from his wife's dementia and Malcolm's unseen condition work in very different ways.",
+    "evidence_a": "Henry's retreat to the watchtower",
+    "evidence_b": "Malcolm's silent marriage",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared creeping dread and a sad late reveal are common to many mystery stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

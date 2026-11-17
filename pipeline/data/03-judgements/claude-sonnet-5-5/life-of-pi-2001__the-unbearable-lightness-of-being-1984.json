@@ -1,0 +1,25 @@
+{
+  "pair": "life-of-pi-2001__the-unbearable-lightness-of-being-1984",
+  "a": "life-of-pi-2001",
+  "b": "the-unbearable-lightness-of-being-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Animals matter in both, but Pi's ferocious tiger and savagery projected onto beasts differ from the dog's Edenic smile, and the wry digressive voice is too common to carry a line.",
+    "evidence_a": "Richard Parker, the tiger in the lifeboat",
+    "evidence_b": "Karenin the dog's dying smile",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Animals as a moral mirror for humans is a broad subject, and the two works use animals in opposite ways, as danger and as innocence.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "misery-1987__neon-genesis-evangelion-1995",
+  "a": "misery-1987",
+  "b": "neon-genesis-evangelion-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic, but Misery's dread comes from a captor in one snowbound house and Evangelion's from a mind trapped in its own body and machine, so the link is only a generic mood label.",
+    "evidence_a": "Annie Wilkes's snowbound farmhouse bedroom",
+    "evidence_b": "Shinji trapped inside the Eva",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared claustrophobic dread is only a label, and the sources of that dread differ completely.",
+    "spoiler": false
+  }
+}

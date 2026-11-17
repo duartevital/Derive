@@ -1,0 +1,25 @@
+{
+  "pair": "pride-and-prejudice-1813__the-idiot-1869",
+  "a": "pride-and-prejudice-1813",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Drawing-room humiliation and marriage tied to money are shared by most 19th-century social novels, and the works handle them in opposite ways, comic reconciliation versus tragic dread.",
+    "evidence_a": "The ball where Darcy declines to dance",
+    "evidence_b": "Nastasya Filippovna's gathering with the burning banknotes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is only era, setting and social-novel conventions, and the tone and stakes diverge sharply.",
+    "spoiler": false
+  }
+}

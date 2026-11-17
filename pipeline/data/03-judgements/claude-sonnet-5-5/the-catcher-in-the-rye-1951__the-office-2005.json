@@ -1,0 +1,25 @@
+{
+  "pair": "the-catcher-in-the-rye-1951__the-office-2005",
+  "a": "the-catcher-in-the-rye-1951",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Holden's sardonic contempt for phonies and the office's warm cringe around its oblivious boss share only a loose mix of mockery and tenderness, which fits many comedies and coming-of-age stories.",
+    "evidence_a": "Holden's hidden tenderness breaking through his sneering",
+    "evidence_b": "The boss's cringe-inducing attempts at closeness",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two tones differ in kind: Holden's bitterness is a defense against grief, while the office's warmth is communal comedy.",
+    "spoiler": false
+  }
+}

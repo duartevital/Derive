@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__persona-3-2006",
+  "a": "majoras-mask-2000",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A countdown to doom makes time spent with ordinary people the real substance. Majora's Mask has Clock Town's residents on fixed timetables of misfortune. Persona 3 counts school days toward each full moon and turns friendships into strength.",
+    "evidence_a": "Clock Town residents with fixed timetables of misfortune under the descending moon",
+    "evidence_b": "Counted school days toward full-moon threats, with bonds that strengthen the protagonist",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Persona 3 treats bonds as a power-up mechanic, while Majora's Mask treats side quests as quiet kindness, so the shared idea may be only a calendar structure.",
+    "spoiler": false
+  }
+}

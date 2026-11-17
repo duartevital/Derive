@@ -1,0 +1,25 @@
+{
+  "pair": "prey-2017__vampire-the-masquerade-bloodlines-2004",
+  "a": "prey-2017",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Using a monster's power has a price in how others treat you. Morgan Yu's alien abilities make the station's own defenses turn hostile. The Humanity meter in Bloodlines narrows what can be said and risks a frenzy.",
+    "evidence_a": "Morgan Yu's alien abilities making the station's defenses hostile",
+    "evidence_b": "The Humanity meter limiting dialogue and risking frenzy",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The mechanisms differ a lot, since one is an external reaction from machines and the other is an internal meter, so the shared cost of power is loose.",
+    "spoiler": false
+  }
+}

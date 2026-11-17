@@ -1,0 +1,25 @@
+{
+  "pair": "moonlight-2016__the-beginners-guide-2015",
+  "a": "moonlight-2016",
+  "b": "the-beginners-guide-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both ask the audience to infer a person from gaps and fragments, but Moonlight's triptych elisions and The Beginner's Guide's unreliable tour of prototypes serve different ideas, so the link is too loose.",
+    "evidence_a": "Moonlight's three-part structure skipping years between Little, Chiron and Black",
+    "evidence_b": "The Beginner's Guide's narrator reading a friend through his unfinished prototypes",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Inferring character from gaps is a generic trait of elliptical storytelling, and only one work questions whether the inference is reliable.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__once-upon-a-time-in-the-west-1968",
+  "a": "no-country-for-old-men-2007",
+  "b": "once-upon-a-time-in-the-west-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "aesthetic",
+    "explanation": "Dread builds from tiny sounds in long silence, then breaks in sudden killing. The station wait of Once Upon a Time in the West has a creaking wheel. Chigurh's hunt has a squeaking sign.",
+    "evidence_a": "Chigurh's hunt with the squeaking sign, rustling wrapper and almost no score",
+    "evidence_b": "The opening station wait with the creaking wheel, insects and sudden burst of killing",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Once Upon a Time in the West soon swaps its sparse sound for a sweeping orchestral score, so the match holds only for its opening stretch.",
+    "spoiler": false
+  }
+}

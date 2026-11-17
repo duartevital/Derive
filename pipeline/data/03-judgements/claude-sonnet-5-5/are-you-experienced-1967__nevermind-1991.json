@@ -1,0 +1,25 @@
+{
+  "pair": "are-you-experienced-1967__nevermind-1991",
+  "a": "are-you-experienced-1967",
+  "b": "nevermind-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair dark content with catchy, fuzz-heavy energy and withhold lyric meaning, but this describes many rock albums and the profiles show no distinct shared idea.",
+    "evidence_a": "Purple Haze's bright drive over dark lyrics",
+    "evidence_b": "Nevermind's sweet melodies over disturbing content",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The sweet-and-sour menace and cryptic lyrics could describe almost any distorted-guitar rock album, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

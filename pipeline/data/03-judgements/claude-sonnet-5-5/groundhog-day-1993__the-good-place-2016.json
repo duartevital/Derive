@@ -1,0 +1,25 @@
+{
+  "pair": "groundhog-day-1993__the-good-place-2016",
+  "a": "groundhog-day-1993",
+  "b": "the-good-place-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a person become good while still chasing a payoff? Phil, trapped in one repeating day, studies Rita's tastes to win her. Eleanor takes ethics lessons from Chidi to earn her place in the Good Place.",
+    "evidence_a": "Phil, stuck in a repeating day, using rehearsed knowledge to win Rita",
+    "evidence_b": "Eleanor learning ethics from Chidi under a numerical moral score",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious, and the shared question is left open in Groundhog Day mainly through its ending, which this wording avoids.",
+    "spoiler": false
+  }
+}

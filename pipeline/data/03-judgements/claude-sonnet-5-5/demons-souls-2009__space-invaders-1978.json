@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__space-invaders-1978",
+  "a": "demons-souls-2009",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both make failure central and put a lone figure against a threat, but Demon's Souls treats death as something to master and win through, while Space Invaders is unwinnable by design, so the shared idea is just generic difficulty.",
+    "evidence_a": "Bloodstain marking a last death",
+    "evidence_b": "Descending grid of aliens that can never be beaten",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hard games that punish failure and isolate the player are common, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

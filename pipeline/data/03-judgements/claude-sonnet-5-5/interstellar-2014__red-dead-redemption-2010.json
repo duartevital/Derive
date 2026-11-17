@@ -1,0 +1,25 @@
+{
+  "pair": "interstellar-2014__red-dead-redemption-2010",
+  "a": "interstellar-2014",
+  "b": "red-dead-redemption-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a father separated from his family by a mission set by an authority, but Cooper volunteers for a rescue while Marston is coerced into hunting old comrades, so the shared idea is a loose category.",
+    "evidence_a": "Cooper leaving his daughter Murph for the mission",
+    "evidence_b": "John Marston hunting his former gang for federal agents",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The authority's deception in Interstellar comes out mid-story and the revoked promise in Red Dead Redemption comes at the end, so the link leans on reveals and differs in kind.",
+    "spoiler": false
+  }
+}

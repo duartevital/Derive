@@ -1,0 +1,25 @@
+{
+  "pair": "psychonauts-2005__stankonia-2000",
+  "a": "psychonauts-2005",
+  "b": "stankonia-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.766,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comic absurdity with dark subjects and tenderness, but that tonal blend is common and the profiles show no more specific shared idea.",
+    "evidence_a": "Psychonauts' jokes over suicide and trauma",
+    "evidence_b": "Stankonia's comic interludes between grim tracks",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared tone is a generic comedy-with-darkness blend, and the works differ in structure, subject and purpose.",
+    "spoiler": false
+  }
+}

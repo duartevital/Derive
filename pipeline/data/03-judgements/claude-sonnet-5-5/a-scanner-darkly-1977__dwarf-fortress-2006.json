@@ -1,0 +1,25 @@
+{
+  "pair": "a-scanner-darkly-1977__dwarf-fortress-2006",
+  "a": "a-scanner-darkly-1977",
+  "b": "dwarf-fortress-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark comedy with dread and grief for ruined people, but that blend is common, and the profiles share no concrete mechanism: one is about a self split by surveillance, the other about a colony's emergent collapse.",
+    "evidence_a": "Housemates' absurd banter beside creeping horror about the drug",
+    "evidence_b": "Executioner with broken arms, doomed dwarf workers",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Comic dread and attachment to doomed people fit countless dark comedies, so the line would hold for many other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__mafia-2002",
+  "a": "goodfellas-1990",
+  "b": "mafia-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Henry Hill narrates his years in the Brooklyn crew as a party. Tommy Angelo confesses his rise to a detective. Both tellings let the early glamour sit under a collapse the narrator already knows.",
+    "evidence_a": "Henry Hill's first-person retrospective of 25 years in the crew",
+    "evidence_b": "Tommy Angelo's confession to a detective",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Retrospective mob rise-and-fall narration is a genre staple, and Mafia openly borrows from Goodfellas, so the pairing is obvious.",
+    "spoiler": false
+  }
+}

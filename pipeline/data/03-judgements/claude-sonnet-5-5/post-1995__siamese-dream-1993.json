@@ -1,0 +1,25 @@
+{
+  "pair": "post-1995__siamese-dream-1993",
+  "a": "post-1995",
+  "b": "siamese-dream-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both include a piece about suicidal despair, but Post's cliff-throwing exorcism and Siamese Dream's therapy-born confession are handled differently, and the sound, mood and arc diverge, so no specific shared idea holds.",
+    "evidence_a": "Objects thrown off a cliff to purge suicidal thoughts",
+    "evidence_b": "The day of suicidal depression",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared subject matter of despair is only a category, and the two treat it in opposite ways, as playful purge versus glossy confession.",
+    "spoiler": false
+  }
+}

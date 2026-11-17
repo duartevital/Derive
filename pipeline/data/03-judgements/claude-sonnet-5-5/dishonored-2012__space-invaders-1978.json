@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__space-invaders-1978",
+  "a": "dishonored-2012",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only echo is that actions worsen the situation, but Dishonored's tally of violence shapes a moral ending while Space Invaders' speed-up is a mechanical pressure loop, so the ideas do not truly match.",
+    "evidence_a": "Corvo's tracked violence raising the plague rats",
+    "evidence_b": "The descending grid that speeds up as it thins",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Escalation from success is a generic game-design trait, and the two cases differ in kind, moral consequence versus raw difficulty.",
+    "spoiler": false
+  }
+}

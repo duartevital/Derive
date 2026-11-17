@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__magnolia-1999",
+  "a": "heavy-rain-2010",
+  "b": "magnolia-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is damage handed down by fathers, but in Heavy Rain it rests on the killer's late-revealed origin, and braided strands converging on one crisis is a common structure, so neither passes the swap test.",
+    "evidence_a": "Killer's childhood trauma reenacted as testing fathers",
+    "evidence_b": "Fathers who exploited or abandoned their children",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Inherited parental trauma and interleaved converging storylines appear in many dramas, so the link says little about these two.",
+    "spoiler": false
+  }
+}

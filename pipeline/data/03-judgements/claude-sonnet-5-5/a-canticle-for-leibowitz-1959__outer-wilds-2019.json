@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__outer-wilds-2019",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "outer-wilds-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is recovering a dead people's knowledge worth the danger it carries? The monks guarding Leibowitz's blueprint and the explorer reading the Nomai's spiral wall-writing each piece together a lost past while ruin looms.",
+    "evidence_a": "The monks copying and venerating Leibowitz's blueprint",
+    "evidence_b": "The Nomai's branching spiral wall-writing",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many post-apocalyptic or archaeological stories reassemble a lost past under threat, and the monks copy without understanding while the explorer actively decodes.",
+    "spoiler": false
+  }
+}

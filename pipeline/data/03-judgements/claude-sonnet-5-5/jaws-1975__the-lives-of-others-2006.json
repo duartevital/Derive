@@ -1,0 +1,25 @@
+{
+  "pair": "jaws-1975__the-lives-of-others-2006",
+  "a": "jaws-1975",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Officials bending the truth for self-interest appears in both, but it is a generic institutional-corruption theme, and the works otherwise differ in mood, structure and question.",
+    "evidence_a": "The mayor hiding the shark danger to protect the tourist season",
+    "evidence_b": "The minister commandeering surveillance to get the actress",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea of authority suppressing truth fits countless political thrillers and does not connect these two specifically.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__the-jungle-1906",
+  "a": "madame-bovary-1857",
+  "b": "the-jungle-1906",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Hope is sold on credit. Emma Bovary buys her luxuries from Lheureux, the smiling merchant who gains power over her household. Jurgis's family buys a house on a predatory contract. Each dream becomes a legal trap.",
+    "evidence_a": "Lheureux, the smiling merchant extending credit and gaining power of attorney",
+    "evidence_b": "The mortgaged house bought on a predatory contract",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Emma's debt comes from her own appetite for luxury while Jurgis's family is cheated by a rigged system, so the shared mechanism hides a very different moral picture.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__lost-in-translation-2003",
+  "a": "annie-hall-1977",
+  "b": "lost-in-translation-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan comedy with a melancholy romance that ends unresolved, but that holds for many romantic dramedies, and Annie Hall's talky, direct-address neurosis differs sharply from the hushed drift of Lost in Translation.",
+    "evidence_a": "Wry melancholy of the breakup narrated by Alvy Singer",
+    "evidence_b": "Tender melancholy between Bob and Charlotte in the Tokyo hotel",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both are wistful comedies about doomed relationships, which is generic rather than a specific shared idea.",
+    "spoiler": false
+  }
+}

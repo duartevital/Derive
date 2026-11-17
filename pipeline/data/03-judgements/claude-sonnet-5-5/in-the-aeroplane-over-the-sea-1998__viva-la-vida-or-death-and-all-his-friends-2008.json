@@ -1,0 +1,25 @@
+{
+  "pair": "in-the-aeroplane-over-the-sea-1998__viva-la-vida-or-death-and-all-his-friends-2008",
+  "a": "in-the-aeroplane-over-the-sea-1998",
+  "b": "viva-la-vida-or-death-and-all-his-friends-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Marching rhythms and brass appear in both, but one is a fuzzed, handmade private dreamscape and the other a disciplined, orchestral public pageant, so the overlap is only a shared instrument palette.",
+    "evidence_a": "Funeral march and circus-like brass with the singing saw",
+    "evidence_b": "Marching rhythms and the barricade pageantry of the revolutionary coats",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Marching percussion and brass are common in rock albums, and the two albums' intent and texture differ sharply.",
+    "spoiler": false
+  }
+}

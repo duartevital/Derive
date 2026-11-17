@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__lost-in-translation-2003",
+  "a": "atlanta-2016",
+  "b": "lost-in-translation-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan humour beside melancholy and fame eroding identity are shared, but they are broad tendencies, and Atlanta's surreal racial satire and Lost in Translation's quiet romantic drift handle them very differently.",
+    "evidence_a": "Deadpan unease around Earn and Paper Boi",
+    "evidence_b": "Bob Harris's dry, jet-lagged drift in the Tokyo hotel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many deadpan, melancholy works about fame fit the same description, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

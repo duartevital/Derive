@@ -1,0 +1,25 @@
+{
+  "pair": "diablo-1996__oryx-and-crake-2003",
+  "a": "diablo-1996",
+  "b": "oryx-and-crake-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature a lonely figure facing dread, but the sources differ (demonic gothic descent versus corporate biotech satire), so the overlap is only generic solitary survival atmosphere.",
+    "evidence_a": "Nameless hero descending the labyrinth",
+    "evidence_b": "Snowman scavenging among feral pigoons",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Lonely resolve in a ruined world fits countless post-apocalyptic and horror works, so the link says nothing specific.",
+    "spoiler": false
+  }
+}

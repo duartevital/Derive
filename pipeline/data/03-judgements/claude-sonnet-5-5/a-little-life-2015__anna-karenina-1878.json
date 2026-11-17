@@ -1,0 +1,25 @@
+{
+  "pair": "a-little-life-2015__anna-karenina-1878",
+  "a": "a-little-life-2015",
+  "b": "anna-karenina-1878",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are length, dense naturalism and a suicidal ending, but the first is only form and the second only comes through the endings, and the works handle suffering and love in unrelated ways.",
+    "evidence_a": "Jude, who believes he does not deserve love",
+    "evidence_b": "Anna, whose passion wrecks her family",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both are long, dense novels in which a central figure dies by suicide, but that is too thin and spoiler-dependent to carry a line.",
+    "spoiler": false
+  }
+}

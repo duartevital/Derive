@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-bros-1985__tetris-1985",
+  "a": "super-mario-bros-1985",
+  "b": "tetris-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are 1985 games of taut concentration, but that is shared medium and era, and their arcs differ: Mario's stages end in a won rescue while Tetris only ends in a delayed loss.",
+    "evidence_a": "Taut concentration of pits and one-hit penalties",
+    "evidence_b": "Mounting tension as the stack creeps toward the top",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Any arcade-style game produces focused tension, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

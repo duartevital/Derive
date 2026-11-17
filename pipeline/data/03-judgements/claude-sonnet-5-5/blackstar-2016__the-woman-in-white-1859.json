@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-woman-in-white-1859",
+  "a": "blackstar-2016",
+  "b": "the-woman-in-white-1859",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Blackstar's self-authored death and withheld confession differ from The Woman in White's forged records and testimony about stolen identity, so the shared idea of identity and death stays too loose to hold.",
+    "evidence_a": "Blackstar's refrain \"I can't give everything away\"",
+    "evidence_b": "The gravestone with the wrong name",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both touch on death and identity, but one is a chosen artistic mask and the other is a forced legal erasure, so they are opposites.",
+    "spoiler": false
+  }
+}

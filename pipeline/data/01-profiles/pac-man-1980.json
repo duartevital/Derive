@@ -1,0 +1,82 @@
+{
+  "id": "pac-man-1980",
+  "qid": "Q173626",
+  "title": "Pac-Man",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Pac-Man",
+    "revision_id": 1385295510
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Hunter and hunted trade places",
+        "note": "Eating a flashing pellet in a corner briefly reverses the pursuit, turning the pursuers dizzy and edible before they revert, so power is always temporary and borrowed."
+      },
+      {
+        "label": "Pursuers with distinct personalities",
+        "note": "Four enemies chase by different rules (direct pursuit, ambush from ahead, cornering, and wavering between chasing and fleeing), so the threat feels like characters rather than a single force."
+      },
+      {
+        "label": "Appetite as the only purpose",
+        "note": "The protagonist is essentially a round mouth whose sole goal is to consume every dot in an enclosed space, a drive that is cute rather than menacing."
+      },
+      {
+        "label": "Cuteness as deliberate invitation",
+        "note": "Bright colours and rounded, comic figures were chosen to draw in people put off by themes of war or sport, and the danger stays soft and playful."
+      },
+      {
+        "label": "Escalation toward an unwinnable end",
+        "note": "Pursuers speed up and the power effect shrinks until it vanishes, and the sequence finally breaks at a numerical overflow that makes one stage impossible to complete."
+      },
+      {
+        "label": "Fixed rules, readable behaviour",
+        "note": "The pursuers' behaviour is deterministic and reacts to the protagonist's position, so mastery means learning patterns and tracking many moving things at once."
+      }
+    ],
+    "questions": [
+      "Is a hunter who flees and then chases in turn ever really safe, or only between reversals?",
+      "Can a pursuit with no escape and no final victory still be won?",
+      "What does it mean to keep consuming when the supply ends only in a breakdown?"
+    ],
+    "mood": [
+      {
+        "label": "Playful tension",
+        "note": "Danger is constant but delivered through comic, rounded, brightly coloured figures, so panic and amusement sit together."
+      },
+      {
+        "label": "Compulsive momentum",
+        "note": "Short, repeating rounds with rising speed pull the person into another attempt almost automatically."
+      },
+      {
+        "label": "Giddy reversal",
+        "note": "The moment the pursuers turn blue and flee brings a quick surge of relief and swagger, tempered by the countdown of their flashing return."
+      },
+      {
+        "label": "Cheerful futility",
+        "note": "Mastery leads only to faster pursuit and an eventual glitch wall, giving a light, absurd sense of an unwinnable contest."
+      }
+    ],
+    "aesthetic": "A flat, dark enclosed field with glowing blue-lined corridors, scattered with small pale dots, in which saturated primary-like figures (yellow, red, pink, cyan, orange) stand out sharply. Sound is a repetitive, chirping, mechanical bleep pattern that rises and falls with the action, simple enough to become grating over time. Shapes are minimal and rounded, with low resolution, high contrast and no ornament beyond small fruit icons and comic interludes.",
+    "narrative": "There is no story beyond a looping cycle: clear a maze of dots, advance, repeat at higher speed, with brief comic chase interludes between rounds. Each round is a short, self-contained pursuit, and the only escalation comes from faster pursuers and shrinking relief. It ends by loss of all lives or, for the rare perfect run, at a broken stage that cannot be completed.",
+    "world": "A single enclosed maze with a central box where defeated pursuers regenerate, warp tunnels at the sides, and fruit that appears below the centre. It is an abstract, self-contained arena with no outside, only a sequence of identical mazes indicated by fruit icons.",
+    "symbols": [
+      "round yellow mouth with a slice missing",
+      "four coloured ghosts",
+      "flashing corner pellets",
+      "blue frightened pursuers",
+      "side warp tunnels",
+      "fruit icons marking progress"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Maze described as dark with glowing blue-lined corridors and pale dots (general visual knowledge)",
+      "Sound described as chirping, repetitive bleeps (text only says sound can become annoying)",
+      "Low resolution and minimal rounded shapes (general knowledge)",
+      "Central box described as where pursuers start, and that the maze is the same each round"
+    ]
+  }
+}

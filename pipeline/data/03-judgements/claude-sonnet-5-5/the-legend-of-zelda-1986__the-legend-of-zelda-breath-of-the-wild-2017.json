@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-1986__the-legend-of-zelda-breath-of-the-wild-2017",
+  "a": "the-legend-of-zelda-1986",
+  "b": "the-legend-of-zelda-breath-of-the-wild-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a world richer when it guides you or when it hides its secrets? Link searches for caves behind rocks and trees in the first Zelda. In Breath of the Wild he fills his own map tower by tower.",
+    "evidence_a": "Secret passages behind rocks and trees, with no direction given",
+    "evidence_b": "Towers that unveil the map, filled only by what Link chooses to find",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "They are two entries of the same series, so the pairing is obvious, and many open-world games also leave players to explore unguided.",
+    "spoiler": false
+  }
+}

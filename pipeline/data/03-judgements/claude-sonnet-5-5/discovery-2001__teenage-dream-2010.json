@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__teenage-dream-2010",
+  "a": "discovery-2001",
+  "b": "teenage-dream-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a glossy, machine-polished surface carry sincere longing? Discovery's vocoded, pitch-corrected voices sing of yearning inside a rebuilt 1975 to 1985 childhood. Teenage Dream's title piece relives adolescent love through a throwback 1980s sound.",
+    "evidence_a": "Vocoded, pitch-corrected voices singing longing",
+    "evidence_b": "The title piece's retro 1980s-style throwback sound",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Teenage Dream is cheeky and formula-driven pop while Discovery is a sincere reconstruction of childhood, so the shared retro nostalgia may be only a surface resemblance.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-handmaids-tale-1985__the-man-in-the-high-castle-1962",
+  "a": "the-handmaids-tale-1985",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask how to live ethically under a total regime, but that holds for most dystopias, and the concrete anchors (Offred's compliance versus Tagomi's refusal to sign) handle it differently.",
+    "evidence_a": "The narrator's small complicity and bargains",
+    "evidence_b": "The trade official who refuses to sign a paper",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pair of totalitarian dystopias shares the question of acting ethically inside an unbeatable system, so the line is only genre.",
+    "spoiler": false
+  }
+}

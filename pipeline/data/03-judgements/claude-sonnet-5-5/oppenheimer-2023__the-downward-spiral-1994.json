@@ -1,0 +1,25 @@
+{
+  "pair": "oppenheimer-2023__the-downward-spiral-1994",
+  "a": "oppenheimer-2023",
+  "b": "the-downward-spiral-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Claustrophobic dread around one figure and dense sound broken by silence is a common trait of intense works, and the themes (a weapon's guilt versus a private psychic collapse) do not truly meet.",
+    "evidence_a": "Oppenheimer's hearing rooms and solo violin",
+    "evidence_b": "The Downward Spiral's sealed-in-one-mind dread",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared dread is generic, and the sources of it differ completely: external institutional scrutiny versus internal self-destruction.",
+    "spoiler": false
+  }
+}

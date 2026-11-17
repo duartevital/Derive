@@ -1,0 +1,25 @@
+{
+  "pair": "in-search-of-lost-time-1913__portrait-of-a-lady-on-fire-2019",
+  "a": "in-search-of-lost-time-1913",
+  "b": "portrait-of-a-lady-on-fire-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a lost love survive only as image and sound? The cake dipped in tea and Vinteuil's sonata phrase restore whole vanished worlds. Marianne's portraits and the Vivaldi storm movement keep her brief affair with Héloïse alive.",
+    "evidence_a": "The cake dipped in tea and the sonata phrase",
+    "evidence_b": "Marianne's portraits and the Vivaldi storm movement",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Proust treats memory as involuntary and its answer to loss as writing, while the other work frames memory as a deliberate choice, so the shared question is looser than it sounds.",
+    "spoiler": true
+  }
+}

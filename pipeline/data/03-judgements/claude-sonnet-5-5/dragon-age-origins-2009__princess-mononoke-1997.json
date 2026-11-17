@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__princess-mononoke-1997",
+  "a": "dragon-age-origins-2009",
+  "b": "princess-mononoke-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ashitaka's cursed arm gives him superhuman strength while slowly killing him. The Grey Warden's taint, taken by drinking darkspawn blood, gives the power to fight the horde and ties the hero to the enemy.",
+    "evidence_a": "The Grey Warden initiation: drinking darkspawn blood and bearing the taint",
+    "evidence_b": "Ashitaka's cursed arm",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Power bought with a bodily taint is a common fantasy trope, and the taint's link to the enemy differs from a curse born of passed-on hatred.",
+    "spoiler": false
+  }
+}

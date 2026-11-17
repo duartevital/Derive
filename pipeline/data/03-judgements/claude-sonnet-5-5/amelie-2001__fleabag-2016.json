@@ -1,0 +1,25 @@
+{
+  "pair": "amelie-2001__fleabag-2016",
+  "a": "amelie-2001",
+  "b": "fleabag-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can someone who performs for others learn to be seen as she is? Amélie hides in anonymous kindnesses and panics when a real meeting is set. Fleabag hides behind jokes and asides to her unseen confidant.",
+    "evidence_a": "Amélie's anonymous schemes and her panic when a real meeting with Nino is set",
+    "evidence_b": "Fleabag's jokes and direct asides to the unseen confidant",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Evasion of intimacy is a common trait in romantic leads, and the two works differ sharply in tone and in what the protagonist is hiding.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "e-t-the-extra-terrestrial-1982__my-neighbor-totoro-1988",
+  "a": "e-t-the-extra-terrestrial-1982",
+  "b": "my-neighbor-totoro-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Elliott, with his absent father, and Satsuki and Mei, waiting on their sick mother, ease the gap by befriending a gentle creature mostly hidden from adults. The wonder becomes a way to carry the missing parent.",
+    "evidence_a": "Elliott, whose father is absent, bonding with the stranded alien",
+    "evidence_b": "Satsuki and Mei, whose mother is ill in hospital, meeting Totoro",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many children-and-creature stories pair a lonely child with a magical friend, and Totoro's mother is only ill while Elliott's father has left, so the losses differ.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "ex-machina-2014__the-beginners-guide-2015",
+  "a": "ex-machina-2014",
+  "b": "the-beginners-guide-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you know another mind from what it shows you, or do you only read yourself into it? Caleb judges Ava through staged conversations. Coda reads his friend Davey through unfinished game prototypes.",
+    "evidence_a": "Caleb's sessions testing Ava, where his belief that she feels counts as evidence",
+    "evidence_b": "Coda's commentary on Davey's unfinished prototypes",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The AI test in one is about whether a machine feels, while the other is about a friendship, so the shared question of projection is looser than it sounds.",
+    "spoiler": false
+  }
+}

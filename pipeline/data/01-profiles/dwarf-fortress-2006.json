@@ -1,0 +1,77 @@
+{
+  "id": "dwarf-fortress-2006",
+  "qid": "Q248810",
+  "title": "Dwarf Fortress",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Dwarf_Fortress",
+    "revision_id": 1383304411
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Inevitable collapse as the design",
+        "note": "There is no winning condition, so every thriving colony is eventually ruined by siege, beasts from below, or its own members, and the community treats that failure as the point."
+      },
+      {
+        "label": "Indirect command over willful subjects",
+        "note": "The person in charge can only designate tasks for seven randomly generated workers, who carry out the orders according to their own skills, moods and grudges."
+      },
+      {
+        "label": "Prosperity attracts its own destruction",
+        "note": "Wealth and population draw sieges, megabeasts and migrants, including a hidden vampire, while digging deeper for fuel and ore breaks into a hellish underworld."
+      },
+      {
+        "label": "Small grievances cascading into madness",
+        "note": "Boredom with the same drink, a missing bedroom or a witnessed corpse accumulates into tantrums, murder and suicide, and one death among the well-liked can topple the whole population."
+      },
+      {
+        "label": "History generated and recorded as legend",
+        "note": "Whole worlds are simulated with erosion, wars and religions before play begins, and every notable deed or death is archived as a chronicle that later lives can revisit."
+      },
+      {
+        "label": "Obsessive craft and inspired making",
+        "note": "A worker seized by a strange mood abandons food and sleep to build one masterwork, and goes mad if denied the materials."
+      }
+    ],
+    "questions": [
+      "Is a story still worth making if every outcome ends in ruin?",
+      "How much of a community's fate belongs to its leader, and how much to the temperaments of those being led?",
+      "Does comfort and abundance only prepare the ground for catastrophe?"
+    ],
+    "mood": [
+      {
+        "label": "Darkly comic catastrophe",
+        "note": "Absurd chains of cause, such as an executioner with broken arms biting off limbs, make disasters funny and tragic at once."
+      },
+      {
+        "label": "Daunting opacity",
+        "note": "Dense, unexplained systems and a clumsy interface make the first hours feel like fighting the work itself."
+      },
+      {
+        "label": "Attachment to doomed individuals",
+        "note": "Detailed appearances, relationships and preferences make anonymous workers into people whose deaths register."
+      },
+      {
+        "label": "Creeping dread",
+        "note": "Each deeper dig and each wealthier year raises the sense that something unseen is coming up or marching in."
+      }
+    ],
+    "aesthetic": "Everything appears as flat, top-down grids of text-like glyphs and box-drawing lines in sixteen saturated colours on black, so a smiling face stands for a worker and a gray letter for a spider. The look is austere and schematic, with the density carried by an unseen mass of simulated detail; a later edition swaps in pixel sprites and a flamenco-inspired score. Pacing runs from slow, patient planning to sudden frantic emergencies.",
+    "narrative": "There is no scripted plot: a generated world's history runs first, then the protagonists are dropped into it and stories emerge from interacting systems, such as thieves in the first year, sieges as wealth grows, and a strange mood or a tantrum at any moment. The work withholds goals, instruction and a victory state, and it ends only when the colony dies or is abandoned. The deaths and deeds remain written into the world's records for later lives to find.",
+    "world": "A procedurally generated fantasy world of mountains, rivers, biomes and rival civilizations (dwarves, elves, humans, goblins), with deep history, undead, megabeasts and a magma sea above a hellish underworld. Most of the action takes place in a carved-out underground stronghold.",
+    "symbols": [
+      "smiling face standing for a worker",
+      "stairwell dug down through layers of stone",
+      "glowing magma sea and hollow columns leading to hell",
+      "legendary artifact made in a strange mood",
+      "drinks brewed from underground crops",
+      "a record of who lived and died"
+    ],
+    "confidence": "high",
+    "unsupported": []
+  }
+}

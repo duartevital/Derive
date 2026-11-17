@@ -1,0 +1,25 @@
+{
+  "pair": "castle-in-the-sky-1986__the-lord-of-the-rings-1954",
+  "a": "castle-in-the-sky-1986",
+  "b": "the-lord-of-the-rings-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Sheeta's glowing pendant and Frodo's Ring are small heirlooms that hide a power to dominate. Armies and tyrants hunt them, while the unassuming bearers carry them and are meant to give them up, not wield them.",
+    "evidence_a": "Sheeta's glowing crystal pendant, a royal inheritance that is also a means of domination",
+    "evidence_b": "Frodo and the Ring of domination that must be unmade",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "A hunted power object that must be destroyed is a common fantasy device, and Castle in the Sky treats tools as neutral while The Lord of the Rings treats the Ring as corrupting.",
+    "spoiler": false
+  }
+}

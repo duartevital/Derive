@@ -1,0 +1,25 @@
+{
+  "pair": "outlast-2013__psycho-1960",
+  "a": "outlast-2013",
+  "b": "psycho-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The complicity of the watcher is raised differently in each: Miles's camcorder records atrocity inside the story, while Psycho implicates the viewer's gaze, and that link rests on the midpoint killing.",
+    "evidence_a": "Miles's night-vision camcorder",
+    "evidence_b": "Sympathetic gaze at Marion before the shower",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The two questions about complicity only match in wording, since one concerns a character who records and the other concerns the audience's desire.",
+    "spoiler": false
+  }
+}

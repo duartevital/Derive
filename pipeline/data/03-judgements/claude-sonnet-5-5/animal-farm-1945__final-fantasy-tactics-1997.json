@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__final-fantasy-tactics-1997",
+  "a": "animal-farm-1945",
+  "b": "final-fantasy-tactics-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who gets remembered when those in power control the record? Snowball is recast from hero to traitor as the commandments are repainted. Ramza is erased as a heretic, and the chronicler who recorded him is burned.",
+    "evidence_a": "Snowball recast from hero to traitor, repainted commandments on the barn wall",
+    "evidence_b": "Ramza erased as a heretic, the burned papers of the chronicler",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Rewritten history by rulers is a common motif, and the two works treat it differently, as satire in one and a recovered suppressed record in the other.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "amelie-2001__anne-of-green-gables-1908",
+  "a": "amelie-2001",
+  "b": "anne-of-green-gables-1908",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Amélie, sheltered and homeschooled, turns to an inner world richer than her social one. Anne, the orphan sent to Green Gables by mistake, does the same with fantasy. Imagination then warms the lonely adults around each girl.",
+    "evidence_a": "Amélie, homeschooled over a misdiagnosed heart defect, building an inner world",
+    "evidence_b": "Anne, the orphan at Green Gables whose fantasy softens Marilla and Matthew",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many stories about imaginative lonely children share this, and Anne talks her fantasy aloud while Amélie hides behind schemes.",
+    "spoiler": false
+  }
+}

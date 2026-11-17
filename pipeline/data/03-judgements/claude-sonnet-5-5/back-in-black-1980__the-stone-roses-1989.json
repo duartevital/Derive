@@ -1,0 +1,25 @@
+{
+  "pair": "back-in-black-1980__the-stone-roses-1989",
+  "a": "back-in-black-1980",
+  "b": "the-stone-roses-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both announce a rebirth and wear swagger, but the swagger is opposite in kind (grief-driven and loud versus cool and deadpan), so the shared idea is mostly generic rock bravado.",
+    "evidence_a": "Back in Black title announcing a rebirth",
+    "evidence_b": "Resurrection declared in The Stone Roses",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Resurrection wording is a loose surface echo, and the moods, sounds and motives of the two albums differ.",
+    "spoiler": false
+  }
+}

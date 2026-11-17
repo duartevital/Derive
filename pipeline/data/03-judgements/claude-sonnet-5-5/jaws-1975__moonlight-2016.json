@@ -1,0 +1,25 @@
+{
+  "pair": "jaws-1975__moonlight-2016",
+  "a": "jaws-1975",
+  "b": "moonlight-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose overlaps such as water imagery and a protagonist's fear or vulnerability, and they differ in genre, structure, mood and subject, so no specific shared idea holds up.",
+    "evidence_a": "Brody, who is afraid of the sea",
+    "evidence_b": "Chiron's swimming lesson on the beach",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Water as a site of fear and vulnerability appears in countless works, so the link is a surface echo and not a shared idea.",
+    "spoiler": false
+  }
+}

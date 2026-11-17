@@ -1,0 +1,25 @@
+{
+  "pair": "myst-1993__the-man-in-the-high-castle-1962",
+  "a": "myst-1993",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is books that open onto other worlds, but Myst's linking books are literal portals and prison cells while the banned book in High Castle is an alternate history whose link depends on a late reveal.",
+    "evidence_a": "Myst's linking books",
+    "evidence_b": "The banned book within the novel",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Books that create or reveal other worlds is a loose motif, and the moods and questions of the two works diverge.",
+    "spoiler": false
+  }
+}

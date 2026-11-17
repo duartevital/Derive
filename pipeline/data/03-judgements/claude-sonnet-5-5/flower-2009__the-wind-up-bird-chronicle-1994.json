@@ -1,0 +1,25 @@
+{
+  "pair": "flower-2009__the-wind-up-bird-chronicle-1994",
+  "a": "flower-2009",
+  "b": "the-wind-up-bird-chronicle-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both drift through unhurried, wordless-feeling stretches, but Flower's petal brings calm uplift while Okada's passivity in the book brings dread and unease, so the shared idea is only loose drifting.",
+    "evidence_a": "The petal drifting on wind",
+    "evidence_b": "Toru Okada's aimless waiting",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The only overlap is a generic sense of drifting, and the emotional tone and themes are opposed.",
+    "spoiler": false
+  }
+}

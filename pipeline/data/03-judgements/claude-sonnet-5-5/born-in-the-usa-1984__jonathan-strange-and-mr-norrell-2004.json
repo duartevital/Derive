@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__jonathan-strange-and-mr-norrell-2004",
+  "a": "born-in-the-usa-1984",
+  "b": "jonathan-strange-and-mr-norrell-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The album's cheerful sound over bleak working-class stories and the novel's prim wit over Gothic dread share only a loose contrast of tone, with no shared subject, setting or structure.",
+    "evidence_a": "Born in the U.S.A. chorus set against the abandoned veteran",
+    "evidence_b": "The arch narrator reporting curses in a drawing-room tone",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Surface contrast of tone and shared quiet anger at neglected people is too generic, since many works pair light surfaces with dark content.",
+    "spoiler": false
+  }
+}

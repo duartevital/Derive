@@ -1,0 +1,25 @@
+{
+  "pair": "signalis-2022__westworld-2016",
+  "a": "signalis-2022",
+  "b": "westworld-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a being that forgets its own repetition still carry the damage? Elster in Signalis finds her own corpses from earlier cycles. Westworld's hosts are wiped each night, yet traces of the erased suffering remain.",
+    "evidence_a": "Elster finding her own corpses from past cycles",
+    "evidence_b": "Westworld hosts' nightly memory reset loops",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Signalis treats the loop as a love story and a dream, while Westworld frames it around consciousness and exploitation, so the shared question may be broader than either work's focus.",
+    "spoiler": false
+  }
+}

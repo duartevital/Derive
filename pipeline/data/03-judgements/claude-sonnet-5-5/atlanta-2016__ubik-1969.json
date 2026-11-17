@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__ubik-1969",
+  "a": "atlanta-2016",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan absurdity with dread is the only overlap, and it is too generic, since Atlanta's racialised surrealism and Ubik's decaying reality and afterlife commerce are unrelated in concrete terms.",
+    "evidence_a": "Absurd events delivered flatly, such as the bleached-skin recluse",
+    "evidence_b": "Mock-advertising slogans opening each section about the spray can",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Deadpan comic dread is shared by many absurdist works, so the pairing would hold for countless substitutes.",
+    "spoiler": false
+  }
+}

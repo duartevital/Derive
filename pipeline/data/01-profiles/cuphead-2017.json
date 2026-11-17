@@ -1,0 +1,80 @@
+{
+  "id": "cuphead-2017",
+  "qid": "Q18149495",
+  "title": "Cuphead",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Cuphead",
+    "revision_id": 1384320447
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Reckless bet, repaid in labor",
+        "note": "Two brothers lose a gambling streak to the Devil and must earn their lives back by collecting the souls of other debtors, so one debt is paid by enforcing others."
+      },
+      {
+        "label": "Temptation offered at the finish",
+        "note": "After all the work is done, the antagonist invites the protagonists to simply hand over the contracts and join him, and accepting ends the work immediately in their corruption."
+      },
+      {
+        "label": "Strength earned through repeated failure",
+        "note": "Infinite retries, memorised attack patterns and a grade after each fight make mastery the central reward, and the protagonists visibly grow stronger as the adversaries multiply."
+      },
+      {
+        "label": "Sacrifice refused on another's behalf",
+        "note": "In the expansion, a spirit declines a body that would require baking someone else's soul into a dessert, and stays incorporeal rather than let another pay."
+      },
+      {
+        "label": "Handmade nostalgia with a dark core",
+        "note": "A cheerful 1930s cartoon surface of rubber-limbed figures and big-band music carries a plot about damnation, debt and soul-collecting."
+      },
+      {
+        "label": "Cooperation as rescue",
+        "note": "A fallen partner's soul can be revived only if the other parries it before it floats away, tying survival to mutual attention."
+      }
+    ],
+    "questions": [
+      "Is a debt incurred through foolish greed ever truly cleared by doing the creditor's work?",
+      "When shortcuts and power are offered by the one who holds your fate, what makes refusing them worthwhile?",
+      "Would you accept a restored life if someone else's soul were the ingredient?"
+    ],
+    "mood": [
+      {
+        "label": "Gleeful menace",
+        "note": "Bouncy, smiling visuals and swing music sit against constant lethal danger and a soul-bargain premise."
+      },
+      {
+        "label": "Punishing persistence",
+        "note": "Each defeat is quickly followed by another attempt, producing a loop of frustration, stubbornness and eventual triumph."
+      },
+      {
+        "label": "Frantic exhilaration",
+        "note": "Dense, shifting attack patterns demand constant motion and split-second reading of the screen."
+      },
+      {
+        "label": "Wry, playful warmth",
+        "note": "The tone is a good-natured, mischievous fable with a communal celebration at its close."
+      }
+    ],
+    "aesthetic": "Hand-drawn, watercolour-backed imagery in the loose-limbed rubber-hose manner of 1930s animation, with deliberate human wobble and grain rather than clean polish. Colours are warm and saturated against aged-looking textures, and the figures are cup-headed, anthropomorphic and exaggerated. The sound is a full big band in Jazz Age swing, brassy and fast, rarely quiet.",
+    "narrative": "A loose, non-rigid sequence: a short setup of a lost bet and a deadline, then a branching run of self-contained confrontations across four regions, each a distinct set-piece against a quirky adversary. Story is delivered in brief interludes between long stretches of repeated trial; it builds to a final confrontation in three phases, with a binary choice at the threshold. The ending is a celebration, and an add-on follows a similar quest structure culminating in a refused sacrifice and a reformed villain.",
+    "world": "An island of whimsical regions, seen from above between battles, inhabited by animate objects and bosses, and anchored by a Devil's casino. It reads like a living 1930s cartoon where every obstacle is a character with a personality and a debt.",
+    "symbols": [
+      "Dice roll of snake eyes",
+      "Soul contracts",
+      "Cup for a head",
+      "Deck of playing cards as a power meter",
+      "Casino with the Devil as proprietor",
+      "Ghosts rising toward an urn"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Grain and aged-looking textures, warm saturated colour, and 'brassy and fast, rarely quiet' sound are inferred from the described 1930s style and big band.",
+      "Tone described as a mischievous fable is inferred rather than stated."
+    ]
+  }
+}

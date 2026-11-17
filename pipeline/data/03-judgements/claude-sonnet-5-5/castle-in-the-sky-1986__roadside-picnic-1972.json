@@ -1,0 +1,25 @@
+{
+  "pair": "castle-in-the-sky-1986__roadside-picnic-1972",
+  "a": "castle-in-the-sky-1986",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve relics of a vanished advanced civilization that humans exploit, but that is shared setting, and the tone, the moral stance and the structure differ (buoyant pursuit versus grimy fatalism).",
+    "evidence_a": "The overgrown floating castle tended by robots",
+    "evidence_b": "The Zone and its scavenged artifacts",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both turn on a powerful alien or ancient artifact that cannot be safely held by humans, yet one frames danger as human choice and the other as indifference of the makers.",
+    "spoiler": false
+  }
+}

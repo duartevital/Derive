@@ -1,0 +1,25 @@
+{
+  "pair": "let-it-bleed-1969__the-plague-1947",
+  "a": "let-it-bleed-1969",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask what comfort or decency survives a collapsing world, but that is generic, and their forms, tones and concrete situations (gospel swell versus flat chronicle of a sealed town) share nothing specific.",
+    "evidence_a": "Gospel-like closing swell of acceptance",
+    "evidence_b": "Dr. Rieux and his volunteers fighting the plague",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea is a vague consolation-amid-crisis theme that fits countless works, and the closing beats in both would need ending knowledge.",
+    "spoiler": false
+  }
+}

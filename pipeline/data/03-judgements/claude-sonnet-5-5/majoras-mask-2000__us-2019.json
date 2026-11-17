@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__us-2019",
+  "a": "majoras-mask-2000",
+  "b": "us-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest overlap is sympathy for a wronged antagonist, but Skull Kid's abandonment and the Tethered's oppression are handled differently, and the warped-mirror world is only loosely like the doubles.",
+    "evidence_a": "Skull Kid, the lonely masked trickster left behind by his friends",
+    "evidence_b": "The red-jumpsuited doubles living in the underground tunnels",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Sympathy for a monstrous antagonist and a darker mirror world are common devices, so the link would fit many pairs.",
+    "spoiler": false
+  }
+}

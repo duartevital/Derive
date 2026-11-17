@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__fear-of-music-1979",
+  "a": "dishonored-2012",
+  "b": "fear-of-music-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel grimy and foreboding in a city, but that is a general dystopian-urban mood, and the concrete elements (plague port with whale oil versus deadpan vignettes about paper and air) share no specific idea.",
+    "evidence_a": "Drifting violin drone over plague streets",
+    "evidence_b": "Deadpan, jittery dread of \"Cities\" and \"Air\"",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared dread and urban grime fit countless dystopian works and the two works handle it in opposite ways, one as watchful stealth and the other as nervous danceable energy.",
+    "spoiler": false
+  }
+}

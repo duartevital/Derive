@@ -1,0 +1,25 @@
+{
+  "pair": "blood-meridian-1985__the-terminator-1984",
+  "a": "blood-meridian-1985",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only shared idea is a tireless, unkillable antagonist, but the Judge is a philosophizing companion who never hunts, while the Terminator is a mute pursuer, so the link is generic dread.",
+    "evidence_a": "The Judge, who never ages and seems to anticipate every move",
+    "evidence_b": "The Terminator, who keeps coming after gunfire and explosions",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works pair a protagonist with an unstoppable antagonist, and these two differ in how that figure behaves and what it means.",
+    "spoiler": false
+  }
+}

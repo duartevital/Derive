@@ -1,0 +1,25 @@
+{
+  "pair": "notes-from-underground-1864__pride-and-prejudice-1813",
+  "a": "notes-from-underground-1864",
+  "b": "pride-and-prejudice-1813",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A snub that wounds pride appears in both (the officer who ignores the narrator, Darcy declining to dance), but one turns into obsessive spite and the other into comic misjudgment, so the link is too loose.",
+    "evidence_a": "The unnoticed officer on the street",
+    "evidence_b": "The ball where Darcy declines to dance",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The works treat humiliation in opposite ways: one is corrosive and self-destructive, the other is ironic and ends in reconciliation.",
+    "spoiler": false
+  }
+}

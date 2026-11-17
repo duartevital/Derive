@@ -1,0 +1,25 @@
+{
+  "pair": "castle-in-the-sky-1986__the-dispossessed-1974",
+  "a": "castle-in-the-sky-1986",
+  "b": "the-dispossessed-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve something precious that a power wants as a weapon, but the handling differs (a pendant and castle refused versus a theory given away), and the link fits many works about dangerous technology.",
+    "evidence_a": "The glowing pendant and Laputa's weapon core",
+    "evidence_b": "Shevek's theory of simultaneity",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Weaponizable discovery is a generic science fiction and adventure trope, and the two works treat it in opposite ways.",
+    "spoiler": false
+  }
+}

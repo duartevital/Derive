@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-up-bird-chronicle-1994__when-we-all-fall-asleep-where-do-we-go-2019",
+  "a": "the-wind-up-bird-chronicle-1994",
+  "b": "when-we-all-fall-asleep-where-do-we-go-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dread with dry humor, but the novel's flat domestic deadpan and the album's whispered, bedroom-scale gallows play are different qualities, and nothing concrete on both sides holds the link.",
+    "evidence_a": "Deadpan calls and omens in Toru Okada's suburban house",
+    "evidence_b": "Whispered voice and giggles around the monster under the bed",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Unease mixed with humor is common to many works, so the link would pass the swap test for plenty of other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__the-plague-1947",
+  "a": "chernobyl-2019",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "In Chernobyl, officials deny the disaster and edit the reported numbers. In The Plague, Oran's authorities quibble over notices and refuse to name the outbreak. In each, the delay in naming the danger becomes part of the catastrophe.",
+    "evidence_a": "Officials denying the disaster and editing the reported numbers",
+    "evidence_b": "Oran's authorities downplaying notices and refusing to name the plague",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Official denial of a disaster is a common trope in outbreak and disaster stories, and the pairing leans on that shared pattern.",
+    "spoiler": false
+  }
+}

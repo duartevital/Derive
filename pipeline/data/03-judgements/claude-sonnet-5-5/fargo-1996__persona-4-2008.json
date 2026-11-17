@@ -1,0 +1,25 @@
+{
+  "pair": "fargo-1996__persona-4-2008",
+  "a": "fargo-1996",
+  "b": "persona-4-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Ordinary small-town routine beside murder is common to many mysteries, and the tones differ, with Fargo's deadpan absurdity against Persona 4's warm camaraderie and urgent deduction.",
+    "evidence_a": "Marge's polite small-town investigation amid the woodchipper killings",
+    "evidence_b": "School days beside bodies hung from antennas",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any cozy small-town murder mystery, such as Twin Peaks, fits this contrast equally well.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "halo-combat-evolved-2001__the-stand-1978",
+  "a": "halo-combat-evolved-2001",
+  "b": "the-stand-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Only generic overlaps like apocalyptic stakes, creeping dread and a midpoint shift connect them, and no concrete shared idea survives the swap test.",
+    "evidence_a": "The ring-shaped artificial world",
+    "evidence_b": "The weaponized flu and the two camps",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Faith-driven good and evil forces and a midway reversal are common to many apocalyptic stories, so the link adds nothing specific.",
+    "spoiler": false
+  }
+}

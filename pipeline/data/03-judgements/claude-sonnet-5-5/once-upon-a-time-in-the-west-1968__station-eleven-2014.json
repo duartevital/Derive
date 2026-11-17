@@ -1,0 +1,25 @@
+{
+  "pair": "once-upon-a-time-in-the-west-1968__station-eleven-2014",
+  "a": "once-upon-a-time-in-the-west-1968",
+  "b": "station-eleven-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are elegiac and slow, but that quiet mourning mood is common to many works, and the specifics point in opposite directions: a dying gunman era versus a museum of obsolete objects after a plague.",
+    "evidence_a": "The railway advancing on the dying gunman era",
+    "evidence_b": "The museum of obsolete phones and laptops",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Elegiac tone and a late-revealed backstory are shared by countless westerns and post-apocalyptic stories, so the link does not distinguish these two.",
+    "spoiler": false
+  }
+}

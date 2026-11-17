@@ -1,0 +1,80 @@
+{
+  "id": "the-legend-of-zelda-1986",
+  "qid": "Q12395",
+  "title": "The Legend of Zelda",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+    "revision_id": 1384985861
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Self-reliance in a ruined realm",
+        "note": "A kingdom reduced to a small land where people live in caves sends a lone boy out with almost nothing, and an old man's warning about danger hands him a sword as the only head start."
+      },
+      {
+        "label": "Discovery over instruction",
+        "note": "Entrances, items and shortcuts are hidden behind rocks, trees and waterfalls, so progress comes from wandering and testing rather than being told where to go."
+      },
+      {
+        "label": "Wisdom reassembled from fragments",
+        "note": "The quest is to gather eight scattered pieces of a sacred whole, hidden underground by a princess, so that brute power can be answered by restored wisdom."
+      },
+      {
+        "label": "Power opposed by wisdom",
+        "note": "A prince of darkness holds the artifact of strength while the hero must complete the artifact of wisdom, and in the end returns both rather than keeping either."
+      },
+      {
+        "label": "Growth through accumulated gear",
+        "note": "The protagonist grows stronger by collecting life containers, rings and tools rather than experience points, so capability is found in the land rather than earned by numbers."
+      },
+      {
+        "label": "Rescue as a delegated duty",
+        "note": "A captive princess and her nursemaid pass the burden of saving the kingdom to a stranger who simply volunteers when he hears the plea."
+      }
+    ],
+    "questions": [
+      "What do we owe a stranger who sets out alone, and what is the least help that lets them survive?",
+      "Is a world more meaningful when it explains itself or when it hides its secrets for you to find?",
+      "Can strength be held safely, or must it be returned once the threat that justified it is gone?"
+    ],
+    "mood": [
+      {
+        "label": "Lonely resolve",
+        "note": "A small figure sets out across a wide, unguided land with only a shield, and the early offer of a weapon is warm but brief."
+      },
+      {
+        "label": "Curious, suspicious exploration",
+        "note": "Every rock, tree and blank wall might conceal a passage, so the land feels like a puzzle that rewards poking at it."
+      },
+      {
+        "label": "Tense, maze-bound pressure",
+        "note": "Dungeon rooms are barred by monsters and blocked doors, and the frustration is part of what makes each find feel earned."
+      },
+      {
+        "label": "Fairy-tale clarity",
+        "note": "The simple tale of a boy, a princess and a dark prince keeps stakes plain and the ending a quiet restoration of peace."
+      }
+    ],
+    "aesthetic": "Bright, flat, top-down colour fields of grass, water, sand and mountain, divided into screen-sized tiles that cut rather than scroll between areas. Spare, bold sprites, with small caves and dark labyrinth interiors contrasting with the open outdoors. Brisk, melodic, tune-driven music with a heroic, adventurous bounce, and little ornament beyond what the sparse tiles show.",
+    "narrative": "A short prologue states the kidnapping and the scattered fragments, then the work drops the protagonist into an open map with almost no direction. Eight hidden labyrinths can be tackled in a loose order, with items and secrets steering the route, until a ninth final stronghold opens. It ends with the dark prince destroyed, the two sacred pieces returned and peace restored, then offers a harder remixed second round with reshuffled locations and different labyrinths.",
+    "world": "A small fantasy kingdom diminished by invasion, whose people shelter in caves and whose land is a wide outdoor map of varied terrain hiding eight underground labyrinths and a mountain stronghold.",
+    "symbols": [
+      "Old man in a cave offering a sword",
+      "Three-part sacred triangle",
+      "Eight hidden underground labyrinths",
+      "Hearts as a life meter",
+      "Secret passages behind rocks and trees",
+      "Silver arrow that ends the dark prince"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The music is described as brisk, melodic and heroic with an adventurous bounce, and the bright flat colour fields and bold sprites come from general knowledge of the work's look and sound, not from the text.",
+      "The dark labyrinth interiors contrasting with the bright outdoors is general knowledge; the text only states flip-screen overhead perspective."
+    ]
+  }
+}

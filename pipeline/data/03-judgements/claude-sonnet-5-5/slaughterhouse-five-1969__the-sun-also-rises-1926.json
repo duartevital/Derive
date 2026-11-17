@@ -1,0 +1,25 @@
+{
+  "pair": "slaughterhouse-five-1969__the-sun-also-rises-1926",
+  "a": "slaughterhouse-five-1969",
+  "b": "the-sun-also-rises-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Flat, clipped sentences carry what the war did to the men. Billy Pilgrim's shrugging \"So it goes\" answers every death. Jake Barnes's wound is never named. His fishing trip in the hills never mentions the war.",
+    "evidence_a": "Billy Pilgrim's \"So it goes\" refrain",
+    "evidence_b": "Jake Barnes's unnamed war wound and the fishing trip where the war goes unmentioned",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Understated prose about war damage is a hallmark of much twentieth-century war fiction, and Vonnegut's refrain is comic and fatalist where Hemingway's silence is stoic.",
+    "spoiler": false
+  }
+}

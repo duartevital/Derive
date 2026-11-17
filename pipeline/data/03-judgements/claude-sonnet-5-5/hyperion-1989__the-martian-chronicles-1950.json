@@ -1,0 +1,25 @@
+{
+  "pair": "hyperion-1989__the-martian-chronicles-1950",
+  "a": "hyperion-1989",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are elegiac science fiction with dread, but the structures differ (a pilgrimage frame of seven voices against dated vignettes of colonization), so the shared mood is generic to the genre.",
+    "evidence_a": "The pilgrims' dread of the spined Shrike",
+    "evidence_b": "The empty automated house still serving breakfast",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Elegy and dread in a far-future setting would fit many science fiction works, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

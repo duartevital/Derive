@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__seinfeld-1989",
+  "a": "portal-2-2011",
+  "b": "seinfeld-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair dark material with deadpan humour, but that is shared tone common to many comedies, and the specifics (GLaDOS's facility versus Jerry's apartment) do not connect.",
+    "evidence_a": "Cheerful menace of the facility's overseer",
+    "evidence_b": "Cheerful cynicism of Jerry's circle",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dark deadpan comedy is too generic a basis, and the two works differ in nearly every concrete respect.",
+    "spoiler": false
+  }
+}

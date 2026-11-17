@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__the-searchers-1956",
+  "a": "the-green-knight-2021",
+  "b": "the-searchers-1956",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic quests with a withheld climactic act, but that is a common quest shape, and their concerns differ: Gawain's honour versus legacy, Ethan's racial hatred and obsession.",
+    "evidence_a": "The year-long road to the axe blow",
+    "evidence_b": "Ethan's five-year search across the prairie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any episodic quest story with a delayed climax fits this description, so it fails the swap test.",
+    "spoiler": false
+  }
+}

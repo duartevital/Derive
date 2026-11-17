@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__pathologic-2-2019",
+  "a": "back-to-the-future-1985",
+  "b": "pathologic-2-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both run against a fixed deadline, but that is a generic structure, and the tone and handling of second chances are opposites, since the time machine is clean and triumphant while the replayed days wound the world.",
+    "evidence_a": "Lightning strike deadline at the clock tower",
+    "evidence_b": "Fixed number of days in a second attempt",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A shared ticking clock is true of countless thrillers and does not tie these two together.",
+    "spoiler": false
+  }
+}

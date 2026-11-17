@@ -1,0 +1,25 @@
+{
+  "pair": "piranesi-2020__us-2019",
+  "a": "piranesi-2020",
+  "b": "us-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only real overlap is a late reveal about the protagonist's true identity, which is a twist-level link too generic and too different in handling (memory recovery versus usurped double) to earn a line.",
+    "evidence_a": "Piranesi's journal entries he does not remember writing",
+    "evidence_b": "Adelaide's final identity reversal",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Hidden-identity reveals are common, and the moods differ: gentle wonder against siege panic.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "groundhog-day-1993__riven-1997",
+  "a": "groundhog-day-1993",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Phil's looping Groundhog Day town and Riven's collapsing island world are both inescapable places, but that is shared setup only, and their concerns (self-change versus a tyrant's authorship) do not meet.",
+    "evidence_a": "Phil trapped in Punxsutawney by the blizzard and the loop",
+    "evidence_b": "The protagonist stranded on Riven with a disguised prison-book",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Being trapped with no exit is a generic premise, and the moods and aims of the two works differ.",
+    "spoiler": false
+  }
+}

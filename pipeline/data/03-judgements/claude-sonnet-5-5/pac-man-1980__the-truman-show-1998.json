@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__the-truman-show-1998",
+  "a": "pac-man-1980",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a cheerful surface with unease inside a closed world, but Pac-Man's playful arcade chase and Truman's engineered surveillance do not share a specific idea beyond that general contrast.",
+    "evidence_a": "Pac-Man's bright maze with the four coloured ghosts",
+    "evidence_b": "Truman's pastel picket-fence town with hidden cameras",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "An enclosed world with cheerful colours is shared by countless works, and the Truman Show's confinement through staged fear has no counterpart in Pac-Man's looping chase.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "red-dead-redemption-2010__things-fall-apart-1958",
+  "a": "red-dead-redemption-2010",
+  "b": "things-fall-apart-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a hard man outlasted by an encroaching modern state, but that is shared setting and era-of-change subject matter, and the handling differs (revenge cycle versus cultural erosion and who tells the story).",
+    "evidence_a": "John Marston forced by federal agents to hunt former comrades",
+    "evidence_b": "Okonkwo facing missionaries and a colonial court",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any story of a traditional society meeting colonial or state power would fit this line equally well.",
+    "spoiler": false
+  }
+}

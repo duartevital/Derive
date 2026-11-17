@@ -1,0 +1,25 @@
+{
+  "pair": "nier-2010__solaris-1972",
+  "a": "nier-2010",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a being made as a copy any less real once it has its own wishes? Hari, rebuilt from Kelvin's memory of his dead wife, suffers as a person. NieR's artificial bodies likewise grow personalities of their own.",
+    "evidence_a": "NieR's artificial bodies that developed real personalities",
+    "evidence_b": "Hari, the replica of Kelvin's dead wife",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The copy-bodies in NieR are a late reveal and are not made from one person's memory, so the match with Hari is looser than it sounds.",
+    "spoiler": true
+  }
+}

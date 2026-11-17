@@ -1,0 +1,25 @@
+{
+  "pair": "deltarune-2018__neuromancer-1984",
+  "a": "deltarune-2018",
+  "b": "neuromancer-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The nearest overlap is a will steered by an outside hand, but it is handled in different ways and tones, so it is too loose to name a shared idea.",
+    "evidence_a": "The silent protagonist steered by whoever holds the controls",
+    "evidence_b": "Armitage, the constructed personality steered by an AI",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Neon visuals and manipulated protagonists are shared by many works, and the tones (cozy mercy versus cynical heist) are opposed.",
+    "spoiler": false
+  }
+}

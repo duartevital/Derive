@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__sekiro-shadows-die-twice-2019",
+  "a": "metal-gear-solid-1998",
+  "b": "sekiro-shadows-die-twice-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlaps are a stealth option and a chain of boss duels that unlock areas, which many action games share, and the deeper links (mentor betrayal, inheritance) rest on late reveals and differ in kind.",
+    "evidence_a": "Elite opponents guarding each area",
+    "evidence_b": "Succession of duels with powerful rivals",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Gated boss progression plus stealth is shared by countless action games, so the link is only genre structure.",
+    "spoiler": false
+  }
+}

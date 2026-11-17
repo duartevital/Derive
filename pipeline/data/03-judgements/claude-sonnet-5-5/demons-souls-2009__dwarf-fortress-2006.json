@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__dwarf-fortress-2006",
+  "a": "demons-souls-2009",
+  "b": "dwarf-fortress-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat failure as central and leave traces of the dead, but the overlap is generic roguelike-style punishment, and the bloodstains and ghosts do not match Dwarf Fortress's chronicle of its own colony.",
+    "evidence_a": "Bloodstains and ghosts marking others' last deaths",
+    "evidence_b": "Record of who lived and died",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any punishing game with permadeath or costly death shares this, and the traces serve opposite purposes in each.",
+    "spoiler": false
+  }
+}

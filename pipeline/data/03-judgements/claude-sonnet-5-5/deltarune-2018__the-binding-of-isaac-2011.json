@@ -1,0 +1,25 @@
+{
+  "pair": "deltarune-2018__the-binding-of-isaac-2011",
+  "a": "deltarune-2018",
+  "b": "the-binding-of-isaac-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for harm done on orders from a voice above? Isaac's mother reaches for a butcher's knife because a voice commands it. Deltarune's silent hero holds a knife while someone else steers.",
+    "evidence_a": "Deltarune's silent protagonist with the knife, steered by whoever is at the controls",
+    "evidence_b": "Isaac's mother obeying the voice from above and reaching for the butcher's knife",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two sources of the outside voice differ, since Deltarune's is the person playing and Isaac's is a divine command, so the shared question may be forced.",
+    "spoiler": false
+  }
+}

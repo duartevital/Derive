@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-4-2005__the-lives-of-others-2006",
+  "a": "resident-evil-4-2005",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Only loose overlap in bittersweet endings and conditional trust, while one is a pulpy action shooter about parasite-controlled mobs and the other a silent, restrained drama about surveillance.",
+    "evidence_a": "Ashley, the rescued girl carrying a parasite",
+    "evidence_b": "Wiesler, the listener with headphones",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared bittersweet betrayal or vindication ending is generic and the works differ sharply in mood, pacing and theme.",
+    "spoiler": false
+  }
+}

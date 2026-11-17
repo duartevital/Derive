@@ -1,0 +1,25 @@
+{
+  "pair": "persona-3-2006__the-lord-of-the-rings-1954",
+  "a": "persona-3-2006",
+  "b": "the-lord-of-the-rings-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared creeping dread, fellowship warmth and bittersweet ending are common to many quest stories, and the Persona 3 school-year calendar and Tolkien's journey structure share no specific idea.",
+    "evidence_a": "Monthly full-moon threats against warm school days",
+    "evidence_b": "Fellowship warmth in the Shire-like pockets of rest",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any group-against-doom story pairs warm friendship with dread and a bittersweet end, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

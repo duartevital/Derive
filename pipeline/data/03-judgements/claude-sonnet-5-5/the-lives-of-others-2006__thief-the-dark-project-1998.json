@@ -1,0 +1,25 @@
+{
+  "pair": "the-lives-of-others-2006__thief-the-dark-project-1998",
+  "a": "the-lives-of-others-2006",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Held-breath suspense from silence and near-discovery is shared, but it describes any stealth or spy story, and the moral arcs (a watcher softened by art versus a cynical thief used by a patron) do not match.",
+    "evidence_a": "Wiesler listening in silence through headphones",
+    "evidence_b": "Garrett's footsteps and the light gem",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any stealth game or espionage thriller would make the same mood claim, so it fails the swap test.",
+    "spoiler": false
+  }
+}

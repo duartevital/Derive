@@ -1,0 +1,25 @@
+{
+  "pair": "atonement-2001__slaughterhouse-five-1969",
+  "a": "atonement-2001",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a comforting story help the dead or only the teller? Briony, who redrafts her account of a wrong she did, and Billy Pilgrim, who shrugs \"So it goes\" and imagines an alien zoo, leave that doubt open.",
+    "evidence_a": "Briony's draft after draft of her account of the wrong she did",
+    "evidence_b": "Billy Pilgrim's \"So it goes\" refrain and alien zoo-dome story",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The Atonement side only fully holds through its late reveal, and the tones differ sharply, with cold guilt against deadpan humor.",
+    "spoiler": true
+  }
+}

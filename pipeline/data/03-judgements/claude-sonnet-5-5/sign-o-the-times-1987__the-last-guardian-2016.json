@@ -1,0 +1,25 @@
+{
+  "pair": "sign-o-the-times-1987__the-last-guardian-2016",
+  "a": "sign-o-the-times-1987",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The two works share only a loose tenderness amid threat, and nothing concrete links Prince's pitched-up alter ego or drum-machine funk to the boy and the chained creature.",
+    "evidence_a": "Dancing as survival in the opening social report",
+    "evidence_b": "The boy feeding the chained creature",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any pairing of a grim world with intimate warmth would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

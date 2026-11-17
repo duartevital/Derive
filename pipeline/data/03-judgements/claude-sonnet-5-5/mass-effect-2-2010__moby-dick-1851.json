@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2-2010__moby-dick-1851",
+  "a": "mass-effect-2-2010",
+  "b": "moby-dick-1851",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both put a motley crew on a ship toward a probably fatal mission, but Ahab's vengeful monomania and Shepherd's burden of preparing and protecting a squad are different ideas, so the link is mostly shared premise.",
+    "evidence_a": "Shepherd's squad on the suicide mission",
+    "evidence_b": "Ahab's crew pursuing the white whale",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Shepherd's care for the crew is the opposite of Ahab's sacrifice of his, so the likeness is only a doomed voyage with a mixed crew.",
+    "spoiler": false
+  }
+}

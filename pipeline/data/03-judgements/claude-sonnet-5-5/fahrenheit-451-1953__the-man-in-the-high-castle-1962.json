@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__the-man-in-the-high-castle-1962",
+  "a": "fahrenheit-451-1953",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is mid-century dystopia with a banned book and a tentative ending, which is genre and category, while one is about public-chosen numbness and the other about authenticity and conquest.",
+    "evidence_a": "Montag's burning of books",
+    "evidence_b": "The banned book within the work",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A banned book and a fragile hope are shared by many dystopian novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

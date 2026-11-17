@@ -1,0 +1,25 @@
+{
+  "pair": "atonement-2001__the-count-of-monte-cristo-1844",
+  "a": "atonement-2001",
+  "b": "the-count-of-monte-cristo-1844",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only shared idea is an innocent young man jailed by a false accusation, which fits many wrongful-conviction stories, and the works then split into atonement that cannot be completed and engineered vengeance.",
+    "evidence_a": "Robbie, the housekeeper's son, condemned on Briony's word",
+    "evidence_b": "Edmond Dantès, falsely imprisoned in the island fortress",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wrongful imprisonment after a false accusation is a common premise, and the works treat guilt and its consequences in opposite ways.",
+    "spoiler": false
+  }
+}

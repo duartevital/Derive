@@ -1,0 +1,25 @@
+{
+  "pair": "majoras-mask-2000__pathologic-2-2019",
+  "a": "majoras-mask-2000",
+  "b": "pathologic-2-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Link in Majora's Mask relives a three day countdown to learn each townsperson's schedule. Artemy in Pathologic 2 rewinds to his train arrival after a failed first attempt. Foreknowledge becomes the tool for choosing whom to save.",
+    "evidence_a": "The seventy-two-hour loop under the moon, with townspeople's schedules",
+    "evidence_b": "Artemy's rewind to the train arrival after a failed first attempt",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Majora's Mask resets cheaply while Pathologic 2 makes retries cost something, so the loop structures differ in spirit.",
+    "spoiler": false
+  }
+}

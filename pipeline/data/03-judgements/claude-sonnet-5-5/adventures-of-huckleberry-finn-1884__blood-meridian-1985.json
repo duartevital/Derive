@@ -1,0 +1,25 @@
+{
+  "pair": "adventures-of-huckleberry-finn-1884__blood-meridian-1985",
+  "a": "adventures-of-huckleberry-finn-1884",
+  "b": "blood-meridian-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can an unschooled runaway keep a flicker of mercy among people who live by cruelty? Huck helps Jim against everything he was taught. The kid rides with scalp hunters and still keeps a trace of pity.",
+    "evidence_a": "Huck helping the runaway Jim despite his taught conscience",
+    "evidence_b": "The nameless kid's flicker of mercy among the scalp hunters",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The works answer the question in opposite ways and the pairing leans on a broad frontier-picaresque resemblance, so the link may be more contrast than shared idea.",
+    "spoiler": false
+  }
+}

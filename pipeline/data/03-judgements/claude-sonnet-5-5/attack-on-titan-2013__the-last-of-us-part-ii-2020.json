@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__the-last-of-us-part-ii-2020",
+  "a": "attack-on-titan-2013",
+  "b": "the-last-of-us-part-ii-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a grievance hold when the enemy shares your history of loss? Eren vows revenge for his devoured mother. Ellie hunts the killer of her father figure. Their targets turn out to carry their own grief.",
+    "evidence_a": "Eren's vow to avenge his mother, and enemies with their own history",
+    "evidence_b": "Ellie hunting a killer whose side of the same three days is replayed",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Revenge stories that humanize the enemy are common, so the link risks being a familiar genre trope rather than something unique to these two.",
+    "spoiler": true
+  }
+}

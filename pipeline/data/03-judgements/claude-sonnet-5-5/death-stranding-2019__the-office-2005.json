@@ -1,0 +1,25 @@
+{
+  "pair": "death-stranding-2019__the-office-2005",
+  "a": "death-stranding-2019",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve connection between isolated people, but Death Stranding's solemn rebuilding by courier and The Office's deadpan workplace cringe share no specific idea beyond a generic theme of bonding.",
+    "evidence_a": "Sam's deliveries linking isolated settlements",
+    "evidence_b": "Michael Scott's paper-sales branch as family substitute",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Found community in a dull, repetitive job is a generic idea that fits many works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

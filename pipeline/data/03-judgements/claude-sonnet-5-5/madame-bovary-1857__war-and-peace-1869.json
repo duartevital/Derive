@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__war-and-peace-1869",
+  "a": "madame-bovary-1857",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Emma measures her marriage against scripts from convent-school sentimental novels. Prince Andrei chases his hero Napoleon's fame. Each story tests a borrowed ideal of glory or passion against ordinary reality and finds it hollow.",
+    "evidence_a": "Emma, raised on sentimental novels at convent school",
+    "evidence_b": "Prince Andrei dreaming of Napoleon's fame",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Andrei's disillusion is one thread among many in War and Peace, while Emma's fantasy drives all of Madame Bovary, so the match is lopsided.",
+    "spoiler": false
+  }
+}

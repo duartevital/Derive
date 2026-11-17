@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__oryx-and-crake-2003",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "oryx-and-crake-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is cultural custody for people who cannot grasp it, but the monks' uncomprehending copying and Snowman's invented myths work differently, so the rest is generic post-apocalyptic ruin and gallows humour.",
+    "evidence_a": "Monks copying the blueprint without understanding it",
+    "evidence_b": "Snowman inventing myths for the Crakers",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The monks are the ones who fail to understand, while the Crakers are the audience who fail to understand, so the parallel is forced.",
+    "spoiler": false
+  }
+}

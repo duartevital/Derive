@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__the-man-in-the-high-castle-1962",
+  "a": "blue-velvet-1986",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair quiet menace with deadpan irony, but that is a broad shared tone, and the concrete elements (the lawn's insect nest, the forged antiques) serve different ideas.",
+    "evidence_a": "Lip-synced ballad before violence",
+    "evidence_b": "Occupiers' reverence for counterfeit Americana trinkets",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Creeping dread under ordinary life and dark irony fits many works, so the pairing is category-level.",
+    "spoiler": false
+  }
+}

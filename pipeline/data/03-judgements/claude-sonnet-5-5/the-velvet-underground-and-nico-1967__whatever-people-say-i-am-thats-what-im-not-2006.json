@@ -1,0 +1,25 @@
+{
+  "pair": "the-velvet-underground-and-nico-1967__whatever-people-say-i-am-thats-what-im-not-2006",
+  "a": "the-velvet-underground-and-nico-1967",
+  "b": "whatever-people-say-i-am-thats-what-im-not-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A night-time underworld reported by a watcher who never moralises. The deadpan voice of \"Waiting for the Man\" follows a hunt for a dealer. The quick patter of \"When the Sun Goes Down\" observes a red-light street just as coolly.",
+    "evidence_a": "\"Waiting for the Man\", the deadpan narrator hunting a dealer",
+    "evidence_b": "\"When the Sun Goes Down\", the narrator watching a red-light street",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many albums about city nightlife use a detached observer, and the Arctic Monkeys narrator is cocky and fast where the Velvet Underground is narcotic and cold.",
+    "spoiler": false
+  }
+}

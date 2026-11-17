@@ -1,0 +1,25 @@
+{
+  "pair": "the-velvet-underground-and-nico-1967__ubik-1969",
+  "a": "the-velvet-underground-and-nico-1967",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Only a loose overlap in deadpan delivery of extreme material, which fits many works and rests on different subjects, forms and textures.",
+    "evidence_a": "The deadpan, chant-like voice describing addiction",
+    "evidence_b": "Ubik's mock-advertising slogans beside death",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan tone is a generic quality, and the dread in Ubik comes from decaying reality while the album's comes from degraded human behavior.",
+    "spoiler": false
+  }
+}

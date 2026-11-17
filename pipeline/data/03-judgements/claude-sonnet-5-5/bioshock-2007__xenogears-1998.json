@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__xenogears-1998",
+  "a": "bioshock-2007",
+  "b": "xenogears-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Rapture farms orphaned girls, the Little Sisters, for ADAM to fuel its elite. Xenogears' church tends the land-dwelling Lambs for a sky-nation that consumes them. Both ideals rest on treating the powerless as raw material.",
+    "evidence_a": "Little Sisters harvested for ADAM in Rapture",
+    "evidence_b": "The Lambs herded by the church for the sky-nation",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Exploiting the weak as a resource is a common dystopian trope, and the two institutions (a libertarian city and a church) differ greatly.",
+    "spoiler": true
+  }
+}

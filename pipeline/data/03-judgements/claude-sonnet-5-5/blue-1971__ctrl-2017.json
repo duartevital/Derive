@@ -1,0 +1,25 @@
+{
+  "pair": "blue-1971__ctrl-2017",
+  "a": "blue-1971",
+  "b": "ctrl-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A voice so close it feels like overheard private talk, kept wry. Joni Mitchell's narrator on Blue satirizes herself and her lovers over sparse dulcimer. SZA on Ctrl jokes bluntly about being the weekend partner.",
+    "evidence_a": "Blue's narrator satirizing herself and her partners, with the title piece listing drugs, drink and sex as ways to cope",
+    "evidence_b": "Ctrl's dry, close voice joking about being the partner seen only on the weekend",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Confessional intimacy with self-mocking humor is common to many singer-songwriter and R&B records, so the link is somewhat generic.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "outer-wilds-2019__persona-4-2008",
+  "a": "outer-wilds-2019",
+  "b": "persona-4-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Warm everyday comfort sits against a deadline of death. Outer Wilds pairs the campfire and banjo with a sun that explodes every 22 minutes. Persona 4 sets school days and family dinners beside bodies on antennas.",
+    "evidence_a": "Campfire and banjo against the 22-minute supernova countdown",
+    "evidence_b": "School days and family dinners beside bodies hung from antennas and rain-triggered deadlines",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cozy dread is a common mood, and the two sources of dread differ greatly, a cosmic loop against a murder mystery.",
+    "spoiler": false
+  }
+}

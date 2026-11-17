@@ -1,0 +1,25 @@
+{
+  "pair": "hunky-dory-1971__the-third-man-1949",
+  "a": "hunky-dory-1971",
+  "b": "the-third-man-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.78,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a bright, jaunty sound with unease, but Hunky Dory's warm playful wit and The Third Man's cynical dread over atrocity are different moods, so no specific shared idea holds.",
+    "evidence_a": "Piano-led, warm and arch delivery",
+    "evidence_b": "The plucked zither theme against grim events",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The jaunty-sound-over-unease overlap is superficial and the two works differ in theme, setting and emotional register.",
+    "spoiler": false
+  }
+}

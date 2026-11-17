@@ -1,0 +1,25 @@
+{
+  "pair": "automatic-for-the-people-1992__okami-2006",
+  "a": "automatic-for-the-people-1992",
+  "b": "okami-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Communal warmth and an elegiac undertow appear in both, but they are broad moods that many works share, and the concrete anchors (a hand held out in a ballad, a prayer rally in a quest) are too different to make a specific link.",
+    "evidence_a": "The direct address to the despairing in \"Everybody Hurts\"",
+    "evidence_b": "Many people sending prayers to the wolf goddess Amaterasu",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Solidarity offered to one person in despair is not the same as a crowd restoring a god's power, so the match is only superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "buffy-the-vampire-slayer-1997__jagged-little-pill-1995",
+  "a": "buffy-the-vampire-slayer-1997",
+  "b": "jagged-little-pill-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Humor beside hurt and young-adult intensity are common traits, and the two handle feeling in opposite ways, since Buffy turns it into demons while the album states it plainly.",
+    "evidence_a": "Buffy's quippy banter beside sudden loss",
+    "evidence_b": "The narrator's snarl alongside a smile",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Wry-but-wounded tone is shared by countless teen dramas and 90s alt-pop records, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

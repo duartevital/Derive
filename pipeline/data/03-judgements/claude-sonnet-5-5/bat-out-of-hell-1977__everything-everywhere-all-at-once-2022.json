@@ -1,0 +1,25 @@
+{
+  "pair": "bat-out-of-hell-1977__everything-everywhere-all-at-once-2022",
+  "a": "bat-out-of-hell-1977",
+  "b": "everything-everywhere-all-at-once-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix maximalist excess with jokes and sincerity, but this is a broad shared register, and the actual subjects (teenage desire versus multiverse regret) and the way the emotion works are different.",
+    "evidence_a": "Baseball commentary over a make-out",
+    "evidence_b": "Googly eyes stuck on foreheads",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Many maximalist, camp-meets-sincerity works would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

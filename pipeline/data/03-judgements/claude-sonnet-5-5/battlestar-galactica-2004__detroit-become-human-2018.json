@@ -1,0 +1,25 @@
+{
+  "pair": "battlestar-galactica-2004__detroit-become-human-2018",
+  "a": "battlestar-galactica-2004",
+  "b": "detroit-become-human-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ground is manufactured beings who may count as persons, which is a genre staple, and the works frame it differently, as a hidden-enemy occupation story versus a civil-rights allegory.",
+    "evidence_a": "Sleeper agent who does not know she is a Cylon",
+    "evidence_b": "Kara, the housekeeper, protecting Alice",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair of android stories would pass this same link, so it fails the swap test.",
+    "spoiler": false
+  }
+}

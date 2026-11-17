@@ -1,0 +1,25 @@
+{
+  "pair": "robocop-1987__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "robocop-1987",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "RoboCop's fake news segments and bright ads cut into the revenge plot to joke about a collapsing Detroit. The Guide's excerpts interrupt Arthur Dent's escapes with the same cheerful, deadpan commentary on disaster.",
+    "evidence_a": "RoboCop's parody news and advertisement breaks",
+    "evidence_b": "The Hitchhiker's Guide excerpts framing Arthur Dent's escapes",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Interrupting satirical inserts are a common device in satire, and the Guide is a reference text while RoboCop's inserts are broadcast media, so the mechanisms differ.",
+    "spoiler": false
+  }
+}

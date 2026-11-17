@@ -1,0 +1,25 @@
+{
+  "pair": "cloud-atlas-2004__the-godfather-part-ii-1974",
+  "a": "cloud-atlas-2004",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a multi-period structure and themes of power and exploitation, but Cloud Atlas nests six stories in a chain of mediated copies while The Godfather Part II simply alternates two timelines in a mirror, so the link is too generic.",
+    "evidence_a": "Six nested stories read by the next protagonist",
+    "evidence_b": "Alternating timelines of father's rise and son's isolation",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Many multi-timeline works about power and predation would fit the same description equally well.",
+    "spoiler": false
+  }
+}

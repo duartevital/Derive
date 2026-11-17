@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-4-2005__whiplash-2014",
+  "a": "resident-evil-4-2005",
+  "b": "whiplash-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build tension and end on a betrayal, but one is a pulpy action-horror escort and the other a study of abusive mentorship, so no specific shared idea survives the swap test.",
+    "evidence_a": "Leon's escort mission with an ally's double-cross",
+    "evidence_b": "Fletcher's humiliation drills and the trap reconciliation",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Tight, claustrophobic framing and betrayal exist in both, but that is too generic to be a distinct shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-clockwork-orange-1962__adventures-of-huckleberry-finn-1884",
+  "a": "a-clockwork-orange-1962",
+  "b": "adventures-of-huckleberry-finn-1884",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a conscience installed by others really yours? Alex is conditioned by the state so he cannot choose violence. Huck carries a conscience his society taught him and sets it against his loyalty to Jim.",
+    "evidence_a": "Alex's state conditioning that makes violence physically impossible",
+    "evidence_b": "Huck's taught conscience versus his loyalty to Jim",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two cases differ in kind, since Alex's goodness is forced by a machine while Huck's conscience is merely socialised and he can defy it.",
+    "spoiler": false
+  }
+}

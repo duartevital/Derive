@@ -1,0 +1,25 @@
+{
+  "pair": "casablanca-1942__illinois-2005",
+  "a": "casablanca-1942",
+  "b": "illinois-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Casablanca's wartime romance and renunciation share no specific idea with Illinois's archival portraits of a state, so any link would rest on loose overlaps like music and memory.",
+    "evidence_a": "The tune the pianist is forbidden to play",
+    "evidence_b": "Marching-band brass and the killer portrait",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared use of music as communal memory is generic and does not make either work's treatment specific to the other.",
+    "spoiler": false
+  }
+}

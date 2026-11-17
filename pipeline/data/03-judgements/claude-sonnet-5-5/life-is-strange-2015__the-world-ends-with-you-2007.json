@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__the-world-ends-with-you-2007",
+  "a": "life-is-strange-2015",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both tie a place's fate to one young person across a week, but Life Is Strange weighs one loved life against a town while The World Ends with You judges a city by one person's changed character, so the ideas differ and the overlap is mostly structure and genre.",
+    "evidence_a": "Max's final choice between Chloe and Arcadia Bay",
+    "evidence_b": "Neku's changed character deciding Shibuya's survival",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared week-long span and a town or city at stake are broad conventions, and the moral questions at the center of each work are different.",
+    "spoiler": false
+  }
+}

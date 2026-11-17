@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__prey-2017",
+  "a": "foucaults-pendulum-1988",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build paranoia, but one comes from over-reading facts into a conspiracy and the other from literal disguised predators, so the shared idea is only a general unease.",
+    "evidence_a": "The narrator hiding in the closed museum, expecting a secret society",
+    "evidence_b": "Mimics disguised as mugs and chairs",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Paranoia here has different sources and mechanics, so the pairing rests on a generic genre mood.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__grace-1994",
+  "a": "attack-on-titan-2013",
+  "b": "grace-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel operatic and intense, but that is a broad emotional register, and the concrete elements (walled giants and war, a hymn-like voice and a lover's farewell) share no specific idea.",
+    "evidence_a": "Operatic urgency of the choral, orchestral scoring",
+    "evidence_b": "Romantic grandiosity of the falsetto voice",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Operatic scale is shared only at the level of a generic adjective, and the works differ in subject, form and emotional target.",
+    "spoiler": false
+  }
+}

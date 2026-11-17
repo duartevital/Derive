@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__charlie-and-the-chocolate-factory-1964",
+  "a": "american-psycho-1991",
+  "b": "charlie-and-the-chocolate-factory-1964",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve consumption and appetite, but Bateman's affectless void and unverifiable violence share little with Charlie's moral fable of cartoonish punishments, so the link stays at the level of general subject matter.",
+    "evidence_a": "Bateman's grooming regimen and escalating appetite",
+    "evidence_b": "The four gluttonous children in Wonka's factory",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Consumerism as a theme is shared by countless works, and the tones, one cold and one gleeful, are opposed rather than alike.",
+    "spoiler": false
+  }
+}

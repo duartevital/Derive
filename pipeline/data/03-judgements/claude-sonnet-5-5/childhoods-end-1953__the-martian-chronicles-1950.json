@@ -1,0 +1,25 @@
+{
+  "pair": "childhoods-end-1953__the-martian-chronicles-1950",
+  "a": "childhoods-end-1953",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are episodic mid-century future histories with a calm elegiac tone, but that fits many such works, and their central ideas differ: imposed benevolent rule versus colonists recreating home.",
+    "evidence_a": "Three movements of linked episodes spanning a century",
+    "evidence_b": "Dated vignettes from first landing to Earth's end",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared episodic future-history shape and elegiac register are genre-typical, so the link would hold for Foundation or similar works.",
+    "spoiler": false
+  }
+}

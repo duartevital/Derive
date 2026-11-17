@@ -1,0 +1,25 @@
+{
+  "pair": "the-office-2005__the-sound-and-the-fury-1929",
+  "a": "the-office-2005",
+  "b": "the-sound-and-the-fury-1929",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The Office is a warm deadpan workplace comedy and The Sound and the Fury is a fragmentary tragedy of a decaying family, so they share only a loose family-as-institution idea with no specific common structure or feeling.",
+    "evidence_a": "Michael Scott's oblivious management",
+    "evidence_b": "The Compson brothers' clinging to a vanished past",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link drawn here would stretch generic family or dysfunction themes across opposite tones and forms.",
+    "spoiler": false
+  }
+}

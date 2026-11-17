@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__viva-la-vida-or-death-and-all-his-friends-2008",
+  "a": "born-in-the-usa-1984",
+  "b": "viva-la-vida-or-death-and-all-his-friends-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a chorus built for huge crowds still carry a protest? The title song of Born in the U.S.A. sets its chant against a neglected veteran. Violet Hill aims a marching protest at a news broadcaster.",
+    "evidence_a": "The title chorus set against the neglected Vietnam veteran",
+    "evidence_b": "Violet Hill, the anti-war protest aimed at a news broadcaster",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many stadium-scale rock albums pair big choruses with political content, and the two profiles only loosely match in how the protest is delivered.",
+    "spoiler": false
+  }
+}

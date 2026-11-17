@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__back-to-the-future-1985",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "back-to-the-future-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ignatius's contempt for the modern age and Marty's trip to an idealised 1950s only share a loose nostalgia, while the tones, structures and treatment of family differ completely.",
+    "evidence_a": "Ignatius, who condemns the present while eating hot dogs",
+    "evidence_b": "Marty in the sunny 1955 town",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a young man tied to a parent, but the handling is opposite: one is arrested dependence, the other a rewritten family history.",
+    "spoiler": false
+  }
+}

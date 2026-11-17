@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__normal-people-2018",
+  "a": "dark-2017",
+  "b": "normal-people-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Dark's time-travel loop around Winden and Normal People's cycle of Marianne and Connell parting and reuniting are only loosely alike in being cyclical, and the tone, stakes and mechanics differ too much for a specific shared idea.",
+    "evidence_a": "Winden's closed time loop",
+    "evidence_b": "Marianne and Connell's recurring separations",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any story with a recurring relationship or repeating pattern would fit this link equally well.",
+    "spoiler": false
+  }
+}

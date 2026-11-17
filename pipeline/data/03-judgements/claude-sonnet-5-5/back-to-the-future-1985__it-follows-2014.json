@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__it-follows-2014",
+  "a": "back-to-the-future-1985",
+  "b": "it-follows-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are suburban films about youth and parents, but Marty's playful time-travel fix and the relentless walking entity of the second film share no specific idea in theme, mood or structure.",
+    "evidence_a": "Marty engineering his parents' first kiss",
+    "evidence_b": "The slow figure that follows Jay",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The shared suburban setting and absent or flawed parents are only category overlap, and the tones are opposite.",
+    "spoiler": false
+  }
+}

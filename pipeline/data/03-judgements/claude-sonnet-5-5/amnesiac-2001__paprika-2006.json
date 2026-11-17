@@ -1,0 +1,25 @@
+{
+  "pair": "amnesiac-2001__paprika-2006",
+  "a": "amnesiac-2001",
+  "b": "paprika-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry unease and a procession image, but Amnesiac's dim, damp funeral march and Paprika's candy-bright, cheerful parade of objects differ in texture and feeling, so the link is only loose.",
+    "evidence_a": "the ragged brass funeral procession",
+    "evidence_b": "the parade of animated objects and dolls",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A procession and a recurring dream appear in both, but they serve opposite moods and different ideas, so the match is superficial.",
+    "spoiler": false
+  }
+}

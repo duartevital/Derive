@@ -1,0 +1,25 @@
+{
+  "pair": "annie-hall-1977__ctrl-2017",
+  "a": "annie-hall-1977",
+  "b": "ctrl-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Wry, self-mocking confession about love going wrong fits many confessional works, and the profiles give no distinctive shared device beyond that.",
+    "evidence_a": "Alvy's wry, anxious narration of his breakup",
+    "evidence_b": "The diary-like blunt confessions",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any confessional breakup story with humor would fit, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__charlie-and-the-chocolate-factory-1964",
+  "a": "born-in-the-usa-1984",
+  "b": "charlie-and-the-chocolate-factory-1964",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.747,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "A bright surface over unease is the only overlap, and it is too loose, since the album's ache is grief over lost jobs and veterans while the book's queasiness is about a controlling host.",
+    "evidence_a": "Chant-ready anthem over stories of abandoned veterans",
+    "evidence_b": "Wonka's factory with its uneasy sweetness",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Pleasure covering pain is a common device, and these two works use it for unrelated ends in unrelated settings.",
+    "spoiler": false
+  }
+}

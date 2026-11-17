@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__signalis-2022",
+  "a": "a-christmas-carol-1843",
+  "b": "signalis-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Scrooge's own grave and Signalis's past-cycle corpses both show a protagonist her own body, but one is a conditional warning that spurs reform and the other proves a hidden loop, so the shared idea is only surface similarity and relies on late reveals.",
+    "evidence_a": "Scrooge's neglected grave",
+    "evidence_b": "Her own corpses from past cycles",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared image of a protagonist meeting her own corpse serves opposite purposes, a revisable warning versus a fixed loop, and both uses are late reveals.",
+    "spoiler": false
+  }
+}

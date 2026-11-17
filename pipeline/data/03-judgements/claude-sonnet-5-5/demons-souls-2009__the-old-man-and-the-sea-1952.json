@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__the-old-man-and-the-sea-1952",
+  "a": "demons-souls-2009",
+  "b": "the-old-man-and-the-sea-1952",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared stoic, solitary endurance is a broad category, and the loss of souls on death in Demon's Souls only loosely resembles the sharks stripping the marlin, so no specific idea survives the swap test.",
+    "evidence_a": "Dying drops accumulated souls at a bloodstain",
+    "evidence_b": "Santiago's marlin stripped by sharks",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Losing a currency on death in a game is a mechanic, not the tragic attrition of an old man's hard-won catch, so the parallel is forced.",
+    "spoiler": false
+  }
+}

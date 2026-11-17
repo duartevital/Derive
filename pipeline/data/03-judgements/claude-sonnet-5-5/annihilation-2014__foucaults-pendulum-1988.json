@@ -1,0 +1,25 @@
+{
+  "pair": "annihilation-2014__foucaults-pendulum-1988",
+  "a": "annihilation-2014",
+  "b": "foucaults-pendulum-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Annihilation worries about perception being pre-shaped by someone else's hypnotic suggestion, while Foucault's Pendulum is about self-made delusion from unchecked pattern-linking, so the shared paranoia and unreliable narration are too loose to hold up.",
+    "evidence_a": "The team leader's hypnotic suggestion",
+    "evidence_b": "The editors' random-linking Plan",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "External conditioning imposed on a team and self-generated interpretive delusion are different problems, so the link is only a generic unreliable-perception overlap.",
+    "spoiler": false
+  }
+}

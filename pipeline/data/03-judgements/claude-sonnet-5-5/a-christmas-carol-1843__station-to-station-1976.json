@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__station-to-station-1976",
+  "a": "a-christmas-carol-1843",
+  "b": "station-to-station-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only echo is a cold, dreadful opening that turns warm, but in Station to Station this happens inside one track and ends unresolved, while A Christmas Carol is a moral reform story, so the shared idea is too thin.",
+    "evidence_a": "Marley's chained ghost giving way to feasts",
+    "evidence_b": "Title suite's slow march shifting into a celebratory groove",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The two differ in purpose and outcome: one is redemptive and sentimental, the other is numb, occult and unresolved.",
+    "spoiler": false
+  }
+}

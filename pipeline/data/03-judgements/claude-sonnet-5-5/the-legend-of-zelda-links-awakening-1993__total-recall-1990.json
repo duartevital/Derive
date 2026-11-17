@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-links-awakening-1993__total-recall-1990",
+  "a": "the-legend-of-zelda-links-awakening-1993",
+  "b": "total-recall-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a world count if it may be a dream? Link finds a mural calling Koholint Island a dream. The owl guide calls it a rumor. Quaid hears a doctor argue his Mars adventure is one.",
+    "evidence_a": "Link, the mural and the owl guide on Koholint Island",
+    "evidence_b": "Quaid and the doctor who argues it is all a dream",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many dream-or-reality stories share this, and the two works resolve it differently, one confirming the dream and the other leaving it open.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "baba-is-you-2019__gullivers-travels-1726",
+  "a": "baba-is-you-2019",
+  "b": "gullivers-travels-1726",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Baba Is You treats rules as pushable word tiles in a puzzle, while Gulliver's Travels satirizes human folly through scale, so any shared idea about arbitrary rules is too loose to hold up.",
+    "evidence_a": "Word tiles forming sentences",
+    "evidence_b": "Egg cracked at the big or little end",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The egg quarrel shows arbitrary rules causing wars, but Baba Is You treats rules as a toy for solving puzzles with no satire of power.",
+    "spoiler": false
+  }
+}

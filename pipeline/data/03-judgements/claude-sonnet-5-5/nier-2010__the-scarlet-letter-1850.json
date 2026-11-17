@@ -1,0 +1,25 @@
+{
+  "pair": "nier-2010__the-scarlet-letter-1850",
+  "a": "nier-2010",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Parental devotion and shunned marked outsiders appear in both, but the handling differs (a hero's quest and a replayed twist versus a community's public judgment), so the overlap is generic rather than a shared specific idea.",
+    "evidence_a": "Nier's devotion to his sick daughter Yonah",
+    "evidence_b": "Hester Prynne's love for Pearl",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories pair a loving parent with a stigmatised outcast, so the link would hold for countless other works.",
+    "spoiler": false
+  }
+}

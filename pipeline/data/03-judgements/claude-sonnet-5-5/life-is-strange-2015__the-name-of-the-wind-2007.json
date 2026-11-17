@@ -1,0 +1,25 @@
+{
+  "pair": "life-is-strange-2015__the-name-of-the-wind-2007",
+  "a": "life-is-strange-2015",
+  "b": "the-name-of-the-wind-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a wistful tone, but one is teenage dread over a coming storm and the other is an aging narrator's retrospection, so no concrete shared idea survives the swap test.",
+    "evidence_a": "Max's rewind power and the approaching storm",
+    "evidence_b": "Kvothe telling his life story as an innkeeper",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wistfulness and grief appear in countless coming-of-age and fantasy works, so the pairing rests on generic tone.",
+    "spoiler": false
+  }
+}

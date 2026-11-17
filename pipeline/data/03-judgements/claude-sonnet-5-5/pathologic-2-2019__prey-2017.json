@@ -1,0 +1,25 @@
+{
+  "pair": "pathologic-2-2019__prey-2017",
+  "a": "pathologic-2-2019",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Artemy Burakh finds his plague town staged like a play, with a director judging his performance. Morgan Yu's apartment is a fake set hiding a lab. Each must distrust the setting itself.",
+    "evidence_a": "Artemy Burakh's town framed as a rehearsed play with a director",
+    "evidence_b": "Morgan Yu's fake apartment hiding a lab",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The staging is a pervasive theatrical conceit in one and a single opening twist in the other, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rumours-1977__speakerboxxx-the-love-below-2003",
+  "a": "rumours-1977",
+  "b": "speakerboxxx-the-love-below-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A partnership coming apart becomes the material of the work. Fleetwood Mac's exes in one studio answer each other's songs. Speakerboxxx/The Love Below splits Outkast into two discs that reply to each other beneath the party.",
+    "evidence_a": "Ex-couples answering each other's songs in the studio",
+    "evidence_b": "Two discs of one name, a love song replying to a war song",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Rumours documents a romantic breakup while Outkast's rift is a creative divergence, so the parallel stretches the word breakup.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "stankonia-2000__the-good-the-bad-and-the-ugly-1966",
+  "a": "stankonia-2000",
+  "b": "the-good-the-bad-and-the-ugly-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix humour with menace, but that is common to many works, and Stankonia's funk freedom and apology have no real counterpart in the Western's greed and betrayal.",
+    "evidence_a": "Short comic interludes between menacing tracks",
+    "evidence_b": "Running-joke betrayals and near-hangings",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Humour undercutting tension is too generic, and the two works differ in tone, theme and structure.",
+    "spoiler": false
+  }
+}

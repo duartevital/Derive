@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-good-place-2016",
+  "a": "breaking-bad-2008",
+  "b": "the-good-place-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do motives or deeds make a person good? Walter White defends his meth cooking by pointing to his family. The Good Place's numerical moral score tallies deeds and ignores why they were done.",
+    "evidence_a": "Walter White justifying cooking meth as provision for his family",
+    "evidence_b": "The Good Place's numerical moral score for conduct",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The two handle the question in opposite registers, and Breaking Bad's doubt about Walter's motive is only fully answered late, so the parallel is looser than it sounds.",
+    "spoiler": false
+  }
+}

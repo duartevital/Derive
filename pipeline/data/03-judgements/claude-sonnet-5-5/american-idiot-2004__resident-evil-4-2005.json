@@ -1,0 +1,25 @@
+{
+  "pair": "american-idiot-2004__resident-evil-4-2005",
+  "a": "american-idiot-2004",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Any overlap, such as a hero's double or mass media as a controlling force, is generic and shares no specific handling, so a punk rock opera and a parasite action game do not truly connect.",
+    "evidence_a": "The protagonist's destructive alter ego, the swaggering punk saint",
+    "evidence_b": "The mind-controlling parasite in the rescued girl and the protagonist",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A critic could say both involve a hero whose own self is compromised, but this is too loose and differs in kind, a personality split versus a literal parasite.",
+    "spoiler": false
+  }
+}

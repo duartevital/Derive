@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__dragon-age-origins-2009",
+  "a": "dracula-1897",
+  "b": "dragon-age-origins-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only real overlap is blood-borne corruption from a monstrous enemy, which is shared subject matter, since Dracula's contagion is a threat to purity and Dragon Age's tainted blood is a chosen initiation with different stakes.",
+    "evidence_a": "Vampirism spreading through drained blood",
+    "evidence_b": "The Joining, drinking darkspawn blood",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Blood-borne taint and an invading monstrous force appear in many horror and fantasy works, so the link is only shared motif.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "brazil-1985__grace-1994",
+  "a": "brazil-1985",
+  "b": "grace-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.753,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry doomed yearning, but Brazil's satirical bureaucratic dread and Grace's devotional romantic despair share no specific concrete idea beyond a general feeling of longing.",
+    "evidence_a": "Sam's flight dreams and the recurring Latin melody",
+    "evidence_b": "The pleading, hymn-like falsetto voice",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Yearning that stays unresolved is true of countless works, and the sources of that longing here are entirely different.",
+    "spoiler": false
+  }
+}

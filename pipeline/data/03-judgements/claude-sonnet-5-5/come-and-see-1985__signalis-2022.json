@@ -1,0 +1,25 @@
+{
+  "pair": "come-and-see-1985__signalis-2022",
+  "a": "come-and-see-1985",
+  "b": "signalis-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry dread, disorientation and a totalitarian backdrop, but one is about a boy aged by witnessing massacre and the other about a looping love story, so the overlap is generic horror mood.",
+    "evidence_a": "Flora, the boy Flyora's hollowed face after the massacre",
+    "evidence_b": "Elster finding her own corpses from past cycles",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared dread, dictatorship and dissociation are genre-level traits, not a specific shared idea.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-grapes-of-wrath-1939__the-jungle-1906",
+  "a": "the-grapes-of-wrath-1939",
+  "b": "the-jungle-1906",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A family follows a promise of work into ruin. The Joads chase handbills west to California while Jurgis's Lithuanian family trusts Chicago's high wages. Each hope sours into exploitation and thins the family.",
+    "evidence_a": "The Joads and the handbills promising work in California",
+    "evidence_b": "Jurgis's family lured by promised Chicago wages",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is an obvious pairing of two famous protest novels, and the bait-and-ruin pattern fits many Depression and immigrant stories.",
+    "spoiler": false
+  }
+}

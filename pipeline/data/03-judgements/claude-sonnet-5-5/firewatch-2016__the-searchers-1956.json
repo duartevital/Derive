@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__the-searchers-1956",
+  "a": "firewatch-2016",
+  "b": "the-searchers-1956",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lonely man whose journey masks a failure toward a loved one, but that is a broad shared type, and the handling differs: Firewatch's mundane deflation and radio intimacy have no counterpart in the vengeful, racism-driven epic of The Searchers.",
+    "evidence_a": "Henry's retreat to the watchtower",
+    "evidence_b": "Ethan's years-long hunt across the prairie",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea of a loner motivated by guilt and denied belonging fits many works, and the stakes and tone of the two differ greatly.",
+    "spoiler": false
+  }
+}

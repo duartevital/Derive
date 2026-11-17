@@ -1,0 +1,25 @@
+{
+  "pair": "the-godfather-part-ii-1974__yakuza-0-2015",
+  "a": "the-godfather-part-ii-1974",
+  "b": "yakuza-0-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are organised-crime stories about loyalty and betrayal, but that is shared genre, and their alternating storylines work differently (a mirrored rise and fall versus two converging men) while the moods clash.",
+    "evidence_a": "Michael's two alternating timelines with Vito's rise",
+    "evidence_b": "Kiryu and Majima's alternating storylines over the empty lot",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Loyalty as a weapon within a crime family is just the genre's default theme, and the two stories handle it in opposite registers.",
+    "spoiler": false
+  }
+}

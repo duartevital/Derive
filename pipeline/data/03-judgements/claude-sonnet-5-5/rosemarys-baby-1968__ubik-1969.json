@@ -1,0 +1,25 @@
+{
+  "pair": "rosemarys-baby-1968__ubik-1969",
+  "a": "rosemarys-baby-1968",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping paranoia from small details while allies fall away, but that is a common horror mood, and the causes differ: social gaslighting by neighbors versus a decaying simulated reality.",
+    "evidence_a": "Rosemary's pendant, drinks and overheard cry",
+    "evidence_b": "Ubik's stale goods and altered coins",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared paranoia and isolation fit countless paranoid thrillers, so the line tells a reader nothing specific to these two.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "debut-1993__teenage-dream-2010",
+  "a": "debut-1993",
+  "b": "teenage-dream-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair glossy dance-pop with underlying ache and share a fireworks image, but this fits countless pop albums, and their aims differ (eclectic outsider self-invention versus formula-bound retro pop).",
+    "evidence_a": "Four-on-the-floor pulse over lyrics of big-city alienation",
+    "evidence_b": "Candy-gloss party songs undercut by breakup ballads",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Euphoric surface with sadness beneath is a generic pop trait, and the shared fireworks symbol is incidental.",
+    "spoiler": false
+  }
+}

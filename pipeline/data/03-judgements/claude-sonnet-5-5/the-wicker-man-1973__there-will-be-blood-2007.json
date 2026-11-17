@@ -1,0 +1,25 @@
+{
+  "pair": "the-wicker-man-1973__there-will-be-blood-2007",
+  "a": "the-wicker-man-1973",
+  "b": "there-will-be-blood-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Lord Summerisle's island runs a pagan religion his grandfather revived to make crops pay. Eli Sunday's church bargains with Daniel Plainview's oil money. Faith becomes a business in both places, with belief serving profit.",
+    "evidence_a": "Summerisle's religion revived by his grandfather as an economic strategy",
+    "evidence_b": "Eli Sunday's church and Daniel Plainview's oil dealings",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The mechanisms differ: one religion is invented outright for profit, while the other is a real church in a rivalry with an oilman, so the shared idea is fairly broad.",
+    "spoiler": false
+  }
+}

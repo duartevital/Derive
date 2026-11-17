@@ -1,0 +1,25 @@
+{
+  "pair": "hiroshima-mon-amour-1959__the-godfather-part-ii-1974",
+  "a": "hiroshima-mon-amour-1959",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both cut between past and present and share an elegiac tone, but the past is an associative intrusion in one and a parallel dynastic timeline in the other, so the shared idea stays at the level of category.",
+    "evidence_a": "Brief associative flashes of the occupied French town",
+    "evidence_b": "Alternating timelines of young Vito and Michael",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Two-timeline structure and elegy are common across serious dramas, and the works handle memory and time in opposite ways.",
+    "spoiler": false
+  }
+}

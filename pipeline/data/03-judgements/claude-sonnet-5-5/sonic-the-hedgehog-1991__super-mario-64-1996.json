@@ -1,0 +1,25 @@
+{
+  "pair": "sonic-the-hedgehog-1991__super-mario-64-1996",
+  "a": "sonic-the-hedgehog-1991",
+  "b": "super-mario-64-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both make movement itself the pleasure in a bright platformer with a thin plot, but Sonic's momentum-driven linear stages and Mario 64's open hub of paintings differ, so the overlap is mostly genre.",
+    "evidence_a": "Sonic's loops and curved tracks",
+    "evidence_b": "Mario's chained jumps and paintings",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Movement-as-pleasure is true of nearly every platformer, and the two games pursue it in opposite ways (momentum versus exploration).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__outlast-2013",
+  "a": "dead-space-2008",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The Unitology church and a secretive government cause the disaster aboard the Ishimura. At Mount Massive, Murkoff's experiments and a mad priest drive the carnage. Faith and institution share the blame in each.",
+    "evidence_a": "Unitology church and government cover-up around the Marker",
+    "evidence_b": "Murkoff Corporation's experiments and the mad priest at Mount Massive",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Outlast's priest is a victim of the experiments, not a cause of them, so the faith-plus-institution pairing is looser than in Dead Space, and corporate-cover-up horror is common.",
+    "spoiler": false
+  }
+}

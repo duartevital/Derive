@@ -1,0 +1,25 @@
+{
+  "pair": "night-in-the-woods-2017__ubik-1969",
+  "a": "night-in-the-woods-2017",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair a comic surface with creeping decay and a predator feeding on the vulnerable, but this is loose genre-level overlap and the predation links only through late reveals.",
+    "evidence_a": "The cult feeding the mine god",
+    "evidence_b": "The half-lifer consuming other half-lifers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared idea of predation rests on reveals, and the moods (wry melancholy versus cold paranoia) differ in kind.",
+    "spoiler": false
+  }
+}

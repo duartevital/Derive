@@ -1,0 +1,25 @@
+{
+  "pair": "good-omens-1990__whos-next-1971",
+  "a": "good-omens-1990",
+  "b": "whos-next-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.764,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Irreverence toward grand symbols appears in both, but it is a common tone, and the works otherwise differ in form, subject and feeling (cozy farce versus weary, urgent rock).",
+    "evidence_a": "Comic deflation of apocalyptic flourishes",
+    "evidence_b": "Cover showing the band urinating on a concrete monolith",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Mocking the sacred is a broad trait, and Good Omens is affectionate while Who's Next is disillusioned.",
+    "spoiler": false
+  }
+}

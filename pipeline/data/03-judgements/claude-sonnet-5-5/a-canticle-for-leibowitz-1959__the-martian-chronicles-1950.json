@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__the-martian-chronicles-1950",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is post-nuclear melancholy, episodic time jumps and a remnant leaving Earth, which is shared genre and relies on endings, with no specific idea tying the monks' uncomprehended blueprint to Mars's settlers.",
+    "evidence_a": "Monks copying the blueprint",
+    "evidence_b": "Settlers' hot dog stands on Mars",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any mid-century nuclear-age science fiction pair would fit the same description of self-destruction repeating on a new frontier.",
+    "spoiler": false
+  }
+}

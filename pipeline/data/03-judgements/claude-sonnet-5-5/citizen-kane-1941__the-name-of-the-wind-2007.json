@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__the-name-of-the-wind-2007",
+  "a": "citizen-kane-1941",
+  "b": "the-name-of-the-wind-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.777,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Which is truer, the public myth or the man? Kane's newsreel summarizes his whole life before a researcher interviews witnesses. Kvothe, hiding as an innkeeper, tells his own story to a scribe to set rumor against fact.",
+    "evidence_a": "The newsreel summary of Kane's life and the researcher's interviews with witnesses",
+    "evidence_b": "Kvothe, the famed hero hiding as an innkeeper, telling his life to a scribe",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Kane is pieced together from many biased witnesses while Kvothe narrates himself, so the shared framing of legend versus man is looser than it sounds.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "sign-o-the-times-1987__trout-mask-replica-1969",
+  "a": "sign-o-the-times-1987",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both stem from one controlling auteur, but Prince plays everything alone while Beefheart dominated a confined band, and their sounds, moods and structures differ, so the link is thin and mostly contrast.",
+    "evidence_a": "Prince playing nearly everything himself",
+    "evidence_b": "Captain Beefheart's control over the Magic Band in the shared house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Total control means opposite things here: solo self-reliance versus coercion of a group, so the shared idea is only a vague auteur label.",
+    "spoiler": false
+  }
+}

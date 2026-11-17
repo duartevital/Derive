@@ -1,0 +1,25 @@
+{
+  "pair": "interstellar-2014__the-terminator-1984",
+  "a": "interstellar-2014",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a rescue from the future have a beginning? The dust patterns that spell out coordinates for Cooper and Kyle Reese's photograph of Sarah Connor each hang on a loop that closes on itself.",
+    "evidence_a": "Dust patterns forming binary coordinates that guide Cooper",
+    "evidence_b": "Kyle Reese's instant photograph of Sarah Connor",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Closed causal loops are a stock time-travel device, so the link may be true of many time-travel stories and it rests entirely on late reveals.",
+    "spoiler": true
+  }
+}

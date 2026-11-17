@@ -1,0 +1,25 @@
+{
+  "pair": "amnesiac-2001__fear-of-music-1979",
+  "a": "amnesiac-2001",
+  "b": "fear-of-music-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Amnesiac uses deliberately gibberish words to gesture at people as pixels serving a hidden power. Fear of Music opens with \"I Zimbra\", chanted nonsense syllables from a sound poem. Meaning falls away in each, and rhythm carries the menace.",
+    "evidence_a": "Deliberately gibberish words about individuals as screen pixels",
+    "evidence_b": "\"I Zimbra\" nonsense chanted syllables from a sound poem",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Nonsense lyrics appear on many art-rock records, and the Amnesiac gibberish is a small part of that work while it opens Fear of Music.",
+    "spoiler": false
+  }
+}

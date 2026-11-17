@@ -1,0 +1,25 @@
+{
+  "pair": "once-upon-a-time-in-the-west-1968__viva-la-vida-or-death-and-all-his-friends-2008",
+  "a": "once-upon-a-time-in-the-west-1968",
+  "b": "viva-la-vida-or-death-and-all-his-friends-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry an elegiac, ceremonial tone about a passing order, but that is a broad mood shared by many works, and the concrete elements (the railroad and the harmonica versus the barricade painting and Death's friends) do not point to the same specific idea.",
+    "evidence_a": "The railway advancing on the land as the gunman's age ends",
+    "evidence_b": "The fallen ruler and the flag-bearing crowd on a barricade",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Elegiac grandeur and the fall of an old order describe countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

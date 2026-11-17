@@ -1,0 +1,25 @@
+{
+  "pair": "atonement-2001__madame-bovary-1857",
+  "a": "atonement-2001",
+  "b": "madame-bovary-1857",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Fiction warps how a person reads real life. Briony, who writes plays, turns a misdelivered letter into a tale of menace. Emma, raised on convent-school novels, judges her husband against romance scripts.",
+    "evidence_a": "Briony, a thirteen-year-old playwright, turns a misdelivered letter into a story of menace",
+    "evidence_b": "Emma Bovary's convent-school sentimental novels and the scripts she measures her marriage against",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Briony is a maker of stories and Emma a consumer of them, and Flaubert mocks Emma's fantasies while McEwan's book treats Briony's invention with guilt, so the shared pattern is looser than it sounds.",
+    "spoiler": false
+  }
+}

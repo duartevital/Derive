@@ -1,0 +1,81 @@
+{
+  "id": "demons-souls-2009",
+  "qid": "Q1153708",
+  "title": "Demon's Souls",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Demon%27s_Souls",
+    "revision_id": 1385037888
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Death as the teaching mechanism",
+        "note": "Failure is constant and costly: dying strips accumulated currency and weakens the body, so learning each enemy's patterns through repeated loss is the central way of progressing."
+      },
+      {
+        "label": "Power sought becomes the catastrophe",
+        "note": "A kingdom is devoured because a forbidden magic was revived, and the protagonist grows strong by absorbing the souls of defeated rulers, mirroring the appetite that caused the ruin."
+      },
+      {
+        "label": "Strangers helping through traces",
+        "note": "Other people appear only as ghosts, bloodstains and scrawled warnings, so aid and hostility between anonymous people come through residue rather than conversation."
+      },
+      {
+        "label": "Mercy versus hunger as a choice",
+        "note": "The ending splits on whether the hero spares or kills the benevolent guide, yielding either a damaged restoration or becoming the next demon serving the thing that was to be put to sleep."
+      },
+      {
+        "label": "Deceptive authority and false kings",
+        "note": "The apparent final enemy is an impostor, and the true ruler is a helpless, shapeless thing inside the monster's body, deflating the expectation of a grand villain."
+      },
+      {
+        "label": "Conduct shifts the world's difficulty",
+        "note": "Kindness and cruelty, and even repeated dying, tilt the world toward easier or harder and richer or poorer states, so morality has measurable material consequences."
+      }
+    ],
+    "questions": [
+      "If gaining strength requires consuming what others have lost, can the one who saves a ruined world avoid becoming its next ruin?",
+      "Does meaning come from mastering hardship through repeated failure, or does the hardship simply reward stubbornness?",
+      "What do we owe anonymous strangers whom we only ever meet as traces of their last moments?"
+    ],
+    "mood": [
+      {
+        "label": "Oppressive dread",
+        "note": "Fog, lurking enemies and the near-certainty of sudden death keep the person experiencing it braced for ambush."
+      },
+      {
+        "label": "Earned, heart-pounding relief",
+        "note": "Overcoming a foe that once killed in seconds produces a hard-won surge of triumph."
+      },
+      {
+        "label": "Lonely solidarity",
+        "note": "Isolation is punctuated by faint signs of other people, ghosts and warnings, that make the solitude feel shared."
+      },
+      {
+        "label": "Stoic austerity",
+        "note": "Little hand-holding or comfort is offered, and the tone stays grave and unforgiving."
+      }
+    ],
+    "aesthetic": "Desaturated, fog-choked dark fantasy: stone keeps, rotting swamps and mines in grey, brown and sickly green, with dim light and heavy shadow. Sound is sparse and weighty, with long stretches of ambient quiet broken by orchestral swells at confrontations. Movement is deliberate and heavy, and armor, steel and blood give the world a worn, tactile density.",
+    "narrative": "A hub-and-spokes structure: after a brief opening, the protagonist can choose among five realms, each a gauntlet of three or four areas ending in a boss. Story is delivered sparsely through terse characters and environmental hints, withholding the truth about the king until late. It ends in a final choice between two opposed outcomes, restoration or damnation.",
+    "world": "Boletaria, a medieval-style kingdom engulfed by a Deep Fog and soul-eating demons after its king revived a forbidden magic and woke an ancient sleeping being. A refuge hub between realms holds the bound hero, a benevolent demon guide and assorted survivors.",
+    "symbols": [
+      "Deep fog walling off the land",
+      "Bloodstain marking a last death",
+      "Pre-written messages scrawled on the ground",
+      "Ghostly phantoms of other people",
+      "Soul absorbed from fallen rulers",
+      "Archstone checkpoint after each boss"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Music described as sparse with orchestral swells at confrontations is from general knowledge.",
+      "Specific realm looks (swamps, mines, grey/brown/green palette) come from general knowledge.",
+      "Terse characters and environmental storytelling are partly general knowledge."
+    ]
+  }
+}

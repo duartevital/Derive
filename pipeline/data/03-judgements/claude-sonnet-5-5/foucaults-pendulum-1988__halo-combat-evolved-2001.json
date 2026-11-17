@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__halo-combat-evolved-2001",
+  "a": "foucaults-pendulum-1988",
+  "b": "halo-combat-evolved-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.786,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a mysterious central structure that people misread, but in Halo this is a plot reversal about a ring's purpose, while Pendulum is about interpretation sliding into delusion, so the shared idea is too thin.",
+    "evidence_a": "The Plan built from random linked facts",
+    "evidence_b": "The ring-shaped structure misread as a weapon",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nothing in Halo concerns interpretation or invented conspiracy, so the link stretches a plot twist into a theme.",
+    "spoiler": false
+  }
+}

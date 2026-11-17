@@ -1,0 +1,25 @@
+{
+  "pair": "dirty-computer-2018__the-breakfast-club-1985",
+  "a": "dirty-computer-2018",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both deal with society's labels, but Dirty Computer reclaims the word \"dirty\" as pride while The Breakfast Club dissolves its five categories through confession, so the handling differs and the shared idea is generic.",
+    "evidence_a": "The \"dirty computer\" label turned into a badge",
+    "evidence_b": "The essay on who you think you are, rejecting brain, athlete, basket case, princess, criminal",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Resisting imposed labels is a common theme across coming-of-age and protest works, and the two take opposite approaches to the label.",
+    "spoiler": false
+  }
+}

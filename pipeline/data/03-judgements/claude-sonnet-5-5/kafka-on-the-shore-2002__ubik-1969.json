@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__ubik-1969",
+  "a": "kafka-on-the-shore-2002",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Dread arrives with a straight face and a brand name. Kafka on the Shore dresses abstract concepts as brand mascots, like Johnnie Walker. Ubik opens each section with a sales pitch for its aerosol spray.",
+    "evidence_a": "Abstract concepts dressed as brand mascots, like Johnnie Walker",
+    "evidence_b": "Mock sales pitch opening each section about the Ubik aerosol spray",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Commercial deadpan is a small part of Kafka on the Shore, and the two works use it for different ends, one playful and one satirical of consumer faith.",
+    "spoiler": false
+  }
+}

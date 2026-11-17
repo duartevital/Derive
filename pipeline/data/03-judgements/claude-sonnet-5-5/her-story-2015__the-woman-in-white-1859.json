@@ -1,0 +1,25 @@
+{
+  "pair": "her-story-2015__the-woman-in-white-1859",
+  "a": "her-story-2015",
+  "b": "the-woman-in-white-1859",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "The truth has to be pieced together from partial testimony. Her Story gives only the wife's answers, with the interrogator's questions missing. The Woman in White passes the telling between narrators, each speaking only from what they personally witnessed.",
+    "evidence_a": "The wife's interview clips with the interrogator's questions missing",
+    "evidence_b": "Sworn-testimony narration passed between several first-person narrators",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Assembling truth from partial accounts is a common mystery device, and the two differ sharply: one has many narrators, the other a single voice with hidden questions.",
+    "spoiler": false
+  }
+}

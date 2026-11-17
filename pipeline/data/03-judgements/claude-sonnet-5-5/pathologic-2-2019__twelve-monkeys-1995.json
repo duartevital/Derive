@@ -1,0 +1,25 @@
+{
+  "pair": "pathologic-2-2019__twelve-monkeys-1995",
+  "a": "pathologic-2-2019",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both open on a glimpse of the ending and loop back, and both involve plague and disorientation, but the loop works differently (cumulative cost of retries versus a closed fate), so the link stays at genre-level overlap.",
+    "evidence_a": "Opening at the failed end of a previous attempt, then rewinding to the train arrival",
+    "evidence_b": "Recurring dream of a shooting at an airport terminal",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Foreknowledge of failure and plague with unreality describe many time-loop or epidemic stories, and the two works treat the loop in opposite ways.",
+    "spoiler": false
+  }
+}

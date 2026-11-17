@@ -1,0 +1,25 @@
+{
+  "pair": "it-2017__nier-2010",
+  "a": "it-2017",
+  "b": "nier-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The works share only loose overlaps like outcasts, loss and a threatening monster, and no specific idea ties Pennywise's private-fear hunting to NieR's sentient shades.",
+    "evidence_a": "Pennywise, the clown who feeds on each child's private fear",
+    "evidence_b": "The shadowy figures with garbled voices",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a protagonist driven by family loss and a monster with hidden depth, but this is generic and the treatments differ completely.",
+    "spoiler": false
+  }
+}

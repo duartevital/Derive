@@ -1,0 +1,25 @@
+{
+  "pair": "the-house-on-mango-street-1984__the-last-guardian-2016",
+  "a": "the-house-on-mango-street-1984",
+  "b": "the-last-guardian-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry wary tenderness and sparse restraint, but Esperanza's cramped, gendered coming-of-age on Mango Street and the boy's bond with the captive creature in the Nest share no specific idea beyond a general tone.",
+    "evidence_a": "Esperanza's run-down brick house on Mango Street",
+    "evidence_b": "The chained creature Trico and the boy in the Nest",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap is only a generic mix of tenderness and melancholy, and the works differ in theme, structure and setting.",
+    "spoiler": false
+  }
+}

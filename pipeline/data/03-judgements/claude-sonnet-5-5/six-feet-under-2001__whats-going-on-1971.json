@@ -1,0 +1,25 @@
+{
+  "pair": "six-feet-under-2001__whats-going-on-1971",
+  "a": "six-feet-under-2001",
+  "b": "whats-going-on-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair grief with tenderness, but one is a sardonic family drama about a funeral home and the other a gentle protest suite, so the overlap is only a general emotional tone.",
+    "evidence_a": "The Fisher family funeral home",
+    "evidence_b": "The returning soldier's suite",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Grief delivered with compassion is true of countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

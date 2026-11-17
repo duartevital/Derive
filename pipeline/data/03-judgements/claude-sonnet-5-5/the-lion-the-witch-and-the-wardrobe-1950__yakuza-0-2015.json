@@ -1,0 +1,25 @@
+{
+  "pair": "the-lion-the-witch-and-the-wardrobe-1950__yakuza-0-2015",
+  "a": "the-lion-the-witch-and-the-wardrobe-1950",
+  "b": "yakuza-0-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only overlap is a general question of sacrifice and forgiveness after betrayal, which fits many stories, and the Yakuza 0 side rests on late reveals while the tones and settings share nothing specific.",
+    "evidence_a": "Edmund's betrayal and Aslan's sacrifice",
+    "evidence_b": "Regretful villains who sacrifice themselves",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Redemptive sacrifice after betrayal is a common trope, and Yakuza 0 treats it as melodrama, not as a debt under a law.",
+    "spoiler": false
+  }
+}

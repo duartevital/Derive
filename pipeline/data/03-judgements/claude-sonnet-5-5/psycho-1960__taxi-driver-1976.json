@@ -1,0 +1,25 @@
+{
+  "pair": "psycho-1960__taxi-driver-1976",
+  "a": "psycho-1960",
+  "b": "taxi-driver-1976",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Shy, polite Norman at his roadside motel and sleepless Travis writing his night diary are lonely men we are drawn to understand. That closeness makes the dread feel intimate and leaves us uneasy about sympathizing.",
+    "evidence_a": "Norman, the shy, awkward motel keeper",
+    "evidence_b": "Travis, the insomniac cabbie with his diary voice-over",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Sympathetic, disturbed male protagonists are common in psychological thrillers, so the link is close to an obvious genre pairing.",
+    "spoiler": false
+  }
+}

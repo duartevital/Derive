@@ -1,0 +1,25 @@
+{
+  "pair": "frankenstein-1818__the-scarlet-letter-1850",
+  "a": "frankenstein-1818",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does a community's rejection of an outward mark decide who the outcast becomes? The creature is shunned for his stitched body. Hester Prynne is shunned for her scarlet letter. Each answers the shunning differently.",
+    "evidence_a": "The creature shunned for his stitched, grave-assembled body",
+    "evidence_b": "Hester Prynne and the scarlet letter on her chest",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many stories about outcasts and social rejection fit this, and the two books answer the question in opposite ways rather than sharing one handling.",
+    "spoiler": false
+  }
+}

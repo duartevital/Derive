@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__the-martian-chronicles-1950",
+  "a": "dark-city-1998",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Dark City's false memories and rearranged city share only a loose idea of counterfeit homes with the Martian illusions, and the link is weak, tied to late reveals and fits many science fiction works.",
+    "evidence_a": "Shell Beach poster at the world's edge",
+    "evidence_b": "Martians' telepathic hallucinated homes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dark City is about memory and captivity under alien keepers, while The Martian Chronicles is about colonial repetition, so the illusion overlap is incidental.",
+    "spoiler": false
+  }
+}

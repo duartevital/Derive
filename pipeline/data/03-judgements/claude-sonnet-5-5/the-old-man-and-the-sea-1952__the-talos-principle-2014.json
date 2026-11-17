@@ -1,0 +1,25 @@
+{
+  "pair": "the-old-man-and-the-sea-1952__the-talos-principle-2014",
+  "a": "the-old-man-and-the-sea-1952",
+  "b": "the-talos-principle-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share solitude and elegiac tenderness, but one is a bodily ordeal at sea and the other a serene puzzle-box about obedience and succession, so the overlap is generic mood.",
+    "evidence_a": "The old man alone in the skiff talking to the marlin",
+    "evidence_b": "The protagonist alone in sunlit ruins with terminals",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Solitary contemplative protagonists with an elegiac undertone describe many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

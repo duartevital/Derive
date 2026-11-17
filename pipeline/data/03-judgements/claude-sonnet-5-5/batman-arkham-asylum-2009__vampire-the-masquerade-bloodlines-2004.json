@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__vampire-the-masquerade-bloodlines-2004",
+  "a": "batman-arkham-asylum-2009",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a hero risking becoming the monster is common to gothic works, and Arkham's version rests on a late climax while Bloodlines makes it a tracked humanity meter.",
+    "evidence_a": "Batman declining the Titan transformation",
+    "evidence_b": "The humanity meter and frenzy risk",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any gothic horror or vampire story shares the monster-versus-humanity theme, so the line adds nothing specific.",
+    "spoiler": false
+  }
+}

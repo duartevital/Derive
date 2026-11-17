@@ -1,0 +1,25 @@
+{
+  "pair": "gone-home-2013__the-house-on-mango-street-1984",
+  "a": "gone-home-2013",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A girl learns who she is from a family house that has no room for her. Sam's closed bedroom door among unpacked boxes echoes Esperanza's crumbling brick house on Mango Street, measured against a dreamed white one.",
+    "evidence_a": "Sam's closed bedroom door and the unpacked boxes in the new house",
+    "evidence_b": "Esperanza's run-down brick house versus the dreamed white house",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many coming-of-age stories use a house as a symbol of not fitting, and the two girls' reasons (sexuality versus poverty and gender) differ a lot.",
+    "spoiler": false
+  }
+}

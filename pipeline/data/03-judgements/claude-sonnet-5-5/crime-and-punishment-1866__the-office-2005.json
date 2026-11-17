@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__the-office-2005",
+  "a": "crime-and-punishment-1866",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A feverish Petersburg murder drama and a deadpan Pennsylvania office comedy share no specific idea beyond loose notions like isolation or poverty, so the link would hold for many unrelated pairs.",
+    "evidence_a": "Raskolnikov's coffin-like rented room",
+    "evidence_b": "Michael Scott's oblivious management at Dunder Mifflin Scranton",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any connection, such as a mind trapped in its own self-image, is too generic and strained to survive the swap test.",
+    "spoiler": false
+  }
+}

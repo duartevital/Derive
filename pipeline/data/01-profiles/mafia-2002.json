@@ -1,0 +1,80 @@
+{
+  "id": "mafia-2002",
+  "qid": "Q213217",
+  "title": "Mafia",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Mafia_(video_game)",
+    "revision_id": 1385087538
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Wanting the good life, ending with nothing",
+        "note": "A working driver accepts a criminal patron's money and protection, rises to wealth and a family, and is stripped of all of it, a trade the protagonist's closing voice sums up as wanting only the good life."
+      },
+      {
+        "label": "Loyalty as a one-way debt",
+        "note": "The patron demands killings and obedience, but when the protagonist's secret mercies are exposed and a private robbery is attempted, the patron orders the deaths of his own men."
+      },
+      {
+        "label": "Small mercies that become fatal",
+        "note": "Sparing an informant and a condemned bookkeeper and hiding it feels decent in the moment, yet those covered-up acts are what later get both of them murdered and doom the protagonist."
+      },
+      {
+        "label": "Coerced entry into crime",
+        "note": "The protagonist never chooses the life outright: he is pulled in by a favor, refuses, and joins only when a rival's hit leaves him no safer outside."
+      },
+      {
+        "label": "Crime tied to politics and police",
+        "note": "Rival families fight over rackets, unions, ports and a corrupt politician, so violence is a tool of civic control and not only of profit."
+      },
+      {
+        "label": "Betrayal, then a hollow reckoning",
+        "note": "Turning state witness saves the family and ends the patron's rule, but only buys years of confinement and a delayed execution by hitmen on the patron's behalf."
+      }
+    ],
+    "questions": [
+      "Can a person take protection and prosperity from a violent patron and still keep a private moral line?",
+      "Is mercy toward one person worth it if it later destroys others?",
+      "When a life of gain ends in loss regardless, what was it for?"
+    ],
+    "mood": [
+      {
+        "label": "Fatalistic melancholy",
+        "note": "The story is told as a recollection and ends with a weary summary of how the world works, so the rise is shadowed by its known collapse."
+      },
+      {
+        "label": "Creeping dread of betrayal",
+        "note": "Trust among close friends slowly sours as hidden deceptions, such as the drug-filled crates, come to light."
+      },
+      {
+        "label": "Swagger tempered by wry humour",
+        "note": "Easy cruises, banter among crew members and period glamour carry stretches of lightness between violent jobs."
+      },
+      {
+        "label": "Domestic warmth under threat",
+        "note": "Courtship, marriage and children give the protagonist something tender to lose."
+      }
+    ],
+    "aesthetic": "Period-faithful 1930s industrial city: streetcars, elevated rails, early-model cars with dented, shattering bodywork, and interiors like bars, churches, hotels and prisons. Light shifts with fixed weather and time of day for each job, giving each episode a distinct, set-piece tone. The texture is gritty and tactile, with heavy, physical crashes and gunfire set against warm, nostalgic period styling.",
+    "narrative": "A frame of confession: the protagonist retells his life to a detective, and the work moves in jumps across 1930 to 1938 through a series of jobs, each raising his standing. It withholds the patron's deception until late, springing it as a sudden reversal after the climactic gang war is won. The ending extends past the legal resolution into prison, relocation, a sudden killing, and a reflective closing monologue.",
+    "world": "A fictional Prohibition-era American city split by rivers into industrial docks, a commercial island and slum-and-suburb districts, with surrounding countryside, a dam and an airport. Two organised crime families, smaller street gangs and a corruptible police force compete for control of rackets.",
+    "symbols": [
+      "Taxi cab as the doorway into crime",
+      "Cigar crates hiding drugs",
+      "Cars wrecked piece by piece",
+      "Shootout from behind police cars",
+      "Family home and front lawn",
+      "Closing monologue about balance"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The frame of the protagonist retelling his story as a recounting to a detective is partly inferred from the text saying 'after relaying his story'; the fatalistic recollective tone is an interpretation.",
+      "The warm, nostalgic styling and gritty texture of the visuals are general impression, not stated in the text."
+    ]
+  }
+}

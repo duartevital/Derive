@@ -1,0 +1,25 @@
+{
+  "pair": "gattaca-1997__the-lives-of-others-2006",
+  "a": "gattaca-1997",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.843,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a record say who a person really is? Vincent in Gattaca is sorted at every door by a profile predicting thirty years. Wiesler's surveillance files on the writer Dreyman claim to know everything and miss what matters.",
+    "evidence_a": "Vincent judged by his genetic profile and the scan at every door",
+    "evidence_b": "Wiesler's surveillance files on Dreyman",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Any dystopia about state records and classification could make the same point, and Gattaca's profile is predictive while the Stasi file is descriptive.",
+    "spoiler": false
+  }
+}

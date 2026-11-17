@@ -1,0 +1,25 @@
+{
+  "pair": "civilization-1991__dwarf-fortress-2006",
+  "a": "civilization-1991",
+  "b": "dwarf-fortress-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are unscripted top-down management sims with schematic visuals, but that is shared genre, and their ideas diverge: Civilization is a winnable climb while Dwarf Fortress is built on inevitable collapse.",
+    "evidence_a": "Civilization's turn-by-turn growth from a lone settler",
+    "evidence_b": "Dwarf Fortress's seven workers and doomed colony",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Emergent storytelling and flat schematic grids are shared by many strategy and simulation games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

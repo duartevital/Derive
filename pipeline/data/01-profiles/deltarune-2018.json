@@ -1,0 +1,81 @@
+{
+  "id": "deltarune-2018",
+  "qid": "Q58045522",
+  "title": "Deltarune",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Deltarune",
+    "revision_id": 1384464741
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Predetermined fate versus defiance",
+        "note": "A prophecy casts the protagonists as destined heroes, and companions keep urging them to defy it while the true ending is hidden from them."
+      },
+      {
+        "label": "Control over a silent protagonist",
+        "note": "The person at the controls is told no one chooses who they are, and the protagonist's removed soul acts separately, so the work questions who is responsible for the protagonist's deeds."
+      },
+      {
+        "label": "Everyday objects as lonely beings",
+        "note": "Alternate-world inhabitants are manifestations of household items and plants, and their fears of being obsolete, unloved or unreal drive the antagonists' behaviour."
+      },
+      {
+        "label": "Mercy as the default answer",
+        "note": "Nearly every foe is talked down, spared or comforted, and sparing is rewarded with new residents for a home base, while violence closes off that option."
+      },
+      {
+        "label": "Drifting families and quiet estrangement",
+        "note": "Two households have grown apart, a sister has vanished, and a past tragedy lingers, so ordinary suburban life holds quiet dread beneath the jokes."
+      },
+      {
+        "label": "Escape from a scripted life",
+        "note": "A hidden alternate route ends with a character begging to be taken over and made to do something impossible, framing choice as a longing for release."
+      }
+    ],
+    "questions": [
+      "If a prophecy is already written, is refusing to look at its ending an act of courage or of cowardice?",
+      "Who answers for harm done by a protagonist whose will is partly supplied by whoever is steering them?",
+      "Does something made from a discarded object deserve the same care as a person, even if it is called unreal?"
+    ],
+    "mood": [
+      {
+        "label": "Goofy dread",
+        "note": "Slapstick and absurd comedy swing abruptly into existential unease, especially when the protagonist quietly does something sinister."
+      },
+      {
+        "label": "Tender melancholy",
+        "note": "Quiet moments between friends and the comforting of broken antagonists carry a bittersweet ache."
+      },
+      {
+        "label": "Complicit unease",
+        "note": "The person experiencing it is made to feel they are doing something wrong alongside the protagonist, especially in the hidden route."
+      },
+      {
+        "label": "Scrappy warmth",
+        "note": "A gang of misfits bonds, bickers and gradually grows attached to one another."
+      }
+    ],
+    "aesthetic": "Low-resolution pixel sprites in a flat, cozy suburban palette that gives way to saturated, neon-lit fantasy realms of cards, circuitry, churches and gardens. The sound is a dense, genre-hopping score of recurring leitmotifs, bouncy and rock-tinged in tense moments, softer in quiet ones. Dark rooms and abrupt fades to white or black interrupt the playful, ornamented surface.",
+    "narrative": "An episodic structure in which each installment follows the same loop: a mundane school or family errand opens a portal, a new realm and its ruler are befriended or beaten, a fountain is sealed, and the protagonist ends by secretly opening another. Key information is withheld, including the true prophecy, an unknown caller's identity, a mysterious promise and an ending image the audience is denied. The story is still unfinished, and a hidden alternate route cuts off abruptly with a placeholder message.",
+    "world": "A small suburban town with its school and homes sits beside Dark Worlds, fantasy realms born from fountains that turn ordinary objects into living inhabitants. Sealing the fountains keeps a balance; opening too many threatens an apocalyptic Roaring.",
+    "symbols": [
+      "Heart-shaped soul pulled from the chest",
+      "Geyser-like fountains opening in ordinary rooms",
+      "Knife in the protagonist's hand",
+      "Prophecy images that must not be seen",
+      "Preserved golden flower",
+      "Locked bunker with three codes"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The cozy suburban palette and neon fantasy colours are inferred rather than stated in the text.",
+      "The genre-hopping, rock-tinged description of the score goes beyond the text's mention of leitmotifs and varied music.",
+      "Settings described as realms of cards and circuitry are loosely inferred from the computer-lab and other Dark World descriptions."
+    ]
+  }
+}

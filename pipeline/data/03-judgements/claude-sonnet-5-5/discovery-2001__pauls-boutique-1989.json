@@ -1,0 +1,25 @@
+{
+  "pair": "discovery-2001__pauls-boutique-1989",
+  "a": "discovery-2001",
+  "b": "pauls-boutique-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Discovery piles looped diva samples and glossy hooks into new songs. Paul's Boutique stacks its wall of funk and soul samples the same way. Each treats pop leftovers and junk with open affection and no irony.",
+    "evidence_a": "Looped diva samples and vintage hooks, embraced without irony",
+    "evidence_b": "The wall of stacked samples and junk-culture references",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Sample-based collage celebrating pop culture describes many albums, and the two sound very different, with glossy synth pop against gritty crate-dug hip-hop.",
+    "spoiler": false
+  }
+}

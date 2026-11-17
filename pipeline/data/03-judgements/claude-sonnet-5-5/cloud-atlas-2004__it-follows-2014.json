@@ -1,0 +1,25 @@
+{
+  "pair": "cloud-atlas-2004__it-follows-2014",
+  "a": "cloud-atlas-2004",
+  "b": "it-follows-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Cloud Atlas treats predation as a system across eras, while It Follows is about a single passed-on curse, so the overlap stays at the level of vague harm and survival.",
+    "evidence_a": "Cloud Atlas's chain of predation across six eras",
+    "evidence_b": "It Follows's curse passed on through sex",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A chain of harm passed along in one work and a nested chain of stories in the other share only the word chain, and the moods and structures differ completely.",
+    "spoiler": false
+  }
+}

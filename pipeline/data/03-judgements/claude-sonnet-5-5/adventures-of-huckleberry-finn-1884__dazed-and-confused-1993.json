@@ -1,0 +1,25 @@
+{
+  "pair": "adventures-of-huckleberry-finn-1884__dazed-and-confused-1993",
+  "a": "adventures-of-huckleberry-finn-1884",
+  "b": "dazed-and-confused-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The unhurried drift broken by sudden menace is real on both sides, but it is a loose match, since Huck's raft is a moral and satirical journey and the cruising night is a communal, plotless hangout.",
+    "evidence_a": "The raft drifting downstream past killings and ambushes",
+    "evidence_b": "Cars cruising at night with paddlings and a gun fired at a car",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Lazy calm with an undercurrent of danger fits many road and coming-of-age stories, so it does not tie these two together.",
+    "spoiler": false
+  }
+}

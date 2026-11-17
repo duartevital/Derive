@@ -1,0 +1,25 @@
+{
+  "pair": "dark-souls-2011__red-dead-redemption-2010",
+  "a": "dark-souls-2011",
+  "b": "red-dead-redemption-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share elegiac solitude and sparse sound in a vanishing age, but that is a broad mood common to many melancholy open-world games, and their structures and central questions differ.",
+    "evidence_a": "Bonfires amid ruined, half-abandoned kingdom",
+    "evidence_b": "John Marston's long rides across the fading frontier",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Elegy for an ending era with sparse sound fits many games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

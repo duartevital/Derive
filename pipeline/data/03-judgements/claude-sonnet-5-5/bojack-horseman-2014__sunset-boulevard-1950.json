@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__sunset-boulevard-1950",
+  "a": "bojack-horseman-2014",
+  "b": "sunset-boulevard-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "BoJack chases a comeback through a ghostwritten memoir from his hilltop mansion. Norma Desmond insists she is still big inside her mansion shrine. Each takes a lost public's approval for the cure to loneliness.",
+    "evidence_a": "BoJack, the faded sitcom star in his hilltop mansion with a ghostwritten memoir",
+    "evidence_b": "Norma Desmond, the silent-era star in her mansion shrine of framed photographs",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The faded-star-in-Hollywood premise is a well-worn pairing, and BoJack is self-aware satire while Norma is deluded and gothic.",
+    "spoiler": false
+  }
+}

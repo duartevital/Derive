@@ -1,0 +1,25 @@
+{
+  "pair": "life-of-pi-2001__the-office-2005",
+  "a": "life-of-pi-2001",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a wry, warm tone, but that is generic, and the survival ordeal at sea and the office mockumentary share no concrete idea beyond it.",
+    "evidence_a": "Pi's wry, earnest narrating voice",
+    "evidence_b": "Michael Scott's cringe with warmth",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Wry warmth is shared by countless works, and the dread and cringe are different emotional experiences.",
+    "spoiler": false
+  }
+}

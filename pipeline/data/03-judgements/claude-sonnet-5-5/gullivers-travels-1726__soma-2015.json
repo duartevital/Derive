@@ -1,0 +1,25 @@
+{
+  "pair": "gullivers-travels-1726__soma-2015",
+  "a": "gullivers-travels-1726",
+  "b": "soma-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are a lonely ending and rationality turning cruel, which fit many satires and science fiction stories, and a satirical travelogue has little in common with a copied-mind horror story.",
+    "evidence_a": "The Houyhnhnms, rational horses who expel Gulliver",
+    "evidence_b": "The facility AI that keeps survivors alive as mutants",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Perfect reason becoming cruel is a loose parallel, and the two works treat it in unrelated ways, as comic satire and as survival horror.",
+    "spoiler": false
+  }
+}

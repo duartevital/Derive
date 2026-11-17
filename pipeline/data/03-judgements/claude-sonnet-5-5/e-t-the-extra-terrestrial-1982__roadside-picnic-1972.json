@@ -1,0 +1,25 @@
+{
+  "pair": "e-t-the-extra-terrestrial-1982__roadside-picnic-1972",
+  "a": "e-t-the-extra-terrestrial-1982",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is alien contact with institutions studying the leftovers, which is shared subject matter, while E.T.'s tender befriended stranded alien and Roadside Picnic's indifferent aliens and grim scavenging pull in opposite directions.",
+    "evidence_a": "E.T., the stranded alien befriended by Elliott",
+    "evidence_b": "The picnic left by the roadside and the stalkers' zones",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both set a government's clinical study of alien traces against the people who actually live beside them, but that is generic alien-contact material and the treatments are opposed.",
+    "spoiler": false
+  }
+}

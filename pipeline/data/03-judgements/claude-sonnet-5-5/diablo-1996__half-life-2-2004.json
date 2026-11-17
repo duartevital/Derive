@@ -1,0 +1,25 @@
+{
+  "pair": "diablo-1996__half-life-2-2004",
+  "a": "diablo-1996",
+  "b": "half-life-2-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared oppressive dread and a lone nameless hero arriving in a threatened place are genre-level traits, and the stronger links (hero as vessel or instrument) rest on endings.",
+    "evidence_a": "The besieged town above the catacombs",
+    "evidence_b": "The surveilled city under the tower",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many action games share a silent lone hero and dread, so the pairing says nothing specific about these two.",
+    "spoiler": false
+  }
+}

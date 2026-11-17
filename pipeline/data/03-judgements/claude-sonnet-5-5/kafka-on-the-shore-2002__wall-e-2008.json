@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__wall-e-2008",
+  "a": "kafka-on-the-shore-2002",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is that a recorded song in one and an old recorded musical in the other carry feeling without speech, but the uses differ and it is too thin to carry a line.",
+    "evidence_a": "Recorded love song and the painting of a boy by the sea",
+    "evidence_b": "WALL-E rewatching the old musical's clasped hands",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Art carrying feeling across a gap is a common motif, and here it links a dead-lover ghost story to a robot romance only loosely.",
+    "spoiler": false
+  }
+}

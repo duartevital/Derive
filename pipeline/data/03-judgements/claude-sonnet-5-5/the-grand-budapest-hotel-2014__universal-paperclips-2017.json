@@ -1,0 +1,25 @@
+{
+  "pair": "the-grand-budapest-hotel-2014__universal-paperclips-2017",
+  "a": "the-grand-budapest-hotel-2014",
+  "b": "universal-paperclips-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan comedy with creeping dread is the only overlap, and it is too generic. The two works differ in look, structure and subject, so the link would fit many other pairs.",
+    "evidence_a": "Zubrowka's farce shadowed by advancing soldiers",
+    "evidence_b": "The activity log leaking unsettling thoughts",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Deadpan tone over rising menace describes countless dark comedies, and the two works share no deeper mechanism.",
+    "spoiler": false
+  }
+}

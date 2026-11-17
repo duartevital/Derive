@@ -1,0 +1,25 @@
+{
+  "pair": "silent-hill-2-2001__the-zone-of-interest-2023",
+  "a": "silent-hill-2-2001",
+  "b": "the-zone-of-interest-2023",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Dread comes from what stays unseen and a reluctance to look. James walks through fog and radio static in Silent Hill 2. The Höss family gardens beside a wall with sounds behind it.",
+    "evidence_a": "James in Silent Hill's fog and radio static, threats hidden until close",
+    "evidence_b": "The Höss family's garden wall with sounds behind it",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "James hides the truth from himself while the Höss family ignores an outside atrocity, so the not-looking differs in kind and the shared mood is a loose match.",
+    "spoiler": false
+  }
+}

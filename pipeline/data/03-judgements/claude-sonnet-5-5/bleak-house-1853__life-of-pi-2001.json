@@ -1,0 +1,25 @@
+{
+  "pair": "bleak-house-1853__life-of-pi-2001",
+  "a": "bleak-house-1853",
+  "b": "life-of-pi-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a retrospective narrator, but Bleak House is about a devouring legal process and Life of Pi about choosing between two stories, so no specific shared idea survives the swap test.",
+    "evidence_a": "Esther's retrospective account",
+    "evidence_b": "Pi's retrospective narration",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A retrospective narrator is a common device and does not link these works in any meaningful way.",
+    "spoiler": false
+  }
+}

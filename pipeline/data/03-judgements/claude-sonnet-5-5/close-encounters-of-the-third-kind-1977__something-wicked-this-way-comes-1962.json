@@ -1,0 +1,25 @@
+{
+  "pair": "close-encounters-of-the-third-kind-1977__something-wicked-this-way-comes-1962",
+  "a": "close-encounters-of-the-third-kind-1977",
+  "b": "something-wicked-this-way-comes-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap of a night intrusion on an American town and a final turn from dread to joy is generic, and the visitors are benign in one work and predatory in the other, so the childlike-openness idea does not truly match.",
+    "evidence_a": "The three-year-old greeting the lights as toys",
+    "evidence_b": "The carnival that feeds on fears and is weakened by laughter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Openness to the unknown is rewarded in one work while the other treats the unknown as a predator, so the shared idea is only superficial.",
+    "spoiler": false
+  }
+}

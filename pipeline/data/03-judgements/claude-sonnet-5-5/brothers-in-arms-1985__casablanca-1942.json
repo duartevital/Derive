@@ -1,0 +1,25 @@
+{
+  "pair": "brothers-in-arms-1985__casablanca-1942",
+  "a": "brothers-in-arms-1985",
+  "b": "casablanca-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry a wry, world-weary tone with some war backdrop, but that is a broad shared register and the concrete elements (vignette songs about appliance-store satire versus a nightclub drama of neutrality and sacrifice) do not meet on any specific idea.",
+    "evidence_a": "Title piece mourning war's waste in a hushed register",
+    "evidence_b": "Rick's cynical neutrality in Casablanca",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wry detachment and war as backdrop fit many works, so the pairing fails the swap test.",
+    "spoiler": false
+  }
+}

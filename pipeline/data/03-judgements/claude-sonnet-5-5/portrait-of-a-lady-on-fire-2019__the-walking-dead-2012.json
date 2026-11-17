@@ -1,0 +1,25 @@
+{
+  "pair": "portrait-of-a-lady-on-fire-2019__the-walking-dead-2012",
+  "a": "portrait-of-a-lady-on-fire-2019",
+  "b": "the-walking-dead-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.757,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only parallel is an ending that leaves a distant sighting open, which is a late reveal and too thin, while the themes, moods and looks of the two works differ.",
+    "evidence_a": "Ending with two distant sightings",
+    "evidence_b": "Final glimpse of the child meeting two distant figures",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Matching endings of distant figures is coincidence and spoils both works.",
+    "spoiler": false
+  }
+}

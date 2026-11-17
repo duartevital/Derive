@@ -1,0 +1,25 @@
+{
+  "pair": "drive-2011__ghost-in-the-shell-1995",
+  "a": "drive-2011",
+  "b": "ghost-in-the-shell-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is a neon city, quiet stretches and abrupt violence, which fits many neo-noir and cyberpunk works, while the sound, concerns and emotional core differ.",
+    "evidence_a": "Long silences broken by sudden killings in neon Los Angeles",
+    "evidence_b": "Wordless city stretches and brief clinical gunfire",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared detached mood and neon look is a genre trait, and the works differ in sound, theme and emotional drive.",
+    "spoiler": false
+  }
+}

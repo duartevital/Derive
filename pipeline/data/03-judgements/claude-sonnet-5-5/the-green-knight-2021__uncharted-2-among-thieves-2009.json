@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__uncharted-2-among-thieves-2009",
+  "a": "the-green-knight-2021",
+  "b": "uncharted-2-among-thieves-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The tree-like Green Knight and the amber tree sap are only a loose surface echo, and the works differ in tone, theme and structure, so no specific shared idea holds.",
+    "evidence_a": "The tree-like green figure",
+    "evidence_b": "The amber tree-of-life sap",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Nature as a motif and a quest structure are shared by countless adventure stories, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

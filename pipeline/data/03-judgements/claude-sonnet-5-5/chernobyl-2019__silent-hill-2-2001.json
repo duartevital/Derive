@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__silent-hill-2-2001",
+  "a": "chernobyl-2019",
+  "b": "silent-hill-2-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread from unseen threats and crackling static, but that is common to horror, and the concealment in one is institutional while in the other it is private self-deception, so no specific shared idea holds.",
+    "evidence_a": "Crackling dosimeter making invisible radiation audible",
+    "evidence_b": "Radio static and fog hiding threats",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Denial driving disaster appears in both, but one is a state lie and the other a man's repressed guilt, so the parallel is loose.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "jane-eyre-1847__the-idiot-1869",
+  "a": "jane-eyre-1847",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a sincere outsider of low standing among the rich, but Jane insists on equal worth by assertion and conscience while Myshkin's goodness is passive and doomed, so the shared idea is only a broad category.",
+    "evidence_a": "Jane insisting on spiritual equality with Rochester",
+    "evidence_b": "Prince Myshkin, the innocent arriving from a Swiss clinic",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both works pit a morally sincere outsider against a status-obsessed society, but that holds for many 19th-century novels.",
+    "spoiler": false
+  }
+}

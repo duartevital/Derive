@@ -1,0 +1,25 @@
+{
+  "pair": "pride-and-prejudice-1813__the-metamorphosis-1915",
+  "a": "pride-and-prejudice-1813",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show families driven by money worries, but Austen's marriage economics and Kafka's earning-power horror differ in handling, tone and structure, so the link is only broad subject matter.",
+    "evidence_a": "The entail leaving the Bennet daughters dependent on marrying well",
+    "evidence_b": "Gregor's family valuing him only as a provider",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Family economic dependence appears in countless domestic novels, so naming it does not tell a reader anything specific about these two.",
+    "spoiler": false
+  }
+}

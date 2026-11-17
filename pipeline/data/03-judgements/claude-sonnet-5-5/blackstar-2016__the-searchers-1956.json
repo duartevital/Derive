@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__the-searchers-1956",
+  "a": "blackstar-2016",
+  "b": "the-searchers-1956",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.765,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Withheld confession in Blackstar and the hero's concealed intent in The Searchers are only loosely alike, and the works otherwise share no comparable idea, mood or form.",
+    "evidence_a": "Refrain \"I can't give everything away\"",
+    "evidence_b": "Ethan's concealed intent toward the captive girl",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Withholding is too generic a device to link a staged-death album with a revenge western, and the intent reveal in The Searchers is a late twist.",
+    "spoiler": false
+  }
+}

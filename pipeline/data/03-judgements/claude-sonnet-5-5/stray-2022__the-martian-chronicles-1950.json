@@ -1,0 +1,25 @@
+{
+  "pair": "stray-2022__the-martian-chronicles-1950",
+  "a": "stray-2022",
+  "b": "the-martian-chronicles-1950",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Human routines carry on after the humans are gone. Stray's robots run bars and jobs in a neon slum with no people to copy. The Martian Chronicles' automated house still serves breakfast to an empty kitchen.",
+    "evidence_a": "The robots' slum society of bars, jobs and neon in the walled city",
+    "evidence_b": "The empty automated house still serving breakfast",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The house runs on blind programming while Stray's robots are self-aware, and many post-human stories share the image of routines outliving people.",
+    "spoiler": false
+  }
+}

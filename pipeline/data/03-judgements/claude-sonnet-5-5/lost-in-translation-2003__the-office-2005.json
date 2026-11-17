@@ -1,0 +1,25 @@
+{
+  "pair": "lost-in-translation-2003__the-office-2005",
+  "a": "lost-in-translation-2003",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan humor with quiet sadness, but that is a common comic-drama tone, and the settings, stakes and structures (a sealed Tokyo hotel interlude versus a years-long office ensemble) do not meet on any specific shared idea.",
+    "evidence_a": "Bob Harris and Charlotte's deadpan, melancholy hotel-bar nights",
+    "evidence_b": "Michael Scott's cringe-with-warmth misfires at the Scranton branch",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan comedy tinged with sadness describes countless works, so the line would fail the swap test.",
+    "spoiler": false
+  }
+}

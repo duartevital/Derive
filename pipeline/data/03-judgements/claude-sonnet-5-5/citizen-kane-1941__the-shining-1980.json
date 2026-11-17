@@ -1,0 +1,25 @@
+{
+  "pair": "citizen-kane-1941__the-shining-1980",
+  "a": "citizen-kane-1941",
+  "b": "the-shining-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Xanadu and the Overlook are both vast, snowbound buildings that dwarf one man, but that is shared setting, and the looks, tones and structures differ.",
+    "evidence_a": "Xanadu, the vast mansion full of statuary",
+    "evidence_b": "The Overlook Hotel, huge and cut off by snow",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair with a large looming house would share this, and the moods diverge between elegiac regret and dread.",
+    "spoiler": false
+  }
+}

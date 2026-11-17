@@ -1,0 +1,25 @@
+{
+  "pair": "grave-of-the-fireflies-1988__roadside-picnic-1972",
+  "a": "grave-of-the-fireflies-1988",
+  "b": "roadside-picnic-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Seita's prideful withdrawal to protect his sister and Redrick's profiteering to feed his family both involve flawed protective love, but the mechanisms, tones and stakes differ too much, and the link fits many family tragedies.",
+    "evidence_a": "Seita shielding Setsuko",
+    "evidence_b": "Redrick providing for his daughter Monkey",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Protective love with harmful consequences is a generic tragic motif, and the dry, unsentimental book and the gentle, elegiac film feel nothing alike.",
+    "spoiler": false
+  }
+}

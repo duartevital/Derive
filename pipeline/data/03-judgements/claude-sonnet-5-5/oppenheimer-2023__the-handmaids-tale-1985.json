@@ -1,0 +1,25 @@
+{
+  "pair": "oppenheimer-2023__the-handmaids-tale-1985",
+  "a": "oppenheimer-2023",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread around one person under scrutiny, but that holds for many political dramas, and the settings, themes and structures otherwise diverge.",
+    "evidence_a": "Hearing room interrogation pressing on Oppenheimer",
+    "evidence_b": "Offred's constantly watched household",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Surveillance dread and a testimony later judged by outsiders are generic to political dramas, so the link would not survive the swap test.",
+    "spoiler": false
+  }
+}

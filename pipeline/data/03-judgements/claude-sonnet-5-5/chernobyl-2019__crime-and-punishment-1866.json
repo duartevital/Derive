@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__crime-and-punishment-1866",
+  "a": "chernobyl-2019",
+  "b": "crime-and-punishment-1866",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are airless and morally heavy, but one is a state's collective concealment and the other a single mind's feverish self-justification, so the shared claustrophobia is too generic to name a specific idea.",
+    "evidence_a": "Bureaucratic suffocation in Moscow ministry meetings",
+    "evidence_b": "Raskolnikov's coffin-like rented room and fever",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on generic dread and a confession motif, and the causes of the tension (institutional lying versus private theory) are opposite.",
+    "spoiler": false
+  }
+}

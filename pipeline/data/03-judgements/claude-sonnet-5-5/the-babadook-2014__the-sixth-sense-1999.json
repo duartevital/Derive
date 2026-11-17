@@ -1,0 +1,25 @@
+{
+  "pair": "the-babadook-2014__the-sixth-sense-1999",
+  "a": "the-babadook-2014",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair hushed domestic dread with grief that softens into tenderness, but that is a common pattern in grief-based ghost stories, and their handling of the haunting (kept and fed versus released) differs.",
+    "evidence_a": "The Babadook's basement and bowl of worms",
+    "evidence_b": "Cole listening to the dead",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The shared grief-horror mood fits many other ghost stories, such as The Orphanage or A Ghost Story.",
+    "spoiler": false
+  }
+}

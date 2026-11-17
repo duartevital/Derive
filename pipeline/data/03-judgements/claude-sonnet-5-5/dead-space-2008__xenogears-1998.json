@@ -1,0 +1,25 @@
+{
+  "pair": "dead-space-2008__xenogears-1998",
+  "a": "dead-space-2008",
+  "b": "xenogears-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a church tied to a state, but Unitology sincerely worships the Marker while the Xenogears church cynically herds Lambs, so the shared idea is mostly genre-level and handled differently.",
+    "evidence_a": "Unitology worshipping the Marker",
+    "evidence_b": "The church herding Lambs for the sky-nation",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Institutional religion as a cause of catastrophe appears in many science fiction games, and the two works treat it in opposite ways.",
+    "spoiler": false
+  }
+}

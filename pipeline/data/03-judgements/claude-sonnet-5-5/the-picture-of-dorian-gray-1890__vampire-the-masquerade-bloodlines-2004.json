@@ -1,0 +1,25 @@
+{
+  "pair": "the-picture-of-dorian-gray-1890__vampire-the-masquerade-bloodlines-2004",
+  "a": "the-picture-of-dorian-gray-1890",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a glamorous society hiding predation, with moral cost tracked somewhere, fits many gothic and vampire works, and the portrait hides the cost while the humanity meter displays it.",
+    "evidence_a": "The portrait that ages and decays in secret",
+    "evidence_b": "The humanity meter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The portrait conceals vice from the world while the humanity meter exposes it to the player, so the parallel is superficial and only gothic genre overlap.",
+    "spoiler": false
+  }
+}

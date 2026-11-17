@@ -1,0 +1,25 @@
+{
+  "pair": "jaws-1975__super-metroid-1994",
+  "a": "jaws-1975",
+  "b": "super-metroid-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread and end in cathartic release, but that is true of many thrillers and adventures, and the concrete elements (a town covering up a shark, a lone explorer on an alien planet) share no specific idea.",
+    "evidence_a": "The two-note pulse and the final explosion",
+    "evidence_b": "Samus's isolated exploration and the escape from the self-destructing base",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread followed by release is generic, and the two works handle it in unrelated ways.",
+    "spoiler": false
+  }
+}

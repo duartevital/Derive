@@ -1,0 +1,25 @@
+{
+  "pair": "eternal-sunshine-of-the-spotless-mind-2004__middlemarch-1871",
+  "a": "eternal-sunshine-of-the-spotless-mind-2004",
+  "b": "middlemarch-1871",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Any link rests on loose ideas like regret, failed love and a melancholy tone, but one is an intimate memory-erasure romance and the other a broad social panorama of provincial life, so no specific shared idea holds.",
+    "evidence_a": "Clinic that erases a lover from memory",
+    "evidence_b": "Dorothea's marriage chosen through projection",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve mismatched love and melancholy, but that is true of countless romances and gives no concrete shared structure.",
+    "spoiler": false
+  }
+}

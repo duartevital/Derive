@@ -1,0 +1,25 @@
+{
+  "pair": "middlemarch-1871__the-perks-of-being-a-wallflower-1999",
+  "a": "middlemarch-1871",
+  "b": "the-perks-of-being-a-wallflower-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a hidden past that surfaces late, but Bulstrode's concealed profit and Charlie's repressed abuse work in very different ways, and the voices, scales and concerns differ.",
+    "evidence_a": "Bulstrode's concealed early profit",
+    "evidence_b": "Charlie's repressed childhood abuse",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A withheld past that reshapes earlier events is a common device, and the two works use it for unrelated ends.",
+    "spoiler": false
+  }
+}

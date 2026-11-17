@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__charlie-and-the-chocolate-factory-1964",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "charlie-and-the-chocolate-factory-1964",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both have comic humiliations and an exploited workforce, but Ignatius's self-deluded contempt and fortune-blaming has no counterpart in Charlie's fable of tested restraint, so the overlap is only loose.",
+    "evidence_a": "Ignatius's forced pirate costume and hot dog cart",
+    "evidence_b": "The Oompa-Loompas' chorus mocking punished children",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Comic humiliation and exploited workers are present in many satires and fables, and the two works treat them to opposite ends.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "battlestar-galactica-2004__prey-2017",
+  "a": "battlestar-galactica-2004",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Danger hides in what looks ordinary, so trust never settles. Battlestar Galactica's humanlike Cylon sleeper agents make any crewmate suspect. Prey's Mimics, disguised as mugs and chairs, make every tidy room suspect.",
+    "evidence_a": "Humanlike Cylon sleeper agents who don't know what they are",
+    "evidence_b": "Mimics disguised as mugs and chairs",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Hidden-enemy paranoia is common to many thrillers, and one fears people while the other fears objects.",
+    "spoiler": false
+  }
+}

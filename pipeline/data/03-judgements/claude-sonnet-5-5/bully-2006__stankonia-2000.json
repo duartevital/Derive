@@ -1,0 +1,25 @@
+{
+  "pair": "bully-2006__stankonia-2000",
+  "a": "bully-2006",
+  "b": "stankonia-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.737,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is playful irreverence over a darker undercurrent, which is a common tone and links no concrete element, since Bully's school pranks and Stankonia's comic interludes serve different ideas.",
+    "evidence_a": "Pranks, stink bombs and slingshots",
+    "evidence_b": "Short comic interludes between tracks",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Irreverent humor over real grievances describes countless works, so the pairing would hold for almost any comedic game and any playful album.",
+    "spoiler": false
+  }
+}

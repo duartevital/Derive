@@ -1,0 +1,82 @@
+{
+  "id": "a-christmas-carol-1843",
+  "qid": "Q62879",
+  "title": "A Christmas Carol",
+  "medium": "book",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/A_Christmas_Carol",
+    "revision_id": 1385176908
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Redemption through terrifying foresight",
+        "note": "A miser is reformed not by argument but by being shown his own past, the present he ignores, and an unmourned death, and he vows change only when he sees his own neglected grave."
+      },
+      {
+        "label": "Poverty and child deprivation",
+        "note": "Want and Ignorance appear as emaciated children hidden in a spirit's robes, and the work warns that ignoring them is the greatest danger to society."
+      },
+      {
+        "label": "Money displacing love",
+        "note": "A fiancée leaves because the protagonist will love gold more than her, and the chains forged by greed in life become a physical burden after death."
+      },
+      {
+        "label": "Festive community as moral cure",
+        "note": "Feasts in cottages, a lighthouse, a market and a clerk's crowded household show warmth surviving poverty and set against the protagonist's cold counting-house."
+      },
+      {
+        "label": "Sympathy as persuasion",
+        "note": "A sick, cheerful child and allegorical waifs are used to make a comfortable audience feel charity as a personal duty rather than a political demand."
+      },
+      {
+        "label": "Fixed fate that can be revised",
+        "note": "Spirits say a child will die and a man will be forgotten unless the course of events changes, so the future is a conditional warning, not a verdict."
+      }
+    ],
+    "questions": [
+      "Can a person who has spent a lifetime hoarding be changed by seeing the consequences, and is the change lasting?",
+      "What do the comfortable owe the poor, and is private generosity an adequate answer to structural want?",
+      "If nobody would grieve your death, what has your life been worth?"
+    ],
+    "mood": [
+      {
+        "label": "Chilly dread turning to warmth",
+        "note": "A frozen, haunted opening with a chained apparition gives way to crowded, generous rooms."
+      },
+      {
+        "label": "Guilt and shame",
+        "note": "The protagonist is made to watch his own loneliness, a lost love and a plundered, unlamented corpse."
+      },
+      {
+        "label": "Sentimental pathos",
+        "note": "A frail, happy child's likely death is held up to draw tears and pity."
+      },
+      {
+        "label": "Exuberant festivity",
+        "note": "Markets, parties and a family feast are rendered with comic, mirthful abundance."
+      }
+    ],
+    "aesthetic": "Contrasts of cold, dark, fog-bound streets and counting-rooms with firelit, food-laden rooms full of noise and steam. Dense, rhythmic, list-heavy language piles up grasping verbs and feast items, and caricature-like figures are drawn with comic exaggeration. Ghostly episodes mix grotesque images, such as chains and money boxes and a silent shrouded figure, with homely domestic detail.",
+    "narrative": "A compact, five-part structure: a bleak set-up and a warning, then three guided visits through past, present and future, then a sudden morning-after resolution. Each visit escalates pressure, and the final one is silent and withholds explanation, showing a dead man's fate before revealing it is the protagonist's own. It ends in quick, warm, almost breathless reform, with the threatened death of the child reversed.",
+    "world": "Victorian London in winter, around Christmas, with counting-houses, workhouses, prisons and crowded family homes, into which supernatural spirits move freely through time. Real social institutions of poor relief sit beside a ghost-story logic.",
+    "symbols": [
+      "chains forged from money boxes",
+      "three guiding spirits",
+      "emaciated children under a robe",
+      "a neglected grave with a name",
+      "a feast and a turkey",
+      "a frail child with a crutch"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The Tiny Tim 'crutch' detail comes from general knowledge, not the supplied text.",
+      "Descriptions of fog, steam and firelit rooms, and the list-heavy comic prose style, rest on general knowledge of the work.",
+      "Setting in 'winter' and the silent shrouded appearance of the Yet to Come spirit are partly general knowledge (text says silent ghost, cold Christmas Eve).",
+      "Workhouses and prisons appear in Scrooge's quoted lines, but the workhouse and prison as settings are inferred."
+    ]
+  }
+}

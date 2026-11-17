@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__the-legend-of-zelda-1986",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Morrowind frees a prisoner onto Vvardenfell with seven major tasks that can be done in any order. Zelda drops Link before eight hidden labyrinths with the same loose order. Neither says where to go, so wandering shapes the route.",
+    "evidence_a": "Seven main tasks with sub-tasks doable in any order, after the freed prisoner's arrival",
+    "evidence_b": "Eight hidden labyrinths tackled in loose order on an open map with almost no direction",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many open-world games let you tackle goals in any order, so this is closer to a genre trait than a link between these two.",
+    "spoiler": false
+  }
+}

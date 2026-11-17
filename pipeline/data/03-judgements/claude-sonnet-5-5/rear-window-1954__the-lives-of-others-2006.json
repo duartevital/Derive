@@ -1,0 +1,25 @@
+{
+  "pair": "rear-window-1954__the-lives-of-others-2006",
+  "a": "rear-window-1954",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on a confined watcher, but that is shared subject matter. Jeff's morbid appetite and Wiesler's growing compassion move in opposite directions, and the moods and looks differ too.",
+    "evidence_a": "Jeff watching the courtyard with a telephoto lens",
+    "evidence_b": "Wiesler listening through headphones",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Swapping in The Conversation or Peeping Tom would leave the claim about a watcher drawn into others' lives equally true.",
+    "spoiler": false
+  }
+}

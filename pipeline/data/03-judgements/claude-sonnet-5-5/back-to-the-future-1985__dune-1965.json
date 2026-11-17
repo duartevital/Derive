@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__dune-1965",
+  "a": "back-to-the-future-1985",
+  "b": "dune-1965",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Back to the Future treats the future as open and seized by one bold act, while Dune treats foresight as a closed loop, so they differ in tone and idea and share only a loose interest in destiny.",
+    "evidence_a": "Marty's punch that redirects his family line",
+    "evidence_b": "Paul's prescience as a closed loop",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both concern fate and the future, but the works hold opposite views of it, so any line would rest on contrast and not on a shared idea.",
+    "spoiler": false
+  }
+}

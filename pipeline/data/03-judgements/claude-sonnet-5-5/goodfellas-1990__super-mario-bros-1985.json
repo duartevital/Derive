@@ -1,0 +1,25 @@
+{
+  "pair": "goodfellas-1990__super-mario-bros-1985",
+  "a": "goodfellas-1990",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Goodfellas is a crime story of conditional loyalty and deflated regret, while Super Mario Bros. is a bright platformer about momentum and precision, so they share only a fast tempo, which is too generic.",
+    "evidence_a": "Freeze frames and fast cutting in the nightclub",
+    "evidence_b": "Quick tempo loops and the forward dash",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The only overlap is fast pacing and saturated colour, which fits countless works and has no shared meaning.",
+    "spoiler": false
+  }
+}

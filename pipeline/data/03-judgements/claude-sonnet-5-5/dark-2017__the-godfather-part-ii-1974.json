@@ -1,0 +1,25 @@
+{
+  "pair": "dark-2017__the-godfather-part-ii-1974",
+  "a": "dark-2017",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show family devotion turning destructive across generations, but that fits many family sagas, and the shared structure is a loose parallel (looped time versus two alternating timelines) rather than a specific shared idea.",
+    "evidence_a": "Winden's four families repeating wounds across generations",
+    "evidence_b": "Michael isolating himself while protecting the family",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared theme of family love becoming destruction is generic to multigenerational dramas and fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mad-max-fury-road-2015__the-terminator-1984",
+  "a": "mad-max-fury-road-2015",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The overlap is a chase told with little exposition and a quiet ending, which fits many action films and does not tie Furiosa's rig-bound escape to Sarah Connor's hunt by the Terminator.",
+    "evidence_a": "The near-continuous pursuit of the armoured rig",
+    "evidence_b": "The Terminator's relentless hunt of Sarah Connor",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any pursuit thriller with sparse exposition would fit this description equally well.",
+    "spoiler": false
+  }
+}

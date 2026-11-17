@@ -1,0 +1,25 @@
+{
+  "pair": "demons-souls-2009__sekiro-shadows-die-twice-2019",
+  "a": "demons-souls-2009",
+  "b": "sekiro-shadows-die-twice-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The shared ideas, learning through repeated death and saving a ruin by corrupting means, are traits of the whole FromSoftware lineage and rest mostly on the documented shared creator, while Sekiro's on-the-spot revival differs from the soul-loss penalty.",
+    "evidence_a": "Soul absorbed from fallen rulers",
+    "evidence_b": "Blood that grants immortality",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any other FromSoftware game would fit the same sentence, so it fails the swap test and leans on the shared creator.",
+    "spoiler": false
+  }
+}

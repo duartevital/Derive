@@ -1,0 +1,25 @@
+{
+  "pair": "the-grand-budapest-hotel-2014__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "the-grand-budapest-hotel-2014",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.834,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair deadpan comedy with catastrophe, but that is shared in many dry comedies, and the looks differ sharply (ornate dollhouse symmetry versus flat bureaucratic wryness).",
+    "evidence_a": "Gustave's fastidious whimsy shadowed by sudden deaths",
+    "evidence_b": "Earth's demolition told as routine paperwork",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan tone over catastrophe describes many comedies, so the swap test fails.",
+    "spoiler": false
+  }
+}

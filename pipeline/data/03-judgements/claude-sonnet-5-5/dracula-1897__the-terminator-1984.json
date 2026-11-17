@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__the-terminator-1984",
+  "a": "dracula-1897",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a relentless, near-unkillable outsider hunting victims, but that is shared genre shape, and the handling differs: Dracula is slow inference through documents, while The Terminator is nonstop chase.",
+    "evidence_a": "Count Dracula arriving in London",
+    "evidence_b": "The Terminator pursuing Sarah Connor",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any pursuing-monster story would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

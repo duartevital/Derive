@@ -1,0 +1,25 @@
+{
+  "pair": "resident-evil-4-2005__until-dawn-2015",
+  "a": "resident-evil-4-2005",
+  "b": "until-dawn-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are a campy tone beside grim horror and shaky trust among allies. Both are common across horror games, and the mechanics, structure and central ideas differ.",
+    "evidence_a": "Pulpy, slightly campy bravado beside grotesque parasites",
+    "evidence_b": "Knowing, campy playfulness of the masked prankster slasher",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Camp mixed with horror and unreliable allies describes a large share of horror games, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

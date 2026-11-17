@@ -1,0 +1,25 @@
+{
+  "pair": "rashomon-1950__the-phantom-of-the-opera-1910",
+  "a": "rashomon-1950",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn on one act of compassion at the close, but Rashomon's testimony puzzle about unreliable self-serving accounts has no counterpart in Phantom's reconstructed investigation, which resolves into a single answer.",
+    "evidence_a": "Abandoned baby adopted at the ruined gate",
+    "evidence_b": "The kiss and 'poor, unhappy' spoken to the Phantom",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The compassion beats work in different ways, one restoring faith in people and the other disarming a captor, so the shared idea is only superficial.",
+    "spoiler": false
+  }
+}

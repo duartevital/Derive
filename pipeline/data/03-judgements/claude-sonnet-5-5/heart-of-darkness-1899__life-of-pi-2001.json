@@ -1,0 +1,25 @@
+{
+  "pair": "heart-of-darkness-1899__life-of-pi-2001",
+  "a": "heart-of-darkness-1899",
+  "b": "life-of-pi-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a comforting story kinder than an unbearable truth? Marlow, retelling his river journey on a boat at dusk, shields a mourner with a falsehood. Pi, who survived a lifeboat with a tiger, offers two versions and asks which to believe.",
+    "evidence_a": "Marlow's merciful lie to his fiancée-mourner after retelling his journey on the boat",
+    "evidence_b": "Pi's two accounts of the lifeboat ordeal, with and without the tiger",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "Marlow's lie is a private act of protection that he regards ambiguously, while Pi's choice of story is a public invitation to the listeners, so the two questions are not quite the same.",
+    "spoiler": true
+  }
+}

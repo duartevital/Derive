@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__once-upon-a-time-in-the-west-1968",
+  "a": "born-in-the-usa-1984",
+  "b": "once-upon-a-time-in-the-west-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both mourn an American way of life being pushed aside by economic change, but that is broad subject matter, and the glossy chant-ready album and the silent, held-breath western handle it in opposite ways.",
+    "evidence_a": "Deindustrializing small-town jobs and the abandoned veteran",
+    "evidence_b": "The railroad replacing the gunman's age",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any elegy for a vanishing American era would fit, so the link rests on shared subject matter and not on a shared way of handling it.",
+    "spoiler": false
+  }
+}

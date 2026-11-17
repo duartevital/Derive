@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__whatever-people-say-i-am-thats-what-im-not-2006",
+  "a": "donnie-darko-2001",
+  "b": "whatever-people-say-i-am-thats-what-im-not-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both involve teenage alienation and deadpan humour, but Donnie Darko is dreamy time-loop dread and the Arctic Monkeys album is fast, cocky nightlife reportage, so the overlap is only a broad category.",
+    "evidence_a": "Donnie's deadpan teenage rebellion",
+    "evidence_b": "The narrator's cocky, amused detachment on the dance floor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Teenage alienation with wry humour fits countless works, and the two moods differ in tempo and texture.",
+    "spoiler": false
+  }
+}

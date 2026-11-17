@@ -1,0 +1,81 @@
+{
+  "id": "red-dead-redemption-2010",
+  "qid": "Q548203",
+  "title": "Red Dead Redemption",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption",
+    "revision_id": 1385929565
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Redemption that cannot be bought",
+        "note": "A former outlaw does everything asked of him to earn a peaceful family life, yet the promised release is revoked and his death is the only thing that ends the debt."
+      },
+      {
+        "label": "Violence breeding violence",
+        "note": "The protagonist's killing is passed down intact, so that his son ends by taking up the same gun and duelling the man responsible."
+      },
+      {
+        "label": "Frontier closing under the state",
+        "note": "Agents of a modernising government coerce the last wild men into hunting each other, and cars, trains, banks and armies replace horses and open country."
+      },
+      {
+        "label": "Freedom without agency",
+        "note": "The person experiencing it can roam almost anywhere, but cannot change the outcome; being free to act differs from being able to alter events."
+      },
+      {
+        "label": "Weary masculinity",
+        "note": "A rugged-individual cowboy image is undercut by a protagonist who is tired, conflicted and failing at being an empathetic father."
+      },
+      {
+        "label": "Native erasure as scenery",
+        "note": "Indigenous characters appear as victims or foils to justify the white outlaws' opposition to civilisation, leaving the protagonist implicated in massacre."
+      }
+    ],
+    "questions": [
+      "Can a man who has done violence ever buy his way out of its consequences by doing more violence on someone else's orders?",
+      "Does being free to act within a world mean anything if the ending is fixed?",
+      "When a society modernises, does it absorb its outlaws or simply destroy them?"
+    ],
+    "mood": [
+      {
+        "label": "Elegiac fatalism",
+        "note": "The sense of an era ending hangs over every errand, and the ending confirms that the hoped-for peace was never going to be allowed."
+      },
+      {
+        "label": "Solitary vastness",
+        "note": "Long rides across sparse rugged land with occasional strangers create isolation that is calm but never quite safe."
+      },
+      {
+        "label": "Weary moral compromise",
+        "note": "Each favour done for a corrupt power or a rebel faction leaves a residue of tired complicity rather than triumph."
+      },
+      {
+        "label": "Sudden brutal tension",
+        "note": "Ambushes, hangings, duels and standoffs break the quiet without warning."
+      }
+    ],
+    "aesthetic": "Wide dusty earth-toned landscapes of desert, scrub, mountains and river valleys, with big skies, shifting weather and warm low light, set against small crowded towns. The sound is sparse and minimal: twanging guitars, brass and few instruments, long stretches of wind and hoofbeats, with a single plaintive vocal piece placed at a moment of crossing a threshold. Texture is gritty and weathered, with period costume, scarred faces and slow-motion bursts of precision.",
+    "narrative": "A linear sequence of three hunts, each against a former comrade, is laid over a freely wandering stretch of side encounters. The pursuit moves from one territory to a foreign revolution and back to the starting city, with the protagonist repeatedly used by both sides. Just when the goal is reached and a quiet domestic stretch begins, the betrayal arrives, the protagonist dies, and a closing section jumps years ahead to his son completing a revenge duel.",
+    "world": "The American Southwest and northern Mexico in 1911, a fictionalised frontier where telegraphs, trains, automobiles and federal agents are displacing horse-borne outlaws, and where a Mexican civil war is fought between a tyrannical governor and rebels.",
+    "symbols": [
+      "horse as freedom",
+      "the family ranch",
+      "the bandana mask",
+      "the slow-motion mark-and-fire shot",
+      "the standoff",
+      "the long ride into a city"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Warm low light, big skies and gritty textures of the visuals are inferred from the described landscapes and general knowledge.",
+      "Twanging guitars and brass instrumentation are inferred from general knowledge of the score; the text only says the score is minimalist and uses multiple instruments.",
+      "The sung piece marking the border crossing is placed at the moment of entering Mexico, per the text, but 'plaintive' is my characterisation."
+    ]
+  }
+}

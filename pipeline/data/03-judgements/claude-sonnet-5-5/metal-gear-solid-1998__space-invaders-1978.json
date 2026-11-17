@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__space-invaders-1978",
+  "a": "metal-gear-solid-1998",
+  "b": "space-invaders-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.814,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The only overlap is music that quickens as danger rises, which is common to many games, and the works otherwise differ: Metal Gear Solid rewards hiding and twisty deception, while Space Invaders is an abstract loop of shooting everything.",
+    "evidence_a": "Synthetic looping cues that quicken with strings",
+    "evidence_b": "Accelerating four-note bass pulse",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Escalating tempo under threat is a standard game-audio device, so the pairing would hold for countless action games.",
+    "spoiler": false
+  }
+}

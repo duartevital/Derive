@@ -1,0 +1,25 @@
+{
+  "pair": "the-forgotten-city-2021__the-man-in-the-high-castle-1962",
+  "a": "the-forgotten-city-2021",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlaps are generic creeping dread and a late reveal that the world is a surface over something else, which is spoiler-bound and too loose to hold up beyond the shared mood.",
+    "evidence_a": "The golden statues and the rule that turns the town to gold",
+    "evidence_b": "The book of divination coins and hexagrams",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both involve ethics under a totalizing system, but one is a closed puzzle about an unjust rule and the other is a sprawling alternate history about authenticity, so the link is vague.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "les-miserables-1862__mafia-2002",
+  "a": "les-miserables-1862",
+  "b": "mafia-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a spared enemy and a hidden mercy, but the link rests on late consequences and opposite outcomes, and otherwise the pair shares only crime and a protagonist pulled into it.",
+    "evidence_a": "Valjean, hunted under false names, who spares Javert",
+    "evidence_b": "Tommy, who secretly spares an informant and a bookkeeper",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The mercies in each work lead to opposite meanings and occur late, so the shared idea is thin and spoiler-dependent.",
+    "spoiler": false
+  }
+}

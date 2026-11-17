@@ -1,0 +1,25 @@
+{
+  "pair": "the-kite-runner-2003__yakuza-0-2015",
+  "a": "the-kite-runner-2003",
+  "b": "yakuza-0-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether later sacrifice can atone for harm, but that question is generic to redemption stories, and the tone and structure differ sharply (confessional guilt versus operatic, comic crime melodrama).",
+    "evidence_a": "Amir's rescue of Sohrab as atonement",
+    "evidence_b": "Regretful villains who sacrifice themselves to protect a victim",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Atonement through sacrifice is a common trope, and the redemption beats on both sides are late reveals.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "paprika-2006__ubik-1969",
+  "a": "paprika-2006",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask what makes a layer of reality the real one, but this is generic to reality-bending fiction, and the moods (candy-bright giddiness versus shabby, cold paranoia) and looks diverge sharply.",
+    "evidence_a": "Dream and waking scenes differing only by degree of distortion",
+    "evidence_b": "The world regressing to 1939 around the survivors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any dream or simulated-reality story shares this question, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "max-payne-2001__the-god-of-small-things-1997",
+  "a": "max-payne-2001",
+  "b": "the-god-of-small-things-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask who is to blame when a system rather than one person causes a tragedy, but Max Payne's pulp conspiracy and revenge spree share no specific handling with the caste-bound family tragedy of Ayemenem, so the link stays generic.",
+    "evidence_a": "Max's hunt through the pharmaceutical firm and secret society",
+    "evidence_b": "The web of fear and status behind the drowning",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared question about institutional responsibility is broad and fits many crime and social dramas, and the tone, structure and aesthetic of the two works are very different.",
+    "spoiler": false
+  }
+}

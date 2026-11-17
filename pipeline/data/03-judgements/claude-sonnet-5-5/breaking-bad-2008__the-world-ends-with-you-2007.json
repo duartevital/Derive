@@ -1,0 +1,25 @@
+{
+  "pair": "breaking-bad-2008__the-world-ends-with-you-2007",
+  "a": "breaking-bad-2008",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Walter White's pride-driven descent and Neku's forced growth through partnership are opposite arcs, and the shared betrayal or countdown tension is too generic to link them.",
+    "evidence_a": "Walter White refusing free help for his illness",
+    "evidence_b": "Neku's countdown stamped on the hand and forced partners",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a limited-time premise and a protagonist changed by others, but that fits many works.",
+    "spoiler": false
+  }
+}

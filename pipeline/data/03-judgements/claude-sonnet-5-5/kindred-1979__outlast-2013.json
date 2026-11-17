@@ -1,0 +1,25 @@
+{
+  "pair": "kindred-1979__outlast-2013",
+  "a": "kindred-1979",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve abuse and a protagonist's uneasy complicity, but Dana's forced dependence on her ancestor's survival and Miles Upshur's role as a recording witness are different ideas, so the link rests on general dread and brutality.",
+    "evidence_a": "Dana keeping her ancestor Rufus alive",
+    "evidence_b": "Miles Upshur's night-vision camcorder",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Complicity in Kindred is forced collaboration with a tormentor, while in Outlast it is passive recording, so the shared question is only superficially similar.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "batman-arkham-asylum-2009__resident-evil-4-2005",
+  "a": "batman-arkham-asylum-2009",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are third-person action games with empowered, claustrophobic tension, but that is shared genre feel, and the specific premises (fear toxin and institution versus parasite and escort) do not meet on a concrete idea.",
+    "evidence_a": "Batman stalking guards from gargoyle perches",
+    "evidence_b": "Leon aiming with the laser sight at the village mob",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Empowered but vulnerable action tension is common to most third-person action games, so the link would fail the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fear-of-music-1979__the-office-2005",
+  "a": "fear-of-music-1979",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.73,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan delivery is the only overlap, and it serves dread in one work and affectionate cringe comedy in the other, so the shared quality is too thin.",
+    "evidence_a": "Deadpan voice predicting society's collapse",
+    "evidence_b": "David Brent's cringe-inducing oblivious jokes",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Deadpan is a generic tone, and the emotional experiences (menace versus warm embarrassment) are opposite.",
+    "spoiler": false
+  }
+}

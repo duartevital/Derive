@@ -1,0 +1,25 @@
+{
+  "pair": "pac-man-1980__sonic-the-hedgehog-1991",
+  "a": "pac-man-1980",
+  "b": "sonic-the-hedgehog-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are bright, cheerful arcade-style games with playful danger, but that is shared genre and era rather than a specific idea, since Pac-Man's maze loop and Sonic's momentum-driven run differ in structure and feel.",
+    "evidence_a": "Pac-Man's cheerful futility and blue frightened ghosts",
+    "evidence_b": "Sonic's cheerful defiance and gold rings",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Cheerful tone with constant danger fits countless bright console and arcade games.",
+    "spoiler": false
+  }
+}

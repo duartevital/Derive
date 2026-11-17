@@ -1,0 +1,25 @@
+{
+  "pair": "grace-1994__heroes-1977",
+  "a": "grace-1994",
+  "b": "heroes-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.822,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature a voice that escalates from calm to a near-scream over loud guitar, but that is a common rock trait, and the albums differ in theme, texture and purpose (devotional longing versus cold, evasive Berlin recovery).",
+    "evidence_a": "Grace's voice from whisper to falsetto to howl",
+    "evidence_b": "The title track's vocal climbing from playful calm to near-scream",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared vocal escalation and quiet-loud dynamics fit countless rock albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

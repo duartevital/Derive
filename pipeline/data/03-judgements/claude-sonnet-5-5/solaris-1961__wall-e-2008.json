@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1961__wall-e-2008",
+  "a": "solaris-1961",
+  "b": "wall-e-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Solaris is about an unknowable alien mind mirroring its observers' guilt, while WALL-E is about comfort hollowing out people, so no specific shared idea beyond loose sci-fi setting and loneliness.",
+    "evidence_a": "The black gelatinous ocean that returns the dead lover",
+    "evidence_b": "WALL-E treasuring junk and holding hands",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Isolation and a lonely outpost are generic science fiction traits and do not make a real connection.",
+    "spoiler": false
+  }
+}

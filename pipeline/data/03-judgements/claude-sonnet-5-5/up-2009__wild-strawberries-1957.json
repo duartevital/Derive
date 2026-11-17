@@ -1,0 +1,25 @@
+{
+  "pair": "up-2009__wild-strawberries-1957",
+  "a": "up-2009",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a gruff old man on a journey that makes him face his past, but that is the shared genre of old-age road story, and the guilt of coldness in Isak does not match Carl's grief-driven attachment to a house.",
+    "evidence_a": "Carl hauling his house toward Paradise Falls",
+    "evidence_b": "Isak's day-long drive to receive an honorary degree",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any elderly-protagonist journey story, such as The Straight Story or About Schmidt, would fit the same description equally well.",
+    "spoiler": false
+  }
+}

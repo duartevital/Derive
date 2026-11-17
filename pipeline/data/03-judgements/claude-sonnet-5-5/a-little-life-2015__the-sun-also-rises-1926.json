@@ -1,0 +1,25 @@
+{
+  "pair": "a-little-life-2015__the-sun-also-rises-1926",
+  "a": "a-little-life-2015",
+  "b": "the-sun-also-rises-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center a protagonist with a bodily wound he cannot speak of, but one renders it in explicit melodrama and the other in clipped understatement, so the shared idea is too thin and the handling too opposed.",
+    "evidence_a": "Jude's damaged spine and limp, and his concealed past",
+    "evidence_b": "Jake's unnamed war wound",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "An injured body standing for unspoken damage appears in many works, and the opposite registers of excess and restraint undercut any real kinship.",
+    "spoiler": false
+  }
+}

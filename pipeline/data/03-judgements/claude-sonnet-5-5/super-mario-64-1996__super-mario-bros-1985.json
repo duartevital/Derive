@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-64-1996__super-mario-bros-1985",
+  "a": "super-mario-64-1996",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea is that jumping and moving feel good in themselves, which holds for almost any platformer, and the two differ sharply in structure (open hub with free order versus a linear rightward dash with one-hit penalties).",
+    "evidence_a": "Mario's chained jumps, flips and swims",
+    "evidence_b": "Mario's jump height and running speed control",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is an obvious sequel pairing, and the movement-as-pleasure link is shared by the whole platformer genre.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-old-man-and-the-sea-1952__the-plague-1947",
+  "a": "the-old-man-and-the-sea-1952",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does effort still count when it cannot decide the outcome? Santiago keeps his cramped hand on the line for three days. Dr. Rieux keeps treating the sick in a sealed city.",
+    "evidence_a": "Santiago's three-day struggle with the marlin, cramped hand on the line",
+    "evidence_b": "Dr. Rieux and his volunteers fighting the plague in the sealed city",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Stoic endurance against long odds is a common theme, and the two works answer it in different registers, one solitary and near-religious, the other communal and secular.",
+    "spoiler": false
+  }
+}

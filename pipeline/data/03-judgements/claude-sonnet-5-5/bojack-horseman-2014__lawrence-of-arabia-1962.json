@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__lawrence-of-arabia-1962",
+  "a": "bojack-horseman-2014",
+  "b": "lawrence-of-arabia-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A public legend grows bigger than the flawed man inside it. BoJack, a faded sitcom star, hires a ghostwriter for his memoir. Lawrence, in borrowed Arab robes, is turned into a hero by a journalist.",
+    "evidence_a": "BoJack's ghostwritten memoir and the old sitcom he cannot escape",
+    "evidence_b": "Lawrence's borrowed robes and the journalist's myth",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Many stories about fame and image share this idea, and the manufactured legend serves a war effort in one work but personal approval in the other.",
+    "spoiler": false
+  }
+}

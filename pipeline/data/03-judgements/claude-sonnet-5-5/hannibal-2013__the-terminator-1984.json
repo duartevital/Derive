@@ -1,0 +1,25 @@
+{
+  "pair": "hannibal-2013__the-terminator-1984",
+  "a": "hannibal-2013",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dread with tenderness and dark wit, but that is generic to thrillers, and the slow psychological duel of Hannibal has little in common with the relentless chase of The Terminator.",
+    "evidence_a": "Hannibal's morbid tenderness between hunter and hunted",
+    "evidence_b": "Kyle and Sarah's fatalistic romance in the hideout",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dread mixed with tenderness and grim wit fits countless thrillers, so the pairing says nothing specific about these two.",
+    "spoiler": false
+  }
+}

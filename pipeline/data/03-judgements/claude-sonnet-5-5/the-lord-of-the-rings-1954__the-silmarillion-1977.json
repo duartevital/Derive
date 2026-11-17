@@ -1,0 +1,25 @@
+{
+  "pair": "the-lord-of-the-rings-1954__the-silmarillion-1977",
+  "a": "the-lord-of-the-rings-1954",
+  "b": "the-silmarillion-1977",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A prized object ruins those who claim it. The One Ring tempts even the humble Frodo as he carries it. The Silmarils' captured light binds Elves to an oath that wrecks their own kingdoms.",
+    "evidence_a": "The One Ring, which tempts even the humble Frodo",
+    "evidence_b": "The Silmarils and the vow to recover them",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Both works sit in one invented world by one author, so the shared object-corrupts-owner idea is close to the documented creator link and an obvious pairing.",
+    "spoiler": false
+  }
+}

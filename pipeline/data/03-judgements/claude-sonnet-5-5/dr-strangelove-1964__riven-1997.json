@@ -1,0 +1,25 @@
+{
+  "pair": "dr-strangelove-1964__riven-1997",
+  "a": "dr-strangelove-1964",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.769,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Strangelove's satire of a doomsday machine nobody can recall shares no specific idea with Riven's tyrant-ruled, collapsing island world, and any link such as systems escaping control would fit many other works.",
+    "evidence_a": "The doomsday machine nobody was told about",
+    "evidence_b": "Atrus's collapsing island world under Gehn's rule",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a creation that outlives its maker's control, but this is too generic to hold against the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-64-1996__world-of-warcraft-2004",
+  "a": "super-mario-64-1996",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use saturated, cartoonish colour and reward progression, but that is genre-level overlap, since Mario's free-route star hub and WoW's endless errand chains and two-faction stalemate do not share a specific idea.",
+    "evidence_a": "Bright toy-like worlds and the star-gated castle hub",
+    "evidence_b": "Saturated stylised regions and endless quest chains",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Collected rewards gating progress and a cheerful palette describe countless games, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

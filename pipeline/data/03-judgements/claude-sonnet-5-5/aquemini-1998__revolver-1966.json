@@ -1,0 +1,25 @@
+{
+  "pair": "aquemini-1998__revolver-1966",
+  "a": "aquemini-1998",
+  "b": "revolver-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can distinct temperaments stay distinct and still make one whole? Big Boi's player and André 3000's poet trade turns across Aquemini. Revolver likewise lets Harrison's sitar excursion sit beside McCartney's lone string octet in \"Eleanor Rigby\".",
+    "evidence_a": "Big Boi's \"player\" and André 3000's \"poet\" alternating voices",
+    "evidence_b": "Harrison's Indian-classical piece beside McCartney's string octet \"Eleanor Rigby\"",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many multi-writer collections hold contrasting voices together, so the link is looser than it sounds.",
+    "spoiler": false
+  }
+}

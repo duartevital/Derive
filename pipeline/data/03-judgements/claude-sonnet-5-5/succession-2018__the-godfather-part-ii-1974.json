@@ -1,0 +1,25 @@
+{
+  "pair": "succession-2018__the-godfather-part-ii-1974",
+  "a": "succession-2018",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is family loyalty anything more than leverage when an empire is at stake? Logan Roy's children, spouses and lieutenants switch sides with each board fight. Michael Corleone has a brother brought to a hearing to silence a witness.",
+    "evidence_a": "Logan Roy's family and lieutenants switching sides in board fights",
+    "evidence_b": "Michael Corleone using a brother's presence at the hearing to silence testimony",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "It is the obvious dynastic-family-drama pairing, and loyalty as leverage is common to many crime and power sagas.",
+    "spoiler": false
+  }
+}

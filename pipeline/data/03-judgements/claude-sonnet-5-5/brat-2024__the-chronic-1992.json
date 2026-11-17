@@ -1,0 +1,25 @@
+{
+  "pair": "brat-2024__the-chronic-1992",
+  "a": "brat-2024",
+  "b": "the-chronic-1992",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both contain songs aimed at rivals, but that is a common trait of swaggering pop and rap, and the moods and sounds are opposite (jittery, harsh club pulse versus lazy, warm, smoky groove).",
+    "evidence_a": "Songs aimed at a fellow female artist, with rivals guessed at",
+    "evidence_b": "The opening attack on a former bandmate",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Diss tracks and swagger are shared by countless rap and pop albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

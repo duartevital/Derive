@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-unicorn-1968__wild-strawberries-1957",
+  "a": "the-last-unicorn-1968",
+  "b": "wild-strawberries-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are elegiac and end bittersweetly, but a fairy-tale quest about an immortal unicorn and a realist day-trip of an old professor's memories share no specific concrete idea beyond a general ache.",
+    "evidence_a": "The unicorn, who learns love and regret in a mortal body",
+    "evidence_b": "Isak Borg's day-long drive interrupted by dreams and memories",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegiac tenderness and late-arriving regret are common to many works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

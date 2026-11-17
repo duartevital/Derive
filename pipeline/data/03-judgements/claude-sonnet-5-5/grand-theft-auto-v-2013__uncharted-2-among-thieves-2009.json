@@ -1,0 +1,25 @@
+{
+  "pair": "grand-theft-auto-v-2013__uncharted-2-among-thieves-2009",
+  "a": "grand-theft-auto-v-2013",
+  "b": "uncharted-2-among-thieves-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Betrayal and provisional trust among thieves, plus a heist that goes wrong, is standard for crime and adventure stories, and the tones differ: cynical satire in one, playful pulp in the other.",
+    "evidence_a": "Michael's staged death and buried secret with Trevor",
+    "evidence_b": "Double-crosses among Nathan Drake's partners",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any heist or treasure-hunt story features shifting loyalties, so the link is only genre.",
+    "spoiler": false
+  }
+}

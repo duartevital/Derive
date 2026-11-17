@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__stranger-in-a-strange-land-1961",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "stranger-in-a-strange-land-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Stephen's art-as-priesthood is a private creed built against Church and nation, while Smith's church of \"Thou art God\" is a communal movement by an outsider, so the shared idea of a new religion is only loosely parallel.",
+    "evidence_a": "Stephen Dedalus recasting the artist as priest",
+    "evidence_b": "Valentine Michael Smith's church of \"Thou art God\"",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Stephen leaves a faith and Smith never had one, so the supposed shared structure of carrying authority into a new creed does not hold for Smith.",
+    "spoiler": false
+  }
+}

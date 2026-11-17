@@ -1,0 +1,25 @@
+{
+  "pair": "the-colour-of-magic-1983__the-simpsons-1989",
+  "a": "the-colour-of-magic-1983",
+  "b": "the-simpsons-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are irreverent, affectionate comedies, but that is a shared genre tone and any other satire could replace either one without making the claim false.",
+    "evidence_a": "Rincewind's cowardly flight through parodied genre set-pieces",
+    "evidence_b": "Homer's incompetence at the Springfield nuclear plant",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared zany, affectionate mockery is just the comedy-satire category, not a specific idea linking these two.",
+    "spoiler": false
+  }
+}

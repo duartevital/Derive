@@ -1,0 +1,25 @@
+{
+  "pair": "drive-2011__mellon-collie-and-the-infinite-sadness-1995",
+  "a": "drive-2011",
+  "b": "mellon-collie-and-the-infinite-sadness-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend quiet and sudden violence, but Drive's restrained, trance-like detachment is opposite to the album's operatic, self-dramatizing excess, so no specific shared idea holds.",
+    "evidence_a": "The driver's near-silent, wordless courtship broken by sudden killings",
+    "evidence_b": "Delicate piano passages set against feedback-driven distorted guitars",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Quiet-versus-loud contrast is generic, and the works differ in restraint versus excess, so the link is superficial.",
+    "spoiler": false
+  }
+}

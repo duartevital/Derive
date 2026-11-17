@@ -1,0 +1,25 @@
+{
+  "pair": "dummy-1994__turn-on-the-bright-lights-2002",
+  "a": "dummy-1994",
+  "b": "turn-on-the-bright-lights-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.842,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are cold, nocturnal, urban melancholy, but that is a shared genre mood. Dummy's sparse silence and scuffed vinyl differ from the tightly wound guitars and grand codas of Turn on the Bright Lights.",
+    "evidence_a": "Dummy's wounded voice in wide silence",
+    "evidence_b": "Turn on the Bright Lights' ashen, glacial sheen",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any gloomy nocturnal album would fit this line, and the two handle release and borrowed pasts in opposite ways.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mafia-2002__max-payne-2001",
+  "a": "mafia-2002",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are weary retrospective noir narrations over doomed violence, but that is shared genre convention, and the cause of the loss differs (a patron's betrayal versus a drug conspiracy and vengeance).",
+    "evidence_a": "Tommy's confession to a detective",
+    "evidence_b": "Max Payne's hard-boiled voice-over",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any noir with a narrator looking back on a fall would fit this same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

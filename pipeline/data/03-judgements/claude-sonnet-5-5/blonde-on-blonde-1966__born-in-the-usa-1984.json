@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-on-blonde-1966__born-in-the-usa-1984",
+  "a": "blonde-on-blonde-1966",
+  "b": "born-in-the-usa-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Blonde on Blonde opens with the rowdy joke of Rainy Day Women and closes on the hymn-like Sad Eyed Lady of the Lowlands. Born in the U.S.A. opens with its loudest anthem and closes on the quiet My Hometown.",
+    "evidence_a": "Rainy Day Women opener and Sad Eyed Lady of the Lowlands closer",
+    "evidence_b": "Born in the U.S.A. title track opener and My Hometown closer",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Loud opener and quiet closer is a common album shape, and the two arcs differ in tone, a joke versus an anthem.",
+    "spoiler": false
+  }
+}

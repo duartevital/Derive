@@ -1,0 +1,84 @@
+{
+  "id": "chernobyl-2019",
+  "qid": "Q48741246",
+  "title": "Chernobyl",
+  "medium": "tv",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Chernobyl_(miniseries)",
+    "revision_id": 1380393266
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Institutional lying as causal force",
+        "note": "The catastrophe is traced less to a machine fault than to a system where denial, concealment and fear of superiors shape every decision before and after the blast."
+      },
+      {
+        "label": "Truth versus state narrative",
+        "note": "A scientist and a few allies are pushed toward exposing what the authorities want hidden, and the work frames the cost of that truth as personal ruin."
+      },
+      {
+        "label": "Ordinary people absorbing the damage",
+        "note": "Firefighters, miners, conscripted cleanup workers and a pregnant wife bear invisible, lethal radiation exposure because those above them withheld information."
+      },
+      {
+        "label": "Self-sacrifice under compulsion and choice",
+        "note": "Volunteers wade into flooded basements and dig tunnels in heat, blurring the line between heroic choice and orders no one could refuse."
+      },
+      {
+        "label": "Invisible, delayed contamination",
+        "note": "The danger cannot be seen or felt in the moment, so harm is measured in bodies, evacuated towns and decades rather than in visible destruction."
+      },
+      {
+        "label": "Accountability staged as a trial",
+        "note": "A formal reckoning assigns blame to a few operators and managers while the deeper structure that produced them is only partly judged."
+      }
+    ],
+    "questions": [
+      "What is the cost of a society in which admitting error is more dangerous than the error itself?",
+      "When the truth will be punished, who is obliged to tell it, and at what personal price?",
+      "Can individual sacrifice redeem a catastrophe that was caused by systemic concealment?"
+    ],
+    "mood": [
+      {
+        "label": "Creeping dread",
+        "note": "Menace builds from things that cannot be seen, so even quiet rooms feel contaminated."
+      },
+      {
+        "label": "Bureaucratic suffocation",
+        "note": "Meetings, deflections and rehearsed denials generate a claustrophobic, airless tension."
+      },
+      {
+        "label": "Grief without catharsis",
+        "note": "Individual deaths, especially the slow decline of a young couple, are witnessed in full with little consolation."
+      },
+      {
+        "label": "Cold moral anger",
+        "note": "Indignation at avoidable harm is held in a restrained, procedural register rather than released in outbursts."
+      }
+    ],
+    "aesthetic": "Desaturated greys, greens and sickly browns under flat, overcast or fluorescent light, with Soviet-era interiors of concrete, worn wood and institutional furniture. The sound is built from recorded machinery of an actual power plant, so hum, clicks and drones replace conventional melody, and silence is tense. The tempo is deliberate, with dense, grimy detail and sudden, stark moments of physical horror.",
+    "narrative": "Opens with a character's aftermath and then loops back to the night of the explosion, then proceeds through five installments that move from the immediate crisis to containment, investigation and a final courtroom reckoning. Technical explanations are withheld until the end, when the sequence of errors is laid out as testimony, and the ending is a reckoning rather than a resolution, with the cost still unfolding.",
+    "world": "The Soviet Union in 1986 and the following years: a nuclear power plant, its planned company town, the Moscow ministries and the contaminated exclusion zone. It is a closed, hierarchical state where information is controlled and reputation outranks safety.",
+    "symbols": [
+      "Invisible radiation made audible as a crackling dosimeter",
+      "Black graphite fragments on a roof",
+      "Glowing sky above a town watching from a bridge",
+      "Water drained from a flooded basement",
+      "Telephones and official reports with edited numbers",
+      "A tape recorder holding a confession"
+    ],
+    "confidence": "medium",
+    "unsupported": [
+      "Dosimeter crackle and graphite on roof as recurring motifs come from general knowledge, not the supplied text.",
+      "The structure opening with an aftermath and looping back, and the final-installment explanation of the technical causes, come from general knowledge.",
+      "The visual palette (desaturated greys and greens, flat light) is inferred from general knowledge of the look.",
+      "Pregnancy of Lyudmilla and the slow decline of the couple come from general knowledge.",
+      "The tape recorder motif and edited numbers in reports come from general knowledge.",
+      "Miners working in extreme heat comes from general knowledge."
+    ]
+  }
+}

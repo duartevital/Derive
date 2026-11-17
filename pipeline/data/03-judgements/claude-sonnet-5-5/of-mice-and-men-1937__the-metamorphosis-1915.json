@@ -1,0 +1,25 @@
+{
+  "pair": "of-mice-and-men-1937__the-metamorphosis-1915",
+  "a": "of-mice-and-men-1937",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "What do you owe someone who cannot support himself? George keeps minding Lennie, whose strength he cannot control. Grete feeds her brother Gregor, the changed son, until her devotion wears thin.",
+    "evidence_a": "George's guardianship of Lennie, the strong, childlike man",
+    "evidence_b": "Grete feeding her transformed brother Gregor",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many stories about caring for a burdensome dependent would fit, and the two handle the burden in opposite ways, so the shared question is fairly broad.",
+    "spoiler": false
+  }
+}

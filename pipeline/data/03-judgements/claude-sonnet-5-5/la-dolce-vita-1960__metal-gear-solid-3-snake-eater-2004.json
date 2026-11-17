@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__metal-gear-solid-3-snake-eater-2004",
+  "a": "la-dolce-vita-1960",
+  "b": "metal-gear-solid-3-snake-eater-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Marcello's drift through Rome's empty nightlife and Naked Snake's loyalty-as-betrayal Cold War mission share only a vague disillusion, with no specific shared idea.",
+    "evidence_a": "Marcello, the tabloid reporter drifting through Rome's nights",
+    "evidence_b": "Naked Snake saluting the unmarked grave",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Hollow honours and disillusion appear in countless works, and the two settings and structures have nothing in common.",
+    "spoiler": false
+  }
+}

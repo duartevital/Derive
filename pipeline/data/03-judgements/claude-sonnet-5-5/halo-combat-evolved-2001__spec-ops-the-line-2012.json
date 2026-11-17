@@ -1,0 +1,25 @@
+{
+  "pair": "halo-combat-evolved-2001__spec-ops-the-line-2012",
+  "a": "halo-combat-evolved-2001",
+  "b": "spec-ops-the-line-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn a rescue mission into catastrophe, but Halo's ring is an external revelation and Spec Ops' is the protagonist's own guilt, so the shared idea stays at shooter-genre level.",
+    "evidence_a": "The ring that Master Chief seizes",
+    "evidence_b": "Walker's rescue mission in buried Dubai",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared \"mission goes wrong\" and creeping dread apply to many military stories and the works handle them in opposite ways.",
+    "spoiler": false
+  }
+}

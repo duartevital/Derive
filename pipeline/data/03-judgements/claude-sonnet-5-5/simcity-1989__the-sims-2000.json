@@ -1,0 +1,25 @@
+{
+  "pair": "simcity-1989__the-sims-2000",
+  "a": "simcity-1989",
+  "b": "the-sims-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Steering small people you cannot fully command. In SimCity, unseen residents choose whether to build based on power, traffic and crime. In The Sims, the household acts on its own needs but cannot pay bills until told.",
+    "evidence_a": "SimCity's unseen Sims who build or upgrade based on traffic, power and crime",
+    "evidence_b": "The Sims' household that acts on its own but cannot pay bills or find work until told",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "It is an obvious pairing from the same studio, and indirect control of autonomous agents is common to many management and sandbox games.",
+    "spoiler": false
+  }
+}

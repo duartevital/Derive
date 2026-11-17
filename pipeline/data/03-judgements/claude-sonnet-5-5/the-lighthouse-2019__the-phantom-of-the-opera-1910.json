@@ -1,0 +1,25 @@
+{
+  "pair": "the-lighthouse-2019__the-phantom-of-the-opera-1910",
+  "a": "the-lighthouse-2019",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared claustrophobic dread is generic Gothic confinement, and the other overlaps (a domineering older man, a hidden source of fear) are handled in unrelated ways, so the swap test fails.",
+    "evidence_a": "Two keepers in the storm-bound cottage on the rock",
+    "evidence_b": "The Phantom's lair under the opera house lake",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread and a possessive older man are shared by many Gothic works, so nothing here ties these two together specifically.",
+    "spoiler": false
+  }
+}

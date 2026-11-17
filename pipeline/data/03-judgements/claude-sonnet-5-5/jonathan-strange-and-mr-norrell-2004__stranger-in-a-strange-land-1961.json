@@ -1,0 +1,25 @@
+{
+  "pair": "jonathan-strange-and-mr-norrell-2004__stranger-in-a-strange-land-1961",
+  "a": "jonathan-strange-and-mr-norrell-2004",
+  "b": "stranger-in-a-strange-land-1961",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature an unusual figure unsettling a society, but one is a rationalist-versus-fairy magic fable in a cool Gothic tone and the other a warm talky satire about a founded religion, so no specific shared idea holds.",
+    "evidence_a": "Mr Norrell hoarding books of magic",
+    "evidence_b": "Valentine Michael Smith sharing water",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Dry wit and an outsider upsetting a society are too generic to justify a line.",
+    "spoiler": false
+  }
+}

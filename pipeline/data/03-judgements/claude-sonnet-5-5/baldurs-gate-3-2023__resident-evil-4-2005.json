@@ -1,0 +1,25 @@
+{
+  "pair": "baldurs-gate-3-2023__resident-evil-4-2005",
+  "a": "baldurs-gate-3-2023",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Leon and Ashley carry a mind-controlling parasite, so their mission is a race against bodily takeover. Baldur's Gate 3 puts a tadpole in the brain of every stranger in its party, which launches the same urgent hunt for a cure.",
+    "evidence_a": "The tadpole in each companion's brain driving the cure-seeking main thread",
+    "evidence_b": "Leon and Ashley's shared parasite, removed by a device at the end of the race",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Shared parasite infection is largely subject matter, and Baldur's Gate 3 treats the parasite as a source of power and moral choice while Resident Evil 4 treats it as a pure ticking clock.",
+    "spoiler": false
+  }
+}

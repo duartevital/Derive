@@ -1,0 +1,25 @@
+{
+  "pair": "baldurs-gate-3-2023__world-of-warcraft-2004",
+  "a": "baldurs-gate-3-2023",
+  "b": "world-of-warcraft-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is shared high-fantasy RPG territory with ancient evils and gods, and where they touch on death or structure they contrast rather than share an idea.",
+    "evidence_a": "Tadpole parasite in the brain",
+    "evidence_b": "Ghost running back to its corpse",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Both are fantasy RPGs, so any link drawn is genre overlap, or an opposition between permanent death and cheap death.",
+    "spoiler": false
+  }
+}

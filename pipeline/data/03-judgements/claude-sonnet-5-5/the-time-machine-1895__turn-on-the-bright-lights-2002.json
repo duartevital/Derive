@@ -1,0 +1,25 @@
+{
+  "pair": "the-time-machine-1895__turn-on-the-bright-lights-2002",
+  "a": "the-time-machine-1895",
+  "b": "turn-on-the-bright-lights-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Wells' sunlit surface hiding dread and the album's cool, ashen detachment share only a vague unease, with no specific shared structure, theme or question.",
+    "evidence_a": "The Eloi's sunlit garden above the underground Morlocks",
+    "evidence_b": "Glacial, ashen post-punk sound and the city at night",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "The moods differ in kind: Wells' dread is a creeping fear of predators, while the album's coolness is deliberate emotional distance.",
+    "spoiler": false
+  }
+}

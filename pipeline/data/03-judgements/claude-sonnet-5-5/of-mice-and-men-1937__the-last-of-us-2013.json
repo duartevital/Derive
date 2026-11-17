@@ -1,0 +1,25 @@
+{
+  "pair": "of-mice-and-men-1937__the-last-of-us-2013",
+  "a": "of-mice-and-men-1937",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does love excuse what a guardian decides alone for someone else? George watches over the childlike Lennie. Joel, hired to deliver Ellie, comes to protect her. Their stories turn on a final choice that cannot be judged cleanly.",
+    "evidence_a": "George, who watches over Lennie, the gentle giant who kills soft things",
+    "evidence_b": "Joel, the smuggler who comes to protect Ellie",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The shared idea rests on both endings, and the acts differ greatly: a mercy killing of the ward against a massacre and a lie that overrides the ward's choice.",
+    "spoiler": true
+  }
+}

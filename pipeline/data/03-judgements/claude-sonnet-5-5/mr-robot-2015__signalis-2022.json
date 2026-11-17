@@ -1,0 +1,25 @@
+{
+  "pair": "mr-robot-2015__signalis-2022",
+  "a": "mr-robot-2015",
+  "b": "signalis-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.865,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared disorientation and tenderness under cold menace fit many psychological thrillers, and the unreliable-mind link rests on Mr. Robot's late reveal about his father.",
+    "evidence_a": "Elliot's paranoid, fractured account",
+    "evidence_b": "Elster's dreamlike, shifting facility",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any psychological thriller with a lonely, disoriented protagonist would fit this line equally well.",
+    "spoiler": false
+  }
+}

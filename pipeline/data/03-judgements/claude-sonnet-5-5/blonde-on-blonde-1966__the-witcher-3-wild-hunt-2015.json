@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-on-blonde-1966__the-witcher-3-wild-hunt-2015",
+  "a": "blonde-on-blonde-1966",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.752,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a sprawling, immersive scale and a weary tone, which fits many long works, and the two share no specific idea beyond that.",
+    "evidence_a": "Double-length sequence of episodes with a joke opening and hymn-like close",
+    "evidence_b": "Geralt's long search across three regions with branching side contracts",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are sprawling and weary with dry humour, but that is generic and does not tie any concrete element on one side to the other.",
+    "spoiler": false
+  }
+}

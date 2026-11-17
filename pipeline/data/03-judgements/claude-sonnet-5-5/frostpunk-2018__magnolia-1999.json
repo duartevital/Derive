@@ -1,0 +1,25 @@
+{
+  "pair": "frostpunk-2018__magnolia-1999",
+  "a": "frostpunk-2018",
+  "b": "magnolia-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Frostpunk's survival-justified cruelty under a lone leader shares no specific idea with Magnolia's inherited parental damage and coincidence, beyond generic dread and moral weight.",
+    "evidence_a": "The generator city where child labour is offered as a practical law",
+    "evidence_b": "Exploited child quiz contestants on the televised programme",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Child exploitation appears in both, but it is a surface overlap with different framing and purpose.",
+    "spoiler": false
+  }
+}

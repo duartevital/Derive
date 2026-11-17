@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__turn-on-the-bright-lights-2002",
+  "a": "alien-1979",
+  "b": "turn-on-the-bright-lights-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel claustrophobic and cold, but this is a generic mood overlap, and Alien's ducts and acid-blooded creature have no real counterpart in the album's tightly wound studio sound.",
+    "evidence_a": "Nostromo's narrow ducts and compartments",
+    "evidence_b": "Pinched, tightly wound openings in the live-recorded sessions",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Claustrophobia and coldness fit countless works, and the link joins a physical trap to a musical texture without showing a shared idea.",
+    "spoiler": false
+  }
+}

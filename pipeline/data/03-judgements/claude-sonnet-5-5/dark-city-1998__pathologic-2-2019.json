@@ -1,0 +1,25 @@
+{
+  "pair": "dark-city-1998__pathologic-2-2019",
+  "a": "dark-city-1998",
+  "b": "pathologic-2-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel paranoid and unreal, but Dark City's engineered, memory-rewritten city and Pathologic 2's theatrical plague town work differently, so the shared mood is too generic to hold up.",
+    "evidence_a": "Pale men in long dark coats rearranging the city at midnight",
+    "evidence_b": "Theater stage and spotlight framing the plague town",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Disorientation and paranoia are common to many mystery and horror works, and the two works create them by different means.",
+    "spoiler": false
+  }
+}

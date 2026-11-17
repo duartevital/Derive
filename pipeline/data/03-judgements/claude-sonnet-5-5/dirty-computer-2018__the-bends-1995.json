@@ -1,0 +1,25 @@
+{
+  "pair": "dirty-computer-2018__the-bends-1995",
+  "a": "dirty-computer-2018",
+  "b": "the-bends-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat the body as damaged or malfunctioning, but Dirty Computer turns the label into pride while The Bends recoils from the flesh, so the handling is opposite and the link is only loose overlap.",
+    "evidence_a": "The \"dirty computer\" label turned into a badge",
+    "evidence_b": "Decompression sickness and the iron lung",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared sickness and machine imagery is surface resemblance, since one album celebrates the body and the other is disgusted by it.",
+    "spoiler": false
+  }
+}

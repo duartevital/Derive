@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__the-name-of-the-wind-2007",
+  "a": "la-dolce-vita-1960",
+  "b": "the-name-of-the-wind-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a warm calm broken by a sudden family death, but that is a common device, and the settings, aims and tones are otherwise unrelated.",
+    "evidence_a": "Steiner's calm home shattered by news of his family's death",
+    "evidence_b": "Kvothe's itinerant troupe wiped out on his return from an errand",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared sudden bereavement is a late reveal in one work and a generic tragic beat, so it does not justify a line.",
+    "spoiler": false
+  }
+}

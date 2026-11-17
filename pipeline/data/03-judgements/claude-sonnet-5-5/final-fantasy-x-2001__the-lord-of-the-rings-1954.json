@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-x-2001__the-lord-of-the-rings-1954",
+  "a": "final-fantasy-x-2001",
+  "b": "the-lord-of-the-rings-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared elegiac tone, warm fellowship and costly quest fit most epic fantasy journeys, and the specific links (a rigged pilgrimage versus a corrupting ring) are only reachable through late reveals.",
+    "evidence_a": "Yuna's pilgrimage with her guardians",
+    "evidence_b": "The Fellowship carrying the Ring",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Elegy, companionship and a quest with a heavy price describe nearly any epic fantasy, so the line would pass the swap test with many other works.",
+    "spoiler": false
+  }
+}

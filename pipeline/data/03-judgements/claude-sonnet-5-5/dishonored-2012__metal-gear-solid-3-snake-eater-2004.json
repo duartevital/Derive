@@ -1,0 +1,25 @@
+{
+  "pair": "dishonored-2012__metal-gear-solid-3-snake-eater-2004",
+  "a": "dishonored-2012",
+  "b": "metal-gear-solid-3-snake-eater-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn on betrayal by one's own side, but the betrayals work in opposite ways, and the MGS3 link rests on a late reveal. The shared stealth patience is just genre.",
+    "evidence_a": "The resistance poisoning the framed bodyguard",
+    "evidence_b": "The mentor's staged defection",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Betrayal by allies and stealth play are common across the genre, and the two betrayals differ in kind (real treachery versus staged loyalty).",
+    "spoiler": false
+  }
+}

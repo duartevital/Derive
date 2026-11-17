@@ -1,0 +1,25 @@
+{
+  "pair": "no-country-for-old-men-2007__the-lives-of-others-2006",
+  "a": "no-country-for-old-men-2007",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.863,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build slow suspense from silence and small sounds, but that is a common trait of restrained thrillers, and the themes (arbitrary violence versus surveillance and conscience) point in different directions.",
+    "evidence_a": "Chigurh's coin toss amid silence and wind",
+    "evidence_b": "Wiesler listening through headphones",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Silent, slow-burn tension is shared by many thrillers, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__resident-evil-4-2005",
+  "a": "alien-isolation-2014",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both are survival horror with double-crossing allies and corporate legacies, but Alien: Isolation is about helpless hiding from one unkillable hunter and Resident Evil 4 is about empowered fighting against coordinated swarms, so no specific shared idea holds.",
+    "evidence_a": "Motion tracker and locker hiding from the Alien",
+    "evidence_b": "Parasite-controlled villagers swarming the protagonist",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Betrayal by allies and corporate schemes appear in many horror games, and the moods are opposite (helpless stalking versus kinetic empowerment).",
+    "spoiler": false
+  }
+}

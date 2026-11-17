@@ -1,0 +1,25 @@
+{
+  "pair": "hotline-miami-2012__la-la-land-2016",
+  "a": "hotline-miami-2012",
+  "b": "la-la-land-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.774,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use saturated primary colours and music-driven rhythm, but this is a surface resemblance, and one is a blood-soaked paranoid thriller while the other is a bittersweet romance with no shared idea beyond the palette.",
+    "evidence_a": "Neon pinks and yellows with pulsing synth music",
+    "evidence_b": "Saturated primaries and brassy jazz numbers",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Saturated colour and a strong score are common across stylised works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

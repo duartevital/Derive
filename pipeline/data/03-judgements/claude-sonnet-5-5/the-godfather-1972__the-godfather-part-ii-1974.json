@@ -1,0 +1,25 @@
+{
+  "pair": "the-godfather-1972__the-godfather-part-ii-1974",
+  "a": "the-godfather-1972",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas, a protector who loses his family through power and the closing door on the wife, are one continuing story and its sequel, so the link is only the documented one.",
+    "evidence_a": "Michael shutting the door on Kay",
+    "evidence_b": "The closed door in Kay's face",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "This is a direct sequel with the same creators, so any shared idea is just continuity and not a new insight.",
+    "spoiler": false
+  }
+}

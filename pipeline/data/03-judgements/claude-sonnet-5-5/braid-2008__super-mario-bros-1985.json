@@ -1,0 +1,25 @@
+{
+  "pair": "braid-2008__super-mario-bros-1985",
+  "a": "braid-2008",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is the captive ever really reached? Mario crosses seven castles that each announce the princess is elsewhere. Tim, in Braid, chases his princess through six worlds while the telling leaves doubt about the chase.",
+    "evidence_a": "Braid's Tim pursuing the princess through six time-rule worlds",
+    "evidence_b": "Mario's seven decoy castles announcing the princess is elsewhere",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Braid is a well-known response to Mario, so the pairing is obvious, and Mario's deferral is a playful gag while Braid's doubt is moral.",
+    "spoiler": false
+  }
+}

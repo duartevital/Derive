@@ -1,0 +1,25 @@
+{
+  "pair": "sonic-the-hedgehog-1991__super-mario-bros-1985",
+  "a": "sonic-the-hedgehog-1991",
+  "b": "super-mario-bros-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Power here is only one hit deep. Sonic's gold rings scatter when he is struck and leave him exposed. Mario's growth mushroom buys the same single hit of protection, and a fall into a pit still erases it.",
+    "evidence_a": "Sonic's gold rings as a single-hit buffer",
+    "evidence_b": "Mario's growing mushroom and the pit that erases it",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "One-hit power-up buffers are a common platformer convention, and Sonic was openly designed as a rival to Mario, so the pairing is obvious.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "donnie-darko-2001__ubik-1969",
+  "a": "donnie-darko-2001",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Dread mixed with deadpan humour and unstable reality is common to many paranoid sci-fi works, and the self-help speaker and the Ubik spray handle commercial salvation in different ways.",
+    "evidence_a": "Jim Cunningham's fear-versus-love self-help doctrine",
+    "evidence_b": "Ubik aerosol spray can with sales-pitch section openings",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared mood of dread plus deadpan comedy fits countless paranoid sci-fi stories and does not need these two.",
+    "spoiler": false
+  }
+}

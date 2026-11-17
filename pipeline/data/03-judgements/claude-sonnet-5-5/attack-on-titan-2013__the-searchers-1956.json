@@ -1,0 +1,25 @@
+{
+  "pair": "attack-on-titan-2013__the-searchers-1956",
+  "a": "attack-on-titan-2013",
+  "b": "the-searchers-1956",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Eren vows revenge after a giant devours his mother. Ethan Edwards hunts his abducted niece for years, driven more by hatred than rescue. In both, the grievance feeds on itself until it outgrows its original goal.",
+    "evidence_a": "Eren's vow to avenge his mother's death",
+    "evidence_b": "Ethan Edwards' years-long hunt for the abducted Debbie",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Revenge-driven quests are common, and the Attack on Titan side only fully shows the outgrowing in later arcs, so the link leans on the shared revenge motif.",
+    "spoiler": false
+  }
+}

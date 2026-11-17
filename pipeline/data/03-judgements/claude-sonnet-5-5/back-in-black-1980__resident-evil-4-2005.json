@@ -1,0 +1,25 @@
+{
+  "pair": "back-in-black-1980__resident-evil-4-2005",
+  "a": "back-in-black-1980",
+  "b": "resident-evil-4-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.739,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix swagger with menace and drive, but that brash bravado is common to hard rock and pulp action, and no specific shared idea ties the album's mourning to the game's parasite plot.",
+    "evidence_a": "Back in Black's brash swagger over shadowed grief",
+    "evidence_b": "Resident Evil 4's pulpy, campy bravado",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Swagger over underlying dread is generic and fails the swap test.",
+    "spoiler": false
+  }
+}

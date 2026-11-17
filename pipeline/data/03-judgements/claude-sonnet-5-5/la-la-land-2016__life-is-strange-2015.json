@@ -1,0 +1,25 @@
+{
+  "pair": "la-la-land-2016__life-is-strange-2015",
+  "a": "la-la-land-2016",
+  "b": "life-is-strange-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end in wistful mourning for a path not taken, but that rests on endings, and the causes differ: ambition costing a romance versus a rewind power and a town-or-lover sacrifice.",
+    "evidence_a": "The wordless imagined alternate-history closing sequence",
+    "evidence_b": "The final two-way choice between the beloved and the town",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared bittersweet romance ending fits many works, and the link depends on both endings.",
+    "spoiler": false
+  }
+}

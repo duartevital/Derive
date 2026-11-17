@@ -1,0 +1,25 @@
+{
+  "pair": "blue-velvet-1986__deltarune-2018",
+  "a": "blue-velvet-1986",
+  "b": "deltarune-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Jeffrey hides in Dorothy's closet and watches what he should not see, so we watch with him. Kris, the silent hero we steer, holds a knife in the hidden route, and we feel implicated too.",
+    "evidence_a": "Jeffrey watching Dorothy from the closet",
+    "evidence_b": "Kris with the knife in the hidden route",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Complicity is built differently, since one is passive looking and the other is active control, and the hidden route is a minor part of Deltarune.",
+    "spoiler": false
+  }
+}

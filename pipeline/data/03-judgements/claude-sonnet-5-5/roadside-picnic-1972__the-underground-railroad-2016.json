@@ -1,0 +1,25 @@
+{
+  "pair": "roadside-picnic-1972__the-underground-railroad-2016",
+  "a": "roadside-picnic-1972",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a dry, grim tone and loss along a journey, but Roadside Picnic's indifferent alien litter and Underground Railroad's engineered human oppression share no specific idea beyond general bleakness.",
+    "evidence_a": "Redrick Schuhart's runs into the Zone",
+    "evidence_b": "Cora's state-by-state flight on the railroad",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dry tone, lost companions and an open ending are common to many bleak journey stories, so the link is generic.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-lord-of-the-rings-1954__watership-down-1972",
+  "a": "the-lord-of-the-rings-1954",
+  "b": "watership-down-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is mercy toward a dangerous enemy a weakness or the thing that saves you? Frodo's band lets the wretched Gollum live and follow them. Hazel's outcast rabbits keep choosing mercy toward the rival warrens that threaten them.",
+    "evidence_a": "Frodo's pity for Gollum",
+    "evidence_b": "Hazel's mercy toward rival warrens",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Mercy toward enemies is a common heroic motif, and this pairing is the obvious one for two famous English pastoral epics.",
+    "spoiler": false
+  }
+}

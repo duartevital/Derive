@@ -1,0 +1,25 @@
+{
+  "pair": "alien-1979__alien-isolation-2014",
+  "a": "alien-1979",
+  "b": "alien-isolation-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Who answers for the deaths when a company values the creature above its people? Nostromo's crew haggle over pay shares while Sevastopol Station rots under budget cuts. In both, a corporate order to keep the creature outweighs the crew.",
+    "evidence_a": "Nostromo's hauliers and the hidden corporate directive",
+    "evidence_b": "Sevastopol Station and the corporate order to protect the creature",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Both are in the same franchise, so the shared corporate betrayal is an inherited premise and not an independent idea.",
+    "spoiler": true
+  }
+}

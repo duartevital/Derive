@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__the-turn-of-the-screw-1898",
+  "a": "beyond-good-and-evil-2003",
+  "b": "the-turn-of-the-screw-1898",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a caretaker guarding orphaned children in an isolated house, but Jade's camera produces verifiable proof of a real conspiracy while the governess's certainty can never be confirmed, so the handling of evidence is opposite.",
+    "evidence_a": "Jade, who photographs evidence and cares for orphans at the lighthouse",
+    "evidence_b": "The governess, who alone sees the apparitions at Bly",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Orphans under a lone caretaker's guard is shared setup, not a shared idea, and the works treat truth and proof in opposite ways.",
+    "spoiler": false
+  }
+}

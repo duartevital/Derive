@@ -1,0 +1,25 @@
+{
+  "pair": "a-wrinkle-in-time-1962__super-mario-galaxy-2007",
+  "a": "a-wrinkle-in-time-1962",
+  "b": "super-mario-galaxy-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is cosmic travel with a star that sacrifices itself, but that is shared setting plus a late reveal in Mario, and the tones, structures and central ideas (love versus conformity, gravity and rebirth) do not match.",
+    "evidence_a": "Former star that sacrificed itself",
+    "evidence_b": "Star-shaped creatures leaping into the void",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Both only share a space-travel setting and a star-sacrifice motif that works differently in each, and the Mario side relies on the ending.",
+    "spoiler": false
+  }
+}

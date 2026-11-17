@@ -1,0 +1,25 @@
+{
+  "pair": "mellon-collie-and-the-infinite-sadness-1995__pornography-1982",
+  "a": "mellon-collie-and-the-infinite-sadness-1995",
+  "b": "pornography-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Mellon Collie is a farewell to youth, knotted up and put under the bed. Pornography was built as The Cure's ultimate statement to seal their dark phase. Both were made as if they were the last word.",
+    "evidence_a": "The knot tied around youth under the bed, and the soft goodnight close",
+    "evidence_b": "Conceived as The Cure's ultimate statement closing their dark phase",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The two sound opposite, one sprawling and ornate and the other claustrophobic, so the shared farewell framing is a matter of intent more than experience.",
+    "spoiler": false
+  }
+}

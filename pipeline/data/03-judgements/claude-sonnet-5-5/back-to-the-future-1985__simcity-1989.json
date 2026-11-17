@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__simcity-1989",
+  "a": "back-to-the-future-1985",
+  "b": "simcity-1989",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.745,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A scripted time-travel comedy about reshaping a family's past shares no specific idea with an open-ended city-planning sandbox, apart from loosely both involving changing outcomes.",
+    "evidence_a": "Marty engineering his parents' first kiss at the 1955 school dance",
+    "evidence_b": "The colour-coded zoning grid and unseen Sims",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "A critic might point to the shared idea of steering other people's lives, but it is too loose and differs in kind: a fixed-deadline plot versus an endless sandbox.",
+    "spoiler": false
+  }
+}

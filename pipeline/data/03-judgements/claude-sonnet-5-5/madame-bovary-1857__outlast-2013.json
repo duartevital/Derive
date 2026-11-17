@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__outlast-2013",
+  "a": "madame-bovary-1857",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both end bleakly with the undeserving or powerful unpunished, but that is a generic mood overlap, and Emma's boredom-driven debt in Normandy has no concrete counterpart in Outlast's night-vision horror.",
+    "evidence_a": "Emma's debts and the pharmacist's ribbon of honour",
+    "evidence_b": "Mount Massive Asylum and the night-vision camcorder",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Creeping dread and a bleak close appear in many works, so the link names no idea specific to these two.",
+    "spoiler": false
+  }
+}

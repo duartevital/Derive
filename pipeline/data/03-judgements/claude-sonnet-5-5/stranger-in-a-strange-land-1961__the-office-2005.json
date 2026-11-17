@@ -1,0 +1,25 @@
+{
+  "pair": "stranger-in-a-strange-land-1961__the-office-2005",
+  "a": "stranger-in-a-strange-land-1961",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.773,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Michael Valentine's calm outsider satire and the deadpan cringe of Michael Scott's office share only a loose comic wryness, and no specific idea ties the two together.",
+    "evidence_a": "Valentine Michael Smith's literal view of human customs",
+    "evidence_b": "Michael Scott's oblivious management at Dunder Mifflin Scranton",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both make familiar social behavior look absurd, but that is true of most satire and does not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2-2010__the-lord-of-the-rings-1954",
+  "a": "mass-effect-2-2010",
+  "b": "the-lord-of-the-rings-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Warm fellowship under dread and a quest against an ancient enemy are common to many epic adventures, and the profiles show no specific shared structure or question beyond that.",
+    "evidence_a": "The crew's quarters and quiet personal exchanges",
+    "evidence_b": "Meals, songs and homely rest during the journey",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Fellowship offsetting dread is true of nearly any party-based epic, so the line would pass the swap test with many other works.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "the-disintegration-loops-2002__the-godfather-part-ii-1974",
+  "a": "the-disintegration-loops-2002",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are warm, amber-toned and elegiac, but that is a broad shared mood. Nothing concrete links tape decay in a Brooklyn loft to a mobster's isolation, so the pairing fails the swap test.",
+    "evidence_a": "Warm sepia loops fraying into noise",
+    "evidence_b": "Amber interiors and mournful orchestral score",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Warm elegiac tone is shared by countless works, and the structures and subjects have nothing in common.",
+    "spoiler": false
+  }
+}

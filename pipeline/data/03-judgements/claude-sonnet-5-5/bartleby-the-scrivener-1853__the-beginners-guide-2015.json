@@ -1,0 +1,25 @@
+{
+  "pair": "bartleby-the-scrivener-1853__the-beginners-guide-2015",
+  "a": "bartleby-the-scrivener-1853",
+  "b": "the-beginners-guide-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you know a person who will not explain himself? Bartleby's employer keeps coaxing answers from a clerk who would prefer not to. Coda keeps reading despair into his absent friend's unfinished prototypes.",
+    "evidence_a": "The lawyer narrator and Bartleby's refrain \"I would prefer not to\"",
+    "evidence_b": "Coda's guided tour of his friend Davey's unfinished prototypes",
+    "specificity": 4,
+    "surprise": 4,
+    "critic_objection": "Bartleby's silence is a refusal to act while Davey's work is a refusal to be seen, so the parallel may blur two different kinds of withdrawal.",
+    "spoiler": false
+  }
+}

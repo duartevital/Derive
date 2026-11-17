@@ -1,0 +1,25 @@
+{
+  "pair": "dwarf-fortress-2006__succession-2018",
+  "a": "dwarf-fortress-2006",
+  "b": "succession-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark comedy with creeping dread, but that is a broad mood overlap, and the Dwarf Fortress workers are pitied while the Roy family is mostly disliked, so no specific shared idea holds.",
+    "evidence_a": "Darkly comic catastrophe of the fortress",
+    "evidence_b": "Cringing, acid comedy among the Roy family",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Dark comedy plus dread describes many works, and the two differ in setting, scale and who earns sympathy.",
+    "spoiler": false
+  }
+}

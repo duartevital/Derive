@@ -1,0 +1,25 @@
+{
+  "pair": "aquemini-1998__the-hound-of-the-baskervilles-1902",
+  "a": "aquemini-1998",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.694,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "An Atlanta hip-hop album about paired temperaments and a Victorian moor mystery about a hidden heir share no idea beyond loose duality, which fails the swap test.",
+    "evidence_a": "The player and poet pairing",
+    "evidence_b": "The spectral hound on the moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any connection, such as Holmes and Watson as a pair against the album's two voices, is superficial and not a shared idea.",
+    "spoiler": false
+  }
+}

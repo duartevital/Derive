@@ -1,0 +1,25 @@
+{
+  "pair": "heavy-rain-2010__the-sixth-sense-1999",
+  "a": "heavy-rain-2010",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The strongest link is a late twist that recasts a helper's earlier behaviour, which is common to many twist stories and would need a spoiler, while the guilt and grey autumn city overlaps are too generic.",
+    "evidence_a": "Scott Shelby, the investigator who is secretly burning evidence",
+    "evidence_b": "Malcolm Crowe, whose condition is hidden in plain view",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many twist thrillers withhold a truth about a trusted central figure, so this pairing says little that is particular to these two.",
+    "spoiler": false
+  }
+}

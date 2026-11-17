@@ -1,0 +1,25 @@
+{
+  "pair": "amnesiac-2001__thriller-1982",
+  "a": "amnesiac-2001",
+  "b": "thriller-1982",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.844,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "A celebrity's wife papers her windows with the photographs her harassers took. In Billie Jean, a star is hunted by obsessive admirers and a paternity accusation. Each turns fame's constant watching into private dread.",
+    "evidence_a": "Glasshouse windows papered with the harassers' photographs",
+    "evidence_b": "Billie Jean, the star hunted by obsessive admirers and a paternity accusation",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The treatments differ sharply, since one is a funeral-march lament and the other a strutting dance groove, and the Thriller profile never names Billie Jean directly.",
+    "spoiler": false
+  }
+}

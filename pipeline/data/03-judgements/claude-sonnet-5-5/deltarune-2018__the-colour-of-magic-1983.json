@@ -1,0 +1,25 @@
+{
+  "pair": "deltarune-2018__the-colour-of-magic-1983",
+  "a": "deltarune-2018",
+  "b": "the-colour-of-magic-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest idea is heroes moved by an unseen hand, but in The Colour of Magic the gods' board game is a late reveal, and the comic fantasy tone and unfinished endings are only shared category.",
+    "evidence_a": "Protagonist steered by the person at the controls",
+    "evidence_b": "Gods' board game over Rincewind and Twoflower",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link rests on a late reveal in one work and compares a meta-fictional player-control device with a literal divine game, which are handled very differently.",
+    "spoiler": false
+  }
+}

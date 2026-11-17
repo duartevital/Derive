@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__the-witcher-3-wild-hunt-2015",
+  "a": "born-in-the-usa-1984",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.785,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair weary melancholy with dry humour and treat small local stories as the core, but that is a loose shared tone and structure with no specific idea tying the veteran's homecoming to Geralt's search for Ciri.",
+    "evidence_a": "Self-contained character sketches such as the bar reunion",
+    "evidence_b": "Side contracts working like self-contained dark folk tales",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The overlap is generic weariness and episodic structure, which fits many albums and open-world games.",
+    "spoiler": false
+  }
+}

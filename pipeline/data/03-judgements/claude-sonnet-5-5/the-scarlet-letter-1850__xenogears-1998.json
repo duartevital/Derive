@@ -1,0 +1,25 @@
+{
+  "pair": "the-scarlet-letter-1850__xenogears-1998",
+  "a": "the-scarlet-letter-1850",
+  "b": "xenogears-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The red letter and the red machine share a color, but one is a public brand remade into dignity and the other marks a hidden personality, and the church themes differ too.",
+    "evidence_a": "Hester's scarlet letter",
+    "evidence_b": "the red machine of the alternate personality",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve religious institutions judging people, but that is a broad category, and the red color link is superficial.",
+    "spoiler": false
+  }
+}

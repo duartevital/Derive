@@ -1,0 +1,25 @@
+{
+  "pair": "kafka-on-the-shore-2002__post-1995",
+  "a": "kafka-on-the-shore-2002",
+  "b": "post-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.82,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only shared quality is playful strangeness, which many surreal works have, and the concrete elements (fish falling from the sky, trained moths) share no deeper idea.",
+    "evidence_a": "Fish raining from the sky and talking cats",
+    "evidence_b": "Trained moths carrying messages",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Whimsy beside dread is a generic trait of surreal art, and the two works handle it for different ends.",
+    "spoiler": false
+  }
+}

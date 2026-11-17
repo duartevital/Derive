@@ -1,0 +1,25 @@
+{
+  "pair": "anne-of-green-gables-1908__the-house-on-mango-street-1984",
+  "a": "anne-of-green-gables-1908",
+  "b": "the-house-on-mango-street-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center a girl's longing for a house that feels like home, but Anne's gabled farmhouse is a warm refuge she gains while Esperanza's dreamed white house marks lack, so the shared idea is mostly generic girlhood-and-home while mood, tone and structure diverge.",
+    "evidence_a": "The house with gables as first real home",
+    "evidence_b": "The run-down brick house versus the dreamed white house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The pairing only matches on a girl wanting a home, and the works treat that in opposite ways, so it is a loose category link.",
+    "spoiler": false
+  }
+}

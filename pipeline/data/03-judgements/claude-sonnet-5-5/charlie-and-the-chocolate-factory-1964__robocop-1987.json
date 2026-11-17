@@ -1,0 +1,25 @@
+{
+  "pair": "charlie-and-the-chocolate-factory-1964__robocop-1987",
+  "a": "charlie-and-the-chocolate-factory-1964",
+  "b": "robocop-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared gleeful cruelty toward comeuppance is a generic dark-comedy trait, and the cartoonish non-fatal punishments of the factory tour differ in kind from the torture and gore of the corporate satire.",
+    "evidence_a": "The mocking chorus of tiny workers after each child's downfall",
+    "evidence_b": "Parody news and advertisement breaks over graphic gore",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Cheerful mockery alongside cruelty appears in countless satires, so the link is only a loose tonal resemblance.",
+    "spoiler": false
+  }
+}

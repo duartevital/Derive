@@ -1,0 +1,25 @@
+{
+  "pair": "the-lives-of-others-2006__the-name-of-the-rose-1980",
+  "a": "the-lives-of-others-2006",
+  "b": "the-name-of-the-rose-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve authority policing culture and secret records, but that is shared subject matter, and the stories handle it differently: one is a watcher's moral change, the other a detective's failed pattern-hunt.",
+    "evidence_a": "Wiesler's file on the playwright",
+    "evidence_b": "The forbidden library and lost book on comedy",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The link is only a generic one about oppressive control of knowledge and does not pass the swap test.",
+    "spoiler": false
+  }
+}

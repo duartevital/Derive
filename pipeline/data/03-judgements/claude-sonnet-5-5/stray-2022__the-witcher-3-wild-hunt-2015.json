@@ -1,0 +1,25 @@
+{
+  "pair": "stray-2022__the-witcher-3-wild-hunt-2015",
+  "a": "stray-2022",
+  "b": "the-witcher-3-wild-hunt-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Stray's wordless cat in a neon robot city and The Witcher 3's weary monster hunter share only melancholy and wandering, which fits many open-ended adventures, so no specific shared idea holds.",
+    "evidence_a": "The cat exploring the abandoned neon city",
+    "evidence_b": "Geralt's search for Ciri across ruined regions",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both are games with a lonely traveler and small kindnesses amid ruin, but that is generic and fails the swap test.",
+    "spoiler": false
+  }
+}

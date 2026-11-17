@@ -1,0 +1,25 @@
+{
+  "pair": "detroit-become-human-2018__fullmetal-alchemist-brotherhood-2009",
+  "a": "detroit-become-human-2018",
+  "b": "fullmetal-alchemist-brotherhood-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlaps are broad (artificial or non-original bodies, state-sanctioned atrocity, urgent pacing), and Detroit's focus on android personhood and nonviolent versus violent rebellion has no matching concrete idea in Fullmetal Alchemist's equivalent-exchange quest.",
+    "evidence_a": "Kara, a housekeeper protecting a child who is manufactured",
+    "evidence_b": "Alphonse, a soul held in an empty suit of armour",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Alphonse's soul in armour and Detroit's androids both pose whether personhood survives in a non-human body, but the profiles frame FMA around the price of restoration, not personhood.",
+    "spoiler": false
+  }
+}

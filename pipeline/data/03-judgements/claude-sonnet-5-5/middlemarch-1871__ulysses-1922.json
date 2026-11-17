@@ -1,0 +1,25 @@
+{
+  "pair": "middlemarch-1871__ulysses-1922",
+  "a": "middlemarch-1871",
+  "b": "ulysses-1922",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does an ordinary life deserve the attention we give legends? Dorothea Brooke, a saint born in the wrong century, and Leopold Bloom, whose day of errands echoes Odysseus's voyage, are both given epic weight without an epic stage.",
+    "evidence_a": "Dorothea, cast as a would-be saint with no social form for her ardour",
+    "evidence_b": "Bloom's single Dublin day mapped onto Odysseus's voyage",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Middlemarch laments the lack of an epic outlet with sympathetic irony while Ulysses mock-heroically deflates the epic, so the shared question is handled in opposite ways and the pairing is a familiar Victorian to modernist one.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "life-of-pi-2001__lost-2004",
+  "a": "life-of-pi-2001",
+  "b": "lost-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The faith-versus-proof link is real but loose, since Pi's choice between two stories rests on a late reveal and Lost's Jack versus Locke is a different debate about leadership.",
+    "evidence_a": "Pi's two competing accounts and his closing choice",
+    "evidence_b": "Jack versus Locke over the hatch and button",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Faith versus reason among castaways fits many survival stories, and the Pi side depends on its ending.",
+    "spoiler": false
+  }
+}

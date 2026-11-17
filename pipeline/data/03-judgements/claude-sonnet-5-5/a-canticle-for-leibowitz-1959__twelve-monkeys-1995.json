@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__twelve-monkeys-1995",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "twelve-monkeys-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a fatalistic post-apocalyptic doom, but A's repeating historical cycle and B's closed time loop are different mechanisms, and the misread-signs echo is too loose to hold.",
+    "evidence_a": "Monks venerating a shopping list and blueprint they cannot read",
+    "evidence_b": "The graffiti slogan and the false bioterrorist lead",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Fatalism after a catastrophe fits many post-apocalyptic works, and the two fates work in unrelated ways.",
+    "spoiler": false
+  }
+}

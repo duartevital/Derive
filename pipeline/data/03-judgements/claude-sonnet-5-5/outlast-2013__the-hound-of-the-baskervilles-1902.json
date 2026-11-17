@@ -1,0 +1,25 @@
+{
+  "pair": "outlast-2013__the-hound-of-the-baskervilles-1902",
+  "a": "outlast-2013",
+  "b": "the-hound-of-the-baskervilles-1902",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build dread in a remote, gloomy place, but that is shared genre and setting, and the profiles show no specific idea in common, since Outlast's helpless flight and Baskervilles' rational detection point in opposite directions.",
+    "evidence_a": "Night-vision camcorder in the dark asylum",
+    "evidence_b": "Baying hound and fog on the moor",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any pair of horror or gothic works with a remote, dark setting would fit this same line.",
+    "spoiler": false
+  }
+}

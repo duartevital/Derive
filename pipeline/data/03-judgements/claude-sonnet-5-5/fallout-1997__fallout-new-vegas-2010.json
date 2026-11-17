@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__fallout-new-vegas-2010",
+  "a": "fallout-1997",
+  "b": "fallout-new-vegas-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.832,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared errand that widens into a larger conflict, with reputation and no clearly right route, is mostly series and genre inheritance, so it adds little beyond the obvious franchise link.",
+    "evidence_a": "The failed water chip errand",
+    "evidence_b": "The courier's stolen platinum chip",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any open-world RPG from the same series would share these traits, so the line tells nobody anything new.",
+    "spoiler": false
+  }
+}

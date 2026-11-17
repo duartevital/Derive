@@ -1,0 +1,25 @@
+{
+  "pair": "avatar-the-last-airbender-2005__fire-emblem-three-houses-2019",
+  "a": "avatar-the-last-airbender-2005",
+  "b": "fire-emblem-three-houses-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Are young people answerable for a war they were raised to fight? Fire Nation schoolchildren in Avatar are taught conquest as proud history. Garreg Mach's officers' academy trains heirs of three rival nations who will command opposing armies.",
+    "evidence_a": "Indoctrinated Fire Nation schoolchildren, and Zuko, a prince shaped by his nation's war",
+    "evidence_b": "Garreg Mach officers' academy training heirs of three rival nations",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Avatar asks about children of the aggressor empire, while Fire Emblem asks about a teacher's responsibility and rival factions, so the shared question is looser than it sounds.",
+    "spoiler": false
+  }
+}

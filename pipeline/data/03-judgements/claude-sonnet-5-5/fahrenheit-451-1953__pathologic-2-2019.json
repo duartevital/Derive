@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__pathologic-2-2019",
+  "a": "fahrenheit-451-1953",
+  "b": "pathologic-2-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.771,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a society in decay and a protagonist who awakens to complicity, but that is generic, and the concrete elements (book-burning and numbing screens versus an epidemic, theater and ritual) share no specific idea.",
+    "evidence_a": "Montag, a fireman who burns books",
+    "evidence_b": "The Haruspex, who must triage a plague-struck steppe town",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any dystopian or plague story pairs this loosely, so the link would fail the swap test.",
+    "spoiler": false
+  }
+}

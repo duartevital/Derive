@@ -1,0 +1,25 @@
+{
+  "pair": "the-road-2006__the-terminator-1984",
+  "a": "the-road-2006",
+  "b": "the-terminator-1984",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve dread and a parent's duty to a child's survival in a ruined future, but that is shared apocalypse territory, and the Terminator's time loop and machine pursuer have no counterpart in the road journey.",
+    "evidence_a": "The father and boy carrying 'the fire'",
+    "evidence_b": "Sarah recording messages for her unborn son",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared idea is generic post-apocalyptic survival and dread, and the parental link is only incidental in The Terminator.",
+    "spoiler": false
+  }
+}

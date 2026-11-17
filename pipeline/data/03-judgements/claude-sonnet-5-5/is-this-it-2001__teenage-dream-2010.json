@@ -1,0 +1,25 @@
+{
+  "pair": "is-this-it-2001__teenage-dream-2010",
+  "a": "is-this-it-2001",
+  "b": "teenage-dream-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both ask whether a polished surface can carry feeling, but one is raw and dry and the other glossy and maximal, so the shared question is generic to hook-driven pop and rock albums.",
+    "evidence_a": "Restrained, unadorned surface of Is This It",
+    "evidence_b": "Engineered, formula-abiding gloss of Teenage Dream",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nearly any hook-led album with a late melancholic turn and wry tone fits this description, and the two sounds are opposites.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "achtung-baby-1991__revolver-1966",
+  "a": "achtung-baby-1991",
+  "b": "revolver-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both use studio-processed, distorted voices, but that is a shared production technique, and the aims differ (ironic masks and a night-out arc versus godlike ego dissolution in an eclectic collection).",
+    "evidence_a": "Voices doubled across octaves and distorted, like characters in masks",
+    "evidence_b": "A voice filtered to sound godlike",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many reinvention albums that lean on studio effects would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "are-you-experienced-1967__max-payne-2001",
+  "a": "are-you-experienced-1967",
+  "b": "max-payne-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix dark content with energetic drive and touch on drugged dream states, but this is loose category overlap, and the concrete elements (Purple Haze's dream versus Max's forced drug flashbacks) do different things.",
+    "evidence_a": "Dark lyrics delivered with bright, energetic drive",
+    "evidence_b": "Max Payne's drugged replays of the murder night",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea is generic: many works pair gloom with energy, and drug imagery means very different things on each side.",
+    "spoiler": false
+  }
+}

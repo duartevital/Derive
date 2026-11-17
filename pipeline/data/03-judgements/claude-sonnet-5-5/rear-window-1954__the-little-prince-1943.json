@@ -1,0 +1,25 @@
+{
+  "pair": "rear-window-1954__the-little-prince-1943",
+  "a": "rear-window-1954",
+  "b": "the-little-prince-1943",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Jeff's surveillance of his neighbors and the Little Prince's tamed rose both involve loving or seeing others, but the works treat sight and attachment in unrelated ways, so any link would be forced.",
+    "evidence_a": "Jeff watching the courtyard windows",
+    "evidence_b": "The rose under a glass globe",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both touch on commitment and on loneliness, but that is generic and the tone, method and stakes differ completely.",
+    "spoiler": false
+  }
+}

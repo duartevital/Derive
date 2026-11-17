@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__us-2019",
+  "a": "bioshock-2007",
+  "b": "us-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Jack in BioShock and Adelaide in Us carry a life story that is not what it seems. A late reveal recasts their earlier obedience and sympathy as something installed in them by others.",
+    "evidence_a": "Jack, whose fabricated past and hypnotic trigger phrase are withheld",
+    "evidence_b": "Adelaide, whose survivor story is overturned in the final moments",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Late identity twists are common in thrillers, and the mechanisms differ: conditioning by a controller versus a usurped life.",
+    "spoiler": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__prey-2017",
+  "a": "back-to-the-future-1985",
+  "b": "prey-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The pair shares only loose ideas such as altered identity and a changed ending, and nothing concrete links Marty's trip to the 1950s with Morgan's wiped memory on Talos I in a way that would fail the swap test.",
+    "evidence_a": "Marty fading from the photograph",
+    "evidence_b": "Memory-wiping neuromod implants",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a threat to the self, but the tone, stakes and mechanics are so different that the link is only a vague category match.",
+    "spoiler": false
+  }
+}

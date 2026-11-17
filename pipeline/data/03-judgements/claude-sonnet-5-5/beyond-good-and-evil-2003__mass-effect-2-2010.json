@@ -1,0 +1,25 @@
+{
+  "pair": "beyond-good-and-evil-2003__mass-effect-2-2010",
+  "a": "beyond-good-and-evil-2003",
+  "b": "mass-effect-2-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The abducting enemy and the cliffhanger ending are shared plot features, but the works handle them differently, with Jade's camera exposing a lie and Shepard's recruited squad weighing a deal with Cerberus.",
+    "evidence_a": "Jade's camera exposing the Alpha Sections' collusion",
+    "evidence_b": "Shepard working for Cerberus to stop the abducting Collectors",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Abducted populations and an unresolved threat are common sci-fi tropes, and the two works differ in tone and in what they ask of the protagonist.",
+    "spoiler": false
+  }
+}

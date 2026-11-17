@@ -1,0 +1,25 @@
+{
+  "pair": "blood-on-the-tracks-1975__let-it-bleed-1969",
+  "a": "blood-on-the-tracks-1975",
+  "b": "let-it-bleed-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlaps are surface motifs (blood, storm shelter, roots-based sound), while one is an intimate personal breakup record and the other a record of public dread, so no specific shared idea holds.",
+    "evidence_a": "Blood on railway tracks",
+    "evidence_b": "Blood and shelter from a storm",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Shared blood and storm imagery is a coincidence of titles and symbols, not a shared idea.",
+    "spoiler": false
+  }
+}

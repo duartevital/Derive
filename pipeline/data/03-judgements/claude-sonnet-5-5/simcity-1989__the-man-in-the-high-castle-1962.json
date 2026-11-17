@@ -1,0 +1,25 @@
+{
+  "pair": "simcity-1989__the-man-in-the-high-castle-1962",
+  "a": "simcity-1989",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.759,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "SimCity is about steering a city through conditions, while The Man in the High Castle is about authenticity and conscience under empire, so no concrete shared idea survives the swap test.",
+    "evidence_a": "Sims whose choices the planner can only nudge",
+    "evidence_b": "Counterfeit antiques and the book of divination",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any link, such as fragile order or fate versus control, is a loose abstraction that fits many other works.",
+    "spoiler": false
+  }
+}

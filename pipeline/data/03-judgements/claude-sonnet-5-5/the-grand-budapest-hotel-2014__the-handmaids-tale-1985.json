@@ -1,0 +1,25 @@
+{
+  "pair": "the-grand-budapest-hotel-2014__the-handmaids-tale-1985",
+  "a": "the-grand-budapest-hotel-2014",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use framing devices and a creeping authoritarian takeover, but the frames do different jobs (nostalgic retelling versus scholarly doubt) and the tones and aesthetics diverge, so the link rests on shared category and a late coda.",
+    "evidence_a": "Nested retellings framing Gustave's story",
+    "evidence_b": "Offred's account and the academic coda",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Nested framing and fascism in the background are common across many works, and the two frames serve opposite purposes.",
+    "spoiler": false
+  }
+}

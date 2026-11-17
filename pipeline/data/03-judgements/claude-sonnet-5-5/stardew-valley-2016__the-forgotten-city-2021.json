@@ -1,0 +1,25 @@
+{
+  "pair": "stardew-valley-2016__the-forgotten-city-2021",
+  "a": "stardew-valley-2016",
+  "b": "the-forgotten-city-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use a repeating day and a small cast of townspeople, but Stardew Valley's loop is cosy accumulation of chores while The Forgotten City's is a tense investigation, so the shared structure is only generic.",
+    "evidence_a": "Stardew Valley's daily energy reset and 28-day seasons",
+    "evidence_b": "The Forgotten City's repeating day with kept knowledge",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The day-loop similarity is superficial, since one is a relaxed open-ended routine and the other a mystery on a clock.",
+    "spoiler": false
+  }
+}

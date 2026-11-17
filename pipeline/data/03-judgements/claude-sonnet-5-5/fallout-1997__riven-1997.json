@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__riven-1997",
+  "a": "fallout-1997",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send a lone outsider on an errand into an open world with scattered clues, but that is a generic game structure, and their moods differ sharply, with Fallout's hard deadline against Riven's unlimited patient time.",
+    "evidence_a": "Vault dweller's water chip errand with a day countdown",
+    "evidence_b": "Explorer sent to Riven's islands with a short briefing",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared structure of a briefed outsider exploring with fragmentary clues fits countless adventure and role-playing games.",
+    "spoiler": false
+  }
+}

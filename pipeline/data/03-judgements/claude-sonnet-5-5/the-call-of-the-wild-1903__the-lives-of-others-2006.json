@@ -1,0 +1,25 @@
+{
+  "pair": "the-call-of-the-wild-1903__the-lives-of-others-2006",
+  "a": "the-call-of-the-wild-1903",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.812,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a protagonist remade by circumstance, but Buck is stripped down to instinct while Wiesler is awakened to conscience, so the shared idea is only a generic transformation arc.",
+    "evidence_a": "Buck, the pampered dog stripped back to instinct",
+    "evidence_b": "Wiesler, the secret-police listener changed by overheard art",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The two changes run in opposite directions, toward savagery and toward compassion, so the link rests on a vague notion of being changed.",
+    "spoiler": false
+  }
+}

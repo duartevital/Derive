@@ -1,0 +1,25 @@
+{
+  "pair": "the-gunslinger-1982__uncharted-2-among-thieves-2009",
+  "a": "the-gunslinger-1982",
+  "b": "uncharted-2-among-thieves-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a pursuit of a goal that corrupts, but the Gunslinger's grim obsession and abandoned child share nothing specific with Uncharted 2's playful treasure hunt and sap, so it is only generic quest structure.",
+    "evidence_a": "Roland's pursuit of the man in black at the cost of the boy Jake",
+    "evidence_b": "Nathan Drake's hunt for the sap of the tree of life",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The quest-corrupts-the-seeker idea fits many adventure stories, and the moods and tones are opposite.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "american-beauty-1999__graceland-1986",
+  "a": "american-beauty-1999",
+  "b": "graceland-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a pleasant surface with dread underneath, but that is a common tonal habit, and the concrete elements (a suburban street's cage versus apartheid-era songs) do not meet on a shared idea.",
+    "evidence_a": "Neat suburban lawns with foreboding narration",
+    "evidence_b": "Bright major-key rhythms over lines about hunger and violence",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Buoyant surface over darkness describes countless works, so the link would not fail the swap test.",
+    "spoiler": false
+  }
+}

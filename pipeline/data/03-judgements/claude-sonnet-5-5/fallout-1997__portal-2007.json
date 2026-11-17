@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__portal-2007",
+  "a": "fallout-1997",
+  "b": "portal-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Cheerful reassurance laid over catastrophe makes amusement and unease arrive together. Fallout's smiling vault mascot grins over a nuclear wasteland. Portal's GLaDOS chirpily promises cake while her tests turn lethal.",
+    "evidence_a": "The smiling vault mascot and Atomic Age cheer over a nuclear wasteland",
+    "evidence_b": "GLaDOS's chirpy voice promising cake during lethal tests",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Cheerful-over-grim satire is a common dark comedy device, and the pairing of these two games is fairly obvious.",
+    "spoiler": false
+  }
+}

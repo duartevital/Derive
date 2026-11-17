@@ -1,0 +1,25 @@
+{
+  "pair": "mellon-collie-and-the-infinite-sadness-1995__solaris-1972",
+  "a": "mellon-collie-and-the-infinite-sadness-1995",
+  "b": "solaris-1972",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are melancholy, but Mellon Collie's operatic, self-dramatizing teenage sorrow and Solaris's slow, haunted grief over a replica of a dead wife are different in kind, so the link is only a shared general sadness.",
+    "evidence_a": "Operatic adolescent melancholy and the closing farewell",
+    "evidence_b": "Haunted melancholy around the replica of the dead wife",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Sadness and farewell are generic, and the works handle them in opposite ways: one is loud and abundant, the other is sparse and still.",
+    "spoiler": false
+  }
+}

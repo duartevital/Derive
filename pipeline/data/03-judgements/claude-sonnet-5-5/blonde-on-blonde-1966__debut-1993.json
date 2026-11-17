@@ -1,0 +1,25 @@
+{
+  "pair": "blonde-on-blonde-1966__debut-1993",
+  "a": "blonde-on-blonde-1966",
+  "b": "debut-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both mix clashing musical cultures in a sequence of separate pieces, but that describes many albums, and the moods differ: Blonde on Blonde is weary entrapment, Debut is bubbling euphoria.",
+    "evidence_a": "New York sensibility with Nashville session players",
+    "evidence_b": "Icelandic vocalist absorbing London club culture",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Genre hybridity and episodic album structure are too common to justify a line.",
+    "spoiler": false
+  }
+}

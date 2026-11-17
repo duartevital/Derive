@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__the-truman-show-1998",
+  "a": "back-to-the-future-1985",
+  "b": "the-truman-show-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.789,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "The shared picket-fence pastel suburb is setting and look common to many works, and the idea of people arranging others' lives is too loosely matched to hold up.",
+    "evidence_a": "Hill Valley's 1955 picket-fence suburb",
+    "evidence_b": "Seahaven's pastel picket-fence suburb",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Marty staging his parents' romance and Christof staging Truman's life are different acts with opposite moral weight, so the link is a stretch.",
+    "spoiler": false
+  }
+}

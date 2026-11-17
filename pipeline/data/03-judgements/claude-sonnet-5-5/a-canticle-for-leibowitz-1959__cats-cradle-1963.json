@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__cats-cradle-1963",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "cats-cradle-1963",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is knowledge worth keeping when people may use it to end the world? The monks of Leibowitz's abbey guard a blueprint they cannot read. Dr. Hoenikker treats ice-nine as a mere puzzle.",
+    "evidence_a": "Monks copying and illuminating Leibowitz's blueprint without understanding it",
+    "evidence_b": "Dr. Hoenikker treating ice-nine as a puzzle",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is the obvious Cold War satire comparison, and the two framings differ: one asks whether to preserve knowledge, the other who answers for discovering it.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "signalis-2022__stray-2022",
+  "a": "signalis-2022",
+  "b": "stray-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair tender sorrow with sudden menace in abandoned machine-made places, but that blend is common in melancholy sci-fi games, and the settings, tone and structures otherwise differ.",
+    "evidence_a": "Signalis's quiet love story beneath corrupted figures",
+    "evidence_b": "Stray's kind robots and swarming Zurks",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared tender-grief-under-dread mood fits many post-apocalyptic games, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "little-nightmares-2017__outlast-2013",
+  "a": "little-nightmares-2017",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared helpless, hide-and-flee dread with a small light source is the stock stealth-horror template, so it would hold for Amnesia or Alien: Isolation just as well.",
+    "evidence_a": "Six's lighter in the dark vessel",
+    "evidence_b": "Miles's night-vision camcorder with draining batteries",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both are unarmed stealth horror games about hiding from larger hunters, which is a genre convention and not a distinct shared idea.",
+    "spoiler": false
+  }
+}

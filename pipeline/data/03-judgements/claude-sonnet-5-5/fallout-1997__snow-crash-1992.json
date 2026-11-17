@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__snow-crash-1992",
+  "a": "fallout-1997",
+  "b": "snow-crash-1992",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair cheerful satire with collapse, but that is a broad dark-comedy trait, and the Vault mascot and Snow Crash's franchise nations and mind-hijacking language do not share a specific mechanism.",
+    "evidence_a": "Smiling vault mascot over a nuclear wasteland",
+    "evidence_b": "Franchise nations and quadrillion-dollar small bills",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Satirical cheer over collapse fits many post-apocalyptic and cyberpunk works, so the line would hold for countless swaps.",
+    "spoiler": false
+  }
+}

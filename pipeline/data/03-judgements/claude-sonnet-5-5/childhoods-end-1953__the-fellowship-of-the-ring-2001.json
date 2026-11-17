@@ -1,0 +1,25 @@
+{
+  "pair": "childhoods-end-1953__the-fellowship-of-the-ring-2001",
+  "a": "childhoods-end-1953",
+  "b": "the-fellowship-of-the-ring-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general elegiac tone and a sense of an age ending, which fits many epics, while the concrete elements (alien overseers, merging children, a cursed ring, a fellowship) share no specific idea.",
+    "evidence_a": "The Overlords' ships hovering over cities",
+    "evidence_b": "The ring and the fellowship's journey",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both close on an elegiac note about a passing age, but that is too generic to justify a line.",
+    "spoiler": false
+  }
+}

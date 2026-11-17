@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__yume-nikki-2004",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "yume-nikki-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both offer aimless, curious wandering through a strange world, but that is true of many exploration games, and Morrowind's politics, prophecy and faction sprawl have little in common with Yume Nikki's silent, plotless solitude.",
+    "evidence_a": "Released prisoner free to wander Vvardenfell",
+    "evidence_b": "Silent dreamer wandering the hub of doors",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared freedom to wander is a feature of any open exploration game, so swapping in another one leaves the line true.",
+    "spoiler": false
+  }
+}

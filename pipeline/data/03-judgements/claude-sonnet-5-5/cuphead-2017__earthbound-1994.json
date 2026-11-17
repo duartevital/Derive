@@ -1,0 +1,25 @@
+{
+  "pair": "cuphead-2017__earthbound-1994",
+  "a": "cuphead-2017",
+  "b": "earthbound-1994",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Cuphead's smiling rubber hose cartoon and big band swing play over a soul bargain with the Devil. EarthBound's bright comic strip look and sunny pop sit beside walking nooses and an apocalypse of hatred. Cheer and dread share one space.",
+    "evidence_a": "Cuphead's swing score and rubber hose cartoon over the Devil's soul contracts",
+    "evidence_b": "EarthBound's sunny pop and cartoon look beside walking nooses and cosmic hatred",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Cheerful surface over dark content is a common pattern, and the two tones differ: Cuphead's menace is lethal danger and damnation while EarthBound's is incomprehensible cosmic hatred.",
+    "spoiler": false
+  }
+}

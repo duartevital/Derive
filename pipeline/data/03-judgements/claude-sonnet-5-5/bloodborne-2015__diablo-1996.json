@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__diablo-1996",
+  "a": "bloodborne-2015",
+  "b": "diablo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlap is a gothic descent where corrupt church authority and a slayer who absorbs the evil, but Diablo's version rests on its ending and the rest fits many dark fantasy games.",
+    "evidence_a": "Hunters consumed by bloodlust in Yharnam",
+    "evidence_b": "Hero binding the demon into their forehead",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Dark Souls or Castlevania would fit the same gothic descent and corrupted church framing equally well.",
+    "spoiler": false
+  }
+}

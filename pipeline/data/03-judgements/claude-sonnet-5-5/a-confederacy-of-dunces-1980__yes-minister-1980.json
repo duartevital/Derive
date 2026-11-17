@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__yes-minister-1980",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "yes-minister-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Ignatius's ornate speech is self-deluding bluster, while Sir Humphrey's circular eloquence is a calculated tool of institutional obstruction, so the resemblance stays at the surface of florid talk.",
+    "evidence_a": "Ignatius's pompous medieval declamation",
+    "evidence_b": "Sir Humphrey's circular jargon-laden speeches",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The only shared trait is comic verbosity, and the purposes behind it (self-deception versus strategic concealment) are opposite.",
+    "spoiler": false
+  }
+}

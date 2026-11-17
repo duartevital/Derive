@@ -1,0 +1,25 @@
+{
+  "pair": "strange-case-of-dr-jekyll-and-mr-hyde-1886__the-phantom-of-the-opera-1910",
+  "a": "strange-case-of-dr-jekyll-and-mr-hyde-1886",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both tell a rumour-and-documents investigation around a hidden monster, but that is a general Gothic pattern, and the monsters' origins differ (self-concealment versus rejection by others).",
+    "evidence_a": "Mr Utterson-style investigation through rumours, a will and sealed letters",
+    "evidence_b": "Narrator assembling testimony and rumours about the Phantom",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared investigative frame with a late backstory fits Dracula and many other Gothic novels equally well.",
+    "spoiler": false
+  }
+}

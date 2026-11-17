@@ -1,0 +1,25 @@
+{
+  "pair": "a-wizard-of-earthsea-1968__matilda-1988",
+  "a": "a-wizard-of-earthsea-1968",
+  "b": "matilda-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a gifted young protagonist with a special power, but Ged's power is a proud transgression needing restraint while Matilda's is a quiet weapon against tyranny, so the handling and tone are opposite.",
+    "evidence_a": "Ged, whose pride raises a dead spirit",
+    "evidence_b": "Matilda, who moves objects by will",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both turn on a gifted child whose power is only a shared genre trope, not a shared idea.",
+    "spoiler": false
+  }
+}

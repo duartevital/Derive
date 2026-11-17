@@ -1,0 +1,25 @@
+{
+  "pair": "the-matrix-1999__the-moon-is-a-harsh-mistress-1966",
+  "a": "the-matrix-1999",
+  "b": "the-moon-is-a-harsh-mistress-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature rebels against a controlling system and a deception, but the deceivers differ (machines fooling captives versus rebels fooling an enemy), and the machine roles are opposite, so the link is only generic science fiction rebellion.",
+    "evidence_a": "The simulation built by machines to pacify farmed humans",
+    "evidence_b": "The fabricated chairman and staged messages of the lunar revolt",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Deception serves opposite purposes in each work, so pairing them on it is a stretch.",
+    "spoiler": false
+  }
+}

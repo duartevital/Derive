@@ -1,0 +1,25 @@
+{
+  "pair": "riven-1997__uncharted-2-among-thieves-2009",
+  "a": "riven-1997",
+  "b": "uncharted-2-among-thieves-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Riven's slow, solitary puzzle exploration of a dying island world and Uncharted 2's breathless clue-chasing set pieces share only a crisis opening and a trail of clues, which is generic to adventure games.",
+    "evidence_a": "Riven's fragmentary backstory clues",
+    "evidence_b": "Uncharted 2's chain of clue-bearing locations",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "The moods and aesthetics are opposites, and the shared clue-trail structure fits nearly any adventure game.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "nier-2010__to-the-moon-2011",
+  "a": "nier-2010",
+  "b": "to-the-moon-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The closest link is loving devotion causing harm, but it rests on late reveals in both and differs in kind, since NieR's protagonist-turned-antagonist atrocity has little in common with a grieving mother erasing a child's memory.",
+    "evidence_a": "The father's quest to save his sick daughter",
+    "evidence_b": "The mother who wipes her surviving son's memory",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shared melancholy and love-driven harm are generic, and the specific mechanisms and tones are too different to make a useful line.",
+    "spoiler": false
+  }
+}

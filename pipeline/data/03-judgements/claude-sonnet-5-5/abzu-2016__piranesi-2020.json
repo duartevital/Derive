@@ -1,0 +1,25 @@
+{
+  "pair": "abzu-2016__piranesi-2020",
+  "a": "abzu-2016",
+  "b": "piranesi-2020",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Calm, attentive wonder inside vast drowned architecture. Abzû's diver can sit still among sunken ruins and watch schools of fish. Piranesi tenderly records his tidal halls, statues and gulls with the same unhurried affection.",
+    "evidence_a": "Sitting on shark-shaped meditation pedestals to watch fish among the sunken ruins",
+    "evidence_b": "Piranesi's tender journal records of the tidal halls, statues and gulls",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Piranesi's calm hides dread and captivity, while Abzû's calm is mostly uncomplicated, so the shared mood is only partial.",
+    "spoiler": false
+  }
+}

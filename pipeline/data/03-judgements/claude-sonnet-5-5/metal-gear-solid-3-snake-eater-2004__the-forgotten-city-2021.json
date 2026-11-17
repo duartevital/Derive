@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-3-snake-eater-2004__the-forgotten-city-2021",
+  "a": "metal-gear-solid-3-snake-eater-2004",
+  "b": "the-forgotten-city-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both withhold a late reveal that recasts earlier events, but that is a common structure, and the Cold War betrayal of Snake Eater and the sinless-city rule of The Forgotten City share no specific idea.",
+    "evidence_a": "The mentor's staged defection",
+    "evidence_b": "The rule that turns residents to gold",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Late-reveal structure and hidden allegiances are generic, and the themes of loyalty versus law do not actually match.",
+    "spoiler": false
+  }
+}

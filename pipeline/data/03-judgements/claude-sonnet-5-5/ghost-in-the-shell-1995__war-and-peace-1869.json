@@ -1,0 +1,25 @@
+{
+  "pair": "ghost-in-the-shell-1995__war-and-peace-1869",
+  "a": "ghost-in-the-shell-1995",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.831,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Felt freedom appears in both, but one is literal memory hacking and the other is historical causation, so the shared question is too loose and the works differ in what they are about.",
+    "evidence_a": "Puppeted suspects with implanted memories",
+    "evidence_b": "Tolstoy's essays on free will and necessity",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Implanted false memories and history's summed small causes are different kinds of unfreedom, so the link is a loose analogy.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__the-stanley-parable-2013",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "the-stanley-parable-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Monks copying a blueprint they cannot read and employee 427 pressing buttons on command both follow without understanding, but the first is about custody of knowledge and the second is about authored choice, so the overlap is only a loose resemblance.",
+    "evidence_a": "Monks copying and illuminating the blueprint",
+    "evidence_b": "Employee 427 pressing buttons on instruction",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Cyclical structure and obedience to instruction appear in many works, and the two works use them for different ends (civilisational memory versus free will).",
+    "spoiler": false
+  }
+}

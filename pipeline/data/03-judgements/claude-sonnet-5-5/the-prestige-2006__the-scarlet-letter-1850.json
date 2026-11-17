@@ -1,0 +1,25 @@
+{
+  "pair": "the-prestige-2006__the-scarlet-letter-1850",
+  "a": "the-prestige-2006",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.781,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Revenge that consumes the avenger and secrets that ruin lives appear in many tragedies, and the concrete elements (the water tank, the scarlet letter) do not touch the same idea.",
+    "evidence_a": "Angier and Borden's escalating feud",
+    "evidence_b": "Chillingworth's years of vengeance under a new name",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared revenge and concealment themes are generic, and the two works handle them in unrelated ways, one as a puzzle-box trick and the other as an allegory of public shame.",
+    "spoiler": false
+  }
+}

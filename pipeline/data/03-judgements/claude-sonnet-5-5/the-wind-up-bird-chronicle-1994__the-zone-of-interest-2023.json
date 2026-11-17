@@ -1,0 +1,25 @@
+{
+  "pair": "the-wind-up-bird-chronicle-1994__the-zone-of-interest-2023",
+  "a": "the-wind-up-bird-chronicle-1994",
+  "b": "the-zone-of-interest-2023",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Atrocity darkens a calm home without anyone raising their voice. Toru Okada's quiet Tokyo suburb is shadowed by calmly told tales of wartime flaying. Rudolf Höss's garden turns sickening through ash and the noise beyond the wall.",
+    "evidence_a": "Toru Okada's suburban home and the calmly told wartime testimonies of flaying",
+    "evidence_b": "Rudolf Höss's villa garden beside the camp wall, with ash-fed roses",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "The Wind-Up Bird Chronicle is wry, surreal and drifting, while The Zone of Interest is cold and literal, so the shared dread is only a partial match.",
+    "spoiler": false
+  }
+}

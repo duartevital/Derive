@@ -1,0 +1,25 @@
+{
+  "pair": "a-portrait-of-the-artist-as-a-young-man-1916__wolf-hall-2009",
+  "a": "a-portrait-of-the-artist-as-a-young-man-1916",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both stay close to one mind, but Stephen's flight from institutions and Cromwell's climb inside them are opposite arcs, and the shared close perspective is a common technique.",
+    "evidence_a": "Stephen Dedalus's filtered perception",
+    "evidence_b": "Thomas Cromwell's close present-tense viewpoint",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Close single-consciousness narration is shared by countless novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

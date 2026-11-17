@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__thief-the-dark-project-1998",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.818,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea of a hero quietly used as a pawn by a patron is common in games, and the two works differ in mood, look and structure, so the link fails the swap test.",
+    "evidence_a": "The freed prisoner recruited as a possible impostor chosen one",
+    "evidence_b": "Garrett, the thief manipulated through jobs by a hidden patron",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Being manipulated by a hidden patron appears in countless quest-driven stories, and here it relies on late reveals.",
+    "spoiler": false
+  }
+}

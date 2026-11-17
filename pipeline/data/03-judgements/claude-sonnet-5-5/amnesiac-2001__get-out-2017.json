@@ -1,0 +1,25 @@
+{
+  "pair": "amnesiac-2001__get-out-2017",
+  "a": "amnesiac-2001",
+  "b": "get-out-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Can comfort ever feel safe? Amnesiac's warm, foggy arrangements carry a queasy edge. Chris's visit to the Armitage estate has the same pull, with sunlit lawns and overly warm remarks that make the welcome itself feel wrong.",
+    "evidence_a": "Warm, foggy arrangements tainted by queasiness (cosy nausea)",
+    "evidence_b": "The Armitage estate's sunlit lawns and overly warm welcome",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Warm surfaces hiding menace is a common horror and paranoid-music trope, and the two works produce it by very different means.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-good-the-bad-and-the-ugly-1966",
+  "a": "game-of-thrones-2011",
+  "b": "the-good-the-bad-and-the-ugly-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both strip moral heroism from their genre, but that is a shared revisionist stance. The profiles give no specific mechanism in common, since Game of Thrones is about dynastic power and the other about a treasure hunt.",
+    "evidence_a": "Realism over good-versus-evil, the Iron Throne",
+    "evidence_b": "Blondie, the 'good' bounty-collecting drifter",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any revisionist western or grimdark fantasy would fit the same sentence, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

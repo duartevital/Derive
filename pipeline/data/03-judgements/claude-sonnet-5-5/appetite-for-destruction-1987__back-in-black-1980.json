@@ -1,0 +1,25 @@
+{
+  "pair": "appetite-for-destruction-1987__back-in-black-1980",
+  "a": "appetite-for-destruction-1987",
+  "b": "back-in-black-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you celebrate the excess that is wrecking you? Appetite for Destruction revels in its night train and bottles of drink as a trap. Back in Black toasts the bar under a tolling bell and a black sleeve.",
+    "evidence_a": "The night train and bottles of drink, appetite that consumes the indulger",
+    "evidence_b": "Drinking and the bar under the tolling bell and all-black cover",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many 1980s hard rock albums swagger about vice with a shadow underneath, and in Back in Black the cost is mourning rather than the album's own self-wreckage.",
+    "spoiler": false
+  }
+}

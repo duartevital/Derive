@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__flowers-for-algernon-1959",
+  "a": "animal-farm-1945",
+  "b": "flowers-for-algernon-1959",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.838,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The only overlap is a naive party whom the reader sees past, which is generic dramatic irony, and the works differ in what it serves (political allegory versus one mind's rise and fall).",
+    "evidence_a": "Boxer, who believes working harder solves everything",
+    "evidence_b": "Charlie Gordon's misspelled progress reports",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many works let readers see more than a trusting narrator or characters do, so the link would hold for countless pairs.",
+    "spoiler": false
+  }
+}

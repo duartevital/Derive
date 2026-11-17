@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__psycho-1960",
+  "a": "dragon-age-origins-2009",
+  "b": "psycho-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The two share only loose overlaps like tainted lineage and dread, with no specific idea tying Ferelden's Blight and Grey Warden duty to Norman Bates's divided self.",
+    "evidence_a": "Grey Warden blood taint",
+    "evidence_b": "Norman Bates's split personality",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Corruption in the blood and a divided self are different ideas, and any dark fantasy and any horror film would match equally well.",
+    "spoiler": false
+  }
+}

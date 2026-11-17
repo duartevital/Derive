@@ -1,0 +1,25 @@
+{
+  "pair": "oppenheimer-2023__the-silence-of-the-lambs-1991",
+  "a": "oppenheimer-2023",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in cold institutional rooms, but that is a general thriller trait and the subjects, questions and structures differ.",
+    "evidence_a": "Hearing room interrogation",
+    "evidence_b": "Glass-walled cell",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Shared claustrophobic scrutiny is generic to serious thrillers and does not tie these two works together specifically.",
+    "spoiler": false
+  }
+}

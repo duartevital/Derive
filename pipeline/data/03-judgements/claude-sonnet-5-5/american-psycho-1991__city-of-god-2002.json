@@ -1,0 +1,25 @@
+{
+  "pair": "american-psycho-1991__city-of-god-2002",
+  "a": "american-psycho-1991",
+  "b": "city-of-god-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both end by returning to their starting point, but Bateman's Manhattan satire of empty status and the favela's cycle of generational crime differ in tone, cause and texture, and the link rests on endings.",
+    "evidence_a": "Sign reading \"THIS IS NOT AN EXIT\"",
+    "evidence_b": "Cycle beginning again with younger killers",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared looping ending is superficial and spoils both, since one is a psychological void and the other a social cycle.",
+    "spoiler": false
+  }
+}

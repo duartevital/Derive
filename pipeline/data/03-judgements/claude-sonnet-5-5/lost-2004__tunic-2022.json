@@ -1,0 +1,25 @@
+{
+  "pair": "lost-2004__tunic-2022",
+  "a": "lost-2004",
+  "b": "tunic-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair a bright, pretty setting with a withheld ominous backstory, but that is common across mystery-driven works and the structures differ (character flashbacks versus scattered manual pages).",
+    "evidence_a": "The sunlit island hiding the black smoke",
+    "evidence_b": "The diorama land and its withheld purple-essence backstory",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared mood of beauty over dread is generic and would fit many mystery or adventure works.",
+    "spoiler": false
+  }
+}

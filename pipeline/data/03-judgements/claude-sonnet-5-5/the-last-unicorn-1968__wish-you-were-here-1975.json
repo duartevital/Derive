@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-unicorn-1968__wish-you-were-here-1975",
+  "a": "the-last-unicorn-1968",
+  "b": "wish-you-were-here-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.805,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry an elegiac ache, but the unicorn's vanishing kind and the mourned absent friend are different kinds of loss, so the link is only a general mood.",
+    "evidence_a": "the white mare mistaken for an ordinary animal",
+    "evidence_b": "the absent friend addressed directly",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Elegiac longing is too broad to distinguish this pair from many other works.",
+    "spoiler": false
+  }
+}

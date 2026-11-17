@@ -1,0 +1,25 @@
+{
+  "pair": "foucaults-pendulum-1988__pale-fire-1962",
+  "a": "foucaults-pendulum-1988",
+  "b": "pale-fire-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Do patterns reveal a hidden design, or do we find them because we need them? Casaubon and his fellow editors invent the Plan by linking random facts. Kinbote reads his lost kingdom of Zembla into Shade's poem.",
+    "evidence_a": "Casaubon and fellow editors inventing the Plan by randomly linking facts",
+    "evidence_b": "Kinbote's commentary turning Shade's poem into the story of Zembla",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly obvious for two erudite, puzzle-laden novels about obsessive interpretation, and the two works treat the question with different tones.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fear-of-music-1979__trout-mask-replica-1969",
+  "a": "fear-of-music-1979",
+  "b": "trout-mask-replica-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both are jittery, angular art-rock albums of disconnected pieces, but Fear of Music's cold deadpan dread and Trout Mask Replica's manic, warm-bodied chaos differ, so the overlap is mostly genre.",
+    "evidence_a": "The nonsense chanted syllables of the opening track",
+    "evidence_b": "Unaccompanied incantation and ranted vocals",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Disjointed vignettes and disorienting rhythms describe many experimental rock albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

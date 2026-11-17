@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__castle-in-the-sky-1986",
+  "a": "bioshock-2007",
+  "b": "castle-in-the-sky-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.791,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lost ideal city ruined by power, but BioShock's dread, engineered obedience and moral choice differ from Castle in the Sky's buoyant adventure about neutral tools, so the link stays at shared setting and genre.",
+    "evidence_a": "Rapture, the drowned art-deco utopia",
+    "evidence_b": "Laputa, the overgrown floating island",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many stories about fallen utopias fit this description, and the tone and central questions of the two works diverge.",
+    "spoiler": false
+  }
+}

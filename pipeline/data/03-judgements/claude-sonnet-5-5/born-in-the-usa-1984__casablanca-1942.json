@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__casablanca-1942",
+  "a": "born-in-the-usa-1984",
+  "b": "casablanca-1942",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a sung anthem, but Casablanca's rival anthems build solidarity while the album's flag-waving chorus is set against neglect, so the handling and mood differ.",
+    "evidence_a": "The title track's chant-ready chorus about a neglected veteran",
+    "evidence_b": "Rival anthems sung across Rick's Café",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Anthems are used for opposite effects, uplifting unity in one and ironic protest in the other, so the shared idea is superficial.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "taxi-driver-1976__the-idiot-1869",
+  "a": "taxi-driver-1976",
+  "b": "the-idiot-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is rescuing someone the same as loving them? Travis Bickle fixes on saving Iris, a young prostitute who never asked. Prince Myshkin's pity for Nastasya Filippovna, bid for like property, tangles everyone around her.",
+    "evidence_a": "Travis Bickle's urge to rescue Iris, the young prostitute who resists him",
+    "evidence_b": "Prince Myshkin's compassion for Nastasya Filippovna, auctioned among suitors",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Travis's rescue is a curdled self-serving mission while Myshkin's pity is sincere goodness, so the shared rescuer motif may flatten a real moral difference.",
+    "spoiler": false
+  }
+}

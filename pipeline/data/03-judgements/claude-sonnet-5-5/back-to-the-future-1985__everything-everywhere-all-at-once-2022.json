@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__everything-everywhere-all-at-once-2022",
+  "a": "back-to-the-future-1985",
+  "b": "everything-everywhere-all-at-once-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both pair a drab California family life with alternate realities, but that is premise-level overlap, while one is about engineering parents' origins and the other about choosing a daughter over infinite lives.",
+    "evidence_a": "Marty meeting his teenage parents in 1955",
+    "evidence_b": "Evelyn choosing her daughter among multiverse lives",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The family-across-realities overlap is generic to time travel and multiverse stories, and the emotional resolutions (triumph versus bittersweet acceptance) differ.",
+    "spoiler": false
+  }
+}

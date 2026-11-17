@@ -1,0 +1,25 @@
+{
+  "pair": "the-fellowship-of-the-ring-2001__the-lord-of-the-rings-1954",
+  "a": "the-fellowship-of-the-ring-2001",
+  "b": "the-lord-of-the-rings-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared ideas, like the corrupting ring and small hobbits bearing the burden, come only from the film being an adaptation of the book, so they add nothing beyond that link.",
+    "evidence_a": "The ring that corrupts its holders",
+    "evidence_b": "The ring that must be unmade in fire",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "This is an adaptation of the same story, so any shared idea is just the source material carried over.",
+    "spoiler": false
+  }
+}

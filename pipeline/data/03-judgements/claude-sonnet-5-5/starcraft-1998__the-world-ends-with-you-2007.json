@@ -1,0 +1,25 @@
+{
+  "pair": "starcraft-1998__the-world-ends-with-you-2007",
+  "a": "starcraft-1998",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both split into three blocks and feature a betrayal by a trusted ally, but that is a loose structural and genre overlap, and the tone, setting and central concerns differ completely.",
+    "evidence_a": "Three episodes with the nameless commander in three roles",
+    "evidence_b": "Three week-long blocks, each with a new partner",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Three-part structures and ally betrayals are common, so the swap test fails.",
+    "spoiler": false
+  }
+}

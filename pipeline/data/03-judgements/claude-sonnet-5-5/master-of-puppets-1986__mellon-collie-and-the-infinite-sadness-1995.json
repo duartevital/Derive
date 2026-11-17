@@ -1,0 +1,25 @@
+{
+  "pair": "master-of-puppets-1986__mellon-collie-and-the-infinite-sadness-1995",
+  "a": "master-of-puppets-1986",
+  "b": "mellon-collie-and-the-infinite-sadness-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both pair heavy distorted guitars with quiet clean passages, but that contrast is common in rock, and their stances differ: Master of Puppets is outward-facing control and discipline, Mellon Collie is inward adolescent excess.",
+    "evidence_a": "Clean arpeggiated passages against a wall of distorted guitars",
+    "evidence_b": "Delicate quiet passages against feedback-driven attack",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Loud-quiet dynamics and heavy guitars are shared by countless rock albums, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

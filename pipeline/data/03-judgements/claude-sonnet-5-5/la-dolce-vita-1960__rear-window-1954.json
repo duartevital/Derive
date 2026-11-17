@@ -1,0 +1,25 @@
+{
+  "pair": "la-dolce-vita-1960__rear-window-1954",
+  "a": "la-dolce-vita-1960",
+  "b": "rear-window-1954",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Does watching lives for a living keep a man from committing to his own? Marcello, a tabloid reporter, drifts from his clinging partner Emma. Jeff, laid up with binoculars, hesitates over Lisa.",
+    "evidence_a": "Marcello, the tabloid reporter, and his possessive partner Emma",
+    "evidence_b": "Jeff, the wheelchair-bound watcher with binoculars, and Lisa",
+    "specificity": 4,
+    "surprise": 3,
+    "critic_objection": "The tone and structure differ sharply, and Rear Window frames its watcher as a thriller hero while La Dolce Vita treats the observer's drift as moral decay.",
+    "spoiler": false
+  }
+}

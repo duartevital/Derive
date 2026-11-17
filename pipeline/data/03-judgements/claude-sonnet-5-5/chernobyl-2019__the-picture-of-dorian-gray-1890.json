@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__the-picture-of-dorian-gray-1890",
+  "a": "chernobyl-2019",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both hide a cost behind a respectable surface, but one is a state's institutional lie and the other a man's private vice, so the link stays generic and the shared dread is only a mood label.",
+    "evidence_a": "Edited numbers in official reports",
+    "evidence_b": "Dorian's portrait in the locked room",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Concealment of consequences is a broad theme that fits many works, and a state cover-up and a personal moral decay are different kinds of thing.",
+    "spoiler": false
+  }
+}

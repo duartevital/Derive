@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__nineteen-eighty-four-1949",
+  "a": "animal-farm-1945",
+  "b": "nineteen-eighty-four-1949",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Whoever controls the written record controls what people remember. In Animal Farm the pigs quietly repaint the commandments on the barn wall. In Nineteen Eighty-Four Winston Smith's job is dropping old records into the memory hole.",
+    "evidence_a": "The pigs repainting the commandments on the barn wall",
+    "evidence_b": "Winston Smith rewriting records and dropping originals into the memory hole",
+    "specificity": 4,
+    "surprise": 1,
+    "critic_objection": "Both are by Orwell and this pairing is the most obvious one anyone would make, so the line tells a reader little they would not guess.",
+    "spoiler": false
+  }
+}

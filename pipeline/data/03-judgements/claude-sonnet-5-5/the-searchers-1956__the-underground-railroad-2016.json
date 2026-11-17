@@ -1,0 +1,25 @@
+{
+  "pair": "the-searchers-1956__the-underground-railroad-2016",
+  "a": "the-searchers-1956",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ethan Edwards searches for years for his abducted niece, driven more by hatred than rescue. Ridgeway, the slave catcher chasing Cora, turns a personal vendetta into a national creed. The pursuers carry their country's racism.",
+    "evidence_a": "Ethan Edwards' years-long hunt for his abducted niece, driven by vengeance",
+    "evidence_b": "Ridgeway, the slave catcher whose vendetta against Cora becomes an 'American imperative'",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Ridgeway is a professional slave catcher, while Ethan is a family member on a rescue, so the obsession-as-ideology parallel is loose and the late 'imperative' leans on the book's ending.",
+    "spoiler": false
+  }
+}

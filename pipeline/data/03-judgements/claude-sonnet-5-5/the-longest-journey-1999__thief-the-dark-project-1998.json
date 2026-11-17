@@ -1,0 +1,25 @@
+{
+  "pair": "the-longest-journey-1999__thief-the-dark-project-1998",
+  "a": "the-longest-journey-1999",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a world safe only while its opposing halves are kept apart or in check? In The Longest Journey a guardian maintains the split between science and magic. In Thief the secretive Keepers balance the Hammerites and Pagans.",
+    "evidence_a": "The guardian maintaining the division between the science world and the magic world",
+    "evidence_b": "The Keepers holding the Hammerites and Pagans in equilibrium",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Balance between order and chaos kept by a hidden guardian group is a common fantasy trope, and the two games handle it very differently, one as separated worlds and the other as rival factions in one city.",
+    "spoiler": false
+  }
+}

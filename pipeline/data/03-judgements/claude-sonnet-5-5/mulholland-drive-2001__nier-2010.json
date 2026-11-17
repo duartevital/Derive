@@ -1,0 +1,25 @@
+{
+  "pair": "mulholland-drive-2001__nier-2010",
+  "a": "mulholland-drive-2001",
+  "b": "nier-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.849,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both replay their first half to reframe it, but that is a common twist structure, and the copy and double motifs differ in kind (a guilt-born projection versus bodies that grew real souls).",
+    "evidence_a": "Second part replaying the first after the blue box is opened",
+    "evidence_b": "Repeating the quest from the midpoint with the enemies' perspective",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The reframing structure and the doubled-identity theme are shared by many works, so the line adds little that is specific to these two.",
+    "spoiler": false
+  }
+}

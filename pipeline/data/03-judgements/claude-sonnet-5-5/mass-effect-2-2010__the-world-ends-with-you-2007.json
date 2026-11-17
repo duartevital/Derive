@@ -1,0 +1,25 @@
+{
+  "pair": "mass-effect-2-2010__the-world-ends-with-you-2007",
+  "a": "mass-effect-2-2010",
+  "b": "the-world-ends-with-you-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a dead protagonist given a second chance and trust-building with partners, but this is broad. Shepard's loyalty missions and Neku's forced pairing differ in kind, so the link does not hold up.",
+    "evidence_a": "Shepard's loyalty missions with the recruited squad",
+    "evidence_b": "Neku's forced partnership with a shared health bar",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Shepard is a leader earning loyalty, while Neku is a loner forced into dependence, so the trust idea only matches on the surface.",
+    "spoiler": false
+  }
+}

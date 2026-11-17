@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__darkness-on-the-edge-of-town-1978",
+  "a": "born-in-the-usa-1984",
+  "b": "darkness-on-the-edge-of-town-1978",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both give blue-collar decline and stubborn defiance, but that is the shared creator's signature subject, and Darkness is austere where Born in the U.S.A. is glossy, so no distinct idea beyond the documented link holds.",
+    "evidence_a": "Born in the U.S.A. veteran returned to indifference",
+    "evidence_b": "Darkness on the Edge of Town factory and fathers' burdens",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The overlap is just Springsteen's recurring working-class subject matter, already implied by the documented shared creator.",
+    "spoiler": false
+  }
+}

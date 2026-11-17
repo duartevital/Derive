@@ -1,0 +1,25 @@
+{
+  "pair": "severance-2022__the-office-2005",
+  "a": "severance-2022",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.768,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is office setting, fluorescent light and deadpan humor, which is category, and the profiles give no concrete shared idea such as bonding over meaningless work beyond that.",
+    "evidence_a": "Meaningless data-sorting work in sterile corridors",
+    "evidence_b": "Pranks on a colleague's desk at the Scranton paper branch",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any two workplace series share fluorescent offices and dry humor, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__dwarf-fortress-2006",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "dwarf-fortress-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Absurd detail makes slow collapse funny and sad at once. The monks of Leibowitz's order venerate a shopping list as a holy relic. In Dwarf Fortress, an executioner with broken arms bites off limbs.",
+    "evidence_a": "Monks venerating a shopping list as a relic",
+    "evidence_b": "The executioner with broken arms biting off limbs",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Gallows humour beside doom is common, and the two comic examples differ in kind, one satirical irony and one emergent slapstick.",
+    "spoiler": false
+  }
+}

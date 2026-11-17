@@ -1,0 +1,25 @@
+{
+  "pair": "if-on-a-winters-night-a-traveller-1979__the-moon-is-a-harsh-mistress-1966",
+  "a": "if-on-a-winters-night-a-traveller-1979",
+  "b": "the-moon-is-a-harsh-mistress-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.775,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have a playful conspiratorial tone, but Calvino's teasing, withheld fragments and second-person address have nothing structural in common with Heinlein's wry plotting of a lunar revolution.",
+    "evidence_a": "Interrupted first pages and the second-person frame",
+    "evidence_b": "The narrator's wry planning of the lunar uprising",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared conspiratorial glee is a loose tonal resemblance that would fit many comic conspiracy stories.",
+    "spoiler": false
+  }
+}

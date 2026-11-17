@@ -1,0 +1,25 @@
+{
+  "pair": "pulp-fiction-1994__war-and-peace-1869",
+  "a": "pulp-fiction-1994",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.83,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is ironic detachment toward violence and a loose chance-versus-meaning thread, but the handling differs (kitschy pastiche against a sweeping historical essay) and it fits many works.",
+    "evidence_a": "Jules and Vincent's small talk beside killings",
+    "evidence_b": "The narrator's essays deflating Napoleon's genius",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Chance and fate in violent events is a generic theme, and the two works treat it in opposite registers.",
+    "spoiler": false
+  }
+}

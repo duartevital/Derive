@@ -1,0 +1,25 @@
+{
+  "pair": "super-mario-64-1996__vampire-the-masquerade-bloodlines-2004",
+  "a": "super-mario-64-1996",
+  "b": "vampire-the-masquerade-bloodlines-2004",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use hubs with optional side content, but this is a common structure, and the tone, themes and aesthetic (cheerful toy-like play versus nocturnal predatory intrigue) have nothing in common.",
+    "evidence_a": "The castle hub with painting portals",
+    "evidence_b": "Open hubs in Los Angeles with side stories",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "A hub structure is shared by countless games, so the link says nothing specific about these two.",
+    "spoiler": false
+  }
+}

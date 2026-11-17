@@ -1,0 +1,25 @@
+{
+  "pair": "beloved-1987__the-sun-also-rises-1926",
+  "a": "beloved-1987",
+  "b": "the-sun-also-rises-1926",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a man's damaged body and unspoken past, but Beloved treats speaking the past as the cure while The Sun Also Rises buries it, so the shared idea is only a loose category.",
+    "evidence_a": "Paul D's scars and tobacco tin heart",
+    "evidence_b": "Jake's war wound that cannot be named",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The works take opposite stances on speaking trauma, so the link would mislead more than inform.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "fahrenheit-451-1953__raw-power-1973",
+  "a": "fahrenheit-451-1953",
+  "b": "raw-power-1973",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.772,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feel urgent and angry, but the book's indignation at numbed comfort and the album's sneering self-destructive menace are different qualities, so no specific shared idea holds.",
+    "evidence_a": "Montag's pursuit by broadcast helicopters",
+    "evidence_b": "Raw Power's sledgehammer guitar and reckless urgency",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared urgency and aggression is generic and would fit many angry works.",
+    "spoiler": false
+  }
+}

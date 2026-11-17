@@ -1,0 +1,25 @@
+{
+  "pair": "the-office-2005__wolf-hall-2009",
+  "a": "the-office-2005",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "A comic documentary-style office sitcom and a Tudor court novel share only the loose idea of hierarchy and survival at work, which fits many workplace and court stories.",
+    "evidence_a": "Michael's failed attempts at closeness in the Scranton branch",
+    "evidence_b": "Cromwell serving power at Henry VIII's court",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The tones, structures and stakes differ completely, so any link would be a stretch.",
+    "spoiler": false
+  }
+}

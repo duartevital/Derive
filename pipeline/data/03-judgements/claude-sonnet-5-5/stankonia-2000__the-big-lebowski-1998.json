@@ -1,0 +1,25 @@
+{
+  "pair": "stankonia-2000__the-big-lebowski-1998",
+  "a": "stankonia-2000",
+  "b": "the-big-lebowski-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.744,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both mix comic irreverence with a darker undertone and have woozy stretches, but that is a broad tonal overlap and no shared concrete idea ties Stankonia's frantic funk to the Dude's slacker drift.",
+    "evidence_a": "Short comic interludes and the woozy closing coda",
+    "evidence_b": "The Dude's drugged dream interludes",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Humorous interludes and a woozy tone are common to many albums and comedies, and the works' pacing and purpose are opposite.",
+    "spoiler": false
+  }
+}

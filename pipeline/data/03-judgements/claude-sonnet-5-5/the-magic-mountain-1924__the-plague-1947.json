@@ -1,0 +1,25 @@
+{
+  "pair": "the-magic-mountain-1924__the-plague-1947",
+  "a": "the-magic-mountain-1924",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both place people in a sealed, disease-ruled community where routine blurs time, but they treat it oppositely (Hans Castorp's contemplative drift against Rieux's dutiful action), so the shared idea is mostly setting and genre.",
+    "evidence_a": "Hans Castorp's seven-year stay in the Swiss sanatorium",
+    "evidence_b": "The sealed plague town of Oran",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any quarantine or illness story shares a closed community and blurred routine, so the link is only category.",
+    "spoiler": false
+  }
+}

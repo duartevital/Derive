@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__house-of-leaves-2000",
+  "a": "alien-isolation-2014",
+  "b": "house-of-leaves-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both offer claustrophobic dread in dark corridors with an unseen pursuer, but that is generic horror, and the station's corporate neglect and the book's layered unreliable authorship share no specific idea.",
+    "evidence_a": "Dark vents and the motion tracker blip",
+    "evidence_b": "The lightless labyrinth hallway inside the house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dark corridors and an unseen hunter describe nearly any horror work, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

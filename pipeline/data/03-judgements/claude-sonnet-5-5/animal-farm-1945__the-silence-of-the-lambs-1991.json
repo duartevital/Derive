@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__the-silence-of-the-lambs-1991",
+  "a": "animal-farm-1945",
+  "b": "the-silence-of-the-lambs-1991",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "One is a political fable about a revolution turning into tyranny, the other a serial-killer procedural about trauma and identity, and only slaughtered animals loosely touch both.",
+    "evidence_a": "The pigs rewriting the commandments on the barn wall",
+    "evidence_b": "Clarice's memory of the screaming lambs",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared dread and dry menace are generic, and the livestock imagery is a surface coincidence that carries no common idea.",
+    "spoiler": false
+  }
+}

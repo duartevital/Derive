@@ -1,0 +1,25 @@
+{
+  "pair": "everybodys-gone-to-the-rapture-2015__once-upon-a-time-in-the-west-1968",
+  "a": "everybodys-gone-to-the-rapture-2015",
+  "b": "once-upon-a-time-in-the-west-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and elegiac with a withheld final explanation, but that is a loose shared tone and structure, and nothing concrete ties the Shropshire village of 1984 to the railroad frontier.",
+    "evidence_a": "Empty lanes and the last recording in the Shropshire village",
+    "evidence_b": "Long wait at the station and the final flashback duel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Slow pacing, elegy and a late-revealed motive are common to many works, so the link would hold for countless other pairs.",
+    "spoiler": false
+  }
+}

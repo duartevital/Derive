@@ -1,0 +1,25 @@
+{
+  "pair": "blackstar-2016__starcraft-1998",
+  "a": "blackstar-2016",
+  "b": "starcraft-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.762,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Blackstar's staged death, masks and withheld confession have no real counterpart in StarCraft's betrayal-driven military saga, so only a loose shared menace and dark tone remain.",
+    "evidence_a": "The black star and the refrain 'I can't give everything away'",
+    "evidence_b": "The swarm spreading as a living carpet",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both are dark and menacing, but that describes countless works and names no shared specific idea.",
+    "spoiler": false
+  }
+}

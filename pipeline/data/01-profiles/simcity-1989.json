@@ -1,0 +1,81 @@
+{
+  "id": "simcity-1989",
+  "qid": "Q7798922",
+  "title": "SimCity",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/SimCity_(1989_video_game)",
+    "revision_id": 1385745854
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Governing without a goal",
+        "note": "The work gives a blank territory and no required objective, so the person's own aims for the settlement are the only measure of success."
+      },
+      {
+        "label": "Balance among interdependent systems",
+        "note": "Housing, industry, commerce, power, transport, crime and taxation constrain each other, so improving one sector strains another."
+      },
+      {
+        "label": "Unseen inhabitants' collective choices",
+        "note": "Tiny unseen residents decide whether to build or upgrade based on traffic, power, crime and neighbours, so the planner steers conditions and never directly commands outcomes."
+      },
+      {
+        "label": "Fragility of built order",
+        "note": "Floods, fires, earthquakes, tornadoes and monsters can wreck the settlement, so building is shadowed by destruction and rebuilding."
+      },
+      {
+        "label": "Civic management as play",
+        "note": "Taxes, budgets and political trade-offs are turned into a toy that teaches urban planning, economics and politics."
+      },
+      {
+        "label": "Growth that changes the problem",
+        "note": "As population rises, the settlement's needs change, so yesterday's solutions become tomorrow's constraints."
+      }
+    ],
+    "questions": [
+      "Can a complex community be designed from above, or only nudged through the conditions its inhabitants respond to?",
+      "Is a good city one that grows, one that stays solvent, or one whose residents live well?",
+      "What does a planner owe people who are too small to be seen?"
+    ],
+    "mood": [
+      {
+        "label": "Absorbed tinkering",
+        "note": "Small adjustments to zones, rates and roads invite long, open-ended sessions with no finish line."
+      },
+      {
+        "label": "Detached godlike oversight",
+        "note": "A distant top-down view makes lives into patterns of density, traffic and money."
+      },
+      {
+        "label": "Anxious vigilance",
+        "note": "The person watches for budget decline, pollution and crime while knowing disaster may arrive at any time."
+      },
+      {
+        "label": "Playful absurdity",
+        "note": "Serious municipal administration sits beside giant monsters trampling the districts."
+      }
+    ],
+    "aesthetic": "Flat, two-dimensional, top-down map in small blocky tiles, with dense grids of colour-coded zones, roads, rails and power lines. The look is diagrammatic and clean, closer to a planning chart than a painting, and it fills up and grows visually busier as the settlement thickens. Disasters break the order with sudden flames, floods and wreckage.",
+    "narrative": "There is no fixed plot. The settlement starts as empty land and grows through the person's cumulative choices, punctuated by random or scripted catastrophes. Later-added scenarios give time-limited win-or-lose challenges, some set in fictional crises and a few in real historical events. Free-form play has no ending, and it stops only when the person quits or the settlement collapses into bankruptcy or decline.",
+    "world": "An abstract, top-down region of land, water and rail, which the person divides into residential, commercial and industrial zones. It is populated by invisible residents called Sims and exposed to floods, fires, tornadoes, earthquakes and giant monsters. Scenarios are modelled on real cities and imagined crises.",
+    "symbols": [
+      "colour-coded zoning grid",
+      "power plant beside housing",
+      "monster trampling the skyline",
+      "tax rate dial",
+      "train crashing into a disaster",
+      "mayor's mansion reward"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "The visuals are described as blocky tiles with colour-coded zones and a flat, diagrammatic palette (from general knowledge of the look).",
+      "The work stops only on quitting or collapse, with no ending (inferred from the 'no specific goals' description).",
+      "Budget dial and train-crash imagery are extrapolated from the text's mention of tax rates and trains."
+    ]
+  }
+}

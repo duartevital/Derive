@@ -1,0 +1,25 @@
+{
+  "pair": "alices-adventures-in-wonderland-1865__gullivers-travels-1726",
+  "a": "alices-adventures-in-wonderland-1865",
+  "b": "gullivers-travels-1726",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.836,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Changing size shows that authority is empty ritual. Alice keeps growing and shrinking before the Queen of Hearts, who orders beheadings over trifles. Gulliver towers over Lilliput, where an egg-cracking quarrel drives wars and treason trials.",
+    "evidence_a": "Alice's size changes before the beheading-happy Queen of Hearts",
+    "evidence_b": "Gulliver in Lilliput, where the big-end/little-end egg quarrel fuels wars",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The pairing is an obvious one, since both are famous tales of size change, and Alice's satire is gentler and aimed more at identity than at politics.",
+    "spoiler": false
+  }
+}

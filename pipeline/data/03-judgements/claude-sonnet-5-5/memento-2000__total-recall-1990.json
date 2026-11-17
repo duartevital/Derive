@@ -1,0 +1,25 @@
+{
+  "pair": "memento-2000__total-recall-1990",
+  "a": "memento-2000",
+  "b": "total-recall-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.816,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you shed a past self's deeds by choosing what to believe about it? Leonard trusts tattoos and Polaroids he cannot check. Quaid, after his Rekall implant goes wrong, cannot tell real memory from installed.",
+    "evidence_a": "Leonard, who cannot form new memories, relying on tattoos, notes and instant photos",
+    "evidence_b": "Quaid and the Rekall memory implant that goes wrong",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "Both are well-known memory-unreliability films, so the pairing is obvious, and the strongest overlap sits in late reveals the line only hints at.",
+    "spoiler": true
+  }
+}

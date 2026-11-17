@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__metroid-prime-2002",
+  "a": "alien-isolation-2014",
+  "b": "metroid-prime-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.854,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a lone woman in a derelict, hostile place where a faction exploits a deadly thing, but this is shared genre. Isolation's powerless hiding and Prime's gated power-ups pull in opposite directions.",
+    "evidence_a": "Corporate order to protect the creature",
+    "evidence_b": "Space Pirates weaponizing the mutagenic mineral",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The resource-exploitation parallel is generic sci-fi and the two games differ sharply in play and tone.",
+    "spoiler": false
+  }
+}

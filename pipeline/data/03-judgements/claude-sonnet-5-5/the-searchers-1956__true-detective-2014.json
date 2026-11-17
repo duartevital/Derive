@@ -1,0 +1,25 @@
+{
+  "pair": "the-searchers-1956__true-detective-2014",
+  "a": "the-searchers-1956",
+  "b": "true-detective-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Ethan Edwards spends five years hunting an abducted girl, and the search consumes him more than it serves her. Rust Cohle and Marty Hart chase one case across 17 years that shapes their lives more than it resolves.",
+    "evidence_a": "Ethan Edwards's five-year hunt for the abducted Debbie",
+    "evidence_b": "Cohle and Hart's 17-year pursuit in the first cycle",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Many long-pursuit stories show obsession costing the hunter, and the Western's vengeance-versus-rescue split has no clear counterpart in the series.",
+    "spoiler": false
+  }
+}

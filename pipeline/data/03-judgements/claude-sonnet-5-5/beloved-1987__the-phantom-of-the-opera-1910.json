@@ -1,0 +1,25 @@
+{
+  "pair": "beloved-1987__the-phantom-of-the-opera-1910",
+  "a": "beloved-1987",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.847,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both have claustrophobic dread and tenderness around a ghostly presence, but that is shared Gothic mood, and the specific engines (Sethe's infanticidal love and returning past versus Erik's rejection and possessive mentorship) do not match.",
+    "evidence_a": "The haunted house at 124 and the returning young woman",
+    "evidence_b": "The Phantom's lair beneath the opera house",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any Gothic ghost story with a haunted building would fit this line equally well.",
+    "spoiler": false
+  }
+}

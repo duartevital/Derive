@@ -1,0 +1,25 @@
+{
+  "pair": "house-of-leaves-2000__misery-1987",
+  "a": "house-of-leaves-2000",
+  "b": "misery-1987",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a manuscript that gets burned and a writer trapped by his text, but Zampanò's papers consume their editor through obsession while Paul Sheldon's writing is forced by a captor, so the mechanisms differ.",
+    "evidence_a": "Johnny Truant's obsessive editing of the manuscript",
+    "evidence_b": "Paul Sheldon writing to order for Annie Wilkes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared burning manuscript and claustrophobic dread are surface overlaps, and the way writing traps each author is unrelated.",
+    "spoiler": false
+  }
+}

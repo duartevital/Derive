@@ -1,0 +1,25 @@
+{
+  "pair": "blade-runner-1982__the-underground-railroad-2016",
+  "a": "blade-runner-1982",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature a hunter chasing escaped, owned people, but this is shared subject matter, and the hunters differ: Deckard's certainty erodes while Ridgeway's obsession hardens into ideology.",
+    "evidence_a": "Deckard hunting escaped replicants",
+    "evidence_b": "Ridgeway, the slave catcher",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any fugitive-and-hunter story, or any replicant-as-slave allegory, would fit this link equally well.",
+    "spoiler": false
+  }
+}

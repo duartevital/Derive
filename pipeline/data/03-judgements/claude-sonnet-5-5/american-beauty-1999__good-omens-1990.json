@@ -1,0 +1,25 @@
+{
+  "pair": "american-beauty-1999__good-omens-1990",
+  "a": "american-beauty-1999",
+  "b": "good-omens-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both value ordinary human life, but American Beauty's bleak suburban satire and repression differ from Good Omens' cozy farce about cosmic bureaucracy, so the overlap is only a generic affirmation of humanity.",
+    "evidence_a": "The plastic bag dancing in the wind",
+    "evidence_b": "Aziraphale and Crowley preferring earthly pleasures",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Appreciating ordinary life is a common theme, and the tones and structures here do not match.",
+    "spoiler": false
+  }
+}

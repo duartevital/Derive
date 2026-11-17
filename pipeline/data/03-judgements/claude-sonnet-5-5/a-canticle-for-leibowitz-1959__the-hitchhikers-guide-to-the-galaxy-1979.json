@@ -1,0 +1,25 @@
+{
+  "pair": "a-canticle-for-leibowitz-1959__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "a-canticle-for-leibowitz-1959",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.807,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can you hold an answer without grasping what it answers? The Leibowitz monks illuminate a blueprint and a shopping list they cannot read. Deep Thought's number for everything is useless because nobody knows the question.",
+    "evidence_a": "Monks venerating and copying the blueprint and shopping list",
+    "evidence_b": "The number given as the answer to everything, without its question",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "The monks' reverence is sincere and ends up as a form of understanding, while the Hitchhiker's answer is a pure joke, so the two treat the idea very differently.",
+    "spoiler": false
+  }
+}

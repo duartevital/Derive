@@ -1,0 +1,25 @@
+{
+  "pair": "the-legend-of-zelda-ocarina-of-time-1998__the-legend-of-zelda-the-wind-waker-2002",
+  "a": "the-legend-of-zelda-ocarina-of-time-1998",
+  "b": "the-legend-of-zelda-the-wind-waker-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The strongest overlaps, melody as a tool of passage and the three-part relic with a three-token quest, are series conventions of the same franchise rather than a distinct idea shared by these two.",
+    "evidence_a": "Ocarina melodies that open doors and move across time",
+    "evidence_b": "The baton that shapes wind through melody",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any other Zelda entry would make the same link true, so it only restates franchise formula and the shared creators.",
+    "spoiler": false
+  }
+}

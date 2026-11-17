@@ -1,0 +1,25 @@
+{
+  "pair": "the-beginners-guide-2015__what-remains-of-edith-finch-2017",
+  "a": "the-beginners-guide-2015",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "A close voice leads you through someone's private leavings until the visit feels like trespass. Davey walks you through his friend Coda's unfinished spaces. The Finch house opens its sealed bedrooms, kept as shrines to the dead.",
+    "evidence_a": "Davey's guided tour of Coda's unfinished prototypes",
+    "evidence_b": "the sealed memorial bedrooms of the Finch house",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are first-person walking experiences, so the trespass feeling may come from the medium rather than a shared choice, and the two intrusions differ (a friend's drafts versus a family's grief).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__outlast-2013",
+  "a": "bloodborne-2015",
+  "b": "outlast-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.855,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "The monsters are the failed patients of an institution's treatment. Yharnam's beasts come from the Healing Church's blood transfusions. Mount Massive Asylum's predatory inmates come from Murkoff's experiments on them.",
+    "evidence_a": "Yharnam's beasts made by the Healing Church's blood transfusions",
+    "evidence_b": "Mount Massive Asylum inmates broken by Murkoff's experiments",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are horror games with a sick institution creating monsters, so the pairing is fairly obvious, and the play experience differs (fighting versus hiding).",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "rear-window-1954__thief-the-dark-project-1998",
+  "a": "rear-window-1954",
+  "b": "thief-the-dark-project-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The overlap is watching while unseen, but in Thief that is just stealth-game mechanics, and Jeff's passive, complicit voyeurism from his window is a different experience from Garrett's active infiltration.",
+    "evidence_a": "Jeff watching the courtyard windows through binoculars",
+    "evidence_b": "Garrett's light gem showing exposure",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any stealth game would satisfy the same link, and the observer's helpless confinement has no counterpart in a mobile thief.",
+    "spoiler": false
+  }
+}

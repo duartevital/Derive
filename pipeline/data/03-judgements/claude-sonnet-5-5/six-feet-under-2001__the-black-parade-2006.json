@@ -1,0 +1,25 @@
+{
+  "pair": "six-feet-under-2001__the-black-parade-2006",
+  "a": "six-feet-under-2001",
+  "b": "the-black-parade-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.835,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both center on death meeting a messy life, but that is shared subject matter, and the handling differs: deadpan domestic realism versus stadium-scale theatrical afterlife.",
+    "evidence_a": "Opening death of each episode",
+    "evidence_b": "Marching band as the form of death",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any work about mortality and regret would fit the same sentence, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

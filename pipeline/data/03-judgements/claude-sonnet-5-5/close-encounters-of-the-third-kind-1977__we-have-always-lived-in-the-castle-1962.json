@@ -1,0 +1,25 @@
+{
+  "pair": "close-encounters-of-the-third-kind-1977__we-have-always-lived-in-the-castle-1962",
+  "a": "close-encounters-of-the-third-kind-1977",
+  "b": "we-have-always-lived-in-the-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a household changed by an unexplained pull or fear, but Roy's outward obsession with the mountain and Merricat's sealed-in retreat point in opposite directions, so the overlap is only loose domestic upheaval.",
+    "evidence_a": "Roy sculpting the mountain in his living room",
+    "evidence_b": "Merricat and Constance in the three remaining rooms",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared idea is generic, and the works treat home and the unknown in opposite ways.",
+    "spoiler": false
+  }
+}

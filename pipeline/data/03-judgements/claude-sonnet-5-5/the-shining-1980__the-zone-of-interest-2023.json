@@ -1,0 +1,25 @@
+{
+  "pair": "the-shining-1980__the-zone-of-interest-2023",
+  "a": "the-shining-1980",
+  "b": "the-zone-of-interest-2023",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build cold dread around a family home beside buried mass violence, but the Overlook's supernatural, shown violence and gliding camera differ from the Höss villa's withheld violence and fixed, flat observation, so the link stays at general dread.",
+    "evidence_a": "The Overlook Hotel's buried massacre history",
+    "evidence_b": "The villa garden wall with camp sounds behind it",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared dread and dissonant score are generic to serious horror and atrocity drama, and the two works handle violence in opposite ways.",
+    "spoiler": false
+  }
+}

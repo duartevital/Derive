@@ -1,0 +1,25 @@
+{
+  "pair": "psycho-1960__the-big-sleep-1939",
+  "a": "psycho-1960",
+  "b": "the-big-sleep-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.827,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build unease under polite surfaces, but that is generic suspense, and their cores differ: a divided self and possessive parent versus a lone decent investigator in a corrupt city.",
+    "evidence_a": "The Bates Motel and the looming house above it",
+    "evidence_b": "The Sternwood mansion with its white carpet and ivory drapes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "A hidden horror inside a respectable house is a common noir and thriller setup, so the link would hold for many pairs.",
+    "spoiler": false
+  }
+}

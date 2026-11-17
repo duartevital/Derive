@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__bojack-horseman-2014",
+  "a": "back-to-the-future-1985",
+  "b": "bojack-horseman-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Marty's fear of inheriting his family's failure and BoJack's damage from his parents share a subject, but one is fixed by a punch and a rewritten past while the other denies any closure, so the handling is opposed.",
+    "evidence_a": "Marty McFly's dread of ending up like his defeated parents",
+    "evidence_b": "BoJack's abusive, alcoholic parents explaining his self-destruction",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Parental legacy is a common subject, and the two works treat it in opposite ways, so no shared idea survives.",
+    "spoiler": false
+  }
+}

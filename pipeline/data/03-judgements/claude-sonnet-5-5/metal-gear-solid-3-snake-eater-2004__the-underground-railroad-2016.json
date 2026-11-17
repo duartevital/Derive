@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-3-snake-eater-2004__the-underground-railroad-2016",
+  "a": "metal-gear-solid-3-snake-eater-2004",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a state hiding its real aims behind a benevolent or patriotic story, but that is broad political critique, and the settings, tone and structure share nothing else specific.",
+    "evidence_a": "Snake's staged-defection mission and the unmarked grave",
+    "evidence_b": "Cora's state-by-state stops, each a different regime of control",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "The shared idea of deceptive state power is too generic, and the strongest parallel (a mentor or mother whose act is misread) depends on late reveals.",
+    "spoiler": false
+  }
+}

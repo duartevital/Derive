@@ -1,0 +1,25 @@
+{
+  "pair": "mother-3-2006__persona-3-2006",
+  "a": "mother-3-2006",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.839,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is it kinder to forget a catastrophe or to live knowing it? Mother 3's villagers sealed their past away, with the seven needles holding a sleeping dragon. Persona 3's students live school days under a counted calendar of full moons.",
+    "evidence_a": "Seven needles sealing a sleeping dragon, the villagers' locked-away past",
+    "evidence_b": "Calendar of full-moon threats and the choice to know or forget the coming end",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Both games rely on late reveals for this question, and the Persona 3 side is only fully posed at its ending, so the link is thin for a newcomer.",
+    "spoiler": true
+  }
+}

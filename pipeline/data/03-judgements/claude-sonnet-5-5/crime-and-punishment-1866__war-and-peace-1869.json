@@ -1,0 +1,25 @@
+{
+  "pair": "crime-and-punishment-1866__war-and-peace-1869",
+  "a": "crime-and-punishment-1866",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.823,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Raskolnikov treats Napoleon as proof that an extraordinary man may step past moral limits. Tolstoy's narrator takes the same myth apart, showing Napoleon as vain and petty, his genius mostly luck and the acts of thousands.",
+    "evidence_a": "Raskolnikov's Napoleon as the model of the exempt man",
+    "evidence_b": "The narrator's deflation of Napoleon as a vain, petty great man",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The two works use Napoleon for different purposes, one for individual moral exemption and the other for historical causation, so the link rests partly on a shared historical figure.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__persona-1966",
+  "a": "alien-isolation-2014",
+  "b": "persona-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.828,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic unease in isolated settings, but the dread comes from different sources (an unkillable hunter versus two merging identities), so the link is only a general shared mood.",
+    "evidence_a": "The ticking motion tracker and hiding in a locker",
+    "evidence_b": "Overlaid faces in the seaside cottage",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Claustrophobia and menace beneath silence appear in countless works and do not connect these two specifically.",
+    "spoiler": false
+  }
+}

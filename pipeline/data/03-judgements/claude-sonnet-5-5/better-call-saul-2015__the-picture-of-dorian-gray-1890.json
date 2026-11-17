@@ -1,0 +1,25 @@
+{
+  "pair": "better-call-saul-2015__the-picture-of-dorian-gray-1890",
+  "a": "better-call-saul-2015",
+  "b": "the-picture-of-dorian-gray-1890",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.783,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a charming man's moral decline behind a polished public face, but that fits many fall stories, and the portrait's hidden decay is the opposite of the visible black-and-white aftermath.",
+    "evidence_a": "Black-and-white flash-forwards of a man under an assumed name",
+    "evidence_b": "Dorian's portrait that ages and decays in a locked room",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any corruption tale pairs with Dorian Gray this way, and the mechanisms of the fall differ: incremental choice and a known ending versus a supernatural bargain and philosophical seduction.",
+    "spoiler": false
+  }
+}

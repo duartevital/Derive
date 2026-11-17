@@ -1,0 +1,25 @@
+{
+  "pair": "on-the-road-1957__the-catcher-in-the-rye-1951",
+  "a": "on-the-road-1957",
+  "b": "the-catcher-in-the-rye-1951",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a restless young American narrator drifting without direction, but that is a shared category, and the moods differ: Sal's ecstatic devotion to Dean against Holden's sardonic contempt for everyone.",
+    "evidence_a": "Sal's repeated cross-country trips with Dean",
+    "evidence_b": "Holden's weekend wandering New York",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any postwar American drifter narrative would fit, so the pairing says nothing a reader couldn't guess from the era.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "diablo-1996__doom-1993",
+  "a": "diablo-1996",
+  "b": "doom-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both send a lone hero down through darker tiers to Hell, but that is shared genre and setting, and the profiles show no distinct shared handling beyond it.",
+    "evidence_a": "Descent from church to catacombs to caves to Hell",
+    "evidence_b": "Route from moon bases to hell",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Any hell-descending action game would fit this line equally well, so it fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "drive-2011__on-the-road-1957",
+  "a": "drive-2011",
+  "b": "on-the-road-1957",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The two share cars and night travel, but Drive's restrained, fated protector and On the Road's feverish, restless drifter have no specific idea in common beyond that setting.",
+    "evidence_a": "The driver's satin scorpion jacket",
+    "evidence_b": "Sal's cross-country trips with Dean",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both turn on a loner tied to a magnetic car-bound figure, but that is too loose and the moods and structures are opposite.",
+    "spoiler": false
+  }
+}

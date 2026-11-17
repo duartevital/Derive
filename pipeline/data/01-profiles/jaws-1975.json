@@ -1,0 +1,82 @@
+{
+  "id": "jaws-1975",
+  "qid": "Q189505",
+  "title": "Jaws",
+  "medium": "film",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Jaws_(film)",
+    "revision_id": 1383006948
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Commerce suppressing a known danger",
+        "note": "A mayor and coroner bend the truth to protect the summer tourist economy, so the town keeps its beaches open until a child is killed in daylight."
+      },
+      {
+        "label": "Obsession versus institutional authority",
+        "note": "The old hunter's private vendetta, rooted in a wartime sinking, is treated as both indispensable and frightening, and he is destroyed by it while the ordinary officer survives."
+      },
+      {
+        "label": "Ordinary man over expert and zealot",
+        "note": "Three ways of facing the threat (technical science, mystical obsession, plain decency) are tried in turn, and the unremarkable family man's improvisation is what finally succeeds."
+      },
+      {
+        "label": "Fear of the unseen",
+        "note": "The threat is mostly implied through victims' reactions, a point-of-view from below, and a two-note pattern, so dread builds from absence rather than display."
+      },
+      {
+        "label": "Fear of water in a man who must enter it",
+        "note": "The protagonist is afraid of the sea yet is pushed offshore, and his terror is overcome only when the boat is nearly sunk."
+      },
+      {
+        "label": "Protecting children and family",
+        "note": "Danger becomes personal when the protagonist's son is nearly taken, and the resolution restores a safe domestic order."
+      }
+    ],
+    "questions": [
+      "How much truth is a community willing to sacrifice to protect its livelihood?",
+      "Is the obsession needed to defeat a monster the same thing that dooms the one who holds it?",
+      "Can ordinary decency and improvisation succeed where expertise and fixation fail?"
+    ],
+    "mood": [
+      {
+        "label": "Mounting dread",
+        "note": "Tension is built through delay and implication, then released in sudden violence, sometimes with no warning cue."
+      },
+      {
+        "label": "Communal relief",
+        "note": "The final explosion is a cathartic release that feels shared and triumphant rather than bleak."
+      },
+      {
+        "label": "Gallows camaraderie",
+        "note": "A drunken exchange of scars and a story of mass death on the water gives the middle a warm, rough intimacy before it turns grim."
+      },
+      {
+        "label": "Helplessness at sea",
+        "note": "Once offshore, a failing engine, a smashed radio and a sinking boat leave the three men isolated and exposed."
+      }
+    ],
+    "aesthetic": "Bright, sunlit beaches and crowded summer leisure contrast with dark, murky water and night, with the open horizon giving a feeling of exposure. The sound is anchored by a relentless low two-note pulse that cuts out abruptly, plus rapid percussive strings and a rough seafaring swagger. The textures are salt-worn wood, rope, chum, and rust, and the monster itself looks mechanical and rubbery.",
+    "narrative": "A brief opening death sets the threat, then the first half is a procedural of denial in a town: official reports, a wrong catch, and closed-minded authority, with the threat mostly withheld. The second half shifts into a confined three-man pursuit at sea that escalates through failed weapons and damage, with a quiet monologue at its centre. It ends with a sudden, improvised kill and a quiet paddle home with the survivors.",
+    "world": "A New England island resort town whose summer economy depends on its beaches, and the open ocean just offshore where a small, aging fishing boat is the only refuge.",
+    "symbols": [
+      "Two-note pulse of approaching danger",
+      "Floating yellow barrels trailing a harpoon line",
+      "Crowded beach in sunlight",
+      "A scar and a removed tattoo as memory of a wartime sinking",
+      "Shark cage failing",
+      "Chum line"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Barrels described as yellow",
+      "The final shot being a quiet paddle home is from the text; 'bright sunlit' beaches and 'murky' water are inferred from general knowledge",
+      "Rusty, salt-worn textures of the boat are inferred rather than stated",
+      "Brody's family-man portrayal as 'unremarkable' is a general characterization"
+    ]
+  }
+}

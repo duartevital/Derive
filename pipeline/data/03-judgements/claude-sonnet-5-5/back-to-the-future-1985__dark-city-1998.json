@@ -1,0 +1,25 @@
+{
+  "pair": "back-to-the-future-1985__dark-city-1998",
+  "a": "back-to-the-future-1985",
+  "b": "dark-city-1998",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Marty's time travel to fix his parents' past and John Murdoch's amnesiac struggle over memory-implanted identity share only a loose interest in altered pasts and identity, with opposite moods and structures.",
+    "evidence_a": "Marty engineering his parents' first kiss in 1955",
+    "evidence_b": "Murdoch waking with injected memories in the sunless city",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Memory and the past appear in both, but one is a warm comedy about changing family history and the other a paranoid noir about stolen selfhood, so the overlap is only a broad topic.",
+    "spoiler": false
+  }
+}

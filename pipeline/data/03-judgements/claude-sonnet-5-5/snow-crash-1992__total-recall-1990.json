@@ -1,0 +1,25 @@
+{
+  "pair": "snow-crash-1992__total-recall-1990",
+  "a": "snow-crash-1992",
+  "b": "total-recall-1990",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both show a mind rewritten from outside, but this is a generic cyberpunk idea, and Snow Crash's language-as-code virus and Total Recall's chosen implanted self are handled differently enough that the link stays at category level.",
+    "evidence_a": "The snow crash bitmap that reprograms the brain",
+    "evidence_b": "The memory implant chair at Rekall",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any cyberpunk or Philip K. Dick style story about hacked minds would fit the same sentence, so it fails the swap test.",
+    "spoiler": false
+  }
+}

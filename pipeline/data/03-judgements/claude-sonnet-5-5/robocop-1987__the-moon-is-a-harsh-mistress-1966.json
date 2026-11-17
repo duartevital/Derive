@@ -1,0 +1,25 @@
+{
+  "pair": "robocop-1987__the-moon-is-a-harsh-mistress-1966",
+  "a": "robocop-1987",
+  "b": "the-moon-is-a-harsh-mistress-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a machine mind and distrust of institutions, but RoboCop's owned, privatized order and Mike's friendly awakened computer in a stateless lunar colony share no specific idea beyond genre.",
+    "evidence_a": "OCP owning RoboCop's body",
+    "evidence_b": "Mike, the self-aware lunar computer",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared ground is generic science fiction, with opposite attitudes toward machines and institutions.",
+    "spoiler": false
+  }
+}

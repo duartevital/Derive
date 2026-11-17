@@ -1,0 +1,25 @@
+{
+  "pair": "pathologic-2-2019__persona-4-2008",
+  "a": "pathologic-2-2019",
+  "b": "persona-4-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both run on a fixed calendar with a mystery and a deadline, but that is a common game structure, and their themes, tones and aesthetics diverge too far for a specific shared idea.",
+    "evidence_a": "Fixed number of days in the plague-struck steppe town",
+    "evidence_b": "Year-long calendar with rain-triggered fog deadlines",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many time-limited investigation games share this calendar structure, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

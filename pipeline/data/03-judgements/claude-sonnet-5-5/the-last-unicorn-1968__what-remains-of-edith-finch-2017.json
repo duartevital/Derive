@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-unicorn-1968__what-remains-of-edith-finch-2017",
+  "a": "the-last-unicorn-1968",
+  "b": "what-remains-of-edith-finch-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.846,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend whimsy with elegiac ache, but this is a broad tonal overlap, and the concrete elements (a unicorn's quest against a family's sealed death rooms) share no specific idea.",
+    "evidence_a": "Wry tenderness and elegiac longing around the white mare",
+    "evidence_b": "Whimsical dread in the sealed memorial bedrooms",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Wistful, whimsical sadness describes countless fantasy and family-saga works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

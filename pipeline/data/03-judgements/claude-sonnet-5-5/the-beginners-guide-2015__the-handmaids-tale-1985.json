@@ -1,0 +1,25 @@
+{
+  "pair": "the-beginners-guide-2015__the-handmaids-tale-1985",
+  "a": "the-beginners-guide-2015",
+  "b": "the-handmaids-tale-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.857,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The only real overlap is an account whose truth cannot be checked, but in The Handmaid's Tale this rests on a late scholarly coda and the two works differ in what they are actually about.",
+    "evidence_a": "The narrator's commentary on the friend's prototypes",
+    "evidence_b": "Offred's recorded account and the scholars' transcription",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Unverifiable testimony appears in many first-person narratives, and here the link depends on an ending reveal.",
+    "spoiler": false
+  }
+}

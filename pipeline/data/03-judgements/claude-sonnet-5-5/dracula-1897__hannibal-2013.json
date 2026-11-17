@@ -1,0 +1,25 @@
+{
+  "pair": "dracula-1897__hannibal-2013",
+  "a": "dracula-1897",
+  "b": "hannibal-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.866,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared idea is a cultured predator whose charm draws a victim close, but that is the stock aristocratic-monster trope, and the structures differ (Dracula's hidden enemy pieced together from records versus Hannibal's known manipulator).",
+    "evidence_a": "Count Dracula's possessive hold over Jonathan Harker",
+    "evidence_b": "Hannibal Lecter's courtship of Will Graham",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any vampire story or Lecter-style thriller would fit the same line, so it fails the swap test.",
+    "spoiler": false
+  }
+}

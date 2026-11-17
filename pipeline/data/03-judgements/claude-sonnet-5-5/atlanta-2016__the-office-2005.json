@@ -1,0 +1,25 @@
+{
+  "pair": "atlanta-2016__the-office-2005",
+  "a": "atlanta-2016",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.732,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Shared deadpan comedy with an undercurrent of melancholy is common to many sitcoms, and Atlanta's surreal Afro-Surrealism and Michael Scott's cringe-warm obliviousness do not meet in any specific idea.",
+    "evidence_a": "Atlanta's deadpan unease around Earn and Paper Boi",
+    "evidence_b": "Michael Scott's cringe with warmth at Dunder Mifflin Scranton",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Deadpan humor with sour undertones is a generic comedy trait and the works differ sharply in tone, form and subject.",
+    "spoiler": false
+  }
+}

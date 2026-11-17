@@ -1,0 +1,25 @@
+{
+  "pair": "piranesi-2020__tunic-2022",
+  "a": "piranesi-2020",
+  "b": "tunic-2022",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.848,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Piranesi's journal has missing pages. Its gaps hint that his calm life in the House hides something wrong. Tunic's manual pages, found out of order, expose the dark past beneath its gentle land.",
+    "evidence_a": "Piranesi's dated journal with missing pages",
+    "evidence_b": "Tunic's scattered manual pages in an invented script",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Piranesi's gaps come from a narrator's own memory loss while Tunic's pages are a collectible manual, so the device works differently in each.",
+    "spoiler": false
+  }
+}

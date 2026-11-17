@@ -1,0 +1,25 @@
+{
+  "pair": "closer-1980__once-upon-a-time-in-the-west-1968",
+  "a": "closer-1980",
+  "b": "once-upon-a-time-in-the-west-1968",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are slow and solemn, but Closer's leaden, claustrophobic despair and Leone's sunbaked, operatic tension of waiting for violence are different feelings, so only a generic funereal tone is shared.",
+    "evidence_a": "Closer's steady, heavy pulse and funereal elegance",
+    "evidence_b": "The long silent wait at the station",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Slow pace and elegiac solemnity are too common to justify a line between an album about confinement and a western about a dying era.",
+    "spoiler": false
+  }
+}

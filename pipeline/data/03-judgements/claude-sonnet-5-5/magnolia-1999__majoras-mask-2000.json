@@ -1,0 +1,25 @@
+{
+  "pair": "magnolia-1999__majoras-mask-2000",
+  "a": "magnolia-1999",
+  "b": "majoras-mask-2000",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.824,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "narrative",
+    "explanation": "Many private sorrows run on one shared clock. Magnolia's linked strangers each reach crisis within a single day and night. Clock Town's residents each follow a fixed timetable of misfortune under the descending moon.",
+    "evidence_a": "Braided stories of people tied to the quiz programme, converging in one day and night in the San Fernando Valley",
+    "evidence_b": "Clock Town residents with fixed timetables of misfortune under the descending moon",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Magnolia's crises converge once in a single day while Majora's schedules repeat in a loop, so the shared clock structure is only a loose resemblance.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "8-and-a-half-1963__a-confederacy-of-dunces-1980",
+  "a": "8-and-a-half-1963",
+  "b": "a-confederacy-of-dunces-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both feature a self-deluded, evasive man in comic chaos, but Guido's creative paralysis and fantasy-fused structure differ from Ignatius's medieval pose and fate-blaming, so the link is generic farce and unreliable-egotist territory.",
+    "evidence_a": "Guido's anxious farce of handlers and evasions",
+    "evidence_b": "Ignatius Reilly's affectionate contempt and farcical misadventures",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Many comic works pair a self-deluded egotist with farcical chaos, so the swap test fails.",
+    "spoiler": false
+  }
+}

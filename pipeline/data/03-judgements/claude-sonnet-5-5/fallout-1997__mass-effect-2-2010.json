@@ -1,0 +1,25 @@
+{
+  "pair": "fallout-1997__mass-effect-2-2010",
+  "a": "fallout-1997",
+  "b": "mass-effect-2-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both let the player order tasks freely before a final confrontation with consequence-based endings, but that is shared RPG structure, and the lonely deadline-driven wanderer of Fallout differs sharply from the crew-bound Mass Effect 2.",
+    "evidence_a": "Fallout's open journey between settlements under a water-chip deadline",
+    "evidence_b": "Mass Effect 2's hub of recruitment and loyalty missions",
+    "specificity": 1,
+    "surprise": 1,
+    "critic_objection": "Non-linear mission order and branching outcomes are standard in western RPGs, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

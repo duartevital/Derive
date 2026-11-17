@@ -1,0 +1,25 @@
+{
+  "pair": "robocop-1987__the-wire-2002",
+  "a": "robocop-1987",
+  "b": "the-wire-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.851,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is there any difference between enforcing the law and breaking it when institutions serve themselves? OCP starves Detroit's police to sell a robot replacement. The Wire treats its police and drug organization as comparable machines.",
+    "evidence_a": "OCP underfunding Detroit's police to sell a mechanical replacement",
+    "evidence_b": "Police and drug organization treated as comparable machines",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Institutional cynicism is common, and RoboCop's satire and cathartic payoff are the opposite of The Wire's refusal of cheap victories.",
+    "spoiler": false
+  }
+}

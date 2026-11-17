@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__the-girl-with-the-dragon-tattoo-2005",
+  "a": "chernobyl-2019",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.845,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share cold, restrained anger at concealed harm, but that fits many exposé and procedural stories, and the concealing powers differ (a state versus a rich family), so the link is category-level.",
+    "evidence_a": "Legasov and the state's edited reports",
+    "evidence_b": "Blomkvist and the Vanger family's hidden crimes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any institutional cover-up story would fit this line equally well, so it does not tell a reader anything specific.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "amnesiac-2001__dishonored-2012",
+  "a": "amnesiac-2001",
+  "b": "dishonored-2012",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.856,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Betrayal by trusted power and a foggy, uneasy mood appear in both, but the betrayers differ (an elected leader versus a resistance cause) and the shared mood is too generic to pass the swap test.",
+    "evidence_a": "The elected leader who betrays the people",
+    "evidence_b": "The resistance that poisons the framed bodyguard",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Betrayal by those in power is a common political theme, and the foggy unease is shared only at the level of general atmosphere.",
+    "spoiler": false
+  }
+}

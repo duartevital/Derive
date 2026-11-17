@@ -1,0 +1,25 @@
+{
+  "pair": "city-of-god-2002__slaughterhouse-five-1969",
+  "a": "city-of-god-2002",
+  "b": "slaughterhouse-five-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Death gets a shrug and a joke. In City of God, the escaped chicken comedy sits beside casual massacres. In Slaughterhouse-Five, the refrain \"So it goes\" follows every death. Amusement and unease arrive together, and brutality turns routine.",
+    "evidence_a": "The escaped chicken episode beside the killings",
+    "evidence_b": "The \"So it goes\" refrain",
+    "specificity": 3,
+    "surprise": 4,
+    "critic_objection": "Gallows humour beside violence is common to many war and crime stories, and the two tones differ: frenetic and charismatic versus flat and numb.",
+    "spoiler": false
+  }
+}

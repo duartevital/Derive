@@ -1,0 +1,81 @@
+{
+  "id": "starcraft-1998",
+  "qid": "Q165929",
+  "title": "StarCraft",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/StarCraft_(video_game)",
+    "revision_id": 1386075008
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Power sought at any cost",
+        "note": "A rebel leader who presents himself as liberator sacrifices his own second-in-command and lures an alien swarm onto a capital to seize an empire."
+      },
+      {
+        "label": "Betrayal turning allies into enemies",
+        "note": "The abandoned lieutenant is captured, infested and remade with greater power, so the betrayal produces a more dangerous adversary."
+      },
+      {
+        "label": "Collective mind versus individual",
+        "note": "A hive intelligence commands through ranked subordinates and chases genetic perfection by absorbing other species, while rival peoples are defined by rigid doctrine or exile."
+      },
+      {
+        "label": "Heresy and reconciliation under threat",
+        "note": "A proud, orthodox society brands its own commander a traitor for allying with a banned faction, then reconciles with that faction only after civil war and the common enemy's invasion."
+      },
+      {
+        "label": "Exiles and fractured human order",
+        "note": "Humanity is a dumping ground of criminals, mutants and the cybernetically altered, and its colonial governments collapse from internal oppression and rebellion as much as from outside attack."
+      },
+      {
+        "label": "Self-sacrifice to end a monstrous power",
+        "note": "The final victory costs heavy casualties and requires one commander to fuse his psionic energy with that of the banned faction and ram his own ship into the enemy."
+      }
+    ],
+    "questions": [
+      "Is it justified to sacrifice allies, or lure monsters onto your own people, if the result is the fall of a tyranny?",
+      "Can a society keep its purity and its doctrine when survival depends on the outcasts it has condemned?",
+      "What remains of a person after being forcibly remade to serve a collective will?"
+    ],
+    "mood": [
+      {
+        "label": "Escalating tension",
+        "note": "Pressure builds through three successive viewpoints, each facing a threat that grows more severe and a more capable opponent."
+      },
+      {
+        "label": "Cold, scheming betrayal",
+        "note": "Political treachery within the first faction leaves a bitter taste that lingers into later episodes."
+      },
+      {
+        "label": "Menace",
+        "note": "Stealth infestation, planet-destroying first contact and an unkillable swarm make the opposing forces feel relentless and alien."
+      },
+      {
+        "label": "Grim tragic resolve",
+        "note": "The ending stresses loss and sacrifice more than celebration."
+      }
+    ],
+    "aesthetic": "Gritty, militarized science fiction built from three clashing visual identities: rusted, ballistic human hardware with burning buildings, slimy organic structures spreading across the ground in a living carpet, and gleaming golden-blue crystalline machinery with energy shields. Sound is dark and melodic, with brooding orchestral and electronic themes that differ for each faction. Dense, busy, top-down scale in which large forces mass across barren alien terrain.",
+    "narrative": "Three consecutive episodes put the protagonist in three roles: a human magistrate turned rebel, a subordinate commander within the alien swarm, and a newly appointed military executor of the third people. Each episode is a sequence of missions, with the story carried through briefings, conversation and occasional cinematic interludes. The plot interlocks across episodes, with betrayal in the first producing the transformation in the second and the civil war and final assault in the third, and it ends on a costly victory that leaves the broader human political outcome unresolved.",
+    "world": "A distant region of the galaxy in the 25th century where exiled humans, an insectoid hive that assimilates species, and a psionic, tradition-bound civilization collide. Human colonies are fragile and oppressive, and planets are being devastated.",
+    "symbols": [
+      "Swarm spreading as a living carpet over the ground",
+      "Buildings burning down unattended",
+      "Worker harvesting crystal and gas from the land",
+      "Power grid channeling energy from a distant homeworld",
+      "A ship crashed into a monstrous core",
+      "Nameless commander serving a series of masters"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Visual descriptions (rusted human hardware, golden-blue crystalline Protoss, slimy organic Zerg) come from general knowledge, not the text.",
+      "Descriptions of the music as brooding orchestral and electronic and the top-down view rest partly on general knowledge; the text says only 'melodic and dark'.",
+      "The ending leaving human politics unresolved is inferred from the summary."
+    ]
+  }
+}

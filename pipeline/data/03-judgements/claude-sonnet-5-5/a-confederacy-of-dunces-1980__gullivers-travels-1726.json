@@ -1,0 +1,25 @@
+{
+  "pair": "a-confederacy-of-dunces-1980__gullivers-travels-1726",
+  "a": "a-confederacy-of-dunces-1980",
+  "b": "gullivers-travels-1726",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can scorn for humanity be trusted when the scorner is the joke? Ignatius sneers at modern life while gorging on its hot dogs. Gulliver's rising disgust at Europe is delivered in a sober voice that invites the same doubt.",
+    "evidence_a": "Ignatius condemning the modern age while eating hot dogs and doughnuts",
+    "evidence_b": "Gulliver's hardening disgust at Europe and his own family",
+    "specificity": 4,
+    "surprise": 2,
+    "critic_objection": "The pairing is fairly canonical, since Confederacy is often compared to Swift, and Ignatius is a farcical figure while Gulliver is a deadpan one, so the shared question is handled in different registers.",
+    "spoiler": false
+  }
+}

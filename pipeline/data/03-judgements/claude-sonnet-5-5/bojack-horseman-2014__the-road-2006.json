@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__the-road-2006",
+  "a": "bojack-horseman-2014",
+  "b": "the-road-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.803,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve guilt and fragile tenderness, but BoJack's comic Hollywood satire of fame and The Road's ash-covered survival journey share no specific idea beyond generic bleakness.",
+    "evidence_a": "BoJack, who cannot escape his past in his hilltop mansion",
+    "evidence_b": "The father and boy carrying \"the fire\" along the road",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both deny tidy closure and keep a flawed protagonist close, but that is true of many serious dramas.",
+    "spoiler": false
+  }
+}

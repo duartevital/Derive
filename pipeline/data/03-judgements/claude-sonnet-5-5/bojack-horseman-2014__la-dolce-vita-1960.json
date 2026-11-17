@@ -1,0 +1,25 @@
+{
+  "pair": "bojack-horseman-2014__la-dolce-vita-1960",
+  "a": "bojack-horseman-2014",
+  "b": "la-dolce-vita-1960",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "theme",
+    "explanation": "Marcello, a tabloid reporter who wants to write seriously, drifts through Rome's nightly parties. BoJack, a faded star, uses a memoir to chase a better self. Glamour keeps promising something and leaves each man lonelier.",
+    "evidence_a": "BoJack, the faded star writing a ghostwritten memoir in his hilltop mansion",
+    "evidence_b": "Marcello, the tabloid reporter who wants to be a serious writer",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Hollow glamour and the lonely celebrity-adjacent protagonist is a common trope, so the link may be broader than these two works.",
+    "spoiler": false
+  }
+}

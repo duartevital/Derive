@@ -1,0 +1,25 @@
+{
+  "pair": "the-outsiders-1967__the-scarlet-letter-1850",
+  "a": "the-outsiders-1967",
+  "b": "the-scarlet-letter-1850",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.84,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is a general one of outward hardness or shame covering inner tenderness, which fits many works and does not tie Ponyboy's gang world to Hester's Puritan settlement in a specific way.",
+    "evidence_a": "Dally's hardness covering devotion to Johnny",
+    "evidence_b": "Hester's embroidered scarlet letter",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both involve a protagonist outcast by society who keeps faith with an inner goodness, but this is too generic to count as a shared idea.",
+    "spoiler": false
+  }
+}

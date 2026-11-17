@@ -1,0 +1,25 @@
+{
+  "pair": "hades-2020__riven-1997",
+  "a": "hades-2020",
+  "b": "riven-1997",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a troubled family with a domineering father, but that is a common setup, and the works differ in mood, structure and pacing (kinetic repeated runs versus slow solitary puzzle exploration).",
+    "evidence_a": "Zagreus fleeing his father Hades",
+    "evidence_b": "Atrus's family quarrel with his father Gehn's rule over Riven",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Family conflict with a tyrannical father is generic, and the two works handle it in opposite ways.",
+    "spoiler": false
+  }
+}

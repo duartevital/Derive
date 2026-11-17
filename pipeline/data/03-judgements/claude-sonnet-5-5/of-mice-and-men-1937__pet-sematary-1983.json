@@ -1,0 +1,25 @@
+{
+  "pair": "of-mice-and-men-1937__pet-sematary-1983",
+  "a": "of-mice-and-men-1937",
+  "b": "pet-sematary-1983",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both use an early animal's fate to foreshadow a human tragedy, but the animals do different jobs (a mercy-shot dog versus a resurrected cat), so the shared dread of inevitability is generic to tragedies.",
+    "evidence_a": "The old dog shot for being useless and the puppy killed by petting",
+    "evidence_b": "The cat that is buried and returns stinking",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Early foreshadowing with animals is a common tragic device, and the two stories use it for opposite purposes.",
+    "spoiler": false
+  }
+}

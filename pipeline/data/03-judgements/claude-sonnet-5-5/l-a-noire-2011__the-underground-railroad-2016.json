@@ -1,0 +1,25 @@
+{
+  "pair": "l-a-noire-2011__the-underground-railroad-2016",
+  "a": "l-a-noire-2011",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.821,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The best overlap is a charitable program hiding exploitation, but it is a broad pattern across many works and the settings, stakes and handling differ too much to support a specific link.",
+    "evidence_a": "The housing program for returning soldiers that is really a fraud",
+    "evidence_b": "Cora's northward stops that offer safety but turn into control",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Benevolent fronts for exploitation appear in countless works, and here one is a land fraud while the other is state eugenics, so the comparison is too loose.",
+    "spoiler": false
+  }
+}

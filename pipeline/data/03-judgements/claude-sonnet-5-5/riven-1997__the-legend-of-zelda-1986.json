@@ -1,0 +1,25 @@
+{
+  "pair": "riven-1997__the-legend-of-zelda-1986",
+  "a": "riven-1997",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both drop a lone newcomer into an open space with little direction, but that is true of many exploration games, and the tone, look and ideas of the two otherwise diverge.",
+    "evidence_a": "Riven's islands with withheld, symbolic clues",
+    "evidence_b": "Zelda's open map with secrets behind rocks and trees",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Discovery over instruction is a genre trait of exploration games and would hold for Myst or Metroid just as well.",
+    "spoiler": false
+  }
+}

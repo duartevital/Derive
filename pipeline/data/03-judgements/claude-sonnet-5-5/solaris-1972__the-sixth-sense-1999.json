@@ -1,0 +1,25 @@
+{
+  "pair": "solaris-1972__the-sixth-sense-1999",
+  "a": "solaris-1972",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.829,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve the dead returning to a guilty protagonist, but that is the ghost-story category, and the guilt differs (Kris's dead wife versus Malcolm's failed patient), so no specific shared idea survives the swap test.",
+    "evidence_a": "Kris and the replica of his dead wife Hari",
+    "evidence_b": "Malcolm, guilty over a failed patient, and the ghosts Cole sees",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Any ghost or grief story with a guilty protagonist would fit this line equally well.",
+    "spoiler": false
+  }
+}

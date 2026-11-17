@@ -1,0 +1,25 @@
+{
+  "pair": "brothers-in-arms-1985__the-hitchhikers-guide-to-the-galaxy-1979",
+  "a": "brothers-in-arms-1985",
+  "b": "the-hitchhikers-guide-to-the-galaxy-1979",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.801,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Dry, wry detachment is the only overlap, and it is a general tone. The album's hushed, rueful war mourning has nothing to match the book's breathless, jaunty cosmic absurdity.",
+    "evidence_a": "The dry, laconic narrator of the scenario-songs",
+    "evidence_b": "Deadpan tone about Earth's destruction",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Many works pair dry humour with an observational voice, so the link tells a reader nothing specific about either one.",
+    "spoiler": false
+  }
+}

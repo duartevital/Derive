@@ -1,0 +1,25 @@
+{
+  "pair": "bioshock-2007__diablo-1996",
+  "a": "bioshock-2007",
+  "b": "diablo-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are dark games about a lone descent into a ruined place, but that is shared genre and structure, and any descent-based horror game would fit the same line.",
+    "evidence_a": "Rapture's guided bathysphere descent",
+    "evidence_b": "Descent from the town through the cathedral and catacombs to Hell",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The descent, dread and ruined grandeur are generic to dark action games, and the real similarities (hidden twists, self-binding endings) would need spoilers.",
+    "spoiler": false
+  }
+}

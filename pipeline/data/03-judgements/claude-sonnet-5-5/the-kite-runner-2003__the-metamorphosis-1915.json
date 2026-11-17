@@ -1,0 +1,25 @@
+{
+  "pair": "the-kite-runner-2003__the-metamorphosis-1915",
+  "a": "the-kite-runner-2003",
+  "b": "the-metamorphosis-1915",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Amir's guilt-driven betrayal of Hassan and Gregor's discarding by his family both involve family-linked rejection, but the mechanisms, tones and structures differ too much for a specific shared idea.",
+    "evidence_a": "Amir betraying Hassan to win his father's approval",
+    "evidence_b": "Gregor Samsa confined behind the locked bedroom door",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any family drama involves love, burden and rejection, so the link is generic.",
+    "spoiler": false
+  }
+}

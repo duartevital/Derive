@@ -1,0 +1,25 @@
+{
+  "pair": "bloodborne-2015__halo-combat-evolved-2001",
+  "a": "bloodborne-2015",
+  "b": "halo-combat-evolved-2001",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.815,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The cure-that-is-the-plague idea in Bloodborne's blood medicine loosely matches Halo's ring that is secretly a weapon, but Halo's side depends on a midgame reveal and the two otherwise differ in tone, structure and storytelling.",
+    "evidence_a": "Blood transfusion medicine that cures and creates beasts",
+    "evidence_b": "The ring-shaped structure that is really a weapon",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The savior-that-is-doom twist is a common trope, and Halo's version is a plot reveal while Bloodborne's is the setting itself.",
+    "spoiler": false
+  }
+}

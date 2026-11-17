@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__persona-3-2006",
+  "a": "chernobyl-2019",
+  "b": "persona-3-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.782,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The only overlap is an unseen danger that most people never perceive, but in Persona 3 the hidden hour is a fantasy device while Chernobyl is about institutional lying, so the link is thin and the strongest parallels sit in late reveals.",
+    "evidence_a": "Invisible radiation and the crackling dosimeter",
+    "evidence_b": "The hidden twenty-fifth hour with coffins",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Invisible threats and creeping dread are common to many horror and disaster works, and the two works handle truth and concealment very differently.",
+    "spoiler": false
+  }
+}

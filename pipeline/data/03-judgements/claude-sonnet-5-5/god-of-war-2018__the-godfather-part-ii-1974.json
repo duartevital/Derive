@@ -1,0 +1,25 @@
+{
+  "pair": "god-of-war-2018__the-godfather-part-ii-1974",
+  "a": "god-of-war-2018",
+  "b": "the-godfather-part-ii-1974",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve violent fathers and inherited violence, but Kratos hides his past to spare his son while Michael cuts away his family to protect power, so the shared idea stays generic.",
+    "evidence_a": "Kratos hiding his past from Atreus",
+    "evidence_b": "Michael Corleone isolating himself from his family",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Violence passed down from father to son appears in many crime and action stories, and these two handle it in opposite ways.",
+    "spoiler": false
+  }
+}

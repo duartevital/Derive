@@ -1,0 +1,25 @@
+{
+  "pair": "kid-a-2000__post-1995",
+  "a": "kid-a-2000",
+  "b": "post-1995",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both are sequences of self-contained pieces that fade out, but Kid A is cold, numb and fragmentary while Post is playful, fable-driven and extroverted, so the shared structure is too generic to hold.",
+    "evidence_a": "Kid A's sequence of short pieces fading out",
+    "evidence_b": "Post's contrasting pieces ending in a hushed ambient close",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "The cliff imagery and electronic-meets-orchestral textures overlap on the surface, but they serve opposite moods and are not a shared idea.",
+    "spoiler": false
+  }
+}

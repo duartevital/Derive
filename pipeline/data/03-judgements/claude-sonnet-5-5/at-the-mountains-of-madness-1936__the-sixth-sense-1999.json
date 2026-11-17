@@ -1,0 +1,25 @@
+{
+  "pair": "at-the-mountains-of-madness-1936__the-sixth-sense-1999",
+  "a": "at-the-mountains-of-madness-1936",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build creeping dread that softens into pity for the dead or doomed, but that blend is common across horror, and the Antarctic expedition and the child therapy story share no specific idea.",
+    "evidence_a": "The doomed ancient civilization and its hunted survivors",
+    "evidence_b": "Cole's encounters with ghosts that resolve into pity",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread with melancholy pity describes many horror works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

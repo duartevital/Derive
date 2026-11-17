@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__resident-evil-1996",
+  "a": "alien-isolation-2014",
+  "b": "resident-evil-1996",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.853,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Rationed supplies and a corporation behind the monster are standard survival horror, so another game in the genre would fit the line equally well.",
+    "evidence_a": "Motion tracker and scarce weapons on the station",
+    "evidence_b": "Limited ammo and herbs in the mansion",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "It is only shared genre convention, and it fails the swap test against Dead Space or any other survival horror.",
+    "spoiler": false
+  }
+}

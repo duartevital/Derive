@@ -1,0 +1,25 @@
+{
+  "pair": "dragon-age-origins-2009__fire-emblem-three-houses-2019",
+  "a": "dragon-age-origins-2009",
+  "b": "fire-emblem-three-houses-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The shared points (bonds with companions, bloodline power, a church with secrets, branching choices) are common to story-heavy fantasy role-playing games, and the structures differ: Dragon Age's origin prologues converge, while Three Houses splits into separate routes.",
+    "evidence_a": "Separate origin prologues converging on one defeat",
+    "evidence_b": "Three house routes retelling the same war",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Both games tie power to blood and make companion loyalty a managed resource, but that is shared genre convention rather than a specific idea.",
+    "spoiler": false
+  }
+}

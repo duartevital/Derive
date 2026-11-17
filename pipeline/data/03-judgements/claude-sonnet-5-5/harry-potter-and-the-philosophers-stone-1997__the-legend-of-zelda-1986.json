@@ -1,0 +1,25 @@
+{
+  "pair": "harry-potter-and-the-philosophers-stone-1997__the-legend-of-zelda-1986",
+  "a": "harry-potter-and-the-philosophers-stone-1997",
+  "b": "the-legend-of-zelda-1986",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:themes",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both follow a young hero through hidden places toward a dark enemy, but that is shared fantasy quest shape, and the profiles show no specific idea handled in a comparable way.",
+    "evidence_a": "The mirror showing desire",
+    "evidence_b": "The old man in a cave offering a sword",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both reward a hidden-secret curiosity and a restraint over power, but this is too loose and generic to hold up.",
+    "spoiler": false
+  }
+}

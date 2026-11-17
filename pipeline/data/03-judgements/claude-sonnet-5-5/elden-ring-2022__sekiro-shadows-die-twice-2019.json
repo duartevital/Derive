@@ -1,0 +1,25 @@
+{
+  "pair": "elden-ring-2022__sekiro-shadows-die-twice-2019",
+  "a": "elden-ring-2022",
+  "b": "sekiro-shadows-die-twice-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can a broken order be mended by destroying what it rests on? In Elden Ring, the wall of thorns around the sacred tree yields only to fire. In Sekiro, the young lord Kuro's immortal bloodline must be severed.",
+    "evidence_a": "The wall of thorns that only burning the sacred tree can pass",
+    "evidence_b": "The ritual to sever Kuro's divine, immortality-granting bloodline",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Other FromSoftware games, such as Dark Souls, share the same idea of saving a world through destruction, so the link rests partly on the shared studio.",
+    "spoiler": false
+  }
+}

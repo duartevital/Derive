@@ -1,0 +1,25 @@
+{
+  "pair": "a-little-life-2015__arcane-2021",
+  "a": "a-little-life-2015",
+  "b": "arcane-2021",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.776,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both treat childhood trauma as lasting, but Arcane keeps open redemption and choosing to change while A Little Life refuses recovery, so the shared idea is only the broad subject of trauma.",
+    "evidence_a": "Jude, whose childhood abuse keeps governing his adult life",
+    "evidence_b": "Jinx, whose childhood guilt hardens into a volatile second persona",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Trauma shaping a person is common to many works, and the two diverge on whether love or trust can repair it.",
+    "spoiler": false
+  }
+}

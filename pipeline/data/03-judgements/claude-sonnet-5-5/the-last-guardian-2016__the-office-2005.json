@@ -1,0 +1,25 @@
+{
+  "pair": "the-last-guardian-2016__the-office-2005",
+  "a": "the-last-guardian-2016",
+  "b": "the-office-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.779,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a general warmth toward flawed companions, which fits many works, and the two differ sharply in tone, scale, sound and structure.",
+    "evidence_a": "The boy and the chained creature",
+    "evidence_b": "Michael Scott and his co-workers",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Both build affection for frustrating companions, but that is too generic to separate these works from many others.",
+    "spoiler": false
+  }
+}

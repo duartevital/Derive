@@ -1,0 +1,25 @@
+{
+  "pair": "oldboy-2003__persona-4-2008",
+  "a": "oldboy-2003",
+  "b": "persona-4-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:narrative",
+  "trigger_score": 0.756,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "The truth versus comfortable illusion question appears in both, but Oldboy reaches it only through its ending, and Persona 4 settles it in favor of truth, while their tones, structures and settings otherwise share nothing specific.",
+    "evidence_a": "Hypnosis to erase the truth at the end",
+    "evidence_b": "Antagonists' fog of illusion merging two worlds",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Persona 4 answers the question clearly for truth while Oldboy leaves it open, and the Oldboy side depends on its ending.",
+    "spoiler": false
+  }
+}

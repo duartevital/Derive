@@ -1,0 +1,25 @@
+{
+  "pair": "the-elder-scrolls-iii-morrowind-2002__the-elder-scrolls-v-skyrim-2011",
+  "a": "the-elder-scrolls-iii-morrowind-2002",
+  "b": "the-elder-scrolls-v-skyrim-2011",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is a prophecy's hero still chosen if the fit is doubtful? Morrowind's freed prisoner is recruited because the emperor suspects they might be the Nerevarine. Skyrim's prisoner lands in an execution line by mistake, then is named Dragonborn.",
+    "evidence_a": "The freed prisoner recruited as a possible reincarnated hero, the Nerevarine",
+    "evidence_b": "The prisoner at the executioner's block who is recognised as Dragonborn while locals doubt the prophecy",
+    "specificity": 3,
+    "surprise": 1,
+    "critic_objection": "Both are entries in one series by the same studio, so the shared prisoner-as-chosen-one opening is a house formula and the pairing is obvious.",
+    "spoiler": false
+  }
+}

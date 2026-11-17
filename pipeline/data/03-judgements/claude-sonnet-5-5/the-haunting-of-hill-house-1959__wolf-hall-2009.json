@@ -1,0 +1,25 @@
+{
+  "pair": "the-haunting-of-hill-house-1959__wolf-hall-2009",
+  "a": "the-haunting-of-hill-house-1959",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Only a shared \"creeping dread\" label links them, and it comes from opposite sources: supernatural unseen horror in Hill House and political precarity at court in Wolf Hall.",
+    "evidence_a": "Hill House's sparse, unseen frights such as the hand held in the dark",
+    "evidence_b": "Cromwell's precarious favour under Henry VIII",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The dread is a generic label on both sides and the sources, form and stakes of the two books differ completely.",
+    "spoiler": false
+  }
+}

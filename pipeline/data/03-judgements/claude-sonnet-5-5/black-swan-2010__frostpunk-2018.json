@@ -1,0 +1,25 @@
+{
+  "pair": "black-swan-2010__frostpunk-2018",
+  "a": "black-swan-2010",
+  "b": "frostpunk-2018",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build mounting pressure toward a fatal climax, but Nina's private self-destruction in a ballet company and a leader's collective survival ethics in a frozen city share only generic dread, not a specific idea.",
+    "evidence_a": "Nina's feverish countdown to opening night",
+    "evidence_b": "The approaching great storm and the hope and discontent gauges",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Oppressive escalating dread and moral cost are shared by countless thrillers and survival stories, so the link would hold for many other pairs.",
+    "spoiler": false
+  }
+}

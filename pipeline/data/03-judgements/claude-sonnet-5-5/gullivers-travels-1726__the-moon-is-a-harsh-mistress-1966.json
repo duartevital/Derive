@@ -1,0 +1,25 @@
+{
+  "pair": "gullivers-travels-1726__the-moon-is-a-harsh-mistress-1966",
+  "a": "gullivers-travels-1726",
+  "b": "the-moon-is-a-harsh-mistress-1966",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.787,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both dislike government and drop rocks from above, but Gulliver's satire of trivial quarrels and the revolution-as-managed-deception plot are different ideas, so any link stays at the level of political cynicism.",
+    "evidence_a": "Flying island dropping rocks on rebels",
+    "evidence_b": "Catapult hurling rocks",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The rock-throwing image is incidental and works in opposite directions, so it does not show a shared idea.",
+    "spoiler": false
+  }
+}

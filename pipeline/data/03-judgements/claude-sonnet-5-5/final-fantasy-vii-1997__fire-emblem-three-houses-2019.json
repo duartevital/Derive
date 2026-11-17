@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-vii-1997__fire-emblem-three-houses-2019",
+  "a": "final-fantasy-vii-1997",
+  "b": "fire-emblem-three-houses-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.804,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is it right to cost many lives to topple a system that wrongs the world? Avalanche bombs Shinra's reactors at civilian cost. Edelgard's war on the Church would tear down a peaceful but unequal order.",
+    "evidence_a": "Avalanche's reactor bombings against Shinra",
+    "evidence_b": "Edelgard's war against the Church and its order",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "The question of violent resistance against a corrupt power is common to many rebellion stories, and Three Houses only poses it on one faction's route.",
+    "spoiler": false
+  }
+}

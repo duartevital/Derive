@@ -1,0 +1,25 @@
+{
+  "pair": "abzu-2016__mass-effect-2007",
+  "a": "abzu-2016",
+  "b": "mass-effect-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.817,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve harvesting machines and vanished elder civilizations, but that is shared sci-fi setting, and the moods and handling differ completely (serene restoration versus command-driven dread).",
+    "evidence_a": "Pyramid-shaped harvesting machines",
+    "evidence_b": "Cyclical cull by an ancient machine race",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The harvest idea is a loose genre echo, and in Mass Effect it is a late reveal, so it does not show a comparable treatment.",
+    "spoiler": false
+  }
+}

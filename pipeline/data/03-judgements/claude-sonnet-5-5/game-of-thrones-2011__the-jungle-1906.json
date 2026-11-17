@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-jungle-1906",
+  "a": "game-of-thrones-2011",
+  "b": "the-jungle-1906",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.826,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both are bleak and carry dread of loss, but that fits many grim works, and the sources of dread differ: a cast that can be killed at any point versus one family ground down by an industrial system.",
+    "evidence_a": "Dread of sudden loss, with major characters liable to die",
+    "evidence_b": "Relentless dread after the wedding feast, with the family's losses piling up",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "The shared dread is generic bleakness, and the two works generate it by different means, so the link would fit many other grim stories.",
+    "spoiler": false
+  }
+}

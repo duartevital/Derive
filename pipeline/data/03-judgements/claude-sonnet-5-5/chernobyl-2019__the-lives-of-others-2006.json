@@ -1,0 +1,25 @@
+{
+  "pair": "chernobyl-2019__the-lives-of-others-2006",
+  "a": "chernobyl-2019",
+  "b": "the-lives-of-others-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "aesthetic",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is a closed Eastern Bloc state where official records distort the truth, which fits many dramas of that setting and does not tie Legasov's tape confession to Wiesler's file in a specific way.",
+    "evidence_a": "Edited official reports and Legasov's tape recorder confession",
+    "evidence_b": "Wiesler's surveillance file and reports",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any story about the Soviet bloc, such as a Stasi or KGB drama, would fit the same sentence, so the link rests on setting and political system.",
+    "spoiler": false
+  }
+}

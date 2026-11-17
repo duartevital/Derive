@@ -1,0 +1,25 @@
+{
+  "pair": "riven-1997__the-legend-of-zelda-the-wind-waker-2002",
+  "a": "riven-1997",
+  "b": "the-legend-of-zelda-the-wind-waker-2002",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The shared island-world setting and elegiac undertone are category-level, while Riven's solitary puzzle unease and Wind Waker's buoyant cartoon adventure diverge on every concrete element.",
+    "evidence_a": "Riven's collapsing volcanic archipelago",
+    "evidence_b": "Wind Waker's drowned kingdom beneath the sea",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both involve a lost or dying world seen through island exploration, but this is setting rather than a shared idea.",
+    "spoiler": false
+  }
+}

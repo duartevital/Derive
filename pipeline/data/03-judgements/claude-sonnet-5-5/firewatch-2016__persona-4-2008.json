@@ -1,0 +1,25 @@
+{
+  "pair": "firewatch-2016__persona-4-2008",
+  "a": "firewatch-2016",
+  "b": "persona-4-2008",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.793,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both unfold across a calendar of days with a mystery and relationships, but that is shared structure and genre, and their tones and themes diverge (flight from grief versus confronting the self).",
+    "evidence_a": "Firewatch's summer told in separate days",
+    "evidence_b": "Persona 4's year-long calendar",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Many games use day-by-day calendars with social bonds, so the link would fail the swap test.",
+    "spoiler": false
+  }
+}

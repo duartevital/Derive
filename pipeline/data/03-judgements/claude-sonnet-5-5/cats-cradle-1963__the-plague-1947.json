@@ -1,0 +1,25 @@
+{
+  "pair": "cats-cradle-1963__the-plague-1947",
+  "a": "cats-cradle-1963",
+  "b": "the-plague-1947",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.809,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "question",
+    "explanation": "Both face catastrophe and religion, but Cat's Cradle answers with comic resignation to meaninglessness and The Plague with stoic solidarity, so the shared idea stays at the level of \"disaster tests faith\".",
+    "evidence_a": "Bokononism's outlawed religion of harmless lies",
+    "evidence_b": "Paneloux's sermon and the dying child",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Any pair of catastrophe stories that involve belief and suffering would fit the same sentence.",
+    "spoiler": false
+  }
+}

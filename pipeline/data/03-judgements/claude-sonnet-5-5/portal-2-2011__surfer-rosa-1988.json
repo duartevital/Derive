@@ -1,0 +1,25 @@
+{
+  "pair": "portal-2-2011__surfer-rosa-1988",
+  "a": "portal-2-2011",
+  "b": "surfer-rosa-1988",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.788,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Deadpan humour over menace is the only overlap, and it is a broad tonal habit shared by many dark comedies, with no distinct concrete mechanism common to both.",
+    "evidence_a": "GLaDOS's deadpan voice amid lethal turrets",
+    "evidence_b": "Blood-stained dress ballad delivered with a shrug",
+    "specificity": 2,
+    "surprise": 4,
+    "critic_objection": "Cheerful menace in a puzzle game and lazy menace in a noisy post-punk record are different experiences that only share the generic label of dark humour.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "halo-combat-evolved-2001__zodiac-2007",
+  "a": "halo-combat-evolved-2001",
+  "b": "zodiac-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.784,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Only generic overlap such as creeping dread and an unseen threat links them, and the works differ in structure, pace and subject, so the link fails the swap test.",
+    "evidence_a": "Parasitic swarm and the ring's hidden purpose",
+    "evidence_b": "Heavy breathing on the phone",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Creeping dread is shared by countless thrillers and horror works, so the pairing says nothing specific about these two.",
+    "spoiler": false
+  }
+}

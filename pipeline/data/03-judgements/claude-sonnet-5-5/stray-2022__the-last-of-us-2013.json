@@ -1,0 +1,25 @@
+{
+  "pair": "stray-2022__the-last-of-us-2013",
+  "a": "stray-2022",
+  "b": "the-last-of-us-2013",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.85,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Quiet tenderness broken by sudden dread in an emptied world is common to post-apocalyptic games, and the moral cores differ: Stray's inherited refuge against The Last of Us's love-versus-cure dilemma.",
+    "evidence_a": "The cat's wordless bonds with robots in the abandoned city",
+    "evidence_b": "Joel and Ellie's small gestures edged with distrust",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The shared mood of tenderness broken by sudden threat fits many post-apocalyptic journey games, so it fails the swap test.",
+    "spoiler": false
+  }
+}

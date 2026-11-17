@@ -1,0 +1,25 @@
+{
+  "pair": "the-jungle-1906__the-witch-2015",
+  "a": "the-jungle-1906",
+  "b": "the-witch-2015",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.797,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both follow a family's losses down to one survivor who ends in ecstatic conversion, but that link rests on the endings, and the causes differ: economic exploitation versus religious fear.",
+    "evidence_a": "Jurgis's family losing jobs, home and children in Packingtown",
+    "evidence_b": "The exiled Puritan family's farm and the accusations after the infant vanishes",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "A family collapsing under outside pressure with a last-minute release is a common tragic shape, and the link depends on the endings.",
+    "spoiler": false
+  }
+}

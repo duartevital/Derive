@@ -1,0 +1,25 @@
+{
+  "pair": "animal-farm-1945__things-fall-apart-1958",
+  "a": "animal-farm-1945",
+  "b": "things-fall-apart-1958",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.799,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The flat, plain reporting of cruelty and the ending's outsider view are shared, but they are common to spare realist fiction and the political subjects differ, so the link is thin.",
+    "evidence_a": "Deadpan voice reporting the pigs' reversals",
+    "evidence_b": "Okonkwo's story told in an even, matter-of-fact register",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Flat narration and tragic irony are shared by many spare modern novels, and the strongest overlap (the closing outsider view) relies on the endings.",
+    "spoiler": false
+  }
+}

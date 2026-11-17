@@ -1,0 +1,25 @@
+{
+  "pair": "infinite-jest-1996__middlemarch-1871",
+  "a": "infinite-jest-1996",
+  "b": "middlemarch-1871",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both braid several storylines in a long novel, but that is a shared form only, and Infinite Jest's addiction and irony and Middlemarch's thwarted idealism and provincial gossip do not meet on a specific idea.",
+    "evidence_a": "Interwoven threads of the recovery house and tennis academy",
+    "evidence_b": "Braided households across eight sections",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Multi-thread structure and an essayistic, digressive voice are common to many large novels, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

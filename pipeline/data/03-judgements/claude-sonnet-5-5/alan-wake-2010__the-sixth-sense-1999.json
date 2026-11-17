@@ -1,0 +1,25 @@
+{
+  "pair": "alan-wake-2010__the-sixth-sense-1999",
+  "a": "alan-wake-2010",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.808,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The overlap is supernatural dread and a hero doubted by others, which fits many ghost stories, and the central devices (Alan's prophetic manuscript pages, Cole's dead who don't know they're dead) do not match.",
+    "evidence_a": "Alan Wake's manuscript pages he cannot remember writing",
+    "evidence_b": "Cole Sear, who sees the dead",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Both involve disbelieved supernatural experiences and guilt-driven protagonists, but this is generic to the genre.",
+    "spoiler": false
+  }
+}

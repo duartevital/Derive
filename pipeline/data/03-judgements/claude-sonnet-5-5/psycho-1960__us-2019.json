@@ -1,0 +1,25 @@
+{
+  "pair": "psycho-1960__us-2019",
+  "a": "psycho-1960",
+  "b": "us-2019",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.825,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "mood",
+    "explanation": "Fear that turns into pity. Norman, the shy, awkward motel keeper, is pitiable as well as frightening. The red-jumpsuited doubles in the Wilsons' driveway get the same sorrow, so the menace feels uncomfortably intimate.",
+    "evidence_a": "Norman, the shy and awkward motel keeper",
+    "evidence_b": "The silent red-jumpsuited doubles in the driveway",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Sympathy for the monster is common in horror, and in Us the grief comes mostly late, so the link is looser than it sounds.",
+    "spoiler": false
+  }
+}

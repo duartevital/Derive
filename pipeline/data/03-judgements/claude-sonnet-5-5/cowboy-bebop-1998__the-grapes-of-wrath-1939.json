@@ -1,0 +1,25 @@
+{
+  "pair": "cowboy-bebop-1998__the-grapes-of-wrath-1939",
+  "a": "cowboy-bebop-1998",
+  "b": "the-grapes-of-wrath-1939",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.806,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature drifting groups of the dispossessed, but Bebop's cool, stylish melancholy over a personal past and Steinbeck's collective, institutional anger share no specific idea beyond a loose found-family and wandering-outcast category.",
+    "evidence_a": "The Bebop crew of misfits aboard the ship",
+    "evidence_b": "The Joad family in the overloaded truck",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any pair of works about drifters or makeshift families would fit this description equally well.",
+    "spoiler": false
+  }
+}

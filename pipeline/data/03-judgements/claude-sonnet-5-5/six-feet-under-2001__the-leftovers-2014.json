@@ -1,0 +1,25 @@
+{
+  "pair": "six-feet-under-2001__the-leftovers-2014",
+  "a": "six-feet-under-2001",
+  "b": "the-leftovers-2014",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.819,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Can the living ever finish a conversation with the dead? Nathaniel Fisher keeps reappearing to argue with his family after his death. The Departed vanish without a word, so their families must keep talking to an absence.",
+    "evidence_a": "Nathaniel Fisher, the dead father who keeps reappearing",
+    "evidence_b": "The Departed, the 2% who vanished without explanation",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Many grief stories involve unfinished bonds with the dead, and the two handle it differently, since one uses imagined dialogue and the other leaves a total silence.",
+    "spoiler": false
+  }
+}

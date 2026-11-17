@@ -1,0 +1,80 @@
+{
+  "id": "resident-evil-4-2005",
+  "qid": "Q275950",
+  "title": "Resident Evil 4",
+  "medium": "game",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "profile.v2",
+  "effort": "medium",
+  "source": {
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_4",
+    "revision_id": 1386046353
+  },
+  "profile": {
+    "themes": [
+      {
+        "label": "Hosts hollowed out by parasite",
+        "note": "Ordinary farmers become a coordinated, mind-controlled mob that still wields tools and talks to each other, so the enemy is a community whose will has been replaced rather than a pack of monsters."
+      },
+      {
+        "label": "Infection as a shared countdown",
+        "note": "The protagonist and the rescued girl both carry a controlling parasite inside them, so rescue is also a race against bodily takeover until a device removes it."
+      },
+      {
+        "label": "Escort that binds two fates",
+        "note": "The mission is to bring home a political leader's daughter whose body is also the cult's delivery vehicle, making protection and threat the same person."
+      },
+      {
+        "label": "Double-crossing allies and old comrades",
+        "note": "A former training comrade presumed dead, a spy with her own employer, and a researcher turned helper all pursue the same sample, so trust is repeatedly conditional and the helper takes the prize at gunpoint."
+      },
+      {
+        "label": "Cult conquest through bloodline access",
+        "note": "The villain's plan to take over the world runs through one injection into a head of state, a small intimate act with global stakes."
+      },
+      {
+        "label": "Scarcity traded for power",
+        "note": "A recurring merchant buys treasure and sells upgrades, turning survival into a ledger of space, ammunition and improvements."
+      }
+    ],
+    "questions": [
+      "How much of a person remains when a parasite directs their body and the group they belong to?",
+      "Can you protect someone whose body has been turned into the enemy's weapon?",
+      "Who can be trusted when every ally is also chasing the same prize?"
+    ],
+    "mood": [
+      {
+        "label": "Pressured, swarming dread",
+        "note": "Crowds of hostile locals close in and coordinate, so tension comes from being surrounded and having to act fast rather than from slow stalking."
+      },
+      {
+        "label": "Kinetic, empowered tension",
+        "note": "Precise aiming, targeted limb shots and timed button-prompted escapes make the person experiencing it feel skilled yet always one mistake from instant death."
+      },
+      {
+        "label": "Pulpy, slightly campy bravado",
+        "note": "Heroic tone and some goofy dialogue sit beside grotesque parasites, so menace is mixed with swagger."
+      },
+      {
+        "label": "Bittersweet betrayal",
+        "note": "The ending rewards the escape with a double-cross from an ally the protagonist helped, leaving relief tinged with loss."
+      }
+    ],
+    "aesthetic": "Rural, decaying European setting: village, church, castle with traps, then a stark research island, moving from earthy and medieval to clinical and explosive. The camera hangs close behind the protagonist's shoulder, with a laser sight in place of a crosshair, so frames feel tight and claustrophobic. Grotesque parasites sprouting from heads contrast with the neat grid of an attaché case and a merchant's trade stalls.",
+    "narrative": "A linear rescue mission escalates in stages: village siege, church, castle, island facility, with the rescue achieved midway and then repeatedly complicated by separation, traps and shifting allegiances. Information about the cult's plan and the other factions is released in pieces, with a hidden second agenda running alongside the main one. It ends in a detonating island, a final boss, and an ally's betrayal during the escape.",
+    "world": "A nameless rural Spanish village, a castle and an island research base controlled by a religious cult that uses a mind-controlling parasite, in the aftermath of a collapsed corporation whose rivals still hunt its biological legacy.",
+    "symbols": [
+      "Parasite bursting from a head",
+      "Laser sight instead of crosshair",
+      "Attaché case grid inventory",
+      "Merchant offering trade",
+      "Helicopter and jet ski escape",
+      "Stolen sample passed at gunpoint"
+    ],
+    "confidence": "high",
+    "unsupported": [
+      "Pulpy, campy bravado tone is partly general knowledge; text mentions only goofy dialogue.",
+      "Decaying, claustrophobic visual atmosphere is inferred from general knowledge of the work."
+    ]
+  }
+}

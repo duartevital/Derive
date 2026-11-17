@@ -1,0 +1,25 @@
+{
+  "pair": "starcraft-1998__the-prestige-2006",
+  "a": "starcraft-1998",
+  "b": "the-prestige-2006",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve sacrifice and betrayal, but StarCraft's war between three factions and The Prestige's personal magician rivalry share only generic costly-victory tragedy, not a specific idea.",
+    "evidence_a": "Betrayed lieutenant remade by the swarm",
+    "evidence_b": "Rival magicians' escalating sabotage",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Betrayal, sacrifice and hollow victory fit countless works, so the link fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "a-night-at-the-opera-1975__hunky-dory-1971",
+  "a": "a-night-at-the-opera-1975",
+  "b": "hunky-dory-1971",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "When every style is a costume, what is left of the one wearing it? A Night at the Opera swaps music hall for sea shanty with a wink. Hunky Dory shifts persona from one piece to the next.",
+    "evidence_a": "Costume changes between genres, music hall to sea shanty to trad jazz",
+    "evidence_b": "Masks and changing faces, persona shifting from piece to piece",
+    "specificity": 3,
+    "surprise": 2,
+    "critic_objection": "Both are British early-1970s theatrical pop records, so the pairing is fairly obvious, and Queen's parody is playful while Bowie's reinvention is a compulsion.",
+    "spoiler": false
+  }
+}

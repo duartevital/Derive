@@ -1,0 +1,25 @@
+{
+  "pair": "casablanca-1942__siamese-dream-1993",
+  "a": "casablanca-1942",
+  "b": "siamese-dream-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.796,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both carry bittersweet longing, but that is a generic emotional register, and nothing concrete links Rick's cynical sacrifice in Casablanca to the layered-guitar despair of Siamese Dream.",
+    "evidence_a": "Rick's bittersweet longing over the tune Sam is forbidden to play",
+    "evidence_b": "Walls of layered guitars over despair",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "The shared bittersweet ache is too common to distinguish these two works from many others.",
+    "spoiler": false
+  }
+}

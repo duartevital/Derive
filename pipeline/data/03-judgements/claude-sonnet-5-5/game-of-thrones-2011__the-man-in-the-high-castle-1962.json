@@ -1,0 +1,25 @@
+{
+  "pair": "game-of-thrones-2011__the-man-in-the-high-castle-1962",
+  "a": "game-of-thrones-2011",
+  "b": "the-man-in-the-high-castle-1962",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.778,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "Both braid several plotlines across territories, but that is generic ensemble structure, and their tones, concerns and handling of power differ too much for a specific shared idea.",
+    "evidence_a": "Several simultaneous plotlines across two continents",
+    "evidence_b": "Separate lives in different territories converging loosely",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Multi-strand structure and political menace are common to many ensemble works and do not make a specific link.",
+    "spoiler": false
+  }
+}

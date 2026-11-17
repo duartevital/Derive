@@ -1,0 +1,25 @@
+{
+  "pair": "tetris-1985__wolf-hall-2009",
+  "a": "tetris-1985",
+  "b": "wolf-hall-2009",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Tetris is about certain loss delayed and a contested ownership story, while Wolf Hall is about a court fixer's loyalty and complicity, so no concrete shared idea holds up beyond loose echoes like mounting tension.",
+    "evidence_a": "The stack creeping toward the top",
+    "evidence_b": "Cromwell's rise amid creeping dread",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Any link, such as dread of an inevitable fall, is generic and fails the swap test.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "snow-crash-1992__the-girl-with-the-dragon-tattoo-2005",
+  "a": "snow-crash-1992",
+  "b": "the-girl-with-the-dragon-tattoo-2005",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.79,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "narrative",
+    "explanation": "The best overlap is two separate investigations that converge with a hacker involved, which fits many thrillers, while the tone, subject and world differ (manic privatized satire versus cold Swedish procedural).",
+    "evidence_a": "Hiro the hacker and Y.T. the courier, whose separate investigations converge",
+    "evidence_b": "Blomkvist's investigation and Lisbeth Salander's hacking, running in parallel",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Converging dual threads with a hacker is a generic thriller structure and fails the swap test.",
+    "spoiler": false
+  }
+}

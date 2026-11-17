@@ -1,0 +1,25 @@
+{
+  "pair": "final-fantasy-tactics-1997__mass-effect-2-2010",
+  "a": "final-fantasy-tactics-1997",
+  "b": "mass-effect-2-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.841,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve corrupt powers and grim tone, but the profiles share no specific idea: Final Fantasy Tactics is about erased history and class war, while Mass Effect 2 is about a squad's loyalty under a compromised patron.",
+    "evidence_a": "The burned papers of the heretic chronicler",
+    "evidence_b": "Cerberus resurrecting the protagonist",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Corrupt institutions and dark tone are generic category overlap that many works share.",
+    "spoiler": false
+  }
+}

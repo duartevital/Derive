@@ -1,0 +1,25 @@
+{
+  "pair": "madame-bovary-1857__pride-and-prejudice-1813",
+  "a": "madame-bovary-1857",
+  "b": "pride-and-prejudice-1813",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "concept",
+  "trigger_score": 0.833,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The shared ironic narrator who mocks a heroine while staying close to her, and the marriage-and-money setting, are common to realist novels of provincial life, so the link is genre and not a specific idea.",
+    "evidence_a": "Emma Bovary's daydreams mocked by the narration",
+    "evidence_b": "Elizabeth Bennet's misjudgments teased by the narrating voice",
+    "specificity": 2,
+    "surprise": 1,
+    "critic_objection": "Free indirect irony toward a heroine in a marriage-market society would fit many other realist novels, and the two works use it toward opposite ends.",
+    "spoiler": false
+  }
+}

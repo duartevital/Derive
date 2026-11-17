@@ -1,0 +1,25 @@
+{
+  "pair": "a-little-life-2015__jaws-1975",
+  "a": "a-little-life-2015",
+  "b": "jaws-1975",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.77,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both feature scars that carry a hidden past, but this is a surface motif, and the works differ in theme, mood and structure, so no specific shared idea holds.",
+    "evidence_a": "Jude's scars and self-harm",
+    "evidence_b": "Quint's scar and removed tattoo from the wartime sinking",
+    "specificity": 1,
+    "surprise": 4,
+    "critic_objection": "Scars as memory is a generic motif, and the two works use it for opposite ends: one as ongoing trauma, the other as a camaraderie anecdote.",
+    "spoiler": false
+  }
+}

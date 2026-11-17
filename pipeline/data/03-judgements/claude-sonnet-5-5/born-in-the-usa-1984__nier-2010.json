@@ -1,0 +1,25 @@
+{
+  "pair": "born-in-the-usa-1984__nier-2010",
+  "a": "born-in-the-usa-1984",
+  "b": "nier-2010",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair sadness with energy, but the album's bright chant-ready anthems over bleak working-class stories have no real counterpart in the game's sparse, muted mourning and its guilt over killing sentient enemies.",
+    "evidence_a": "Born in the U.S.A. as a celebratory anthem about an abandoned veteran",
+    "evidence_b": "Melancholy acoustic music under the quest to cure a sick child",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Sadness beneath action is generic, and the two works differ in surface, subject and the way the sadness is delivered.",
+    "spoiler": false
+  }
+}

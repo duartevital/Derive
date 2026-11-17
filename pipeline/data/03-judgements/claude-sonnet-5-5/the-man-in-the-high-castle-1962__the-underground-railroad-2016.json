@@ -1,0 +1,25 @@
+{
+  "pair": "the-man-in-the-high-castle-1962__the-underground-railroad-2016",
+  "a": "the-man-in-the-high-castle-1962",
+  "b": "the-underground-railroad-2016",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.867,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "The link is mostly shared category, an alternate America built on racial hierarchy, while the handling differs: Dick's ironic study of forged authenticity versus Whitehead's state-by-state allegory of control.",
+    "evidence_a": "Occupied America with a racial hierarchy",
+    "evidence_b": "Literal underground railroad through states with different regimes",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "Both are open-ended alternate histories of American racism, but that is genre and subject matter, not a specific shared idea.",
+    "spoiler": false
+  }
+}

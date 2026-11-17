@@ -1,0 +1,25 @@
+{
+  "pair": "kindred-1979__the-kite-runner-2003",
+  "a": "kindred-1979",
+  "b": "the-kite-runner-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.8,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve masters, servants and guilt, but Dana's forced survival compromises in Kindred differ from Amir's self-serving cowardice in The Kite Runner, and the hidden kinship link rests on a late reveal.",
+    "evidence_a": "Dana keeping her ancestor Rufus alive",
+    "evidence_b": "Amir failing to help Hassan",
+    "specificity": 2,
+    "surprise": 2,
+    "critic_objection": "The overlap is mostly shared category (hierarchy, first-person confession, guilt), and the moral situations differ in kind.",
+    "spoiler": false
+  }
+}

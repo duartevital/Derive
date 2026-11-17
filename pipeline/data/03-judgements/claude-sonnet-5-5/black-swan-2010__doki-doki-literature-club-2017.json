@@ -1,0 +1,25 @@
+{
+  "pair": "black-swan-2010__doki-doki-literature-club-2017",
+  "a": "black-swan-2010",
+  "b": "doki-doki-literature-club-2017",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.792,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "aesthetic",
+    "explanation": "Both let red intrude on a pale, controlled palette and both involve self-harm, but this is shared psychological-horror vocabulary and the deeper concerns (perfectionism versus fictional agency) do not meet.",
+    "evidence_a": "Flashes of red against black and white",
+    "evidence_b": "Red and black intrusions on the pastel club",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Red accents breaking a clean palette are a common horror device, so the swap test fails.",
+    "spoiler": false
+  }
+}

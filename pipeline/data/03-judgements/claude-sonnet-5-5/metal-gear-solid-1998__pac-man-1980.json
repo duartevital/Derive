@@ -1,0 +1,25 @@
+{
+  "pair": "metal-gear-solid-1998__pac-man-1980",
+  "a": "metal-gear-solid-1998",
+  "b": "pac-man-1980",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.852,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both blend comic touches with danger, but that playful tension is common in games, and the cardboard box and the cute ghosts do not make the same specific idea.",
+    "evidence_a": "cardboard box disguise",
+    "evidence_b": "four coloured ghosts",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Playful tension amid pursuit is generic to many action games, and the two works differ completely in tone, scale and structure.",
+    "spoiler": false
+  }
+}

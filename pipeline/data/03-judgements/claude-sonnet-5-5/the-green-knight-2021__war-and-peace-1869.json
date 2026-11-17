@@ -1,0 +1,25 @@
+{
+  "pair": "the-green-knight-2021__war-and-peace-1869",
+  "a": "the-green-knight-2021",
+  "b": "war-and-peace-1869",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "accept",
+    "dimension": "question",
+    "explanation": "Is renown worth anything beside integrity? Gawain, who waits for a beheading bargain to make him a great knight, must weigh fame against honour. Prince Andrei, who dreams of Napoleon's glory, sees it shrink beneath the open sky.",
+    "evidence_a": "Gawain, who accepts the Green Knight's beheading bargain hoping to be made heroic",
+    "evidence_b": "Prince Andrei seeing Napoleon's fame as petty beneath the sky above the battlefield",
+    "specificity": 3,
+    "surprise": 3,
+    "critic_objection": "Young men who chase glory and learn it is hollow appear in many stories, so the link is a familiar moral arc more than a shared idea unique to these two.",
+    "spoiler": false
+  }
+}

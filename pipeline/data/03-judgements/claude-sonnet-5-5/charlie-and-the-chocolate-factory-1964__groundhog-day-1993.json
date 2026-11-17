@@ -1,0 +1,25 @@
+{
+  "pair": "charlie-and-the-chocolate-factory-1964__groundhog-day-1993",
+  "a": "charlie-and-the-chocolate-factory-1964",
+  "b": "groundhog-day-1993",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "mood",
+  "trigger_score": 0.794,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve a moral test in a snowy setting, but Charlie rewards a virtuous child through a staged exam while Phil Connors reforms himself through endless repetition, so the shared idea is only loose category.",
+    "evidence_a": "Willy Wonka's staged tour as a test for an heir",
+    "evidence_b": "Phil Connors' repeating day in Punxsutawney",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Moral testing and snow are generic, and the structures (fixed four-child cycle versus open-ended loop) and moods differ.",
+    "spoiler": false
+  }
+}

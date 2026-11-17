@@ -1,0 +1,25 @@
+{
+  "pair": "better-call-saul-2015__the-longest-journey-1999",
+  "a": "better-call-saul-2015",
+  "b": "the-longest-journey-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "narrative",
+  "trigger_score": 0.795,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Any overlap, such as framing devices or identity assembled over time, is generic, and the works differ in tone, theme and structure (a known moral fall versus a fantasy quest).",
+    "evidence_a": "Black-and-white flash-forwards",
+    "evidence_b": "Frame voice of the storyteller",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Both use a framing device, but this is a shared structural category and not a shared idea.",
+    "spoiler": false
+  }
+}

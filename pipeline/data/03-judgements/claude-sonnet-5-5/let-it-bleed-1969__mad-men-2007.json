@@ -1,0 +1,25 @@
+{
+  "pair": "let-it-bleed-1969__mad-men-2007",
+  "a": "let-it-bleed-1969",
+  "b": "mad-men-2007",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.81,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "The only overlap is a 1960s setting with unease under a warm surface, which is era and general mood, and the profiles give no concrete shared element beyond that.",
+    "evidence_a": "Warm gospel swells shadowed by dread",
+    "evidence_b": "Amber-lit Madison Avenue office with elegant unease",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Shared decade and a vague \"glamour over menace\" feel would fit many works of the late 1960s.",
+    "spoiler": false
+  }
+}

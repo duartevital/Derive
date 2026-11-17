@@ -1,0 +1,25 @@
+{
+  "pair": "a-christmas-carol-1843__the-kite-runner-2003",
+  "a": "a-christmas-carol-1843",
+  "b": "the-kite-runner-2003",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "themes",
+  "trigger_score": 0.802,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both turn on a guilty man's late redemption through saving a child, but that is a generic redemption arc, and the endings differ in tone, with one confident and warm and the other partial and unresolved.",
+    "evidence_a": "Scrooge shown his unmourned grave",
+    "evidence_b": "Amir's guilt over Hassan",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Redemption after guilt is a common arc, and the link depends on late events in both works.",
+    "spoiler": false
+  }
+}

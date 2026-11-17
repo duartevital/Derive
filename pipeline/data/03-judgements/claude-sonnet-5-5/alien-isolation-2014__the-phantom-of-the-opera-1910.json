@@ -1,0 +1,25 @@
+{
+  "pair": "alien-isolation-2014__the-phantom-of-the-opera-1910",
+  "a": "alien-isolation-2014",
+  "b": "the-phantom-of-the-opera-1910",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.813,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both build claustrophobic dread in hidden passages and vents, but the Phantom is a sympathetic human whose menace is romantic and possessive, while the Alien is an unkillable animal, so the link stays at generic Gothic-horror atmosphere.",
+    "evidence_a": "Dark vents and ducts of Sevastopol Station",
+    "evidence_b": "Cellars and lake beneath the Paris Opera House",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Claustrophobic dread in hidden spaces fits countless horror works, and the two threats work in opposite ways.",
+    "spoiler": false
+  }
+}

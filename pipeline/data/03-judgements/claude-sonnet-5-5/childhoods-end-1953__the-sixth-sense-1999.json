@@ -1,0 +1,25 @@
+{
+  "pair": "childhoods-end-1953__the-sixth-sense-1999",
+  "a": "childhoods-end-1953",
+  "b": "the-sixth-sense-1999",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.798,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both share a cool, muted, sorrowful tone and a late reveal that reframes earlier events, but this is generic and the concrete elements (Overlords and merging children versus Malcolm and a dead-among-the-living ghost story) do not connect on one specific idea.",
+    "evidence_a": "The Overlords' calm explanation of the children's merging",
+    "evidence_b": "Malcolm's hidden condition revealed at the end",
+    "specificity": 1,
+    "surprise": 3,
+    "critic_objection": "Any twist-driven story with an elegiac tone would fit the same description.",
+    "spoiler": false
+  }
+}

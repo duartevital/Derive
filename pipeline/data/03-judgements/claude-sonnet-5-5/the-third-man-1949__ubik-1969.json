@@ -1,0 +1,25 @@
+{
+  "pair": "the-third-man-1949__ubik-1969",
+  "a": "the-third-man-1949",
+  "b": "ubik-1969",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.811,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "mood",
+    "explanation": "Both pair dread with a wry comic lilt, but the zither's jaunty sound and Ubik's mock-advertising jingles are different mechanisms, and the link is too loose to hold.",
+    "evidence_a": "The plucked zither score against grim events",
+    "evidence_b": "Mock-advertising slogans opening each section",
+    "specificity": 2,
+    "surprise": 3,
+    "critic_objection": "Dark comedy beside menace is common, and profiting from death is a different idea in each work.",
+    "spoiler": false
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "pair": "never-mind-the-bollocks-1977__the-breakfast-club-1985",
+  "a": "never-mind-the-bollocks-1977",
+  "b": "the-breakfast-club-1985",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "judge.v5",
+  "effort": "medium",
+  "profile_versions": [
+    "profile.v2",
+    "profile.v2"
+  ],
+  "trigger": "distant:mood",
+  "trigger_score": 0.744,
+  "judgement": {
+    "verdict": "reject",
+    "dimension": "theme",
+    "explanation": "Both involve young people defying authority, but that is a broad category, and the album's sneering contempt has no match in the film's slide from hostility to tenderness.",
+    "evidence_a": "The band's sneering voice against broadcasters, labels and retailers",
+    "evidence_b": "Bender defying the vice principal in the library",
+    "specificity": 1,
+    "surprise": 2,
+    "critic_objection": "Youth rebellion against institutions fits countless punk and teen works, so the line says nothing specific about these two.",
+    "spoiler": false
+  }
+}
