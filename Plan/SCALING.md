@@ -1,6 +1,6 @@
 # Scaling and Publishing Phase
 
-_2026-11-13. Direction for the phase after the personal project, when publishing becomes the goal. Not a milestone: nothing here is built until that phase is planned in the roadmap, except the first factual edges (Milestone 3 step 6). Measurements come from `pipeline/similarity-check.ts` and `pipeline/wikidata-links.ts` on the 121 works of Milestone 2._
+_2026-11-19. Direction for the phase after the personal project, when publishing becomes the goal. Not a milestone: nothing here is built until that phase is planned in the roadmap, except the first factual edges (Milestone 3 step 6). Measurements come from `pipeline/similarity-check.ts` and `pipeline/wikidata-links.ts` on the 121 works of Milestone 2._
 
 ## Goal and what changes
 
@@ -49,7 +49,7 @@ A first version of items 1 to 3, on the 121 works, is built in Milestone 3 step 
 4. **Tuned candidates for the judge.** Embeddings choose candidates and cannot replace the judge (AI_ARCHITECTURE.md Step 4): cut aesthetic triggers, keep distant picks, rank by mean facet similarity.
 5. **Approximate nearest-neighbour index** for candidate search once all-pairs similarity is too slow. Still a local file built offline.
 6. **Concept hierarchy.** Merging concepts by hand stops working past a few thousand works.
-7. **Judge on demand.** Judge a pair the first time someone opens it, then cache the result. Cost follows attention, not catalogue size.
+7. **Judge on demand.** Judge a pair the first time someone opens it, then cache the result. Cost follows attention, not catalogue size. Live mode (below) is the first version of this.
 
 ## Backend and data
 
@@ -67,11 +67,35 @@ Browsing never needs a login. Writes never touch the live graph directly: contri
 
 **Stack: TypeScript on Node, with Postgres** (decided 2026-11-13). A small framework (Hono or Fastify). Chosen over .NET, which you know better, because the backend then shares node and edge types with the pipeline and frontend, and can call the pipeline code directly when a user adds a work. Where it runs (Cloudflare or the home server) is open.
 
+## Live mode
+
+Added 2026-11-19. Derive is also a portfolio piece for AI engineering, and a static site that reads `graph.json` hides the pipeline that makes it. Live mode runs that same pipeline on request, so the site shows one pipeline serving two modes: offline batch for the reviewed core, online for exploration around it.
+
+| Feature | What happens | Model calls (measured averages, Sonnet 5.5) |
+|---|---|---|
+| **Connect two works** | A visitor picks two works in the graph. Their profiles already exist, so the backend runs the judge on the pair and streams the verdict and explanation, including an honest "no real connection" | 1 judge call: ~7.1k input, ~0.8k output tokens |
+| **Add a work** | A visitor names a work that is not in the graph. Ingest from Wikidata and Wikipedia, profile it, embed its facets, pick candidates against the existing works, judge them | 1 profile call (~11.6k in, ~1.7k out) plus ~8 judge calls: ~70k tokens |
+| **How this edge was made** (no backend) | The edge panel shows the facets that matched, the candidate score, the judge's reasoning and the prompt version; a pipeline page shows the stages with real counts, including rejected pairs | None: the data is already in the pipeline's files |
+
+Rules:
+
+- **Provenance `live`, shown as "live AI, unreviewed".** Live edges never enter `graph.json` on their own. One worth keeping goes through the normal pipeline and review.
+- **Cached once per pair or work.** The same request a second time costs nothing.
+- **Limited daily runs.** A global daily budget of runs per feature (for example 20 connects and 3 adds), counted on the server. When it is used up the feature says so until the next day. A monthly spend limit set on the API key backs it up.
+- **Its own API key**, never the Claude plan. Prompts and schemas are shared with the pipeline; only the transport changes (`pipeline/lib/llm.ts` gets an API path next to `claude -p`).
+- **Same model as the offline judge** to start, so live and reviewed edges are comparable. Haiku 5.5 is about 20× cheaper per token; test it on the existing judged pairs before switching.
+
+Cost at list prices (Sonnet 5.5, $2 / $10 per million tokens, 2026-11): about $0.02 per connect and $0.20 per add. The example daily budget caps spend at about $1 a day; real traffic for a portfolio link is far below that.
+
+**Hosting: Cloudflare Workers** (recommended 2026-11-19). The site is already on Cloudflare Pages, so a Worker sits on the same domain with no CORS. The free plan covers it: 100,000 requests a day, D1 (5 GB, 100k row writes a day) for the cache and the daily counters, and Workers AI, which serves the same embedding model the pipeline uses (`bge-small-en-v1.5`) inside its free 10,000 neurons a day. The free plan's 10 ms CPU limit per request is the one risk (waiting on the model does not count, but scoring candidates against every work's vectors does); the paid plan ($5 a month, 30 s CPU) removes it. The home server is the fallback: free, but its uptime becomes the demo's uptime. This is the first piece of the backend in Backend and data, so its stack (TypeScript, Hono) applies; D1 stands in for Postgres until the database move.
+
+Open: whether live mode comes before publishing (as a milestone after Milestone 3) or as part of it.
+
 ## Open decisions
 
 - **Creators and studios as nodes.** "This studio makes a lot of good horror games" makes them places to walk to. Today they are side-panel facts so the graph does not become a metadata graph. Middle way: a creator section in the panel listing their other works in the graph.
 - **Judge minimum and factual swap rate** (see above).
-- **Hosting for the backend:** Cloudflare, or the home server behind the existing reverse proxy.
+- **Hosting for the backend:** Cloudflare, or the home server behind the existing reverse proxy. Live mode starts on Cloudflare Workers (see Live mode); the full backend with Postgres is still open.
 - **Review at scale:** sample size and who reviews.
 - **Model budget** and model choice.
 - **GDPR:** privacy policy, data deletion, storing as little as possible.
